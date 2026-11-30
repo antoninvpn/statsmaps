@@ -1,5 +1,5 @@
 {
-"maj": "2026-11-28",
+"maj": "2026-11-30",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -56,15 +56,9 @@
 "g": "h",
 "ne": "1964-07-04",
 "photo": {
-"auteur": "Matti Blume",
-"licence": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Edi_Rama,_press_conference,_ITB_2025,_Berlin_(ITB56291)_(cropped_1).jpg",
-"visage": [
-0.504,
-0.374,
-0.469,
-0.352
-]
+"auteur": "© European Union 2026",
+"licence": "Attribution",
+"page": "https://commons.wikimedia.org/wiki/File:Edi_Rama_2026_(cropped).jpg"
 },
 "q": "Q316901",
 "titre": {
@@ -1292,8 +1286,8 @@
 },
 "q": "Q6070218",
 "titre": {
-"en": "Prime Minister",
-"fr": "Premier ministre"
+"en": "Caretaker Prime Minister",
+"fr": "Premier ministre chargé des affaires courantes"
 }
 },
 "EST": {
@@ -1712,15 +1706,9 @@
 "g": "h",
 "ne": "1980-04-25",
 "photo": {
-"auteur": "U.S. Department of State",
-"licence": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:2025_Irfaan_Ali_(cropped).jpg",
-"visage": [
-0.568,
-0.487,
-0.589,
-0.444
-]
+"auteur": "Foreign, Commonwealth & Development Office",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Irfaan_Ali_(2026-10-29)_(cropped).jpg"
 },
 "q": "Q64840184",
 "titre": {
@@ -2838,7 +2826,7 @@
 "en": "Byambatsogt Sandag",
 "fr": "Byambatsogt Sandag",
 "g": "h",
-"ne": "1974-01-01",
+"ne": "1974-09-14",
 "photo": {
 "auteur": "Munkh777",
 "licence": "CC BY-SA 4.0",
@@ -3182,8 +3170,8 @@
 },
 "q": "Q74370310",
 "titre": {
-"en": "Prime Minister",
-"fr": "Premier ministre"
+"en": "Caretaker Prime Minister",
+"fr": "Premier ministre chargé des affaires courantes"
 }
 },
 "OMN": {
@@ -4418,15 +4406,9 @@
 "g": "h",
 "ne": "1975-03-24",
 "photo": {
-"auteur": "Government of the Republic of Kosovo / Qeveria e Republikës së Kosovës",
-"licence": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Albin_Kurti_2022.jpg",
-"visage": [
-0.495,
-0.342,
-0.349,
-0.261
-]
+"auteur": "© European Union 2026",
+"licence": "Attribution",
+"page": "https://commons.wikimedia.org/wiki/File:Albin_Kurti_2026_(cropped).jpg"
 },
 "q": "Q441633",
 "titre": {
