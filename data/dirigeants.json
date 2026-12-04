@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-01",
+"maj": "2026-12-04",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -3374,15 +3374,9 @@
 "g": "h",
 "ne": "1984-01-08",
 "photo": {
-"auteur": "Cheongwadae / Blue House",
+"auteur": "Blue House (Republic of Korea)",
 "licence": "KOGL Type 1",
-"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong_Un_with_Honor_Guard_portrait.jpg",
-"visage": [
-0.502,
-0.29,
-0.305,
-0.243
-]
+"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_at_the_Workers%27_Party_of_Korea_main_building.png"
 },
 "q": "Q56226",
 "titre": {
