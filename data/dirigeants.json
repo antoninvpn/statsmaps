@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-04",
+"maj": "2026-12-05",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -2564,15 +2564,9 @@
 "g": "h",
 "ne": "1958-03-14",
 "photo": {
-"auteur": "https://www.flickr.com/photos/unfccc/ Unclimaitechange",
-"licence": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Prince_Albert_II_2016.jpg",
-"visage": [
-0.524,
-0.428,
-0.626,
-0.473
-]
+"auteur": "Lula Oficial",
+"licence": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Albert_II_-_08.06.2025_-_Encontro_com_Sua_Alteza_o_Pr%C3%ADncipe_de_M%C3%B4naco,_Alberto_II_(54574973880).jpg"
 },
 "q": "Q3910",
 "titre": {
@@ -3374,9 +3368,15 @@
 "g": "h",
 "ne": "1984-01-08",
 "photo": {
-"auteur": "Blue House (Republic of Korea)",
+"auteur": "Cheongwadae / Blue House",
 "licence": "KOGL Type 1",
-"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_at_the_Workers%27_Party_of_Korea_main_building.png"
+"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong_Un_with_Honor_Guard_portrait.jpg",
+"visage": [
+0.502,
+0.29,
+0.305,
+0.243
+]
 },
 "q": "Q56226",
 "titre": {
