@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-06",
+"maj": "2026-12-10",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -1556,15 +1556,9 @@
 "g": "h",
 "ne": "1965-02-15",
 "photo": {
-"auteur": "SULAIMAN LEIGH ( https://www.youtube.com/channel/UCGrScO8KLUL0UymeUFaJd-w )",
-"licence": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Adama_Barrow_2016.jpg",
-"visage": [
-0.645,
-0.498,
-0.811,
-0.556
-]
+"auteur": "Chatham House",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Adama_Barrow_-_2018_(39774084330)_(cropped).jpg"
 },
 "q": "Q27917049",
 "titre": {
@@ -1886,7 +1880,7 @@
 "g": "h",
 "ne": "1969-09-08",
 "photo": {
-"auteur": "khamenei.ir",
+"auteur": "This is a file from the Ali Khamenei website, which states in its footer , \"All Content by Khamenei.ir is licensed under",
 "licence": "CC BY 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mojtaba_Khamenei.jpg",
 "visage": [
@@ -1952,26 +1946,20 @@
 },
 "ISR": {
 "couleur": "vert",
-"depuis": "2022-12-29",
-"en": "Benjamin Netanyahu",
-"fr": "Benjamin Netanyahou",
+"depuis": "2026-12-10",
+"en": "Gadi Eisenkot",
+"fr": "Gadi Eisenkot",
 "g": "h",
-"ne": "1949-10-21",
+"ne": "1960-05-19",
 "photo": {
-"auteur": "Avi Ohayon",
+"auteur": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
 "licence": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
-"visage": [
-0.486,
-0.288,
-0.349,
-0.24
-]
+"page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg"
 },
-"q": "Q43723",
+"q": "Q796885",
 "titre": {
-"en": "Caretaker Prime Minister",
-"fr": "Premier ministre chargé des affaires courantes"
+"en": "Prime Minister",
+"fr": "Premier ministre"
 }
 },
 "ITA": {
