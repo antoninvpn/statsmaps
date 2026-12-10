@@ -218,22 +218,45 @@ def dit(*a):
 
 # --- 1. Lire Wikipédia, Wikidata, Commons ---------------------------------
 
+# Du 7 au 9 décembre 2026, le robot a échoué trois jours de suite : Wikidata
+# refusait de répondre, six fois en deux minutes (déduit des durées, le message
+# exact n'a pas été lu). Cause la plus probable : « maxlag », qui dit à Wikidata
+# « si tu es en retard, refuse-moi ». C'est poli, mais ce retard peut durer des
+# heures. On le demande donc aux trois premiers essais, puis on s'en
+# passe. On attend aussi le temps que le site réclame (« Retry-After »).
+ESSAIS = 8
+
+
 def demander(adresse, **parametres):
-    parametres.update(format="json", formatversion="2", maxlag="5")
-    url = adresse + "?" + urllib.parse.urlencode(parametres)
-    for essai in range(6):
+    parametres.update(format="json", formatversion="2")
+    for essai in range(ESSAIS):
+        if essai < 3:
+            parametres["maxlag"] = "5"
+        else:
+            parametres.pop("maxlag", None)
+        url = adresse + "?" + urllib.parse.urlencode(parametres)
+        attente = 10 * (essai + 1)
         try:
             with urllib.request.urlopen(
                     urllib.request.Request(url, headers=EN_TETES), timeout=90) as r:
                 d = json.loads(r.read().decode("utf-8"))
             if "error" in d:
-                raise RuntimeError(d["error"].get("code"))
+                raise RuntimeError("%s : %s" % (d["error"].get("code"),
+                                                str(d["error"].get("info"))[:150]))
             return d
         except Exception as ex:
-            if essai == 5:
+            site = urllib.parse.urlsplit(adresse).netloc
+            if essai == ESSAIS - 1:
+                # « ::error:: » : GitHub affiche cette ligne en tête du rapport.
+                dit("::error::%s refuse de répondre après %d essais (%s : %s)"
+                    % (site, ESSAIS, type(ex).__name__, ex))
                 raise
-            dit("    …", type(ex).__name__, ex)
-            time.sleep(8 * (essai + 1))
+            reclame = (getattr(ex, "headers", None) or {}).get("Retry-After") or ""
+            if reclame.isdigit():
+                attente = min(max(attente, int(reclame)), 180)
+            dit("    … %s : %s %s (nouvel essai dans %d s)"
+                % (site, type(ex).__name__, ex, attente))
+            time.sleep(attente)
 
 
 def page(titre):
