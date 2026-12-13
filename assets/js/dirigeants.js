@@ -486,9 +486,7 @@
       CRITERES[critere].valeurs.map(function (v) {
         return '<div class="legende__ligne"><span class="legende__pastille" style="background:' + c[v] +
           '"></span>' + echapper(t("dir_leg_" + v)) + " <b>" + (compte[v] || 0) + "</b></div>";
-      }).join("") +
-      '<div class="legende__nd"><i></i>' + echapper(t("dir_leg_nd")) + "</div>" +
-      '<div class="legende__note">' + echapper(t("dir_leg_note")) + "</div>";
+      }).join("");
   }
 
   /* --- 8. Démarrage -------------------------------------------------------- */
