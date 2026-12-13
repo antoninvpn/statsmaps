@@ -495,9 +495,18 @@
     var chargement = document.getElementById("chargement");
     chargement.textContent = t("chargement");
     Promise.all([charger("data/dirigeants.json"), charger("data/pays.json"),
-                 charger("data/centres.json")]).then(function (r) {
+                 charger("data/centres.json"), charger("data/pays-dirigeants.json")]).then(function (r) {
       dirigeants = r[0].pays;
       centres = r[2];
+      /* Porto Rico, Hong Kong, Macao et Aruba : à part sur les cartes du FMI,
+         ici avec leur État, qui les dirige (voir scripts/build_geojson.py). */
+      var rattaches = r[3];
+      r[1].features = r[1].features.filter(function (f) {
+        return rattaches.retires.indexOf(f.properties.iso) < 0;
+      });
+      r[1].features.forEach(function (f) {
+        if (rattaches.formes[f.properties.iso]) f.geometry = rattaches.formes[f.properties.iso];
+      });
       r[1].features.forEach(function (f) {
         var iso = f.properties.iso;
         paysParIso[iso] = f.properties;

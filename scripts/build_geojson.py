@@ -259,6 +259,10 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # mais GitHub ne compresse de façon garantie que les types qu'il reconnaît.
 # Ici, ça fait passer le téléchargement de 1 371 Ko à environ 400 Ko.
 FICHIER_SORTIE = os.path.join(RACINE, "data", "pays.json")
+# Pour la seule carte des dirigeants : les quatre territoires de TERRITOIRES
+# soudés à leur État (voir rattacher_pour_les_dirigeants plus bas).
+FICHIER_DIRIGEANTS = os.path.join(RACINE, "data", "pays-dirigeants.json")
+HOTES_DES_TERRITOIRES = {"PRI": "USA", "HKG": "CHN", "MAC": "CHN", "ABW": "NLD"}
 
 
 # --- Outils ---------------------------------------------------------------
@@ -412,6 +416,61 @@ def souder(contour_a, contour_b):
     if attendu == 0 or abs(aire(fusion) - attendu) / attendu > 0.01:
         return None
     return fusion
+
+
+def completer_la_couture(anneau, ys):
+    """Ajoute, sur chaque bout de contour qui longe le 180e méridien, les
+    points de l'autre côté qui tombent dessus. Sans eux, les deux moitiés
+    n'ont que leurs extrémités en commun et souder() refuse de les joindre."""
+    sortie = [anneau[0]]
+    for (x1, y1), (x2, y2) in zip(anneau, anneau[1:]):
+        if x1 == x2 == 180:
+            entre = sorted((y for y in ys if min(y1, y2) < y < max(y1, y2)), reverse=y1 > y2)
+            sortie += [[180, y] for y in entre]
+        sortie.append([x2, y2])
+    return sortie
+
+
+def recoller_le_180e_meridien(pays):
+    """Le fichier source coupe en deux les terres à cheval sur le 180e méridien
+    (la ligne de changement de date) : la Tchoukotka et l'île Wrangel en
+    Russie, trois îles des Fidji. La carte dessinait alors un trait en travers.
+
+    On décale la moitié ouest d'un tour complet (-179° devient 181°, que la
+    carte place au même endroit) et on la soude à la moitié est. Renvoie le
+    nombre de soudures faites."""
+    faites = 0
+    for element in pays:
+        polygones = liste_des_polygones(element["geometry"])
+        touche = False
+        while True:
+            soude = False
+            for i, est in enumerate(polygones):
+                if len(est) != 1 or not any(p[0] == 180 for p in est[0]):
+                    continue
+                for j, ouest in enumerate(polygones):
+                    if len(ouest) != 1 or not any(p[0] == -180 for p in ouest[0]):
+                        continue
+                    decale = [[p[0] + 360, p[1]] for p in ouest[0]]
+                    ys_est = {p[1] for p in est[0] if p[0] == 180}
+                    ys_ouest = {p[1] for p in decale if p[0] == 180}
+                    fusion = souder(completer_la_couture(est[0], ys_ouest),
+                                    completer_la_couture(decale, ys_est))
+                    if fusion:
+                        polygones[i] = [fusion]
+                        del polygones[j]
+                        soude = touche = True
+                        faites += 1
+                        break
+                if soude:
+                    break
+            if not soude:
+                break
+        if touche:
+            element["geometry"] = ({"type": "Polygon", "coordinates": polygones[0]}
+                                   if len(polygones) == 1 else
+                                   {"type": "MultiPolygon", "coordinates": polygones})
+    return faites
 
 
 def detacher(contour_entier, contour_partie):
@@ -855,6 +914,39 @@ def frontieres_precises(brut, disputes):
           % round(os.path.getsize(FICHIER_FRONTIERES) / 1024))
 
 
+def rattacher_pour_les_dirigeants(pays):
+    """Les cartes du FMI montrent Porto Rico, Hong Kong, Macao et Aruba à part,
+    puisque le FMI publie leurs chiffres à part. Sur la carte des dirigeants,
+    Antonin les veut avec leur État (13 décembre 2026), comme les îles Vierges
+    américaines ou Curaçao : ils n'ont pas de dirigeant à eux.
+
+    On ne touche pas à data/pays.json : on écrit à côté, dans
+    data/pays-dirigeants.json, la nouvelle forme des trois États concernés.
+    La carte des dirigeants la prend à la place de l'ancienne."""
+    copie = json.loads(json.dumps(pays))
+    # L'arrondi laisse parfois deux fois de suite le même point (à Hong Kong
+    # notamment) : la frontière commune ne se lit plus pareil des deux côtés
+    # et souder() renonce. On retire ces doublons, sur la copie seulement.
+    concernes = set(HOTES_DES_TERRITOIRES) | set(HOTES_DES_TERRITOIRES.values())
+    for element in copie:
+        if element["properties"]["iso"] in concernes:
+            for polygone in liste_des_polygones(element["geometry"]):
+                for k, anneau in enumerate(polygone):
+                    polygone[k] = [pt for i, pt in enumerate(anneau)
+                                   if i == 0 or pt != anneau[i - 1]]
+    for code in sorted(HOTES_DES_TERRITOIRES):
+        if not fusionner(copie, code, HOTES_DES_TERRITOIRES[code]):
+            raise RuntimeError("rattachement %s impossible" % code)
+    hotes = sorted(set(HOTES_DES_TERRITOIRES.values()))
+    formes = {e["properties"]["iso"]: e["geometry"] for e in copie
+              if e["properties"]["iso"] in hotes}
+    with open(FICHIER_DIRIGEANTS, "w", encoding="utf-8") as fichier:
+        json.dump({"retires": sorted(HOTES_DES_TERRITOIRES), "formes": formes},
+                  fichier, separators=(",", ":"))
+    print("  Écrit dans data/pays-dirigeants.json : %s rattachés à leur État."
+          % ", ".join(sorted(HOTES_DES_TERRITOIRES)))
+
+
 def main():
     global DECIMALES
     precis = "--precis" in sys.argv
@@ -946,6 +1038,9 @@ def main():
         if not fusionner(pays_sortants, code_absorbe, code_hote, explication):
             print("  ATTENTION : fusion %s -> %s impossible." % (code_absorbe, code_hote))
 
+    soudures = recoller_le_180e_meridien(pays_sortants)
+    print("  %d terre(s) recollée(s) de part et d'autre du 180e méridien." % soudures)
+
     # Le cadrage est mémorisé MAINTENANT, avant l'ajout des enclaves et le
     # rattachement des territoires : c'est le pays lui-même qu'on veut cadrer.
     for element in pays_sortants:
@@ -966,6 +1061,8 @@ def main():
     # pays qui portent une enclave passent à la fin, pour être peints par-dessus
     # leur voisin. Voir le détail dans la fonction.
     remonter_les_hotes_denclaves(pays_sortants, enclaves_ajoutees)
+
+    rattacher_pour_les_dirigeants(pays_sortants)
 
     resultat = {"type": "FeatureCollection", "features": pays_sortants}
 
