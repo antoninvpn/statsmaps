@@ -160,6 +160,11 @@ TITRES = {
     "Interim Prime Minister": ("Premier ministre par intérim", "Première ministre par intérim"),
     "Caretaker Prime Minister": ("Premier ministre chargé des affaires courantes",
                                  "Première ministre chargée des affaires courantes"),
+    "President of the Government": ("Président du gouvernement", "Présidente du gouvernement"),
+    "Acting President of the Government": ("Président du gouvernement par intérim",
+                                           "Présidente du gouvernement par intérim"),
+    "Caretaker President of the Government": ("Président du gouvernement chargé des affaires courantes",
+                                              "Présidente du gouvernement chargée des affaires courantes"),
     "Chancellor": ("Chancelier", "Chancelière"),
     "Federal Chancellor": ("Chancelier fédéral", "Chancelière fédérale"),
     "King": ("Roi", "Reine"), "Queen": ("Roi", "Reine"), "Emir": ("Émir", "Émir"),
@@ -560,6 +565,23 @@ def telecharger_photo(adresse, chemin):
     return False
 
 
+# Le vrai nom de la fonction, quand Wikipédia en donne un équivalent général.
+# En Espagne, le chef du gouvernement n'est pas « Premier ministre » mais
+# « presidente del Gobierno » (demandé par Antonin le 13 décembre 2026).
+# « Caretaker Prime Minister » devient ainsi « Caretaker President of the
+# Government » : la nuance (par intérim, affaires courantes) est gardée.
+NOMS_DE_FONCTION = {
+    "ESP": ("Prime Minister", "President of the Government"),
+}
+
+
+def vrai_titre(iso, titre):
+    if iso in NOMS_DE_FONCTION:
+        general, propre = NOMS_DE_FONCTION[iso]
+        return titre.replace(general, propre)
+    return titre
+
+
 # --- 5. Le déroulé --------------------------------------------------------
 
 def titre_francais(titre, sexe):
@@ -640,6 +662,7 @@ def main():
     for iso, (couleur, titre, article) in sorted(retenus.items()):
         q = qids.get(article)
         i = infos.get(q, {})
+        titre = vrai_titre(iso, titre)
         fiche = {
             "q": q, "fr": i.get("fr") or article, "en": i.get("en") or article,
             "g": i.get("g"), "ne": i.get("ne"),
