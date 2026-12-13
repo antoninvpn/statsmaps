@@ -457,7 +457,11 @@
           echapper(nonLibre ? t("dir_auteur_inconnu") : d.photo.auteur || "Wikimedia Commons") + ' · <a href="' + echapper(d.photo.page) +
           '" target="_blank" rel="noopener">' + echapper(nonLibre ? t("dir_wikipedia") : d.photo.licence || "Commons") + "</a></div>"
       : "";
-    bulle = new maplibregl.Popup({ closeButton: true, offset: 8, maxWidth: "300px" })
+    /* focusAfterOpen: false — sinon, quand la bulle s'ouvre sur un pays encore
+       hors de l'écran (la carte est en train d'y voler), le navigateur fait
+       glisser toute la zone de la carte pour montrer le bouton de fermeture,
+       et la carte paraît coupée en deux. */
+    bulle = new maplibregl.Popup({ closeButton: true, focusAfterOpen: false, offset: 8, maxWidth: "300px" })
       .setLngLat(place)
       .setHTML('<div class="dirigeant__bulle">' +
         (d.photo ? '<img src="' + echapper(fichierPhoto(d, true)) + '" alt="" width="84" height="104"' +

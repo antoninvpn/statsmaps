@@ -899,7 +899,8 @@
   function ouvrirInfobulle(iso, position) {
     if (infobulle) infobulle.remove();
     positionInfobulle = position;
-    infobulle = new maplibregl.Popup({ closeButton: true, maxWidth: "240px" })
+    /* focusAfterOpen: false : voir la même remarque dans dirigeants.js. */
+    infobulle = new maplibregl.Popup({ closeButton: true, focusAfterOpen: false, maxWidth: "240px" })
       .setLngLat(position)
       .setHTML(contenuInfobulle(iso))
       .addTo(carte);
