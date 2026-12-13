@@ -67,6 +67,7 @@
   function themeSombre() {
     return !!(window.StatsMapsTheme && window.StatsMapsTheme.actuel() === "dark");
   }
+  function adresseLacs() { return new URL(base + "data/lacs.json", location.href).href; }
   function charger(chemin) {
     return fetch(base + chemin).then(function (r) {
       if (!r.ok) throw new Error(chemin + " : " + r.status);
@@ -278,7 +279,7 @@
     if (carte.getSource(id)) carte.removeSource(id);
     carte.addSource(id, { type: "canvas", canvas: v.toile, animate: false, coordinates: coins(iso) });
     carte.addLayer({ id: id, type: "raster", source: id,
-      paint: { "raster-fade-duration": 0, "raster-resampling": "linear" } }, "pays-contour");
+      paint: { "raster-fade-duration": 0, "raster-resampling": "linear" } }, "lacs");
   }
 
   /* --- 4. La carte --------------------------------------------------------- */
@@ -302,10 +303,16 @@
       container: "carte",
       style: {
         version: 8,
-        sources: { pays: { type: "geojson", data: geo, promoteId: "iso" } },
+        /* Les grands lacs (demande d'Antonin, 13 décembre 2026) : peints
+           par-dessus les pays, de la couleur de la mer, sous les frontières.
+           Voir scripts/build_lacs.py. */
+        sources: { pays: { type: "geojson", data: geo, promoteId: "iso" },
+                   lacs: { type: "geojson", data: adresseLacs() } },
         layers: [
           { id: "pays-fond", type: "fill", source: "pays",
             paint: { "fill-color": regleCouleur() } },
+          { id: "lacs", type: "fill", source: "lacs",
+            paint: { "fill-color": couleurCSS("--fond-carte") } },
           { id: "pays-contour", type: "line", source: "pays",
             paint: {
               "line-color": ["case",
@@ -337,6 +344,9 @@
     });
     carte.on("load", function () {
       prete = true;
+      /* Le thème a pu changer pendant le chargement : on relit les couleurs. */
+      carte.setPaintProperty("pays-fond", "fill-color", regleCouleur());
+      carte.setPaintProperty("lacs", "fill-color", couleurCSS("--fond-carte"));
       mettreLesVisages();
       brancher();
       document.getElementById("chargement").classList.add("est-fini");
@@ -566,6 +576,7 @@
   window.addEventListener("statsmaps:theme", function () {
     if (!prete) return;
     carte.setPaintProperty("pays-fond", "fill-color", regleCouleur());
+    carte.setPaintProperty("lacs", "fill-color", couleurCSS("--fond-carte"));
     var normal = couleurCSS("--contour-pays"), fort = couleurCSS("--texte");
     carte.setPaintProperty("pays-contour", "line-color", ["case",
       ["boolean", ["feature-state", "choisi"], false], fort,

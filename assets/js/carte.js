@@ -723,6 +723,21 @@
         },
       });
 
+      /* Les grands lacs (demande d'Antonin, 13 décembre 2026) : Natural Earth
+         range le lac Supérieur DANS les États-Unis et le Canada. On les peint
+         par-dessus les pays, de la couleur de la mer, sous les frontières.
+         Voir scripts/build_lacs.py. */
+      carte.addSource("lacs", {
+        type: "geojson",
+        data: new URL(base + "data/lacs.json", location.href).href,
+      });
+      carte.addLayer({
+        id: "lacs",
+        type: "fill",
+        source: "lacs",
+        paint: { "fill-color": couleurCSS("--fond-carte") },
+      });
+
       carte.addLayer({
         id: "pays-contour",
         type: "line",
@@ -1803,6 +1818,8 @@
        il n'y a donc plus rien à faire pour elle ici. */
     carte.setPaintProperty("pays-fond", "fill-color", regleDeCouleur());
     carte.setPaintProperty("pays-contour", "line-color", regleContourCouleur());
+    if (carte.getLayer("lacs"))
+      carte.setPaintProperty("lacs", "fill-color", couleurCSS("--fond-carte"));
     dessinerLegende();
     dessinerClassement();
     dessinerFichePic();
