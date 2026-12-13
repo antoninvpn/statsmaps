@@ -45,7 +45,7 @@ DECIMALES = 2
 
 # Les pays de data/pays.json que ce fichier remplace sur la carte des régions.
 # Porto Rico y est à part (le FMI le suit à part) : ici, il est américain.
-PAYS = ["USA", "CAN", "IND", "AUS", "FRA"]
+PAYS = ["USA", "CAN", "IND", "AUS", "FRA", "BRA"]   # Brésil : 13/12/2026
 REMPLACES = PAYS + ["PRI"]
 
 # Les régions françaises : Natural Earth donne les départements, chacun avec
@@ -106,6 +106,7 @@ CODES = {"AU-X02~": "AU-JBT"}       # Territoire de la baie de Jervis
 NOMS = {
     "US-DC": ("District de Columbia", "District of Columbia"),
     "US-WA": ("État de Washington", "Washington"),
+    "BR-DF": ("District fédéral", "Federal District"),
 }
 
 

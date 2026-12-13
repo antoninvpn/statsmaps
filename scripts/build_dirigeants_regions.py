@@ -64,6 +64,10 @@ SOURCES = [
      "==Current premiers", "==Female heads"),
     ("FRA", "fr", "Liste des présidents des assemblées des régions de France",
      "=== Liste ===", "=== Récapitulatif"),
+    # Brésil (ajouté le 13/12/2026) : la liste en portugais donne la date
+    # d'entrée en fonction, pas celle en anglais.
+    ("BRA", "pt", "Lista de governadores das unidades federativas do Brasil",
+     "== Atuais governadores", None),
 ]
 
 # Les territoires sans liste : (article de Wikipédia en anglais, la fonction à
@@ -93,6 +97,7 @@ AUTRES_NOMS = {
     "IN-AN": ["Andaman and Nicobar Islands"],
     "FR-PAC": ["Provence-Alpes-Côte d'Azur"],
     "FR-GF": ["Guyane"],
+    "BR-DF": ["Distrito Federal"],
 }
 
 # La fonction : (anglais, français au masculin, français au féminin).
@@ -103,6 +108,7 @@ TITRE_PAR_PAYS = {
     "AUS": ("Premier", "Premier ministre", "Première ministre"),
     "FRA": ("President of the Regional Council", "Président du conseil régional",
             "Présidente du conseil régional"),
+    "BRA": ("Governor", "Gouverneur", "Gouverneure"),
 }
 LIEUTENANT = ("Lieutenant Governor", "Lieutenant-gouverneur", "Lieutenante-gouverneure")
 ADMINISTRATEUR = ("Administrator", "Administrateur", "Administratrice")
@@ -137,12 +143,20 @@ GENRES = {"Fiona McKergow": "f", "Xavier Lédée": "h"}
 
 # Le nom en français, quand celui de Wikidata est mal choisi : un surnom à la
 # place du nom (« Rocky Simpson »), une formule de politesse (« Shri »).
-NOMS_FR = {"Q23761322": "R. J. Simpson", "Q7503817": "Lalduhoma"}
+NOMS_FR = {"Q23761322": "R. J. Simpson", "Q7503817": "Lalduhoma",
+           "Q21020005": "Daniel Vilela",
+           "Q59247737": "Soldado Sampaio",
+           "Q10357567": "Ratinho Júnior",
+           "Q60392579": "Tarcísio de Freitas",
+           "Q138774899": "Ricardo Couto"}
 
 MOIS_FR = {m: i + 1 for i, m in enumerate(
     "janvier février mars avril mai juin juillet août septembre octobre "
     "novembre décembre".split())}
 MOIS_EN = bd.MOIS
+MOIS_PT = {m: i + 1 for i, m in enumerate(
+    "janeiro fevereiro março abril maio junho julho agosto setembro outubro "
+    "novembro dezembro".split())}
 
 dit = bd.dit
 
@@ -156,7 +170,14 @@ def page(wiki, titre):
     w = bd.demander(adresse, action="parse", page=titre, prop="wikitext",
                     redirects=1)["parse"]["wikitext"]
     w = re.sub(r"<!--.*?-->", "", w, flags=re.S)
-    return re.sub(r"<ref[^>/]*/>|<ref[^>]*>.*?</ref>", "", w, flags=re.S)
+    w = re.sub(r"<ref[^>/]*/>|<ref[^>]*>.*?</ref>", "", w, flags=re.S)
+    # Les notes (« Nota de rodapé » en portugais) nomment l'ancien titulaire.
+    while True:
+        g = bd.gabarits(w, ("Nota de rodapé", "nota de rodapé", "efn", "note"))
+        if not g:
+            return w
+        debut, _, fin, _ = g[-1]
+        w = w[:debut] + w[fin:]
 
 
 def norm(texte):
@@ -213,6 +234,11 @@ def date_apres(texte):
         trouvees.append((m.start(), texte_en_date(m.group(0))))
     for m in re.finditer(r"(%s)\s+(\d{1,2}),\s+(\d{4})" % "|".join(MOIS_EN), sans_gabarits):
         trouvees.append((m.start(), texte_en_date(m.group(0))))
+    # « 2 de abril de 2026 », « 1.º de janeiro de 2023 » (portugais)
+    for m in re.finditer(r"(\d{1,2})(?:\.?º)?\s+de\s+(%s)\s+de\s+(\d{4})" % "|".join(MOIS_PT),
+                         sans_gabarits, re.I):
+        trouvees.append((m.start(), (int(m.group(3)), MOIS_PT[m.group(2).lower()],
+                                     int(m.group(1)))))
     trouvees = [t for t in trouvees if t[1]]
     if not trouvees:
         return None
@@ -254,7 +280,8 @@ def lire_liste(pays, wiki, titre, debut, fin, alias):
             for pos, article, texte in tous:
                 if norm(article) in alias or norm(texte) in alias:
                     continue
-                if re.match(r"(file|image|fichier|list of|liste des|category):?", article, re.I):
+                if re.match(r"(file|image|fichier|ficheiro|arquivo|list of|liste des|lista de|"
+                            r"category|categoria):?", article, re.I):
                     continue
                 if article not in [c[1] for c in candidats]:
                     candidats.append((pos, article))
@@ -332,7 +359,7 @@ def main():
 
     articles = {a for l in lignes.values() for cands, _ in l for _, a in cands}
     qids = {}
-    for wiki in ("en", "fr"):
+    for wiki in ("en", "fr", "pt"):
         reste = [a for a in articles if a not in qids]
         adresse = bd.WIKIPEDIA
         bd.WIKIPEDIA = adresse.replace("//en.", "//%s." % wiki)
@@ -437,7 +464,11 @@ def main():
     if len(sortie) < attendus:
         sys.exit("✗ Résultat suspect (%d régions) : rien n'est écrit." % len(sortie))
     changes = [k for k, v in sortie.items() if k in ancien and ancien[k]["q"] != v["q"]]
-    if len(changes) > 15 and "--force" not in sys.argv:
+    # Début janvier, beaucoup changent pour de vrai : les gouverneurs élus en
+    # novembre aux États-Unis, ceux du Brésil le 6 janvier (années paires + 1).
+    aujourdhui = datetime.date.today()
+    limite = 60 if aujourdhui.month == 1 and aujourdhui.day <= 20 else 15
+    if len(changes) > limite and "--force" not in sys.argv:
         sys.exit("✗ %d dirigeants changent d'un coup (%s) : rien n'est écrit. "
                  "Si c'est normal : relancer avec --force." % (len(changes), ", ".join(changes)))
 

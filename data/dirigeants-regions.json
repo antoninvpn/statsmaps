@@ -166,6 +166,465 @@
 "fr": "Premier ministre"
 }
 },
+"BR-AC": {
+"depuis": "2026-04-02",
+"en": "Mailza Gomes",
+"fr": "Mailza Gomes",
+"g": "f",
+"ne": "1976-12-10",
+"photo": {
+"auteur": "Roque de Sá/Agência Senado",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mailza_Gomes_em_outubro_de_2018_(1).jpg"
+},
+"q": "Q59284468",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"BR-AL": {
+"depuis": "2026-12-06",
+"en": "Marcelo Victor",
+"fr": "Marcelo Victor",
+"g": "h",
+"ne": "1979-09-04",
+"photo": {
+"auteur": "Assembleia Legislativa de Alagoas",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Marcelo_Victor.jpg"
+},
+"q": "Q58736139",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-AM": {
+"depuis": "2026-04-04",
+"en": "Roberto Cidade",
+"fr": "Roberto Cidade",
+"g": "h",
+"ne": "1986-10-02",
+"photo": {
+"auteur": "Ana Beatriz Melo da Silva",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Presidente_da_ALEAM.jpg"
+},
+"q": "Q59205198",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-AP": {
+"depuis": "2023-01-01",
+"en": "Clécio Luis",
+"fr": "Clécio Luis",
+"g": "h",
+"ne": "1972-04-08",
+"photo": {
+"auteur": "Governo do Amapá",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_governador_do_Estado_do_Amap%C3%A1,_Cl%C3%A9cio_Lu%C3%ADs.jpg"
+},
+"q": "Q16337273",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-BA": {
+"depuis": "2023-01-01",
+"en": "Jerônimo Rodrigues",
+"fr": "Jerônimo Rodrigues",
+"g": "h",
+"ne": "1965-04-03",
+"photo": {
+"auteur": "Neusa Cadore from Salvador, Brazil",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:PGP_Bacia_do_Jacu%C3%ADpe_em_Capim_Grosso_(52241179839)_(cropped_2).jpg"
+},
+"q": "Q115058424",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-CE": {
+"depuis": "2023-01-01",
+"en": "Elmano de Freitas",
+"fr": "Elmano de Freitas",
+"g": "h",
+"ne": "1970-04-12",
+"photo": {
+"auteur": "Marcelo Augusto",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Elmano_gov_ceara_2023.png"
+},
+"q": "Q18246475",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-DF": {
+"depuis": "2026-03-30",
+"en": "Celina Leão",
+"fr": "Celina Leão",
+"g": "f",
+"ne": "1977-03-02",
+"photo": {
+"auteur": "Agência Brasília",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:F%C3%A1brica_Social_forma_170_alunos,_e_nova_turma_far%C3%A1_material_para_hospitais.jpg"
+},
+"q": "Q27862778",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"BR-ES": {
+"depuis": "2026-03-02",
+"en": "Ricardo Ferraço",
+"fr": "Ricardo Ferraço",
+"g": "h",
+"ne": "1963-08-17",
+"photo": {
+"auteur": "Pedro França/Agência Senado",
+"licence": "Attribution",
+"page": "https://commons.wikimedia.org/wiki/File:Ricardo_Ferra%C3%A7o21nov11.jpg"
+},
+"q": "Q10361128",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-GO": {
+"depuis": "2026-03-31",
+"en": "Daniel Vilela",
+"fr": "Daniel Vilela",
+"g": "h",
+"ne": "1983-10-23",
+"photo": {
+"auteur": "MDB Nacional",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Daniel_Vilela,_November_2023_(cropped).jpg"
+},
+"q": "Q21020005",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-MA": {
+"depuis": "2022-04-02",
+"en": "Carlos Brandão",
+"fr": "Carlos Brandão",
+"g": "h",
+"ne": "1958-06-02",
+"photo": {
+"auteur": "Governo do Maranhão",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Retrato_Oficial_de_Carlos_Brand%C3%A3o_como_governador_do_Maranh%C3%A3o.jpg"
+},
+"q": "Q18707872",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-MG": {
+"depuis": "2026-03-22",
+"en": "Mateus Simões",
+"fr": "Mateus Simões",
+"g": "h",
+"ne": "1981-03-09",
+"photo": {
+"auteur": "Jonas Pereira/Agência Senado",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mateus_Sim%C3%B5es,_April_2024_(cropped).jpg"
+},
+"q": "Q104213656",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-MS": {
+"depuis": "2023-01-01",
+"en": "Eduardo Riedel",
+"fr": "Eduardo Riedel",
+"g": "h",
+"ne": "1969-07-05",
+"photo": {
+"auteur": "Agência Brasília from Brasília, Brasil",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:XIV_Reuni%C3%A3o_do_F%C3%B3rum_Nacional_de_Governadores_em_Bras%C3%ADlia_(52922688344).jpg"
+},
+"q": "Q112407628",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-MT": {
+"depuis": "2026-03-31",
+"en": "Otaviano Pivetta",
+"fr": "Otaviano Pivetta",
+"g": "h",
+"ne": "1959-05-10",
+"photo": {
+"auteur": "Banco de Dados Abertos do Tribunal Superior Eleitoral (TSE)",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Otaviano_Pivetta_out_2022.jpg"
+},
+"q": "Q27835874",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-PA": {
+"depuis": "2026-04-02",
+"en": "Hana Ghassan",
+"fr": "Hana Ghassan",
+"g": "f",
+"ne": "1968-01-16",
+"photo": {
+"auteur": "Tribunal de Justiça do Estado do Pará",
+"licence": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:2023-06-30_Medalha_da_Ordem_do_M%C3%A9rito_Dom_Pedro_II_10_(Hana_Ghassan).jpg"
+},
+"q": "Q117833180",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"BR-PB": {
+"depuis": "2026-04-02",
+"en": "Lucas Ribeiro",
+"fr": "Lucas Ribeiro",
+"g": "h",
+"ne": "1989-08-15",
+"photo": {
+"auteur": "Ascomlr",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lucas_Ribeiro_Novais,_pol%C3%ADtico_brasileiro.jpg"
+},
+"q": "Q117042542",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-PE": {
+"depuis": "2023-01-01",
+"en": "Raquel Lyra",
+"fr": "Raquel Lyra",
+"g": "f",
+"ne": "1978-12-02",
+"photo": {
+"auteur": "Palácio do Planalto from Brasilia, Brasil",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Raquel_Lyra,_June_2023.jpg"
+},
+"q": "Q27267587",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"BR-PI": {
+"depuis": "2023-01-01",
+"en": "Rafael Fonteles",
+"fr": "Rafael Fonteles",
+"g": "h",
+"ne": "1985-05-06",
+"photo": {
+"auteur": "Ipea",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ipea_Recebe_o_Governador_do_Piau%C3%AD_Rafael_Fonteles_(54119348754)_(cropped).jpg"
+},
+"q": "Q111917943",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-PR": {
+"depuis": "2019-01-01",
+"en": "Ratinho Júnior",
+"fr": "Ratinho Júnior",
+"g": "h",
+"ne": "1981-04-19",
+"photo": {
+"auteur": "Assembleia Legislativa do Paraná",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Ratinho_J%C3%BAnior_as_governor_of_Paran%C3%A1,_January_2023_(cropped).jpg"
+},
+"q": "Q10357567",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-RJ": {
+"depuis": "2026-03-23",
+"en": "Ricardo Couto",
+"fr": "Ricardo Couto",
+"g": "h",
+"ne": "1964-01-01",
+"photo": {
+"auteur": "Ricardo Stuckert/PR",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:29.04.2026_-_Governador_interino_do_Estado_do_Rio_de_Janeiro,_Ricardo_Couto_-_55239566230_(cropped).jpg"
+},
+"q": "Q138774899",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-RN": {
+"depuis": "2019-01-01",
+"en": "Fátima Bezerra",
+"fr": "Fátima Bezerra",
+"g": "f",
+"ne": "1955-05-19",
+"photo": {
+"auteur": "Agência Brasília from Brasília, Brasil",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:F%C3%A1tima_Bezerra_in_2023_(cropped).jpg"
+},
+"q": "Q10286993",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"BR-RO": {
+"depuis": "2019-01-01",
+"en": "Marcos Rocha",
+"fr": "Marcos Rocha",
+"g": "h",
+"ne": "1968-08-03",
+"photo": {
+"auteur": "Luis Macedo/Câmara dos Deputados",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Marcos_Rocha_em_abril_de_2019.jpg"
+},
+"q": "Q60345250",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-RR": {
+"depuis": "2026-04-30",
+"en": "Soldado Sampaio",
+"fr": "Soldado Sampaio",
+"g": "h",
+"ne": "1976-05-12",
+"photo": {
+"auteur": "Assembleia Legislativa do Estado de Roraima",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Soldado-Sampaio-AssLeg.RR.jpg"
+},
+"q": "Q59247737",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-RS": {
+"depuis": "2023-01-01",
+"en": "Eduardo Leite",
+"fr": "Eduardo Leite",
+"g": "h",
+"ne": "1985-03-10",
+"photo": {
+"auteur": "Governo RS",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:09.02.2026_%E2%80%93_Eduardo_Leite_in_February_2026_-_55087496770_(3x4).jpg"
+},
+"q": "Q16337390",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-SC": {
+"depuis": "2023-01-01",
+"en": "Jorginho Melo",
+"fr": "Jorginho Mello",
+"g": "h",
+"ne": "1956-07-15",
+"photo": {
+"auteur": "Senado Federal",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Plen%C3%A1rio_do_Senado_(22335628008).jpg"
+},
+"q": "Q10308318",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-SE": {
+"depuis": "2023-01-01",
+"en": "Fábio Mitidieri",
+"fr": "Fábio Mitidieri",
+"g": "h",
+"ne": "1977-02-24",
+"photo": {
+"auteur": "Governo do Sergipe",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_governador_F%C3%A1bio_Mitidieri.jpg"
+},
+"q": "Q48871938",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-SP": {
+"depuis": "2023-01-01",
+"en": "Tarcísio de Freitas",
+"fr": "Tarcísio de Freitas",
+"g": "h",
+"ne": "1975-06-19",
+"photo": {
+"auteur": "Ciete Silvério/Governo do Estado de SP",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Governador_do_Estado_de_S%C3%A3o_Paulo,_Tarc%C3%ADsio_de_Freitas_-_Foto_Oficial.jpg"
+},
+"q": "Q60392579",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"BR-TO": {
+"depuis": "2022-03-11",
+"en": "Wanderlei Barbosa Castro",
+"fr": "Wanderlei Barbosa",
+"g": "h",
+"ne": "1964-03-12",
+"photo": {
+"auteur": "Marcos Oliveira/Agência Senado",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wanderlei_Barbosa.jpg"
+},
+"q": "Q94175645",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
 "CA-AB": {
 "depuis": "2022-10-11",
 "en": "Danielle Smith",

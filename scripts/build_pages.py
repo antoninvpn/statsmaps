@@ -405,7 +405,7 @@ LANGUES.append({
             "texte": "Gouverneurs, premiers ministres provinciaux, ministres en chef, présidents de région : le visage de qui dirige chaque région.",
             "h1": "Carte des dirigeants des régions",
             "titre": "Carte des dirigeants des régions — gouverneurs, premiers ministres, présidents de région | StatsMaps",
-            "description": "Qui dirige chaque État américain, province canadienne, État indien et australien et région française : le visage, la fonction et la date d’arrivée au pouvoir, du plus ancien au plus récent.",
+            "description": "Qui dirige chaque État américain, brésilien, indien et australien, province canadienne et région française : le visage, la fonction et la date d’arrivée au pouvoir, du plus ancien au plus récent.",
         },
         "entreprises": {
             "slug": "entreprises-cotees",
@@ -566,7 +566,7 @@ LANGUES.append({
             "texte": "Governors, premiers, chief ministers, regional presidents: the face of who leads each region.",
             "h1": "Map of regional leaders",
             "titre": "Map of regional leaders — governors, premiers, chief ministers, regional presidents | StatsMaps",
-            "description": "Who leads each US state, Canadian province, Indian and Australian state and French region: the face, the office and the date of accession, from the longest-serving to the most recent.",
+            "description": "Who leads each US, Brazilian, Indian and Australian state, Canadian province and French region: the face, the office and the date of accession, from the longest-serving to the most recent.",
         },
         "entreprises": {
             "slug": "listed-companies",
