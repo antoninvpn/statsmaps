@@ -31,6 +31,14 @@
       clair: { h: "#5b8fd6", f: "#e0689f" },
       sombre: { h: "#3f6fb5", f: "#c94f88" },
     },
+    /* Le parti (carte des régions seulement, demande d'Antonin le 13/12/2026) :
+       bleu foncé pour les démocrates, rouge foncé pour les républicains. Pour
+       l'instant, seuls les États-Unis sont renseignés : les autres sont gris. */
+    parti: {
+      valeurs: ["dem", "rep", "ind"],
+      clair: { dem: "#1f3d8c", rep: "#9e1b22", ind: "#a08a5c" },
+      sombre: { dem: "#24438f", rep: "#931c22", ind: "#8c7850" },
+    },
   };
   var critere = "genre";
 
@@ -112,7 +120,7 @@
   var carte = null, dirigeants = {}, paysParIso = {}, formes = {}, centres = {};
   var bulle = null, choisi = null, prete = false;  /* prete : la carte est dessinée */
 
-  function valeurDe(d) { return critere === "genre" ? d.g : null; }
+  function valeurDe(d) { return critere === "genre" ? d.g : critere === "parti" ? d.parti : null; }
   function couleurDe(d) {
     var c = CRITERES[critere][themeSombre() ? "sombre" : "clair"];
     return (d && c[valeurDe(d)]) || couleurCSS("--pays-sans-donnee");
@@ -221,6 +229,17 @@
       });
     }
     x.drawImage(calque, 0, 0);
+    /* Pas encore de parti connu : le visage passe en gris, et s'efface un peu. */
+    if (!valeurDe(d)) {
+      x.globalCompositeOperation = "saturation";
+      x.fillStyle = "#808080";
+      x.fillRect(0, 0, toile.width, toile.height);
+      x.globalCompositeOperation = "source-over";
+      x.globalAlpha = 0.55;
+      x.fillStyle = couleurCSS("--pays-sans-donnee");
+      x.fillRect(0, 0, toile.width, toile.height);
+      x.globalAlpha = 1;
+    }
     return toile;
   }
 
@@ -462,11 +481,43 @@
       if (li) choisir(li.getAttribute("data-iso"), null, true);
     });
     document.getElementById("source").innerHTML = t("dir_source");
-    document.getElementById("criteres").hidden = true;
+    preparerCriteres();
     document.getElementById("bouton-panneau").addEventListener("click", function () {
       basculerTiroir(!document.getElementById("panneau").classList.contains("est-ouvert"));
     });
     basculerTiroir(false);
+    dessinerListe();
+  }
+
+  /* Les deux boutons « Femme ou homme » | « Parti » (carte des régions). */
+  function preparerCriteres() {
+    var boite = document.getElementById("criteres");
+    if (!REGIONS) { boite.hidden = true; return; }
+    boite.hidden = false;
+    boite.innerHTML = ["genre", "parti"].map(function (c) {
+      return '<button type="button" class="onglet" data-critere="' + c + '" aria-selected="' +
+        (c === critere) + '">' + echapper(t("reg_critere_" + c)) + "</button>";
+    }).join("");
+    boite.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-critere]");
+      if (!b || b.getAttribute("data-critere") === critere) return;
+      critere = b.getAttribute("data-critere");
+      boite.querySelectorAll("[data-critere]").forEach(function (x) {
+        x.setAttribute("aria-selected", String(x === b));
+      });
+      repeindre();
+    });
+  }
+
+  /* Tout ce qui dépend des couleurs : la carte, les visages, la liste, la légende. */
+  function repeindre() {
+    if (prete) {
+      carte.setPaintProperty("pays-fond", "fill-color", regleCouleur());
+      Object.keys(visages).forEach(function (iso) {
+        if (visages[iso].image) poserVisage(iso, visages[iso].taille);
+      });
+    }
+    dessinerLegende();
     dessinerListe();
   }
 
@@ -499,7 +550,8 @@
           (d.photo.visage ? ' style="object-position:' + Math.round(d.photo.visage[0] * 100) + "% " +
             Math.round(d.photo.visage[1] * 80) + '%"' : "") + ">" : "") +
         '<div><div class="popup__nom">' + echapper(nom(d)) + "</div>" +
-        '<div class="dirigeant__titre">' + echapper(d.titre[langue] || d.titre.en) + "</div>" +
+        '<div class="dirigeant__titre">' + echapper(d.titre[langue] || d.titre.en) +
+          (d.parti ? " · " + echapper(t("reg_parti_" + d.parti)) : "") + "</div>" +
         '<div class="dirigeant__pays"><span class="drapeau">' +
           window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + "</span> " + echapper(nomDuPays(iso)) +
           (REGIONS && paysDe(iso) ? ", " + echapper(paysDe(iso)) : "") + "</div>" +
@@ -513,15 +565,23 @@
   /* --- 7. La légende ------------------------------------------------------- */
 
   function dessinerLegende() {
-    var compte = { h: 0, f: 0 };
-    Object.keys(dirigeants).forEach(function (iso) { compte[dirigeants[iso].g] = (compte[dirigeants[iso].g] || 0) + 1; });
+    var compte = {}, sans = 0;
+    Object.keys(dirigeants).forEach(function (iso) {
+      var v = valeurDe(dirigeants[iso]);
+      if (v) compte[v] = (compte[v] || 0) + 1; else sans++;
+    });
     var c = CRITERES[critere][themeSombre() ? "sombre" : "clair"];
+    var ligne = function (couleur, texte, n) {
+      return '<div class="legende__ligne"><span class="legende__pastille" style="background:' + couleur +
+        '"></span>' + echapper(texte) + " <b>" + n + "</b></div>";
+    };
     document.getElementById("legende").innerHTML =
       '<div class="legende__titre">' + echapper(t("dir_leg_titre")) + "</div>" +
-      CRITERES[critere].valeurs.map(function (v) {
-        return '<div class="legende__ligne"><span class="legende__pastille" style="background:' + c[v] +
-          '"></span>' + echapper(t("dir_leg_" + v)) + " <b>" + (compte[v] || 0) + "</b></div>";
-      }).join("");
+      CRITERES[critere].valeurs.filter(function (v) { return compte[v]; }).map(function (v) {
+        return ligne(c[v], t("dir_leg_" + v), compte[v]);
+      }).join("") +
+      /* Le parti n'est connu que pour les États-Unis : le reste est en gris. */
+      (critere === "parti" && sans ? ligne(couleurCSS("--pays-sans-donnee"), t("reg_leg_aucun"), sans) : "");
   }
 
   /* --- 8. Démarrage -------------------------------------------------------- */

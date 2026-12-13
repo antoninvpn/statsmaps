@@ -16,3 +16,8 @@ scripts/.cache-bourse/
 # être publiée : ce fichier reste sur le Mac, et le robot de GitHub lit la
 # même clé dans ses « secrets » (Settings → Secrets and variables → Actions).
 scripts/.cle-openfigi
+
+# Ce que Python range de lui-même quand un script en lit un autre
+# (build_dirigeants_regions.py lit build_dirigeants.py). Le robot l'avait
+# publié par erreur le 13 décembre 2026.
+__pycache__/

@@ -1842,6 +1842,7 @@
 "fr": "Jonathan Kreiss-Tomkins",
 "g": "h",
 "ne": "1989-02-07",
+"parti": "dem",
 "photo": {
 "auteur": "James Poulson",
 "licence": "CC BY-SA 4.0",
@@ -1859,6 +1860,7 @@
 "fr": "Kay Ivey",
 "g": "f",
 "ne": "1944-10-15",
+"parti": "rep",
 "photo": {
 "auteur": "Photo by ROBIN COOPER",
 "licence": "CC BY-SA 4.0",
@@ -1876,6 +1878,7 @@
 "fr": "Sarah Huckabee Sanders",
 "g": "f",
 "ne": "1982-08-13",
+"parti": "rep",
 "photo": {
 "auteur": "Gage Skidmore",
 "licence": "CC BY-SA 4.0",
@@ -1893,6 +1896,7 @@
 "fr": "Pula Nikolao Pula",
 "g": "h",
 "ne": "1955-12-31",
+"parti": "rep",
 "photo": {
 "auteur": "American Samoa",
 "licence": "Public domain",
@@ -1910,6 +1914,7 @@
 "fr": "Katie Hobbs",
 "g": "f",
 "ne": "1969-12-28",
+"parti": "dem",
 "photo": {
 "auteur": "Gage Skidmore from Surprise, AZ, United States of America",
 "licence": "CC BY-SA 2.0",
@@ -1927,6 +1932,7 @@
 "fr": "Gavin Newsom",
 "g": "h",
 "ne": "1967-10-10",
+"parti": "dem",
 "photo": {
 "auteur": "Charles Ommanney – Office of the Governor of California",
 "licence": "Public domain",
@@ -1944,6 +1950,7 @@
 "fr": "Jared Polis",
 "g": "h",
 "ne": "1975-05-12",
+"parti": "dem",
 "photo": {
 "auteur": "U.S. Department of the Interior",
 "licence": "Public domain",
@@ -1961,6 +1968,7 @@
 "fr": "Ned Lamont",
 "g": "h",
 "ne": "1954-01-03",
+"parti": "dem",
 "photo": {
 "auteur": "The Office of Governor Ned Lamont",
 "licence": "CC BY-SA 4.0",
@@ -1978,6 +1986,7 @@
 "fr": "Muriel Bowser",
 "g": "f",
 "ne": "1972-08-02",
+"parti": "dem",
 "photo": {
 "auteur": "District of Columbia Government",
 "licence": "Public domain",
@@ -1995,6 +2004,7 @@
 "fr": "Matt Meyer",
 "g": "h",
 "ne": "1971-09-29",
+"parti": "dem",
 "photo": {
 "auteur": "MDGovpics",
 "licence": "CC BY 4.0",
@@ -2012,6 +2022,7 @@
 "fr": "Ron DeSantis",
 "g": "h",
 "ne": "1978-09-14",
+"parti": "rep",
 "photo": {
 "auteur": "United States Congress",
 "licence": "Public domain",
@@ -2029,6 +2040,7 @@
 "fr": "Brian P. Kemp",
 "g": "h",
 "ne": "1963-11-02",
+"parti": "rep",
 "photo": {
 "auteur": "Governor's Photographer, Office of Governor Brian P. Kemp",
 "licence": "Public domain",
@@ -2046,6 +2058,7 @@
 "fr": "Lou Leon Guerrero",
 "g": "f",
 "ne": "1950-11-08",
+"parti": "dem",
 "photo": {
 "auteur": "Guam",
 "licence": "Public domain",
@@ -2063,6 +2076,7 @@
 "fr": "Josh Green",
 "g": "h",
 "ne": "1970-02-11",
+"parti": "dem",
 "photo": {
 "auteur": "Aloha102",
 "licence": "CC BY-SA 4.0",
@@ -2080,6 +2094,7 @@
 "fr": "Kim Reynolds",
 "g": "f",
 "ne": "1959-08-04",
+"parti": "rep",
 "photo": {
 "auteur": "Iowa General Assembly",
 "licence": "Copyrighted free use",
@@ -2097,6 +2112,7 @@
 "fr": "Brad Little",
 "g": "h",
 "ne": "1954-02-15",
+"parti": "rep",
 "photo": {
 "auteur": "Phil White/Office of the Governor of Idaho .",
 "licence": "CC BY-SA 4.0",
@@ -2114,6 +2130,7 @@
 "fr": "J.B. Pritzker",
 "g": "h",
 "ne": "1965-01-19",
+"parti": "dem",
 "photo": {
 "auteur": "Oscar Garza",
 "licence": "CC BY-SA 4.0",
@@ -2131,6 +2148,7 @@
 "fr": "Mike Braun",
 "g": "h",
 "ne": "1954-03-24",
+"parti": "rep",
 "photo": {
 "auteur": "United States Senate Photographic Studio",
 "licence": "Public domain",
@@ -2148,6 +2166,7 @@
 "fr": "Laura Kelly",
 "g": "f",
 "ne": "1950-01-24",
+"parti": "dem",
 "photo": {
 "auteur": "Office of the Governor of Kansas",
 "licence": "CC BY-SA 4.0",
@@ -2165,6 +2184,7 @@
 "fr": "Andy Beshear",
 "g": "h",
 "ne": "1977-11-29",
+"parti": "dem",
 "photo": {
 "auteur": "Dale Greer",
 "licence": "Public domain",
@@ -2182,6 +2202,7 @@
 "fr": "Jeff Landry",
 "g": "h",
 "ne": "1970-12-23",
+"parti": "rep",
 "photo": {
 "auteur": "DHSgov",
 "licence": "Public domain",
@@ -2199,6 +2220,7 @@
 "fr": "Maura Healey",
 "g": "f",
 "ne": "1971-02-08",
+"parti": "dem",
 "photo": {
 "auteur": "Governors office",
 "licence": "Public domain",
@@ -2216,6 +2238,7 @@
 "fr": "Wes Moore",
 "g": "h",
 "ne": "1978-10-15",
+"parti": "dem",
 "photo": {
 "auteur": "Maryland State Government",
 "licence": "CC BY-SA 4.0",
@@ -2233,6 +2256,7 @@
 "fr": "Janet T. Mills",
 "g": "f",
 "ne": "1947-12-30",
+"parti": "dem",
 "photo": {
 "auteur": "Rebecca Hammel/U.S. Senate",
 "licence": "Public domain",
@@ -2250,6 +2274,7 @@
 "fr": "Gretchen Whitmer",
 "g": "f",
 "ne": "1971-08-23",
+"parti": "dem",
 "photo": {
 "auteur": "LBJLibraryNow",
 "licence": "Public domain",
@@ -2267,6 +2292,7 @@
 "fr": "Tim Walz",
 "g": "h",
 "ne": "1964-04-06",
+"parti": "dem",
 "photo": {
 "auteur": "Gage Skidmore",
 "licence": "CC BY-SA 3.0",
@@ -2284,6 +2310,7 @@
 "fr": "Mike Kehoe",
 "g": "h",
 "ne": "1962-01-17",
+"parti": "rep",
 "photo": {
 "auteur": "Missouri Office of Administration",
 "licence": "CC BY-SA 4.0",
@@ -2301,6 +2328,7 @@
 "fr": "David M. Apatang",
 "g": "h",
 "ne": "1948-07-10",
+"parti": "ind",
 "photo": {
 "auteur": "Northern Mariana Islands",
 "licence": "Public domain",
@@ -2318,6 +2346,7 @@
 "fr": "Tate Reeves",
 "g": "h",
 "ne": "1974-06-05",
+"parti": "rep",
 "photo": {
 "auteur": "Tech. Sgt. D'Markus Burrell",
 "licence": "Public domain",
@@ -2335,6 +2364,7 @@
 "fr": "Greg Gianforte",
 "g": "h",
 "ne": "1961-04-17",
+"parti": "rep",
 "photo": {
 "auteur": "Gage Skidmore",
 "licence": "CC BY-SA 4.0",
@@ -2352,6 +2382,7 @@
 "fr": "Josh Stein",
 "g": "h",
 "ne": "1966-09-13",
+"parti": "dem",
 "photo": {
 "auteur": "State of North Carolina",
 "licence": "Public domain",
@@ -2369,6 +2400,7 @@
 "fr": "Kelly Armstrong",
 "g": "h",
 "ne": "1976-10-08",
+"parti": "rep",
 "photo": {
 "auteur": "Eric Connolly; U.S. House Office of Photography",
 "licence": "Public domain",
@@ -2386,6 +2418,7 @@
 "fr": "Jim Pillen",
 "g": "h",
 "ne": "1955-12-31",
+"parti": "rep",
 "photo": {
 "auteur": "Maj. Scott Ingalsbe",
 "licence": "Public domain",
@@ -2403,6 +2436,7 @@
 "fr": "Kelly Ayotte",
 "g": "f",
 "ne": "1968-06-27",
+"parti": "rep",
 "photo": {
 "auteur": "United States Senate",
 "licence": "Public domain",
@@ -2420,6 +2454,7 @@
 "fr": "Mikie Sherrill",
 "g": "f",
 "ne": "1972-01-19",
+"parti": "dem",
 "photo": {
 "auteur": "State of New Jersey",
 "licence": "Public domain",
@@ -2437,6 +2472,7 @@
 "fr": "Michelle Lujan Grisham",
 "g": "f",
 "ne": "1959-10-24",
+"parti": "dem",
 "photo": {
 "auteur": "United States Congress",
 "licence": "Public domain",
@@ -2454,6 +2490,7 @@
 "fr": "Joe Lombardo",
 "g": "h",
 "ne": "1962-11-08",
+"parti": "rep",
 "photo": {
 "auteur": "Gage Skidmore",
 "licence": "CC BY-SA 4.0",
@@ -2471,6 +2508,7 @@
 "fr": "Kathy Hochul",
 "g": "f",
 "ne": "1958-08-27",
+"parti": "dem",
 "photo": {
 "auteur": "KC Kratt",
 "licence": "CC BY-SA 4.0",
@@ -2488,6 +2526,7 @@
 "fr": "Mike DeWine",
 "g": "h",
 "ne": "1947-01-05",
+"parti": "rep",
 "photo": {
 "auteur": "Vivien McClain Photography",
 "licence": "CC BY-SA 4.0",
@@ -2505,6 +2544,7 @@
 "fr": "Kevin Stitt",
 "g": "h",
 "ne": "1972-12-28",
+"parti": "rep",
 "photo": {
 "auteur": "The White House from Washington, DC",
 "licence": "Public domain",
@@ -2522,6 +2562,7 @@
 "fr": "Tina Kotek",
 "g": "f",
 "ne": "1966-09-30",
+"parti": "dem",
 "photo": {
 "auteur": "Tony Miller",
 "licence": "Public domain",
@@ -2539,6 +2580,7 @@
 "fr": "Josh Shapiro",
 "g": "h",
 "ne": "1973-06-20",
+"parti": "dem",
 "photo": {
 "auteur": "Governor Tom Wolf",
 "licence": "CC BY 2.0",
@@ -2556,6 +2598,7 @@
 "fr": "Jenniffer González",
 "g": "f",
 "ne": "1976-08-05",
+"parti": "rep",
 "photo": {
 "auteur": "PoliticsPR20",
 "licence": "Public domain",
@@ -2573,6 +2616,7 @@
 "fr": "Daniel McKee",
 "g": "h",
 "ne": "1951-06-16",
+"parti": "dem",
 "photo": {
 "auteur": "Kenneth C. Zirkel",
 "licence": "CC BY 4.0",
@@ -2590,6 +2634,7 @@
 "fr": "Henry McMaster",
 "g": "h",
 "ne": "1947-05-27",
+"parti": "rep",
 "photo": {
 "auteur": "Staff Sgt. Jerry Boffen, U.S. Army National Guard",
 "licence": "Public domain",
@@ -2607,6 +2652,7 @@
 "fr": "Larry Rhoden",
 "g": "h",
 "ne": "1959-02-05",
+"parti": "rep",
 "photo": {
 "auteur": "U.S. Embassy Jerusalem",
 "licence": "CC BY 2.0",
@@ -2624,6 +2670,7 @@
 "fr": "Bill Lee",
 "g": "h",
 "ne": "1959-10-09",
+"parti": "rep",
 "photo": {
 "auteur": "Virginia Office of the Governor",
 "licence": "CC BY 4.0",
@@ -2641,6 +2688,7 @@
 "fr": "Greg Abbott",
 "g": "h",
 "ne": "1957-11-13",
+"parti": "rep",
 "photo": {
 "auteur": "NASA Johnson Space Center / NASA-JSC/ROBERT MARKOWITZ",
 "licence": "Public domain",
@@ -2658,6 +2706,7 @@
 "fr": "Spencer Cox",
 "g": "h",
 "ne": "1975-07-11",
+"parti": "rep",
 "photo": {
 "auteur": "Maryland GovPics",
 "licence": "CC BY 2.0",
@@ -2675,6 +2724,7 @@
 "fr": "Abigail Spanberger",
 "g": "f",
 "ne": "1979-08-07",
+"parti": "dem",
 "photo": {
 "auteur": "U.S. House of Representatives",
 "licence": "Public domain",
@@ -2692,6 +2742,7 @@
 "fr": "Albert Bryan",
 "g": "h",
 "ne": "1968-02-21",
+"parti": "dem",
 "photo": {
 "auteur": "Office of the Governor, Government of the United States Virgin Islands",
 "licence": "Public domain",
@@ -2709,6 +2760,7 @@
 "fr": "Phil Scott",
 "g": "h",
 "ne": "1958-08-04",
+"parti": "rep",
 "photo": {
 "auteur": "Phil Scott for Vermont campaign",
 "licence": "CC BY-SA 3.0",
@@ -2726,6 +2778,7 @@
 "fr": "Bob Ferguson",
 "g": "h",
 "ne": "1965-02-23",
+"parti": "dem",
 "photo": {
 "auteur": "Joe Mabel",
 "licence": "CC BY-SA 4.0",
@@ -2743,6 +2796,7 @@
 "fr": "Tony Evers",
 "g": "h",
 "ne": "1951-11-05",
+"parti": "dem",
 "photo": {
 "auteur": "Tony Evers",
 "licence": "CC BY 2.0",
@@ -2760,6 +2814,7 @@
 "fr": "Patrick Morrisey",
 "g": "h",
 "ne": "1967-12-21",
+"parti": "rep",
 "photo": {
 "auteur": "Gage Skidmore",
 "licence": "CC BY-SA 3.0",
@@ -2777,6 +2832,7 @@
 "fr": "Mark Gordon",
 "g": "h",
 "ne": "1957-03-14",
+"parti": "rep",
 "photo": {
 "auteur": "Staff Sgt. Cesar Rivas",
 "licence": "Public domain",

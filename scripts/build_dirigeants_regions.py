@@ -138,6 +138,24 @@ TITRE_PAR_REGION = {
     "FR-WF": ("Senior Administrator", "Administrateur supérieur", "Administratrice supérieure"),
 }
 
+# Le parti (demande d'Antonin, 13/12/2026 : d'abord les États-Unis). Lu dans
+# la ligne de la liste Wikipédia : le premier de ces liens après le nom.
+# Ailleurs, pas encore de parti : la carte les montre en gris.
+PARTIS = {
+    # « {{party color|Republican Party (United States)}} », ou un lien vers le
+    # parti de l'État affiché « Republican » (« [[Alabama Republican Party|Republican]] »).
+    "USA": [("dem", r"Democratic Party \(United States\)|\|\s*Democratic[^\]|]*\]\]"),
+            ("rep", r"Republican Party \(United States\)|\|\s*Republican[^\]|]*\]\]"),
+            ("ind", r"Independent politician|\|\s*Independent[^\]|]*\]\]")],
+}
+
+
+def parti_de(pays, ligne):
+    trouves = [(m.start(), code) for code, motif in PARTIS.get(pays, [])
+               for m in [re.search(motif, ligne)] if m]
+    return min(trouves)[1] if trouves else None
+
+
 # Ni article ni fiche Wikidata : femme ou homme, dit à la main.
 GENRES = {"Fiona McKergow": "f", "Xavier Lédée": "h"}
 
@@ -370,6 +388,7 @@ def main():
     vrais = humains({q for q in qids.values()})
 
     retenus = {}   # région -> (qid ou None, nom, date, article de la fonction)
+    partis = {}    # région -> "dem", "rep"…
     for region, l in lignes.items():
         mot = PREFERE.get(region)
         l = sorted(l, key=lambda x: mot not in x[1]) if mot else l
@@ -381,6 +400,7 @@ def main():
             q = qids.get(article)
             if q in vrais:
                 retenus[region] = (q, article, date_apres(ligne[pos:]), None)
+                partis[region] = parti_de(regions[region]["pays"], ligne[pos:])
                 break
 
     dit("→ Wikipédia : les petits territoires")
@@ -425,7 +445,7 @@ def main():
             cadrages = json.load(f)
 
     os.makedirs(PHOTOS, exist_ok=True)
-    sortie, sans_date, sans_photo = {}, [], []
+    sortie, sans_date, sans_photo, sans_parti = {}, [], [], []
     for region, (q, article, date, _) in sorted(retenus.items()):
         i = infos.get(q, {}) if q else {}
         g = i.get("g") or GENRES.get(article)
@@ -436,6 +456,10 @@ def main():
             "titre": {"en": en, "fr": fr_f if g == "f" else fr_m},
             "depuis": date,
         }
+        if partis.get(region):
+            fiche["parti"] = partis[region]
+        elif regions[region]["pays"] in PARTIS:
+            sans_parti.append(region)
         if not date:
             sans_date.append(region)
         image = images.get(propre(i.get("photo"))) if q else None
@@ -457,6 +481,7 @@ def main():
 
     dit("  sans date :", ", ".join(sans_date) or "aucune")
     dit("  sans photo :", ", ".join(sans_photo) or "aucune")
+    dit("  sans parti (États-Unis) :", ", ".join(sans_parti) or "aucun")
     dit("  femme/homme inconnu :", ", ".join(k for k, v in sortie.items() if not v["g"]) or "aucun")
 
     # Le garde-fou : mieux vaut une carte d'hier qu'une carte cassée.
