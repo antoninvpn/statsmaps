@@ -1,8 +1,10 @@
 # ============================================================================
 # Mise à jour automatique de la carte des dirigeants.
 #
-# Chaque jour, GitHub relit les deux pages de Wikipédia, et enregistre ce qui a
-# changé (une élection, une nouvelle photo). Si la page paraît cassée, ou si
+# Chaque jour, GitHub relit les pages de Wikipédia, et enregistre ce qui a
+# changé (une élection, une nouvelle photo) : les dirigeants des pays, puis
+# ceux des régions (États américains, provinces canadiennes… depuis le
+# 13 décembre 2026). Si la page paraît cassée, ou si
 # trop de dirigeants changent d'un coup (du vandalisme), rien n'est enregistré
 # et GitHub prévient par e-mail.
 #
@@ -32,10 +34,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Relire Wikipédia
+      - name: Relire Wikipédia (pays)
         run: python3 scripts/build_dirigeants.py
 
+      # Même si les pays ont échoué : les régions ont leurs propres pages.
+      - name: Relire Wikipédia (régions)
+        if: success() || failure()
+        run: python3 scripts/build_dirigeants_regions.py
+
+      # Ce qui a réussi est enregistré, même si l'autre partie a échoué.
       - name: Enregistrer si quelque chose a changé
+        if: success() || failure()
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "Aucun changement."

@@ -8,6 +8,12 @@
    Données : data/dirigeants.json (voir scripts/build_dirigeants.py) et
    data/centres.json (où poser le visage, voir scripts/build_centres.py).
 
+   Le même moteur dessine la carte des dirigeants des RÉGIONS (demandée le
+   13 décembre 2026) : <body data-indicateur="dirigeants-regions">. Elle lit
+   data/dirigeants-regions.json, data/regions.json et data/centres-regions.json
+   (voir scripts/build_regions.py et build_dirigeants_regions.py) ; les autres
+   pays restent dessinés, en gris.
+
    Déroulé : 1. Réglages — 2. Petits outils — 3. Les visages — 4. La carte —
              5. Le panneau — 6. La bulle — 7. La légende — 8. Démarrage
    ========================================================================== */
@@ -39,7 +45,13 @@
   var langue = corps.getAttribute("data-langue") || "fr";
   var base = corps.getAttribute("data-base") || "./";
   var textes = (window.StatsMapsTextes || {})[langue] || (window.StatsMapsTextes || {}).fr || {};
-  function t(clef) { return textes[clef] !== undefined ? textes[clef] : clef; }
+  var REGIONS = corps.getAttribute("data-indicateur") === "dirigeants-regions";
+  function t(clef) {
+    /* Sur la carte des régions, « reg_compteur » remplace « dir_compteur »… */
+    var propre = REGIONS && clef.indexOf("dir_") === 0 ? "reg_" + clef.slice(4) : null;
+    if (propre && textes[propre] !== undefined) return textes[propre];
+    return textes[clef] !== undefined ? textes[clef] : clef;
+  }
 
   function echapper(texte) {
     return String(texte == null ? "" : texte).replace(/[&<>"']/g, function (c) {
@@ -104,10 +116,17 @@
     var c = CRITERES[critere][themeSombre() ? "sombre" : "clair"];
     return (d && c[valeurDe(d)]) || couleurCSS("--pays-sans-donnee");
   }
+  var nomsDesPays = {};   /* carte des régions : « IND » -> « Inde » */
   function nomDuPays(iso) { return (paysParIso[iso] || {})[langue] || iso; }
+  /* Le pays d'une région, pour la recherche et la bulle. */
+  function paysDe(iso) {
+    var p = (paysParIso[iso] || {}).pays;
+    return p ? (nomsDesPays[p] || {})[langue] || "" : "";
+  }
   function nom(d) { return d[langue] || d.en; }
   function fichierPhoto(d, grande) {
-    return base + "data/dirigeants/" + (grande ? "g-" : "") + d.q + ".jpg";
+    return base + (REGIONS ? "data/dirigeants-regions/" : "data/dirigeants/") +
+      (grande ? "g-" : "") + d.q + ".jpg";
   }
 
   /* --- 3. Les visages ------------------------------------------------------ */
@@ -139,7 +158,7 @@
   }
 
   function dessinerVisage(iso, taille, image) {
-    var d = dirigeants[iso.slice(0, 3)], c = centres[iso], anneaux = formes[iso];
+    var d = dirigeants[iso.split("+")[0]], c = centres[iso], anneaux = formes[iso];
     var large = c.b[2] - c.b[0], haut = c.b[3] - c.b[1];
     var ech = taille / Math.max(large, haut);
     var v = visages[iso];
@@ -230,7 +249,7 @@
     var densite = Math.min(2, window.devicePixelRatio || 1);
     Object.keys(formes).forEach(function (iso) {
       /* « DNK+ » : un second visage pour le Danemark, au Groenland. */
-      var d = dirigeants[iso.slice(0, 3)], v = visages[iso];
+      var d = dirigeants[iso.split("+")[0]], v = visages[iso];
       if (!d || !d.photo || !formes[iso] || !centres[iso]) return;
       var px = pixelsDuPays(iso);
       if (px < PLUS_PETIT || !estVisible(iso)) return;
@@ -309,7 +328,8 @@
     carte.addControl(new maplibregl.AttributionControl({
       compact: true,
       customAttribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a> · ' +
-        '<a href="https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government">Wikipedia</a> · ' +
+        (REGIONS ? '<a href="https://en.wikipedia.org/">Wikipedia</a> · '
+          : '<a href="https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government">Wikipedia</a> · ') +
         '<a href="https://commons.wikimedia.org/">Wikimedia Commons</a>',
     }), "bottom-right");
     carte.on("error", function (e) {
@@ -396,7 +416,7 @@
     var html = "";
     isos.forEach(function (iso, n) {
       var d = dirigeants[iso];
-      if (q && sansAccents(nomDuPays(iso) + " " + d.fr + " " + d.en).indexOf(q) < 0) return;
+      if (q && sansAccents(nomDuPays(iso) + " " + paysDe(iso) + " " + d.fr + " " + d.en).indexOf(q) < 0) return;
       html += '<li class="dirigeant" data-iso="' + iso + '" style="--couleur-pays:' + couleurDe(d) + '">' +
         '<span class="rang">' + (d.depuis ? n + 1 : "–") + "</span>" +
         '<span class="drapeau" aria-hidden="true">' +
@@ -471,7 +491,8 @@
         '<div><div class="popup__nom">' + echapper(nom(d)) + "</div>" +
         '<div class="dirigeant__titre">' + echapper(d.titre[langue] || d.titre.en) + "</div>" +
         '<div class="dirigeant__pays"><span class="drapeau">' +
-          window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + "</span> " + echapper(nomDuPays(iso)) + "</div>" +
+          window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + "</span> " + echapper(nomDuPays(iso)) +
+          (REGIONS && paysDe(iso) ? ", " + echapper(paysDe(iso)) : "") + "</div>" +
         '<div class="popup__detail">' + (d.depuis
           ? echapper(t("dir_depuis").replace("{d}", dateEcrite(d.depuis))) + "<br>" + echapper(duree(d.depuis))
           : echapper(t("dir_date_inconnue"))) + "</div></div></div>" + credit)
@@ -498,19 +519,31 @@
   function demarrer() {
     var chargement = document.getElementById("chargement");
     chargement.textContent = t("chargement");
-    Promise.all([charger("data/dirigeants.json"), charger("data/pays.json"),
-                 charger("data/centres.json"), charger("data/pays-dirigeants.json")]).then(function (r) {
-      dirigeants = r[0].pays;
+    var fichiers = REGIONS
+      ? ["data/dirigeants-regions.json", "data/pays.json", "data/centres-regions.json", "data/regions.json"]
+      : ["data/dirigeants.json", "data/pays.json", "data/centres.json", "data/pays-dirigeants.json"];
+    Promise.all(fichiers.map(charger)).then(function (r) {
+      dirigeants = REGIONS ? r[0].regions : r[0].pays;
       centres = r[2];
-      /* Porto Rico, Hong Kong, Macao et Aruba : à part sur les cartes du FMI,
-         ici avec leur État, qui les dirige (voir scripts/build_geojson.py). */
-      var rattaches = r[3];
-      r[1].features = r[1].features.filter(function (f) {
-        return rattaches.retires.indexOf(f.properties.iso) < 0;
-      });
-      r[1].features.forEach(function (f) {
-        if (rattaches.formes[f.properties.iso]) f.geometry = rattaches.formes[f.properties.iso];
-      });
+      if (REGIONS) {
+        /* Les cinq pays sont remplacés par leurs régions ; le reste du monde
+           reste dessiné, sans dirigeant. */
+        var regions = r[3];
+        r[1].features.forEach(function (f) { nomsDesPays[f.properties.iso] = f.properties; });
+        r[1].features = r[1].features.filter(function (f) {
+          return regions.remplace.indexOf(f.properties.iso) < 0;
+        }).concat(regions.features);
+      } else {
+        /* Porto Rico, Hong Kong, Macao et Aruba : à part sur les cartes du FMI,
+           ici avec leur État, qui les dirige (voir scripts/build_geojson.py). */
+        var rattaches = r[3];
+        r[1].features = r[1].features.filter(function (f) {
+          return rattaches.retires.indexOf(f.properties.iso) < 0;
+        });
+        r[1].features.forEach(function (f) {
+          if (rattaches.formes[f.properties.iso]) f.geometry = rattaches.formes[f.properties.iso];
+        });
+      }
       r[1].features.forEach(function (f) {
         var iso = f.properties.iso;
         paysParIso[iso] = f.properties;

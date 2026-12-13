@@ -97,6 +97,7 @@ CARTES = [
     ("metro",                   "🚇", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
+    ("dirigeants-regions",      "🏛️", None,               None,      True),
 ]
 
 # Une carte peut n'exister QUE DANS CERTAINES LANGUES, le temps d'être
@@ -123,6 +124,7 @@ MOTEURS = {
     "metro": "metro.js",
     "entreprises": "bourse.js",
     "dirigeants": "dirigeants.js",
+    "dirigeants-regions": "dirigeants.js",
 }
 
 # Le gros fichier que chacune de ces cartes lit au démarrage. On le signale au
@@ -132,6 +134,7 @@ PRECHARGES = {
     "metro": "data/metro/monde.json",
     "entreprises": "data/bourse/entreprises.json",
     "dirigeants": "data/dirigeants.json",
+    "dirigeants-regions": "data/regions.json",
 }
 
 # ----------------------------------------------------------- LES CATÉGORIES
@@ -149,7 +152,7 @@ CATEGORIES = [
                         "entreprises"]),
     ("demographie", "👥", ["population"]),
     ("infrastructure", "🏗️", ["metro"]),
-    ("politique", "🗳️", ["dirigeants"]),
+    ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     ("armee", "🛡️", []),
 ]
 
@@ -297,9 +300,9 @@ LANGUES.append({
         "politique": {
             "slug": "politique",
             "nom": "Politique",
-            "texte": "Qui dirige chaque pays du monde, et depuis quand.",
+            "texte": "Qui dirige chaque pays et chaque région, et depuis quand.",
             "h1": "La politique mondiale, en cartes.",
-            "intro": "Première carte de la rubrique : les dirigeants du monde, leur visage à l’intérieur de leur pays.",
+            "intro": "Les dirigeants du monde et ceux de leurs régions, leur visage à l’intérieur de leur territoire.",
         },
         "armee": {
             "nom": "Armée",
@@ -395,6 +398,15 @@ LANGUES.append({
             "titre": "Carte des dirigeants du monde — qui dirige chaque pays, et depuis quand | StatsMaps",
             "description": "La carte des dirigeants du monde : le visage, la fonction et la date d’arrivée au pouvoir de celui ou celle qui dirige vraiment chaque pays, du plus ancien au plus récent.",
         },
+        "dirigeants-regions": {
+            "slug": "dirigeants-regions",
+            "nom": "Dirigeants des régions",
+            "nav": "Dirigeants des régions", "nav_court": "Régions",
+            "texte": "Gouverneurs, premiers ministres provinciaux, ministres en chef, présidents de région : le visage de qui dirige chaque région.",
+            "h1": "Carte des dirigeants des régions",
+            "titre": "Carte des dirigeants des régions — gouverneurs, premiers ministres, présidents de région | StatsMaps",
+            "description": "Qui dirige chaque État américain, province canadienne, État indien et australien et région française : le visage, la fonction et la date d’arrivée au pouvoir, du plus ancien au plus récent.",
+        },
         "entreprises": {
             "slug": "entreprises-cotees",
             "nom": "Entreprises cotées en bourse",
@@ -455,9 +467,9 @@ LANGUES.append({
         "politique": {
             "slug": "politics",
             "nom": "Politics",
-            "texte": "Who leads each country in the world, and since when.",
+            "texte": "Who leads each country and each region, and since when.",
             "h1": "World politics, in maps.",
-            "intro": "First map of the section: the world's leaders, their faces inside their countries.",
+            "intro": "The world's leaders and those of their regions, their faces inside their territory.",
         },
         "armee": {
             "nom": "Military",
@@ -546,6 +558,15 @@ LANGUES.append({
             "h1": "Map of world leaders",
             "titre": "Map of world leaders — who leads each country, and since when | StatsMaps",
             "description": "The map of world leaders: the face, the office and the date of accession of the person who actually leads each country, from the longest-serving to the most recent.",
+        },
+        "dirigeants-regions": {
+            "slug": "regional-leaders",
+            "nom": "Regional leaders",
+            "nav": "Regional leaders", "nav_court": "Regions",
+            "texte": "Governors, premiers, chief ministers, regional presidents: the face of who leads each region.",
+            "h1": "Map of regional leaders",
+            "titre": "Map of regional leaders — governors, premiers, chief ministers, regional presidents | StatsMaps",
+            "description": "Who leads each US state, Canadian province, Indian and Australian state and French region: the face, the office and the date of accession, from the longest-serving to the most recent.",
         },
         "entreprises": {
             "slug": "listed-companies",

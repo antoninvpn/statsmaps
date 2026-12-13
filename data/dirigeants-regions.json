@@ -1,0 +1,2333 @@
+{
+"maj": "2026-12-13",
+"regions": {
+"AU-ACT": {
+"depuis": "2014-12-11",
+"en": "Andrew Barr",
+"fr": "Andrew Barr",
+"g": "h",
+"ne": "1973-04-29",
+"photo": {
+"auteur": "Teamab 2020",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:AndrewBarrportrait_(cropped).jpg"
+},
+"q": "Q4756289",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"AU-IOT": {
+"depuis": null,
+"en": "Farzian Zainal",
+"fr": "Farzian Zainal",
+"g": "f",
+"ne": null,
+"photo": {
+"auteur": "Australian Government",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Farzian_Zainal.jpg"
+},
+"q": "Q108935112",
+"titre": {
+"en": "Administrator",
+"fr": "Administratrice"
+}
+},
+"AU-NF": {
+"depuis": null,
+"en": "Fiona McKergow",
+"fr": "Fiona McKergow",
+"g": "f",
+"ne": null,
+"q": null,
+"titre": {
+"en": "Administrator",
+"fr": "Administratrice"
+}
+},
+"AU-NSW": {
+"depuis": "2023-03-28",
+"en": "Chris Minns",
+"fr": "Chris Minns",
+"g": "h",
+"ne": "1979-09-17",
+"photo": {
+"auteur": "Lachlan Hyde",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chris_Minns_MP.png"
+},
+"q": "Q19875673",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"AU-NT": {
+"depuis": "2024-08-28",
+"en": "Lia Finocchiaro",
+"fr": "Lia Finocchiaro",
+"g": "f",
+"ne": "1984-02-26",
+"photo": {
+"auteur": "Adam Hasa",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lia_Finocchiaro_Profile.jpg"
+},
+"q": "Q6539377",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"AU-QLD": {
+"depuis": "2024-10-28",
+"en": "David Crisafulli",
+"fr": "David Crisafulli",
+"g": "h",
+"ne": "1979-04-14",
+"photo": {
+"auteur": "© Moreton Bay City Council 2024",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:David_Crisafulli_2024.jpg"
+},
+"q": "Q5232664",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"AU-SA": {
+"depuis": "2022-03-21",
+"en": "Peter Malinauskas",
+"fr": "Peter Malinauskas",
+"g": "h",
+"ne": "1980-08-14",
+"photo": {
+"auteur": "Bahudhara",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Peter_Malinauskas.jpg"
+},
+"q": "Q7175622",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"AU-TAS": {
+"depuis": "2022-04-08",
+"en": "Jeremy Rockliff",
+"fr": "Jeremy Rockliff",
+"g": "h",
+"ne": "1970-02-05",
+"photo": {
+"auteur": "Government of Tasmania, Department of Education [Date of access: 9 February 2018]",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jeremy-Rockliff.jpg"
+},
+"q": "Q6181827",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"AU-VIC": {
+"depuis": "2026-11-30",
+"en": "Jess Wilson",
+"fr": "Jess Wilson",
+"g": "f",
+"ne": "1990-04-25",
+"photo": {
+"auteur": "We Did Creative",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jess_Wilson_0026_(cropped).png"
+},
+"q": "Q115453704",
+"titre": {
+"en": "Premier",
+"fr": "Première ministre"
+}
+},
+"AU-WA": {
+"depuis": "2023-06-08",
+"en": "Roger Cook",
+"fr": "Roger Cook",
+"g": "h",
+"ne": "1965-08-20",
+"photo": {
+"auteur": "World Travel & Tourism Council",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:WTTC_-_2JB08276_(54054208743)_(Roger_Cook).jpg"
+},
+"q": "Q7358015",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-AB": {
+"depuis": "2022-10-11",
+"en": "Danielle Smith",
+"fr": "Danielle Smith",
+"g": "f",
+"ne": "1971-04-01",
+"photo": {
+"auteur": "Ambassador Pete Hoekstra",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Pete_Hoekstra_with_Danielle_Smith_June_2025_(cropped(a)).jpg"
+},
+"q": "Q5219439",
+"titre": {
+"en": "Premier",
+"fr": "Première ministre"
+}
+},
+"CA-BC": {
+"depuis": "2026-11-20",
+"en": "Lorne Doerkson",
+"fr": "Lorne Doerkson",
+"g": "h",
+"ne": "1968-09-24",
+"photo": {
+"auteur": "RoyalObserver",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lorne_Doerkson_on_September_28_2026_(3x4_cropped).jpg"
+},
+"q": "Q100871151",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-MB": {
+"depuis": "2023-10-18",
+"en": "Wab Kinew",
+"fr": "Wab Kinew",
+"g": "h",
+"ne": "1981-12-31",
+"photo": {
+"auteur": "Office of Governor Tim Walz & Lt. Governor Peggy Flanagan",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Wab_Kinew_in_Sept_2024_(cropped).jpg"
+},
+"q": "Q7958591",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-NB": {
+"depuis": "2024-11-02",
+"en": "Susan Holt",
+"fr": "Susan Holt",
+"g": "f",
+"ne": "1977-04-22",
+"photo": {
+"auteur": "Anntippy",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Susan_Holt.jpg"
+},
+"q": "Q113509940",
+"titre": {
+"en": "Premier",
+"fr": "Première ministre"
+}
+},
+"CA-NL": {
+"depuis": "2025-10-29",
+"en": "Tony Wakeham",
+"fr": "Tony Wakeham",
+"g": "h",
+"ne": "1956-07-16",
+"photo": {
+"auteur": "Dougj765",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tony_Wakeham_2022.jpg"
+},
+"q": "Q64010272",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-NS": {
+"depuis": "2021-08-31",
+"en": "Tim Houston",
+"fr": "Tim Houston",
+"g": "h",
+"ne": "1970-04-10",
+"photo": {
+"auteur": "CharlesFAllison",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:TimHouston.png"
+},
+"q": "Q15280719",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-NT": {
+"depuis": "2023-12-08",
+"en": "R. J. Simpson",
+"fr": "R. J. Simpson",
+"g": "h",
+"ne": "1980-09-27",
+"photo": {
+"auteur": "Cross Border Network",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:R.J._Simpson.jpg"
+},
+"q": "Q23761322",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-NU": {
+"depuis": "2025-11-20",
+"en": "John Main",
+"fr": "John Main",
+"g": "h",
+"ne": "1980-03-07",
+"photo": {
+"auteur": "Canada's Premiers",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Premier_John_Main_at_the_2026_Summer_Meeting_of_Canada%27s_Premiers.jpg"
+},
+"q": "Q43380305",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-ON": {
+"depuis": "2018-06-29",
+"en": "Doug Ford",
+"fr": "Doug Ford",
+"g": "h",
+"ne": "1964-11-20",
+"photo": {
+"auteur": "Ambassador Pete Hoekstra",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Doug_Ford_in_Toronto_June_2025_(edited).jpg"
+},
+"q": "Q5300478",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-PE": {
+"depuis": "2026-02-09",
+"en": "Rob Lantz",
+"fr": "Rob Lantz",
+"g": "h",
+"ne": "1970-01-01",
+"photo": {
+"auteur": "PEI Home and School Federation",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:RobLantz2015.jpg"
+},
+"q": "Q19561148",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-QC": {
+"depuis": "2026-10-21",
+"en": "Paul St-Pierre Plamondon",
+"fr": "Paul St-Pierre Plamondon",
+"g": "h",
+"ne": "1977-02-17",
+"photo": {
+"auteur": "Alexis G.",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Paul_St-Pierre_Plamondon.jpg"
+},
+"q": "Q3372147",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-SK": {
+"depuis": "2018-02-02",
+"en": "Scott Moe",
+"fr": "Scott Moe",
+"g": "h",
+"ne": "1973-07-31",
+"photo": {
+"auteur": "Office of EPA Administrator",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Scott_Moe_at_US_EPA_(cropped).jpg"
+},
+"q": "Q7436891",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"CA-YT": {
+"depuis": "2025-11-22",
+"en": "Currie Dixon",
+"fr": "Currie Dixon",
+"g": "h",
+"ne": "1985-09-02",
+"photo": {
+"auteur": "Canada's Premiers",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Currie_Dixon_2026.jpg"
+},
+"q": "Q3007723",
+"titre": {
+"en": "Premier",
+"fr": "Premier ministre"
+}
+},
+"FR-ARA": {
+"depuis": "2024-09-05",
+"en": "Fabrice Pannekoucke",
+"fr": "Fabrice Pannekoucke",
+"g": "h",
+"ne": "1975-05-14",
+"photo": {
+"auteur": "Savoyard73",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fabrice_Pannekoucke_-_Maire_de_Mo%C3%BBtiers_(cropped).jpg"
+},
+"q": "Q62887804",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-BFC": {
+"depuis": "2025-09-05",
+"en": "Jérôme Durain",
+"fr": "Jérôme Durain",
+"g": "h",
+"ne": "1969-06-02",
+"photo": {
+"auteur": "DFA Photo by Nilo K. Palaya",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:French_Senators_Call_on_Undersecretary_Manalo_(cropped).jpg"
+},
+"q": "Q18202533",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-BL": {
+"depuis": null,
+"en": "Xavier Lédée",
+"fr": "Xavier Lédée",
+"g": "h",
+"ne": null,
+"q": null,
+"titre": {
+"en": "President of the Territorial Council",
+"fr": "Président du conseil territorial"
+}
+},
+"FR-BRE": {
+"depuis": "2017-06-22",
+"en": "Loïg Chesnais-Girard",
+"fr": "Loïg Chesnais-Girard",
+"g": "h",
+"ne": "1977-03-25",
+"photo": {
+"auteur": "PES Group in the European Committee of the Regions",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:CoR_Members_portraits_-_Lo%C3%AFg_CHESNAIS-GIRARD.jpg"
+},
+"q": "Q29579537",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-COR": {
+"depuis": "2026-05-04",
+"en": "Gilles Giovannangeli",
+"fr": "Gilles Giovannangeli",
+"g": "h",
+"ne": "1965-01-19",
+"q": "Q139691255",
+"titre": {
+"en": "President of the Executive Council of Corsica",
+"fr": "Président du conseil exécutif de Corse"
+}
+},
+"FR-CVL": {
+"depuis": "2010-09-07",
+"en": "François Bonneau",
+"fr": "François Bonneau",
+"g": "h",
+"ne": "1953-10-12",
+"photo": {
+"auteur": "Croquant",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Bonneau_Orl%C3%A9ans_7_septembre_2010.jpg"
+},
+"q": "Q3084029",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-GES": {
+"depuis": "2023-01-13",
+"en": "Franck Leroy",
+"fr": "Franck Leroy",
+"g": "h",
+"ne": "1963-01-12",
+"photo": {
+"auteur": "Gérald Garitan",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Franck_leroy_1508946.jpg"
+},
+"q": "Q3082186",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-GF": {
+"depuis": "2026-10-26",
+"en": "Jean-Paul Fereira",
+"fr": "Jean-Paul Fereira",
+"g": "h",
+"ne": "1971-04-10",
+"q": "Q65580831",
+"titre": {
+"en": "President of the Assembly of French Guiana",
+"fr": "Président de l’assemblée de Guyane"
+}
+},
+"FR-GP": {
+"depuis": "2015-12-18",
+"en": "Ary Chalus",
+"fr": "Ary Chalus",
+"g": "h",
+"ne": "1961-12-06",
+"photo": {
+"auteur": "LeCardinal",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:DeputeXIVeLegVeRep-Ary_Chalus2.jpg"
+},
+"q": "Q2866091",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-HDF": {
+"depuis": "2016-01-04",
+"en": "Xavier Bertrand",
+"fr": "Xavier Bertrand",
+"g": "h",
+"ne": "1965-03-21",
+"photo": {
+"auteur": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
+},
+"q": "Q203793",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-IDF": {
+"depuis": "2015-12-18",
+"en": "Valérie Pécresse",
+"fr": "Valérie Pécresse",
+"g": "f",
+"ne": "1967-07-14",
+"photo": {
+"auteur": "Gail Leenstra",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Val%C3%A9rie_P%C3%A9cresse_at_a_2024_Paralympic_Games_media_conference_in_2024_3_(cropped).jpg"
+},
+"q": "Q455023",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Présidente du conseil régional"
+}
+},
+"FR-MF": {
+"depuis": null,
+"en": "Louis Mussington",
+"fr": "Louis Mussington",
+"g": "h",
+"ne": "1961-11-09",
+"photo": {
+"auteur": "Ministerie van Buitenlandse Zaken",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Louis_Mussington,_2023.png"
+},
+"q": "Q111397019",
+"titre": {
+"en": "President of the Territorial Council",
+"fr": "Président du conseil territorial"
+}
+},
+"FR-MQ": {
+"depuis": "2021-07-02",
+"en": "Serge Letchimy",
+"fr": "Serge Letchimy",
+"g": "h",
+"ne": "1953-01-13",
+"photo": {
+"auteur": "Jean-Luc Hauser",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Serge_Letchimy.jpg"
+},
+"q": "Q608242",
+"titre": {
+"en": "President of the Executive Council of Martinique",
+"fr": "Président du conseil exécutif de Martinique"
+}
+},
+"FR-NAQ": {
+"depuis": "2016-01-04",
+"en": "Alain Rousset",
+"fr": "Alain Rousset",
+"g": "h",
+"ne": "1951-02-16",
+"photo": {
+"auteur": "Jean.Castera",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Alain_Rousset_dans_les_Landes_2010.jpg"
+},
+"q": "Q1768192",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-NC": {
+"depuis": "2026-07-31",
+"en": "Milakulo Tukumuli",
+"fr": "Milakulo Tukumuli",
+"g": "h",
+"ne": "1984-10-19",
+"photo": {
+"auteur": "外務省",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Milakulo_Tukumuli_in_2026.jpg"
+},
+"q": "Q65743450",
+"titre": {
+"en": "President of the Government",
+"fr": "Président du gouvernement"
+}
+},
+"FR-NOR": {
+"depuis": "2016-01-04",
+"en": "Hervé Morin",
+"fr": "Hervé Morin",
+"g": "h",
+"ne": "1961-08-17",
+"photo": {
+"auteur": "Defense Dept. photo by Cherie A. Thurlby",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Hervemorin2008_recadre.PNG"
+},
+"q": "Q521021",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-OCC": {
+"depuis": "2016-01-04",
+"en": "Carole Delga",
+"fr": "Carole Delga",
+"g": "f",
+"ne": "1971-08-19",
+"photo": {
+"auteur": "Clément Bucco-Lechat",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Carole_Delga.jpg"
+},
+"q": "Q2939880",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Présidente du conseil régional"
+}
+},
+"FR-PAC": {
+"depuis": "2026-10-12",
+"en": "François de Canson",
+"fr": "François de Canson",
+"g": "h",
+"ne": "1965-05-10",
+"q": "Q63371162",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Président du conseil régional"
+}
+},
+"FR-PDL": {
+"depuis": "2017-10-19",
+"en": "Christelle Morançais",
+"fr": "Christelle Morançais",
+"g": "f",
+"ne": "1975-01-28",
+"photo": {
+"auteur": "Nitriel",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Photo_de_CM_(cropped).png"
+},
+"q": "Q42072121",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Présidente du conseil régional"
+}
+},
+"FR-PF": {
+"depuis": "2023-05-12",
+"en": "Moetai Brotherson",
+"fr": "Moetai Brotherson",
+"g": "h",
+"ne": "1969-10-22",
+"photo": {
+"auteur": "Christophe Licoppe / European Union, 2025 / EC - Audiovisual Service",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Visit_of_Moetai_Brotherson,_President_of_the_French_Polynesia,_to_the_European_Commission_-_2025.jpg"
+},
+"q": "Q30350575",
+"titre": {
+"en": "President of French Polynesia",
+"fr": "Président de la Polynésie française"
+}
+},
+"FR-PM": {
+"depuis": null,
+"en": "Bernard Briand",
+"fr": "Bernard Briand",
+"g": "h",
+"ne": "1974-01-01",
+"q": "Q106517864",
+"titre": {
+"en": "President of the Territorial Council",
+"fr": "Président du conseil territorial"
+}
+},
+"FR-RE": {
+"depuis": "2021-07-02",
+"en": "Huguette Bello",
+"fr": "Huguette Bello",
+"g": "f",
+"ne": "1950-08-24",
+"photo": {
+"auteur": "Laura Morosoli / European Union, 2023 / EC - Audiovisual Service",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Huguette_Bello_-_2023_(cropped).jpg"
+},
+"q": "Q3142774",
+"titre": {
+"en": "President of the Regional Council",
+"fr": "Présidente du conseil régional"
+}
+},
+"FR-WF": {
+"depuis": null,
+"en": "Hervé Jonathan",
+"fr": "Hervé Jonathan",
+"g": "h",
+"ne": "1961-05-06",
+"q": "Q88476980",
+"titre": {
+"en": "Senior Administrator",
+"fr": "Administrateur supérieur"
+}
+},
+"FR-YT": {
+"depuis": "2021-07-01",
+"en": "Ben Issa Ousseni",
+"fr": "Ben Issa Ousseni",
+"g": "h",
+"ne": "1973-07-11",
+"photo": {
+"auteur": "Alicia Perdu / European Union, 2022 / EC - Audiovisual Service",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ben_Issa_Ousseni,_President_of_the_Departmental_Council_of_Mayotte_-_2022_(cropped).jpg"
+},
+"q": "Q63765801",
+"titre": {
+"en": "President of the Departmental Council",
+"fr": "Président du conseil départemental"
+}
+},
+"IN-AN": {
+"depuis": "2026-09-15",
+"en": "Dinesh Sharma",
+"fr": "Dinesh Sharma",
+"g": "h",
+"ne": "1964-01-12",
+"photo": {
+"auteur": "Vice President's Secretariat",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Shri_Dinesh_Sharma_(cropped).jpg"
+},
+"q": "Q5278101",
+"titre": {
+"en": "Lieutenant Governor",
+"fr": "Lieutenant-gouverneur"
+}
+},
+"IN-AP": {
+"depuis": "2024-06-12",
+"en": "Nara Chandrababu Naidu",
+"fr": "Nara Chandrababu Naidu",
+"g": "h",
+"ne": "1950-04-20",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:The_portrait_of_CM_Shri_Nara_Chandrababu_Naidu.jpg"
+},
+"q": "Q3518013",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-AR": {
+"depuis": "2016-07-17",
+"en": "Pema Khandu",
+"fr": "Pema Khandu",
+"g": "h",
+"ne": "1979-08-21",
+"photo": {
+"auteur": "Ministry of Home Affairs",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Pema_Khandu_in_July_2016.jpg"
+},
+"q": "Q7161834",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-AS": {
+"depuis": "2021-05-10",
+"en": "Himanta Biswa Sarma",
+"fr": "Himanta Biswa Sarma",
+"g": "h",
+"ne": "1969-02-01",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Himanta_Biswa_Sarma_with_PM_Narendra_Modi_Cropped.jpg"
+},
+"q": "Q5765114",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-BR": {
+"depuis": "2026-04-15",
+"en": "Samrat Choudhary",
+"fr": "Samrat Chaudhary",
+"g": "h",
+"ne": "1968-11-16",
+"photo": {
+"auteur": "Samratudhd",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Samrat_Choudhary.jpg"
+},
+"q": "Q65285292",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-CH": {
+"depuis": "2024-07-31",
+"en": "Gulab Chand Jain Kataria",
+"fr": "Gulab Chand Kataria",
+"g": "h",
+"ne": "1944-10-13",
+"photo": {
+"auteur": "Ministry of Defence",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:GC_Kataria.jpg"
+},
+"q": "Q5617192",
+"titre": {
+"en": "Administrator",
+"fr": "Administrateur"
+}
+},
+"IN-CT": {
+"depuis": "2023-12-13",
+"en": "Vishnu Deo Sai",
+"fr": "Vishnudeo Sai",
+"g": "h",
+"ne": "1964-02-21",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Vishnudeo_Sai.jpg"
+},
+"q": "Q7935991",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-DH": {
+"depuis": "2020-01-26",
+"en": "Praful Khoda Patel",
+"fr": "Praful Khoda Patel",
+"g": "h",
+"ne": "1957-08-28",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Shri_Praful_Khoda_Patel.jpg"
+},
+"q": "Q7237573",
+"titre": {
+"en": "Administrator",
+"fr": "Administrateur"
+}
+},
+"IN-DL": {
+"depuis": "2025-02-20",
+"en": "Rekha Gupta",
+"fr": "Rekha Gupta",
+"g": "f",
+"ne": "1974-07-19",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Rekha_Gupta,_9th_Chief_Minister_of_Delhi.jpg"
+},
+"q": "Q19560653",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-GA": {
+"depuis": "2019-03-19",
+"en": "Pramod Sawant",
+"fr": "Pramod Sawant",
+"g": "h",
+"ne": "1973-04-24",
+"photo": {
+"auteur": "Ministry of Home Affairs",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:The_Chief_Minister_of_Goa,_Shri_Pramod_Sawant.jpg"
+},
+"q": "Q28222879",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-GJ": {
+"depuis": "2021-09-13",
+"en": "Bhupendrabhai Patel",
+"fr": "Bhupendrabhai Patel",
+"g": "h",
+"ne": "1962-07-15",
+"photo": {
+"auteur": "NehalDaveND",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bhupendra_PAtel_Sanskrit.jpg"
+},
+"q": "Q48732972",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-HP": {
+"depuis": "2022-12-11",
+"en": "Sukhvinder Singh Sukhu",
+"fr": "Sukhvinder Singh Sukhu",
+"g": "h",
+"ne": "1964-03-27",
+"photo": {
+"auteur": "Prime Minister's Office (India)",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Sukhvinder_Singh_Sukhu.jpg"
+},
+"q": "Q112191581",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-HR": {
+"depuis": "2024-03-12",
+"en": "Nayab Singh Saini",
+"fr": "Nayab Singh Saini",
+"g": "h",
+"ne": "1970-01-25",
+"photo": {
+"auteur": "Ministry of Labour and Employment",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Nayab_Singh_Saini.jpg"
+},
+"q": "Q28408160",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-JH": {
+"depuis": "2024-07-04",
+"en": "Hemant Soren",
+"fr": "Hemant Soren",
+"g": "h",
+"ne": "1975-08-10",
+"photo": {
+"auteur": "Biswarup Ganguly",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hemant_Soren_9039.JPG"
+},
+"q": "Q13619621",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-JK": {
+"depuis": "2024-10-16",
+"en": "Omar Abdullah",
+"fr": "Omar Abdullah",
+"g": "h",
+"ne": "1970-03-10",
+"photo": {
+"auteur": "Joel's Goa Pics",
+"licence": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Omar_Abdullah_(cropped).jpg"
+},
+"q": "Q2745305",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-KA": {
+"depuis": "2026-06-03",
+"en": "D. K. Shivakumar",
+"fr": "D. K. Shivakumar",
+"g": "h",
+"ne": "1962-05-15",
+"photo": {
+"auteur": "Ministry of External Affairs",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:The_Deputy_Chief_Minister_of_Karnataka,_Shri_D._K._Shivkumar.jpg"
+},
+"q": "Q17089931",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-KL": {
+"depuis": "2026-05-18",
+"en": "V. D. Satheesan",
+"fr": "V.D. Satheesan",
+"g": "h",
+"ne": "1964-05-31",
+"photo": {
+"auteur": "Fotokannan",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:VD_SATHEESAN.jpg"
+},
+"q": "Q6956446",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-LA": {
+"depuis": "2026-03-13",
+"en": "Vinai Kumar Saxena",
+"fr": "Vinai Kumar Saxena",
+"g": "h",
+"ne": "1958-03-23",
+"photo": {
+"auteur": "Ministry of Micro,Small & Medium Enterprises, Government of India",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Vinai_Kumar_Saxena_in_2018.jpg"
+},
+"q": "Q112117305",
+"titre": {
+"en": "Lieutenant Governor",
+"fr": "Lieutenant-gouverneur"
+}
+},
+"IN-LD": {
+"depuis": "2020-12-05",
+"en": "Praful Khoda Patel",
+"fr": "Praful Khoda Patel",
+"g": "h",
+"ne": "1957-08-28",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Shri_Praful_Khoda_Patel.jpg"
+},
+"q": "Q7237573",
+"titre": {
+"en": "Administrator",
+"fr": "Administrateur"
+}
+},
+"IN-MH": {
+"depuis": "2024-12-05",
+"en": "Devendra Fadnavis",
+"fr": "Devendra Fadnavis",
+"g": "h",
+"ne": "1970-07-22",
+"photo": {
+"auteur": "Correctinfo86",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Devendra_Fadnavis_@Vidhan_Sabha_04-03-2021.jpg"
+},
+"q": "Q16728896",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-ML": {
+"depuis": "2018-03-06",
+"en": "Conrad Sangma",
+"fr": "Conrad Sangma",
+"g": "h",
+"ne": "1977-01-27",
+"photo": {
+"auteur": "Ministry of Social Justice and Empowerment",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:The_Chief_Minister_of_Meghalaya,_Shri_Conrad_Sangma.JPG"
+},
+"q": "Q5162596",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-MN": {
+"depuis": "2026-02-04",
+"en": "Y. Khemchand Singh",
+"fr": "Y. Khemchand Singh",
+"g": "h",
+"ne": "1963-03-01",
+"photo": {
+"auteur": "assembly.mn.gov",
+"licence": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:YumnamKhemchandSingh_(cropped).webp"
+},
+"q": "Q70088090",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-MP": {
+"depuis": "2023-12-13",
+"en": "Mohan Yadav",
+"fr": "Mohan Yadav",
+"g": "h",
+"ne": "1965-03-25",
+"photo": {
+"auteur": "Ministry of Defence",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Dr._Mohan_Yadav_in_New_Delhi.jpg"
+},
+"q": "Q28794137",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-MZ": {
+"depuis": "2023-12-08",
+"en": "Lalduhoma",
+"fr": "Lalduhoma",
+"g": "h",
+"ne": "1949-02-22",
+"photo": {
+"auteur": "Ministry of Information and Broadcasting",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Lalduhawma.jpg"
+},
+"q": "Q7503817",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-NL": {
+"depuis": "2018-03-08",
+"en": "Neiphiu Rio",
+"fr": "Neiphiu Rio",
+"g": "h",
+"ne": "1950-11-11",
+"photo": {
+"auteur": "Ministry of Textiles, Government of India",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:NeiphiuRio.jpg"
+},
+"q": "Q3530214",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-OR": {
+"depuis": "2024-06-12",
+"en": "Mohan Charan Majhi",
+"fr": "Mohan Charan Majhi",
+"g": "h",
+"ne": "1972-01-06",
+"photo": {
+"auteur": "Odisha State Legislative Assembly",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mohan_Charan_Majhi_(new_image).jpg"
+},
+"q": "Q23762152",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-PB": {
+"depuis": "2022-03-16",
+"en": "Bhagwant Mann",
+"fr": "Bhagwant Mann",
+"g": "h",
+"ne": "1972-10-17",
+"photo": {
+"auteur": "News18 Punjab/Haryana/Himachal",
+"licence": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bhagwant_Mann.png"
+},
+"q": "Q4900687",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-PY": {
+"depuis": "2021-05-07",
+"en": "N. Rangasamy",
+"fr": "N. Rangaswamy",
+"g": "h",
+"ne": "1950-08-04",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:N_Rangaswamy.jpg"
+},
+"q": "Q599267",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-RJ": {
+"depuis": "2023-12-15",
+"en": "Bhajan Lal Sharma",
+"fr": "Bhajan Lal Sharma",
+"g": "h",
+"ne": "1966-12-15",
+"photo": {
+"auteur": "Ministry of Defence",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Shri_Bhajan_Lal_Sharma.jpg"
+},
+"q": "Q123669679",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-SK": {
+"depuis": "2019-05-27",
+"en": "Prem Singh Tamang",
+"fr": "Prem Singh Tamang",
+"g": "h",
+"ne": "1968-02-05",
+"photo": {
+"auteur": "Ministry of Power",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Prem_Singh_Tamang.jpg"
+},
+"q": "Q23879743",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-TG": {
+"depuis": "2023-12-07",
+"en": "Revanth Reddy",
+"fr": "Revanth Reddy",
+"g": "h",
+"ne": "1969-11-08",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Telangana_CM_Revanth_Reddy.png"
+},
+"q": "Q7317733",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-TN": {
+"depuis": "2026-05-10",
+"en": "C. Joseph Vijay",
+"fr": "Joseph Vijay Chandrasekaran",
+"g": "h",
+"ne": "1974-06-22",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:C._Joseph_Vijay_(cropped).jpg"
+},
+"q": "Q528496",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-TR": {
+"depuis": "2022-05-15",
+"en": "Manik Saha",
+"fr": "Manik Saha",
+"g": "h",
+"ne": "1953-01-08",
+"photo": {
+"auteur": "Government of Odisha",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Manik_Saha_Invitation_for_HWC_2023.jpg"
+},
+"q": "Q111341502",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-UP": {
+"depuis": "2017-03-19",
+"en": "Yogi Adityanath",
+"fr": "Yogi Adityanath",
+"g": "h",
+"ne": "1972-06-05",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Yogi_Adithyanath_in_Uttar_Pradesh_2023.jpg"
+},
+"q": "Q4683097",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-UT": {
+"depuis": "2021-07-04",
+"en": "Pushkar Singh Dhami",
+"fr": "Pushkar Singh Dhami",
+"g": "h",
+"ne": "1975-09-16",
+"photo": {
+"auteur": "Prime Minister's Office",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Pushkar_Singh_Dhami,_Chief_Minister_of_Uttarakhand.jpg"
+},
+"q": "Q28370220",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"IN-WB": {
+"depuis": "2026-05-09",
+"en": "Suvendu Adhikari",
+"fr": "Suvendu Adhikari",
+"g": "h",
+"ne": "1970-12-15",
+"photo": {
+"auteur": "Vice President's Secretariat",
+"licence": "GODL-India",
+"page": "https://commons.wikimedia.org/wiki/File:Suvendu_Adhikari_meeting_Vice_President_of_India_(cropped_2).jpg"
+},
+"q": "Q7650495",
+"titre": {
+"en": "Chief Minister",
+"fr": "Ministre en chef"
+}
+},
+"US-AK": {
+"depuis": "2026-12-07",
+"en": "Jonathan Kreiss-Tomkins",
+"fr": "Jonathan Kreiss-Tomkins",
+"g": "h",
+"ne": "1989-02-07",
+"photo": {
+"auteur": "James Poulson",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:JKTphoto_(cropped).jpg"
+},
+"q": "Q6273609",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-AL": {
+"depuis": "2017-04-10",
+"en": "Kay Ivey",
+"fr": "Kay Ivey",
+"g": "f",
+"ne": "1944-10-15",
+"photo": {
+"auteur": "Photo by ROBIN COOPER",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Portrait-Governor-Kay-Ivey_(cropped_2).jpg"
+},
+"q": "Q6380211",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-AR": {
+"depuis": "2023-01-10",
+"en": "Sarah Huckabee Sanders",
+"fr": "Sarah Huckabee Sanders",
+"g": "f",
+"ne": "1982-08-13",
+"photo": {
+"auteur": "Gage Skidmore",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_Sarah_Huckabee_Sanders_2026.jpg"
+},
+"q": "Q27986907",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-AS": {
+"depuis": "2025-01-03",
+"en": "Pula Nikolao Pula",
+"fr": "Pula Nikolao Pula",
+"g": "h",
+"ne": "1955-12-31",
+"photo": {
+"auteur": "American Samoa",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_of_American_Samoa_Pulaali%27i_Tuiteleleapaga_Iuli_Nikolao_Pula.jpg"
+},
+"q": "Q131299388",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-AZ": {
+"depuis": "2023-01-02",
+"en": "Katie Hobbs",
+"fr": "Katie Hobbs",
+"g": "f",
+"ne": "1969-12-28",
+"photo": {
+"auteur": "Gage Skidmore from Surprise, AZ, United States of America",
+"licence": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Katie_Hobbs_in_2025.jpg"
+},
+"q": "Q16226012",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-CA": {
+"depuis": "2019-01-07",
+"en": "Gavin Newsom",
+"fr": "Gavin Newsom",
+"g": "h",
+"ne": "1967-10-10",
+"photo": {
+"auteur": "Charles Ommanney – Office of the Governor of California",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_of_California_Gavin_Newsom_(cropped_3x4).jpg"
+},
+"q": "Q461391",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-CO": {
+"depuis": "2019-01-08",
+"en": "Jared Polis",
+"fr": "Jared Polis",
+"g": "h",
+"ne": "1975-05-12",
+"photo": {
+"auteur": "U.S. Department of the Interior",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Jared_Polis_in_2026.jpg"
+},
+"q": "Q935734",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-CT": {
+"depuis": "2019-01-09",
+"en": "Ned Lamont",
+"fr": "Ned Lamont",
+"g": "h",
+"ne": "1954-01-03",
+"photo": {
+"auteur": "The Office of Governor Ned Lamont",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_Ned_Lamont_of_Connecticut,_official_portrait.jpg"
+},
+"q": "Q1973878",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-DC": {
+"depuis": "2015-01-02",
+"en": "Muriel Bowser",
+"fr": "Muriel Bowser",
+"g": "f",
+"ne": "1972-08-02",
+"photo": {
+"auteur": "District of Columbia Government",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mayor_Bowser_Headshot_hi_(cropped).jpg"
+},
+"q": "Q6938597",
+"titre": {
+"en": "Mayor",
+"fr": "Maire"
+}
+},
+"US-DE": {
+"depuis": "2025-01-21",
+"en": "Matt Meyer",
+"fr": "Matt Meyer",
+"g": "h",
+"ne": "1971-09-29",
+"photo": {
+"auteur": "MDGovpics",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Delmarva_Chicken_Association_Booster_BBQ_-_55313846273_(cropped).jpg"
+},
+"q": "Q26703331",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-FL": {
+"depuis": "2019-01-08",
+"en": "Ron DeSantis",
+"fr": "Ron DeSantis",
+"g": "h",
+"ne": "1978-09-14",
+"photo": {
+"auteur": "United States Congress",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Ron_DeSantis_113th_Congress.jpg"
+},
+"q": "Q3105215",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-GA": {
+"depuis": "2019-01-14",
+"en": "Brian Kemp",
+"fr": "Brian P. Kemp",
+"g": "h",
+"ne": "1963-11-02",
+"photo": {
+"auteur": "Governor's Photographer, Office of Governor Brian P. Kemp",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Brian_Kemp_portrait,_2024_(cropped)_(cropped).jpg"
+},
+"q": "Q4964973",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-GU": {
+"depuis": "2019-01-07",
+"en": "Lou Leon Guerrero",
+"fr": "Lou Leon Guerrero",
+"g": "f",
+"ne": "1950-11-08",
+"photo": {
+"auteur": "Guam",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_of_Guam_Lourdes_Aflague_%22Lou%22_Leon_Guerrero.jpg"
+},
+"q": "Q21066675",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-HI": {
+"depuis": "2022-12-05",
+"en": "Josh Green",
+"fr": "Josh Green",
+"g": "h",
+"ne": "1970-02-11",
+"photo": {
+"auteur": "Aloha102",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Josh_Green_Official_Photo_2022_(cropped).jpg"
+},
+"q": "Q16224583",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-IA": {
+"depuis": "2017-05-24",
+"en": "Kim Reynolds",
+"fr": "Kim Reynolds",
+"g": "f",
+"ne": "1959-08-04",
+"photo": {
+"auteur": "Iowa General Assembly",
+"licence": "Copyrighted free use",
+"page": "https://commons.wikimedia.org/wiki/File:Kim_Reynolds_-_Official_Portrait_-_83rd_GA.jpg"
+},
+"q": "Q6409269",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-ID": {
+"depuis": "2019-01-07",
+"en": "Brad Little",
+"fr": "Brad Little",
+"g": "h",
+"ne": "1954-02-15",
+"photo": {
+"auteur": "Phil White/Office of the Governor of Idaho .",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Brad_Little_official_photo.jpg"
+},
+"q": "Q4954097",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-IL": {
+"depuis": "2019-01-14",
+"en": "JB Pritzker",
+"fr": "J.B. Pritzker",
+"g": "h",
+"ne": "1965-01-19",
+"photo": {
+"auteur": "Oscar Garza",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_JB_Pritzker_Official_Portrait.jpg"
+},
+"q": "Q6103950",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-IN": {
+"depuis": "2025-01-13",
+"en": "Mike Braun",
+"fr": "Mike Braun",
+"g": "h",
+"ne": "1954-03-24",
+"photo": {
+"auteur": "United States Senate Photographic Studio",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mike_Braun,_Official_Portrait,_116th_Congress.jpg"
+},
+"q": "Q42804470",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-KS": {
+"depuis": "2019-01-14",
+"en": "Laura Kelly",
+"fr": "Laura Kelly",
+"g": "f",
+"ne": "1950-01-24",
+"photo": {
+"auteur": "Office of the Governor of Kansas",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Laura_Kelly_official_photo_(cropped).jpg"
+},
+"q": "Q6499080",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-KY": {
+"depuis": "2019-12-10",
+"en": "Andy Beshear",
+"fr": "Andy Beshear",
+"g": "h",
+"ne": "1977-11-29",
+"photo": {
+"auteur": "Dale Greer",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Kentucky_Air_Guard_supports_governor%27s_inauguration_(1)_(cropped).jpg"
+},
+"q": "Q21572825",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-LA": {
+"depuis": "2024-01-08",
+"en": "Jeff Landry",
+"fr": "Jeff Landry",
+"g": "h",
+"ne": "1970-12-23",
+"photo": {
+"auteur": "DHSgov",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Jeff_Landry_2025.jpg"
+},
+"q": "Q1686330",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-MA": {
+"depuis": "2023-01-05",
+"en": "Maura Healey",
+"fr": "Maura Healey",
+"g": "f",
+"ne": "1971-02-08",
+"photo": {
+"auteur": "Governors office",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Maura_Healey,_official_portrait,_governor.jpg"
+},
+"q": "Q16205062",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-MD": {
+"depuis": "2023-01-18",
+"en": "Wes Moore",
+"fr": "Wes Moore",
+"g": "h",
+"ne": "1978-10-15",
+"photo": {
+"auteur": "Maryland State Government",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wes_Moore_Official_Governor_Portrait.jpg"
+},
+"q": "Q7983732",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-ME": {
+"depuis": "2019-01-02",
+"en": "Janet T. Mills",
+"fr": "Janet T. Mills",
+"g": "f",
+"ne": "1947-12-30",
+"photo": {
+"auteur": "Rebecca Hammel/U.S. Senate",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Maine_congressional_delegation_meets_with_Gov_Janet_Mills_(cropped).jpg"
+},
+"q": "Q6153618",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-MI": {
+"depuis": "2019-01-01",
+"en": "Gretchen Whitmer",
+"fr": "Gretchen Whitmer",
+"g": "f",
+"ne": "1971-08-23",
+"photo": {
+"auteur": "LBJLibraryNow",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:2025_Gretchen_Whitmer_(cropped).jpg"
+},
+"q": "Q5607720",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-MN": {
+"depuis": "2019-01-07",
+"en": "Tim Walz",
+"fr": "Tim Walz",
+"g": "h",
+"ne": "1964-04-06",
+"photo": {
+"auteur": "Gage Skidmore",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tim_Walz_by_Gage_Skidmore.jpg"
+},
+"q": "Q2434360",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-MO": {
+"depuis": "2025-01-13",
+"en": "Mike Kehoe",
+"fr": "Mike Kehoe",
+"g": "h",
+"ne": "1962-01-17",
+"photo": {
+"auteur": "Missouri Office of Administration",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mike_Kehoe_official_photo.jpg"
+},
+"q": "Q6847475",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-MP": {
+"depuis": "2025-07-23",
+"en": "David M. Apatang",
+"fr": "David M. Apatang",
+"g": "h",
+"ne": "1948-07-10",
+"photo": {
+"auteur": "Northern Mariana Islands",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:2025_David_Apatang_Governor_of_the_Northern_Mariana_Islands_(cropped).jpg"
+},
+"q": "Q108413751",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-MS": {
+"depuis": "2020-01-14",
+"en": "Tate Reeves",
+"fr": "Tate Reeves",
+"g": "h",
+"ne": "1974-06-05",
+"photo": {
+"auteur": "Tech. Sgt. D'Markus Burrell",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Gov._Tate_Reeves_Signs_House_Bill_1486_(cropped).jpg"
+},
+"q": "Q7687964",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-MT": {
+"depuis": "2021-01-04",
+"en": "Greg Gianforte",
+"fr": "Greg Gianforte",
+"g": "h",
+"ne": "1961-04-17",
+"photo": {
+"auteur": "Gage Skidmore",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Greg_Gianforte_in_2025_(cropped).jpg"
+},
+"q": "Q5605607",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-NC": {
+"depuis": "2025-01-01",
+"en": "Josh Stein",
+"fr": "Josh Stein",
+"g": "h",
+"ne": "1966-09-13",
+"photo": {
+"auteur": "State of North Carolina",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Josh_Stein.jpg"
+},
+"q": "Q6289402",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-ND": {
+"depuis": "2024-12-15",
+"en": "Kelly M. Armstrong",
+"fr": "Kelly Armstrong",
+"g": "h",
+"ne": "1976-10-08",
+"photo": {
+"auteur": "Eric Connolly; U.S. House Office of Photography",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Kelly_Armstrong.jpg"
+},
+"q": "Q50362353",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-NE": {
+"depuis": "2023-01-05",
+"en": "Jim Pillen",
+"fr": "Jim Pillen",
+"g": "h",
+"ne": "1955-12-31",
+"photo": {
+"auteur": "Maj. Scott Ingalsbe",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Jim_Pillen_2023.jpg"
+},
+"q": "Q111961602",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-NH": {
+"depuis": "2025-01-09",
+"en": "Kelly Ayotte",
+"fr": "Kelly Ayotte",
+"g": "f",
+"ne": "1968-06-27",
+"photo": {
+"auteur": "United States Senate",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Kelly_Ayotte,_Official_Portrait,_112th_Congress_2.jpg"
+},
+"q": "Q22354",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-NJ": {
+"depuis": "2026-01-20",
+"en": "Mikie Sherrill",
+"fr": "Mikie Sherrill",
+"g": "f",
+"ne": "1972-01-19",
+"photo": {
+"auteur": "State of New Jersey",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Governor_of_New_Jersey_Rebecca_Michelle_%22Mikie%22_Sherrill.jpg"
+},
+"q": "Q47087146",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-NM": {
+"depuis": "2019-01-01",
+"en": "Michelle Lujan Grisham",
+"fr": "Michelle Lujan Grisham",
+"g": "f",
+"ne": "1959-10-24",
+"photo": {
+"auteur": "United States Congress",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Michelle_Lujan_Grisham_official_photo.jpg"
+},
+"q": "Q3917203",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-NV": {
+"depuis": "2023-01-02",
+"en": "Joe Lombardo",
+"fr": "Joe Lombardo",
+"g": "h",
+"ne": "1962-11-08",
+"photo": {
+"auteur": "Gage Skidmore",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Joe_Lombardo_(55512849370)(cropped).jpg"
+},
+"q": "Q28033703",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-NY": {
+"depuis": "2021-08-24",
+"en": "Kathy Hochul",
+"fr": "Kathy Hochul",
+"g": "f",
+"ne": "1958-08-27",
+"photo": {
+"auteur": "KC Kratt",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul,_November_2017.jpeg"
+},
+"q": "Q45956",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-OH": {
+"depuis": "2019-01-14",
+"en": "Mike DeWine",
+"fr": "Mike DeWine",
+"g": "h",
+"ne": "1947-01-05",
+"photo": {
+"auteur": "Vivien McClain Photography",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gov-Mike-DeWine.jpg"
+},
+"q": "Q1363468",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-OK": {
+"depuis": "2019-01-14",
+"en": "Kevin Stitt",
+"fr": "Kevin Stitt",
+"g": "h",
+"ne": "1972-12-28",
+"photo": {
+"auteur": "The White House from Washington, DC",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Kevin_Stitt_2020.jpg"
+},
+"q": "Q58322517",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-OR": {
+"depuis": "2023-01-09",
+"en": "Tina Kotek",
+"fr": "Tina Kotek",
+"g": "f",
+"ne": "1966-09-30",
+"photo": {
+"auteur": "Tony Miller",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Tina_Kotek_official_portrait_2021(3x4_cropped).jpg"
+},
+"q": "Q1452454",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-PA": {
+"depuis": "2023-01-17",
+"en": "Josh Shapiro",
+"fr": "Josh Shapiro",
+"g": "h",
+"ne": "1973-06-20",
+"photo": {
+"auteur": "Governor Tom Wolf",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Josh_Shapiro_2022_(cropped).jpg"
+},
+"q": "Q6289368",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-PR": {
+"depuis": "2025-01-02",
+"en": "Jenniffer González",
+"fr": "Jenniffer González",
+"g": "f",
+"ne": "1976-08-05",
+"photo": {
+"auteur": "PoliticsPR20",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Jenniffer_Gonz%C3%A1lez_Colon_Portrait.png"
+},
+"q": "Q16215793",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-RI": {
+"depuis": "2021-03-02",
+"en": "Daniel McKee",
+"fr": "Daniel McKee",
+"g": "h",
+"ne": "1951-06-16",
+"photo": {
+"auteur": "Kenneth C. Zirkel",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:RI_Governor_Daniel_McKee.jpg"
+},
+"q": "Q5218111",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-SC": {
+"depuis": "2017-01-24",
+"en": "Henry McMaster",
+"fr": "Henry McMaster",
+"g": "h",
+"ne": "1947-05-27",
+"photo": {
+"auteur": "Staff Sgt. Jerry Boffen, U.S. Army National Guard",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:SC_Governor_Henry_McMaster_2019_(cropped).jpg"
+},
+"q": "Q5725737",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-SD": {
+"depuis": "2025-01-25",
+"en": "Larry Rhoden",
+"fr": "Larry Rhoden",
+"g": "h",
+"ne": "1959-02-05",
+"photo": {
+"auteur": "U.S. Embassy Jerusalem",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Larry_Rhoden_2025_(2)_(cropped).jpg"
+},
+"q": "Q16193325",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-TN": {
+"depuis": "2019-01-19",
+"en": "Bill Lee",
+"fr": "Bill Lee",
+"g": "h",
+"ne": "1959-10-09",
+"photo": {
+"auteur": "Virginia Office of the Governor",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hob_Nob_on_the_State_Line_with_Tennessee_Governor_Bill_Lee,_Bristol_(cropped).2.jpg"
+},
+"q": "Q58321685",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-TX": {
+"depuis": "2015-01-20",
+"en": "Greg Abbott",
+"fr": "Greg Abbott",
+"g": "h",
+"ne": "1957-11-13",
+"photo": {
+"auteur": "NASA Johnson Space Center / NASA-JSC/ROBERT MARKOWITZ",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Greg_Abbott_at_NASA_2024_(cropped).jpg"
+},
+"q": "Q5605224",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-UT": {
+"depuis": "2021-01-04",
+"en": "Spencer Cox",
+"fr": "Spencer Cox",
+"g": "h",
+"ne": "1975-07-11",
+"photo": {
+"auteur": "Maryland GovPics",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Spencer_Cox_at_the_Economic_Club_of_Washington_D.C._(53545313288).jpg"
+},
+"q": "Q16208237",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-VA": {
+"depuis": "2026-01-17",
+"en": "Abigail Spanberger",
+"fr": "Abigail Spanberger",
+"g": "f",
+"ne": "1979-08-07",
+"photo": {
+"auteur": "U.S. House of Representatives",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Rep._Abigail_Spanberger_-_118th_Congress.jpg"
+},
+"q": "Q55603085",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneure"
+}
+},
+"US-VI": {
+"depuis": "2019-01-07",
+"en": "Albert Bryan Jr.",
+"fr": "Albert Bryan",
+"g": "h",
+"ne": "1968-02-21",
+"photo": {
+"auteur": "Office of the Governor, Government of the United States Virgin Islands",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Albert_Bryan_Jr._official_portrait_(2024).jpg"
+},
+"q": "Q59302363",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-VT": {
+"depuis": "2017-01-05",
+"en": "Phil Scott",
+"fr": "Phil Scott",
+"g": "h",
+"ne": "1958-08-04",
+"photo": {
+"auteur": "Phil Scott for Vermont campaign",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Phil_Scott.jpg"
+},
+"q": "Q7185808",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-WA": {
+"depuis": "2025-01-15",
+"en": "Bob Ferguson",
+"fr": "Bob Ferguson",
+"g": "h",
+"ne": "1965-02-23",
+"photo": {
+"auteur": "Joe Mabel",
+"licence": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bob_Ferguson_at_his_2023_Shrimp_Feed_02_(cropped).jpg"
+},
+"q": "Q4932411",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-WI": {
+"depuis": "2019-01-07",
+"en": "Tony Evers",
+"fr": "Tony Evers",
+"g": "h",
+"ne": "1951-11-05",
+"photo": {
+"auteur": "Tony Evers",
+"licence": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tony_Evers_-_2022_(crop).jpg"
+},
+"q": "Q7822309",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-WV": {
+"depuis": "2025-01-13",
+"en": "Patrick Morrisey",
+"fr": "Patrick Morrisey",
+"g": "h",
+"ne": "1967-12-21",
+"photo": {
+"auteur": "Gage Skidmore",
+"licence": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Patrick_Morrisey_by_Gage_Skidmore.jpg"
+},
+"q": "Q7147254",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+},
+"US-WY": {
+"depuis": "2019-01-07",
+"en": "Mark Gordon",
+"fr": "Mark Gordon",
+"g": "h",
+"ne": "1957-03-14",
+"photo": {
+"auteur": "Staff Sgt. Cesar Rivas",
+"licence": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Wyoming_Governor_Mark_Gordon_expands_partnership_with_Tunisia_to_enhance_agriculture_and_civil_protection_(4)_(cropped).jpg"
+},
+"q": "Q6767775",
+"titre": {
+"en": "Governor",
+"fr": "Gouverneur"
+}
+}
+}
+}

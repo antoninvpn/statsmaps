@@ -60,25 +60,33 @@ def cercle(anneaux, boite):
                                     x + dx * pas, y + dy * pas))
     return mieux
 
-with io.open(os.path.join(RACINE, "data", "pays.json"), encoding="utf-8") as f:
-    pays = json.load(f)["features"]
-sortie = {}
-for e in pays:
-    iso, g = e["properties"]["iso"], e["geometry"]
-    polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
-    ordre = sorted(range(len(polys)), key=lambda i: -aire_vraie(polys[i][0]))
-    morceaux = [(iso, ordre[0])]
-    # Le Danemark a deux visages : le sien, et celui du Groenland, son plus
-    # grand morceau (clef « DNK+ »).
-    if iso == "DNK":
-        morceaux = [(iso, next(i for i in ordre if polys[i][0][0][0] > 0)), ("DNK+", ordre[0])]
-    for cle, n in morceaux:
-        anneaux = [[mercator(p) for p in a] for a in polys[n]]
-        xs, ys = [p[0] for p in anneaux[0]], [p[1] for p in anneaux[0]]
-        boite = (min(xs), min(ys), max(xs), max(ys))
-        r, x, y = cercle(anneaux, boite)
-        sortie[cle] = {"m": n, "b": [round(v, 6) for v in boite],
-                       "c": [round(x, 6), round(y, 6)], "r": round(max(r, 1e-6), 7)}
-with io.open(os.path.join(RACINE, "data", "centres.json"), "w", encoding="utf-8") as f:
-    json.dump(sortie, f, separators=(",", ":"))
-print(len(sortie), "pays")
+def centres_de(elements):
+    """{clef : où poser le visage} pour une liste d'éléments GeoJSON (des pays,
+    ou les régions de scripts/build_regions.py)."""
+    sortie = {}
+    for e in elements:
+        iso, g = e["properties"]["iso"], e["geometry"]
+        polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+        ordre = sorted(range(len(polys)), key=lambda i: -aire_vraie(polys[i][0]))
+        morceaux = [(iso, ordre[0])]
+        # Le Danemark a deux visages : le sien, et celui du Groenland, son plus
+        # grand morceau (clef « DNK+ »).
+        if iso == "DNK":
+            morceaux = [(iso, next(i for i in ordre if polys[i][0][0][0] > 0)), ("DNK+", ordre[0])]
+        for cle, n in morceaux:
+            anneaux = [[mercator(p) for p in a] for a in polys[n]]
+            xs, ys = [p[0] for p in anneaux[0]], [p[1] for p in anneaux[0]]
+            boite = (min(xs), min(ys), max(xs), max(ys))
+            r, x, y = cercle(anneaux, boite)
+            sortie[cle] = {"m": n, "b": [round(v, 6) for v in boite],
+                           "c": [round(x, 6), round(y, 6)], "r": round(max(r, 1e-6), 7)}
+    return sortie
+
+
+if __name__ == "__main__":
+    with io.open(os.path.join(RACINE, "data", "pays.json"), encoding="utf-8") as f:
+        pays = json.load(f)["features"]
+    sortie = centres_de(pays)
+    with io.open(os.path.join(RACINE, "data", "centres.json"), "w", encoding="utf-8") as f:
+        json.dump(sortie, f, separators=(",", ":"))
+    print(len(sortie), "pays")
