@@ -264,7 +264,7 @@ LANGUES.append({
     "modele_description": (
         "{texte} Carte interactive de 197 pays, de 1980 à 2031, à partir des données officielles du FMI (World Economic Outlook) : classement mondial et évolution année par année."),
     "accueil": {
-        "titre": "StatsMaps — cartes et statistiques mondiales",
+        "titre": "StatsMaps",  # le nom seul, demande d'Antonin (13 décembre 2026)
         "description": "Cartes interactives des statistiques mondiales : PIB, PIB par habitant, croissance, inflation et population de 197 pays, de 1980 à 2031, à partir des données officielles du FMI.",
         "h1": "Les statistiques du monde, en cartes.",
         "intro": "StatsMaps met en carte les grands indicateurs mondiaux à partir de sources officielles. Choisis une catégorie pour voir les cartes qu’elle contient : l’économie et la démographie, à partir des données du Fonds monétaire international — 197 pays, de 1980 à 2031 —, les entreprises cotées en bourse et les métros du monde.",
@@ -422,7 +422,7 @@ LANGUES.append({
     "modele_description": (
         "{texte} An interactive map of 197 countries, from 1980 to 2031, built on official IMF data (World Economic Outlook): world ranking and year-by-year change."),
     "accueil": {
-        "titre": "StatsMaps — world maps and statistics",
+        "titre": "StatsMaps",  # le nom seul, demande d'Antonin (13 décembre 2026)
         "description": "Interactive maps of world statistics: GDP, GDP per capita, growth, inflation and population for 197 countries, from 1980 to 2031, from official IMF data.",
         "h1": "The world’s statistics, mapped.",
         "intro": "StatsMaps turns major global indicators into interactive maps, using official sources. Pick a category to see the maps inside it: the economy and demographics, based on International Monetary Fund data — 197 countries, from 1980 to 2031 — the world’s listed companies, and its metro systems.",
