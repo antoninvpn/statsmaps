@@ -1107,7 +1107,9 @@ def page_carte(langue, id_carte):
             satellite=" page-carte--satellite" if id_carte in CARTES_SATELLITE else "",
             scripts_fond="".join(
                 '  <script src="%sassets/js/%s"></script>\n' % (base, f)
-                for f in ("cle-esri.js", "fond-satellite.js"))
+                # frontieres-fines.js : de près, les frontières au mètre près
+                # (data/frontieres/, voir scripts/build_frontieres.py).
+                for f in ("cle-esri.js", "fond-satellite.js", "frontieres-fines.js"))
             if id_carte in CARTES_SATELLITE else "",
             precharge=PRECHARGES[id_carte],
         )

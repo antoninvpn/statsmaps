@@ -51,6 +51,7 @@ window.StatsMapsFrontieres = (function () {
         demandes.liste = lire("liste").then(function (l) {
           liste = {};
           l.forEach(function (c) { liste[c] = true; });
+          cederLaPlace(carte);
           charger(carte);
         }).catch(function (e) {
           console.warn("[StatsMaps] frontières :", e.message);
@@ -81,6 +82,15 @@ window.StatsMapsFrontieres = (function () {
     });
   }
 
+  /* Les frontières grossières ne s'effacent de près que si les fines
+     existent : sans data/frontieres/ (pas encore fabriqué, ou injoignable),
+     la carte garde les siennes à tous les zooms. */
+  function cederLaPlace(carte) {
+    if (carte.getLayer(GROSSE) && carte.getLayer(FINE)) {
+      carte.setLayerZoomRange(GROSSE, 0, ZOOM);
+    }
+  }
+
   /* À appeler quand les couches de la carte viennent d'être posées (au
      démarrage, et de nouveau à chaque changement de fond). « avant » : la
      couche sous laquelle glisser les frontières fines. */
@@ -96,7 +106,7 @@ window.StatsMapsFrontieres = (function () {
         "line-opacity": 0.85,
       },
     }, avant && carte.getLayer(avant) ? avant : undefined);
-    carte.setLayerZoomRange(GROSSE, 0, ZOOM);
+    if (liste) cederLaPlace(carte);
     charger(carte);
     if (!carte._frontieresFines) {
       carte._frontieresFines = true;

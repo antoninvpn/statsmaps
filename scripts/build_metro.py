@@ -1689,6 +1689,19 @@ LOGOS = os.path.join(SORTIE, "logos")
 # Retina ; c'est aussi une des tailles que Wikimedia fabrique d'avance.
 LARGEUR_LOGO = 96
 # Les images qui ne sont pas des logos : photos de tickets, de jetons…
+# Les métros que Wikidata connaît, avec leur logo, mais sans les relier ni
+# au réseau d'OpenStreetMap ni à la ville : on fait le lien à la main.
+#   nom du fichier de la ville -> identifiant Wikidata du métro
+METROS_CHOISIS = {
+    "lille": "Q610729",   # métro de Lille Métropole (OSM dit « Ilévia »)
+    "brussels": "Q506298",  # métro de Bruxelles (OSM pointait vers « IBXL »)
+    # Ici OpenStreetMap ne nomme que l'autorité de transport (relevé le
+    # 14 décembre 2026) : on préfère le logo du métro lui-même.
+    "stockholm": "Q272926", "oslo": "Q24492", "sofia": "Q234707",
+    "amsterdam": "Q260870", "rotterdam": "Q691704", "frankfurt": "Q164050",
+    "dusseldorf": "Q661002", "essen": "Q203252", "bochum": "Q526306",
+    "bielefeld": "Q574488",
+}
 PAS_UN_LOGO = re.compile(r"\.(jpe?g)$|ticket|token", re.I)
 
 
@@ -1775,13 +1788,15 @@ def logos_des_villes(fiches):
     de transport (son logo vaut mieux que rien)."""
     dit("→ Wikidata et Wikimedia Commons : le logo de chaque métro")
     qids = {q for f in fiches for q, _ in f["_logos"]["reseaux"]}
+    qids |= set(METROS_CHOISIS.values())
     images = logos_selon_wikidata(qids)
     dans_la_ville = metros_des_villes()
     bilan = {"deja": 0, "neuf": 0, "echec": 0}
     sans = 0
     for f in fiches:
         info = f.pop("_logos")
-        candidats = [q for q, metro in info["reseaux"] if metro]
+        candidats = [METROS_CHOISIS[f["s"]]] if f["s"] in METROS_CHOISIS else []
+        candidats += [q for q, metro in info["reseaux"] if metro]
         candidats += sorted(dans_la_ville.get(info["ville"], {}))
         candidats += [q for q, metro in info["reseaux"] if not metro]
         for q in candidats:
