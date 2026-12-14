@@ -11,8 +11,7 @@
 
    DEUX ÉCHELLES DE LECTURE, et c'est tout le principe :
 
-     de loin ...... une PASTILLE par ville, d'autant plus grosse que le
-                    réseau est long, POSÉE SUR l'aperçu du monde entier :
+     de loin ...... le LOGO du métro de chaque ville (ou un « M »), POSÉ SUR l'aperçu du monde entier :
                     toutes les lignes de tous les métros, chacune dans sa
                     couleur, dessinées au quart de kilomètre près. Cet aperçu
                     est un seul fichier de quelques centaines de kilo-octets,
@@ -83,6 +82,16 @@
      aux pastilles des villes qui construisent leur premier métro, aux tracés
      en pointillés, et à la légende. */
   var COULEUR_CHANTIER = "#E8833A";
+
+  /* LE LOGO DE CHAQUE MÉTRO marque sa ville sur la carte (choix d'Antonin du
+     14 décembre 2026, à la place des ronds bleus et orange). Il est posé sur
+     une petite tuile blanche aux coins arrondis, dessinée deux fois plus
+     grande qu'affichée pour rester nette sur un écran Retina. Sans logo
+     connu : un « M » blanc sur la tuile bleue (orange : métro en chantier).
+     Les logos s'effacent quand on arrive sur la ville, où ils cacheraient le
+     centre et ses stations. */
+  var TAILLE_LOGO = 60;
+  var ZOOM_FIN_LOGOS = 10;
 
   /* Les cinq façons de classer les pays, dans l'ordre des onglets.
        clef ....... le champ du fichier data/metro/monde.json
@@ -288,26 +297,6 @@
     };
   }
 
-  /* La taille d'une pastille : la RACINE de la longueur du réseau, et non la
-     longueur elle-même. C'est la règle de toutes les cartes à pastilles :
-     l'œil compare des SURFACES, et un réseau dix fois plus long doit occuper
-     dix fois plus de surface — donc un rayon trois fois plus grand seulement.
-     Sans cette racine, Shanghai ferait cent fois le diamètre de Lausanne et
-     couvrirait la moitié de la Chine. */
-  function rayonDesPastilles() {
-    /* MapLibre n'accepte « zoom » que comme entrée DIRECTE d'un interpolate :
-       le mettre sous une multiplication fait rejeter la couche entière, et
-       plus aucune pastille ne s'affiche. On écrit donc l'interpolation au
-       premier étage, et c'est le grossissement qui se répète à chaque palier. */
-    var rayon = ["+", 2.4,
-      ["*", 0.44, ["sqrt", ["max", ["coalesce", ["get", "km"], 8], 4]]]];
-    return ["interpolate", ["linear"], ["zoom"],
-      0.5, ["*", 0.62, rayon],
-      3, ["*", 0.85, rayon],
-      6, ["*", 1.25, rayon],
-      9, ["*", 1.6, rayon]];
-  }
-
   /* Les lignes s'épaississent avec le zoom, mais moins vite que la carte : à
      l'échelle d'un quartier, un trait de 5 px suffit à se suivre du doigt. */
   function epaisseurDesLignes(facteur) {
@@ -383,6 +372,8 @@
     carte.on("error", function (e) {
       console.error("[StatsMaps] carte :", (e && e.error && e.error.message) || e);
     });
+
+    carte.on("styleimagemissing", dessinerUnLogo);
 
     carte.on("load", function () {
       if (fond && fond.satellite) window.StatsMapsSatellite.ajouterMention();
@@ -506,30 +497,33 @@
       },
     }, sousLesNoms);
 
+    /* La ville choisie : un anneau autour de son logo. */
     carte.addLayer({
-      id: "villes", type: "circle", source: "villes",
+      id: "ville-choisie", type: "circle", source: "villes", maxzoom: ZOOM_FIN_LOGOS,
       paint: {
-        "circle-radius": rayonDesPastilles(),
-        "circle-color": ["case",
-          ["==", ["get", "enService"], 0], COULEUR_CHANTIER, couleurCSS("--accent")],
-        /* Les pastilles s'effacent progressivement : de loin elles portent
-           le classement (leur taille suit la longueur du réseau), mais dès
-           qu'on descend elles cacheraient les lignes qui sont dessous, et au
-           zoom 11 elles cacheraient tout le centre-ville. */
-        "circle-opacity": ["interpolate", ["linear"], ["zoom"],
-          0.5, 0.9, 3, 0.8, 5, 0.5, ZOOM_LIGNES, 0.35, ZOOM_LIGNES + 3, 0.12],
-        "circle-stroke-width": ["case",
-          ["boolean", ["feature-state", "choisie"], false], 2.6,
-          [">", ["coalesce", ["get", "kmc"], 0], 0], 1.8, 1],
-        /* La ville choisie : contour blanc sur les photos, sombre sur le fond
-           OpenStreetMap, toujours clair. Sans fond, les couleurs du thème. */
-        "circle-stroke-color": ["case",
-          ["boolean", ["feature-state", "choisie"], false],
-          satellite ? "#ffffff" : fondActuel ? "#16191d" : couleurCSS("--texte"),
-          [">", ["coalesce", ["get", "kmc"], 0], 0], COULEUR_CHANTIER,
-          fondActuel ? "#ffffff" : couleurCSS("--panneau")],
-        "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"],
-          ZOOM_LIGNES, 1, ZOOM_LIGNES + 3, 0.25],
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 0.5, 12, 4, 14, 8, 17],
+        "circle-color": "rgba(0, 0, 0, 0)",
+        "circle-stroke-width": 2.5,
+        "circle-stroke-color": satellite ? "#ffffff" : "#16191d",
+        "circle-stroke-opacity": ["case",
+          ["boolean", ["feature-state", "choisie"], false], 1, 0],
+      },
+    });
+
+    /* Les logos. Quand deux se chevauchent, le plus long réseau passe devant
+       (la clef la plus PETITE est placée en premier, d'où le signe moins) ;
+       l'autre apparaît dès qu'on zoome assez pour les séparer. */
+    carte.addLayer({
+      id: "villes", type: "symbol", source: "villes", maxzoom: ZOOM_FIN_LOGOS,
+      layout: {
+        "icon-image": ["get", "image"],
+        "icon-size": ["interpolate", ["linear"], ["zoom"], 0.5, 0.62, 4, 0.8, 8, 1],
+        "symbol-sort-key": ["-", 0, ["coalesce", ["get", "km"], 0]],
+        "icon-padding": 1,
+      },
+      paint: {
+        "icon-opacity": ["interpolate", ["linear"], ["zoom"],
+          ZOOM_FIN_LOGOS - 1.5, 1, ZOOM_FIN_LOGOS - 0.1, 0],
       },
     });
 
@@ -591,6 +585,65 @@
     });
   }
 
+  /* --- Les logos, dessinés à la demande ------------------------------------ */
+
+  /* La tuile d'une ville : blanche, coins arrondis, ombre légère, le logo
+     dedans sans être déformé. Le fond reste blanc dans les deux thèmes : les
+     logos sont dessinés par leurs auteurs pour un fond clair. */
+  function dessinerTuile(image, couleurDuM) {
+    var T = TAILLE_LOGO;
+    var toile = document.createElement("canvas");
+    toile.width = toile.height = T;
+    var c = toile.getContext("2d");
+    var marge = 5, rayon = 10, cote = T - 2 * marge;
+    c.beginPath();
+    c.moveTo(marge + rayon, marge);
+    c.arcTo(marge + cote, marge, marge + cote, marge + cote, rayon);
+    c.arcTo(marge + cote, marge + cote, marge, marge + cote, rayon);
+    c.arcTo(marge, marge + cote, marge, marge, rayon);
+    c.arcTo(marge, marge, marge + cote, marge, rayon);
+    c.closePath();
+    c.shadowColor = "rgba(0, 0, 0, 0.35)";
+    c.shadowBlur = 4;
+    c.shadowOffsetY = 1;
+    c.fillStyle = couleurDuM || "#ffffff";
+    c.fill();
+    c.shadowColor = "transparent";
+    if (couleurDuM) {
+      c.fillStyle = "#ffffff";
+      c.font = "800 34px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+      c.textAlign = "center";
+      c.textBaseline = "middle";
+      c.fillText("M", T / 2, T / 2 + 2);
+    } else if (image && image.width && image.height) {
+      var place = cote - 8;
+      var echelle = Math.min(place / image.width, place / image.height);
+      var l = image.width * echelle, h = image.height * echelle;
+      c.drawImage(image, (T - l) / 2, (T - h) / 2, l, h);
+    }
+    return c.getImageData(0, 0, T, T);
+  }
+
+  /* MapLibre demande une image qu'il n'a pas encore : on lui donne tout de
+     suite le « M » (il ne sait pas attendre), remplacé par le vrai logo dès
+     que celui-ci est arrivé. */
+  var imagesDesLogos = {};
+  function dessinerUnLogo(evenement) {
+    var id = evenement.id || "";
+    if (id.indexOf("ville-") !== 0 || carte.hasImage(id)) return;
+    var q = id.slice(6);
+    var couleurDuM = q === "M-chantier" ? COULEUR_CHANTIER : couleurCSS("--accent");
+    carte.addImage(id, dessinerTuile(null, couleurDuM), { pixelRatio: 2 });
+    if (q === "M" || q === "M-chantier") return;
+    var poser = function (image) {
+      if (carte.hasImage(id)) carte.updateImage(id, dessinerTuile(image));
+    };
+    if (imagesDesLogos[q]) { poser(imagesDesLogos[q]); return; }
+    var image = new Image();
+    image.onload = function () { imagesDesLogos[q] = image; poser(image); };
+    image.src = base + "data/metro/logos/" + q + ".png";
+  }
+
   function videGeoJSON() {
     return { type: "FeatureCollection", features: [] };
   }
@@ -603,6 +656,7 @@
           type: "Feature",
           properties: {
             s: v.s, km: v.km, kmc: v.kmc, enService: v.enService, iso: v.iso,
+            image: "ville-" + (v.logo || (v.enService ? "M" : "M-chantier")),
           },
           geometry: { type: "Point", coordinates: [v.lon, v.lat] },
         };
@@ -1082,14 +1136,16 @@
       '<div class="legende__titre">' + echapper(t("legende")) + "</div>" +
       '<div class="legende__ligne"><span class="legende__trait legende__trait--couleurs"' +
         '></span>' + echapper(t("metro_leg_couleurs")) + "</div>" +
-      '<div class="legende__ligne"><span class="legende__pastille" style="background:' +
-        couleurCSS("--accent") + '"></span>' + echapper(t("metro_leg_ville")) + "</div>" +
-      '<div class="legende__ligne"><span class="legende__pastille" style="background:' +
-        COULEUR_CHANTIER + '"></span>' + echapper(t("metro_leg_chantier")) + "</div>" +
+      '<div class="legende__ligne"><span class="legende__m" style="background:' +
+        couleurCSS("--accent") + '">M</span>' + echapper(t("metro_leg_ville")) + "</div>" +
+      '<div class="legende__ligne"><span class="legende__m" style="background:' +
+        COULEUR_CHANTIER + '">M</span>' + echapper(t("metro_leg_chantier")) + "</div>" +
 
       '<div class="legende__ligne"><span class="legende__trait legende__trait--pointille"' +
         ' style="border-color:' + COULEUR_CHANTIER + '"></span>' +
         echapper(t("metro_leg_pointilles")) + "</div>" +
+      '<div class="legende__ligne"><span class="legende__station"></span>' +
+        echapper(t("metro_leg_station")) + "</div>" +
       '<div class="legende__note">' + echapper(t("metro_leg_zoom")) + "</div>";
   }
 

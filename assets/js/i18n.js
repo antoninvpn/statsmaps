@@ -139,13 +139,13 @@ window.StatsMapsTextes = {
     metro_ses_chantiers: "Des tronçons sont en construction (en pointillés sur la carte).",
 
     /* La légende */
-    metro_leg_ville: "Ville avec un métro",
+    metro_leg_ville: "Ville avec un métro (son logo, sinon un « M »)",
     metro_leg_station: "Station (quand on zoome)",
     metro_leg_chantier: "Premier métro en construction",
     metro_leg_pointilles: "Ligne en construction",
     metro_leg_couleurs: "Chaque ligne dans sa couleur officielle",
-    metro_leg_zoom: "La taille de la pastille suit la longueur du réseau. Zoome pour voir les tracés au détail près, station par station.",
-    metro_source: "Tracés, couleurs, stations : OpenStreetMap · Noms, ouverture, fréquentation : Wikidata · Photos satellite et noms des lieux : Esri",
+    metro_leg_zoom: "Zoome pour voir les tracés au détail près, station par station.",
+    metro_source: "Tracés, couleurs, stations : OpenStreetMap · Noms, ouverture, fréquentation : Wikidata · Logos : Wikimedia Commons · Photos satellite et noms des lieux : Esri",
 
     /* --- La carte des entreprises cotées ------------------------------------
        Des points sur les sièges, et un panneau de cases à cocher : les
@@ -325,13 +325,13 @@ window.StatsMapsTextes = {
     metro_en_construction: "under construction",
     metro_ses_lignes: "Its lines, in their official colours",
     metro_ses_chantiers: "Some sections are under construction (dotted on the map).",
-    metro_leg_ville: "City with a metro",
+    metro_leg_ville: "City with a metro (its logo, otherwise an “M”)",
     metro_leg_station: "Station (when zoomed in)",
     metro_leg_chantier: "First metro under construction",
     metro_leg_pointilles: "Line under construction",
     metro_leg_couleurs: "Each line in its official colour",
-    metro_leg_zoom: "The size of the dot follows the length of the network. Zoom in to see the lines in detail, station by station.",
-    metro_source: "Lines, colours, stations: OpenStreetMap · Names, opening, ridership: Wikidata · Satellite imagery and place names: Esri",
+    metro_leg_zoom: "Zoom in to see the lines in detail, station by station.",
+    metro_source: "Lines, colours, stations: OpenStreetMap · Names, opening, ridership: Wikidata · Logos: Wikimedia Commons · Satellite imagery and place names: Esri",
 
     /* La carte des entreprises cotées */
     bourse_titre: "Listed companies",

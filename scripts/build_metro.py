@@ -1557,6 +1557,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                     [t for l in lignes_du_reseau for t in l["t"]]), 1),
                 "st": compter_stations(arrets_du_reseau) or None,
                 "vy": civil_r.get("vy"),
+                "_qid": r["qid"], "_metro": r["qid"] in metros_wikidata,
             })
 
         if not lignes and not chantiers:
@@ -1614,6 +1615,11 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
             "enService": 1 if lignes else 0,
             "sys": [{k: s2[k] for k in ("n", "depuis", "km", "st")} for s2 in systemes],
             "futur": futur,
+            # Pour le logo (voir logos_des_villes) : effacé avant l'écriture.
+            "_logos": {"ville": lieu.get("qid"),
+                       "reseaux": [(s2["_qid"], s2["_metro"]) for s2 in
+                                   sorted(systemes, key=lambda x: -(x["km"] or 0))
+                                   if s2["_qid"]]},
         })
 
     if sans_pays:
@@ -1640,6 +1646,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         p["km"] = round(p["km"], 1) or None
         p["kmc"] = round(p["kmc"], 1) or None
     classement = sorted(pays.values(), key=lambda p: (-p["sys"], -(p["km"] or 0)))
+
+    logos_des_villes(fiches)
 
     monde = {
         "maj": time.strftime("%Y-%m-%d"),
@@ -1668,6 +1676,136 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         f"les {len(fiches)} fichiers de ville : {poids_total // 1024} Ko en tout")
     return monde
 
+
+# --- Le logo de chaque métro ------------------------------------------------
+
+# Choix d'Antonin (14 décembre 2026) : sur la carte, chaque ville est marquée
+# par le LOGO OFFICIEL de son métro, à la place des ronds bleus et orange.
+# Wikidata dit quel est ce logo (une image de Wikimedia Commons) ; Commons
+# nous la donne déjà réduite, en PNG. Une ville dont on ne connaît pas le
+# logo garde un petit « M » dessiné par la carte elle-même.
+LOGOS = os.path.join(SORTIE, "logos")
+# 96 pixels : la carte les affiche autour de 22, deux fois plus sur un écran
+# Retina ; c'est aussi une des tailles que Wikimedia fabrique d'avance.
+LARGEUR_LOGO = 96
+# Les images qui ne sont pas des logos : photos de tickets, de jetons…
+PAS_UN_LOGO = re.compile(r"\.(jpe?g)$|ticket|token", re.I)
+
+
+def logos_selon_wikidata(qids):
+    """Pour chaque réseau : son pictogramme (P8972) et son logo (P154)."""
+    liste = sorted(qids)
+    trouve = {}
+    for i in range(0, len(liste), 150):
+        valeurs = " ".join("wd:" + q for q in liste[i:i + 150])
+        for l in sparql("""
+SELECT ?sys ?logo ?petit ?exploitant WHERE { VALUES ?sys { %s }
+  OPTIONAL { ?sys wdt:P154 ?logo } OPTIONAL { ?sys wdt:P8972 ?petit }
+  OPTIONAL { ?sys wdt:P137 ?op . ?op wdt:P154 ?exploitant } }
+""" % valeurs, f"wd-logos-{i // 150}.json"):
+            q = qid_de(val(l, "sys"))
+            f = trouve.setdefault(q, {"petit": [], "logo": [], "exploitant": []})
+            for clef in ("petit", "logo", "exploitant"):
+                if val(l, clef) and val(l, clef) not in f[clef]:
+                    f[clef].append(val(l, clef))
+    return trouve
+
+
+def metros_des_villes():
+    """Les métros que Wikidata place DANS une ville (P131), avec leur logo.
+    Sert quand OpenStreetMap ne nomme que l'autorité de transport (MVV à
+    Munich, Ruter à Oslo) ou ne relie le réseau à rien."""
+    par_ville = {}
+    for l in sparql("""
+SELECT ?sys ?ville ?logo ?petit ?exploitant WHERE {
+  ?sys wdt:P31/wdt:P279* wd:Q5503 ; wdt:P131 ?ville .
+  OPTIONAL { ?sys wdt:P154 ?logo } OPTIONAL { ?sys wdt:P8972 ?petit }
+  OPTIONAL { ?sys wdt:P137 ?op . ?op wdt:P154 ?exploitant }
+  FILTER(BOUND(?logo) || BOUND(?petit) || BOUND(?exploitant)) }
+""", "wd-logos-villes.json"):
+        f = par_ville.setdefault(qid_de(val(l, "ville")), {}).setdefault(
+            qid_de(val(l, "sys")), {"petit": [], "logo": [], "exploitant": []})
+        for clef in ("petit", "logo", "exploitant"):
+            if val(l, clef) and val(l, clef) not in f[clef]:
+                f[clef].append(val(l, clef))
+    return par_ville
+
+
+def image_du_reseau(f):
+    """Le pictogramme d'abord (« M » de Paris, losange de Tokyo Metro) : le
+    logo complet, avec le nom écrit en entier, serait illisible en petit.
+    En dernier recours, le logo de l'exploitant (P137) : la compagnie du
+    métro de Wuhan a un logo, le métro lui-même n'en a pas dans Wikidata."""
+    for adresse in sorted(f["petit"]) + sorted(f["logo"]) + sorted(f["exploitant"]):
+        nom = urllib.parse.unquote(adresse.rsplit("/", 1)[1])
+        if not PAS_UN_LOGO.search(nom) and "white" not in nom.lower():
+            return nom
+    return None
+
+
+def telecharger_un_logo(nom_fichier, chemin):
+    if os.path.exists(chemin):
+        return "deja"
+    url = ("https://commons.wikimedia.org/wiki/Special:FilePath/"
+           + urllib.parse.quote(nom_fichier) + "?width=%d" % LARGEUR_LOGO)
+    try:
+        req = urllib.request.Request(url, headers=EN_TETES)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            corps = r.read()
+    except Exception:
+        return "echec"
+    # Seulement une vraie image PNG, JPEG ou GIF, et pas trop lourde.
+    if not (corps[:8] == b"\x89PNG\r\n\x1a\n" or corps[:3] == b"\xff\xd8\xff"
+            or corps[:4] == b"GIF8") or len(corps) > 150000:
+        return "echec"
+    os.makedirs(os.path.dirname(chemin), exist_ok=True)
+    with open(chemin, "wb") as f:
+        f.write(corps)
+    time.sleep(0.5)       # Wikimedia limite les robots pressés
+    return "neuf"
+
+
+def logos_des_villes(fiches):
+    """Ajoute à chaque fiche de ville la clef « logo » (un identifiant
+    Wikidata, nom du fichier data/metro/logos/Q….png), quand on la connaît.
+
+    L'ordre de préférence : le plus long réseau de la ville que Wikidata
+    range parmi les métros ; sinon un métro que Wikidata place dans cette
+    ville ; sinon le réseau d'OpenStreetMap, même s'il n'est qu'une autorité
+    de transport (son logo vaut mieux que rien)."""
+    dit("→ Wikidata et Wikimedia Commons : le logo de chaque métro")
+    qids = {q for f in fiches for q, _ in f["_logos"]["reseaux"]}
+    images = logos_selon_wikidata(qids)
+    dans_la_ville = metros_des_villes()
+    bilan = {"deja": 0, "neuf": 0, "echec": 0}
+    sans = 0
+    for f in fiches:
+        info = f.pop("_logos")
+        candidats = [q for q, metro in info["reseaux"] if metro]
+        candidats += sorted(dans_la_ville.get(info["ville"], {}))
+        candidats += [q for q, metro in info["reseaux"] if not metro]
+        for q in candidats:
+            image = image_du_reseau(images.get(q)
+                                    or dans_la_ville.get(info["ville"], {}).get(q)
+                                    or {"petit": [], "logo": [], "exploitant": []})
+            if not image:
+                continue
+            r = telecharger_un_logo(image, os.path.join(LOGOS, q + ".png"))
+            bilan[r] += 1
+            if r != "echec":
+                f["logo"] = q
+                break
+        else:
+            sans += 1
+    # Les logos qui ne servent plus (un réseau a changé d'identifiant).
+    gardes = {f["logo"] + ".png" for f in fiches if f.get("logo")}
+    if os.path.isdir(LOGOS):
+        for n in os.listdir(LOGOS):
+            if n.endswith(".png") and n not in gardes:
+                os.remove(os.path.join(LOGOS, n))
+    dit(f"  {len(fiches) - sans} villes avec un logo ({bilan['neuf']} téléchargés, "
+        f"{bilan['deja']} déjà là, {bilan['echec']} introuvables) ; "
+        f"{sans} gardent le « M » de la carte")
 
 
 def fabriquer_apercu():
