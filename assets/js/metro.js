@@ -591,17 +591,22 @@
      dedans sans être déformé. Le fond reste blanc dans les deux thèmes : les
      logos sont dessinés par leurs auteurs pour un fond clair. */
   function dessinerTuile(image, couleurDuM) {
-    var T = TAILLE_LOGO;
+    var H = TAILLE_LOGO, marge = 5, rayon = 10;
+    /* Un logo en largeur (le nom écrit en entier) a droit à une tuile
+       jusqu'à deux fois plus large : dans un carré, il serait illisible. */
+    var rapport = image && image.width && image.height ? image.width / image.height : 1;
+    var L = Math.round(Math.max(H, Math.min(2 * H, (H - 2 * marge - 8) * rapport + 2 * marge + 8)));
     var toile = document.createElement("canvas");
-    toile.width = toile.height = T;
+    toile.width = L;
+    toile.height = H;
     var c = toile.getContext("2d");
-    var marge = 5, rayon = 10, cote = T - 2 * marge;
+    var x0 = marge, y0 = marge, x1 = L - marge, y1 = H - marge;
     c.beginPath();
-    c.moveTo(marge + rayon, marge);
-    c.arcTo(marge + cote, marge, marge + cote, marge + cote, rayon);
-    c.arcTo(marge + cote, marge + cote, marge, marge + cote, rayon);
-    c.arcTo(marge, marge + cote, marge, marge, rayon);
-    c.arcTo(marge, marge, marge + cote, marge, rayon);
+    c.moveTo(x0 + rayon, y0);
+    c.arcTo(x1, y0, x1, y1, rayon);
+    c.arcTo(x1, y1, x0, y1, rayon);
+    c.arcTo(x0, y1, x0, y0, rayon);
+    c.arcTo(x0, y0, x1, y0, rayon);
     c.closePath();
     c.shadowColor = "rgba(0, 0, 0, 0.35)";
     c.shadowBlur = 4;
@@ -614,33 +619,39 @@
       c.font = "800 34px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
       c.textAlign = "center";
       c.textBaseline = "middle";
-      c.fillText("M", T / 2, T / 2 + 2);
+      c.fillText("M", L / 2, H / 2 + 2);
     } else if (image && image.width && image.height) {
-      var place = cote - 8;
-      var echelle = Math.min(place / image.width, place / image.height);
+      var placeL = L - 2 * marge - 8, placeH = H - 2 * marge - 8;
+      var echelle = Math.min(placeL / image.width, placeH / image.height);
       var l = image.width * echelle, h = image.height * echelle;
-      c.drawImage(image, (T - l) / 2, (T - h) / 2, l, h);
+      c.drawImage(image, (L - l) / 2, (H - h) / 2, l, h);
     }
-    return c.getImageData(0, 0, T, T);
+    return c.getImageData(0, 0, L, H);
   }
 
   /* MapLibre demande une image qu'il n'a pas encore : on lui donne tout de
      suite le « M » (il ne sait pas attendre), remplacé par le vrai logo dès
-     que celui-ci est arrivé. */
+     que celui-ci est arrivé. La tuile peut changer de largeur : on retire
+     donc l'image provisoire avant de poser la vraie. */
   var imagesDesLogos = {};
   function dessinerUnLogo(evenement) {
     var id = evenement.id || "";
     if (id.indexOf("ville-") !== 0 || carte.hasImage(id)) return;
     var q = id.slice(6);
+    if (imagesDesLogos[q]) {
+      carte.addImage(id, dessinerTuile(imagesDesLogos[q]), { pixelRatio: 2 });
+      return;
+    }
     var couleurDuM = q === "M-chantier" ? COULEUR_CHANTIER : couleurCSS("--accent");
     carte.addImage(id, dessinerTuile(null, couleurDuM), { pixelRatio: 2 });
     if (q === "M" || q === "M-chantier") return;
-    var poser = function (image) {
-      if (carte.hasImage(id)) carte.updateImage(id, dessinerTuile(image));
-    };
-    if (imagesDesLogos[q]) { poser(imagesDesLogos[q]); return; }
     var image = new Image();
-    image.onload = function () { imagesDesLogos[q] = image; poser(image); };
+    image.onload = function () {
+      imagesDesLogos[q] = image;
+      if (!carte.hasImage(id)) return;
+      carte.removeImage(id);
+      carte.addImage(id, dessinerTuile(image), { pixelRatio: 2 });
+    };
     image.src = base + "data/metro/logos/" + q + ".png";
   }
 
