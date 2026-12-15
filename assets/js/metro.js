@@ -1150,12 +1150,62 @@
      nombres : sans ça, « 10 » passerait avant « 2 ». Renvoie les positions,
      pas les lignes : les stations désignent leurs lignes par leur position. */
   var comparerLesNoms = new Intl.Collator("fr", { numeric: true, sensitivity: "base" });
+
+  /* Les réseaux qui nomment leurs lignes par une couleur (Washington, Boston,
+     Chicago, Lisbonne…) : ces lignes passent dans l'ordre de l'arc-en-ciel,
+     rouge, orange, jaune, vert, bleu, violet, puis rose, marron, gris. On lit
+     le mot de la couleur dans le nom (« Red Line », « Linha Azul », « 紅線 »),
+     pas la teinte du tracé : la ligne rouge de Lisbonne est dessinée en rose. */
+  var COULEURS_DES_LIGNES = [
+    ["red", "rouge", "rojo", "roja", "vermelha", "vermelho", "rosso", "rossa", "红", "紅", "สีแดง", "أحمر"],
+    ["orange", "laranja", "naranja", "arancione", "橙", "橘", "สีส้ม", "برتقالي"],
+    ["gold", "golden", "dorada", "dourada", "ذهبي"],
+    ["yellow", "jaune", "amarillo", "amarilla", "amarela", "amarelo", "giallo", "gialla", "黄", "黃", "สีเหลือง", "أصفر"],
+    ["lime", "green", "vert", "verte", "verde", "grun", "绿", "綠", "สีเขียว", "أخضر"],
+    ["aqua", "teal", "turquoise", "turquesa", "cyan"],
+    ["blue", "bleu", "bleue", "azul", "blu", "blau", "蓝", "藍", "สีน้ำเงิน", "สีฟ้า", "أزرق"],
+    ["purple", "violet", "violette", "violeta", "roxa", "roxo", "viola", "紫", "สีม่วง", "بنفسجي"],
+    ["pink", "rose", "rosa", "magenta", "粉", "สีชมพู", "وردي"],
+    ["brown", "marron", "castanha", "棕", "褐", "สีน้ำตาล", "بني"],
+    ["silver", "grey", "gray", "gris", "argent", "plata", "prata", "cinza", "银", "銀", "สีเงิน", "فضي", "رمادي"]
+  ];
+  /* Les mots latins doivent être des mots entiers (« Red1 » compte, mais pas
+     « Rosemont » ni « Bluewater ») ; les autres écritures n'ont pas d'espaces. */
+  var reperesDesCouleurs = COULEURS_DES_LIGNES.map(function (mots) {
+    return mots.map(function (mot) {
+      return /^[a-z]+$/.test(mot) ?
+        new RegExp("(^|[^a-z])" + mot + "(?![a-z])") : mot;
+    });
+  });
+  function rangDeCouleur(texte) {
+    if (!texte) return -1;
+    var t = String(texte).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    for (var i = 0; i < reperesDesCouleurs.length; i++) {
+      for (var j = 0; j < reperesDesCouleurs[i].length; j++) {
+        var r = reperesDesCouleurs[i][j];
+        if (typeof r === "string" ? t.indexOf(r) !== -1 : r.test(t)) return i;
+      }
+    }
+    return -1;
+  }
+
   function ordreDesLignes(lignes) {
     function etiquette(l) { return String(l.ref || l.nom || ""); }
-    function commenceParUnChiffre(l) { return /^\d/.test(etiquette(l)) ? 0 : 1; }
+    /* La référence d'abord : à Doha, le nom arabe de la ligne verte dit « rouge ». */
+    function couleur(l) {
+      var r = rangDeCouleur(l.ref);
+      return r !== -1 ? r : rangDeCouleur(l.nom);
+    }
+    /* 0 : les numéros, 1 : les couleurs, 2 : les lettres et les autres noms. */
+    function groupe(l) {
+      if (/^\d/.test(etiquette(l))) return 0;
+      return couleur(l) !== -1 ? 1 : 2;
+    }
     return lignes.map(function (l, i) { return i; }).sort(function (a, b) {
       var la = lignes[a], lb = lignes[b];
-      return (commenceParUnChiffre(la) - commenceParUnChiffre(lb)) ||
+      var ga = groupe(la), gb = groupe(lb);
+      return (ga - gb) ||
+        (ga === 1 ? couleur(la) - couleur(lb) : 0) ||
         comparerLesNoms.compare(etiquette(la), etiquette(lb)) || a - b;
     });
   }
