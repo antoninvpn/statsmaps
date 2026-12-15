@@ -3315,6 +3315,10 @@ def logos_des_villes(fiches):
     sans = 0
     for f in fiches:
         info = f.pop("_logos")
+        # Un métro pas encore ouvert n'a que le « M » orange, même si son
+        # logo existe déjà (Alexandrie ; Antonin, 15/12/2026).
+        if not f["enService"]:
+            continue
         if f["s"] in SANS_LOGO:
             sans += 1
             continue

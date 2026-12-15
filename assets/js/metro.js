@@ -818,7 +818,8 @@
           type: "Feature",
           properties: {
             s: v.s, km: v.km, kmc: v.kmc, enService: v.enService, iso: v.iso,
-            image: "ville-" + (v.logo || (v.enService ? "M" : "M-chantier")),
+            // Un métro pas encore ouvert : le « M » orange seul, jamais son logo.
+            image: "ville-" + (v.enService ? (v.logo || "M") : "M-chantier"),
           },
           geometry: { type: "Point", coordinates: [v.lon, v.lat] },
         };
