@@ -1906,6 +1906,41 @@ def comparable(nom):
     return re.sub(r"\s+", " ", t).strip()
 
 
+# --- Les corrections écrites à la main ----------------------------------------
+# Là où les sources se trompent, ce qu'Antonin a vérifié lui-même.
+#   fichier de la ville -> ce qui remplace le réseau (quand la ville n'en a
+#   qu'un) : son nom, son ouverture, sa dernière extension (0 : aucune).
+RESEAUX_CORRIGES = {
+    # OpenStreetMap relie le métro à la fiche Wikidata du réseau de BUS de
+    # la ville : la carte écrivait « réseau d'autobus », ouvert en 1849.
+    # Dates données par Antonin le 15/12/2026.
+    "toronto": {"n": {"fr": "métro de Toronto", "en": "Toronto subway",
+                      "de": "U-Bahn Toronto", "es": "metro de Toronto",
+                      "it": "metropolitana di Toronto", "pt": "metrô de Toronto"},
+                "depuis": 1954, "ext": 2017},
+    # Relié à « Mobilis », la communauté tarifaire vaudoise, et non au métro.
+    "lausanne": {"n": {"fr": "métro de Lausanne", "en": "Lausanne Metro",
+                       "de": "Metro Lausanne", "it": "metropolitana di Losanna"},
+                 "depuis": 2008, "ext": 0},
+}
+# Une même date d'ouverture pour TOUTES les stations d'une ville. Lausanne :
+# toute la ligne m2 a ouvert le 27 octobre 2008 (Antonin, 15/12/2026) ;
+# les sources donnaient 1877 à Ouchy et Jordils (l'ancien funiculaire) et
+# 1991 à Lausanne-Flon (la ligne m1, un métro léger).
+DATES_DES_STATIONS = {"lausanne": "2008-10-27"}
+
+
+def corriger_les_reseaux(fiches):
+    """Applique RESEAUX_CORRIGES, puis remet à jour l'année du premier métro
+    de chaque ville corrigée."""
+    for f in fiches:
+        c = RESEAUX_CORRIGES.get(f["s"])
+        if not c or len(f["sys"]) != 1:
+            continue
+        f["sys"][0].update(c)
+        f["depuis"] = c["depuis"]
+
+
 def poser_les_extensions(fiches, lignes_wp):
     """Ajoute « ext » (année de la dernière extension, 0 s'il n'y en a jamais
     eu) à chaque réseau des villes que Wikipédia connaît."""
@@ -2002,6 +2037,9 @@ def dater_les_stations(slug_ville, stations, index, premier_metro):
         if not selon_wp:
             dit(f"  ! {page} : aucune date de station lue")
     for s in stations:
+        if slug_ville in DATES_DES_STATIONS:
+            s.append(DATES_DES_STATIONS[slug_ville])
+            continue
         nom = comparable(nom_de_quai_retire(s[2]))
         date = selon_wp.get(nom) if nom else None
         if date is None:
@@ -2211,6 +2249,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         })
 
     poser_les_extensions(fiches, EXTENSIONS_WP)
+    corriger_les_reseaux(fiches)
 
     if sans_pays:
         dit(f"  {len(sans_pays)} villes hors de tout pays du fond de carte, "
