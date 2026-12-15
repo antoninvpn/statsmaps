@@ -2350,6 +2350,10 @@ LOGOS_CHOISIS = {
     "san-juan": "Logo of Tren Urbano de San Juan.svg",
     "ankara": "Ankara Metro logo.svg",
     "nanchang": "Nanchang_Metro_Logo_Horizontal.png",
+    # Celui de l'autorité, GCRTA (domaine public) : la ligne rouge n'a pas de
+    # logo à elle, et OpenStreetMap ne la relie à aucune fiche Wikidata
+    # (Antonin, 15/12/2026).
+    "cleveland": "Cleveland RTA logo.svg",
 }
 # Les villes qui gardent le « M » même si Wikidata leur donne un logo :
 # le métro d'Abidjan n'a pas encore de logo officiel (Antonin, 15/12/2026).
