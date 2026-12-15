@@ -140,10 +140,12 @@ window.StatsMapsTextes = {
     metro_ses_projets: "En construction (en pointillés sur la carte)",
     metro_station_ouverte_le: "Ouverte le {date}",
     metro_station_ouverte_en: "Ouverte en {date}",
+    metro_station_en_construction: "Station en construction",
 
     /* La légende */
     metro_leg_ville: "Ville avec un métro (son logo, sinon un « M »)",
     metro_leg_station: "Station (quand on zoome)",
+    metro_leg_station_chantier: "Station en construction",
     metro_leg_chantier: "Premier métro en construction",
     metro_leg_pointilles: "Ligne en construction (dans sa couleur, orange si elle est nouvelle)",
     metro_leg_couleurs: "Chaque ligne dans sa couleur officielle",
@@ -331,8 +333,10 @@ window.StatsMapsTextes = {
     metro_ses_projets: "Under construction (dotted on the map)",
     metro_station_ouverte_le: "Opened on {date}",
     metro_station_ouverte_en: "Opened in {date}",
+    metro_station_en_construction: "Station under construction",
     metro_leg_ville: "City with a metro (its logo, otherwise an “M”)",
     metro_leg_station: "Station (when zoomed in)",
+    metro_leg_station_chantier: "Station under construction",
     metro_leg_chantier: "First metro under construction",
     metro_leg_pointilles: "Line under construction (in its colour, orange if new)",
     metro_leg_couleurs: "Each line in its official colour",

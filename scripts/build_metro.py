@@ -224,6 +224,70 @@ def moissonner_chantiers():
             raise RuntimeError("Overpass ne répond pas : relancer plus tard")
 
 
+# LES STATIONS EN CONSTRUCTION (demande d'Antonin, 15/12/2026). Celles qui
+# roulent viennent de la liste des arrêts de chaque ligne ; une ligne en
+# travaux n'en a pas encore, il faut donc les chercher à part. OpenStreetMap
+# les note de plusieurs façons, relevées à Paris : « railway=construction »
+# avec « construction=station », ou « construction:railway=station », ou
+# « construction:public_transport=station ». Beaucoup ne disent pas s'il
+# s'agit d'une gare de métro, de train ou de tramway : on ne gardera (voir
+# stations_en_chantier) que celles posées sur des rails de métro en travaux.
+REQUETE_GARES = """[out:json][timeout:600];
+(
+  nwr["railway"="construction"]["construction"~"^(station|halt|stop)$"]({boite});
+  nwr["construction:railway"~"^(station|halt|stop)$"]({boite});
+  nwr["construction:public_transport"="station"]({boite});
+  nwr["construction:station"="subway"]({boite});
+);
+out tags center;
+"""
+
+
+def moissonner_gares_en_chantier():
+    """Les stations en construction du monde entier, pavé par pavé."""
+    for nom, (s, o, n, e) in PAVES:
+        fichier = f"osm-gares-chantier-{nom}.json"
+        if cache_lire(fichier) is not None:
+            continue
+        req = REQUETE_GARES.format(boite=f"{s},{o},{n},{e}")
+        for essai in range(12):
+            try:
+                d = json.loads(telecharger(OVERPASS_CHANTIERS[essai % 2],
+                               "data=" + urllib.parse.quote(req), essais=1))
+                if "error" in (d.get("remark") or ""):
+                    raise RuntimeError(d["remark"][:100])
+                cache_ecrire(fichier, d)
+                dit(f"  stations en construction {nom} : {len(d.get('elements', []))}")
+                time.sleep(5)
+                break
+            except Exception as ex:
+                dit(f"    … {type(ex).__name__}, nouvel essai")
+                time.sleep(min(90, 10 * (essai + 1)))
+        else:
+            raise RuntimeError("Overpass ne répond pas : relancer plus tard")
+
+
+def lire_gares_en_chantier():
+    """[(lon, lat, nom)] des stations en construction, sans les tramways."""
+    vues, gares = set(), []
+    for nom, _ in PAVES:
+        d = cache_lire(f"osm-gares-chantier-{nom}.json") or {"elements": []}
+        for e in d.get("elements", []):
+            if (e["type"], e["id"]) in vues:
+                continue
+            vues.add((e["type"], e["id"]))
+            t = e.get("tags", {})
+            genre = " ".join(str(t.get(k, "")) for k in (
+                "construction", "construction:railway", "construction:station", "station"))
+            if "tram" in genre or "light_rail" in genre or t.get("tram") == "yes":
+                continue
+            p = e.get("center") or e
+            if p.get("lon") is None:
+                continue
+            gares.append((p["lon"], p["lat"], nom_de_station(t) or ""))
+    return gares
+
+
 def est_un_chantier_de_metro(voie):
     """Un tronçon en travaux de MÉTRO, et non de métro léger ou de tramway
     (l'ancien cache contient encore des « construction=light_rail »)."""
@@ -735,6 +799,55 @@ def stations_de(lignes):
             for g in groupes]
 
 
+# Une station en construction doit être posée sur les rails en travaux (à
+# 250 m près : le point d'une gare est souvent au milieu de son bâtiment) ;
+# à moins de 150 m d'une station ouverte, c'est un quai de plus dans une
+# station qui roule déjà (Saint-Denis Pleyel pour la ligne 14), pas un point
+# de plus à dessiner. Deux points du même nom à moins de 450 m n'en font qu'un.
+GARE_SUR_CHANTIER_M = 250
+GARE_DEJA_OUVERTE_M = 150
+
+
+class IndexDesGares:
+    """Les stations en construction, rangées par carré d'environ 1 km."""
+    def __init__(self, gares):
+        self.cases = {}
+        for g in gares:
+            self.cases.setdefault((int(g[0] * 100), int(g[1] * 100)), []).append(g)
+
+    def dans(self, o, s, e, n):
+        for x in range(int(o * 100) - 1, int(e * 100) + 2):
+            for y in range(int(s * 100) - 1, int(n * 100) + 2):
+                yield from self.cases.get((x, y), ())
+
+
+def stations_en_chantier(chantiers, stations, index):
+    """[[lon, lat, nom, p]] : les stations en construction d'une ville, p
+    étant la position de leur ligne dans « projets » (ou None)."""
+    if not chantiers or index is None:
+        return []
+    tous = [p for c in chantiers for p in c["t"]]
+    o, e = min(p[0] for p in tous), max(p[0] for p in tous)
+    s, n = min(p[1] for p in tous), max(p[1] for p in tous)
+    gardees = []
+    for lon, lat, nom in index.dans(o, s, e, n):
+        sur = [c for c in chantiers
+               if pres_du_trace((lon, lat), c["t"], GARE_SUR_CHANTIER_M)]
+        if not sur:
+            continue
+        if any(distance_km((lon, lat), (st[0], st[1])) * 1000 < GARE_DEJA_OUVERTE_M
+               for st in stations):
+            continue
+        if any((g[2] == nom or not nom) and
+               distance_km((lon, lat), (g[0], g[1])) * 1000 < MEME_STATION_M
+               for g in gardees):
+            continue
+        lignes = [c["p"] for c in sur if c.get("p") is not None]
+        p = max(set(lignes), key=lignes.count) if lignes else None
+        gardees.append([round(lon, 5), round(lat, 5), nom, p])
+    return gardees
+
+
 # Les lignes dont OpenStreetMap ne donne pas la couleur, mais Wikidata si
 # (propriété P465, relevée le 25 novembre 2026).
 COULEURS_WIKIDATA = {
@@ -756,6 +869,8 @@ NOMS_DES_ARRETS = {}
 # Remplis au démarrage : les dates de Wikipédia et de Wikidata.
 EXTENSIONS_WP = []
 INDEX_DES_DATES = None
+# Rempli au démarrage : les stations en construction du monde.
+INDEX_DES_GARES = None
 
 
 def compter_stations(points, proche_m=150.0):
@@ -1304,7 +1419,9 @@ def colorier_les_chantiers(chantiers, lignes):
             for d in chantiers:
                 if not d.get("couleur") or d is c:
                     continue
-                meme_nom = c.get("nom") and c.get("nom") == d.get("nom")
+                # Même ligne : « Ligne 15 Est » colore « Ligne 15 Sud ».
+                meme_nom = c.get("nom") and (nom_de_projet(c["nom"])[0] ==
+                                             nom_de_projet(d.get("nom"))[0])
                 # Un bout de l'un posé sur le tracé de l'autre : les petits
                 # morceaux (aiguillages, quais) longent souvent le tunnel
                 # principal sans en toucher les extrémités.
@@ -1372,18 +1489,56 @@ SENS_DE_VOIE = re.compile(r"^\s*(up|down)\s+|\s+(up|down)( line| track)?\s*$", r
 PROJET_MIN_KM = 1.0
 
 
+# UNE LIGNE, UN NUMÉRO. Les bénévoles d'OpenStreetMap ne nomment pas tous
+# les tronçons d'un même chantier de la même façon : à Paris, « Ligne 15 Sud
+# du Grand Paris Express », « Ligne 15 Est » et « Ligne 15 Ouest » sont une
+# seule ligne, que la fiche listait en trois (remarque d'Antonin, 15/12/2026).
+# On ne garde donc du nom que ce qui va jusqu'au numéro de la ligne
+# (« Ligne 15 »), et deux morceaux de même numéro sont la même ligne.
+#   1. un mot qui veut dire « ligne » ou « métro », puis le numéro ;
+#   2. M7, U5, L9 : une lettre collée au numéro ;
+#   3. en chinois, japonais, coréen : le numéro, puis « ligne » (号线, 線, 호선).
+#   0. une lettre majuscule, puis « line » : « Metro D Line Extension ».
+# Une lettre seule compte comme un numéro : « Ligne C » à Toulouse.
+NUMERO_DE_LIGNE = [
+    re.compile(r"^(.*?(?<![\w-])((?-i:[A-Z]))\s+line)\b", re.I),
+    re.compile(r"^(.*?\b(?:ligne|line|linea|línea|linie|linha|lijn|linje|hat|hattı|"
+               r"métro|metro|subway|u-bahn)\s*(\d{1,3}[a-z]?|(?-i:[A-Z])))(?![\w])", re.I),
+    re.compile(r"^(.*?(?<![\w-])[MUL](\d{1,3}[A-Za-z]?))(?!\w)"),
+    re.compile(r"^(.*?(?<!\d)(\d{1,3})\s*(?:号线|號線|線|线|호선))"),
+]
+
+
+def nom_de_projet(nom):
+    """(clef, nom court) : (« 15 », « Ligne 15 ») pour « Ligne 15 Est » ;
+    (nom, nom) quand aucun numéro de ligne ne se lit dans le nom."""
+    if not nom:
+        return None, None
+    nom = SENS_DE_VOIE.sub("", nom).strip()
+    for motif in NUMERO_DE_LIGNE:
+        m = motif.match(nom)
+        if m:
+            return "n:" + m.group(2).lstrip("0").lower(), m.group(1).strip(" -–—:(")
+    return nom, nom
+
+
 def projets_de_chantier(chantiers):
     """Les chantiers d'une ville, ligne par ligne, pour la fiche :
-    [[nom, couleur, km], …], du plus long au plus court.
+    [[nom, couleur, km], …], du plus long au plus court. Chaque morceau
+    listé reçoit en « p » la position de sa ligne dans ce tableau : c'est ce
+    qui permet, sur la carte, de dessiner en gras toute la ligne cliquée.
 
-    Les morceaux sont regroupés par nom. Un morceau SANS nom rejoint le
-    groupe d'un morceau nommé qu'il touche (de proche en proche) ; s'il ne
-    touche rien, il reste sur la carte mais n'est pas listé."""
+    Les morceaux sont regroupés par numéro de ligne (voir NUMERO_DE_LIGNE),
+    à défaut par nom. Un morceau SANS nom rejoint le groupe d'un morceau
+    nommé qu'il touche (de proche en proche) ; s'il ne touche rien, il reste
+    sur la carte mais n'est pas listé."""
     groupes = {}
-    def nom_propre(n):
-        return SENS_DE_VOIE.sub("", n).strip() if n else None
+    noms_courts = {}
     for c in chantiers:
-        c["_projet"] = nom_propre(c.get("nom"))
+        cle, court = nom_de_projet(c.get("nom"))
+        c["_projet"] = cle
+        if cle:
+            noms_courts.setdefault(cle, []).append(court)
     change = True
     while change:
         change = False
@@ -1402,16 +1557,23 @@ def projets_de_chantier(chantiers):
         if c["_projet"]:
             groupes.setdefault(c["_projet"], []).append(c)
     projets = []
-    for nom, morceaux in groupes.items():
+    for cle, morceaux in groupes.items():
         km = km_des_chantiers([m["t"] for m in morceaux])
         if km < PROJET_MIN_KM:
             continue
         couleurs = [m["couleur"] for m in morceaux if m.get("couleur")]
         couleur = max(set(couleurs), key=couleurs.count) if couleurs else None
-        projets.append([nom, couleur, round(km, 1)])
+        # Le nom court le plus souvent écrit : « Ligne 15 », trois fois.
+        courts = noms_courts[cle]
+        nom = max(set(courts), key=lambda n: (courts.count(n), -len(n)))
+        projets.append([nom, couleur, round(km, 1), cle])
+    projets.sort(key=lambda p: -p[2])
+    position = {p[3]: i for i, p in enumerate(projets)}
     for c in chantiers:
+        if c["_projet"] in position:
+            c["p"] = position[c["_projet"]]
         del c["_projet"]
-    return sorted(projets, key=lambda p: -p[2])
+    return [p[:3] for p in projets]
 
 
 def points_tous_les(trace, pas_m):
@@ -1932,10 +2094,14 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                            min(depuis) if depuis else None)
         for l in lignes:
             del l["_arrets"]
+        futures = stations_en_chantier(chantiers, stations_ville, INDEX_DES_GARES)
         poids_total += ecrire(os.path.join(SORTIE, "villes", s + ".json"),
                               {"s": s, "lignes": lignes, "chantiers": chantiers,
                                "projets": projets,
-                               "stations": stations_ville})
+                               "stations": stations_ville,
+                               # Les stations en construction : [lon, lat,
+                               # nom, position de leur ligne dans projets].
+                               "futures": futures})
 
         # Les chantiers d'une ville qui n'a pas encore de métro : c'est son
         # premier, et la carte l'annonce en orange.
@@ -2243,6 +2409,10 @@ if __name__ == "__main__":
     moissonner_chantiers()
     relations, voies = lire_moisson()
     dit(f"  {len(relations)} lignes et {len(voies)} tronçons en construction")
+
+    dit("→ OpenStreetMap : les stations en construction")
+    moissonner_gares_en_chantier()
+    INDEX_DES_GARES = IndexDesGares(lire_gares_en_chantier())
 
     dit("→ OpenStreetMap : le nom des stations")
     NOMS_DES_ARRETS.update(moissonner_arrets(relations))

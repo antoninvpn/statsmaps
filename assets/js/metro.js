@@ -553,10 +553,54 @@
       },
     }, sousLesNoms);
 
+    /* Les mêmes, pour une ligne EN CONSTRUCTION (demande d'Antonin,
+       15/12/2026) : survolée, elle s'épaissit ; choisie, elle passe en gras,
+       toujours en pointillés, sur un liseré blanc. */
+    carte.addLayer({
+      id: "chantier-surbrillance", type: "line", source: "chantiers",
+      filter: ["==", ["get", "id"], ""],
+      layout: { "line-cap": "butt", "line-join": "round" },
+      paint: {
+        "line-color": ["get", "couleur"],
+        "line-width": epaisseurDesLignes(2.4),
+        "line-opacity": 0.45,
+        "line-dasharray": [1.5, 1.3],
+      },
+    }, sousLesNoms);
+    carte.addLayer({
+      id: "chantier-choisi-lisere", type: "line", source: "chantiers",
+      filter: ["==", ["get", "id"], ligneChoisie || ""],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": "#ffffff",
+        "line-width": epaisseurDesLignes(3.4),
+        "line-opacity": apparitionDesLignes(),
+      },
+    }, sousLesNoms);
+    carte.addLayer({
+      id: "chantier-choisi", type: "line", source: "chantiers",
+      filter: ["==", ["get", "id"], ligneChoisie || ""],
+      layout: { "line-cap": "butt", "line-join": "round" },
+      paint: {
+        "line-color": ["get", "couleur"],
+        "line-width": epaisseurDesLignes(2.4),
+        "line-opacity": apparitionDesLignes(),
+        "line-dasharray": [1.5, 1.3],
+      },
+    }, sousLesNoms);
+
     /* Une bande invisible et large autour de chaque ligne : on n'a pas besoin
-       de viser le trait de 3 pixels au pixel près pour cliquer dessus. */
+       de viser le trait de 3 pixels au pixel près pour cliquer dessus. Les
+       chantiers ont la leur ; seuls ceux qu'on sait rattacher à une ligne
+       de la fiche (« Ligne 15 ») sont cliquables. */
     carte.addLayer({
       id: "lignes-clic", type: "line", source: "traces", minzoom: ZOOM_LIGNES,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": "#000000", "line-width": 18, "line-opacity": 0 },
+    });
+    carte.addLayer({
+      id: "chantiers-clic", type: "line", source: "chantiers", minzoom: ZOOM_LIGNES,
+      filter: ["!=", ["get", "id"], ""],
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": "#000000", "line-width": 18, "line-opacity": 0 },
     });
@@ -604,7 +648,8 @@
   }
 
   /* Les stations, par-dessus les lignes : un point blanc cerclé de noir, comme
-     sur un plan de métro, plus gros quand plusieurs lignes s'y croisent. */
+     sur un plan de métro, plus gros quand plusieurs lignes s'y croisent.
+     Une station en construction est cerclée de l'orange des chantiers. */
   function ajouterStations(satellite) {
     var correspondance = [">", ["get", "nb"], 1];
     carte.addLayer({
@@ -615,9 +660,12 @@
           13, ["case", correspondance, 4.6, 3.2],
           16, ["case", correspondance, 8, 6]],
         "circle-color": "#ffffff",
-        "circle-stroke-color": "#16191d",
+        "circle-stroke-color": ["case", ["==", ["get", "futur"], 1],
+          COULEUR_CHANTIER, "#16191d"],
         "circle-stroke-width": ["interpolate", ["linear"], ["zoom"],
-          ZOOM_STATIONS, 0.6, 13, 1.4, 16, 2.2],
+          ZOOM_STATIONS, ["case", ["==", ["get", "futur"], 1], 1, 0.6],
+          13, ["case", ["==", ["get", "futur"], 1], 2.2, 1.4],
+          16, ["case", ["==", ["get", "futur"], 1], 3.2, 2.2]],
         "circle-opacity": ["interpolate", ["linear"], ["zoom"],
           ZOOM_STATIONS, 0, ZOOM_STATIONS + 0.5, 1],
         "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"],
@@ -810,14 +858,29 @@
       (d.stations || []).forEach(function (s, i) {
         stations.push({
           type: "Feature",
-          properties: { nom: s[2], nb: s[3].length, ville: slug, i: i },
+          properties: { nom: s[2], nb: s[3].length, ville: slug, i: i, futur: 0 },
           geometry: { type: "Point", coordinates: [s[0], s[1]] },
         });
       });
+      /* Les stations en construction : [lon, lat, nom, position de leur
+         ligne dans « projets »]. Même couche que les autres, cerclées
+         d'orange au lieu de noir. */
+      (d.futures || []).forEach(function (s, i) {
+        stations.push({
+          type: "Feature",
+          properties: { nom: s[2] || "", nb: 1, ville: slug, i: i, futur: 1 },
+          geometry: { type: "Point", coordinates: [s[0], s[1]] },
+        });
+      });
+      /* Un chantier rattaché à une ligne de la fiche porte l'identifiant
+         « paris/c0 » : c'est lui qui le rend cliquable. */
       (d.chantiers || []).forEach(function (c) {
         chantiers.push({
           type: "Feature",
-          properties: { couleur: c.couleur || COULEUR_CHANTIER, ville: slug },
+          properties: {
+            couleur: c.couleur || COULEUR_CHANTIER, ville: slug,
+            id: c.p !== undefined && c.p !== null ? slug + "/c" + c.p : "",
+          },
           geometry: { type: "LineString", coordinates: c.t },
         });
       });
@@ -851,31 +914,48 @@
     });
     carte.on("click", "stations", function (e) {
       var f = e.features && e.features[0];
-      if (f) ouvrirStation(f.properties.ville, f.properties.i);
+      if (f) ouvrirStation(f.properties.ville, f.properties.i, f.properties.futur === 1);
     });
     /* Un clic sur une ligne la dessine en gras, d'un bout à l'autre, et ouvre
        la fiche de sa ville (quand on est zoomé, la pastille de la ville est
        souvent hors de l'écran). Là où plusieurs lignes partagent les mêmes
        rails, cliquer de nouveau au même endroit passe à la suivante. */
-    carte.on("mouseenter", "lignes-clic", function () {
-      carte.getCanvas().style.cursor = "pointer";
+    /* Les lignes ouvertes et les lignes en construction ont chacune leur
+       bande de clic : on les interroge ensemble, les ouvertes d'abord. */
+    function lignesSous(point) {
+      var ids = [];
+      ["lignes-clic", "chantiers-clic"].forEach(function (couche) {
+        carte.queryRenderedFeatures(point, { layers: [couche] }).forEach(function (f) {
+          if (f.properties.id && ids.indexOf(f.properties.id) < 0) ids.push(f.properties.id);
+        });
+      });
+      return ids;
+    }
+    var lignesSurvolees = false;
+    carte.on("mousemove", function (e) {
+      if (carte.getZoom() < ZOOM_LIGNES) {
+        if (lignesSurvolees) { lignesSurvolees = false; surbrillance(null); }
+        return;
+      }
+      var ids = lignesSous(e.point);
+      if (ids.length) {
+        lignesSurvolees = true;
+        carte.getCanvas().style.cursor = "pointer";
+        surbrillance(ids[0]);
+      } else if (lignesSurvolees) {
+        lignesSurvolees = false;
+        /* Une station ou un logo garde sa main de clic. */
+        var dessus = carte.queryRenderedFeatures(e.point, { layers: ["stations", "villes"] });
+        if (!dessus.length) carte.getCanvas().style.cursor = "";
+        surbrillance(null);
+      }
     });
-    carte.on("mousemove", "lignes-clic", function (e) {
-      var f = e.features && e.features[0];
-      if (f) surbrillance(f.properties.id);
-    });
-    carte.on("mouseleave", "lignes-clic", function () {
-      carte.getCanvas().style.cursor = "";
-      surbrillance(null);
-    });
-    carte.on("click", "lignes-clic", function (e) {
+    carte.on("click", function (e) {
+      if (carte.getZoom() < ZOOM_LIGNES) return;
       /* Une station ou un logo sous le doigt passe avant la ligne. */
       var dessus = carte.queryRenderedFeatures(e.point, { layers: ["stations", "villes"] });
       if (dessus.length) return;
-      var ids = [];
-      (e.features || []).forEach(function (f) {
-        if (ids.indexOf(f.properties.id) < 0) ids.push(f.properties.id);
-      });
+      var ids = lignesSous(e.point);
       if (!ids.length) return;
       var suivante = ids[(ids.indexOf(ligneChoisie) + 1) % ids.length];
       var ville = suivante.split("/")[0];
@@ -895,7 +975,7 @@
       /* MapLibre continue de « voir » une couche rendue totalement
          transparente : sans ce tri, un clic dans le vide au-dessus d'un tracé
          d'aperçu invisible ne refermerait jamais la fiche. */
-      var couches = ["villes", "lignes", "lignes-clic", "chantiers", "stations"];
+      var couches = ["villes", "lignes", "lignes-clic", "chantiers", "chantiers-clic", "stations"];
       if (carte.getZoom() < ZOOM_LIGNES + 0.4) couches.push("apercu");
       var dessus = carte.queryRenderedFeatures(e.point, { layers: couches });
       if (dessus.length) return;
@@ -905,8 +985,9 @@
     });
   }
 
-  function ouvrirStation(slug, i) {
+  function ouvrirStation(slug, i, future) {
     var d = traces[slug];
+    if (future) { ouvrirStationFuture(d, i); return; }
     var s = d && d.stations && d.stations[i];
     if (!s) return;
     if (bulle) bulle.remove();
@@ -922,6 +1003,24 @@
             echapper(l.couleur) + ";color:" + texteSurCouleur(l.couleur) + '">' +
             echapper(l.ref || l.nom || "") + "</span>";
         }).join("") + "</div>")
+      .addTo(carte);
+  }
+
+  /* Une station en construction : son nom, « en construction », et la
+     ligne en travaux qui la desservira, dans sa couleur. */
+  function ouvrirStationFuture(d, i) {
+    var s = d && d.futures && d.futures[i];
+    if (!s) return;
+    if (bulle) bulle.remove();
+    var projet = s[3] !== null && s[3] !== undefined && d.projets ? d.projets[s[3]] : null;
+    var couleur = (projet && projet[1]) || COULEUR_CHANTIER;
+    bulle = new maplibregl.Popup({ closeButton: false, offset: 10, maxWidth: "260px" })
+      .setLngLat([s[0], s[1]])
+      .setHTML((s[2] ? '<div class="popup__nom">' + echapper(s[2]) + "</div>" : "") +
+        '<div class="station__date">' + echapper(t("metro_station_en_construction")) + "</div>" +
+        (projet ? '<div class="station__lignes"><span class="ligne-metro__pastille" style="background:' +
+          echapper(couleur) + ";color:" + texteSurCouleur(couleur) + '">' +
+          echapper(projet[0]) + "</span></div>" : ""))
       .addTo(carte);
   }
 
@@ -1161,8 +1260,10 @@
        sinon (Berlin, Essen : rails en travaux sans nom), une simple phrase. */
     if (d && d.projets && d.projets.length) {
       h.push('<li class="separation">' + echapper(t("metro_ses_projets")) + "</li>");
-      d.projets.forEach(function (p) {
-        h.push('<li class="chantier-metro">' +
+      d.projets.forEach(function (p, i) {
+        var id = v.s + "/c" + i;
+        h.push('<li class="chantier-metro' + (id === ligneChoisie ? " est-choisi" : "") +
+          '" data-ligne="' + echapper(id) + '">' +
           '<span class="chantier-metro__trait" style="color:' +
           echapper(p[1] || COULEUR_CHANTIER) + '"></span>' +
           '<span class="nom">' + echapper(p[0]) + "</span>" +
@@ -1276,16 +1377,17 @@
 
   function surbrillance(id) {
     ligneSurvolee = id;
-    if (carte.getLayer("ligne-surbrillance")) {
-      carte.setFilter("ligne-surbrillance", ["==", ["get", "id"], id || ""]);
-    }
+    ["ligne-surbrillance", "chantier-surbrillance"].forEach(function (couche) {
+      if (carte.getLayer(couche)) carte.setFilter(couche, ["==", ["get", "id"], id || ""]);
+    });
   }
 
   /* Dessine une ligne en gras (null : plus aucune) et la marque dans le
      panneau, en la faisant défiler jusqu'à elle si elle est hors de vue. */
   function choisirLigne(id) {
     ligneChoisie = id || null;
-    ["ligne-choisie", "ligne-choisie-lisere"].forEach(function (couche) {
+    ["ligne-choisie", "ligne-choisie-lisere", "chantier-choisi",
+     "chantier-choisi-lisere"].forEach(function (couche) {
       if (carte && carte.getLayer(couche)) {
         carte.setFilter(couche, ["==", ["get", "id"], ligneChoisie || ""]);
       }
@@ -1302,10 +1404,20 @@
     var morceaux = id.split("/");
     var d = traces[morceaux[0]];
     if (!d) return;
-    var l = d.lignes[Number(morceaux[1])];
-    if (!l) return;
+    /* « paris/c0 » : une ligne en construction, faite de tous les
+       chantiers qui portent ce numéro. */
+    var tracesDeLaLigne;
+    if (morceaux[1].charAt(0) === "c") {
+      var p = Number(morceaux[1].slice(1));
+      tracesDeLaLigne = (d.chantiers || []).filter(function (c) { return c.p === p; })
+        .map(function (c) { return c.t; });
+    } else {
+      var l = d.lignes[Number(morceaux[1])];
+      tracesDeLaLigne = l ? l.t : [];
+    }
+    if (!tracesDeLaLigne.length) return;
     var b = new maplibregl.LngLatBounds();
-    l.t.forEach(function (trace) {
+    tracesDeLaLigne.forEach(function (trace) {
       trace.forEach(function (p) { b.extend(p); });
     });
     carte.fitBounds(b, { padding: margesDuCadrage(), maxZoom: 14 });
@@ -1351,6 +1463,9 @@
         echapper(t("metro_leg_pointilles")) + "</div>" +
       '<div class="legende__ligne"><span class="legende__station"></span>' +
         echapper(t("metro_leg_station")) + "</div>" +
+      '<div class="legende__ligne"><span class="legende__station legende__station--chantier"' +
+        ' style="border-color:' + COULEUR_CHANTIER + '"></span>' +
+        echapper(t("metro_leg_station_chantier")) + "</div>" +
       '<div class="legende__note">' + echapper(t("metro_leg_zoom")) + "</div>";
   }
 

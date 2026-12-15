@@ -1539,9 +1539,10 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 }
 
 /* Les lignes en construction de la fiche : un petit trait en pointillés,
-   comme sur la carte, de la couleur de la ligne (orange si elle est neuve). */
-.classement .chantier-metro { gap: 9px; cursor: default; }
-.classement .chantier-metro:hover { background: none; }
+   comme sur la carte, de la couleur de la ligne (orange si elle est neuve).
+   Cliquables comme les autres : la ligne passe en gras sur la carte. */
+.classement .chantier-metro { gap: 9px; }
+.classement .chantier-metro.est-choisi .nom { font-weight: 600; }
 .chantier-metro__trait {
   flex: 0 0 auto;
   width: 22px;
@@ -1607,6 +1608,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   background: #fff;
   border: 1.5px solid #16191d;
 }
+/* Une station en construction : cerclée d'orange (couleur posée par metro.js). */
+.legende__station--chantier { border-width: 2px; }
 .legende__trait {
   flex: 0 0 auto;
   width: 18px;
