@@ -138,6 +138,8 @@ window.StatsMapsTextes = {
     metro_ses_lignes: "Ses lignes, dans leur couleur officielle",
     metro_ses_chantiers: "Des tronçons sont en construction (en pointillés sur la carte).",
     metro_ses_projets: "En construction (en pointillés sur la carte)",
+    metro_station_ouverte_le: "Ouverte le {date}",
+    metro_station_ouverte_en: "Ouverte en {date}",
 
     /* La légende */
     metro_leg_ville: "Ville avec un métro (son logo, sinon un « M »)",
@@ -146,7 +148,7 @@ window.StatsMapsTextes = {
     metro_leg_pointilles: "Ligne en construction (dans sa couleur, orange si elle est nouvelle)",
     metro_leg_couleurs: "Chaque ligne dans sa couleur officielle",
     metro_leg_zoom: "Zoome pour voir les tracés au détail près, station par station.",
-    metro_source: "Tracés, couleurs, stations : OpenStreetMap · Noms, ouverture, fréquentation : Wikidata · Logos : Wikimedia Commons · Photos satellite et noms des lieux : Esri",
+    metro_source: "Tracés, couleurs, stations : OpenStreetMap · Noms, ouverture, fréquentation, dates des stations : Wikidata · Dernière extension, stations de Sydney : Wikipédia · Logos : Wikimedia Commons · Photos satellite et noms des lieux : Esri",
 
     /* --- La carte des entreprises cotées ------------------------------------
        Des points sur les sièges, et un panneau de cases à cocher : les
@@ -327,13 +329,15 @@ window.StatsMapsTextes = {
     metro_ses_lignes: "Its lines, in their official colours",
     metro_ses_chantiers: "Some sections are under construction (dotted on the map).",
     metro_ses_projets: "Under construction (dotted on the map)",
+    metro_station_ouverte_le: "Opened on {date}",
+    metro_station_ouverte_en: "Opened in {date}",
     metro_leg_ville: "City with a metro (its logo, otherwise an “M”)",
     metro_leg_station: "Station (when zoomed in)",
     metro_leg_chantier: "First metro under construction",
     metro_leg_pointilles: "Line under construction (in its colour, orange if new)",
     metro_leg_couleurs: "Each line in its official colour",
     metro_leg_zoom: "Zoom in to see the lines in detail, station by station.",
-    metro_source: "Lines, colours, stations: OpenStreetMap · Names, opening, ridership: Wikidata · Logos: Wikimedia Commons · Satellite imagery and place names: Esri",
+    metro_source: "Lines, colours, stations: OpenStreetMap · Names, opening, ridership, station dates: Wikidata · Last expansion, Sydney stations: Wikipedia · Logos: Wikimedia Commons · Satellite imagery and place names: Esri",
 
     /* La carte des entreprises cotées */
     bourse_titre: "Listed companies",

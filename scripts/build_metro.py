@@ -753,6 +753,9 @@ COULEURS_WIKIDATA = {
 
 # Rempli au démarrage par moissonner_arrets().
 NOMS_DES_ARRETS = {}
+# Remplis au démarrage : les dates de Wikipédia et de Wikidata.
+EXTENSIONS_WP = []
+INDEX_DES_DATES = None
 
 
 def compter_stations(points, proche_m=150.0):
@@ -1512,6 +1515,274 @@ def assembler(reseaux, chantiers, lieux):
 
 # --- Étape 7 : écrire les fichiers du site -------------------------------
 
+# --- Les dates : ouverture, dernière extension, ouverture des stations ------
+#
+# Décision d'Antonin (15/12/2026) : l'année de la DERNIÈRE EXTENSION de chaque
+# métro vient de Wikipédia, « List of metro systems » (colonnes « Service
+# opened » et « Last expanded ») : aucune autre source ne la donne. La page
+# est lue par l'API de Wikipédia (le texte source, pas le HTML), une seule
+# fois, puis gardée dans le cache.
+#
+# La date d'ouverture de chaque STATION vient de Wikidata (P1619), sauf pour
+# les villes de STATIONS_WIKIPEDIA, où une liste de Wikipédia fait foi. Pour
+# une ligne de train devenue métro, Wikidata donne la date de la GARE
+# (Campsie, à Sydney : 1895) : une date plus ancienne que le premier métro de
+# la ville n'est donc pas affichée.
+
+WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php"
+LISTE_DES_METROS = "List_of_metro_systems"
+
+# Ville du site (son slug) -> page Wikipédia dont un tableau a une colonne
+# « Opened ». Antonin en ajoutera d'autres.
+STATIONS_WIKIPEDIA = {
+    "sydney": "List_of_Sydney_Metro_stations",
+}
+
+MOIS_ANGLAIS = {m: i + 1 for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july",
+     "august", "september", "october", "november", "december"])}
+
+
+def wikitexte(page):
+    nom = "wp-" + slug(page) + ".json"
+    d = cache_lire(nom)
+    if d is None:
+        url = (WIKIPEDIA_API + "?action=parse&format=json&formatversion=2"
+               "&prop=wikitext&page=" + urllib.parse.quote(page))
+        d = json.loads(telecharger(url))["parse"]["wikitext"]
+        cache_ecrire(nom, d)
+        time.sleep(1)
+    return d
+
+
+def texte_brut(cellule):
+    """Le texte lisible d'une cellule de tableau Wikipédia : sans notes, sans
+    modèles, les liens réduits à ce qu'ils affichent."""
+    t = re.sub(r"<!--.*?-->", "", cellule, flags=re.S)
+    t = re.sub(r"<ref[^>/]*/>", "", t)
+    t = re.sub(r"<ref[^>]*>.*?</ref>", "", t, flags=re.S)
+    # Les modèles, du plus intérieur au plus extérieur. On garde le contenu
+    # de ceux qui affichent une valeur ; les autres (notes, icônes) partent.
+    def modele(m):
+        parts = m.group(1).split("|")
+        nom = parts[0].strip().lower()
+        if nom in ("date table sorting", "dts", "flag", "flagcountry", "flagu") and len(parts) > 1:
+            return parts[1]
+        return ""
+    avant = None
+    while avant != t:
+        avant = t
+        t = re.sub(r"\{\{([^{}]*)\}\}", modele, t)
+    t = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"<[^>]+>", "", t)
+    return t.strip()
+
+
+def tableau_wikipedia(texte, colonne):
+    """Les lignes du premier tableau qui a la colonne `colonne` (début de son
+    titre, sans casse) : une liste de listes de cellules brutes. Les cellules
+    étalées sur plusieurs lignes (rowspan) sont recopiées dans chacune."""
+    for bloc in re.findall(r"\{\|.*?\n\|\}", texte, flags=re.S):
+        rangees = re.split(r"\n\|-[^\n]*", bloc)
+        entete = [texte_brut(re.sub(r"^[^|\[]*=[^|\[]*\|", "", c)).lower()
+                  for c in re.split(r"\n!|!!", rangees[0])[1:]]
+        entete = [re.sub(r"\s+", " ", c) for c in entete]
+        if not any(c.startswith(colonne) for c in entete):
+            continue
+        lignes, etales = [], {}
+        for r in rangees[1:]:
+            cellules = []
+            for morceau in re.split(r"\n(?=[|!])", "\n" + r.strip()):
+                morceau = morceau.strip()
+                if not morceau or morceau.startswith("|}"):
+                    continue
+                if morceau[0] in "|!":
+                    cellules += re.split(r"\|\||!!", morceau[1:])
+                elif cellules:
+                    cellules[-1] += "\n" + morceau
+            ligne = []
+            for c in cellules:
+                while len(ligne) in etales:
+                    reste, valeur = etales[len(ligne)]
+                    ligne.append(valeur)
+                    etales[len(ligne) - 1] = (reste - 1, valeur)
+                    if reste - 1 <= 0:
+                        del etales[len(ligne) - 1]
+                # « rowspan="3" | contenu », « style="…" | contenu »
+                m = re.match(r'^\s*([^|\[{]*=[^|\[{]*)\|(?!\|)(.*)$', c, flags=re.S)
+                attributs, contenu = (m.group(1), m.group(2)) if m else ("", c)
+                n = re.search(r'rowspan\s*=\s*"?(\d+)', attributs)
+                if n and int(n.group(1)) > 1:
+                    etales[len(ligne)] = (int(n.group(1)) - 1, contenu)
+                ligne.append(contenu)
+            while len(ligne) in etales:
+                reste, valeur = etales[len(ligne)]
+                ligne.append(valeur)
+                etales[len(ligne) - 1] = (reste - 1, valeur)
+                if reste - 1 <= 0:
+                    del etales[len(ligne) - 1]
+            if ligne:
+                lignes.append(ligne)
+        return entete, lignes
+    return [], []
+
+
+def annee_de(cellule):
+    m = re.search(r"\b(1[89]\d\d|20\d\d)\b", texte_brut(cellule))
+    return int(m.group(1)) if m else None
+
+
+def extensions_selon_wikipedia():
+    """[{nom, ville, ouverture, extension}] d'après « List of metro systems »."""
+    entete, lignes = tableau_wikipedia(wikitexte(LISTE_DES_METROS), "service")
+    if not entete:
+        dit("  ! tableau introuvable dans « List of metro systems »")
+        return []
+    col = {c: i for i, c in enumerate(entete)}
+    i_nom, i_ville = col.get("name", 0), col.get("city", 1)
+    i_ouv = next(i for c, i in col.items() if c.startswith("service"))
+    i_ext = next(i for c, i in col.items() if c.startswith("last"))
+    sortie = []
+    for l in lignes:
+        if len(l) <= max(i_ext, i_ville):
+            continue
+        sortie.append({"nom": texte_brut(l[i_nom]), "ville": texte_brut(l[i_ville]),
+                       "ouverture": annee_de(l[i_ouv]), "extension": annee_de(l[i_ext])})
+    return sortie
+
+
+def comparable(nom):
+    """« Sydney Metro », « métro de Sydney » -> « sydney » ; pour comparer
+    des noms de métro ou de station écrits de façons différentes."""
+    t = " " + slug(nom).replace("-", " ") + " "
+    for mot in ("metro", "subway", "underground", "metropolitano", "metropolitana",
+                "metropolitain", "station", "railway", "line", "light", "rail",
+                "the", "de", "di", "do", "du", "of", "le", "la", "u", "bahn"):
+        t = t.replace(" " + mot + " ", " ")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def poser_les_extensions(fiches, lignes_wp):
+    """Ajoute « ext » (année de la dernière extension, 0 s'il n'y en a jamais
+    eu) à chaque réseau des villes que Wikipédia connaît."""
+    par_ville = {}
+    for l in lignes_wp:
+        par_ville.setdefault(comparable(l["ville"]), []).append(l)
+    trouves = 0
+    for f in fiches:
+        candidats = []
+        for n in set((f.get("n") or {}).values()):
+            candidats += par_ville.get(comparable(n), [])
+        if not candidats:
+            continue
+        uniques = {id(c): c for c in candidats}.values()
+        for s2 in f["sys"]:
+            noms = {comparable(n) for n in (s2.get("n") or {}).values()}
+            choix = [c for c in uniques if comparable(c["nom"]) in noms]
+            if not choix and len(f["sys"]) == 1 and len(uniques) == 1:
+                choix = list(uniques)
+            if len(choix) == 1:
+                c = choix[0]
+                s2["ext"] = c["extension"] or 0
+                if not s2.get("depuis"):
+                    s2["depuis"] = c["ouverture"]
+                trouves += 1
+    dit(f"  {trouves} réseaux datés par Wikipédia (dernière extension)")
+
+
+def dates_des_stations_wikidata():
+    """[(lon, lat, nom, date, précision)] des stations de métro de Wikidata
+    qui ont une date d'ouverture officielle (P1619)."""
+    lignes = sparql("""
+SELECT ?s ?coord ?date ?precision ?nom WHERE {
+  ?s wdt:P31 wd:Q928830 ; wdt:P625 ?coord ;
+     p:P1619/psv:P1619 [ wikibase:timeValue ?date ; wikibase:timePrecision ?precision ] .
+  OPTIONAL { ?s rdfs:label ?nom . FILTER(LANG(?nom) = "en") }
+}""", "wd-stations-dates.json")
+    sortie = []
+    for b in lignes:
+        m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", b["coord"]["value"])
+        if not m:
+            continue
+        sortie.append((float(m.group(1)), float(m.group(2)), b.get("nom", {}).get("value", ""),
+                       b["date"]["value"][:10], int(b["precision"]["value"])))
+    dit(f"  {len(sortie)} stations datées dans Wikidata")
+    return sortie
+
+
+def date_lisible(iso, precision):
+    """« 2026-10-30 » (au jour), « 1896-12 » (au mois) ou « 1896 » (à l'an)."""
+    if precision >= 11:
+        return iso
+    if precision == 10:
+        return iso[:7]
+    return iso[:4]
+
+
+def nom_de_quai_retire(nom):
+    """« Central, Platform 26 », « Gadigal 2 » -> « Central », « Gadigal »."""
+    nom = re.sub(r",\s*(platform|quai|voie|track).*$", "", nom or "", flags=re.I)
+    return re.sub(r"\s+\d+$", "", nom).strip()
+
+
+class IndexDesStations:
+    """Les stations datées de Wikidata, rangées par carré de ~1 km pour
+    retrouver vite celles qui sont proches d'un point."""
+    def __init__(self, stations):
+        self.cases = {}
+        for st in stations:
+            self.cases.setdefault((round(st[0] * 100), round(st[1] * 100)), []).append(st)
+
+    def proches(self, lon, lat):
+        x, y = round(lon * 100), round(lat * 100)
+        for i in (-1, 0, 1):
+            for j in (-1, 0, 1):
+                yield from self.cases.get((x + i, y + j), ())
+
+
+def dater_les_stations(slug_ville, stations, index, premier_metro):
+    """Ajoute la date d'ouverture en 5e case de chaque station, ou None."""
+    # 1. La liste de Wikipédia de la ville, si Antonin en a donné une.
+    selon_wp = {}
+    page = STATIONS_WIKIPEDIA.get(slug_ville)
+    if page:
+        entete, lignes = tableau_wikipedia(wikitexte(page), "opened")
+        i_date = next((i for i, c in enumerate(entete) if c.startswith("opened")), None)
+        for l in lignes:
+            if i_date is None or len(l) <= i_date:
+                continue
+            m = re.search(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", texte_brut(l[i_date]))
+            if m and m.group(2).lower() in MOIS_ANGLAIS:
+                iso = "%s-%02d-%02d" % (m.group(3), MOIS_ANGLAIS[m.group(2).lower()], int(m.group(1)))
+                selon_wp[comparable(texte_brut(l[0]).rstrip("§*†‡ "))] = iso
+        if not selon_wp:
+            dit(f"  ! {page} : aucune date de station lue")
+    for s in stations:
+        nom = comparable(nom_de_quai_retire(s[2]))
+        date = selon_wp.get(nom) if nom else None
+        if date is None:
+            # 2. Wikidata : la station la plus proche, à moins de 300 m, et
+            #    de même nom quand les deux sont en lettres latines.
+            meilleur = None
+            for lon, lat, nom_wd, iso, precision in index.proches(s[0], s[1]):
+                d = distance_km((s[0], s[1]), (lon, lat)) * 1000
+                if d > 300:
+                    continue
+                n_wd = comparable(nom_wd)
+                if nom and n_wd and est_latin(s[2]) and est_latin(nom_wd):
+                    if not (nom == n_wd or nom in n_wd or n_wd in nom) and d > 100:
+                        continue
+                if meilleur is None or d < meilleur[0]:
+                    meilleur = (d, date_lisible(iso, precision))
+            if meilleur:
+                date = meilleur[1]
+            # Plus ancienne que le premier métro : la date de la gare.
+            if date and premier_metro and int(date[:4]) < premier_metro:
+                date = None
+        s.append(date)
+    return sum(1 for s in stations if s[4])
+
+
 def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
     """Écrit data/metro/monde.json et un fichier par ville."""
     pays_dessines = charger_pays()
@@ -1646,6 +1917,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 s += "-2"
         slugs_pris[s] = True
         stations_ville = stations_de(lignes)
+        dater_les_stations(s, stations_ville, INDEX_DES_DATES,
+                           min(depuis) if depuis else None)
         for l in lignes:
             del l["_arrets"]
         poids_total += ecrire(os.path.join(SORTIE, "villes", s + ".json"),
@@ -1682,6 +1955,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                                    sorted(systemes, key=lambda x: -(x["km"] or 0))
                                    if s2["_qid"]]},
         })
+
+    poser_les_extensions(fiches, EXTENSIONS_WP)
 
     if sans_pays:
         dit(f"  {len(sans_pays)} villes hors de tout pays du fond de carte, "
@@ -1943,6 +2218,11 @@ if __name__ == "__main__":
     dit(f"  {len(lieux)} villes candidates")
 
     villes = assembler(reseaux, chantiers, lieux)
+
+    dit("→ Wikipédia et Wikidata : dernière extension, ouverture des stations")
+    EXTENSIONS_WP[:] = extensions_selon_wikipedia()
+    dit(f"  {len(EXTENSIONS_WP)} métros dans « List of metro systems »")
+    INDEX_DES_DATES = IndexDesStations(dates_des_stations_wikidata())
 
     dit("→ Wikidata : les noms en treize langues, le pays, l'ouverture")
     etat_villes = etat_civil_des_villes(

@@ -142,6 +142,32 @@
     return valeur ? String(valeur) : "—";
   }
 
+  /* « 2019–2026 » : l'ouverture et la dernière extension d'un métro, selon
+     Wikipédia. « 1896– » : jamais prolongé depuis (Glasgow). Sans donnée de
+     Wikipédia, l'année d'ouverture seule. */
+  function anneesDuReseau(s) {
+    if (!s.depuis) return "";
+    if (s.ext === undefined || s.ext === null) return annee(s.depuis);
+    return s.depuis + "–" + (s.ext && s.ext > s.depuis ? s.ext : "");
+  }
+
+  /* La date d'ouverture d'une station : « 2026-10-30 », « 1896-12 » ou
+     « 1896 », écrite dans la langue de la page (« 30 octobre 2026 »). */
+  function dateDOuverture(iso) {
+    if (!iso) return "";
+    var p = String(iso).split("-").map(Number);
+    if (p.length === 1) return t("metro_station_ouverte_en").replace("{date}", String(p[0]));
+    var options = { year: "numeric", month: "long", timeZone: "UTC" };
+    if (p.length === 3) options.day = "numeric";
+    var texte;
+    try {
+      texte = new Intl.DateTimeFormat(langue, options)
+        .format(new Date(Date.UTC(p[0], p[1] - 1, p[2] || 1)));
+    } catch (e) { texte = iso; }
+    return t(p.length === 3 ? "metro_station_ouverte_le" : "metro_station_ouverte_en")
+      .replace("{date}", texte);
+  }
+
   function sansAccents(texte) {
     return String(texte || "")
       .normalize("NFD")
@@ -890,6 +916,7 @@
     bulle = new maplibregl.Popup({ closeButton: false, offset: 10, maxWidth: "260px" })
       .setLngLat([s[0], s[1]])
       .setHTML((s[2] ? '<div class="popup__nom">' + echapper(s[2]) + "</div>" : "") +
+        (s[4] ? '<div class="station__date">' + echapper(dateDOuverture(s[4])) + "</div>" : "") +
         '<div class="station__lignes">' + lignes.map(function (l) {
           return '<span class="ligne-metro__pastille" style="background:' +
             echapper(l.couleur) + ";color:" + texteSurCouleur(l.couleur) + '">' +
@@ -1110,7 +1137,7 @@
 
     (v.sys || []).forEach(function (s) {
       h.push('<p class="fiche__reseau">' + echapper(nomTraduit(s.n)) +
-        (s.depuis ? ' <span class="fiche__annee">' + annee(s.depuis) + "</span>" : "") +
+        (s.depuis ? ' <span class="fiche__annee">' + echapper(anneesDuReseau(s)) + "</span>" : "") +
         "</p>");
     });
     (v.futur || []).forEach(function (s) {
