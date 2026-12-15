@@ -2038,6 +2038,29 @@ METROS_CHOISIS = {
     "dusseldorf": "Q661002", "essen": "Q203252", "bochum": "Q526306",
     "bielefeld": "Q574488",
 }
+# Les logos choisis à la main sur Wikimedia Commons, pour les villes dont
+# Wikidata ne donne aucun logo (relevé le 15/12/2026, demande d'Antonin).
+# Seulement des fichiers LIBRES de Commons : les logos de l'encadré de
+# Wikipédia en anglais sont presque tous « non libres », hébergés là au seul
+# titre d'une exception que Wikipédia s'accorde, et ne peuvent pas être
+# repris sur le site. Ville (slug) -> nom du fichier sur Commons.
+LOGOS_CHOISIS = {
+    "glasgow": "Glasgow Subway.svg",
+    "lagos": "Lagos_Metro_logo.svg",            # celui de l'autorité, LAMATA
+    "copenhagen": "Copenhagen Metro Logo.svg",
+    "miami": "Logo Miami-Dade Metrorail.svg",
+    "monterrey": "Metrorrey logo 2007 relanzado oficialmente.svg",
+    "bursa": "BursaRay logo.svg",
+    "izmir": "Metro_İzmir_logo.svg",
+    "guadalajara": "SITEUR Logo.png",
+    "algiers": "Société d'Exploitation De Métro d'Alger logo.png",  # l'exploitant
+    "san-juan": "Logo of Tren Urbano de San Juan.svg",
+    "ankara": "Ankara Metro logo.svg",
+    "nanchang": "Nanchang_Metro_Logo_Horizontal.png",
+}
+# Les villes qui gardent le « M » même si Wikidata leur donne un logo :
+# le métro d'Abidjan n'a pas encore de logo officiel (Antonin, 15/12/2026).
+SANS_LOGO = {"abidjan"}
 PAS_UN_LOGO = re.compile(r"\.(jpe?g)$|ticket|token", re.I)
 
 
@@ -2131,6 +2154,16 @@ def logos_des_villes(fiches):
     sans = 0
     for f in fiches:
         info = f.pop("_logos")
+        if f["s"] in SANS_LOGO:
+            sans += 1
+            continue
+        if f["s"] in LOGOS_CHOISIS:
+            cle = "c-" + f["s"]
+            r = telecharger_un_logo(LOGOS_CHOISIS[f["s"]], os.path.join(LOGOS, cle + ".png"))
+            bilan[r] += 1
+            if r != "echec":
+                f["logo"] = cle
+                continue
         candidats = [METROS_CHOISIS[f["s"]]] if f["s"] in METROS_CHOISIS else []
         candidats += [q for q, metro in info["reseaux"] if metro]
         candidats += sorted(dans_la_ville.get(info["ville"], {}))
