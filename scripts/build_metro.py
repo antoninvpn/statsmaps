@@ -1560,19 +1560,90 @@ TERMINUS_M = 300
 CONTACT_M = 80
 
 
+CHIFFRES_ETRANGERS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
+CHIFFRES_CHINOIS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+                    "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def chiffres_latins(nom):
+    """« خط ۲ » -> « خط 2 », « 无锡地铁三号线 » -> « 无锡地铁3号线 »."""
+    nom = (nom or "").translate(CHIFFRES_ETRANGERS)
+
+    def chinois(m):
+        a, dix, b = m.group(1), m.group(2), m.group(3)
+        if dix:
+            return str(CHIFFRES_CHINOIS.get(a, 1) * 10 + CHIFFRES_CHINOIS.get(b, 0)) + m.group(4)
+        return str(CHIFFRES_CHINOIS[a]) + m.group(4)
+    return re.sub(r"([一二三四五六七八九]?)(十?)([一二三四五六七八九]?)(号线|號線|線|线)",
+                  lambda m: chinois(m) if (m.group(1) or m.group(2) or m.group(3)) else m.group(0),
+                  nom)
+
+
+# Les mots qui, devant un numéro, désignent une ligne de métro : en quinze
+# langues (« Ligne 1 », « Línea 5 », « خط ۲ », « Tuyến 3 », « Metro C »…).
+MOTS_DE_LIGNE = (r"line|linea|línea|ligne|linie|linha|linia|hat|hattı|metro|"
+                 r"tuyến|số|sô|thị|خط|линия|лінія|號線|号线")
+
+
 def ref_dans_le_nom(ref, nom):
     """« D » dans « Metro D Line Extension », « 14 » dans « Ligne 14 »…
-    mais pas le « 2 » de « (Phase 2 of 3) »."""
+    mais pas le « 2 » de « (Phase 2 of 3) ».
+
+    Aussi le numéro sans sa lettre : la ligne « L1 » d'Alger dans « Ligne 1 »,
+    la « T3 » de Hanoï dans « Đường sắt đô thị 3 » (15/12/2026)."""
     if not ref or not nom:
         return False
-    r = re.escape(ref)
-    motifs = [rf"\b(line|linea|línea|ligne|linie|linha|hat|hattı|號線|号线)\s*{r}\b",
-              rf"\b{r}\s*(line|linie|hattı|號線|号线|線|线)\b"]
+    nom = chiffres_latins(nom)
+    refs = [ref]
+    m = re.fullmatch(r"[A-Za-z]{1,2}(\d+)", ref)
+    if m:
+        refs.append(m.group(1))
+    motifs = []
+    for x in refs:
+        r = re.escape(x)
+        # « 1. Etap » : une première tranche de travaux, pas la ligne 1.
+        motifs += [rf"\b({MOTS_DE_LIGNE})[\s\-]*{r}(?![\w.])",
+                   rf"(?<![\w-]){r}[\s\-]*(line|linie|hattı|линия|號線|号线|線|线)\b"]
     if re.match(r"^[A-Za-z]+\d+$", ref):      # M7, U5, L9 : assez distinctif
-        motifs.append(rf"(?<![\w-]){r}(?![\w-])")
+        motifs.append(rf"(?<![\w-]){re.escape(ref)}(?![\w-])")
     # En chinois et en japonais, pas d'espace : « 上海地铁15号线南延伸工程 ».
-    motifs.append(rf"(?<![\d]){r}\s*(号线|號線|線|线)")
+    # Mais le « 1 » de « S1线 » n'est pas la ligne 1.
+    motifs.append(rf"(?<![\dA-Za-z]){re.escape(ref)}\s*(号线|號線|線|线)")
     return any(re.search(m, nom, re.I) for m in motifs)
+
+
+def couleur_dans_le_nom(ligne, nom):
+    """« Yellow Line (Underground) » prolonge la ligne jaune de Madras, dont
+    le numéro est 4 ; « Ligne Bleue (prolongement) », la ligne 5 de
+    Montréal. Le mot de couleur vient du numéro (« Purple ») ou du nom de la
+    ligne (« Purple Line », « Ligne bleue »)."""
+    if not nom:
+        return False
+    mots = set()
+    ref = ligne.get("ref") or ""
+    if re.fullmatch(r"[A-Za-zÀ-ÿ]{3,}", ref):
+        mots.add(ref.lower())
+    m = re.match(r"^(?:ligne|linha|línea|linea)\s+([a-zà-ÿ]{3,})\b|^([A-Za-zÀ-ÿ]{3,})\s+line\b",
+                 ligne.get("nom") or "", re.I)
+    if m:
+        mots.add((m.group(1) or m.group(2)).lower())
+    mots -= {"metro", "line", "ligne", "the", "new"}
+    return any(re.search(rf"\b{re.escape(w)}\b", nom, re.I) for w in mots)
+
+
+def nom_de_ligne_dans(ligne, nom):
+    """Le nom entier de la ligne dans celui du chantier, ou l'inverse :
+    « Красносельско-Калининская линия (Путиловская - Суворовская) » pour la
+    ligne 6 de Saint-Pétersbourg, « 江跳线 » pour « 重庆市郊铁路江跳线 »."""
+    def brut(x):
+        # Sans ponctuation ni espaces, sans le terminus que garde parfois le
+        # nom de la ligne (« 12号线：七莘路 »).
+        x = re.split(r"\s*[:：]\s*", x or "")[0]
+        return re.sub(r"[\W_]+", "", x.lower())
+    a, b = brut(ligne.get("nom")), brut(nom)
+    if len(a) < 3 or len(b) < 3 or re.search(r"\d", a + b):
+        return False
+    return a in b or b in a
 
 
 def pres_du_trace(p, trace, limite_m=CONTACT_M):
@@ -1598,7 +1669,37 @@ CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
                       "金华轨道交通义东线（横店客运中心延伸）": "義東",
                       # Le prolongement de la M1 de Turin vers Cascine Vica.
                       "Linea 1 (metropolitana di Torino)": "M1",
-                      "Navi Mumbai Metro Line 1 - Stage 2": "N1"}
+                      "Navi Mumbai Metro Line 1 - Stage 2": "N1",
+                      # Le prolongement nord de la ligne Nord-Sud de Jakarta
+                      # (Bundaran HI – Kota), « Jalur Utara-Selatan ».
+                      "MRT Jakarta Jalur Utara-Selatan": "M",
+                      # Revue de tous les chantiers du monde (Antonin,
+                      # 15/12/2026) : les prolongements que leur nom ne
+                      # permet pas de rattacher à leur ligne.
+                      "مترو الحراش - المطار": "L1",               # Alger
+                      "Ankaray Natoyolu Uzatması Planı": "A",      # Ankara
+                      "北京地铁大兴机场线北延": "地铁 大兴机场线",
+                      "地铁2号线": "福州轨道交通二号线",           # Fuzhou
+                      "R K Ashram Marg to Krishna Park Extension (Phase-4)": "8",
+                      "捷運紅線(小港林園線)": "R",                 # Kaohsiung
+                      "岡山路竹延伸線(第二A階段)": "R",
+                      "New Garia - Airport (Line 6)": "Orange",     # Calcutta
+                      "Noapara-Barasat Metro (Line-4)": "Yellow",
+                      "East-West Metro Corridor Extension (Line-2)": "Green",
+                      "Будівництво метро на ж/м Виноградар (І черга будівництва)": "M3",
+                      "Meerut Metro": "1",
+                      "Metropolitana di Catania": "1",
+                      "Гольяново - Щёлковская": "3",                # Moscou
+                      "Щёлковская - Гольяново": "3",
+                      "Dahisar (W) to Mandale Metro (Line-2)": "2B",
+                      "Горьковская - Сенная": "1",                  # Nijni
+                      "옥정포천선": "7", "도봉산옥정선": "7",       # Séoul
+                      "Blå linjen": "11",                           # Stockholm
+                      "有楽町線豊洲〜住吉延伸": "Y",                # Tokyo
+                      "郑州地铁14号线": "郑州地铁14号线",           # Zhengzhou
+                      # Le métro de Los Teques, voisin de Caracas, n'est pas
+                      # la ligne 2 de Caracas : il reste un chantier à part.
+                      "Linea 2 del Metro de Los Teques": None}
 # Écart au-delà duquel on ne relie pas un tel chantier au terminus de sa
 # ligne. À New York, OpenStreetMap ne marque pas en travaux le vieux tunnel
 # des années 1970 (99e–105e Rue) : 650 m de vide entre la 96e Rue et le
@@ -1623,8 +1724,15 @@ def colorier_les_chantiers(chantiers, lignes):
     if not chantiers or not lignes:
         return
     for nom, ref in CHANTIERS_DE_LIGNE.items():
-        siens = [c for c in chantiers if c.get("nom") == nom]
-        ligne = next((l for l in lignes if l.get("ref") == ref), None)
+        siens = [c for c in chantiers if c.get("nom") and
+                 nom in (c["nom"], nom_de_projet(c["nom"])[1])]
+        if ref is None:
+            for c in siens:
+                c["_a_part"] = True
+            continue
+        # Le numéro, ou à défaut le nom entier (lignes sans numéro).
+        ligne = next((l for l in lignes if l.get("ref") == ref), None) or \
+            next((l for l in lignes if l.get("nom") == ref), None)
         if siens and ligne:
             for c in siens:
                 c["couleur"] = ligne["couleur"]
@@ -1650,9 +1758,13 @@ def colorier_les_chantiers(chantiers, lignes):
         for t in l["t"]:
             terminus += [(t[0], l["couleur"]), (t[-1], l["couleur"])]
     for c in chantiers:
-        if c.get("couleur"):
+        if c.get("couleur") or c.pop("_a_part", False):
             continue
         par_nom = [l for l in lignes if ref_dans_le_nom(l.get("ref"), c.get("nom"))]
+        if not par_nom:
+            par_nom = [l for l in lignes if couleur_dans_le_nom(l, c.get("nom"))]
+        if not par_nom:
+            par_nom = [l for l in lignes if nom_de_ligne_dans(l, c.get("nom"))]
         if not par_nom:
             # « M1 Gebze – Darıca » à Istanbul, où la ligne M1 se divise en
             # M1A et M1B, de la même couleur : le M1 désigne les deux.
@@ -1939,7 +2051,10 @@ CHANTIERS_DE_LA_VOISINE = {"Q1475": "Q1461"}
 # chantier dans OpenStreetMap -> fiche Wikidata de la ville. Le prolongement
 # de la ligne 1 de Navi Mumbai tombait dans Mumbai, ville plus peuplée et
 # toute proche (Antonin, 15/12/2026).
-CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445"}
+CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445",
+                         # Le prolongement de la ligne Tung Chung, à Hong
+                         # Kong, tombait à Shenzhen.
+                         "港鐵東涌綫 MTR Tung Chung Line": "Q8646"}
 
 
 def assembler(reseaux, chantiers, lieux):
