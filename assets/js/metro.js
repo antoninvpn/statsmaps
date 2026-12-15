@@ -1385,23 +1385,26 @@
       var r = rangDeCouleur(l.ref);
       return r !== -1 ? r : rangDeCouleur(l.nom);
     }
-    /* 0 : les numéros, 1 : les couleurs, 2 : les codes de trajet (PATH :
-       « NWK–WTC », « JSQ–33 »), rangés dans l'ordre de l'arc-en-ciel de leur
-       tracé (demande d'Antonin, 15/12/2026), 3 : les lettres et les autres
-       noms, 4 : les navettes, en dernier (la S de New York). */
+    /* 0 : les numéros, 1 : les couleurs, 2 : les lettres et les autres
+       noms, 3 : les lignes rangées dans l'ordre de l'arc-en-ciel de leur
+       tracé (demandes d'Antonin, 15/12/2026) — les codes de trajet (PATH :
+       « NWK–WTC ») et les lignes nommées d'un mot (Londres : « Central »,
+       « Piccadilly » ; noir et gris à la fin), 4 : les navettes, en
+       dernier (la S de New York). */
     function groupe(l) {
       if (/shuttle|navette/i.test(l.nom || "")) return 4;
       if (/^\d/.test(etiquette(l))) return 0;
       if (couleur(l) !== -1) return 1;
-      if (/^[A-Z]{2,}\s*[–-]\s*\w/.test(l.ref || "")) return 2;
-      return 3;
+      if (/^[A-Z]{2,}\s*[–-]\s*\w/.test(l.ref || "")) return 3;
+      if (/^[A-Z][a-z]{2,}/.test(l.ref || "") && !l.sansCouleur) return 3;
+      return 2;
     }
     var ordre = lignes.map(function (l, i) { return i; }).sort(function (a, b) {
       var la = lignes[a], lb = lignes[b];
       var ga = groupe(la), gb = groupe(lb);
       return (ga - gb) ||
         (ga === 1 ? couleur(la) - couleur(lb) : 0) ||
-        (ga === 2 ? teinte(la.couleur) - teinte(lb.couleur) : 0) ||
+        (ga === 3 ? teinte(la.couleur) - teinte(lb.couleur) : 0) ||
         comparerLesNoms.compare(etiquette(la), etiquette(lb)) || a - b;
     });
     /* LES LIGNES DE MÊME COULEUR ENSEMBLE. À New York, la couleur est celle
