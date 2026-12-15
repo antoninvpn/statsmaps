@@ -1415,6 +1415,8 @@
     var ordre = lignes.map(function (l, i) { return i; }).sort(function (a, b) {
       var la = lignes[a], lb = lignes[b];
       var ga = groupe(la), gb = groupe(lb);
+      /* L'ordre du plan officiel, quand le script le donne (Singapour). */
+      if (la.o !== undefined && lb.o !== undefined) return la.o - lb.o;
       return (ga - gb) ||
         (ga === 1 ? couleur(la) - couleur(lb) : 0) ||
         (ga === 3 ? teinte(la.couleur) - teinte(lb.couleur) : 0) ||

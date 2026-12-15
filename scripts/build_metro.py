@@ -479,8 +479,27 @@ def nom_de_ligne(tags):
             sens = r"\b(?:east|west|north|south|in|out)bound\b"
             n = re.sub(r"\s*\([^()]*" + sens + r"[^()]*\)\s*$", "", n, flags=re.I)
             n = re.sub(r"\s*[-–]?\s*" + sens + r"\s*$", "", n, flags=re.I).strip()
+            n = sans_parenthese_ouverte(n)
             return n or None
     return None
+
+def sans_parenthese_ouverte(n):
+    """« MRT East-West Line (Tuas Link → Pasir Ris) », coupé à la flèche,
+    laissait « MRT East-West Line (Tuas Link » : une parenthèse ouverte et
+    jamais fermée, celle du terminus. On la retire, avec ce qu'elle contient,
+    et le tiret qui traînait derrière (« Linha Centro - 1 (Recife -- »).
+    Relevé sur une centaine de lignes, le 15/12/2026 (Singapour, Delhi,
+    Mexico, Kuala Lumpur…). Les parenthèses fermées restent : « (Kadugodi) »."""
+    ouvertes = []
+    for i, c in enumerate(n):
+        if c in "(（":
+            ouvertes.append(i)
+        elif c in ")）" and ouvertes:
+            ouvertes.pop()
+    if ouvertes:
+        n = n[:ouvertes[0]]
+    return re.sub(r"[\s\-–=]+$", "", n).strip()
+
 
 def couleur_propre(valeur):
     """Ne garde qu'une couleur qu'un navigateur saura afficher.
@@ -967,6 +986,11 @@ MOTS_SANS_NOM = {"", "train", "line", "ligne", "service"}
 NOMS_DES_LIGNES = {
     # Le nom le plus fréquent des omnibus était celui des trains spéciaux.
     "SEPTA": {"B1": "Broad Street Line"},
+    # « MRT North-South Line » : le sigle du réseau devant le nom.
+    "Mass Rapid Transit": {
+        "NSL": "North-South Line", "EWL": "East-West Line",
+        "NEL": "North East Line", "CCL": "Circle Line",
+        "DTL": "Downtown Line", "TEL": "Thomson–East Coast Line"},
     "Docklands Light Railway": {
         "B-L": "Bank – Lewisham", "B-WA": "Bank – Woolwich Arsenal",
         "S-L": "Stratford – Lewisham",
@@ -979,6 +1003,14 @@ NOMS_DES_LIGNES = {
         "HOB–33": "Hoboken – 33rd Street",
         "JSQ–33 via HOB": "Journal Square – 33rd Street, via Hoboken",
     },
+}
+
+
+# L'ordre du plan officiel, quand il ne suit ni les numéros ni les couleurs :
+# étiquette « network » -> numéros des lignes dans l'ordre (Antonin,
+# 15/12/2026). Singapour : l'ordre d'ouverture, celui du plan de la LTA.
+ORDRE_DES_LIGNES = {
+    "Mass Rapid Transit": ["NSL", "EWL", "NEL", "CCL", "DTL", "TEL"],
 }
 
 
@@ -2656,6 +2688,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                     "couleur": couleur or COULEUR_INCONNUE,
                     "sansCouleur": 1 if not couleur else 0,
                     **({"express": 1} if l.get("express") else {}),
+                    **({"o": ORDRE_DES_LIGNES[r["etiquette"]].index(l["ref"])}
+                       if l["ref"] in ORDRE_DES_LIGNES.get(r["etiquette"], []) else {}),
                     "km": round(km_sans_voies_doubles(traces), 1), "t": traces,
                     "_arrets": l["quais"],
                     # Le réseau de la ligne : sa position dans « sys » de la
