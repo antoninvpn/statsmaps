@@ -1363,6 +1363,21 @@
     return -1;
   }
 
+  /* La teinte d'une couleur, de 0 (rouge) à 360, pour ranger dans l'ordre de
+     l'arc-en-ciel : rouge, orange, jaune, vert, bleu, violet. Les gris (peu
+     de couleur) passent à la fin. */
+  function teinte(hex) {
+    var m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || "");
+    if (!m) return 999;
+    var r = parseInt(m[1], 16) / 255, v = parseInt(m[2], 16) / 255, b = parseInt(m[3], 16) / 255;
+    var max = Math.max(r, v, b), min = Math.min(r, v, b), d = max - min;
+    if (d < 0.18) return 999;
+    var h = max === r ? ((v - b) / d) % 6 : max === v ? (b - r) / d + 2 : (r - v) / d + 4;
+    h *= 60;
+    if (h < 0) h += 360;
+    return h > 345 ? h - 360 : h;  /* un rouge tirant sur le rose reste rouge */
+  }
+
   function ordreDesLignes(lignes) {
     function etiquette(l) { return String(l.ref || l.nom || ""); }
     /* La référence d'abord : à Doha, le nom arabe de la ligne verte dit « rouge ». */
@@ -1370,23 +1385,48 @@
       var r = rangDeCouleur(l.ref);
       return r !== -1 ? r : rangDeCouleur(l.nom);
     }
-    /* 0 : les numéros, 1 : les couleurs, 2 : les lettres et les autres noms. */
+    /* 0 : les numéros, 1 : les couleurs, 2 : les codes de trajet (PATH :
+       « NWK–WTC », « JSQ–33 »), rangés dans l'ordre de l'arc-en-ciel de leur
+       tracé (demande d'Antonin, 15/12/2026), 3 : les lettres et les autres
+       noms, 4 : les navettes, en dernier (la S de New York). */
     function groupe(l) {
+      if (/shuttle|navette/i.test(l.nom || "")) return 4;
       if (/^\d/.test(etiquette(l))) return 0;
-      return couleur(l) !== -1 ? 1 : 2;
+      if (couleur(l) !== -1) return 1;
+      if (/^[A-Z]{2,}\s*[–-]\s*\w/.test(l.ref || "")) return 2;
+      return 3;
     }
-    return lignes.map(function (l, i) { return i; }).sort(function (a, b) {
+    var ordre = lignes.map(function (l, i) { return i; }).sort(function (a, b) {
       var la = lignes[a], lb = lignes[b];
       var ga = groupe(la), gb = groupe(lb);
       return (ga - gb) ||
         (ga === 1 ? couleur(la) - couleur(lb) : 0) ||
+        (ga === 2 ? teinte(la.couleur) - teinte(lb.couleur) : 0) ||
         comparerLesNoms.compare(etiquette(la), etiquette(lb)) || a - b;
     });
+    /* LES LIGNES DE MÊME COULEUR ENSEMBLE. À New York, la couleur est celle
+       du tunnel que plusieurs lignes partagent dans Manhattan : le plan
+       officiel range 1 2 3, puis 4 5 6, 7, A C E, B D F M, G, J Z, L,
+       N Q R W, S. Chaque couleur prend la place de sa première ligne.
+       Seulement pour les lignes nommées d'un seul chiffre ou d'une seule
+       lettre, comme à New York : à Paris, OpenStreetMap donne la même
+       couleur à la 3bis et à la 13, à la 6 et à la 7bis, qui doivent rester
+       à leur numéro. */
+    var paquets = [], parCouleur = {};
+    ordre.forEach(function (i) {
+      var l = lignes[i];
+      var regroupable = !l.sansCouleur && groupe(l) !== 4 && /^[0-9A-Z]$/.test(l.ref || "");
+      var cle = regroupable ? String(l.couleur).toLowerCase() : "#" + i;
+      if (!parCouleur[cle]) { parCouleur[cle] = []; paquets.push(parCouleur[cle]); }
+      parCouleur[cle].push(i);
+    });
+    return [].concat.apply([], paquets);
   }
 
   function ligneDeMetro(l, id) {
     var etiquette = l.ref || l.nom || "";
-    var titre = l.nom || l.ref || "";
+    /* Sans nom propre, « Ligne 5 » : la pastille dit déjà « 5 ». */
+    var titre = l.nom || (l.ref ? t("metro_ligne_numero").replace("{ref}", l.ref) : "");
     return '<li class="ligne-metro' + (id === ligneChoisie ? " est-choisi" : "") +
       '" data-ligne="' + echapper(id) + '">' +
       '<span class="ligne-metro__pastille" style="background:' + echapper(l.couleur) +

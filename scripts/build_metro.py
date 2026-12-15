@@ -907,6 +907,67 @@ NAVETTES_ECARTEES = [r"^orlyval\b"]
 NAVETTES_ECARTEES_OSM = {16248679, 2728509, 4004190}
 
 
+def ref_propre(ref):
+    """Le numéro d'une ligne, sans le losange de ses trains express.
+
+    À New York, « <6> », « <7> » et « <F> » sont les express des lignes 6,
+    7 et F : mêmes rails, mêmes couleurs, la même ligne pour un voyageur. La
+    fiche les listait à part, sous le nom « NYCS - » (Antonin, 15/12/2026)."""
+    if not ref:
+        return ref
+    return re.sub(r"^<\s*(.+?)\s*>$", r"\1", ref.strip())
+
+
+# --- Le nom d'une ligne, nettoyé -------------------------------------------
+# OpenStreetMap écrit « NYCS - 5 Train (am rush) » : le sigle du réseau, le
+# numéro de la ligne, le mot « Train », puis les heures où elle roule. Seul
+# le numéro dit quelque chose, et la pastille l'affiche déjà ; la carte écrit
+# alors « Ligne 5 ». Ce qui reste d'un nom propre est gardé : « 42nd Street
+# Shuttle », « Staten Island Railway ».
+SIGLE_DU_RESEAU = re.compile(r"^[A-Z]{2,6}\s+-\s*")
+HORAIRES = re.compile(r"\s*\((?:am|pm|rush|weekdays?|weekends?|nights?|late night)"
+                      r"[^)]*\)\s*$", re.I)
+MOTS_SANS_NOM = {"", "train", "line", "ligne", "service"}
+
+# Les lignes dont OpenStreetMap ne donne qu'un sigle pour nom. Leur nom
+# officiel, écrit à la main (Antonin, 15/12/2026).
+#   étiquette « network » du réseau -> { numéro de la ligne -> nom }
+NOMS_DES_LIGNES = {
+    "PATH": {
+        "NWK–WTC": "Newark – World Trade Center",
+        "JSQ–33": "Journal Square – 33rd Street",
+        "HOB–WTC": "Hoboken – World Trade Center",
+        "HOB–33": "Hoboken – 33rd Street",
+        "JSQ–33 via HOB": "Journal Square – 33rd Street, via Hoboken",
+    },
+}
+
+
+def nom_propre_de_ligne(nom, ref, reseau):
+    """Le nom à afficher, ou None quand il ne dirait rien de plus que le
+    numéro (la carte écrit alors « Ligne 5 »)."""
+    choisi = NOMS_DES_LIGNES.get(reseau or "", {}).get(ref or "")
+    if choisi:
+        return choisi
+    if not nom:
+        return None
+    nom = HORAIRES.sub("", SIGLE_DU_RESEAU.sub("", nom)).strip()
+    # « 5 Train » : le numéro, puis un mot qui ne dit rien. On ne touche pas
+    # à « M2 Kızılay » ni à « Purple Line (Whitefield) », vrais noms.
+    # Seulement pour un vrai numéro court (5, A, U7, M1A, L10S) : à Londres,
+    # le « numéro » de la Central line est le mot « Central ».
+    code = bool(ref) and re.fullmatch(r"[A-Z]{0,2}\d{1,3}[A-Za-z]?|[A-Z]", ref) is not None
+    reste = nom[len(ref):].strip() if code and nom.lower().startswith(ref.lower()) else None
+    if nom.lower() in MOTS_SANS_NOM or (code and nom == ref) or (
+            reste is not None and reste.lower() in MOTS_SANS_NOM):
+        return None
+    # Un nom qui n'est que le sigle du réseau (« PATH ») n'en est pas un ;
+    # « Staten Island Railway », nom du réseau ET de sa ligne unique, si.
+    if reseau and nom.lower() == reseau.lower() and re.fullmatch(r"[A-Z]{2,6}", nom):
+        return None
+    return nom
+
+
 def reseaux_du_monde(relations, metros_wikidata):
     """Range les 3 600 relations d'OpenStreetMap en réseaux.
 
@@ -949,9 +1010,10 @@ def reseaux_du_monde(relations, metros_wikidata):
             lignes = {}
             for r in morceau:
                 tags = r.get("tags", {})
-                cle = tags.get("ref") or nom_de_ligne(tags) or str(r["id"])
+                ref = ref_propre(tags.get("ref"))
+                cle = ref or nom_de_ligne(tags) or str(r["id"])
                 l = lignes.setdefault(cle, {
-                    "ref": tags.get("ref"), "noms": {}, "couleurs": {},
+                    "ref": ref, "noms": {}, "couleurs": {},
                     "bouts": {}, "arrets": [], "quais": [],
                 })
                 l["centre"] = r["_centre"]
@@ -2039,6 +2101,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                     continue
                 couleur = max(l["couleurs"], key=l["couleurs"].get) if l["couleurs"] else None
                 nom = max(l["noms"], key=l["noms"].get) if l["noms"] else None
+                nom = nom_propre_de_ligne(nom, l["ref"], r["etiquette"])
                 arrets_du_reseau += l["arrets"]
                 lignes_du_reseau.append({
                     "ref": l["ref"], "nom": nom, "reseau": r["etiquette"],
