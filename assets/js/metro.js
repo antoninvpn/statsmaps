@@ -181,8 +181,13 @@
 
   /* --- 3. Chargement des données ------------------------------------------- */
 
+  /* « no-cache » : le navigateur peut garder sa copie, mais doit demander au
+     serveur si elle est encore la bonne (une réponse de quelques octets si
+     oui). Sans ça, juste après une mise à jour, il mélangeait l'aperçu neuf et
+     une ville ancienne : le prolongement de Sydney vers Bankstown se voyait
+     de loin et disparaissait en zoomant (15/12/2026). */
   function charger(chemin) {
-    return fetch(base + chemin).then(function (r) {
+    return fetch(base + chemin, { cache: "no-cache" }).then(function (r) {
       if (!r.ok) throw new Error(chemin + " : " + r.status);
       return r.json();
     });

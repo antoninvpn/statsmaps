@@ -25,7 +25,7 @@ window.StatsMapsFrontieres = (function () {
   }
 
   function lire(nom) {
-    return fetch(adresse(nom)).then(function (r) {
+    return fetch(adresse(nom), { cache: "no-cache" }).then(function (r) {
       if (!r.ok) throw new Error(nom + " : " + r.status);
       return r.json();
     });
