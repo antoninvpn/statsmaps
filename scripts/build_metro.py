@@ -1505,9 +1505,43 @@ def pres_du_trace(p, trace, limite_m=CONTACT_M):
     return len(trace) == 1 and distance_km(p, trace[0]) * 1000 < limite_m
 
 
+# Les chantiers dont le nom ne dit pas la ligne : nom du chantier dans
+# OpenStreetMap -> numéro de la ligne qu'il prolonge.
+# New York : la phase 2 du métro de la 2e Avenue prolonge la Q jusqu'à la
+# 125e Rue (Antonin, 15/12/2026).
+CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q"}
+# Écart au-delà duquel on ne relie pas un tel chantier au terminus de sa
+# ligne. À New York, OpenStreetMap ne marque pas en travaux le vieux tunnel
+# des années 1970 (99e–105e Rue) : 650 m de vide entre la 96e Rue et le
+# chantier.
+RACCORD_MAX_KM = 1.5
+
+
+def raccorder_au_terminus(chantiers, ligne):
+    """Relie au terminus de sa ligne le bout le plus proche d'un chantier."""
+    bouts = [p for c in chantiers for p in (c["t"][0], c["t"][-1])]
+    terminus = [p for t in ligne["t"] if len(t) > 1 for p in (t[0], t[-1])]
+    if not bouts or not terminus:
+        return None
+    d, a, b = min((distance_km(a, b), a, b) for a in terminus for b in bouts)
+    if 0.05 < d <= RACCORD_MAX_KM:
+        return {"couleur": ligne["couleur"], "nom": chantiers[0].get("nom"),
+                "t": [a, b], "_rails": True}
+    return None
+
+
 def colorier_les_chantiers(chantiers, lignes):
     if not chantiers or not lignes:
         return
+    for nom, ref in CHANTIERS_DE_LIGNE.items():
+        siens = [c for c in chantiers if c.get("nom") == nom]
+        ligne = next((l for l in lignes if l.get("ref") == ref), None)
+        if siens and ligne:
+            for c in siens:
+                c["couleur"] = ligne["couleur"]
+            raccord = raccorder_au_terminus(siens, ligne)
+            if raccord:
+                chantiers.append(raccord)
     terminus = []
     for l in lignes:
         for t in l["t"]:
