@@ -1946,6 +1946,13 @@ def projets_de_chantier(chantiers):
         nom = max(set(courts), key=lambda n: (courts.count(n), -len(n)))
         projets.append([nom, couleur, round(km, 1), cle])
     projets.sort(key=lambda p: -p[2])
+    # Quand chaque chantier porte un numéro de ligne (M7, M12, M1B…), on les
+    # range dans l'ordre des numéros, comme les lignes en service (Antonin,
+    # 15/12/2026, à Istanbul) ; sinon du plus long au plus court.
+    numeros = [re.search(r"(\d+)", p[0] or "") for p in projets]
+    if all(numeros):
+        projets.sort(key=lambda p: (int(re.search(r"(\d+)", p[0]).group(1)),
+                                    p[0]))
     position = {p[3]: i for i, p in enumerate(projets)}
     for c in chantiers:
         if c["_projet"] in position:
@@ -2064,6 +2071,9 @@ CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445",
                          "港鐵東涌綫 MTR Tung Chung Line": "Q8646",
                          # Gebze, que Wikipédia compte à part d'Istanbul.
                          "M1 Gebze - Darıca Metro Hattı": "Q206116",
+                         # Sa branche vers Çayırova, que la ressemblance avec
+                         # la M1B d'Istanbul faisait ranger à Istanbul.
+                         "M1B Adliye - Çayırova Metro Hattı": "Q206116",
                          "LRT Laluan Mutiara": "Q61092",
                          "LRT Phú Quốc": "Q146695",
                          # Le RTS Link : sa partie malaisienne à Johor Bahru,
