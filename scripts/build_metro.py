@@ -1865,6 +1865,13 @@ LIEU_DU_RESEAU = {
     "Manila MRT": "Q1461",
     "Rapid KL": "Q1865",
     "横浜市営地下鉄": "Q38283",
+    # Wikipédia compte à part ces trois métros de banlieue de Tokyo, comme
+    # Yokohama (demande d'Antonin, 15/12/2026) : la New Shuttle à Saitama,
+    # la ligne Saitama Rapid Railway à Kawaguchi, la ligne Tōyō Rapid
+    # Railway à Funabashi (préfecture de Chiba ; elle ne passe pas à Chiba).
+    "ニューシャトル": "Q134635",
+    "埼玉高速鉄道線": "Q387136",
+    "東葉高速線": "Q271417",
 }
 # Les chantiers d'une ville qui n'a pas de métro à elle, mais prolonge celui
 # d'une voisine : fiche Wikidata de la ville -> celle de la voisine.
@@ -2310,7 +2317,7 @@ RESEAUX_WP = {
 # Les villes à part dans le tableau, que le réseau d'une grande voisine ne
 # doit pas avaler : le métro d'Incheon est dans le réseau du grand Séoul, mais
 # Wikipédia le compte à part (« Incheon Subway »).
-VILLES_A_PART = {"incheon"}
+VILLES_A_PART = {"incheon", "saitama", "kawaguchi", "funabashi"}
 # Les lignes sans étiquette de réseau, que la règle ci-dessus ne voit donc
 # pas : (ville où elle tombe, numéro de la ligne, ville où elle va), les
 # villes écrites d'après leur nom dans OpenStreetMap (« New Taipei »).
