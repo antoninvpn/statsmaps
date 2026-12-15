@@ -1670,6 +1670,8 @@ CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
                       # Le prolongement de la M1 de Turin vers Cascine Vica.
                       "Linea 1 (metropolitana di Torino)": "M1",
                       "Navi Mumbai Metro Line 1 - Stage 2": "N1",
+                      "Surrey Langley SkyTrain Extension": "Expo Line",
+                      "SkyTrain Expo Line": "Expo Line",
                       # Le prolongement nord de la ligne Nord-Sud de Jakarta
                       # (Bundaran HI – Kota), « Jalur Utara-Selatan ».
                       "MRT Jakarta Jalur Utara-Selatan": "M",
@@ -1933,7 +1935,9 @@ def projets_de_chantier(chantiers):
     projets = []
     for cle, morceaux in groupes.items():
         km = km_des_chantiers([m["t"] for m in morceaux])
-        if km < PROJET_MIN_KM:
+        # Le RTS Link n'a que 800 m côté Singapour, mais Antonin le veut dans
+        # la liste de Singapour (15/12/2026).
+        if km < PROJET_MIN_KM and cle not in CHANTIERS_DE_LA_VILLE:
             continue
         couleurs = [m["couleur"] for m in morceaux if m.get("couleur")]
         couleur = max(set(couleurs), key=couleurs.count) if couleurs else None
@@ -1972,7 +1976,7 @@ def lire_chantiers(voies):
         morceaux.append({
             "points": points, "centre": centre(points),
             "couleur": couleur_propre(tags.get("colour")),
-            "nom": nom_de_ligne(tags),
+            "nom": NOMS_DES_CHANTIERS.get(tags.get("name"), nom_de_ligne(tags)),
             # Des rails balisés « en construction » au sens propre, et non un
             # « railway=subway » qui porte en plus une mention de travaux.
             "rails": tags.get("railway") == "construction",
@@ -2046,7 +2050,10 @@ LIEU_DE_LA_LIGNE = {
 # Les chantiers d'une ville qui n'a pas de métro à elle, mais prolonge celui
 # d'une voisine : fiche Wikidata de la ville -> celle de la voisine.
 # Quezon City : le métro souterrain de Manille et la ligne 7 du MRT.
-CHANTIERS_DE_LA_VOISINE = {"Q1475": "Q1461"}
+CHANTIERS_DE_LA_VOISINE = {"Q1475": "Q1461",
+                           # Surrey : le prolongement de l'Expo Line du
+                           # SkyTrain de Vancouver (Antonin, 15/12/2026).
+                           "Q390583": "Q24639"}
 # Un chantier précis, rangé par son nom dans la ville de sa ligne : nom du
 # chantier dans OpenStreetMap -> fiche Wikidata de la ville. Le prolongement
 # de la ligne 1 de Navi Mumbai tombait dans Mumbai, ville plus peuplée et
@@ -2054,7 +2061,76 @@ CHANTIERS_DE_LA_VOISINE = {"Q1475": "Q1461"}
 CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445",
                          # Le prolongement de la ligne Tung Chung, à Hong
                          # Kong, tombait à Shenzhen.
-                         "港鐵東涌綫 MTR Tung Chung Line": "Q8646"}
+                         "港鐵東涌綫 MTR Tung Chung Line": "Q8646",
+                         # Gebze, que Wikipédia compte à part d'Istanbul.
+                         "M1 Gebze - Darıca Metro Hattı": "Q206116",
+                         "LRT Laluan Mutiara": "Q61092",
+                         "LRT Phú Quốc": "Q146695",
+                         # Le RTS Link : sa partie malaisienne à Johor Bahru,
+                         # sa partie singapourienne (Woodlands North) à
+                         # Singapour. Le détroit passe vers 1,455° N.
+                         "RTS Link": [(1.455, "Q231318"), (-90, "Q334")]}
+
+
+# LES MÉTROS EN CONSTRUCTION SELON WIKIPÉDIA (« List of metro systems »,
+# section « Under construction » ; décisions d'Antonin, 15/12/2026).
+#
+# Les villes qu'OpenStreetMap ne range pas parmi les villes (« place=city ») :
+# Gebze est un district de la province de Kocaeli. Avec une population nulle,
+# pour qu'elles n'attirent aucune autre ligne : seuls les chantiers qu'on leur
+# donne nommément (CHANTIERS_DE_LA_VILLE) y vont.
+LIEUX_AJOUTES = [
+    {"nom": "Gebze", "qid": "Q206116", "lon": 29.4306, "lat": 40.8027,
+     "hab": 0, "noms": {"fr": "Gebze", "en": "Gebze"}},
+]
+# Les premiers métros que Wikipédia dit en construction, mais dont
+# OpenStreetMap ne dessine encore aucune voie : la carte met le « M » orange
+# sur la ville, sans tracé. Fiche Wikidata de la ville -> nom du métro,
+# année d'ouverture prévue (Wikipédia).
+PREMIERS_METROS_SANS_TRACE = {
+    "Q3711": ({"fr": "métro de Belgrade", "en": "Belgrade Metro"}, 2033),
+    "Q33935": ({"fr": "métro de Tel Aviv", "en": "Tel Aviv Metro"}, 2037),
+    "Q207749": ({"fr": "métro de Thane", "en": "Thane Metro"}, 2029),
+}
+# Les chantiers que Wikipédia compte parmi les métros, mais qu'OpenStreetMap
+# note comme des tramways légers (« construction=light_rail ») ou sans genre :
+# la moisson ordinaire ne les voit pas. On les demande par leur nom.
+CHANTIERS_CHOISIS = [
+    "LRT Laluan Mutiara",                       # George Town (Mutiara LRT)
+    "Johor Bahru–Singapore Rapid Transit System / "
+    "Sistem Transit Aliran Johor Bahru–Singapura",   # RTS Link
+    "Đường sắt đô thị LRT Phú Quốc", "LRT Phú Quốc",
+]
+
+
+# Leur nom sur la carte, plus court que celui d'OpenStreetMap.
+NOMS_DES_CHANTIERS = {
+    "Johor Bahru–Singapore Rapid Transit System / "
+    "Sistem Transit Aliran Johor Bahru–Singapura": "RTS Link",
+    "Đường sắt đô thị LRT Phú Quốc": "LRT Phú Quốc",
+}
+
+
+def moissonner_chantiers_choisis():
+    """Les voies en travaux de CHANTIERS_CHOISIS, demandées par leur nom."""
+    d = cache_lire("osm-chantiers-choisis.json")
+    if d is None:
+        noms = "".join(f'  way["railway"="construction"]["name"="{n}"];\n'
+                       for n in CHANTIERS_CHOISIS)
+        req = f"[out:json][timeout:300];\n(\n{noms});\nout tags geom;"
+        d = json.loads(telecharger(OVERPASS[0], "data=" + urllib.parse.quote(req)))
+        cache_ecrire("osm-chantiers-choisis.json", d)
+        dit(f"  chantiers choisis : {len(d.get('elements', []))} tronçons")
+    return d.get("elements", [])
+
+
+def ville_du_chantier(m):
+    """La fiche Wikidata de la ville d'un chantier rangé à la main, ou None."""
+    cible = CHANTIERS_DE_LA_VILLE.get(m.get("nom"))
+    if isinstance(cible, list):
+        # Une ligne qui passe une frontière : [(latitude minimale, ville)…].
+        return next(q for lat, q in cible if m["centre"][1] >= lat)
+    return cible
 
 
 def assembler(reseaux, chantiers, lieux):
@@ -2099,7 +2175,7 @@ def assembler(reseaux, chantiers, lieux):
 
     for groupe in chantiers:
         for m in [m for m in groupe if m.get("nom") in CHANTIERS_DE_LA_VILLE]:
-            lieu = lieu_par_qid.get(CHANTIERS_DE_LA_VILLE[m["nom"]])
+            lieu = lieu_par_qid.get(ville_du_chantier(m))
             if lieu:
                 groupe.remove(m)
                 ville_de(lieu)["chantiers"].append(m)
@@ -2678,7 +2754,8 @@ def rendre_les_lignes_a_leur_ville(villes, metros_wikidata, etat_reseaux):
                 if not a["reseaux"] and a["chantiers"]:
                     b["chantiers"] += a["chantiers"]
                     a["chantiers"] = []
-    for cle in [c for c, v in villes.items() if not v["reseaux"] and not v["chantiers"]]:
+    for cle in [c for c, v in villes.items() if not v["reseaux"] and not v["chantiers"]
+                and not v.get("sans_trace")]:
         del villes[cle]
     if deplacees:
         dit(f"  {len(deplacees)} réseaux rendus à leur ville : " + ", ".join(deplacees))
@@ -2930,7 +3007,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
             km_chantier = km_des_chantiers([c["t"] for c in chantiers])
         for c in chantiers:
             del c["_rails"]
-        if not lignes and not chantiers:
+        if not lignes and not chantiers and not ville.get("sans_trace"):
             continue
         lignes.sort(key=lambda x: (-x["km"], x["ref"] or ""))
         colorier_les_chantiers(chantiers, lignes)
@@ -2980,6 +3057,9 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 if c["nom"] and c["nom"] not in vus:
                     vus.add(c["nom"])
                     futur.append({"n": {"en": c["nom"]}, "debut": None, "prevu": None})
+            if ville.get("sans_trace"):
+                nom_futur, prevu = ville["sans_trace"]
+                futur = [{"n": nom_futur, "debut": None, "prevu": prevu}]
 
         fiches.append({
             "s": s, "iso": iso,
@@ -3299,15 +3379,23 @@ if __name__ == "__main__":
 
     dit("→ Rangement : les relations en réseaux, puis en lignes")
     reseaux = reseaux_du_monde(relations, metros)
-    chantiers = lire_chantiers(voies)
+    chantiers = lire_chantiers(voies + moissonner_chantiers_choisis())
     dit(f"  {len(reseaux)} réseaux · {len(chantiers)} chantiers")
 
     dit("→ OpenStreetMap : le nom de la ville la plus proche de chaque réseau")
     lieux = villes_proches([r["centre"] for r in reseaux]
                            + [centre([m["centre"] for m in g]) for g in chantiers])
+    connus = {l.get("qid") for l in lieux}
+    lieux += [l for l in LIEUX_AJOUTES if l["qid"] not in connus]
     dit(f"  {len(lieux)} villes candidates")
 
     villes = assembler(reseaux, chantiers, lieux)
+    # Les premiers métros en construction sans aucun tracé : la ville seule.
+    for l in lieux:
+        if l.get("qid") in PREMIERS_METROS_SANS_TRACE:
+            villes.setdefault(cle_de_ville(l), {
+                "cle": cle_de_ville(l), "lieu": l, "reseaux": {}, "chantiers": [],
+            })["sans_trace"] = PREMIERS_METROS_SANS_TRACE[l["qid"]]
 
     dit("→ Wikipédia et Wikidata : dernière extension, ouverture des stations")
     EXTENSIONS_WP[:] = extensions_selon_wikipedia()
