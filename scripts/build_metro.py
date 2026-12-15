@@ -32,9 +32,11 @@ Ici, chaque source ne dit que ce qu'elle sait le mieux :
 Ce que l'on perd, et il faut le savoir : la fréquentation n'est connue que
 pour la moitié des réseaux environ, et la frontière entre « métro » et
 « tramway » est désormais celle du balisage d'OpenStreetMap, inégale selon
-les pays. On la corrige d'un côté seulement : un « métro léger » n'entre que
-si Wikidata le range explicitement parmi les métros (c'est ainsi que le DLR
-de Londres entre, et que les tramways restent dehors).
+les pays. Les « métros légers » (route=light_rail) sont tous écartés, même
+ceux que Wikidata range parmi les métros : choix d'Antonin le 15/12/2026,
+après Los Angeles, où seules les lignes B et D sont un vrai métro (A, C, E
+et K roulent en partie dans la rue). Ils reviendront peut-être un jour dans
+une carte des transports en commun.
 
 Le script est long à tourner la première fois (il télécharge tous les métros
 du monde, poliment). Tout est gardé dans scripts/.cache-metro/ : les fois
@@ -137,9 +139,26 @@ REQUETE = """[out:json][timeout:900];
   relation["route"="light_rail"]({boite});
 );
 out geom;
-way["railway"="construction"]["construction"~"^(subway|light_rail)$"]({boite});
+way["railway"="construction"]["construction"="subway"]({boite});
 out geom;
 """
+
+# Les rails en travaux sont notés de deux façons dans OpenStreetMap :
+# l'ancienne, « construction=subway », et la récente,
+# « construction:railway=subway ». La première requête ne lisait que
+# l'ancienne : la ligne 1 de Bogotá, notée à la nouvelle façon, manquait
+# (15/12/2026). Cette seconde requête, plus légère, est gardée à part.
+REQUETE_CHANTIERS = """[out:json][timeout:600];
+way["railway"="construction"]["construction:railway"="subway"]({boite});
+out geom;
+"""
+
+# Pour ces chantiers, le serveur d'OpenStreetMap France d'abord (validé par
+# Antonin le 15/12/2026), l'allemand en secours. Jamais de serveur russe.
+OVERPASS_CHANTIERS = [
+    "https://overpass.openstreetmap.fr/api/interpreter",
+    "https://overpass-api.de/api/interpreter",
+]
 
 
 def moissonner():
@@ -172,14 +191,47 @@ def moissonner():
             raise derniere
 
 
+def moissonner_chantiers():
+    """Les rails en travaux notés à la nouvelle façon, pavé par pavé."""
+    for nom, (s, o, n, e) in PAVES:
+        fichier = f"osm-chantiers-{nom}.json"
+        if cache_lire(fichier) is not None:
+            continue
+        req = REQUETE_CHANTIERS.format(boite=f"{s},{o},{n},{e}")
+        for essai in range(12):
+            try:
+                d = json.loads(telecharger(OVERPASS_CHANTIERS[essai % 2],
+                               "data=" + urllib.parse.quote(req), essais=1))
+                if "error" in (d.get("remark") or ""):
+                    raise RuntimeError(d["remark"][:100])
+                cache_ecrire(fichier, d)
+                dit(f"  chantiers {nom} : {len(d.get('elements', []))} tronçons")
+                time.sleep(5)
+                break
+            except Exception as ex:
+                dit(f"    … {type(ex).__name__}, nouvel essai")
+                time.sleep(min(90, 10 * (essai + 1)))
+        else:
+            raise RuntimeError("Overpass ne répond pas : relancer plus tard")
+
+
+def est_un_chantier_de_metro(voie):
+    """Un tronçon en travaux de MÉTRO, et non de métro léger ou de tramway
+    (l'ancien cache contient encore des « construction=light_rail »)."""
+    t = voie.get("tags", {})
+    return "subway" in (t.get("construction"), t.get("construction:railway"))
+
+
 def lire_moisson():
     """Relit les six pavés, sans doublons : un métro à cheval sur deux pavés
     est renvoyé par les deux requêtes."""
     relations, voies = {}, {}
     for nom, _ in PAVES:
-        d = cache_lire(f"osm-{nom}.json") or {"elements": []}
-        for e in d.get("elements", []):
-            (relations if e["type"] == "relation" else voies)[e["id"]] = e
+        for fichier in (f"osm-{nom}.json", f"osm-chantiers-{nom}.json"):
+            d = cache_lire(fichier) or {"elements": []}
+            for e in d.get("elements", []):
+                (relations if e["type"] == "relation" else voies)[e["id"]] = e
+    voies = {i: v for i, v in voies.items() if est_un_chantier_de_metro(v)}
     return list(relations.values()), list(voies.values())
 
 
@@ -954,17 +1006,16 @@ def reseaux_du_monde(relations, metros_wikidata):
         if not bouts:
             continue
         tags = r.get("tags", {})
+        # Les métros légers ne sont pas des métros (voir en tête du fichier).
         if tags.get("route") == "light_rail":
-            qid = tags.get("network:wikidata") or tags.get("operator:wikidata")
-            if qid not in metros_wikidata:
-                ecartees += 1
-                continue
+            ecartees += 1
+            continue
         r["_bouts"] = bouts
         r["_centre"] = centre([p for b in bouts.values() for p in b])
         etiquette = tags.get("network") or tags.get("operator") or "?"
         par_etiquette.setdefault(etiquette, []).append(r)
 
-    dit(f"  {ecartees} métros légers écartés : Wikidata n'en fait pas des métros")
+    dit(f"  {ecartees} lignes de métro léger écartées")
 
     reseaux = []
     for etiquette, rels in par_etiquette.items():
@@ -1204,9 +1255,8 @@ def qid_de(uri):
 def metros_selon_wikidata():
     """Les identifiants de tout ce que Wikidata range parmi les métros.
 
-    Sert d'arbitre pour une seule question, mais elle est décisive : un
-    « métro léger » d'OpenStreetMap est-il un métro ? Le DLR de Londres et
-    le Skytrain de Vancouver le sont ; le tramway de Lille ne l'est pas.
+    Sert au tri ville par ville (voir « LE TRI DÉCISIF ») : là où Wikidata
+    reconnaît un réseau de la ville comme un métro, seuls ceux-là comptent.
     """
     lignes = sparql("""
 SELECT ?sys WHERE { ?sys wdt:P31/wdt:P279* wd:Q5503 . }
@@ -1860,6 +1910,7 @@ if __name__ == "__main__":
 
     dit("→ OpenStreetMap : tous les métros du monde, en six pavés")
     moissonner()
+    moissonner_chantiers()
     relations, voies = lire_moisson()
     dit(f"  {len(relations)} lignes et {len(voies)} tronçons en construction")
 
