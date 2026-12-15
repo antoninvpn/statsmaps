@@ -748,16 +748,22 @@ def arrets(relation):
     ailleurs on ne trouve, pour toutes les villes du monde, une liste des
     stations d'un métro.
     """
-    return [(m["lon"], m["lat"]) for m in relation.get("members", [])
-            if m.get("type") == "node" and "stop" in (m.get("role") or "")
-            and m.get("lon") is not None]
+    return [(lon, lat) for _, lon, lat in arrets_nommes(relation)]
 
 
 def arrets_nommes(relation):
-    """Les mêmes arrêts, avec leur identifiant : c'est lui qui donne leur nom."""
-    return [(m["ref"], m["lon"], m["lat"]) for m in relation.get("members", [])
-            if m.get("type") == "node" and "stop" in (m.get("role") or "")
-            and m.get("lon") is not None]
+    """Les mêmes arrêts, avec leur identifiant : c'est lui qui donne leur nom.
+
+    Faute d'arrêts, les quais (rôle « platform ») : la ligne M1 de Turin ne
+    liste que ses quais, et le métro de Turin manquait à la carte
+    (15/12/2026)."""
+    for role in ("stop", "platform"):
+        trouves = [(m["ref"], m["lon"], m["lat"]) for m in relation.get("members", [])
+                   if m.get("type") == "node" and role in (m.get("role") or "")
+                   and m.get("lon") is not None]
+        if trouves:
+            return trouves
+    return []
 
 
 def est_latin(texte):
@@ -932,8 +938,11 @@ NAVETTES_ECARTEES = [r"^orlyval\b"]
 #                        (Abkhazie), 1,3 km : il donnait un métro à Soukhoumi ;
 #   2728509, 4004190 ... le « U » de Serfaus (Tyrol), petit funiculaire
 #                        souterrain de station de ski : il en donnait un à
-#                        Landeck.
-NAVETTES_ECARTEES_OSM = {16248679, 2728509, 4004190}
+#                        Landeck ;
+#   18663751, 18663752 . la ligne Est-Ouest du MRT de Jakarta, encore en
+#                        construction : décrite par ses seuls quais, comme une
+#                        ligne qui roule (15/12/2026).
+NAVETTES_ECARTEES_OSM = {16248679, 2728509, 4004190, 18663751, 18663752}
 
 
 # Un train express d'une ligne qui a aussi des trains omnibus (choix
@@ -1586,7 +1595,9 @@ def pres_du_trace(p, trace, limite_m=CONTACT_M):
 # 125e Rue (Antonin, 15/12/2026).
 CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
                       # Le prolongement de Yiwu vers Hengdian (Jinhua).
-                      "金华轨道交通义东线（横店客运中心延伸）": "義東"}
+                      "金华轨道交通义东线（横店客运中心延伸）": "義東",
+                      # Le prolongement de la M1 de Turin vers Cascine Vica.
+                      "Linea 1 (metropolitana di Torino)": "M1"}
 # Écart au-delà duquel on ne relie pas un tel chantier au terminus de sa
 # ligne. À New York, OpenStreetMap ne marque pas en travaux le vieux tunnel
 # des années 1970 (99e–105e Rue) : 650 m de vide entre la 96e Rue et le
@@ -1906,6 +1917,18 @@ LIEU_DU_RESEAU = {
     "ニューシャトル": "Q134635",
     "埼玉高速鉄道線": "Q387136",
     "東葉高速線": "Q271417",
+    # Les métros de banlieue que Wikipédia compte à part (Antonin,
+    # 15/12/2026) : Navi Mumbai (et non Mumbai), Noida et Gurgaon (et non
+    # Delhi).
+    "Navi Mumbai Metro": "Q61445",
+    "Noida Metro": "Q278204",
+    "Rapid Metro Gurgaon": "Q238508",
+}
+# Même chose pour une seule ligne d'un réseau : (étiquette, numéro de la
+# ligne) -> fiche Wikidata de sa ville. La Gimpo Goldline porte l'étiquette
+# du métro du grand Séoul, mais Wikipédia la compte à Gimpo.
+LIEU_DE_LA_LIGNE = {
+    ("수도권 전철", "김포 골드라인"): "Q42080",
 }
 # Les chantiers d'une ville qui n'a pas de métro à elle, mais prolonge celui
 # d'une voisine : fiche Wikidata de la ville -> celle de la voisine.
@@ -1935,7 +1958,8 @@ def assembler(reseaux, chantiers, lieux):
             # neuf lignes à une seule de ces villes.
             # Les arrêts d'abord ; à défaut le centre du tracé, pour les
             # quelques lignes qui n'en listent aucun.
-            lieu = (lieu_par_qid.get(LIEU_DU_RESEAU.get(r["etiquette"]))
+            lieu = (lieu_par_qid.get(LIEU_DE_LA_LIGNE.get((r["etiquette"], cle)))
+                    or lieu_par_qid.get(LIEU_DU_RESEAU.get(r["etiquette"]))
                     or ville_de_la_ligne(ligne["arrets"], index)
                     or ville_du_reseau(ligne["centre"], index))
             if not lieu:
@@ -2148,7 +2172,7 @@ LIGNES_AUTOMATIQUES = {
     ("Tokyo Metropolitan Bureau of Transportation", "Nippori-Toneri Liner"): ("tokyo", ["NT"]),
     ("Seoul Light Rapid Transit", "U Line"): ("seoul", ["U", "의정부경전철"]),
     ("Seoul Light Rapid Transit", "Everline"): ("seoul", ["용인"]),
-    ("Seoul Light Rapid Transit", "Gimpo Goldline"): ("seoul", ["김포 골드라인"]),
+    ("Seoul Light Rapid Transit", "Gimpo Goldline"): ("gimpo", ["김포 골드라인"]),
     ("Seoul Light Rapid Transit", "Sillim Line"): ("seoul", ["Silim"]),
     ("Skyline (Honolulu)", ""): ("honolulu", None),
 }
@@ -2263,6 +2287,9 @@ RESEAUX_CORRIGES = {
     # Ses lignes portent l'étiquette du réseau du grand Séoul ; Wikipédia le
     # compte à part (VILLES_A_PART).
     "incheon": {"n": {"fr": "métro d'Incheon", "en": "Incheon Subway"}},
+    # De même pour la Gimpo Goldline (Antonin, 15/12/2026).
+    "gimpo": {"n": {"fr": "Gimpo Goldline", "en": "Gimpo Goldline",
+                    "ko": "김포 골드라인"}},
     # Wikipédia dit 1890 (le premier métro électrique) ; Antonin garde 1863,
     # le premier train souterrain du monde (15/12/2026).
     "london": {"depuis": 1863},
@@ -2359,7 +2386,8 @@ RESEAUX_WP = {
 # Séville et la ligne de banlieue de Chuzhou (vers Nankin).
 VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
                     "seville", "chuzhou"}
-VILLES_A_PART = {"incheon", "saitama", "kawaguchi", "funabashi"}
+VILLES_A_PART = {"incheon", "saitama", "kawaguchi", "funabashi",
+                 "navi-mumbai", "noida", "gurgaon", "gimpo"}
 # Les lignes sans étiquette de réseau, que la règle ci-dessus ne voit donc
 # pas : (ville où elle tombe, numéro de la ligne, ville où elle va), les
 # villes écrites d'après leur nom dans OpenStreetMap (« New Taipei »).
