@@ -1529,11 +1529,25 @@ def une_voie_par_chantier(chantiers):
     pleine. On ne garde, pour le dessin, qu'une voie là où deux se longent.
     (Le kilométrage, lui, est déjà compté sans les voies doubles.)"""
     gardes = []
-    for c in sorted(chantiers, key=lambda c: -len(c["t"])):
-        if all(any(pres_du_trace(p, g["t"], 40) for g in gardes) for p in c["t"]):
+    for c in sorted(chantiers, key=lambda c: -longueur_km(c["t"])):
+        # On teste un point tous les 25 m, et pas seulement les sommets : un
+        # tronçon droit n'a que deux sommets, ses deux bouts, qui touchent
+        # les tronçons voisins. Il passait pour un doublon et disparaissait
+        # (1,5 km de la ligne de l'aéroport de Sydney, 15/12/2026).
+        if all(any(pres_du_trace(p, g["t"], 40) for g in gardes) for p in points_tous_les(c["t"], 25)):
             continue
         gardes.append(c)
     return gardes
+
+
+def points_tous_les(trace, pas_m):
+    """Les sommets du tracé, plus un point tous les pas_m mètres entre eux."""
+    points = [trace[0]]
+    for a, b in zip(trace, trace[1:]):
+        n = max(1, int(distance_km(a, b) * 1000 / pas_m))
+        for i in range(1, n + 1):
+            points.append([a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n])
+    return points
 
 
 def lire_chantiers(voies):
