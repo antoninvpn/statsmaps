@@ -473,6 +473,12 @@ def nom_de_ligne(tags):
         n = tags.get(cle)
         if n:
             n = re.split(r"\s*[:：]\s|\s*[→⇄↔<>]\s*|\s+=>\s+", n)[0].strip()
+            # Le sens écrit en mots : « Skyline - Eastbound » et « Skyline -
+            # Westbound », à Honolulu, faisaient deux lignes (15/12/2026).
+            # Une parenthèse entière d'abord : « (南行 Southbound) », à Hong Kong.
+            sens = r"\b(?:east|west|north|south|in|out)bound\b"
+            n = re.sub(r"\s*\([^()]*" + sens + r"[^()]*\)\s*$", "", n, flags=re.I)
+            n = re.sub(r"\s*[-–]?\s*" + sens + r"\s*$", "", n, flags=re.I).strip()
             return n or None
     return None
 
@@ -1572,6 +1578,20 @@ def colorier_les_chantiers(chantiers, lignes):
         siens = [c for c in chantiers if c.get("nom") == nom]
         ligne = next((l for l in lignes if l.get("ref") == ref), None)
         if siens and ligne:
+            for c in siens:
+                c["couleur"] = ligne["couleur"]
+            raccord = raccorder_au_terminus(siens, ligne)
+            if raccord:
+                chantiers.append(raccord)
+    # Une ville d'une seule ligne, dont le chantier porte le nom : c'est son
+    # prolongement. Honolulu : « Honolulu Skyline », pour la ligne Skyline,
+    # s'arrêtait à 200 m du terminus et restait orange (15/12/2026).
+    if len(lignes) == 1:
+        ligne = lignes[0]
+        nom = comparable(ligne.get("nom") or ligne.get("ref") or "")
+        siens = [c for c in chantiers if not c.get("couleur") and nom and
+                 (" " + nom + " ") in (" " + comparable(c.get("nom") or "") + " ")]
+        if siens:
             for c in siens:
                 c["couleur"] = ligne["couleur"]
             raccord = raccorder_au_terminus(siens, ligne)
@@ -2709,6 +2729,10 @@ LOGOS_CHOISIS = {
     # logo à elle, et OpenStreetMap ne la relie à aucune fiche Wikidata
     # (Antonin, 15/12/2026).
     "cleveland": "Cleveland RTA logo.svg",
+    # Le logo de Skyline n'est pas libre (Wikipédia anglais, « fair use ») :
+    # celui de HART, l'organisme qui l'a construit, est dans le domaine
+    # public (Antonin, 15/12/2026).
+    "honolulu": "Hart-wordmark.svg",
 }
 # Les villes qui gardent le « M » même si Wikidata leur donne un logo :
 # le métro d'Abidjan n'a pas encore de logo officiel (Antonin, 15/12/2026).
