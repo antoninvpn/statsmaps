@@ -1130,7 +1130,18 @@
         h.push(ligneDeMetro(d.lignes[i], v.s + "/" + i));
       });
     }
-    if (d && d.chantiers && d.chantiers.length) {
+    /* Les chantiers, ligne par ligne quand OpenStreetMap leur donne un nom ;
+       sinon (Berlin, Essen : rails en travaux sans nom), une simple phrase. */
+    if (d && d.projets && d.projets.length) {
+      h.push('<li class="separation">' + echapper(t("metro_ses_projets")) + "</li>");
+      d.projets.forEach(function (p) {
+        h.push('<li class="chantier-metro">' +
+          '<span class="chantier-metro__trait" style="color:' +
+          echapper(p[1] || COULEUR_CHANTIER) + '"></span>' +
+          '<span class="nom">' + echapper(p[0]) + "</span>" +
+          '<span class="valeur">' + echapper(formater(p[2], 0) + " km") + "</span></li>");
+      });
+    } else if (d && d.chantiers && d.chantiers.length) {
       h.push('<li class="separation">' + echapper(t("metro_ses_chantiers")) + "</li>");
     }
 

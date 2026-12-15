@@ -137,6 +137,7 @@ window.StatsMapsTextes = {
     metro_en_construction: "en construction",
     metro_ses_lignes: "Ses lignes, dans leur couleur officielle",
     metro_ses_chantiers: "Des tronçons sont en construction (en pointillés sur la carte).",
+    metro_ses_projets: "En construction (en pointillés sur la carte)",
 
     /* La légende */
     metro_leg_ville: "Ville avec un métro (son logo, sinon un « M »)",
@@ -325,6 +326,7 @@ window.StatsMapsTextes = {
     metro_en_construction: "under construction",
     metro_ses_lignes: "Its lines, in their official colours",
     metro_ses_chantiers: "Some sections are under construction (dotted on the map).",
+    metro_ses_projets: "Under construction (dotted on the map)",
     metro_leg_ville: "City with a metro (its logo, otherwise an “M”)",
     metro_leg_station: "Station (when zoomed in)",
     metro_leg_chantier: "First metro under construction",

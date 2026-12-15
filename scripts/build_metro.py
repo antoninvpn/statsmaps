@@ -228,6 +228,11 @@ def est_un_chantier_de_metro(voie):
     """Un tronçon en travaux de MÉTRO, et non de métro léger ou de tramway
     (l'ancien cache contient encore des « construction=light_rail »)."""
     t = voie.get("tags", {})
+    # Les voies de dépôt, de garage et d'embranchement ne sont pas la ligne :
+    # à Sydney, les 8 km de voies du futur dépôt de Clyde gonflaient le
+    # chantier et faisaient une tache orange sur la carte (15/12/2026).
+    if t.get("service") in ("yard", "siding", "spur"):
+        return False
     return "subway" in (t.get("construction"), t.get("construction:railway"))
 
 
@@ -1540,6 +1545,87 @@ def une_voie_par_chantier(chantiers):
     return gardes
 
 
+def km_des_chantiers(traces, proche_m=40.0):
+    """La longueur d'un chantier, chaque tunnel compté une fois.
+
+    Un chantier est décrit voie par voie, et souvent en morceaux qui se
+    chevauchent à moitié. Jeter un morceau entier dès qu'il suit un autre
+    (km_sans_voies_doubles) laisse passer ceux qui ne le suivent qu'en
+    partie : Sydney affichait 57 km pour deux lignes qui en font 47.
+    Ici, chaque morceau ne compte que la part de son tracé qui n'est pas
+    déjà à moins de 40 m d'un morceau compté : les deux tubes d'un tunnel
+    foré sont parfois plus écartés que les 25 m des lignes ouvertes."""
+    CASE = 50.0
+
+    def cases(p, autour=False):
+        x = int(p[0] * 111320 * math.cos(math.radians(p[1])) / CASE)
+        y = int(p[1] * 110540 / CASE)
+        if not autour:
+            return [(x, y)]
+        return [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
+
+    retenus, total = {}, 0.0
+    for t in sorted((t for t in traces if len(t) > 1), key=longueur_km, reverse=True):
+        points = points_tous_les(t, 25)
+        neufs = sum(1 for p in points
+                    if not any(distance_km(p, q) * 1000 < proche_m
+                               for c in cases(p, True) for q in retenus.get(c, ())))
+        total += longueur_km(t) * neufs / len(points)
+        for p in points:
+            retenus.setdefault(cases(p)[0], []).append(p)
+    return total
+
+
+# « Up Sydney Metro West » et « Down Sydney Metro West » : les deux voies
+# d'une même ligne, nommées par leur sens.
+SENS_DE_VOIE = re.compile(r"^\s*(up|down)\s+|\s+(up|down)( line| track)?\s*$", re.I)
+# Sous ce seuil, un morceau nommé n'est pas une ligne mais un aiguillage, une
+# voie de retournement ou un quai (« Westmead Crossover », 0,3 km).
+PROJET_MIN_KM = 1.0
+
+
+def projets_de_chantier(chantiers):
+    """Les chantiers d'une ville, ligne par ligne, pour la fiche :
+    [[nom, couleur, km], …], du plus long au plus court.
+
+    Les morceaux sont regroupés par nom. Un morceau SANS nom rejoint le
+    groupe d'un morceau nommé qu'il touche (de proche en proche) ; s'il ne
+    touche rien, il reste sur la carte mais n'est pas listé."""
+    groupes = {}
+    def nom_propre(n):
+        return SENS_DE_VOIE.sub("", n).strip() if n else None
+    for c in chantiers:
+        c["_projet"] = nom_propre(c.get("nom"))
+    change = True
+    while change:
+        change = False
+        for c in chantiers:
+            if c["_projet"]:
+                continue
+            for d in chantiers:
+                if d is c or not d["_projet"]:
+                    continue
+                if (any(pres_du_trace(a, d["t"]) for a in (c["t"][0], c["t"][-1])) or
+                        any(pres_du_trace(b, c["t"]) for b in (d["t"][0], d["t"][-1]))):
+                    c["_projet"] = d["_projet"]
+                    change = True
+                    break
+    for c in chantiers:
+        if c["_projet"]:
+            groupes.setdefault(c["_projet"], []).append(c)
+    projets = []
+    for nom, morceaux in groupes.items():
+        km = km_des_chantiers([m["t"] for m in morceaux])
+        if km < PROJET_MIN_KM:
+            continue
+        couleurs = [m["couleur"] for m in morceaux if m.get("couleur")]
+        couleur = max(set(couleurs), key=couleurs.count) if couleurs else None
+        projets.append([nom, couleur, round(km, 1)])
+    for c in chantiers:
+        del c["_projet"]
+    return sorted(projets, key=lambda p: -p[2])
+
+
 def points_tous_les(trace, pas_m):
     """Les sommets du tracé, plus un point tous les pas_m mètres entre eux."""
     points = [trace[0]]
@@ -1677,7 +1763,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 chantiers.append({"couleur": m["couleur"], "nom": m["nom"], "t": t,
                                   "_rails": m.get("rails", True)})
         rails_en_travaux = [c["t"] for c in chantiers]
-        km_chantier = km_sans_voies_doubles(rails_en_travaux)
+        km_chantier = km_des_chantiers(rails_en_travaux)
 
         # LE TRI DÉCISIF, ville par ville. À Tokyo, OpenStreetMap décrit
         # comme « route=subway » non seulement le métro, mais les vingt
@@ -1754,13 +1840,14 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         # une première fois pour un métro dessiné d'avance.
         if not lignes:
             chantiers = [c for c in chantiers if c["_rails"]]
-            km_chantier = km_sans_voies_doubles([c["t"] for c in chantiers])
+            km_chantier = km_des_chantiers([c["t"] for c in chantiers])
         for c in chantiers:
             del c["_rails"]
         if not lignes and not chantiers:
             continue
         lignes.sort(key=lambda x: (-x["km"], x["ref"] or ""))
         colorier_les_chantiers(chantiers, lignes)
+        projets = projets_de_chantier(chantiers)
         chantiers = une_voie_par_chantier(chantiers)
 
         # La longueur d'une ville n'est PAS la somme de ses lignes : à New
@@ -1789,6 +1876,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
             del l["_arrets"]
         poids_total += ecrire(os.path.join(SORTIE, "villes", s + ".json"),
                               {"s": s, "lignes": lignes, "chantiers": chantiers,
+                               "projets": projets,
                                "stations": stations_ville})
 
         # Les chantiers d'une ville qui n'a pas encore de métro : c'est son

@@ -1538,6 +1538,16 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   white-space: nowrap;
 }
 
+/* Les lignes en construction de la fiche : un petit trait en pointillés,
+   comme sur la carte, de la couleur de la ligne (orange si elle est neuve). */
+.classement .chantier-metro { gap: 9px; cursor: default; }
+.classement .chantier-metro:hover { background: none; }
+.chantier-metro__trait {
+  flex: 0 0 auto;
+  width: 22px;
+  border-top: 3px dashed currentColor;
+}
+
 /* Les lignes d'une station, dans sa bulle. */
 .station__lignes { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 
