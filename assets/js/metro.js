@@ -199,6 +199,7 @@
   var paysDeplie = null;     /* le pays dont on voit la liste des villes */
   var villeChoisie = null;   /* la ville dont la fiche est ouverte */
   var ligneSurvolee = null;
+  var ligneChoisie = null;   /* "lille/1" : la ligne cliquée, dessinée en gras */
   var bulle = null;
 
   /* --- 4. Fabrication de la carte ------------------------------------------ */
@@ -497,6 +498,38 @@
       },
     }, sousLesNoms);
 
+    /* La ligne choisie (un clic sur la carte ou dans le panneau) : toute la
+       ligne, d'un bout à l'autre, en gras, cerclée de blanc pour qu'elle se
+       détache même là où plusieurs lignes se superposent. */
+    carte.addLayer({
+      id: "ligne-choisie-lisere", type: "line", source: "traces",
+      filter: ["==", ["get", "id"], ligneChoisie || ""],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": "#ffffff",
+        "line-width": epaisseurDesLignes(3.4),
+        "line-opacity": apparitionDesLignes(),
+      },
+    }, sousLesNoms);
+    carte.addLayer({
+      id: "ligne-choisie", type: "line", source: "traces",
+      filter: ["==", ["get", "id"], ligneChoisie || ""],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": ["get", "couleur"],
+        "line-width": epaisseurDesLignes(2.4),
+        "line-opacity": apparitionDesLignes(),
+      },
+    }, sousLesNoms);
+
+    /* Une bande invisible et large autour de chaque ligne : on n'a pas besoin
+       de viser le trait de 3 pixels au pixel près pour cliquer dessus. */
+    carte.addLayer({
+      id: "lignes-clic", type: "line", source: "traces", minzoom: ZOOM_LIGNES,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": "#000000", "line-width": 18, "line-opacity": 0 },
+    });
+
     /* La ville choisie : un anneau autour de son logo. */
     carte.addLayer({
       id: "ville-choisie", type: "circle", source: "villes", maxzoom: ZOOM_FIN_LOGOS,
@@ -789,11 +822,34 @@
       var f = e.features && e.features[0];
       if (f) ouvrirStation(f.properties.ville, f.properties.i);
     });
-    /* Un clic sur une ligne ouvre la ville à laquelle elle appartient : quand
-       on est zoomé, la pastille de la ville est souvent hors de l'écran. */
-    carte.on("click", "lignes", function (e) {
+    /* Un clic sur une ligne la dessine en gras, d'un bout à l'autre, et ouvre
+       la fiche de sa ville (quand on est zoomé, la pastille de la ville est
+       souvent hors de l'écran). Là où plusieurs lignes partagent les mêmes
+       rails, cliquer de nouveau au même endroit passe à la suivante. */
+    carte.on("mouseenter", "lignes-clic", function () {
+      carte.getCanvas().style.cursor = "pointer";
+    });
+    carte.on("mousemove", "lignes-clic", function (e) {
       var f = e.features && e.features[0];
-      if (f && f.properties.ville !== villeChoisie) ouvrirVille(f.properties.ville, false);
+      if (f) surbrillance(f.properties.id);
+    });
+    carte.on("mouseleave", "lignes-clic", function () {
+      carte.getCanvas().style.cursor = "";
+      surbrillance(null);
+    });
+    carte.on("click", "lignes-clic", function (e) {
+      /* Une station ou un logo sous le doigt passe avant la ligne. */
+      var dessus = carte.queryRenderedFeatures(e.point, { layers: ["stations", "villes"] });
+      if (dessus.length) return;
+      var ids = [];
+      (e.features || []).forEach(function (f) {
+        if (ids.indexOf(f.properties.id) < 0) ids.push(f.properties.id);
+      });
+      if (!ids.length) return;
+      var suivante = ids[(ids.indexOf(ligneChoisie) + 1) % ids.length];
+      var ville = suivante.split("/")[0];
+      if (ville !== villeChoisie) ouvrirVille(ville, false);
+      choisirLigne(suivante);
     });
     /* De loin, c'est l'aperçu qu'on a sous le doigt et non le tracé détaillé,
        qui n'est pas encore téléchargé : il ouvre la même fiche, et cadre sur
@@ -808,10 +864,13 @@
       /* MapLibre continue de « voir » une couche rendue totalement
          transparente : sans ce tri, un clic dans le vide au-dessus d'un tracé
          d'aperçu invisible ne refermerait jamais la fiche. */
-      var couches = ["villes", "lignes", "chantiers", "stations"];
+      var couches = ["villes", "lignes", "lignes-clic", "chantiers", "stations"];
       if (carte.getZoom() < ZOOM_LIGNES + 0.4) couches.push("apercu");
       var dessus = carte.queryRenderedFeatures(e.point, { layers: couches });
-      if (!dessus.length) fermerVille();
+      if (dessus.length) return;
+      /* Un clic dans le vide lâche d'abord la ligne choisie, puis la ville. */
+      if (ligneChoisie) choisirLigne(null);
+      else fermerVille();
     });
   }
 
@@ -820,7 +879,9 @@
     var s = d && d.stations && d.stations[i];
     if (!s) return;
     if (bulle) bulle.remove();
-    var lignes = s[3].map(function (n) { return d.lignes[n]; }).filter(Boolean);
+    var lignes = ordreDesLignes(d.lignes).filter(function (n) {
+      return s[3].indexOf(n) >= 0;
+    }).map(function (n) { return d.lignes[n]; });
     bulle = new maplibregl.Popup({ closeButton: false, offset: 10, maxWidth: "260px" })
       .setLngLat([s[0], s[1]])
       .setHTML((s[2] ? '<div class="popup__nom">' + echapper(s[2]) + "</div>" : "") +
@@ -982,6 +1043,7 @@
     if (villeChoisie && carte.getSource("villes")) {
       carte.setFeatureState({ source: "villes", id: villeChoisie }, { choisie: false });
     }
+    if (villeChoisie !== slug) choisirLigne(null);
     villeChoisie = slug;
     paysDeplie = v.iso;
     if (carte.getSource("villes")) {
@@ -1002,6 +1064,7 @@
     villeChoisie = null;
     ligneSurvolee = null;
     surbrillance(null);
+    choisirLigne(null);
     panneau.retour.hidden = true;
     panneau.titre.textContent = panneau.titreDeLaPage;
     panneau.recherche.hidden = false;
@@ -1058,8 +1121,8 @@
       h.push('<li class="vide">' + echapper(t("chargement")) + "</li>");
     } else if (d.lignes.length) {
       h.push('<li class="separation">' + echapper(t("metro_ses_lignes")) + "</li>");
-      d.lignes.forEach(function (l, i) {
-        h.push(ligneDeMetro(l, v.s + "/" + i));
+      ordreDesLignes(d.lignes).forEach(function (i) {
+        h.push(ligneDeMetro(d.lignes[i], v.s + "/" + i));
       });
     }
     if (d && d.chantiers && d.chantiers.length) {
@@ -1077,10 +1140,26 @@
       "<i>" + echapper(mot) + "</i></span>";
   }
 
+  /* Les lignes dans l'ordre d'un plan de métro : 1, 2, 3, 3bis, 4… 14, puis
+     les lettres (A, B…) et les noms. Les numéros sont comparés comme des
+     nombres : sans ça, « 10 » passerait avant « 2 ». Renvoie les positions,
+     pas les lignes : les stations désignent leurs lignes par leur position. */
+  var comparerLesNoms = new Intl.Collator("fr", { numeric: true, sensitivity: "base" });
+  function ordreDesLignes(lignes) {
+    function etiquette(l) { return String(l.ref || l.nom || ""); }
+    function commenceParUnChiffre(l) { return /^\d/.test(etiquette(l)) ? 0 : 1; }
+    return lignes.map(function (l, i) { return i; }).sort(function (a, b) {
+      var la = lignes[a], lb = lignes[b];
+      return (commenceParUnChiffre(la) - commenceParUnChiffre(lb)) ||
+        comparerLesNoms.compare(etiquette(la), etiquette(lb)) || a - b;
+    });
+  }
+
   function ligneDeMetro(l, id) {
     var etiquette = l.ref || l.nom || "";
     var titre = l.nom || l.ref || "";
-    return '<li class="ligne-metro" data-ligne="' + echapper(id) + '">' +
+    return '<li class="ligne-metro' + (id === ligneChoisie ? " est-choisi" : "") +
+      '" data-ligne="' + echapper(id) + '">' +
       '<span class="ligne-metro__pastille" style="background:' + echapper(l.couleur) +
       ";color:" + texteSurCouleur(l.couleur) + '">' + echapper(etiquette) + "</span>" +
       '<span class="nom">' + echapper(titre) + "</span>" +
@@ -1093,7 +1172,12 @@
       var id = el.getAttribute("data-ligne");
       el.addEventListener("mouseenter", function () { surbrillance(id); });
       el.addEventListener("mouseleave", function () { surbrillance(null); });
-      el.addEventListener("click", function () { cadrerSurLigne(id); });
+      el.addEventListener("click", function () {
+        /* Un second clic sur la ligne déjà choisie la relâche. */
+        if (ligneChoisie === id) { choisirLigne(null); return; }
+        choisirLigne(id);
+        cadrerSurLigne(id);
+      });
     });
   }
 
@@ -1102,6 +1186,23 @@
     if (carte.getLayer("ligne-surbrillance")) {
       carte.setFilter("ligne-surbrillance", ["==", ["get", "id"], id || ""]);
     }
+  }
+
+  /* Dessine une ligne en gras (null : plus aucune) et la marque dans le
+     panneau, en la faisant défiler jusqu'à elle si elle est hors de vue. */
+  function choisirLigne(id) {
+    ligneChoisie = id || null;
+    ["ligne-choisie", "ligne-choisie-lisere"].forEach(function (couche) {
+      if (carte && carte.getLayer(couche)) {
+        carte.setFilter(couche, ["==", ["get", "id"], ligneChoisie || ""]);
+      }
+    });
+    var elements = panneau.liste.querySelectorAll("[data-ligne]");
+    Array.prototype.forEach.call(elements, function (el) {
+      var choisie = el.getAttribute("data-ligne") === ligneChoisie;
+      el.classList.toggle("est-choisi", choisie);
+      if (choisie && el.scrollIntoView) el.scrollIntoView({ block: "nearest" });
+    });
   }
 
   function cadrerSurLigne(id) {

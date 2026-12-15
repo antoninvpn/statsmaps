@@ -1513,6 +1513,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 /* --- Une ligne de métro, dans sa couleur officielle ------------------------ */
 
 .classement .ligne-metro { gap: 9px; }
+/* La ligne cliquée (sur la carte ou ici) : son nom en gras, comme son tracé. */
+.classement .ligne-metro.est-choisi .nom { font-weight: 600; }
 
 /* La pastille porte le NUMÉRO de la ligne sur sa couleur officielle : c'est
    exactement ce qu'on lit sur un plan de métro, et c'est la seule chose qui
