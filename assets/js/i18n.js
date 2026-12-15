@@ -151,7 +151,7 @@ window.StatsMapsTextes = {
     metro_leg_pointilles: "Ligne en construction (dans sa couleur, orange si elle est nouvelle)",
     metro_leg_couleurs: "Chaque ligne dans sa couleur officielle",
     metro_leg_zoom: "Zoome pour voir les tracés au détail près, station par station.",
-    metro_source: "Tracés, couleurs, stations : OpenStreetMap · Noms, ouverture, fréquentation, dates des stations : Wikidata · Dernière extension, stations de Sydney : Wikipédia · Logos : Wikimedia Commons · Photos satellite et noms des lieux : Esri",
+    metro_source: 'Liste des métros, ouverture, dernière extension : Wikipédia (<a href="https://en.wikipedia.org/wiki/List_of_metro_systems" target="_blank" rel="noopener">List of metro systems</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>) · Tracés, couleurs, stations : OpenStreetMap · Noms, fréquentation, dates des stations : Wikidata · Stations de Sydney : Wikipédia · Logos : Wikimedia Commons · Photos satellite et noms des lieux : Esri',
 
     /* --- La carte des entreprises cotées ------------------------------------
        Des points sur les sièges, et un panneau de cases à cocher : les
@@ -343,7 +343,7 @@ window.StatsMapsTextes = {
     metro_leg_pointilles: "Line under construction (in its colour, orange if new)",
     metro_leg_couleurs: "Each line in its official colour",
     metro_leg_zoom: "Zoom in to see the lines in detail, station by station.",
-    metro_source: "Lines, colours, stations: OpenStreetMap · Names, opening, ridership, station dates: Wikidata · Last expansion, Sydney stations: Wikipedia · Logos: Wikimedia Commons · Satellite imagery and place names: Esri",
+    metro_source: 'Metro list, opening, last expansion: Wikipedia (<a href="https://en.wikipedia.org/wiki/List_of_metro_systems" target="_blank" rel="noopener">List of metro systems</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>) · Lines, colours, stations: OpenStreetMap · Names, ridership, station dates: Wikidata · Sydney stations: Wikipedia · Logos: Wikimedia Commons · Satellite imagery and place names: Esri',
 
     /* La carte des entreprises cotées */
     bourse_titre: "Listed companies",

@@ -32,11 +32,13 @@ Ici, chaque source ne dit que ce qu'elle sait le mieux :
 Ce que l'on perd, et il faut le savoir : la fréquentation n'est connue que
 pour la moitié des réseaux environ, et la frontière entre « métro » et
 « tramway » est désormais celle du balisage d'OpenStreetMap, inégale selon
-les pays. Les « métros légers » (route=light_rail) sont tous écartés, même
-ceux que Wikidata range parmi les métros : choix d'Antonin le 15/12/2026,
-après Los Angeles, où seules les lignes B et D sont un vrai métro (A, C, E
-et K roulent en partie dans la rue). Ils reviendront peut-être un jour dans
-une carte des transports en commun.
+les pays. Les « métros légers » (route=light_rail) sont écartés : choix
+d'Antonin le 15/12/2026, après Los Angeles, où seules les lignes B et D sont
+un vrai métro (A, C, E et K roulent en partie dans la rue). SAUF ceux que
+« List of metro systems » compte parmi les métros (LEGERS_GARDES) : le DLR
+de Londres, le REM de Montréal, les lignes automatiques du Japon… Ce
+tableau de Wikipédia est la source première de la carte (décision
+d'Antonin, 15/12/2026, le soir).
 
 Le script est long à tourner la première fois (il télécharge tous les métros
 du monde, poliment). Tout est gardé dans scripts/.cache-metro/ : les fois
@@ -933,6 +935,11 @@ MOTS_SANS_NOM = {"", "train", "line", "ligne", "service"}
 # officiel, écrit à la main (Antonin, 15/12/2026).
 #   étiquette « network » du réseau -> { numéro de la ligne -> nom }
 NOMS_DES_LIGNES = {
+    "Docklands Light Railway": {
+        "B-L": "Bank – Lewisham", "B-WA": "Bank – Woolwich Arsenal",
+        "S-L": "Stratford – Lewisham",
+        "SI-WA": "Stratford International – Woolwich Arsenal",
+        "TG-B": "Tower Gateway – Beckton"},
     "PATH": {
         "NWK–WTC": "Newark – World Trade Center",
         "JSQ–33": "Journal Square – 33rd Street",
@@ -968,6 +975,47 @@ def nom_propre_de_ligne(nom, ref, reseau):
     return nom
 
 
+# Les métros légers que « List of metro systems » compte parmi les métros :
+# étiquette « network » d'OpenStreetMap -> numéros de ligne gardés (None :
+# toutes). Les autres lignes de ces réseaux sont des tramways (à Canton, les
+# trams de Haizhu et Huangpu ; seule l'APM est un métro).
+LEGERS_GARDES = {
+    "Docklands Light Railway": None,
+    "REM": None,
+    "澳門輕軌 Metro Ligeiro de Macau": None,
+    "LRT Palembang": None,
+    "LRT Jakarta": None,
+    "Jabodebek LRT": None,
+    "神戸新交通": None,                          # Port Liner, Rokkō Liner
+    "ニューシャトル": None,
+    "日暮里・舎人ライナー": None,
+    "ゆりかもめ東京臨海新交通臨海線": None,
+    "金沢シーサイドライン": None,
+    "Astana LRT": None,
+    "Manila LRT": None,
+    "Manila MRT": None,
+    "Metro de Maracaibo": None,
+    "Rapid KL": None,                           # Kelana Jaya, Ampang, Sri Petaling
+    "Ankara Metrosu": None,                     # Ankaray
+    "Changchun Rail Transit": None,
+    "수도권 전철": None,                          # Gimpo, Sillim, Uijeongbu, Yongin
+    "수도권 전철;인천도시철도": None,               # ligne 2 d'Incheon
+    "부산 도시철도": {"4"},
+    "广州地铁": {"APM"},
+    "上海地铁": {"浦江"},
+    "北京地铁": {"西郊"},
+    "大阪市高速電気軌道": {"P"},                    # Nankō Port Town
+}
+
+
+def leger_garde(tags):
+    etiquette = tags.get("network") or tags.get("operator")
+    if etiquette not in LEGERS_GARDES:
+        return False
+    refs = LEGERS_GARDES[etiquette]
+    return refs is None or ref_propre(tags.get("ref")) in refs
+
+
 def reseaux_du_monde(relations, metros_wikidata):
     """Range les 3 600 relations d'OpenStreetMap en réseaux.
 
@@ -988,7 +1036,7 @@ def reseaux_du_monde(relations, metros_wikidata):
             continue
         tags = r.get("tags", {})
         # Les métros légers ne sont pas des métros (voir en tête du fichier).
-        if tags.get("route") == "light_rail":
+        if tags.get("route") == "light_rail" and not leger_garde(tags):
             ecartees += 1
             continue
         # Les navettes que OpenStreetMap range dans un métro sans en être.
@@ -1027,7 +1075,13 @@ def reseaux_du_monde(relations, metros_wikidata):
                      or COULEURS_WIKIDATA.get(tags.get("wikidata")))
                 if c:
                     l["couleurs"][c] = l["couleurs"].get(c, 0) + 1
+            # La fiche Wikidata du réseau d'après ses lignes de métro : à
+            # Osaka, la ligne légère Nankō Port Town en porte une autre, et
+            # tout le réseau sortait de la carte.
             qids = [r["tags"].get("network:wikidata") for r in morceau
+                    if r["tags"].get("network:wikidata")
+                    and r["tags"].get("route") != "light_rail"] or [
+                    r["tags"].get("network:wikidata") for r in morceau
                     if r["tags"].get("network:wikidata")]
             reseaux.append({
                 "etiquette": etiquette if etiquette != "?" else None,
@@ -1707,10 +1761,28 @@ def cle_de_ville(lieu):
     return f'{slug(lieu["nom"])}@{round(lieu["lon"], 1)},{round(lieu["lat"], 1)}'
 
 
+# Les réseaux dont les lignes tombaient dans une ville voisine : étiquette
+# « network » -> fiche Wikidata de leur ville. Macao (Zhuhai, plus peuplée,
+# attirait sa ligne de Hengqin), Manille (Quezon City), Kuala Lumpur (Klang),
+# Yokohama (sa ligne verte tombait à Tokyo).
+LIEU_DU_RESEAU = {
+    "澳門輕軌 Metro Ligeiro de Macau": "Q14773",
+    "Manila LRT": "Q1461",
+    "Manila MRT": "Q1461",
+    "Rapid KL": "Q1865",
+    "横浜市営地下鉄": "Q38283",
+}
+# Les chantiers d'une ville qui n'a pas de métro à elle, mais prolonge celui
+# d'une voisine : fiche Wikidata de la ville -> celle de la voisine.
+# Quezon City : le métro souterrain de Manille et la ligne 7 du MRT.
+CHANTIERS_DE_LA_VOISINE = {"Q1475": "Q1461"}
+
+
 def assembler(reseaux, chantiers, lieux):
     """Chaque réseau et chaque chantier rejoint sa ville."""
     villes = {}
     index = index_des_lieux(lieux)
+    lieu_par_qid = {l.get("qid"): l for l in lieux if l.get("qid")}
 
     def ville_de(lieu):
         cle = cle_de_ville(lieu)
@@ -1728,7 +1800,8 @@ def assembler(reseaux, chantiers, lieux):
             # neuf lignes à une seule de ces villes.
             # Les arrêts d'abord ; à défaut le centre du tracé, pour les
             # quelques lignes qui n'en listent aucun.
-            lieu = (ville_de_la_ligne(ligne["arrets"], index)
+            lieu = (lieu_par_qid.get(LIEU_DU_RESEAU.get(r["etiquette"]))
+                    or ville_de_la_ligne(ligne["arrets"], index)
                     or ville_du_reseau(ligne["centre"], index))
             if not lieu:
                 orphelins["lignes"] += 1
@@ -1747,6 +1820,8 @@ def assembler(reseaux, chantiers, lieux):
     for groupe in chantiers:
         c = centre([m["centre"] for m in groupe])
         lieu = ville_du_reseau(c, index)
+        if lieu and lieu.get("qid") in CHANTIERS_DE_LA_VOISINE:
+            lieu = lieu_par_qid.get(CHANTIERS_DE_LA_VOISINE[lieu["qid"]], lieu)
         if not lieu:
             orphelins["chantiers"] += 1
             continue
@@ -1973,6 +2048,30 @@ RESEAUX_WP = {
     "Bay Area Rapid Transit": "BART",
     "Manila LRT": "Manila Light Rail Transit System",
     "Kochi Metro": "Kochi Metro",
+    # Les métros légers gardés (LEGERS_GARDES) et les lignes que la règle de
+    # Wikidata faisait tomber (Tokyo, Osaka, Delhi) : Wikipédia les compte.
+    "Docklands Light Railway": "Docklands Light Railway",
+    "REM": "Réseau express métropolitain",
+    "澳門輕軌 Metro Ligeiro de Macau": "Macau Light Rapid Transit",
+    "LRT Palembang": "Palembang LRT",
+    "LRT Jakarta": "Jakarta LRT",
+    "Jabodebek LRT": "Jabodebek LRT",
+    "神戸新交通": "Kobe New Transit",
+    "ニューシャトル": "New Shuttle",
+    "日暮里・舎人ライナー": "Nippori-Toneri Liner",
+    "ゆりかもめ東京臨海新交通臨海線": "Yurikamome",
+    "金沢シーサイドライン": "Kanazawa Seaside Line",
+    "Astana LRT": "Astana Light Metro",
+    "Manila LRT": "Manila Light Rail Transit System",
+    "Manila MRT": "Manila Metro Rail Transit System",
+    "Metro de Maracaibo": "Maracaibo Metro",
+    "東葉高速線": "Tōyō Rapid Railway Line",
+    "北大阪急行電鉄": "Kita-Osaka Kyuko Railway",
+    "埼玉高速鉄道線": "Saitama Rapid Railway Line",
+    "Rapid Metro Gurgaon": "Gurugram Metro",
+    "RapidX": "Delhi–Meerut Regional Rapid Transit System",
+    "Meerut Metro": "Meerut Metro",
+    "大阪市高速電気軌道": "Osaka Metro",
 }
 # Les villes à part dans le tableau, que le réseau d'une grande voisine ne
 # doit pas avaler : le métro d'Incheon est dans le réseau du grand Séoul, mais
@@ -1989,6 +2088,12 @@ def ligne_wp_du_reseau(noms_du_reseau, candidats, tout_wp):
     """La ligne du tableau qui correspond à ce réseau, ou None."""
     for n in noms_du_reseau:
         if n in RESEAUX_WP:
+            # Le nom exact d'abord : « Manila Metro Rail Transit System » et
+            # « Manila Light Rail Transit System » se ressemblent trop une
+            # fois retirés les mots « metro », « light » et « rail ».
+            for c in tout_wp:
+                if c["nom"] == RESEAUX_WP[n]:
+                    return c
             cible = comparable(RESEAUX_WP[n])
             for c in tout_wp:
                 if comparable(c["nom"]) == cible:
@@ -2263,7 +2368,10 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         # seconde source sait trancher on l'écoute ; là où elle ne sait pas,
         # on s'en remet au terrain.
         reseaux_de_la_ville = list(ville["reseaux"].values())
-        reconnus = [r for r in reseaux_de_la_ville if r["qid"] in metros_wikidata]
+        # Ce que le tableau de Wikipédia compte comme métro compte aussi
+        # (RESEAUX_WP) : le DLR, le Tōyō Rapid de Funabashi…
+        reconnus = [r for r in reseaux_de_la_ville
+                    if r["qid"] in metros_wikidata or r["etiquette"] in RESEAUX_WP]
         if reconnus:
             # Les lignes SANS étiquette de réseau ne doivent pas tomber avec
             # les autres : à Montréal, les lignes verte et jaune n'en portent
@@ -2272,9 +2380,10 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
             # les garde à part, faute de savoir à qui les donner.
             anonymes = [r for r in reseaux_de_la_ville
                         if not r["etiquette"] and r not in reconnus]
-            if anonymes and len(reconnus) == 1:
+            vrais = [r for r in reconnus if r["qid"] in metros_wikidata] or reconnus
+            if anonymes and len(vrais) == 1:
                 for r in anonymes:
-                    fondre(reconnus[0]["lignes"], r["lignes"])
+                    fondre(vrais[0]["lignes"], r["lignes"])
                 anonymes = []
             reseaux_de_la_ville = reconnus + anonymes
         slug_ville = slug(noms.get("en") or lieu["nom"])
@@ -2340,8 +2449,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 systemes[-1]["ext"] = wp["extension"] or 0
         # Les corrections d'Antonin ont le dernier mot.
         correction = RESEAUX_CORRIGES.get(slug_ville)
-        if correction and len(systemes) == 1:
-            systemes[0].update(correction)
+        if correction and systemes:
+            max(systemes, key=lambda x: x["km"] or 0).update(correction)
 
         # Une ville SANS métro n'entre en orange que sur des rails vraiment
         # balisés en travaux : un bout de « railway=subway » marqué aussi
