@@ -148,8 +148,14 @@ out geom;
 # « construction:railway=subway ». La première requête ne lisait que
 # l'ancienne : la ligne 1 de Bogotá, notée à la nouvelle façon, manquait
 # (15/12/2026). Cette seconde requête, plus légère, est gardée à part.
+# Troisième façon, rencontrée à Los Angeles (prolongement de la ligne D vers
+# Century City) : « railway=subway » ET « construction=subway » à la fois.
 REQUETE_CHANTIERS = """[out:json][timeout:600];
-way["railway"="construction"]["construction:railway"="subway"]({boite});
+(
+  way["railway"="construction"]["construction:railway"="subway"]({boite});
+  way["railway"="subway"]["construction"="subway"]({boite});
+  way["railway"="subway"]["construction:railway"="subway"]({boite});
+);
 out geom;
 """
 
@@ -194,7 +200,7 @@ def moissonner():
 def moissonner_chantiers():
     """Les rails en travaux notés à la nouvelle façon, pavé par pavé."""
     for nom, (s, o, n, e) in PAVES:
-        fichier = f"osm-chantiers-{nom}.json"
+        fichier = f"osm-chantiers2-{nom}.json"
         if cache_lire(fichier) is not None:
             continue
         req = REQUETE_CHANTIERS.format(boite=f"{s},{o},{n},{e}")
@@ -227,7 +233,7 @@ def lire_moisson():
     est renvoyé par les deux requêtes."""
     relations, voies = {}, {}
     for nom, _ in PAVES:
-        for fichier in (f"osm-{nom}.json", f"osm-chantiers-{nom}.json"):
+        for fichier in (f"osm-{nom}.json", f"osm-chantiers2-{nom}.json"):
             d = cache_lire(fichier) or {"elements": []}
             for e in d.get("elements", []):
                 (relations if e["type"] == "relation" else voies)[e["id"]] = e
@@ -1416,6 +1422,117 @@ def pays_du_point(lon, lat, pays):
 MEME_CHANTIER_KM = 25
 
 
+# --- La couleur d'un chantier -----------------------------------------------
+# Dans OpenStreetMap, les rails en travaux n'ont presque jamais de couleur.
+# Or un prolongement est celui d'une ligne qui existe : il doit être dessiné
+# en pointillés DE SA COULEUR (demande d'Antonin, 15/12/2026), le violet de
+# la ligne D à Los Angeles. On la retrouve de deux façons :
+#   1. par le nom : « Metro D Line Extension », « M7 … Metro Hattı »,
+#      « Ligne 14 (prolongement) » désignent une ligne par son numéro ;
+#   2. par le contact, pour un morceau SANS NOM seulement : s'il touche le
+#      terminus d'une ligne, il la prolonge. Un morceau qui porte un nom sans
+#      numéro de ligne connu est une ligne nouvelle (« Ligne 15 », « Gula
+#      linjen ») : à Paris, les lignes 15, 16 et 17 partent du terminus de la
+#      14 et en prenaient le violet. Puis la couleur se transmet aux morceaux
+#      du même nom, et aux morceaux sans nom qui touchent un morceau colorié.
+# Ce qui reste sans couleur (une ligne entièrement nouvelle) garde l'orange.
+TERMINUS_M = 300
+CONTACT_M = 80
+
+
+def ref_dans_le_nom(ref, nom):
+    """« D » dans « Metro D Line Extension », « 14 » dans « Ligne 14 »…
+    mais pas le « 2 » de « (Phase 2 of 3) »."""
+    if not ref or not nom:
+        return False
+    r = re.escape(ref)
+    motifs = [rf"\b(line|linea|línea|ligne|linie|linha|hat|hattı|號線|号线)\s*{r}\b",
+              rf"\b{r}\s*(line|linie|hattı|號線|号线|線|线)\b"]
+    if re.match(r"^[A-Za-z]+\d+$", ref):      # M7, U5, L9 : assez distinctif
+        motifs.append(rf"(?<![\w-]){r}(?![\w-])")
+    # En chinois et en japonais, pas d'espace : « 上海地铁15号线南延伸工程 ».
+    motifs.append(rf"(?<![\d]){r}\s*(号线|號線|線|线)")
+    return any(re.search(m, nom, re.I) for m in motifs)
+
+
+def pres_du_trace(p, trace, limite_m=CONTACT_M):
+    """Le point p est-il à moins de limite_m du tracé (segments compris) ?"""
+    k = math.cos(math.radians(p[1])) * 111320.0
+    for a, b in zip(trace, trace[1:]):
+        ax, ay = (a[0] - p[0]) * k, (a[1] - p[1]) * 110540.0
+        bx, by = (b[0] - p[0]) * k, (b[1] - p[1]) * 110540.0
+        dx, dy = bx - ax, by - ay
+        l2 = dx * dx + dy * dy
+        u = 0.0 if l2 == 0 else max(0.0, min(1.0, -(ax * dx + ay * dy) / l2))
+        if math.hypot(ax + u * dx, ay + u * dy) < limite_m:
+            return True
+    return len(trace) == 1 and distance_km(p, trace[0]) * 1000 < limite_m
+
+
+def colorier_les_chantiers(chantiers, lignes):
+    if not chantiers or not lignes:
+        return
+    terminus = []
+    for l in lignes:
+        for t in l["t"]:
+            terminus += [(t[0], l["couleur"]), (t[-1], l["couleur"])]
+    for c in chantiers:
+        if c.get("couleur"):
+            continue
+        par_nom = [l for l in lignes if ref_dans_le_nom(l.get("ref"), c.get("nom"))]
+        if not par_nom:
+            # « M1 Gebze – Darıca » à Istanbul, où la ligne M1 se divise en
+            # M1A et M1B, de la même couleur : le M1 désigne les deux.
+            for jeton in re.findall(r"(?<![\w-])([A-Za-z]{1,2}\d+)([A-Za-z]?)(?![\w-])",
+                                    c.get("nom") or ""):
+                base = jeton[0]
+                par_nom += [l for l in lignes if re.fullmatch(
+                    re.escape(base) + r"[A-Za-z]?", l.get("ref") or "", re.I)]
+        if len({l["couleur"] for l in par_nom}) == 1:
+            c["couleur"] = par_nom[0]["couleur"]
+            continue
+        if c.get("nom"):
+            continue
+        proches = {coul for p, coul in terminus
+                   for b in (c["t"][0], c["t"][-1])
+                   if distance_km(p, b) * 1000 < TERMINUS_M}
+        if len(proches) == 1:
+            c["couleur"] = proches.pop()
+    # De proche en proche : même nom, ou bouts qui se touchent.
+    change = True
+    while change:
+        change = False
+        for c in chantiers:
+            if c.get("couleur"):
+                continue
+            for d in chantiers:
+                if not d.get("couleur") or d is c:
+                    continue
+                meme_nom = c.get("nom") and c.get("nom") == d.get("nom")
+                # Un bout de l'un posé sur le tracé de l'autre : les petits
+                # morceaux (aiguillages, quais) longent souvent le tunnel
+                # principal sans en toucher les extrémités.
+                touche = not c.get("nom") and (any(pres_du_trace(a, d["t"]) for a in (c["t"][0], c["t"][-1])) or
+                          any(pres_du_trace(b, c["t"]) for b in (d["t"][0], d["t"][-1])))
+                if meme_nom or touche:
+                    c["couleur"] = d["couleur"]
+                    change = True
+                    break
+
+
+def une_voie_par_chantier(chantiers):
+    """Un tunnel en travaux a souvent deux voies, côte à côte : dessinées en
+    pointillés toutes les deux, leurs tirets se décalent et la ligne paraît
+    pleine. On ne garde, pour le dessin, qu'une voie là où deux se longent.
+    (Le kilométrage, lui, est déjà compté sans les voies doubles.)"""
+    gardes = []
+    for c in sorted(chantiers, key=lambda c: -len(c["t"])):
+        if all(any(pres_du_trace(p, g["t"], 40) for g in gardes) for p in c["t"]):
+            continue
+        gardes.append(c)
+    return gardes
+
+
 def lire_chantiers(voies):
     """Les tronçons en travaux, regroupés en chantiers."""
     morceaux = []
@@ -1429,6 +1546,9 @@ def lire_chantiers(voies):
             "points": points, "centre": centre(points),
             "couleur": couleur_propre(tags.get("colour")),
             "nom": nom_de_ligne(tags),
+            # Des rails balisés « en construction » au sens propre, et non un
+            # « railway=subway » qui porte en plus une mention de travaux.
+            "rails": tags.get("railway") == "construction",
         })
     return grappes(morceaux, lambda m: m["centre"], MEME_CHANTIER_KM)
 
@@ -1537,7 +1657,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         for m in ville["chantiers"]:
             t = arrondir(alleger(m["points"]))
             if len(t) > 1:
-                chantiers.append({"couleur": m["couleur"], "nom": m["nom"], "t": t})
+                chantiers.append({"couleur": m["couleur"], "nom": m["nom"], "t": t,
+                                  "_rails": m.get("rails", True)})
         rails_en_travaux = [c["t"] for c in chantiers]
         km_chantier = km_sans_voies_doubles(rails_en_travaux)
 
@@ -1610,9 +1731,20 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 "_qid": r["qid"], "_metro": r["qid"] in metros_wikidata,
             })
 
+        # Une ville SANS métro n'entre en orange que sur des rails vraiment
+        # balisés en travaux : un bout de « railway=subway » marqué aussi
+        # « en construction » faisait apparaître Koweït (1,8 km), déjà écarté
+        # une première fois pour un métro dessiné d'avance.
+        if not lignes:
+            chantiers = [c for c in chantiers if c["_rails"]]
+            km_chantier = km_sans_voies_doubles([c["t"] for c in chantiers])
+        for c in chantiers:
+            del c["_rails"]
         if not lignes and not chantiers:
             continue
         lignes.sort(key=lambda x: (-x["km"], x["ref"] or ""))
+        colorier_les_chantiers(chantiers, lignes)
+        chantiers = une_voie_par_chantier(chantiers)
 
         # La longueur d'une ville n'est PAS la somme de ses lignes : à New
         # York, vingt-huit services partagent les mêmes tunnels, et cette

@@ -1253,8 +1253,8 @@
       '<div class="legende__ligne"><span class="legende__m" style="background:' +
         COULEUR_CHANTIER + '">M</span>' + echapper(t("metro_leg_chantier")) + "</div>" +
 
-      '<div class="legende__ligne"><span class="legende__trait legende__trait--pointille"' +
-        ' style="border-color:' + COULEUR_CHANTIER + '"></span>' +
+      '<div class="legende__ligne"><span class="legende__trait legende__trait--couleurs' +
+        ' legende__trait--pointilles-couleurs"></span>' +
         echapper(t("metro_leg_pointilles")) + "</div>" +
       '<div class="legende__ligne"><span class="legende__station"></span>' +
         echapper(t("metro_leg_station")) + "</div>" +

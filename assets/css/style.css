@@ -1624,6 +1624,12 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   background: linear-gradient(90deg, #E4002B 0 25%, #FFCE00 25% 50%,
                                      #007A53 50% 75%, #0057B8 75% 100%);
 }
+/* Les lignes en construction : les mêmes couleurs, en pointillés. */
+.legende__trait--pointilles-couleurs {
+  border-radius: 0;
+  -webkit-mask-image: repeating-linear-gradient(90deg, #000 0 4px, transparent 4px 7px);
+  mask-image: repeating-linear-gradient(90deg, #000 0 4px, transparent 4px 7px);
+}
 
 /* ==========================================================================
    LA CARTE DES ENTREPRISES COTÉES
