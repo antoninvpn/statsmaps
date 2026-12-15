@@ -85,9 +85,21 @@ def moissonner(traits):
     for i, (s, o) in enumerate(paves):
         chemin = os.path.join(CACHE, "frontieres_%d_%d.json" % (s, o))
         if not os.path.exists(chemin) or "--neuf" in sys.argv:
-            d = demander(s, o, s + PAVE, o + PAVE)
-            utile = {str(w["id"]): [[p["lon"], p["lat"]] for p in w.get("geometry", []) if p]
-                     for w in d.get("elements", [])}
+            utile = {}
+            # Un pavé de 10° est parfois trop gros pour le serveur, qui répond
+            # alors « rien » au lieu d'une erreur (la frontière États-Unis –
+            # Mexique revenait vide, le 14/12/2026). Une réponse vide est donc
+            # redemandée en quatre quarts de 5°.
+            morceaux = [(s, o, PAVE)]
+            while morceaux:
+                ms, mo, t = morceaux.pop()
+                d = demander(ms, mo, ms + t, mo + t)
+                if not d.get("elements") and t > 2.5:
+                    h = t / 2
+                    morceaux += [(ms, mo, h), (ms + h, mo, h), (ms, mo + h, h), (ms + h, mo + h, h)]
+                    continue
+                for w in d.get("elements", []):
+                    utile[str(w["id"])] = [[p["lon"], p["lat"]] for p in w.get("geometry", []) if p]
             with open(chemin, "w") as f:
                 json.dump(utile, f)
             time.sleep(4)
