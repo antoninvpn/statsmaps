@@ -55,9 +55,12 @@ import urllib.request
 
 # --- Où l'on prend les données -------------------------------------------
 
+# Le serveur d'OpenStreetMap France d'abord (rapide ; validé par Antonin le
+# 15/12/2026), l'allemand en secours. kumi.systems, en panne, a été retiré.
+# Jamais de serveur russe.
 OVERPASS = [
+    "https://overpass.openstreetmap.fr/api/interpreter",
     "https://overpass-api.de/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter",
 ]
 
 WIKIDATA = "https://query.wikidata.org/sparql"
