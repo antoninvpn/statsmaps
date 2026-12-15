@@ -1922,6 +1922,13 @@ RESEAUX_CORRIGES = {
     "lausanne": {"n": {"fr": "métro de Lausanne", "en": "Lausanne Metro",
                        "de": "Metro Lausanne", "it": "metropolitana di Losanna"},
                  "depuis": 2008, "ext": 0},
+    # Relié à la Chicago Transit Authority, créée en 1947 ; le « L » roule
+    # depuis 1892 (Antonin, 15/12/2026). La dernière extension reste celle
+    # que donne Wikipédia.
+    "chicago": {"n": {"fr": "métro de Chicago", "en": "Chicago \"L\"",
+                      "de": "Chicago \"L\"", "es": "metro de Chicago",
+                      "it": "metropolitana di Chicago", "pt": "metrô de Chicago"},
+                "depuis": 1892},
 }
 # Une même date d'ouverture pour TOUTES les stations d'une ville. Lausanne :
 # toute la ligne m2 a ouvert le 27 octobre 2008 (Antonin, 15/12/2026) ;
@@ -2205,8 +2212,11 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 s += "-2"
         slugs_pris[s] = True
         stations_ville = stations_de(lignes)
+        # L'année corrigée à la main d'abord : à Chicago, la source disait
+        # 1947 et effaçait la date de toutes les stations plus anciennes.
         dater_les_stations(s, stations_ville, INDEX_DES_DATES,
-                           min(depuis) if depuis else None)
+                           RESEAUX_CORRIGES.get(s, {}).get("depuis")
+                           or (min(depuis) if depuis else None))
         for l in lignes:
             del l["_arrets"]
         futures = stations_en_chantier(chantiers, stations_ville, INDEX_DES_GARES)
