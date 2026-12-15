@@ -284,12 +284,33 @@
     return stylesTelecharges[theme];
   }
 
+  /* Les noms que le fond de carte écrit à la russe ou à l'ancienne, et
+     qu'Antonin veut voir autrement (15/12/2026) : nom anglais du lieu dans
+     OpenStreetMap -> nom affiché, langue par langue. */
+  var NOMS_CORRIGES = {
+    fr: {
+      "Kyiv": "Kyiv",
+      "Odesa": "Odesa",
+      "Belarus": "Bélarus",
+      "Czechia": "Tchéquie",
+      "Czech Republic": "Tchéquie",
+    },
+  };
+
   /* Le nom d'un lieu dans la langue de la page quand OpenStreetMap le connaît
      (« Allemagne » plutôt que « Deutschland »). */
   function nomDansLaLangue(expression) {
     if (Array.isArray(expression)) {
       if (expression[0] === "get" && expression[1] === "name:latin") {
-        return ["coalesce", ["get", "name:" + langue], ["get", "name:latin"]];
+        var nom = ["coalesce", ["get", "name:" + langue], ["get", "name:latin"]];
+        var corriges = NOMS_CORRIGES[langue];
+        if (!corriges) return nom;
+        /* Reconnus par leur nom anglais : Odessa, au Texas, s'appelle
+           « Odessa » en anglais et garde son nom. */
+        var match = ["match", ["get", "name:en"]];
+        Object.keys(corriges).forEach(function (en) { match.push(en, corriges[en]); });
+        match.push(nom);
+        return match;
       }
       return expression.map(nomDansLaLangue);
     }

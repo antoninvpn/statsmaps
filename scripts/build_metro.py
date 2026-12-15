@@ -2415,6 +2415,10 @@ RESEAUX_CORRIGES = {
     # Ses lignes portent l'étiquette du réseau du grand Séoul ; Wikipédia le
     # compte à part (VILLES_A_PART).
     "incheon": {"n": {"fr": "métro d'Incheon", "en": "Incheon Subway"}},
+    # Les noms ukrainiens, et non russes (Antonin, 15/12/2026).
+    "kyiv": {"n": {"fr": "métro de Kyiv", "en": "Kyiv Metro",
+                   "de": "U-Bahn Kyjiw", "es": "metro de Kiev",
+                   "uk": "Київський метрополітен"}},
     # De même pour la Gimpo Goldline (Antonin, 15/12/2026).
     "gimpo": {"n": {"fr": "Gimpo Goldline", "en": "Gimpo Goldline",
                     "ko": "김포 골드라인"}},
@@ -2514,6 +2518,10 @@ RESEAUX_WP = {
 # Séville et la ligne de banlieue de Chuzhou (vers Nankin).
 VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
                     "seville", "chuzhou"}
+# Les noms de villes à corriger dans la langue de la page : nom anglais de la
+# ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
+# 15/12/2026).
+VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"}}
 VILLES_A_PART = {"incheon", "saitama", "kawaguchi", "funabashi",
                  "navi-mumbai", "noida", "gurgaon", "gimpo"}
 # Les lignes sans étiquette de réseau, que la règle ci-dessus ne voit donc
@@ -2787,6 +2795,9 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         noms = dict(lieu.get("noms") or {})
         noms.update(civil.get("noms") or {})
         noms.setdefault("en", lieu["nom"])
+        # Kyiv et non Kiev (nom ukrainien, Antonin, 15/12/2026).
+        if noms.get("en") in VILLES_RENOMMEES:
+            noms.update(VILLES_RENOMMEES[noms["en"]])
         iso = pays_du_point(lieu["lon"], lieu["lat"], pays_dessines)
         if not iso:
             sans_pays.append(lieu["nom"])

@@ -1175,6 +1175,9 @@ def fusionner_avec_le_monde(lignes, bourses_wd, pays):
     return resultat
 
 
+VILLES_RENOMMEES = {"Kiev": "Kyiv", "Odessa": "Odesa"}
+
+
 def main():
     dit("→ Wikidata : les entreprises cotées et leurs bourses")
     cotes = cotations()
@@ -1319,6 +1322,14 @@ def main():
     secteurs = [{"id": s, "c": familles[s]}
                 for s in sorted(familles, key=lambda s: (s == AUTRE, -familles[s]))]
 
+    # Les noms ukrainiens des villes d'Ukraine, et non leurs noms russes
+    # (Antonin, 15/12/2026) : Kyiv, Odesa. Seulement en Ukraine : Odessa,
+    # au Texas, garde son nom.
+    for x in entreprises:
+        if x.get("i") == "UKR" and x.get("v") in VILLES_RENOMMEES:
+            x["v"] = VILLES_RENOMMEES[x["v"]]
+            if x.get("ve") == x["v"]:
+                del x["ve"]
     taille = ecrire(os.path.join(SORTIE, "entreprises.json"), {
         "maj": time.strftime("%Y-%m-%d"),
         "secteurs": secteurs,
