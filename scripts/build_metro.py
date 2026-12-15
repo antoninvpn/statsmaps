@@ -1584,7 +1584,9 @@ def pres_du_trace(p, trace, limite_m=CONTACT_M):
 # OpenStreetMap -> numéro de la ligne qu'il prolonge.
 # New York : la phase 2 du métro de la 2e Avenue prolonge la Q jusqu'à la
 # 125e Rue (Antonin, 15/12/2026).
-CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q"}
+CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
+                      # Le prolongement de Yiwu vers Hengdian (Jinhua).
+                      "金华轨道交通义东线（横店客运中心延伸）": "義東"}
 # Écart au-delà duquel on ne relie pas un tel chantier au terminus de sa
 # ligne. À New York, OpenStreetMap ne marque pas en travaux le vieux tunnel
 # des années 1970 (99e–105e Rue) : 650 m de vide entre la 96e Rue et le
@@ -2142,7 +2144,7 @@ LIGNES_AUTOMATIQUES = {
     ("Mass Rapid Transit (Singapore)", "Downtown MRT line"): ("singapore", ["DTL"]),
     ("Mass Rapid Transit (Singapore)", "Thomson–East Coast MRT line"): ("singapore", ["TEL"]),
     ("Lima Metro", "Line 2"): ("lima", ["L2"]),
-    ("Zhengzhou Metro", "Zhengxu line"): ("xuchang", ["Zhengxu"]),
+    ("Zhengzhou Metro", "Zhengxu line"): ("zhengzhou", ["Zhengxu"]),
     ("Tokyo Metropolitan Bureau of Transportation", "Nippori-Toneri Liner"): ("tokyo", ["NT"]),
     ("Seoul Light Rapid Transit", "U Line"): ("seoul", ["U", "의정부경전철"]),
     ("Seoul Light Rapid Transit", "Everline"): ("seoul", ["용인"]),
@@ -2349,12 +2351,25 @@ RESEAUX_WP = {
 # Les villes à part dans le tableau, que le réseau d'une grande voisine ne
 # doit pas avaler : le métro d'Incheon est dans le réseau du grand Séoul, mais
 # Wikipédia le compte à part (« Incheon Subway »).
+# Les Stadtbahn allemands : des trams qui passent sous terre au centre-ville,
+# sous le panneau « U », mais roulent dans la rue ailleurs. OpenStreetMap les
+# décrit comme des métros ; Wikipédia (« List of metro systems ») ne les compte
+# pas. Retirés à la demande d'Antonin, le 15/12/2026, avec leurs chantiers.
+# Avec eux, les deux autres réseaux absents de la liste : le métro léger de
+# Séville et la ligne de banlieue de Chuzhou (vers Nankin).
+VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
+                    "seville", "chuzhou"}
 VILLES_A_PART = {"incheon", "saitama", "kawaguchi", "funabashi"}
 # Les lignes sans étiquette de réseau, que la règle ci-dessus ne voit donc
 # pas : (ville où elle tombe, numéro de la ligne, ville où elle va), les
 # villes écrites d'après leur nom dans OpenStreetMap (« New Taipei »).
 # La ligne bleue de Taipei (Bannan) roule surtout dans New Taipei City.
-LIGNES_RENDUES = [("new-taipei", "BL", "taipei")]
+# Xuchang : la ligne Zhengxu, que Wikipédia compte dans le métro de
+# Zhengzhou ; Yiwu : le tronçon Yiwu–Dongyang de la ligne Jinyidong, que
+# Wikipédia compte dans le réseau de Jinhua (Antonin, 15/12/2026).
+LIGNES_RENDUES = [("new-taipei", "BL", "taipei"),
+                  ("xuchang", "Zhengxu", "zhengzhou"),
+                  ("yiwu", "義東", "jinhua")]
 
 
 def ligne_wp_du_reseau(noms_du_reseau, candidats, tout_wp):
@@ -2494,6 +2509,11 @@ def rendre_les_lignes_a_leur_ville(villes, metros_wikidata, etat_reseaux):
                 deplacees.append(f"{ref} : {a['lieu']['nom']} → {b['lieu']['nom']}")
                 if not r["lignes"]:
                     del a["reseaux"][cle]
+                # Une ville vidée de ses lignes donne aussi ses chantiers :
+                # le prolongement du tronçon de Yiwu vers Hengdian.
+                if not a["reseaux"] and a["chantiers"]:
+                    b["chantiers"] += a["chantiers"]
+                    a["chantiers"] = []
     for cle in [c for c, v in villes.items() if not v["reseaux"] and not v["chantiers"]]:
         del villes[cle]
     if deplacees:
@@ -2660,6 +2680,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 anonymes = []
             reseaux_de_la_ville = reconnus + anonymes
         slug_ville = slug(noms.get("en") or lieu["nom"])
+        if slug_ville in VILLES_STADTBAHN:
+            continue
         reseaux_de_la_ville = reunir_les_reseaux(slug_ville, noms,
                                                  reseaux_de_la_ville, etat_reseaux)
 
