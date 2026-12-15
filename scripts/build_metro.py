@@ -876,6 +876,8 @@ COULEURS_WIKIDATA = {
 NOMS_DES_ARRETS = {}
 # Remplis au démarrage : les dates de Wikipédia et de Wikidata.
 EXTENSIONS_WP = []
+# Les lignes sans conducteur, d'après « List of driverless train systems ».
+AUTOMATIQUES_WP = []
 INDEX_DES_DATES = None
 # Rempli au démarrage : les stations en construction du monde.
 INDEX_DES_GARES = None
@@ -2062,6 +2064,145 @@ def extensions_selon_wikipedia():
     return sortie
 
 
+# --- Les lignes automatiques ------------------------------------------------
+# Demande d'Antonin (15/12/2026) : à côté de chaque ligne, « 100 %
+# automatique » (aucun personnel à bord : niveau GoA4), « semi-automatique »
+# (le train roule seul, un agent à bord ouvre les portes ou surveille :
+# GoA3) ou « 0 % automatique » ; à côté de chaque réseau, la part de ses
+# lignes automatiques. Source : Wikipédia, « List of driverless train
+# systems », ses tableaux GoA3 et GoA4 (pas les « Future systems »).
+LISTE_DES_AUTOMATIQUES = "List_of_driverless_train_systems"
+
+# Les lignes que leur nom ne permet pas de retrouver (nom dans la langue du
+# pays, réseau rangé ailleurs) : (réseau, ligne du tableau) -> (ville de la
+# carte, numéros ou noms de ses lignes ; None : toutes).
+LIGNES_AUTOMATIQUES = {
+    ("Taipei Metro", "Wenhu line"): ("taipei", ["BR"]),
+    ("New Taipei Metro", "Circular line"): ("taipei", ["Y"]),
+    ("New Taipei Metro", "Sanying line"): ("new-taipei-city", ["LB"]),
+    ("Porto Alegre Metro", "Metro-Airport Connection"): ("porto-alegre", ["Conexão Metrô-Aeroporto"]),
+    ("Barcelona Metro", "Line 9"): ("barcelona", ["L9N", "L9S"]),
+    ("Barcelona Metro", "Line 10"): ("barcelona", ["L10N", "L10S"]),
+    ("Dubai Metro", "Red Line"): ("dubai", ["Red1", "Red2"]),
+    ("Astana Light Metro", "Line 1"): ("astana", ["LRT"]),
+    ("Shanghai Metro", "Pujiang line"): ("shanghai", ["浦江"]),
+    ("Wuhan Metro", "Yangluo line"): ("wuhan", ["21"]),
+    ("Osaka Metro", "Nanko Port Town Line"): ("osaka", ["P"]),
+    ("Beijing Subway", "Capital Airport Express"): ("beijing", ["L1"]),
+    ("Beijing Subway", "Line 12"): ("beijing", ["地铁 12号线"]),
+    ("Beijing Subway", "Yanfang line"): ("beijing", ["25S"]),
+    ("Beijing Subway", "Daxing Airport Express"): ("beijing", ["地铁 大兴机场线"]),
+    ("Kobe New Transit", "Port Island Line"): ("kobe", ["P"]),
+    ("Kobe New Transit", "Rokkō Island Line"): ("kobe", ["R"]),
+    ("Shenzhen Metro", "Line 6 Branch"): ("shenzhen", ["6B"]),
+    ("Taichung MRT", "Green line"): ("taichung", ["1"]),
+    ("Mass Rapid Transit (Singapore)", "North–South MRT line"): ("singapore", ["NSL"]),
+    ("Mass Rapid Transit (Singapore)", "East–West MRT line"): ("singapore", ["EWL"]),
+    ("Mass Rapid Transit (Singapore)", "North East MRT line"): ("singapore", ["NEL"]),
+    ("Mass Rapid Transit (Singapore)", "Circle MRT line"): ("singapore", ["CCL"]),
+    ("Mass Rapid Transit (Singapore)", "Downtown MRT line"): ("singapore", ["DTL"]),
+    ("Mass Rapid Transit (Singapore)", "Thomson–East Coast MRT line"): ("singapore", ["TEL"]),
+    ("Lima Metro", "Line 2"): ("lima", ["L2"]),
+    ("Zhengzhou Metro", "Zhengxu line"): ("xuchang", ["Zhengxu"]),
+    ("Tokyo Metropolitan Bureau of Transportation", "Nippori-Toneri Liner"): ("tokyo", ["NT"]),
+    ("Seoul Light Rapid Transit", "U Line"): ("seoul", ["U", "의정부경전철"]),
+    ("Seoul Light Rapid Transit", "Everline"): ("seoul", ["용인"]),
+    ("Seoul Light Rapid Transit", "Gimpo Goldline"): ("seoul", ["김포 골드라인"]),
+    ("Seoul Light Rapid Transit", "Sillim Line"): ("seoul", ["Silim"]),
+    ("Skyline (Honolulu)", ""): ("honolulu", None),
+}
+
+
+def lignes_automatiques_selon_wikipedia():
+    """[{niveau, systeme, ligne}] : niveau 4 sans personnel, 3 avec un agent."""
+    texte = wikitexte(LISTE_DES_AUTOMATIQUES)
+    texte = re.split(r"^==\s*Future systems", texte, flags=re.M)[0]
+    sortie, niveau = [], None
+    for morceau in re.split(r"(^==+[^\n]*==+[ \t]*$)", texte, flags=re.M):
+        titre = re.match(r"^==+\s*(.*?)\s*==+", morceau)
+        if titre:
+            if re.search(r"GoA\s*3|Automation 3", titre.group(1)):
+                niveau = 3
+            elif re.search(r"GoA\s*4|Automation 4", titre.group(1)):
+                niveau = 4
+            continue
+        if not niveau:
+            continue
+        for bloc in re.findall(r"\{\|.*?\n\|\}", morceau, flags=re.S):
+            # Le tableau commence par « |- » avant ses titres de colonnes.
+            bloc = re.sub(r"^(\{\|[^\n]*)\n\|-[^\n]*", r"\1", bloc)
+            entete, rangees = tableau_wikipedia(bloc, "line")
+            if not entete:
+                continue
+            for r in rangees:
+                # Quelques rangées ont une cellule vide en trop (Canton).
+                cellules = [c for c in r if texte_brut(c).strip()] if len(r) > len(entete) else r
+                if len(cellules) < 3 or not texte_brut(cellules[1]).strip():
+                    continue
+                sortie.append({"niveau": niveau, "systeme": texte_brut(cellules[1]),
+                               "ligne": texte_brut(cellules[2])})
+    return sortie
+
+
+def code_de_ligne(texte):
+    """« Line 1 (Blue) » -> « 1 » ; « Line M5 » -> « M5 » ; sinon None."""
+    t = re.sub(r"\(.*?\)", "", texte).strip()
+    m = re.fullmatch(r"(?:line|linea|ligne|linha)\s+([A-Z]{0,2}\d{0,3}[A-Za-z]?)", t, re.I)
+    return m.group(1) if m and m.group(1) else None
+
+
+def meme_code(a, b):
+    """« M1 » et « 1 », « U2 » et « 2 » désignent la même ligne."""
+    if not a or not b:
+        return False
+    a, b = a.upper(), b.upper()
+    return a == b or (re.sub(r"^[A-Z]+(?=\d)", "", a) == re.sub(r"^[A-Z]+(?=\d)", "", b)
+                      and re.search(r"\d", a) is not None)
+
+
+def marquer_les_lignes_automatiques(slug_ville, lignes, systemes):
+    """Pose « auto » : 4 (sans personnel) ou 3 (avec un agent) sur les lignes
+    que la liste de Wikipédia reconnaît. Les autres roulent avec conducteur."""
+    for a in AUTOMATIQUES_WP:
+        cible = LIGNES_AUTOMATIQUES.get((a["systeme"], a["ligne"]))
+        if not cible or cible[0] != slug_ville:
+            continue
+        for l in lignes:
+            if cible[1] is None or l.get("ref") in cible[1] or l.get("nom") in cible[1]:
+                l["auto"] = max(l.get("auto", 0), a["niveau"])
+                a["_vue"] = True
+    for i, sy in enumerate(systemes):
+        noms = {comparable(n) for n in sy.get("_noms", [])} - {""}
+        rangees = [a for a in AUTOMATIQUES_WP if comparable(a["systeme"]) in noms
+                   and (a["systeme"], a["ligne"]) not in LIGNES_AUTOMATIQUES]
+        siennes = [l for l in lignes if l["sys"] == i]
+        for a in rangees:
+            if not a["ligne"]:
+                visees = siennes                  # tout le réseau (Lausanne…)
+            else:
+                ref = None
+                code = code_de_ligne(a["ligne"])
+                nom = comparable(re.sub(r"\(.*?\)|\b(MRT|LRT)\b", "", a["ligne"]))
+                # Le numéro exact d'abord : à Tianjin, « Line Z4 » n'est pas
+                # la ligne 4 ; « M1 » ne vaut « 1 » que faute de mieux.
+                exacts = [l for l in siennes if code and
+                          (l.get("ref") or "").upper() == code.upper()]
+                visees = exacts or [l for l in siennes if
+                          (ref and l.get("ref") == ref) or
+                          (code and meme_code(code, l.get("ref"))) or
+                          (not code and nom and (
+                              nom == comparable(l.get("ref") or "") or
+                              (" " + nom + " ") in (" " + comparable(l.get("nom") or "") + " ")))]
+            if not visees:
+                NON_RELIEES.append(f"{slug_ville} : {a['systeme']} / {a['ligne']}")
+            for l in visees:
+                l["auto"] = max(l.get("auto", 0), a["niveau"])
+            a["_vue"] = True
+
+
+NON_RELIEES = []
+
+
 def comparable(nom):
     """« Sydney Metro », « métro de Sydney » -> « sydney » ; pour comparer
     des noms de métro ou de station écrits de façons différentes."""
@@ -2163,6 +2304,7 @@ RESEAUX_WP = {
     "Rapid Metro Gurgaon": "Gurugram Metro",
     "RapidX": "Delhi–Meerut Regional Rapid Transit System",
     "Meerut Metro": "Meerut Metro",
+    "수도권 전철;인천도시철도": "Incheon Subway",
     "大阪市高速電気軌道": "Osaka Metro",
 }
 # Les villes à part dans le tableau, que le réseau d'une grande voisine ne
@@ -2537,6 +2679,10 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 "st": compter_stations(arrets_du_reseau) or None,
                 "vy": civil_r.get("vy"),
                 "_qid": r["qid"], "_metro": r["qid"] in metros_wikidata,
+                # Ses noms, pour le retrouver dans la liste des métros sans
+                # conducteur.
+                "_noms": [n for n in [(wp or {}).get("nom"), r["etiquette"]] +
+                          list(noms_r.values()) if n],
             })
             if wp:
                 systemes[-1]["ext"] = wp["extension"] or 0
@@ -2583,6 +2729,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         # 1947 et effaçait la date de toutes les stations plus anciennes.
         dater_les_stations(s, stations_ville, INDEX_DES_DATES,
                            min(depuis) if depuis else None)
+        marquer_les_lignes_automatiques(s, lignes, systemes)
         for l in lignes:
             del l["_arrets"]
         futures = stations_en_chantier(chantiers, stations_ville, INDEX_DES_GARES)
@@ -2934,6 +3081,8 @@ if __name__ == "__main__":
 
     dit("→ Wikipédia et Wikidata : dernière extension, ouverture des stations")
     EXTENSIONS_WP[:] = extensions_selon_wikipedia()
+    AUTOMATIQUES_WP[:] = lignes_automatiques_selon_wikipedia()
+    dit(f"  {len(AUTOMATIQUES_WP)} lignes sans conducteur dans « List of driverless train systems »")
     dit(f"  {len(EXTENSIONS_WP)} métros dans « List of metro systems »")
     INDEX_DES_DATES = IndexDesStations(dates_des_stations_wikidata())
 
@@ -2947,6 +3096,13 @@ if __name__ == "__main__":
 
     dit("→ Écriture de data/metro/")
     fabriquer(villes, etat_villes, etat_reseaux, metros)
+    hors = [a for a in AUTOMATIQUES_WP if not a.get("_vue")]
+    dit(f"  lignes sans conducteur : {len(AUTOMATIQUES_WP) - len(hors)} reliées à un réseau "
+        f"de la carte, {len(hors)} sans réseau (navettes d'aéroport, monorails…)")
+    for n in NON_RELIEES:
+        dit(f"  ! ligne sans conducteur non retrouvée — {n}")
+    for a in hors:
+        dit(f"  · hors carte — {a['systeme']} / {a['ligne']}")
 
     dit("→ Aperçu du monde entier, pour l'arrivée sur la carte")
     fabriquer_apercu()

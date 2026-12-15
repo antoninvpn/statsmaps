@@ -1572,6 +1572,19 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-metro__losange span { transform: rotate(-45deg); }
 .ligne-metro__express { color: var(--texte-doux); }
 
+/* Sous le nom de la ligne : roule-t-elle sans conducteur ? Vert : aucun
+   personnel à bord ; ambre : un agent à bord ; gris : un conducteur. */
+.ligne-metro__auto {
+  display: block;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--texte-tres-doux);
+}
+.ligne-metro__auto--4 { color: #2f9e5e; }
+.ligne-metro__auto--3 { color: #c58a12; }
+.fiche__auto { color: var(--texte-doux); font-size: 12px; }
+
 /* Les lignes en construction de la fiche : un petit trait en pointillés,
    comme sur la carte, de la couleur de la ligne (orange si elle est neuve).
    Cliquables comme les autres : la ligne passe en gras sur la carte. */

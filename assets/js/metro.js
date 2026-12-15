@@ -152,6 +152,17 @@
     return texte.charAt(0).toLocaleUpperCase(langue) + texte.slice(1);
   }
 
+  /* La part des lignes d'un réseau qui roulent sans conducteur :
+     « 19 % automatique », et « · 6 % semi-automatique » s'il y en a. */
+  function partAutomatique(lignes) {
+    if (!lignes.length) return "";
+    var auto = lignes.filter(function (l) { return l.auto === 4; }).length;
+    var semi = lignes.filter(function (l) { return l.auto === 3; }).length;
+    var texte = t("metro_part_auto").replace("{p}", Math.round(100 * auto / lignes.length));
+    if (semi) texte += " · " + t("metro_part_semi").replace("{p}", Math.round(100 * semi / lignes.length));
+    return texte;
+  }
+
   function anneesDuReseau(s) {
     if (!s.depuis) return "";
     if (s.ext === undefined || s.ext === null) return annee(s.depuis);
@@ -1247,6 +1258,7 @@
     (plusieursReseaux ? [] : v.sys || []).forEach(function (s) {
       h.push('<p class="fiche__reseau">' + echapper(nomTraduit(s.n)) +
         (s.depuis ? ' <span class="fiche__annee">' + echapper(anneesDuReseau(s)) + "</span>" : "") +
+        (d && d.lignes.length ? ' <span class="fiche__auto">· ' + echapper(partAutomatique(d.lignes)) + "</span>" : "") +
         "</p>");
     });
     (v.futur || []).forEach(function (s) {
@@ -1277,6 +1289,7 @@
         if (s.depuis) details.push(anneesDuReseau(s));
         if (s.km) details.push(formater(s.km, 0) + " km");
         if (s.st) details.push(formater(s.st, 0) + " " + t("metro_stations"));
+        details.push(partAutomatique(siennes.map(function (i) { return d.lignes[i]; })));
         h.push('<li class="separation separation--reseau">' +
           '<span class="separation__nom">' + echapper(majuscule(nomTraduit(s.n))) + "</span>" +
           (details.length ? '<span class="separation__details">' +
@@ -1441,6 +1454,11 @@
         '"><span>' + echapper(etiquette) + "</span></span>" : "") +
       '<span class="nom">' + echapper(titre) +
       (l.express ? '<span class="ligne-metro__express"> · ' + echapper(t("metro_existe_express")) + "</span>" : "") +
+      /* Sans conducteur ou non (demande d'Antonin, 15/12/2026) : 4, aucun
+         personnel à bord ; 3, un agent à bord ; rien, un conducteur. */
+      '<span class="ligne-metro__auto ligne-metro__auto--' + (l.auto || 0) + '">' +
+        echapper(t(l.auto === 4 ? "metro_auto_100" : l.auto === 3 ? "metro_auto_semi" : "metro_auto_0")) +
+      "</span>" +
       "</span>" +
       '<span class="valeur">' + echapper(formater(l.km, 0) + " km") + "</span></li>";
   }
