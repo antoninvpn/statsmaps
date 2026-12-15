@@ -1597,7 +1597,8 @@ CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
                       # Le prolongement de Yiwu vers Hengdian (Jinhua).
                       "金华轨道交通义东线（横店客运中心延伸）": "義東",
                       # Le prolongement de la M1 de Turin vers Cascine Vica.
-                      "Linea 1 (metropolitana di Torino)": "M1"}
+                      "Linea 1 (metropolitana di Torino)": "M1",
+                      "Navi Mumbai Metro Line 1 - Stage 2": "N1"}
 # Écart au-delà duquel on ne relie pas un tel chantier au terminus de sa
 # ligne. À New York, OpenStreetMap ne marque pas en travaux le vieux tunnel
 # des années 1970 (99e–105e Rue) : 650 m de vide entre la 96e Rue et le
@@ -1934,6 +1935,11 @@ LIEU_DE_LA_LIGNE = {
 # d'une voisine : fiche Wikidata de la ville -> celle de la voisine.
 # Quezon City : le métro souterrain de Manille et la ligne 7 du MRT.
 CHANTIERS_DE_LA_VOISINE = {"Q1475": "Q1461"}
+# Un chantier précis, rangé par son nom dans la ville de sa ligne : nom du
+# chantier dans OpenStreetMap -> fiche Wikidata de la ville. Le prolongement
+# de la ligne 1 de Navi Mumbai tombait dans Mumbai, ville plus peuplée et
+# toute proche (Antonin, 15/12/2026).
+CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445"}
 
 
 def assembler(reseaux, chantiers, lieux):
@@ -1977,6 +1983,13 @@ def assembler(reseaux, chantiers, lieux):
             reseau["lignes"][k] = ligne
 
     for groupe in chantiers:
+        for m in [m for m in groupe if m.get("nom") in CHANTIERS_DE_LA_VILLE]:
+            lieu = lieu_par_qid.get(CHANTIERS_DE_LA_VILLE[m["nom"]])
+            if lieu:
+                groupe.remove(m)
+                ville_de(lieu)["chantiers"].append(m)
+        if not groupe:
+            continue
         c = centre([m["centre"] for m in groupe])
         lieu = ville_du_reseau(c, index)
         if lieu and lieu.get("qid") in CHANTIERS_DE_LA_VOISINE:
