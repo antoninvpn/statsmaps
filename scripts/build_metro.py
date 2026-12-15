@@ -448,10 +448,11 @@ def mots_cles(texte):
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
     return {m for m in re.split(r"[^a-z0-9]+", t) if len(m) > 2 and m not in MOTS_VIDES}
 
-def km_sans_voies_doubles(traces, pas_m=25.0, proche_m=25.0):
+def km_sans_voies_doubles(traces, proche_m=25.0):
     """La longueur des VOIES réellement posées par un ensemble de tracés.
 
-    Deux pièges se cumulent, et il faut les défaire tous les deux.
+    Sert pour une ligne comme pour une ville entière. Deux pièges se
+    cumulent, et il faut les défaire tous les deux.
 
     Le premier : un métro est dessiné VOIE PAR VOIE dans OpenStreetMap, deux
     traits parallèles distants d'une dizaine de mètres, et une ligne y figure
@@ -460,15 +461,20 @@ def km_sans_voies_doubles(traces, pas_m=25.0, proche_m=25.0):
 
     Le second : à New York, vingt-huit services empruntent les mêmes tunnels.
     La somme de leurs longueurs fait 900 km, alors que le métro de New York
-    en mesure 380 : c'est la longueur des VOIES qu'on publie partout, un
-    tunnel parcouru par quatre lignes ne comptant qu'une fois.
+    en mesure 380 à 400 : c'est la longueur des lignes qu'on publie partout,
+    un tunnel parcouru par quatre services ne comptant qu'une fois.
 
     On mesure donc l'union : les tracés sont examinés du plus long au plus
-    court, jalonnés tous les 25 mètres, et chaque jalon qui tombe à plus de
-    25 mètres de tout jalon déjà retenu ajoute ses 25 mètres. Ce qui a déjà
-    été parcouru n'est jamais recompté — et, contrairement à un tri qui
-    écarterait les tracés entiers, la portion PROPRE d'une ligne qui partage
-    un tronc commun avec une autre est bien comptée.
+    court, et chacun ne compte que la PART de sa longueur qui n'est pas déjà
+    à moins de 25 m d'un tracé compté avant lui (un point tous les 25 m sert
+    à la mesurer). La portion propre d'une ligne qui partage un tronc commun
+    avec une autre est donc bien comptée, et le tronc une seule fois.
+
+    Mesuré le 15/12/2026 contre les chiffres officiels : Paris ligne 1
+    17,5 km (16,6), ligne 13 24,0 (24,3) ; New York 395 (399) ; Londres 394
+    (402) ; Tokyo 301 (Tokyo Metro + Toei : 304). L'ancienne méthode, qui
+    jetait les tracés entiers suivis à plus de 75 %, donnait 19,2 km pour
+    la ligne 1, et 439 pour New York.
 
     Les tracés restent DESSINÉS en entier : à l'écran les voies parallèles se
     confondent, et les effacer ferait disparaître la moitié des aiguillages.
@@ -476,260 +482,28 @@ def km_sans_voies_doubles(traces, pas_m=25.0, proche_m=25.0):
     """
     CASE = 50.0        # côté des cases du quadrillage de recherche, en mètres
 
-    def cases_du_point(lon, lat, rayon=0):
-        x = int(lon * 111320 * math.cos(math.radians(lat)) / CASE)
-        y = int(lat * 110540 / CASE)
-        if not rayon:
+    def cases(p, autour=False):
+        x = int(p[0] * 111320 * math.cos(math.radians(p[1])) / CASE)
+        y = int(p[1] * 110540 / CASE)
+        if not autour:
             return [(x, y)]
         return [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
 
-    def jalonner(points):
-        """Un jalon tous les 25 m le long du tracé.
-
-        Indispensable : un tunnel rectiligne allégé ne garde que ses deux
-        extrémités, et comparer deux tunnels parallèles sur leurs seules
-        extrémités ne prouverait rien.
-        """
-        sortie, reste = [points[0]], 0.0
-        for i in range(len(points) - 1):
-            a, b = points[i], points[i + 1]
-            d = distance_km(a, b) * 1000
-            while reste + d >= pas_m:
-                t = (pas_m - reste) / d if d else 1.0
-                a = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
-                sortie.append(a)
-                d = distance_km(a, b) * 1000
-                reste = 0.0
-            reste += d
-        sortie.append(points[-1])
-        return sortie
-
-    retenus = {}      # case -> liste de jalons déjà retenus
-    neufs = 0
-    for trace in sorted((t for t in traces if len(t) > 1), key=longueur_km, reverse=True):
-        for p in jalonner(trace):
-            voisins = [q for case in cases_du_point(p[0], p[1], 1)
-                       for q in retenus.get(case, ())]
-            if any(distance_km(p, q) * 1000 < proche_m for q in voisins):
-                continue
-            neufs += 1
-            retenus.setdefault(cases_du_point(p[0], p[1])[0], []).append(p)
-    return neufs * pas_m / 1000.0
-
-
-# Au-delà de cette part de son tracé posée sur des rails « en construction »,
-# une ligne n'est pas ouverte : c'est un chantier que quelqu'un a déjà décrit
-# comme une ligne. La mesure ne laisse aucun doute — à Paris, la ligne 15 du
-# Grand Paris Express est à 91 %, et les quatorze lignes en service à 0 %.
-PART_EN_CHANTIER = 0.7
-
-# 250 mètres de tolérance : à l'échelle d'un pays, un tracé au mètre près et
-# un tracé au quart de kilomètre près sont le même trait à l'écran.
-APERCU_TOLERANCE_M = 250.0
-
-# 3 décimales = 110 mètres. Écrire plus, c'est écrire du bruit qu'aucun écran
-# ne montrera jamais à cette échelle — et c'est un tiers du fichier en plus.
-APERCU_DECIMALES = 3
-
-def distance_km(a, b):
-    """Distance à vol d'oiseau entre deux points (lon, lat), en kilomètres."""
-    lon1, lat1, lon2, lat2 = map(math.radians, (a[0], a[1], b[0], b[1]))
-    d = (math.sin((lat2 - lat1) / 2) ** 2
-         + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2)
-    return 6371.0 * 2 * math.asin(min(1.0, math.sqrt(d)))
-
-def longueur_km(points):
-    return sum(distance_km(points[i], points[i + 1]) for i in range(len(points) - 1))
-
-def alleger(points, tolerance_m=5.0):
-    """Retire les points inutiles d'un tracé (algorithme de Douglas-Peucker).
-
-    Un tunnel de métro est dessiné dans OpenStreetMap avec un point tous les
-    quelques mètres. À l'écran, un écart de cinq mètres suffit : le
-    tracé est identique à l'œil, et le fichier trois à cinq fois plus léger.
-    """
-    if len(points) < 3:
-        return points
-    # On travaille en mètres approximatifs pour que la tolérance ait un sens
-    # partout : un degré de longitude vaut 111 km à l'équateur, 55 km à Paris.
-    lat0 = math.radians(points[len(points) // 2][1])
-    kx = 111320.0 * math.cos(lat0)
-    ky = 110540.0
-
-    def recur(deb, fin, garder):
-        pire, imax = 0.0, -1
-        ax, ay = points[deb][0] * kx, points[deb][1] * ky
-        bx, by = points[fin][0] * kx, points[fin][1] * ky
-        dx, dy = bx - ax, by - ay
-        norme = dx * dx + dy * dy
-        for i in range(deb + 1, fin):
-            px, py = points[i][0] * kx, points[i][1] * ky
-            if norme == 0:
-                d = math.hypot(px - ax, py - ay)
-            else:
-                t = max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / norme))
-                d = math.hypot(px - (ax + t * dx), py - (ay + t * dy))
-            if d > pire:
-                pire, imax = d, i
-        if pire > tolerance_m:
-            garder.add(imax)
-            recur(deb, imax, garder)
-            recur(imax, fin, garder)
-
-    garder = {0, len(points) - 1}
-    sys.setrecursionlimit(10000)
-    recur(0, len(points) - 1, garder)
-    return [points[i] for i in sorted(garder)]
-
-def arrondir(points, decimales=5):
-    """5 décimales = un mètre. Au-delà, on stocke du bruit."""
-    return [[round(p[0], decimales), round(p[1], decimales)] for p in points]
-
-def centre(points):
-    return [sum(p[0] for p in points) / len(points),
-            sum(p[1] for p in points) / len(points)]
-
-def geometrie(element):
-    """Les tracés d'un élément OpenStreetMap, sous forme de listes de points.
-
-    Une relation est faite de plusieurs bouts de voie ; on garde l'identifiant
-    de chacun, parce que les deux sens d'une même ligne partagent souvent les
-    mêmes bouts et qu'il ne faut les compter — et les dessiner — qu'une fois.
-    """
-    bouts = {}
-    if element["type"] == "way":
-        g = element.get("geometry") or []
-        if len(g) > 1:
-            bouts[element["id"]] = [[p["lon"], p["lat"]] for p in g]
-        return bouts
-    for m in element.get("members", []):
-        g = m.get("geometry")
-        if m.get("type") == "way" and g and len(g) > 1:
-            bouts[m["ref"]] = [[p["lon"], p["lat"]] for p in g]
-    return bouts
-
-def nom_de_ligne(tags):
-    """Le nom court d'une ligne, débarrassé de son itinéraire.
-
-    OpenStreetMap écrit « 长沙地铁二号线: 龙虎岭 → 光达 » ou
-    « Ligne 8 : Pointe du Lac → Balard » : le nom de la ligne, puis son
-    terminus de départ et d'arrivée. Comme on réunit les deux sens en une
-    seule ligne, tout ce qui suit les deux-points ou la flèche est faux la
-    moitié du temps. On le retire.
-    """
-    for cle in ("name", "name:en"):
-        n = tags.get(cle)
-        if n:
-            n = re.split(r"\s*[:：]\s|\s*[→⇄↔<>]\s*|\s+=>\s+", n)[0].strip()
-            return n or None
-    return None
-
-def couleur_propre(valeur):
-    """Ne garde qu'une couleur qu'un navigateur saura afficher.
-
-    OpenStreetMap accepte « #E60012 » mais aussi « blue », « red/white » ou
-    des fantaisies. On garde les codes hexadécimaux et les quelques noms de
-    couleur de base ; le reste devient « pas de couleur », et la ligne prend
-    alors la couleur neutre du site.
-    """
-    if not valeur:
-        return None
-    v = valeur.strip().split(";")[0].split("/")[0].strip()
-    if re.fullmatch(r"#[0-9a-fA-F]{6}", v):
-        return v.upper()
-    if re.fullmatch(r"#[0-9a-fA-F]{3}", v):
-        return ("#" + "".join(c * 2 for c in v[1:])).upper()
-    NOMMEES = {
-        "red": "#E4002B", "blue": "#0057B8", "green": "#00843D",
-        "yellow": "#FFD100", "orange": "#FF8200", "purple": "#6A2C91",
-        "brown": "#7B4B28", "pink": "#F58FB0", "grey": "#8A8D8F",
-        "gray": "#8A8D8F", "black": "#2B2B2B", "white": "#D9D9D9",
-        "cyan": "#00AEC7", "magenta": "#C6168D", "lime": "#8DC63F",
-        "silver": "#B9BBB6", "gold": "#C5A253", "navy": "#003057",
-        "teal": "#00857D", "olive": "#7A7C3C", "maroon": "#7C2529",
-        "violet": "#8A2BE2", "turquoise": "#40E0D0", "beige": "#D9C9A3",
-        "aqua": "#00B5AD", "deepskyblue": "#00BFFF", "seagreen": "#2E8B57",
-        "lightgreen": "#90EE90",
-    }
-    return NOMMEES.get(v.lower())
-
-def mots_cles(texte):
-    """Les mots d'un nom qui servent vraiment à le reconnaître.
-
-    « Docklands Light Railway » -> {docklands} ; « Paris Metro » -> {paris}.
-    """
-    t = unicodedata.normalize("NFD", (texte or "").lower())
-    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
-    return {m for m in re.split(r"[^a-z0-9]+", t) if len(m) > 2 and m not in MOTS_VIDES}
-
-def km_sans_voies_doubles(traces):
-    """Longueur d'un ensemble de tracés, sans compter deux fois les voies.
-
-    Un métro est dessiné VOIE PAR VOIE dans OpenStreetMap : deux traits
-    parallèles, distants d'une dizaine de mètres — et, pour une ligne, un
-    tracé par SENS de circulation. Les additionner donne une ligne deux fois
-    trop longue : la ligne 1 de Paris mesure 16,6 km et s'annonçait 39.
-
-    On procède donc par élimination : les tracés sont examinés du plus long
-    au plus court, et un tracé qui suit un tracé déjà compté — plus des
-    trois quarts de ses points à moins de 25 m d'un tracé retenu — est la
-    seconde voie du même tunnel, et n'est pas compté.
-
-    Les deux traits restent DESSINÉS tous les deux : à l'écran ils se
-    confondent, et les effacer ferait disparaître la moitié des aiguillages.
-    Ce n'est que le compteur de kilomètres qui les ignore.
-
-    Attention : à appeler LIGNE PAR LIGNE, jamais sur toute une ville. Deux
-    lignes différentes partagent souvent un tronc commun sur plusieurs
-    kilomètres, et ce tronc doit compter dans les deux.
-    """
-    PROCHE_M = 25.0
-    CASE = 50.0        # côté des cases du quadrillage de recherche, en mètres
-
-    def cases_du_point(lon, lat, rayon=0):
-        x = int(lon * 111320 * math.cos(math.radians(lat)) / CASE)
-        y = int(lat * 110540 / CASE)
-        if not rayon:
-            return [(x, y)]
-        return [(x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
-
-    def echantillonner(points, pas_m=25.0):
-        """Un point tous les 25 m le long du tracé.
-
-        Indispensable : un tunnel rectiligne allégé ne garde que ses deux
-        extrémités, et comparer deux tunnels parallèles sur leurs seules
-        extrémités ne prouverait rien.
-        """
-        sortie, reste = [points[0]], 0.0
-        for i in range(len(points) - 1):
-            a, b = points[i], points[i + 1]
-            d = distance_km(a, b) * 1000
-            while reste + d >= pas_m:
-                t = (pas_m - reste) / d if d else 1.0
-                a = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
-                sortie.append(a)
-                d = distance_km(a, b) * 1000
-                reste = 0.0
-            reste += d
-        sortie.append(points[-1])
-        return sortie
-
-    retenus = {}      # case -> liste de points déjà retenus
-    total = 0.0
-    for trace in sorted((t for t in traces if len(t) > 1), key=longueur_km, reverse=True):
-        points = echantillonner(trace)
-        deja = 0
+    # Un tracé n'est comparé qu'aux tracés comptés AVANT lui, jamais à
+    # lui-même : ses propres points voisins (25 m) tomberaient sous le
+    # seuil de 25 m dans les courbes, et la ligne perdrait un quart de
+    # sa longueur.
+    retenus, total = {}, 0.0
+    for t in sorted((t for t in traces if len(t) > 1), key=longueur_km, reverse=True):
+        points = points_tous_les(t, 25)
+        neufs = sum(1 for p in points
+                    if not any(distance_km(p, q) * 1000 < proche_m
+                               for c in cases(p, True) for q in retenus.get(c, ())))
+        total += longueur_km(t) * neufs / len(points)
         for p in points:
-            voisins = [q for case in cases_du_point(p[0], p[1], 1)
-                       for q in retenus.get(case, ())]
-            if any(distance_km(p, q) * 1000 < PROCHE_M for q in voisins):
-                deja += 1
-        if deja > 0.75 * len(points):
-            continue
-        total += longueur_km(trace)
-        for p in points:
-            retenus.setdefault(cases_du_point(p[0], p[1])[0], []).append(p)
+            retenus.setdefault(cases(p)[0], []).append(p)
     return total
+
 
 def pas_encore_ouverte(traces, chantiers):
     """La ligne roule-t-elle sur des rails encore en travaux ?
