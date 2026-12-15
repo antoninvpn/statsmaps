@@ -1054,6 +1054,9 @@ def nom_propre_de_ligne(nom, ref, reseau):
 # trams de Haizhu et Huangpu ; seule l'APM est un métro).
 LEGERS_GARDES = {
     "Docklands Light Railway": None,
+    # Le métro de Valencia (Venezuela), qu'OpenStreetMap note en tram léger
+    # mais que Wikipédia compte parmi les métros (Antonin, 16/12/2026).
+    "Metro de Valencia": None,
     "REM": None,
     "澳門輕軌 Metro Ligeiro de Macau": None,
     "LRT Palembang": None,
@@ -2505,6 +2508,10 @@ RESEAUX_CORRIGES = {
     "kyiv": {"n": {"fr": "métro de Kyiv", "en": "Kyiv Metro",
                    "de": "U-Bahn Kyjiw", "es": "metro de Kiev",
                    "uk": "Київський метрополітен"}},
+    # Valencia au Venezuela (Antonin, 16/12/2026) : Wikidata n'a de nom
+    # qu'en anglais.
+    "valencia": {"n": {"fr": "métro de Valencia", "en": "Valencia Metro",
+                       "es": "Metro de Valencia"}},
     # De même pour la Gimpo Goldline (Antonin, 15/12/2026).
     "gimpo": {"n": {"fr": "Gimpo Goldline", "en": "Gimpo Goldline",
                     "ko": "김포 골드라인"}},
@@ -2603,11 +2610,20 @@ RESEAUX_WP = {
 # Avec eux, les deux autres réseaux absents de la liste : le métro léger de
 # Séville et la ligne de banlieue de Chuzhou (vers Nankin).
 VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
-                    "seville", "chuzhou"}
+                    "seville", "chuzhou",
+                    # Metrovalencia : un « métro léger » d'anciens trains de
+                    # banlieue, que Wikipédia exclut nommément (Antonin,
+                    # 16/12/2026). Seulement celle d'Espagne : Valencia au
+                    # Venezuela a un vrai métro.
+                    ("valencia", "ESP")}
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
 VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"},
+                    # Valencia au Venezuela garde son nom espagnol en
+                    # français, comme sur Wikipédia ; « Valence » désigne
+                    # celle d'Espagne, absente de la carte.
+                    "Valencia": {"fr": "Valencia"},
                     # OpenStreetMap range le chantier dans la province de
                     # Kocaeli ; c'est le métro d'İzmit, sa capitale
                     # (Wikipédia, « İzmit Metro (Körfezray) » ; Antonin,
@@ -2949,7 +2965,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 anonymes = []
             reseaux_de_la_ville = reconnus + anonymes
         slug_ville = slug(noms.get("en") or lieu["nom"])
-        if slug_ville in VILLES_STADTBAHN:
+        if slug_ville in VILLES_STADTBAHN or (slug_ville, iso) in VILLES_STADTBAHN:
             continue
         reseaux_de_la_ville = reunir_les_reseaux(slug_ville, noms,
                                                  reseaux_de_la_ville, etat_reseaux)
