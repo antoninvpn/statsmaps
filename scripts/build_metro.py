@@ -909,6 +909,26 @@ NAVETTES_ECARTEES = [r"^orlyval\b"]
 NAVETTES_ECARTEES_OSM = {16248679, 2728509, 4004190}
 
 
+# Un train express d'une ligne qui a aussi des trains omnibus (choix
+# d'Antonin, 15/12/2026 : la fiche montre un losange à côté de la ligne).
+# OpenStreetMap le dit dans le nom de la relation, dans la langue du pays :
+# « Express » (Philadelphie), « 快车 », « 大站车 », « 快速 », « 直达 » (Chine),
+# « 直達車 » (Taoyuan), « 快速 », « 快特 » (Tokyo), « 급행 », « 특급 » (Séoul).
+EXPRESS = re.compile(r"express|limited|快车|大站|快速|直达|直達|特快|快特|급행|특급", re.I)
+# Les express qui portent un autre numéro que leur ligne :
+# (réseau, numéro de l'express) -> numéro de la ligne.
+# Philadelphie : la B2 est l'express de la ligne de Broad Street (B1).
+# Tokyo : « Al », l'« Airport Kaitoku » de la ligne Asakusa (A).
+EXPRESS_D_UNE_LIGNE = {("SEPTA", "B2"): "B1", ("都営地下鉄", "Al"): "A"}
+
+
+def est_un_express(tags):
+    """La relation décrit-elle un train express ?"""
+    if re.match(r"^<.+>$", (tags.get("ref") or "").strip()):
+        return True                      # New York : « <6> », « <7> »
+    return any(EXPRESS.search(tags.get(k) or "") for k in ("name", "service"))
+
+
 def ref_propre(ref):
     """Le numéro d'une ligne, sans le losange de ses trains express.
 
@@ -917,7 +937,9 @@ def ref_propre(ref):
     fiche les listait à part, sous le nom « NYCS - » (Antonin, 15/12/2026)."""
     if not ref:
         return ref
-    return re.sub(r"^<\s*(.+?)\s*>$", r"\1", ref.strip())
+    ref = re.sub(r"^<\s*(.+?)\s*>$", r"\1", ref.strip())
+    # Qingdao : « 8快速 », l'express de la ligne 8.
+    return re.sub(r"^(\d+)\s*快速$", r"\1", ref)
 
 
 # --- Le nom d'une ligne, nettoyé -------------------------------------------
@@ -935,6 +957,8 @@ MOTS_SANS_NOM = {"", "train", "line", "ligne", "service"}
 # officiel, écrit à la main (Antonin, 15/12/2026).
 #   étiquette « network » du réseau -> { numéro de la ligne -> nom }
 NOMS_DES_LIGNES = {
+    # Le nom le plus fréquent des omnibus était celui des trains spéciaux.
+    "SEPTA": {"B1": "Broad Street Line"},
     "Docklands Light Railway": {
         "B-L": "Bank – Lewisham", "B-WA": "Bank – Woolwich Arsenal",
         "S-L": "Stratford – Lewisham",
@@ -1059,27 +1083,33 @@ def reseaux_du_monde(relations, metros_wikidata):
             for r in morceau:
                 tags = r.get("tags", {})
                 ref = ref_propre(tags.get("ref"))
+                ref = EXPRESS_D_UNE_LIGNE.get((etiquette, ref), ref)
                 cle = ref or nom_de_ligne(tags) or str(r["id"])
                 l = lignes.setdefault(cle, {
                     "ref": ref, "noms": {}, "couleurs": {},
                     "bouts": {}, "arrets": [], "quais": [],
+                    "_express": 0, "_omnibus": 0,
                 })
                 l["centre"] = r["_centre"]
-                # « <6> » : le train express de la ligne 6, réuni avec elle ;
-                # la fiche montre son losange à côté du rond (choix
-                # d'Antonin, 15/12/2026).
-                if re.match(r"^<.+>$", (tags.get("ref") or "").strip()):
-                    l["express"] = True
+                express = est_un_express(tags)
+                l["_express" if express else "_omnibus"] += 1
                 l["bouts"].update(r["_bouts"])
                 l["arrets"] += arrets(r)
                 l["quais"] += arrets_nommes(r)
                 n = nom_de_ligne(tags)
+                # Le nom d'un express (« 1호선: 동인천 → 용산 급행 ») ne compte
+                # presque pas : la ligne garde le nom de ses omnibus.
                 if n:
-                    l["noms"][n] = l["noms"].get(n, 0) + 1
+                    l["noms"][n] = l["noms"].get(n, 0) + (0.01 if express else 1)
                 c = (couleur_propre(tags.get("colour"))
                      or COULEURS_WIKIDATA.get(tags.get("wikidata")))
                 if c:
                     l["couleurs"][c] = l["couleurs"].get(c, 0) + 1
+            # Une ligne a « une version express » si elle a des trains
+            # express ET des omnibus : la ligne de l'aéroport de Delhi, toute
+            # entière « Express », n'en a pas.
+            for l in lignes.values():
+                l["express"] = bool(l["_express"] and l["_omnibus"])
             # La fiche Wikidata du réseau d'après ses lignes de métro : à
             # Osaka, la ligne légère Nankō Port Town en porte une autre, et
             # tout le réseau sortait de la carte.
@@ -1789,8 +1819,9 @@ def fondre(cible, source):
             deja["noms"][n] = deja["noms"].get(n, 0) + c
         for n, c in l["couleurs"].items():
             deja["couleurs"][n] = deja["couleurs"].get(n, 0) + c
-        if l.get("express"):
-            deja["express"] = True
+        deja["_express"] = deja.get("_express", 0) + l.get("_express", 0)
+        deja["_omnibus"] = deja.get("_omnibus", 0) + l.get("_omnibus", 0)
+        deja["express"] = bool(deja["_express"] and deja["_omnibus"])
 
 
 def cle_de_ville(lieu):
