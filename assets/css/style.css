@@ -899,6 +899,23 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 }
 .classement .separation:hover { background: var(--fond-doux); }
 
+/* Dans la fiche d'une ville à plusieurs réseaux (New York, Bangkok…), le
+   titre de chaque réseau, au-dessus de ses lignes : son nom en gras, puis
+   ses années, ses kilomètres et ses stations. */
+.classement .separation--reseau { padding-top: 14px; }
+.separation__nom {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--texte);
+}
+.separation__details {
+  display: block;
+  margin-top: 1px;
+  color: var(--texte-doux);
+  font-variant-numeric: tabular-nums;
+}
+
 .classement li.sans-chiffre .nom,
 .classement li.sans-chiffre .valeur { color: var(--texte-tres-doux); }
 

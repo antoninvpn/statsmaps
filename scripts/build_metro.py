@@ -2046,6 +2046,11 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                     "sansCouleur": 1 if not couleur else 0,
                     "km": round(km_sans_voies_doubles(traces), 1), "t": traces,
                     "_arrets": l["quais"],
+                    # Le réseau de la ligne : sa position dans « sys » de la
+                    # fiche de la ville. Là où une ville a plusieurs réseaux
+                    # (New York, Bangkok, Tokyo), la fiche range ses lignes
+                    # réseau par réseau (choix d'Antonin, 15/12/2026).
+                    "sys": len(systemes),
                 })
             if not lignes_du_reseau:
                 continue

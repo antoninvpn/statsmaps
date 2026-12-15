@@ -145,6 +145,13 @@
   /* « 2019–2026 » : l'ouverture et la dernière extension d'un métro, selon
      Wikipédia. « 1896– » : jamais prolongé depuis (Glasgow). Sans donnée de
      Wikipédia, l'année d'ouverture seule. */
+  /* « métro de New York » (Wikidata écrit en minuscule) devient « Métro de
+     New York » quand il sert de titre. */
+  function majuscule(texte) {
+    texte = String(texte || "");
+    return texte.charAt(0).toLocaleUpperCase(langue) + texte.slice(1);
+  }
+
   function anneesDuReseau(s) {
     if (!s.depuis) return "";
     if (s.ext === undefined || s.ext === null) return annee(s.depuis);
@@ -1234,7 +1241,10 @@
         echapper(t("metro_voyageurs").replace("{n}", formater(v.vy))) + "</p>");
     }
 
-    (v.sys || []).forEach(function (s) {
+    /* Plusieurs réseaux : chacun aura sa partie plus bas, avec son nom et
+       ses années ; inutile de les citer deux fois. */
+    var plusieursReseaux = (v.sys || []).length > 1;
+    (plusieursReseaux ? [] : v.sys || []).forEach(function (s) {
       h.push('<p class="fiche__reseau">' + echapper(nomTraduit(s.n)) +
         (s.depuis ? ' <span class="fiche__annee">' + echapper(anneesDuReseau(s)) + "</span>" : "") +
         "</p>");
@@ -1250,6 +1260,31 @@
 
     if (!d) {
       h.push('<li class="vide">' + echapper(t("chargement")) + "</li>");
+    } else if (d.lignes.length && plusieursReseaux) {
+      /* UNE PARTIE PAR RÉSEAU (choix d'Antonin, 15/12/2026) : à New York,
+         le métro, PATH et le Staten Island Railway l'un sous l'autre, chacun
+         avec son nom, ses années, ses kilomètres et ses stations, puis ses
+         lignes. Le premier réseau de la liste est le plus long. */
+      var ordre = v.sys.map(function (s, n) { return n; }).sort(function (a, b) {
+        return (v.sys[b].km || 0) - (v.sys[a].km || 0) || a - b;
+      });
+      var toutes = ordreDesLignes(d.lignes);
+      ordre.forEach(function (n) {
+        var s = v.sys[n];
+        var siennes = toutes.filter(function (i) { return d.lignes[i].sys === n; });
+        if (!siennes.length) return;
+        var details = [];
+        if (s.depuis) details.push(anneesDuReseau(s));
+        if (s.km) details.push(formater(s.km, 0) + " km");
+        if (s.st) details.push(formater(s.st, 0) + " " + t("metro_stations"));
+        h.push('<li class="separation separation--reseau">' +
+          '<span class="separation__nom">' + echapper(majuscule(nomTraduit(s.n))) + "</span>" +
+          (details.length ? '<span class="separation__details">' +
+            echapper(details.join(" · ")) + "</span>" : "") + "</li>");
+        siennes.forEach(function (i) {
+          h.push(ligneDeMetro(d.lignes[i], v.s + "/" + i));
+        });
+      });
     } else if (d.lignes.length) {
       h.push('<li class="separation">' + echapper(t("metro_ses_lignes")) + "</li>");
       ordreDesLignes(d.lignes).forEach(function (i) {
