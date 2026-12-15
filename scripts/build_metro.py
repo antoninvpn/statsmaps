@@ -778,6 +778,12 @@ def compter_stations(points, proche_m=150.0):
     return len(gardes)
 
 
+# Des navettes qu'OpenStreetMap étiquette comme une ligne de métro, mais qui
+# n'en ont ni le ticket, ni le plan, ni le numéro (décision d'Antonin,
+# 15/12/2026) : Orlyval (Antony – Orly) passait pour la 17e ligne de Paris.
+NAVETTES_ECARTEES = [r"^orlyval\b"]
+
+
 def reseaux_du_monde(relations, metros_wikidata):
     """Range les 3 600 relations d'OpenStreetMap en réseaux.
 
@@ -799,6 +805,11 @@ def reseaux_du_monde(relations, metros_wikidata):
         tags = r.get("tags", {})
         # Les métros légers ne sont pas des métros (voir en tête du fichier).
         if tags.get("route") == "light_rail":
+            ecartees += 1
+            continue
+        # Les navettes que OpenStreetMap range dans un métro sans en être.
+        if any(re.search(m, tags.get(c) or "", re.I)
+               for m in NAVETTES_ECARTEES for c in ("ref", "name")):
             ecartees += 1
             continue
         r["_bouts"] = bouts
