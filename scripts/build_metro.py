@@ -2597,7 +2597,22 @@ VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
-VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"}}
+VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"},
+                    # OpenStreetMap range le chantier dans la province de
+                    # Kocaeli ; c'est le métro d'İzmit, sa capitale
+                    # (Wikipédia, « İzmit Metro (Körfezray) » ; Antonin,
+                    # 15/12/2026). Tous les noms sont remplacés.
+                    "Kocaeli Province": dict({l: "İzmit" for l in LANGUES},
+                                             uk="Ізміт", ja="イズミット",
+                                             ko="이즈미트", hi="इज़मित",
+                                             ar="إزميت")}
+# Le nom du premier métro d'une ville quand le chantier d'OpenStreetMap en
+# porte un trop long ou trop vague (nom anglais de la ville, après
+# VILLES_RENOMMEES) -> noms, année d'ouverture prévue (Wikipédia).
+PREMIERS_METROS_NOMMES = {
+    "İzmit": ({"fr": "métro d'İzmit (Körfezray)", "en": "İzmit Metro (Körfezray)",
+               "tr": "Körfezray"}, 2028),
+}
 VILLES_A_PART = {"incheon", "saitama", "kawaguchi", "funabashi",
                  "navi-mumbai", "noida", "gurgaon", "gimpo"}
 # Les lignes sans étiquette de réseau, que la règle ci-dessus ne voit donc
@@ -3057,6 +3072,9 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 if c["nom"] and c["nom"] not in vus:
                     vus.add(c["nom"])
                     futur.append({"n": {"en": c["nom"]}, "debut": None, "prevu": None})
+            if noms.get("en") in PREMIERS_METROS_NOMMES:
+                nom_futur, prevu = PREMIERS_METROS_NOMMES[noms["en"]]
+                futur = [{"n": nom_futur, "debut": None, "prevu": prevu}]
             if ville.get("sans_trace"):
                 nom_futur, prevu = ville["sans_trace"]
                 futur = [{"n": nom_futur, "debut": None, "prevu": prevu}]
