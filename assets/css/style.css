@@ -1555,6 +1555,23 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   white-space: nowrap;
 }
 
+/* Le losange des trains express (New York), à côté de la pastille. */
+.ligne-metro__losange {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  margin: 0 4px 0 1px;
+  transform: rotate(45deg);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  line-height: 1;
+}
+.ligne-metro__losange span { transform: rotate(-45deg); }
+.ligne-metro__express { color: var(--texte-doux); }
+
 /* Les lignes en construction de la fiche : un petit trait en pointillés,
    comme sur la carte, de la couleur de la ligne (orange si elle est neuve).
    Cliquables comme les autres : la ligne passe en gras sur la carte. */

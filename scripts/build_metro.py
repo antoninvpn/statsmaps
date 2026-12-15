@@ -1065,6 +1065,11 @@ def reseaux_du_monde(relations, metros_wikidata):
                     "bouts": {}, "arrets": [], "quais": [],
                 })
                 l["centre"] = r["_centre"]
+                # « <6> » : le train express de la ligne 6, réuni avec elle ;
+                # la fiche montre son losange à côté du rond (choix
+                # d'Antonin, 15/12/2026).
+                if re.match(r"^<.+>$", (tags.get("ref") or "").strip()):
+                    l["express"] = True
                 l["bouts"].update(r["_bouts"])
                 l["arrets"] += arrets(r)
                 l["quais"] += arrets_nommes(r)
@@ -1784,6 +1789,8 @@ def fondre(cible, source):
             deja["noms"][n] = deja["noms"].get(n, 0) + c
         for n, c in l["couleurs"].items():
             deja["couleurs"][n] = deja["couleurs"].get(n, 0) + c
+        if l.get("express"):
+            deja["express"] = True
 
 
 def cle_de_ville(lieu):
@@ -2448,6 +2455,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                     "ref": l["ref"], "nom": nom, "reseau": r["etiquette"],
                     "couleur": couleur or COULEUR_INCONNUE,
                     "sansCouleur": 1 if not couleur else 0,
+                    **({"express": 1} if l.get("express") else {}),
                     "km": round(km_sans_voies_doubles(traces), 1), "t": traces,
                     "_arrets": l["quais"],
                     # Le réseau de la ligne : sa position dans « sys » de la

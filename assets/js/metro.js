@@ -1434,7 +1434,14 @@
       '" data-ligne="' + echapper(id) + '">' +
       '<span class="ligne-metro__pastille" style="background:' + echapper(l.couleur) +
       ";color:" + texteSurCouleur(l.couleur) + '">' + echapper(etiquette) + "</span>" +
-      '<span class="nom">' + echapper(titre) + "</span>" +
+      /* Une version express de la ligne (New York : ‹6›, ‹7›) : son losange
+         à côté du rond, sur la même ligne de la fiche. */
+      (l.express ? '<span class="ligne-metro__losange" style="background:' + echapper(l.couleur) +
+        ";color:" + texteSurCouleur(l.couleur) + '" title="' + echapper(t("metro_express")) +
+        '"><span>' + echapper(etiquette) + "</span></span>" : "") +
+      '<span class="nom">' + echapper(titre) +
+      (l.express ? '<span class="ligne-metro__express"> · ' + echapper(t("metro_existe_express")) + "</span>" : "") +
+      "</span>" +
       '<span class="valeur">' + echapper(formater(l.km, 0) + " km") + "</span></li>";
   }
 
