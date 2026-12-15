@@ -38,9 +38,11 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.join(ICI, "..")
 CACHE = os.path.join(ICI, ".cache-metro")
 SORTIE = os.path.join(RACINE, "data", "frontieres")
+# Le serveur d'OpenStreetMap France d'abord (rapide), l'allemand en secours.
+# (Choix validé par Antonin le 15/12/2026 ; jamais de serveur russe.)
 OVERPASS = [
+    "https://overpass.openstreetmap.fr/api/interpreter",
     "https://overpass-api.de/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter",
 ]
 EN_TETES = {"User-Agent": "StatsMaps/1.0 (+https://statsmaps.com)"}
 
@@ -57,9 +59,14 @@ def dit(*a):
 # --- 1. OpenStreetMap -----------------------------------------------------
 
 def demander(s, o, n, e):
+    # Les voies d'une frontière ne portent pas toujours elles-mêmes l'étiquette
+    # « frontière » : souvent, seule la relation du pays la porte (la frontière
+    # États-Unis – Mexique revenait vide le 14/12/2026). On part donc des
+    # relations des pays, puis de leurs voies dans le pavé.
     q = ('[out:json][timeout:300];'
-         'way["boundary"="administrative"]["admin_level"="2"]["maritime"!="yes"]'
-         '["natural"!="coastline"](%s,%s,%s,%s);out skel geom;' % (s, o, n, e))
+         'rel["boundary"="administrative"]["admin_level"="2"]->.pays;'
+         'way(r.pays)(%s,%s,%s,%s)["maritime"!="yes"]["natural"!="coastline"];'
+         'out skel geom;' % (s, o, n, e))
     for essai in range(16):
         try:
             r = urllib.request.Request(OVERPASS[essai % 2], data=("data=" + urllib.parse.quote(q)).encode(),
