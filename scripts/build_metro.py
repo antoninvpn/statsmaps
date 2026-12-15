@@ -2620,6 +2620,11 @@ VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
 VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"},
+                    # George Town : on dit Penang, le nom de l'île et de
+                    # l'État (Antonin, 16/12/2026).
+                    "George Town": dict({l: "Penang" for l in LANGUES},
+                                        uk="Пенанг", ja="ペナン", ko="페낭",
+                                        hi="पेनांग", ar="بينانغ"),
                     # Valencia au Venezuela garde son nom espagnol en
                     # français, comme sur Wikipédia ; « Valence » désigne
                     # celle d'Espagne, absente de la carte.
