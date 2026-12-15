@@ -897,6 +897,14 @@ def compter_stations(points, proche_m=150.0):
 # n'en ont ni le ticket, ni le plan, ni le numéro (décision d'Antonin,
 # 15/12/2026) : Orlyval (Antony – Orly) passait pour la 17e ligne de Paris.
 NAVETTES_ECARTEES = [r"^orlyval\b"]
+# Les mêmes, désignées par leur numéro de relation OpenStreetMap, quand leur
+# nom ne suffit pas à les reconnaître (décision d'Antonin, 15/12/2026) :
+#   16248679 ........... le train touristique de la grotte de Novyi Afon
+#                        (Abkhazie), 1,3 km : il donnait un métro à Soukhoumi ;
+#   2728509, 4004190 ... le « U » de Serfaus (Tyrol), petit funiculaire
+#                        souterrain de station de ski : il en donnait un à
+#                        Landeck.
+NAVETTES_ECARTEES_OSM = {16248679, 2728509, 4004190}
 
 
 def reseaux_du_monde(relations, metros_wikidata):
@@ -923,8 +931,9 @@ def reseaux_du_monde(relations, metros_wikidata):
             ecartees += 1
             continue
         # Les navettes que OpenStreetMap range dans un métro sans en être.
-        if any(re.search(m, tags.get(c) or "", re.I)
-               for m in NAVETTES_ECARTEES for c in ("ref", "name")):
+        if r.get("id") in NAVETTES_ECARTEES_OSM or any(
+                re.search(m, tags.get(c) or "", re.I)
+                for m in NAVETTES_ECARTEES for c in ("ref", "name")):
             ecartees += 1
             continue
         r["_bouts"] = bouts
