@@ -1911,6 +1911,12 @@ def comparable(nom):
 #   fichier de la ville -> ce qui remplace le réseau (quand la ville n'en a
 #   qu'un) : son nom, son ouverture, sa dernière extension (0 : aucune).
 RESEAUX_CORRIGES = {
+    # Ses lignes portent l'étiquette du réseau du grand Séoul ; Wikipédia le
+    # compte à part (VILLES_A_PART).
+    "incheon": {"n": {"fr": "métro d'Incheon", "en": "Incheon Subway"}},
+    # Wikipédia dit 1890 (le premier métro électrique) ; Antonin garde 1863,
+    # le premier train souterrain du monde (15/12/2026).
+    "london": {"depuis": 1863},
     # OpenStreetMap relie le métro à la fiche Wikidata du réseau de BUS de
     # la ville : la carte écrivait « réseau d'autobus », ouvert en 1849.
     # Dates données par Antonin le 15/12/2026.
@@ -1937,43 +1943,183 @@ RESEAUX_CORRIGES = {
 DATES_DES_STATIONS = {"lausanne": "2008-10-27"}
 
 
-def corriger_les_reseaux(fiches):
-    """Applique RESEAUX_CORRIGES, puis remet à jour l'année du premier métro
-    de chaque ville corrigée."""
-    for f in fiches:
-        c = RESEAUX_CORRIGES.get(f["s"])
-        if not c or len(f["sys"]) != 1:
-            continue
-        f["sys"][0].update(c)
-        f["depuis"] = c["depuis"]
+# --- Relier chaque réseau à sa ligne de « List of metro systems » ------------
+# Décision d'Antonin (15/12/2026) : l'année d'OUVERTURE aussi vient de ce
+# tableau dès qu'on y trouve le réseau (Wikidata datait souvent l'autorité de
+# transport, ou l'ancien train à vapeur). RESEAUX_CORRIGES garde le dernier mot.
+#
+# Le tableau nomme la ville à sa façon : ville du site -> ville du tableau.
+VILLES_WP = {
+    "san-francisco": "San Francisco (Bay Area)",
+    "ernakulam": "Kochi",
+    "quezon-city": "Manila",
+}
+# Les réseaux que leur nom ne permet pas de retrouver (OpenStreetMap ne donne
+# qu'un sigle, ou un nom dans la langue du pays). Nom du réseau sur la carte
+# (étiquette d'OpenStreetMap, ou nom Wikidata en anglais) -> nom du tableau.
+RESEAUX_WP = {
+    "Port Authority Trans-Hudson": "PATH",
+    "Southeastern Pennsylvania Transportation Authority": "SEPTA Metro: L, B, M",
+    "PATCO Line": "PATCO Speedline",
+    "大阪市営地下鉄": "Osaka Metro",
+    "Osaka Metro Co., Ltd.": "Osaka Metro",
+    "横浜市営地下鉄": "Yokohama Municipal Subway",
+    "みなとみらい線": "Minatomirai Line",
+    "神戸市営地下鉄": "Kobe Municipal Subway",
+    "Noida Metro": "Noida Metro",
+    "Navi Mumbai Metro": "Navi Mumbai Metro",
+    "Bangkok MRT": "Metropolitan Rapid Transit",
+    "Metropolitan Rapid Transit": "Metropolitan Rapid Transit",
+    "Bay Area Rapid Transit": "BART",
+    "Manila LRT": "Manila Light Rail Transit System",
+    "Kochi Metro": "Kochi Metro",
+}
+# Les villes à part dans le tableau, que le réseau d'une grande voisine ne
+# doit pas avaler : le métro d'Incheon est dans le réseau du grand Séoul, mais
+# Wikipédia le compte à part (« Incheon Subway »).
+VILLES_A_PART = {"incheon"}
+# Les lignes sans étiquette de réseau, que la règle ci-dessus ne voit donc
+# pas : (ville où elle tombe, numéro de la ligne, ville où elle va), les
+# villes écrites d'après leur nom dans OpenStreetMap (« New Taipei »).
+# La ligne bleue de Taipei (Bannan) roule surtout dans New Taipei City.
+LIGNES_RENDUES = [("new-taipei", "BL", "taipei")]
 
 
-def poser_les_extensions(fiches, lignes_wp):
-    """Ajoute « ext » (année de la dernière extension, 0 s'il n'y en a jamais
-    eu) à chaque réseau des villes que Wikipédia connaît."""
-    par_ville = {}
-    for l in lignes_wp:
-        par_ville.setdefault(comparable(l["ville"]), []).append(l)
-    trouves = 0
-    for f in fiches:
-        candidats = []
-        for n in set((f.get("n") or {}).values()):
-            candidats += par_ville.get(comparable(n), [])
-        if not candidats:
+def ligne_wp_du_reseau(noms_du_reseau, candidats, tout_wp):
+    """La ligne du tableau qui correspond à ce réseau, ou None."""
+    for n in noms_du_reseau:
+        if n in RESEAUX_WP:
+            cible = comparable(RESEAUX_WP[n])
+            for c in tout_wp:
+                if comparable(c["nom"]) == cible:
+                    return c
+    voulus = {comparable(n) for n in noms_du_reseau if n}
+    choix = [c for c in candidats if comparable(c["nom"]) in voulus]
+    return choix[0] if len(choix) == 1 else None
+
+
+def reunir_les_reseaux(slug_ville, noms_ville, reseaux, etat_reseaux):
+    """Relie chaque réseau d'une ville à sa ligne du tableau de Wikipédia
+    (clef « _wp »), et réunit ceux qui sont le même métro.
+
+    OpenStreetMap coupe parfois un métro en deux « réseaux » : à Ningbo,
+    l'un porte le nom de la ville (« 宁波市 »), l'autre celui du métro ; à
+    Munich, deux morceaux de « MVV » ; à Osaka, l'ancien et le nouveau nom de
+    l'exploitant. La fiche montrait deux parties, et la même ligne deux fois
+    (Nijni Novgorod, Jinhua). Deux réseaux sont réunis quand ils renvoient à
+    la même ligne du tableau, quand ils portent le même nom, ou quand la ville
+    n'a qu'un métro dans le tableau."""
+    tout_wp = EXTENSIONS_WP
+    villes = {comparable(n) for n in noms_ville.values()}
+    if slug_ville in VILLES_WP:
+        villes.add(comparable(VILLES_WP[slug_ville]))
+    candidats = [c for c in tout_wp if comparable(c["ville"]) in villes]
+    groupes = []          # [(clef, [réseaux])]
+    for r in reseaux:
+        civil_r = etat_reseaux.get(r["qid"], {})
+        noms = [r["etiquette"]] + list((civil_r.get("noms") or {}).values())
+        wp = ligne_wp_du_reseau([n for n in noms if n], candidats, tout_wp)
+        if wp is None and len(candidats) == 1 and not any(
+                n in RESEAUX_WP for n in noms if n):
+            wp = candidats[0]
+        r["_wp"] = wp
+        affiche = (civil_r.get("noms") or {}).get("en") or r["etiquette"] or ""
+        cle = ("wp", id(wp)) if wp else ("nom", comparable(affiche) or id(r))
+        for c, membres in groupes:
+            if c == cle:
+                membres.append(r)
+                break
+        else:
+            groupes.append((cle, [r]))
+    reunis = []
+    for _, membres in groupes:
+        membres.sort(key=lambda r: -len(r["lignes"]))
+        tete = membres[0]
+        for autre in membres[1:]:
+            fondre(tete["lignes"], autre["lignes"])
+        reunis.append(tete)
+    return reunis
+
+
+def nomme_la_ville(nom_du_metro, ville):
+    """Le nom du métro contient-il le nom de la ville ? « Taipei Metro » nomme
+    Taipei, pas New Taipei City ; « Guangzhou Metro » nomme Canton."""
+    texte = " " + comparable(nom_du_metro) + " "
+    noms = {ville["lieu"]["nom"]} | set((ville["lieu"].get("noms") or {}).values())
+    return any(comparable(n) and " " + comparable(n) + " " in texte for n in noms)
+
+
+def rendre_les_lignes_a_leur_ville(villes, metros_wikidata, etat_reseaux):
+    """Une ligne d'un métro reconnu par Wikidata, rattachée à une autre ville
+    que celle où roule l'essentiel de ce métro, rejoint cette dernière.
+
+    Les lignes sont rattachées une à une à la ville la plus proche de leurs
+    arrêts : la ligne de Disneyland, à Hong Kong, tombait à Shenzhen ; la
+    ligne Guangzhou–Foshan à Foshan ; Taipei et Taoyuan à New Taipei ; la
+    S2 de Nankin à Ma'anshan… (relevé le 15/12/2026). Les villes que
+    Wikipédia compte à part (VILLES_A_PART) ne sont pas touchées."""
+    par_qid = {}
+    for v in villes.values():
+        for cle, r in v["reseaux"].items():
+            if r["qid"] in metros_wikidata:
+                par_qid.setdefault(r["qid"], []).append((v, cle, r))
+    deplacees = []
+    for qid, places in par_qid.items():
+        # La ville que nomme le métro (en anglais : « Taipei Metro »), si elle
+        # est sur la carte ; sinon celle où il a le plus de lignes.
+        nom_en = (etat_reseaux.get(qid, {}).get("noms") or {}).get("en", "")
+        nommees = [v for v in villes.values() if nom_en and nomme_la_ville(nom_en, v)]
+        nommees = [v for v in nommees if not any(
+            w is not v and nomme_la_ville(nom_en, w) and len(comparable(w["lieu"]["nom"])) >
+            len(comparable(v["lieu"]["nom"])) for w in nommees)]
+        if len(nommees) == 1:
+            v0 = nommees[0]
+            r0 = next((r for r in v0["reseaux"].values() if r["qid"] == qid), None)
+            if r0 is None:
+                r0 = v0["reseaux"].setdefault((places[0][2]["etiquette"], qid), {
+                    "etiquette": places[0][2]["etiquette"], "qid": qid, "lignes": {}})
+        elif len(places) >= 2:
+            places.sort(key=lambda x: -len(x[2]["lignes"]))
+            v0, _, r0 = places[0]
+        else:
             continue
-        uniques = {id(c): c for c in candidats}.values()
-        for s2 in f["sys"]:
-            noms = {comparable(n) for n in (s2.get("n") or {}).values()}
-            choix = [c for c in uniques if comparable(c["nom"]) in noms]
-            if not choix and len(f["sys"]) == 1 and len(uniques) == 1:
-                choix = list(uniques)
-            if len(choix) == 1:
-                c = choix[0]
-                s2["ext"] = c["extension"] or 0
-                if not s2.get("depuis"):
-                    s2["depuis"] = c["ouverture"]
-                trouves += 1
-    dit(f"  {trouves} réseaux datés par Wikipédia (dernière extension)")
+        for v, cle, r in places:
+            if r is r0:
+                continue
+            if v is v0 or slug(v["lieu"]["nom"]) in VILLES_A_PART or \
+                    slug((v["lieu"].get("noms") or {}).get("en", "")) in VILLES_A_PART:
+                continue
+            fondre(r0["lignes"], r["lignes"])
+            del v["reseaux"][cle]
+            deplacees.append(f"{v['lieu']['nom']} → {v0['lieu']['nom']}")
+            # Une ville qui n'a plus aucune ligne n'a pas de métro à elle : ses
+            # chantiers sont ceux du métro qui l'a quittée (le prolongement de
+            # la S2 de Nankin à Ma'anshan), et non son « premier métro ».
+            if not v["reseaux"] and v["chantiers"]:
+                v0["chantiers"] += v["chantiers"]
+                v["chantiers"] = []
+    def par_slug(nom):
+        # Le fichier de la ville vient de son nom anglais ; le lieu
+        # d'OpenStreetMap ne le porte pas toujours (« 新北市 »), d'où le
+        # détour par tous ses noms.
+        return next((v for v in villes.values()
+                     if nom in {slug(n) for n in [v["lieu"]["nom"]] +
+                                list((v["lieu"].get("noms") or {}).values())}), None)
+    for depart, ref, arrivee in LIGNES_RENDUES:
+        a, b = par_slug(depart), par_slug(arrivee)
+        if not a or not b or not b["reseaux"]:
+            continue
+        for cle, r in list(a["reseaux"].items()):
+            if ref in r["lignes"]:
+                cible = max(b["reseaux"].values(), key=lambda x: len(x["lignes"]))
+                fondre(cible["lignes"], {ref: r["lignes"].pop(ref)})
+                deplacees.append(f"{ref} : {a['lieu']['nom']} → {b['lieu']['nom']}")
+                if not r["lignes"]:
+                    del a["reseaux"][cle]
+    for cle in [c for c, v in villes.items() if not v["reseaux"] and not v["chantiers"]]:
+        del villes[cle]
+    if deplacees:
+        dit(f"  {len(deplacees)} réseaux rendus à leur ville : " + ", ".join(deplacees))
 
 
 def dates_des_stations_wikidata():
@@ -2079,10 +2225,14 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
     # Il y a une Valencia en Espagne et une au Venezuela : sans cela, la
     # seconde écraserait le fichier de la première.
     slugs_pris = {}
+    rendre_les_lignes_a_leur_ville(villes, metros_wikidata, etat_reseaux)
 
     for ville in villes.values():
         lieu = ville["lieu"]
         civil = etat_villes.get(lieu.get("qid"), {})
+        noms = dict(lieu.get("noms") or {})
+        noms.update(civil.get("noms") or {})
+        noms.setdefault("en", lieu["nom"])
         iso = pays_du_point(lieu["lon"], lieu["lat"], pays_dessines)
         if not iso:
             sans_pays.append(lieu["nom"])
@@ -2127,6 +2277,9 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                     fondre(reconnus[0]["lignes"], r["lignes"])
                 anonymes = []
             reseaux_de_la_ville = reconnus + anonymes
+        slug_ville = slug(noms.get("en") or lieu["nom"])
+        reseaux_de_la_ville = reunir_les_reseaux(slug_ville, noms,
+                                                 reseaux_de_la_ville, etat_reseaux)
 
         lignes, systemes = [], []
         for r in reseaux_de_la_ville:
@@ -2164,15 +2317,31 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 continue
             lignes += lignes_du_reseau
             civil_r = etat_reseaux.get(r["qid"], {})
+            wp = r.get("_wp")
+            # Sans nom Wikidata, le nom du tableau vaut mieux que l'étiquette
+            # d'OpenStreetMap (« 宁波市 », « MVV », « ATAC »).
+            # Une fiche Wikidata qui n'est pas celle d'un métro est celle d'une
+            # autorité de transport (« Münchner Verkehrs- und Tarifverbund ») :
+            # le nom du tableau, alors, vaut mieux.
+            if civil_r.get("noms") and (r["qid"] in metros_wikidata or not wp):
+                noms_r = civil_r["noms"]
+            else:
+                noms_r = {"en": wp["nom"]} if wp else {"en": r["etiquette"] or lieu["nom"]}
             systemes.append({
-                "n": civil_r.get("noms") or {"en": r["etiquette"] or lieu["nom"]},
-                "depuis": civil_r.get("depuis"),
+                "n": noms_r,
+                "depuis": (wp or {}).get("ouverture") or civil_r.get("depuis"),
                 "km": round(km_sans_voies_doubles(
                     [t for l in lignes_du_reseau for t in l["t"]]), 1),
                 "st": compter_stations(arrets_du_reseau) or None,
                 "vy": civil_r.get("vy"),
                 "_qid": r["qid"], "_metro": r["qid"] in metros_wikidata,
             })
+            if wp:
+                systemes[-1]["ext"] = wp["extension"] or 0
+        # Les corrections d'Antonin ont le dernier mot.
+        correction = RESEAUX_CORRIGES.get(slug_ville)
+        if correction and len(systemes) == 1:
+            systemes[0].update(correction)
 
         # Une ville SANS métro n'entre en orange que sur des rails vraiment
         # balisés en travaux : un bout de « railway=subway » marqué aussi
@@ -2201,11 +2370,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         depuis = [s["depuis"] for s in systemes if s["depuis"]]
         voyageurs = [s["vy"] for s in systemes if s["vy"]]
 
-        noms = dict(lieu.get("noms") or {})
-        noms.update(civil.get("noms") or {})
-        noms.setdefault("en", lieu["nom"])
-
-        s = slug(noms.get("en") or lieu["nom"])
+        s = slug_ville
         if s in slugs_pris:
             s = f"{s}-{iso.lower()}"
             while s in slugs_pris:
@@ -2215,8 +2380,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         # L'année corrigée à la main d'abord : à Chicago, la source disait
         # 1947 et effaçait la date de toutes les stations plus anciennes.
         dater_les_stations(s, stations_ville, INDEX_DES_DATES,
-                           RESEAUX_CORRIGES.get(s, {}).get("depuis")
-                           or (min(depuis) if depuis else None))
+                           min(depuis) if depuis else None)
         for l in lignes:
             del l["_arrets"]
         futures = stations_en_chantier(chantiers, stations_ville, INDEX_DES_GARES)
@@ -2249,7 +2413,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
             "lg": len(lignes) or None,
             "kmc": round(km_chantier, 1) or None,
             "enService": 1 if lignes else 0,
-            "sys": [{k: s2[k] for k in ("n", "depuis", "km", "st")} for s2 in systemes],
+            "sys": [{k: s2[k] for k in ("n", "depuis", "km", "st", "ext") if k in s2}
+                    for s2 in systemes],
             "futur": futur,
             # Pour le logo (voir logos_des_villes) : effacé avant l'écriture.
             "_logos": {"ville": lieu.get("qid"),
@@ -2258,8 +2423,6 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                                    if s2["_qid"]]},
         })
 
-    poser_les_extensions(fiches, EXTENSIONS_WP)
-    corriger_les_reseaux(fiches)
 
     if sans_pays:
         dit(f"  {len(sans_pays)} villes hors de tout pays du fond de carte, "
