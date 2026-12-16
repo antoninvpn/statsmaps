@@ -1179,6 +1179,7 @@ def fusionner_avec_le_monde(lignes, bourses_wd, pays):
 VILLES_RENOMMEES = {
     "UKR": {"Kiev": "Kyiv", "Odessa": "Odesa"},
     # Antonin, 16/12/2026.
+    "KOR": {"Pusan": "Busan"},
     "IND": {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata",
             "Cochin": "Kochi", "Ernakulam": "Kochi"},
 }

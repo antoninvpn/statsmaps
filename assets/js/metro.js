@@ -296,6 +296,7 @@
       "Kolkata": "Kolkata",
       "Kochi": "Kochi",
       "Cochin": "Kochi",
+      "Busan": "Busan",
       "Belarus": "Bélarus",
       "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",
