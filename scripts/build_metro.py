@@ -1800,7 +1800,17 @@ def raccorder_au_terminus(chantiers, ligne):
 # que ses bouts sont encore en travaux (et notés aussi comme tels) : le même
 # tronçon était dessiné deux fois, en trait plein et en pointillés. Karaj :
 # 10,5 km ouverts selon Wikipédia, 25 km sur la carte (Antonin, 16/12/2026).
-VILLES_OUVERTES_EN_PARTIE = {"karaj"}
+# Vérifiées de même avec Wikipédia le 16/12/2026 : Ispahan (20,2 km ouverts,
+# 53 sur la carte), Hefei (ligne S1) et Caracas (prolongement de la ligne 4).
+# Laissées telles quelles, faute de preuve : Hangzhou, Chongqing, Téhéran.
+# Les chantiers d'une ville à laisser en orange (lignes nouvelles), quand
+# leur nom existe aussi ailleurs : « خط ۲ » est la ligne 2 de Karaj (verte)
+# comme de Téhéran (bleue). Ispahan : deux lignes nouvelles, et non des
+# prolongements de la ligne 1 (Antonin, 16/12/2026).
+CHANTIERS_A_PART_DANS_LA_VILLE = {
+    "isfahan": {"خط ۲", "خط اصفهان - نجف آباد"},
+}
+VILLES_OUVERTES_EN_PARTIE = {"karaj", "isfahan", "hefei", "caracas"}
 
 
 def retirer_les_troncons_en_chantier(lignes, chantiers):
@@ -2234,6 +2244,11 @@ NOMS_DES_CHANTIERS = {
     "Johor Bahru–Singapore Rapid Transit System / "
     "Sistem Transit Aliran Johor Bahru–Singapura": "RTS Link",
     "Đường sắt đô thị LRT Phú Quốc": "LRT Phú Quốc",
+    # Ispahan : les deux prolongements de la ligne 1, sous quatre noms
+    # (Shahin Shahr au nord, Baharestan au sud), en une seule entrée.
+    "خط اصفهان - شاهین شهر": "خط ۱",
+    "اصفهان - بهارستان": "خط ۱",
+    "مترو اصفهان - بهارستان": "خط ۱",
     # Taipei : une même ligne, deux noms (16/12/2026).
     "萬大樹林線": "萬大-中和-樹林線",
     "捷運萬大-中和-樹林線": "萬大-中和-樹林線",
@@ -3218,12 +3233,15 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         if not lignes and not chantiers and not ville.get("sans_trace"):
             continue
         lignes.sort(key=lambda x: (-x["km"], x["ref"] or ""))
+        for c in chantiers:
+            if c.get("nom") in CHANTIERS_A_PART_DANS_LA_VILLE.get(slug_ville, ()):
+                c["_a_part"] = True
         colorier_les_chantiers(chantiers, lignes)
         for c in chantiers:
             c.pop("_a_part", None)
         if slug_ville in VILLES_OUVERTES_EN_PARTIE:
             stations_ouvertes = retirer_les_troncons_en_chantier(lignes, chantiers)
-            if systemes:
+            if len(systemes) == 1:
                 systemes[0]["km"] = round(km_sans_voies_doubles(
                     [t for l in lignes for t in l["t"]]), 1)
                 systemes[0]["st"] = stations_ouvertes or None
