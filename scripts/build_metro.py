@@ -2787,13 +2787,22 @@ NOMS_DES_RESEAUX = {
                      "pt": "BTS Skytrain", "pl": "BTS Skytrain",
                      "tr": "BTS Skytrain"},
     "MRT": {"en": "Bangkok MRT"},
+    "Kochi Metro": {"fr": "métro de Kochi", "es": "Metro de Kochi",
+                    "pt": "Metro de Kochi", "pl": "Metro w Kochi",
+                    "tr": "Kochi metrosu"},
 }
 # Les anciens noms remplacés partout en français, mot pour mot.
-TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata"}
+TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata",
+                "Cochin": "Kochi"}
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
 VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"},
+                    # OpenStreetMap range le métro à Ernakulam, un quartier :
+                    # la ville est Kochi, et non Cochin (Antonin, 16/12/2026).
+                    "Ernakulam": dict({l: "Kochi" for l in LANGUES},
+                                      uk="Кочі", ja="コーチ", ko="코치",
+                                      hi="कोच्चि", ar="كوتشي"),
                     # Wikidata écrit « Karadj » ; Antonin préfère Karaj.
                     "Karaj": {"fr": "Karaj"},
                     # George Town : on dit Penang, le nom de l'île et de

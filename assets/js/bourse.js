@@ -258,6 +258,8 @@
       "Mumbai": "Mumbai",
       "Chennai": "Chennai",
       "Kolkata": "Kolkata",
+      "Kochi": "Kochi",
+      "Cochin": "Kochi",
       "Belarus": "Bélarus",
       "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",
