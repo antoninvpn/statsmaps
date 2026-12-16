@@ -1796,6 +1796,30 @@ def raccorder_au_terminus(chantiers, ligne):
     return None
 
 
+# Les villes dont OpenStreetMap dessine toute la ligne comme ouverte, alors
+# que ses bouts sont encore en travaux (et notés aussi comme tels) : le même
+# tronçon était dessiné deux fois, en trait plein et en pointillés. Karaj :
+# 10,5 km ouverts selon Wikipédia, 25 km sur la carte (Antonin, 16/12/2026).
+VILLES_OUVERTES_EN_PARTIE = {"karaj"}
+
+
+def retirer_les_troncons_en_chantier(lignes, chantiers):
+    """Retire des lignes les tronçons posés sur un chantier, et les arrêts
+    qui n'ont plus de voie ouverte. Rend le nombre de stations ouvertes."""
+    traces = []
+    for c in chantiers:
+        t = c["t"]
+        traces += [t] if t and isinstance(t[0][0], float) else t
+    for l in lignes:
+        l["t"] = [seg for seg in l["t"] if
+                  sum(any(pres_du_trace(p, tr, 50) for tr in traces) for p in seg)
+                  < 0.9 * len(seg)]
+        l["km"] = round(km_sans_voies_doubles(l["t"]), 1)
+        l["_arrets"] = [a for a in l["_arrets"]
+                        if any(pres_du_trace((a[1], a[2]), seg, 150) for seg in l["t"])]
+    return compter_stations([(a[1], a[2]) for l in lignes for a in l["_arrets"]])
+
+
 def colorier_les_chantiers(chantiers, lignes):
     for c in chantiers:
         if c.get("nom") in COULEURS_DES_CHANTIERS:
@@ -3197,6 +3221,12 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         colorier_les_chantiers(chantiers, lignes)
         for c in chantiers:
             c.pop("_a_part", None)
+        if slug_ville in VILLES_OUVERTES_EN_PARTIE:
+            stations_ouvertes = retirer_les_troncons_en_chantier(lignes, chantiers)
+            if systemes:
+                systemes[0]["km"] = round(km_sans_voies_doubles(
+                    [t for l in lignes for t in l["t"]]), 1)
+                systemes[0]["st"] = stations_ouvertes or None
         projets = projets_de_chantier(chantiers)
         chantiers = une_voie_par_chantier(chantiers)
 
@@ -3208,6 +3238,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         stations = compter_stations(
             [a for r in reseaux_de_la_ville
              for l in r["lignes"].values() for a in l["arrets"]])
+        if slug_ville in VILLES_OUVERTES_EN_PARTIE:
+            stations = stations_ouvertes
         depuis = [s["depuis"] for s in systemes if s["depuis"]]
         voyageurs = [s["vy"] for s in systemes if s["vy"]]
 
