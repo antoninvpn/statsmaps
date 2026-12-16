@@ -2669,7 +2669,13 @@ VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
                     # banlieue, que Wikipédia exclut nommément (Antonin,
                     # 16/12/2026). Seulement celle d'Espagne : Valencia au
                     # Venezuela a un vrai métro.
-                    ("valencia", "ESP")}
+                    ("valencia", "ESP"),
+                    # Yichang : un projet de « ligne R5 » marqué « à long
+                    # terme », absent de Wikipédia (Antonin, 16/12/2026).
+                    "yichang",
+                    # Langfang : un simple terrain réservé (« Reserved R4/S6
+                    # channel »), absent de Wikipédia (Antonin, 16/12/2026).
+                    "langfang"}
 # Les anciens noms remplacés partout en français, mot pour mot.
 TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata"}
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
