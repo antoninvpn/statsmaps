@@ -1576,6 +1576,8 @@
 
   /* --- 8. La légende ------------------------------------------------------- */
 
+  /* Retirée des pages le 16/12/2026 (Antonin : la carte se lit sans elle) ;
+     la fonction ne fait rien tant que la page n'a pas de « #legende ». */
   function dessinerLegende() {
     var legende = document.getElementById("legende");
     if (!legende) return;
