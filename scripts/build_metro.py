@@ -2230,6 +2230,22 @@ def moissonner_chantiers_choisis():
     return d.get("elements", [])
 
 
+# Les chantiers qu'une grande voisine avale par leur grappe, rendus à leur
+# ville d'après leur position : (ouest, sud, est, nord) -> fiche Wikidata.
+# Karaj : sa ligne 2 et le nord de sa ligne verte étaient rangés à Téhéran,
+# 40 km plus loin, et prenaient le bleu de la ligne 2 de Téhéran (Antonin,
+# 16/12/2026).
+ZONES_DES_CHANTIERS = [
+    ((50.80, 35.65, 51.10, 35.95), "Q36529"),   # Karaj
+]
+
+
+def zone_du_chantier(m):
+    lon, lat = m["centre"]
+    return next((q for (o, s, e, n), q in ZONES_DES_CHANTIERS
+                 if o <= lon <= e and s <= lat <= n), None)
+
+
 def ville_du_chantier(m):
     """La fiche Wikidata de la ville d'un chantier rangé à la main, ou None."""
     cible = CHANTIERS_DE_LA_VILLE.get(m.get("nom"))
@@ -2280,6 +2296,11 @@ def assembler(reseaux, chantiers, lieux):
             reseau["lignes"][k] = ligne
 
     for groupe in chantiers:
+        for m in [m for m in groupe if zone_du_chantier(m)]:
+            lieu = lieu_par_qid.get(zone_du_chantier(m))
+            if lieu:
+                groupe.remove(m)
+                ville_de(lieu)["chantiers"].append(m)
         for m in [m for m in groupe if m.get("nom") in CHANTIERS_DE_LA_VILLE]:
             lieu = lieu_par_qid.get(ville_du_chantier(m))
             if lieu:
@@ -2734,6 +2755,8 @@ TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata"}
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
 VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"},
+                    # Wikidata écrit « Karadj » ; Antonin préfère Karaj.
+                    "Karaj": {"fr": "Karaj"},
                     # George Town : on dit Penang, le nom de l'île et de
                     # l'État (Antonin, 16/12/2026).
                     "George Town": dict({l: "Penang" for l in LANGUES},
