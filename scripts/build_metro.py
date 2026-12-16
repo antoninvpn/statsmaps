@@ -2670,6 +2670,8 @@ VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
                     # 16/12/2026). Seulement celle d'Espagne : Valencia au
                     # Venezuela a un vrai métro.
                     ("valencia", "ESP")}
+# Les anciens noms remplacés partout en français, mot pour mot.
+TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata"}
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
@@ -3215,6 +3217,15 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
     classement = sorted(pays.values(), key=lambda p: (-p["sys"], -(p["km"] or 0)))
 
     logos_des_villes(fiches)
+
+    # Les noms d'avant de trois villes indiennes, que Wikidata garde en
+    # français : Mumbai, Chennai et Kolkata (Antonin, 16/12/2026), dans le nom
+    # de la ville comme dans celui de ses métros.
+    for f in fiches:
+        for n in [f["n"]] + [s2["n"] for s2 in f["sys"]] + [x["n"] for x in f["futur"]]:
+            if n.get("fr"):
+                for ancien, nouveau in TOPONYMES_FR.items():
+                    n["fr"] = re.sub(r"\b%s\b" % ancien, nouveau, n["fr"])
 
     monde = {
         "maj": time.strftime("%Y-%m-%d"),

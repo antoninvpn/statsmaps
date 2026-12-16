@@ -1175,7 +1175,12 @@ def fusionner_avec_le_monde(lignes, bourses_wd, pays):
     return resultat
 
 
-VILLES_RENOMMEES = {"Kiev": "Kyiv", "Odessa": "Odesa"}
+# Les noms à remplacer, pays par pays : Odessa, au Texas, garde son nom.
+VILLES_RENOMMEES = {
+    "UKR": {"Kiev": "Kyiv", "Odessa": "Odesa"},
+    # Antonin, 16/12/2026.
+    "IND": {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata"},
+}
 
 
 def main():
@@ -1323,11 +1328,11 @@ def main():
                 for s in sorted(familles, key=lambda s: (s == AUTRE, -familles[s]))]
 
     # Les noms ukrainiens des villes d'Ukraine, et non leurs noms russes
-    # (Antonin, 15/12/2026) : Kyiv, Odesa. Seulement en Ukraine : Odessa,
-    # au Texas, garde son nom.
+    # (Antonin, 15 et 16/12/2026) : Kyiv, Odesa, Mumbai, Chennai, Kolkata.
     for x in entreprises:
-        if x.get("i") == "UKR" and x.get("v") in VILLES_RENOMMEES:
-            x["v"] = VILLES_RENOMMEES[x["v"]]
+        nouveaux = VILLES_RENOMMEES.get(x.get("i"), {})
+        if x.get("v") in nouveaux:
+            x["v"] = nouveaux[x["v"]]
             if x.get("ve") == x["v"]:
                 del x["ve"]
     taille = ecrire(os.path.join(SORTIE, "entreprises.json"), {

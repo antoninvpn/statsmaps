@@ -291,6 +291,9 @@
     fr: {
       "Kyiv": "Kyiv",
       "Odesa": "Odesa",
+      "Mumbai": "Mumbai",
+      "Chennai": "Chennai",
+      "Kolkata": "Kolkata",
       "Belarus": "Bélarus",
       "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",
