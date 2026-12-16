@@ -1180,6 +1180,7 @@ VILLES_RENOMMEES = {
     "UKR": {"Kiev": "Kyiv", "Odessa": "Odesa"},
     # Antonin, 16/12/2026.
     "KOR": {"Pusan": "Busan"},
+    "CHN": {"Canton": "Guangzhou"},
     "IND": {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata",
             "Cochin": "Kochi", "Ernakulam": "Kochi"},
 }

@@ -2195,6 +2195,11 @@ CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445",
                          "港鐵東涌綫 MTR Tung Chung Line": "Q8646",
                          # Gebze, que Wikipédia compte à part d'Istanbul.
                          "M1 Gebze - Darıca Metro Hattı": "Q206116",
+                         # Les lignes 4 et 11 du métro de Foshan, rangées à
+                         # Guangzhou et coloriées comme ses lignes 4 et 11
+                         # (Antonin, 16/12/2026).
+                         "佛山地铁4号线": "Q34412",
+                         "佛山地铁11号线": "Q34412",
                          # Les chantiers du métro de Taipei que leur grappe
                          # rangeait à Taoyuan (Antonin, 16/12/2026).
                          "捷運環狀線北環段 (興建中)": "Q1867",
@@ -2795,6 +2800,10 @@ NOMS_DES_RESEAUX = {
                      "tr": "BTS Skytrain"},
     "MRT": {"en": "Bangkok MRT"},
     "Busan Metro": {"pl": "metro w Busanie"},
+    "Guangzhou Metro": {"fr": "métro de Guangzhou", "es": "metro de Guangzhou",
+                        "it": "metropolitana di Guangzhou",
+                        "pt": "metrô de Guangzhou", "pl": "metro w Guangzhou",
+                        "de": "U-Bahn Guangzhou", "tr": "Guangzhou metrosu"},
     "신분당선": {"fr": "ligne Shinbundang", "en": "Shinbundang Line",
                  "de": "Shinbundang-Linie", "es": "línea Shinbundang",
                  "it": "linea Shinbundang", "pt": "linha Shinbundang",
@@ -2809,7 +2818,7 @@ NOMS_DES_RESEAUX = {
 DATES_DES_RESEAUX = {"신분당선": (2011, 2022)}
 # Les anciens noms remplacés partout en français, mot pour mot.
 TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata",
-                "Cochin": "Kochi", "Pusan": "Busan"}
+                "Cochin": "Kochi", "Pusan": "Busan", "Canton": "Guangzhou"}
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
 # ville -> {langue: nom}. Kyiv, et non Kiev, le nom russe (Antonin,
 # 15/12/2026).
@@ -2819,6 +2828,9 @@ VILLES_RENOMMEES = {"Kyiv": {"fr": "Kyiv"},
                     "Ernakulam": dict({l: "Kochi" for l in LANGUES},
                                       uk="Кочі", ja="コーチ", ko="코치",
                                       hi="कोच्चि", ar="كوتشي"),
+                    # Guangzhou, et non Canton (Antonin, 16/12/2026).
+                    "Guangzhou": {l: "Guangzhou" for l in
+                                  ("fr", "en", "de", "es", "it", "pt", "pl", "tr")},
                     # Busan, et non Pusan (Antonin, 16/12/2026).
                     "Busan": {"fr": "Busan", "pl": "Busan"},
                     # Wikidata écrit « Karadj » ; Antonin préfère Karaj.

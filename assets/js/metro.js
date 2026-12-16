@@ -297,10 +297,18 @@
       "Kochi": "Kochi",
       "Cochin": "Kochi",
       "Busan": "Busan",
+      "Guangzhou": "Guangzhou",
       "Belarus": "Bélarus",
       "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",
     },
+    /* Guangzhou, et non Canton, dans toutes les langues (16/12/2026). */
+    de: { "Guangzhou": "Guangzhou" },
+    es: { "Guangzhou": "Guangzhou" },
+    it: { "Guangzhou": "Guangzhou" },
+    pt: { "Guangzhou": "Guangzhou" },
+    pl: { "Guangzhou": "Guangzhou" },
+    tr: { "Guangzhou": "Guangzhou" },
   };
 
   /* Le nom d'un lieu dans la langue de la page quand OpenStreetMap le connaît
