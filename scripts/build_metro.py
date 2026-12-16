@@ -1784,6 +1784,10 @@ CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
                       "Горьковская - Сенная": "1",                  # Nijni
                       "옥정포천선": "7", "도봉산옥정선": "7",       # Séoul
                       "Blå linjen": "11",                           # Stockholm
+                      # São Paulo : les deux chantiers s'arrêtaient avant
+                      # Vila Prudente et Vila Sônia (Antonin, 16/12/2026).
+                      "Linha 2 - Verde - trecho Vila Prudente - Penha": "2",
+                      "Linha 4 - Em Projeto": "4",
                       "有楽町線豊洲〜住吉延伸": "Y",                # Tokyo
                       "郑州地铁14号线": "郑州地铁14号线",           # Zhengzhou
                       # Le métro de Los Teques, voisin de Caracas, n'est pas
@@ -1794,6 +1798,7 @@ CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
 # des années 1970 (99e–105e Rue) : 650 m de vide entre la 96e Rue et le
 # chantier.
 RACCORD_MAX_KM = 1.5
+RACCORDS_FAITS = []   # (ville, [(chantier, écart en m)]), pour le journal
 
 
 def raccorder_au_terminus(chantiers, ligne):
@@ -1932,6 +1937,111 @@ def colorier_les_chantiers(chantiers, lignes):
                     c["couleur"] = d["couleur"]
                     change = True
                     break
+
+
+def raccorder_tous_les_chantiers(chantiers, lignes, journal=None):
+    """Relie au terminus de sa ligne tout prolongement qui s'arrête avant.
+
+    OpenStreetMap ne marque souvent en travaux que le tunnel neuf : entre le
+    dernier quai ouvert et le début du chantier (arrière-gare, aiguillages,
+    tunnel déjà creusé), il restait un vide de 100 m à 1,5 km, vu « plus de
+    cent fois » par Antonin (16/12/2026 ; São Paulo, lignes 2 et 4).
+
+    Le bout libre d'une ligne, que rien ne prolonge, est relié par un trait
+    droit au bout le plus proche d'un chantier de sa couleur, s'il est à
+    moins de RACCORD_MAX_KM."""
+    if not chantiers or not lignes:
+        return
+    # Les bouts libres des lignes : un bout de tronçon qui ne touche aucun
+    # autre tronçon de la même couleur (les autres ne sont que des coupures
+    # du dessin).
+    par_couleur = {}
+    for l in lignes:
+        if l.get("couleur"):
+            par_couleur.setdefault(l["couleur"], []).extend(
+                t for t in l["t"] if len(t) > 1)
+    # Deux voies parallèles qui s'arrêtent côte à côte au terminus se
+    # touchent : ce n'est pas un prolongement. Une voie qui part du bout et
+    # s'éloigne de la ligne en est un.
+    def prolonge(p, t, u):
+        if not pres_du_trace(p, u, 30):
+            return False
+        if min(distance_km(p, u[0]), distance_km(p, u[-1])) > 0.08:
+            return True        # p tombe au milieu de u : la ligne continue
+        loin = u[-1] if distance_km(p, u[0]) < distance_km(p, u[-1]) else u[0]
+        pts = points_tous_les(u, 25)
+        if distance_km(p, u[0]) >= distance_km(p, u[-1]):
+            pts = pts[::-1]
+        # Le point de u à 150 m du bout commun : longe-t-il encore t ?
+        suivant = next((q for q in pts if distance_km(p, q) > 0.15), loin)
+        return not pres_du_trace(suivant, t, 40)
+    bouts_libres = {}
+    for coul, traces in par_couleur.items():
+        libres = []
+        for i, t in enumerate(traces):
+            for p in (t[0], t[-1]):
+                if not any(prolonge(p, t, u) for j, u in enumerate(traces) if j != i):
+                    libres.append(p)
+        bouts_libres[coul] = libres
+    # On part de chaque bout libre de ligne que rien ne prolonge encore, et
+    # on le relie au bout le plus proche d'un chantier de sa couleur, si ce
+    # bout n'est pas lui-même posé sur la ligne (un chantier qui s'en
+    # détache avant le terminus est une branche, pas un prolongement).
+    for coul, libres in bouts_libres.items():
+        siens = [c for c in chantiers if c.get("couleur") == coul and len(c["t"]) > 1]
+        if not siens:
+            continue
+        # Les travaux posés sur la ligne ouverte (rénovation, quai, voie de
+        # garage) ne sont pas des prolongements : à Stockholm, un tel morceau
+        # faisait relier en travers deux branches de la ligne verte.
+        def sur_la_ligne(c):
+            pts = c["t"][::max(1, len(c["t"]) // 12)] + [c["t"][-1]]
+            pres = sum(any(pres_du_trace(p, t, 80) for t in par_couleur[coul]) for p in pts)
+            return pres >= 0.5 * len(pts)
+        neufs = [c for c in siens if not sur_la_ligne(c)]
+        choix = {}
+        for a in libres:
+            if any(pres_du_trace(a, c["t"], 60) for c in siens):
+                continue
+            bouts = [b for c in neufs for b in (c["t"][0], c["t"][-1])]
+            if not bouts:
+                continue
+            d, b = min((distance_km(a, b), b) for b in bouts)
+            if not (0.05 < d <= RACCORD_MAX_KM):
+                continue
+            if any(pres_du_trace(b, t, 60) for t in par_couleur[coul]):
+                continue
+            if tuple(b) not in choix or d < choix[tuple(b)][0]:
+                choix[tuple(b)] = (d, a, b)
+        # Un seul raccord par bout de chantier (plusieurs voies s'arrêtent au
+        # même terminus), et seulement vers un vrai chantier : au moins deux
+        # fois plus long que le raccord. À Toronto, un bout de 100 m isolé à
+        # 750 m de la gare Union aurait été relié à la ligne 1.
+        for d, a, b in choix.values():
+            if longueur_du_groupe(b, neufs) < 2 * d:
+                continue
+            nom = next((c.get("nom") for c in neufs if b in (c["t"][0], c["t"][-1])), None)
+            chantiers.append({"couleur": coul, "nom": nom, "t": [a, b]})
+            if journal is not None:
+                journal.append((nom, round(d * 1000)))
+
+
+def longueur_du_groupe(b, morceaux):
+    """La longueur (km) des morceaux reliés, de proche en proche, à celui
+    qui finit en b."""
+    groupe = [c for c in morceaux if b in (c["t"][0], c["t"][-1])][:1]
+    reste = [c for c in morceaux if c not in groupe]
+    i = 0
+    while i < len(groupe):
+        c = groupe[i]
+        voisins = [o for o in reste if
+                   any(pres_du_trace(p, o["t"], 60) for p in (c["t"][0], c["t"][-1])) or
+                   any(pres_du_trace(p, c["t"], 60) for p in (o["t"][0], o["t"][-1]))]
+        for o in voisins:
+            reste.remove(o)
+        groupe += voisins
+        i += 1
+    return sum(longueur_km(c["t"]) for c in groupe)
 
 
 def une_voie_par_chantier(chantiers):
@@ -3296,6 +3406,10 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         colorier_les_chantiers(chantiers, lignes)
         for c in chantiers:
             c.pop("_a_part", None)
+        raccords = []
+        raccorder_tous_les_chantiers(chantiers, lignes, raccords)
+        if raccords:
+            RACCORDS_FAITS.append((slug_ville, raccords))
         if slug_ville in VILLES_OUVERTES_EN_PARTIE:
             stations_ouvertes = retirer_les_troncons_en_chantier(lignes, chantiers)
             if len(systemes) == 1:
@@ -3440,6 +3554,10 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
         dit(f"  {len(orphelins)} fichiers de villes d'une fabrication "
             f"précédente, effacés")
 
+    dit(f"  chantiers reliés à leur terminus : "
+        f"{sum(len(r) for _, r in RACCORDS_FAITS)} dans {len(RACCORDS_FAITS)} villes")
+    for v, r in RACCORDS_FAITS:
+        dit(f"    raccord {v} : " + " ; ".join(f"{x[0]} {x[1]} m" for x in r))
     dit(f"  {len(fiches)} villes · {sum(len(f['sys']) for f in fiches)} réseaux · "
         f"{sum(f['lg'] or 0 for f in fiches)} lignes · "
         f"{sum(f['st'] or 0 for f in fiches)} stations")
