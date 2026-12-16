@@ -117,6 +117,9 @@ LANGUES_DE = {
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
 CARTES_SATELLITE = {"entreprises", "metro"}
 
+# Les cartes sans légende : celle des métros se lit sans (16/12/2026).
+SANS_LEGENDE = {"metro"}
+
 # Les cartes qui ne colorient pas des pays et ont donc leur propre moteur.
 # La carte des métros dessine des lignes sur des villes : ni curseur des
 # années, ni classement de pays coloriés, ni comparateur.
@@ -769,9 +772,7 @@ MODELE_METRO = """<!DOCTYPE html>
       <div class="panneau__pied" id="source"></div>
     </aside>
 
-    <div class="legende" id="legende"></div>
-
-    <div class="chargement" id="chargement">…</div>
+{legende}    <div class="chargement" id="chargement">…</div>
   </div>
 
   <script src="{base}assets/js/drapeaux.js"></script>
@@ -1084,6 +1085,10 @@ def page_carte(langue, id_carte):
     # Le titre partagé sur les réseaux sociaux n'a pas besoin du « | StatsMaps »
     # final : le nom du site y est déjà affiché à part.
     og_titre = titre.split(" | StatsMaps")[0]
+    # L'onglet, lui, ne garde que le titre de la carte et le nom du site :
+    # « Carte des métros du monde | StatsMaps », sans la suite après le tiret
+    # (demande d'Antonin, 16 décembre 2026).
+    titre = og_titre.split(" — ")[0] + " | StatsMaps"
     description = carte.get("description") or \
         langue["modele_description"].format(texte=carte["texte"])
 
@@ -1112,6 +1117,9 @@ def page_carte(langue, id_carte):
                 for f in ("cle-esri.js", "fond-satellite.js", "frontieres-fines.js"))
             if id_carte in CARTES_SATELLITE else "",
             precharge=PRECHARGES[id_carte],
+            # Pas de légende sur la carte des métros (Antonin, 16/12/2026).
+            legende="" if id_carte in SANS_LEGENDE else
+            '    <div class="legende" id="legende"></div>\n\n',
         )
 
     return MODELE_CARTE.format(
