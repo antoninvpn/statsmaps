@@ -897,6 +897,23 @@ COULEURS_WIKIDATA = {
 }
 
 
+# Les couleurs d'OpenStreetMap fausses, remplacées par celles de Wikidata
+# (P465) : (réseau OSM, numéro de ligne) -> couleur. À Taoyuan, OSM donnait
+# un gris-mauve pâle (#D4CDE7) à la ligne A, violette (Antonin, 16/12/2026 ;
+# Google Maps la dessine en violet pour les express, en bleu pour les
+# omnibus : deux services sur les mêmes voies).
+COULEURS_IMPOSEES = {
+    ("桃園捷運", "A"): "#8E47AD",
+}
+# De même pour les chantiers, par leur nom dans OpenStreetMap.
+COULEURS_DES_CHANTIERS = {
+    "桃園捷運綠線主線": "#62A033",          # Taoyuan, ligne verte (Q11112003)
+    "桃園捷運綠線中壢延伸線": "#62A033",
+    "桃園機場捷運中壢延伸線": "#8E47AD",    # prolongement de la ligne A
+    "萬大-中和-樹林線": "#A1D884",          # Taipei, ligne Wanda (Q19853362)
+}
+
+
 # Rempli au démarrage par moissonner_arrets().
 NOMS_DES_ARRETS = {}
 # Remplis au démarrage : les dates de Wikipédia et de Wikidata.
@@ -995,6 +1012,14 @@ MOTS_SANS_NOM = {"", "train", "line", "ligne", "service"}
 NOMS_DES_LIGNES = {
     # Le nom le plus fréquent des omnibus était celui des trains spéciaux.
     "SEPTA": {"B1": "Broad Street Line"},
+    # Taoyuan : le nom d'un service (« 普通車 台北車站 → 環北 ») à la place
+    # de celui de la ligne (16/12/2026).
+    "桃園捷運": {"A": "桃園機場捷運"},
+    # Taipei : des noms de station ou de sens de marche (« 台電大樓 »,
+    # « (順向) ») à la place des noms officiels (16/12/2026).
+    "臺北捷運": {"BR": "文湖線", "R": "淡水信義線", "G": "松山新店線",
+                "O": "中和新蘆線", "BL": "板南線", "Y": "環狀線",
+                "捷運紅線 (新北投支線)": "新北投支線"},
     # « MRT North-South Line » : le sigle du réseau devant le nom.
     "Mass Rapid Transit": {
         "NSL": "North-South Line", "EWL": "East-West Line",
@@ -1674,6 +1699,13 @@ CHANTIERS_DE_LIGNE = {"Second Avenue Subway Phase 2": "Q",
                       "Linea 1 (metropolitana di Torino)": "M1",
                       "Navi Mumbai Metro Line 1 - Stage 2": "N1",
                       "Surrey Langley SkyTrain Extension": "Expo Line",
+                      # Les trois prolongements de la ligne circulaire.
+                      "捷運環狀線北環段 (興建中)": "Y",
+                      # Taoyuan : on ne sait pas encore à quelle ligne
+                      # appartiendra la branche de la cité aéroportuaire.
+                      "捷運航空城支線": None,
+                      "捷運環狀線(東環段)": "Y",
+                      "捷運環狀線南環段": "Y",
                       "SkyTrain Expo Line": "Expo Line",
                       # Le prolongement nord de la ligne Nord-Sud de Jakarta
                       # (Bundaran HI – Kota), « Jalur Utara-Selatan ».
@@ -1726,6 +1758,9 @@ def raccorder_au_terminus(chantiers, ligne):
 
 
 def colorier_les_chantiers(chantiers, lignes):
+    for c in chantiers:
+        if c.get("nom") in COULEURS_DES_CHANTIERS:
+            c["couleur"] = COULEURS_DES_CHANTIERS[c["nom"]]
     if not chantiers or not lignes:
         return
     for nom, ref in CHANTIERS_DE_LIGNE.items():
@@ -1751,6 +1786,7 @@ def colorier_les_chantiers(chantiers, lignes):
         ligne = lignes[0]
         nom = comparable(ligne.get("nom") or ligne.get("ref") or "")
         siens = [c for c in chantiers if not c.get("couleur") and nom and
+                 not c.get("_a_part") and
                  (" " + nom + " ") in (" " + comparable(c.get("nom") or "") + " ")]
         if siens:
             for c in siens:
@@ -1942,8 +1978,15 @@ def projets_de_chantier(chantiers):
         # la liste de Singapour (15/12/2026).
         if km < PROJET_MIN_KM and cle not in CHANTIERS_DE_LA_VILLE:
             continue
-        couleurs = [m["couleur"] for m in morceaux if m.get("couleur")]
+        # La couleur des morceaux nommés d'abord : un morceau sans nom a pu
+        # prendre celle d'une ligne voisine (à Taoyuan, le violet de la ligne
+        # A sur la future ligne verte) ; il prend alors celle de son groupe.
+        couleurs = [m["couleur"] for m in morceaux if m.get("couleur") and m.get("nom")] \
+            or [m["couleur"] for m in morceaux if m.get("couleur")]
         couleur = max(set(couleurs), key=couleurs.count) if couleurs else None
+        for m in morceaux:
+            if not m.get("nom") and couleur:
+                m["couleur"] = couleur
         # Le nom court le plus souvent écrit : « Ligne 15 », trois fois.
         courts = noms_courts[cle]
         nom = max(set(courts), key=lambda n: (courts.count(n), -len(n)))
@@ -2074,6 +2117,13 @@ CHANTIERS_DE_LA_VILLE = {"Navi Mumbai Metro Line 1 - Stage 2": "Q61445",
                          "港鐵東涌綫 MTR Tung Chung Line": "Q8646",
                          # Gebze, que Wikipédia compte à part d'Istanbul.
                          "M1 Gebze - Darıca Metro Hattı": "Q206116",
+                         # Les chantiers du métro de Taipei que leur grappe
+                         # rangeait à Taoyuan (Antonin, 16/12/2026).
+                         "捷運環狀線北環段 (興建中)": "Q1867",
+                         "捷運環狀線(東環段)": "Q1867",
+                         "捷運環狀線南環段": "Q1867",
+                         "萬大-中和-樹林線": "Q1867",
+                         "捷運汐止東湖線 (興建中)": "Q1867",
                          # Sa branche vers Çayırova, que la ressemblance avec
                          # la M1B d'Istanbul faisait ranger à Istanbul.
                          "M1B Adliye - Çayırova Metro Hattı": "Q206116",
@@ -2121,6 +2171,10 @@ NOMS_DES_CHANTIERS = {
     "Johor Bahru–Singapore Rapid Transit System / "
     "Sistem Transit Aliran Johor Bahru–Singapura": "RTS Link",
     "Đường sắt đô thị LRT Phú Quốc": "LRT Phú Quốc",
+    # Taipei : une même ligne, deux noms (16/12/2026).
+    "萬大樹林線": "萬大-中和-樹林線",
+    "捷運萬大-中和-樹林線": "萬大-中和-樹林線",
+    "捷運環狀線北環段地下引道": "捷運環狀線北環段 (興建中)",
 }
 
 
@@ -2992,6 +3046,7 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
                 if not l["arrets"]:
                     continue
                 couleur = max(l["couleurs"], key=l["couleurs"].get) if l["couleurs"] else None
+                couleur = COULEURS_IMPOSEES.get((r["etiquette"], l["ref"]), couleur)
                 nom = max(l["noms"], key=l["noms"].get) if l["noms"] else None
                 nom = nom_propre_de_ligne(nom, l["ref"], r["etiquette"])
                 arrets_du_reseau += l["arrets"]
@@ -3057,6 +3112,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
             continue
         lignes.sort(key=lambda x: (-x["km"], x["ref"] or ""))
         colorier_les_chantiers(chantiers, lignes)
+        for c in chantiers:
+            c.pop("_a_part", None)
         projets = projets_de_chantier(chantiers)
         chantiers = une_voie_par_chantier(chantiers)
 
