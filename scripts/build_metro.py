@@ -312,6 +312,9 @@ RELATIONS_AJOUTEES = [
     16740886, 16740887,             # MRT, ligne rose (monorail)
     19149752, 19150155,             # MRT, ligne rose, branche Muang Thong Thani
     11681439, 11681440,             # BTS, Gold Line (navette automatique)
+    # Séoul : la ligne Shinbundang, que Wikipédia compte comme un second
+    # réseau (Neo Trans) ; OSM la note en train (Antonin, 16/12/2026).
+    6060963, 12814871,
 ]
 
 
@@ -321,6 +324,8 @@ ETIQUETTES_AJOUTEES = {
     19149752: {"ref": "MRT Pink", "colour": "#E76589"},
     19150155: {"ref": "MRT Pink", "colour": "#E76589"},
     11681439: {"network": "รถไฟฟ้าบีทีเอส"},
+    6060963: {"network": "신분당선", "route": "subway", "network:wikidata": ""},
+    12814871: {"network": "신분당선", "route": "subway", "network:wikidata": ""},
     11681440: {"network": "รถไฟฟ้าบีทีเอส"},
 }
 
@@ -2515,6 +2520,7 @@ LIGNES_AUTOMATIQUES = {
     ("Taipei Metro", "Wenhu line"): ("taipei", ["BR"]),
     # Bangkok : les monorails et la navette ajoutés le 16/12/2026.
     ("BTS Skytrain", "Gold Line"): ("bangkok", ["G"]),
+    ("Seoul Metropolitan Subway", "Shinbundang Line"): ("seoul", ["신분당"]),
     ("MRT (Bangkok)", "Yellow Line"): ("bangkok", ["MRT Yellow"]),
     ("MRT (Bangkok)", "Pink Line"): ("bangkok", ["MRT Pink"]),
     ("New Taipei Metro", "Circular line"): ("taipei", ["Y"]),
@@ -2725,6 +2731,7 @@ RESEAUX_WP = {
     "みなとみらい線": "Minatomirai Line",
     "神戸市営地下鉄": "Kobe Municipal Subway",
     "Noida Metro": "Noida Metro",
+    "신분당선": "Shinbundang Line",
     "Navi Mumbai Metro": "Navi Mumbai Metro",
     "Bangkok MRT": "Metropolitan Rapid Transit",
     "Metropolitan Rapid Transit": "Metropolitan Rapid Transit",
@@ -2788,10 +2795,18 @@ NOMS_DES_RESEAUX = {
                      "tr": "BTS Skytrain"},
     "MRT": {"en": "Bangkok MRT"},
     "Busan Metro": {"pl": "metro w Busanie"},
+    "신분당선": {"fr": "ligne Shinbundang", "en": "Shinbundang Line",
+                 "de": "Shinbundang-Linie", "es": "línea Shinbundang",
+                 "it": "linea Shinbundang", "pt": "linha Shinbundang",
+                 "pl": "linia Shinbundang", "tr": "Shinbundang hattı",
+                 "ja": "新盆唐線", "ko": "신분당선"},
     "Kochi Metro": {"fr": "métro de Kochi", "es": "Metro de Kochi",
                     "pt": "Metro de Kochi", "pl": "Metro w Kochi",
                     "tr": "Kochi metrosu"},
 }
+# Leurs dates, quand la ligne du tableau de Wikipédia n'a pas été retrouvée
+# (Shinbundang : pas de nom de ville dans sa ligne) : ouverture, extension.
+DATES_DES_RESEAUX = {"신분당선": (2011, 2022)}
 # Les anciens noms remplacés partout en français, mot pour mot.
 TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata",
                 "Cochin": "Kochi", "Pusan": "Busan"}
@@ -3366,7 +3381,10 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
     # de la ville comme dans celui de ses métros.
     for f in fiches:
         for s2 in f["sys"]:
-            s2["n"].update(NOMS_DES_RESEAUX.get(s2["n"].get("en"), {}))
+            cle = s2["n"].get("en")
+            if cle in DATES_DES_RESEAUX:
+                s2["depuis"], s2["ext"] = DATES_DES_RESEAUX[cle]
+            s2["n"].update(NOMS_DES_RESEAUX.get(cle, {}))
         for n in [f["n"]] + [s2["n"] for s2 in f["sys"]] + [x["n"] for x in f["futur"]]:
             if n.get("fr"):
                 for ancien, nouveau in TOPONYMES_FR.items():
