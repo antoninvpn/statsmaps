@@ -266,7 +266,7 @@ LANGUES.append({
     "modele_titre": "Carte des pays par {par} — classement mondial interactif | StatsMaps",
     "modele_h1": "Carte des pays par {par}",
     "deux_points_fin": " :",
-    "modele_titre_categorie": "{nom} — toutes les cartes | StatsMaps",
+    "modele_titre_categorie": "{nom} | StatsMaps",  # sans « toutes les cartes » (16/12/2026)
     "modele_description": (
         "{texte} Carte interactive de 197 pays, de 1980 à 2031, à partir des données officielles du FMI (World Economic Outlook) : classement mondial et évolution année par année."),
     "accueil": {
@@ -433,7 +433,7 @@ LANGUES.append({
     "modele_titre": "Map of countries by {par} — interactive world ranking | StatsMaps",
     "modele_h1": "Map of countries by {par}",
     "deux_points_fin": ":",
-    "modele_titre_categorie": "{nom} — all the maps | StatsMaps",
+    "modele_titre_categorie": "{nom} | StatsMaps",
     "modele_description": (
         "{texte} An interactive map of 197 countries, from 1980 to 2031, built on official IMF data (World Economic Outlook): world ranking and year-by-year change."),
     "accueil": {
