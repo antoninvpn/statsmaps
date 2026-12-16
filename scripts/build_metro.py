@@ -302,6 +302,40 @@ def est_un_chantier_de_metro(voie):
     return "subway" in (t.get("construction"), t.get("construction:railway"))
 
 
+# Les monorails et navettes automatiques que Wikipédia compte dans un métro
+# (« List of metro systems ») : la moisson ne lit que « subway » et
+# « light_rail ». À Bangkok, Wikipédia compte 133 km pour le MRT avec ses
+# monorails jaune et rose, et 70 km pour le BTS avec la Gold Line (Antonin,
+# 16/12/2026). Numéros des relations d'OpenStreetMap.
+RELATIONS_AJOUTEES = [
+    15806897, 15806898,             # MRT, ligne jaune (monorail)
+    16740886, 16740887,             # MRT, ligne rose (monorail)
+    19149752, 19150155,             # MRT, ligne rose, branche Muang Thong Thani
+    11681439, 11681440,             # BTS, Gold Line (navette automatique)
+]
+
+
+# Leurs étiquettes à corriger : la branche de la ligne rose rejoint la ligne
+# rose ; la Gold Line rejoint le réseau du BTS, qu'OSM écrit en thaï.
+ETIQUETTES_AJOUTEES = {
+    19149752: {"ref": "MRT Pink", "colour": "#E76589"},
+    19150155: {"ref": "MRT Pink", "colour": "#E76589"},
+    11681439: {"network": "รถไฟฟ้าบีทีเอส"},
+    11681440: {"network": "รถไฟฟ้าบีทีเอส"},
+}
+
+
+def moissonner_relations_ajoutees():
+    d = cache_lire("osm-relations-ajoutees.json")
+    if d is None or {e["id"] for e in d.get("elements", [])} != set(RELATIONS_AJOUTEES):
+        ids = ",".join(map(str, RELATIONS_AJOUTEES))
+        req = f"[out:json][timeout:300];relation(id:{ids});out geom;"
+        d = json.loads(telecharger(OVERPASS[0], "data=" + urllib.parse.quote(req)))
+        cache_ecrire("osm-relations-ajoutees.json", d)
+        dit(f"  relations ajoutées : {len(d.get('elements', []))}")
+    return d.get("elements", [])
+
+
 def lire_moisson():
     """Relit les six pavés, sans doublons : un métro à cheval sur deux pavés
     est renvoyé par les deux requêtes."""
@@ -312,6 +346,9 @@ def lire_moisson():
             for e in d.get("elements", []):
                 (relations if e["type"] == "relation" else voies)[e["id"]] = e
     voies = {i: v for i, v in voies.items() if est_un_chantier_de_metro(v)}
+    for e in moissonner_relations_ajoutees():
+        e.setdefault("tags", {}).update(ETIQUETTES_AJOUTEES.get(e["id"], {}))
+        relations[e["id"]] = e
     return list(relations.values()), list(voies.values())
 
 
@@ -1015,6 +1052,8 @@ NOMS_DES_LIGNES = {
     # Taoyuan : le nom d'un service (« 普通車 台北車站 → 環北 ») à la place
     # de celui de la ligne (16/12/2026).
     "桃園捷運": {"A": "桃園機場捷運"},
+    # Bangkok : le nom de la ligne jaune portait ses terminus.
+    "Metropolitan Rapid Transit": {"MRT Yellow": "รถไฟฟ้ามหานคร สายสีเหลือง"},
     # Taipei : des noms de station ou de sens de marche (« 台電大樓 »,
     # « (順向) ») à la place des noms officiels (16/12/2026).
     "臺北捷運": {"BR": "文湖線", "R": "淡水信義線", "G": "松山新店線",
@@ -2414,6 +2453,10 @@ LISTE_DES_AUTOMATIQUES = "List_of_driverless_train_systems"
 # carte, numéros ou noms de ses lignes ; None : toutes).
 LIGNES_AUTOMATIQUES = {
     ("Taipei Metro", "Wenhu line"): ("taipei", ["BR"]),
+    # Bangkok : les monorails et la navette ajoutés le 16/12/2026.
+    ("BTS Skytrain", "Gold Line"): ("bangkok", ["G"]),
+    ("MRT (Bangkok)", "Yellow Line"): ("bangkok", ["MRT Yellow"]),
+    ("MRT (Bangkok)", "Pink Line"): ("bangkok", ["MRT Pink"]),
     ("New Taipei Metro", "Circular line"): ("taipei", ["Y"]),
     ("New Taipei Metro", "Sanying line"): ("new-taipei-city", ["LB"]),
     ("Porto Alegre Metro", "Metro-Airport Connection"): ("porto-alegre", ["Conexão Metrô-Aeroporto"]),
@@ -2676,6 +2719,15 @@ VILLES_STADTBAHN = {"dusseldorf", "frankfurt", "bielefeld", "essen", "bochum",
                     # Langfang : un simple terrain réservé (« Reserved R4/S6
                     # channel »), absent de Wikipédia (Antonin, 16/12/2026).
                     "langfang"}
+# Les noms de réseaux à corriger, d'après leur nom anglais dans Wikidata.
+# « BTS Skytrain » et non « SkyTrain de Bangkok » (Antonin, 16/12/2026).
+NOMS_DES_RESEAUX = {
+    "BTS Skytrain": {"fr": "BTS Skytrain", "de": "BTS Skytrain",
+                     "es": "BTS Skytrain", "it": "BTS Skytrain",
+                     "pt": "BTS Skytrain", "pl": "BTS Skytrain",
+                     "tr": "BTS Skytrain"},
+    "MRT": {"en": "Bangkok MRT"},
+}
 # Les anciens noms remplacés partout en français, mot pour mot.
 TOPONYMES_FR = {"Bombay": "Mumbai", "Madras": "Chennai", "Calcutta": "Kolkata"}
 # Les noms de villes à corriger dans la langue de la page : nom anglais de la
@@ -3228,6 +3280,8 @@ def fabriquer(villes, etat_villes, etat_reseaux, metros_wikidata):
     # français : Mumbai, Chennai et Kolkata (Antonin, 16/12/2026), dans le nom
     # de la ville comme dans celui de ses métros.
     for f in fiches:
+        for s2 in f["sys"]:
+            s2["n"].update(NOMS_DES_RESEAUX.get(s2["n"].get("en"), {}))
         for n in [f["n"]] + [s2["n"] for s2 in f["sys"]] + [x["n"] for x in f["futur"]]:
             if n.get("fr"):
                 for ancien, nouveau in TOPONYMES_FR.items():
