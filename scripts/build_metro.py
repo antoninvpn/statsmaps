@@ -315,6 +315,10 @@ RELATIONS_AJOUTEES = [
     # Séoul : la ligne Shinbundang, que Wikipédia compte comme un second
     # réseau (Neo Trans) ; OSM la note en train (Antonin, 16/12/2026).
     6060963, 12814871,
+    # Wuhu (monorail, sans réseau dans OSM) et la ligne Rinkai de Tokyo
+    # (notée en train), deux métros du tableau (Antonin, 16/12/2026).
+    13401846, 13401847, 13601036, 13601037,
+    3304256, 7963668,
 ]
 
 
@@ -326,6 +330,10 @@ ETIQUETTES_AJOUTEES = {
     11681439: {"network": "รถไฟฟ้าบีทีเอส"},
     6060963: {"network": "신분당선", "route": "subway", "network:wikidata": ""},
     12814871: {"network": "신분당선", "route": "subway", "network:wikidata": ""},
+    13401846: {"network": "芜湖轨道交通"}, 13401847: {"network": "芜湖轨道交通"},
+    13601036: {"network": "芜湖轨道交通"}, 13601037: {"network": "芜湖轨道交通"},
+    3304256: {"network": "りんかい線", "route": "subway"},
+    7963668: {"network": "りんかい線", "route": "subway"},
     11681440: {"network": "รถไฟฟ้าบีทีเอส"},
 }
 
@@ -2737,6 +2745,8 @@ RESEAUX_WP = {
     "神戸市営地下鉄": "Kobe Municipal Subway",
     "Noida Metro": "Noida Metro",
     "신분당선": "Shinbundang Line",
+    "りんかい線": "Rinkai Line",
+    "芜湖轨道交通": "Wuhu Rail Transit",
     "Navi Mumbai Metro": "Navi Mumbai Metro",
     "Bangkok MRT": "Metropolitan Rapid Transit",
     "Metropolitan Rapid Transit": "Metropolitan Rapid Transit",
@@ -2800,6 +2810,14 @@ NOMS_DES_RESEAUX = {
                      "tr": "BTS Skytrain"},
     "MRT": {"en": "Bangkok MRT"},
     "Busan Metro": {"pl": "metro w Busanie"},
+    "Wuhu Rail Transit": {"fr": "monorail de Wuhu", "es": "monorriel de Wuhu",
+                          "it": "monorotaia di Wuhu", "pt": "monotrilho de Wuhu",
+                          "de": "Einschienenbahn Wuhu", "pl": "kolej jednoszynowa w Wuhu",
+                          "tr": "Wuhu monoray", "zh": "芜湖轨道交通"},
+    "Rinkai Line": {"fr": "ligne Rinkai", "es": "línea Rinkai",
+                    "it": "linea Rinkai", "pt": "linha Rinkai",
+                    "de": "Rinkai-Linie", "pl": "linia Rinkai",
+                    "tr": "Rinkai hattı", "ja": "りんかい線"},
     "Guangzhou Metro": {"fr": "métro de Guangzhou", "es": "metro de Guangzhou",
                         "it": "metropolitana di Guangzhou",
                         "pt": "metrô de Guangzhou", "pl": "metro w Guangzhou",
