@@ -1,0 +1,41 @@
+{
+"source": "imperialhotel.co.jp « Our Hotels », 17/12/2026 ; positions : OpenStreetMap ; années : Wikipédia (ja), Wikidata, et le site pour Kyoto. Pas d'e-mail : le site n'a qu'un formulaire. Halekulani et Halepuna (Hawaï), seulement « affiliés », laissés de côté.",
+"hotels": [
+{
+"n": "Imperial Hotel, Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.671899,
+"lon": 139.758985,
+"url": "https://www.imperialhotel.co.jp/en/tokyo",
+"a": 1890
+},
+{
+"n": "Imperial Hotel, Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.700796,
+"lon": 135.5196,
+"url": "https://www.imperialhotel.co.jp/en/osaka",
+"a": 1996
+},
+{
+"n": "Imperial Hotel, Kamikochi",
+"ville": "Kamikochi",
+"pays": "JPN",
+"lat": 36.242716,
+"lon": 137.628515,
+"url": "https://www.imperialhotel.co.jp/en/kamikochi",
+"a": 1933
+},
+{
+"n": "Imperial Hotel, Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.001989,
+"lon": 135.775488,
+"url": "https://www.imperialhotel.co.jp/en/kyoto",
+"a": 2026
+}
+]
+}

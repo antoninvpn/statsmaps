@@ -201,9 +201,13 @@ FOUR_SEASONS = os.path.join(RACINE, "scripts", "hotels-four-seasons.json")
 # OpenStreetMap. Les résidences privées seules sont laissées de côté.
 DORCHESTER = os.path.join(RACINE, "scripts", "hotels-dorchester.json")
 
+# IMPERIAL HOTEL (ajouté le 17/12/2026) : Tokyo, Osaka, Kamikochi et Kyoto,
+# d'après imperialhotel.co.jp. Les hôtels hawaïens « affiliés » sont laissés de côté.
+IMPERIAL = os.path.join(RACINE, "scripts", "hotels-imperial.json")
+
 # Les marques dont la liste est dans un fichier à part.
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
-          ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER)]
+          ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
