@@ -196,9 +196,14 @@ CLUB_MED = os.path.join(RACINE, "scripts", "hotels-club-med.json")
 # résidences privées seules. Pas d'année : ni le site ni Wikipédia n'en donnent.
 FOUR_SEASONS = os.path.join(RACINE, "scripts", "hotels-four-seasons.json")
 
+# DORCHESTER COLLECTION (ajouté le 17/12/2026) : 10 hôtels ouverts et 2 annoncés
+# (The Alba à Dubaï, Tokyo), d'après dorchestercollection.com. Positions
+# OpenStreetMap. Les résidences privées seules sont laissées de côté.
+DORCHESTER = os.path.join(RACINE, "scripts", "hotels-dorchester.json")
+
 # Les marques dont la liste est dans un fichier à part.
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
-          ("fourseasons", FOUR_SEASONS)]
+          ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.

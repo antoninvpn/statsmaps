@@ -1,0 +1,127 @@
+{
+"source": "dorchestercollection.com « Our hotels » et pages des hôtels (e-mails), 17/12/2026 ; positions : OpenStreetMap ; années : Wikipédia, Wikidata et le site (The Lana)",
+"hotels": [
+{
+"n": "The Dorchester",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.507296,
+"lon": -0.152363,
+"url": "https://www.dorchestercollection.com/london/the-dorchester",
+"mail": "info.tdl@dorchestercollection.com",
+"a": 1931
+},
+{
+"n": "45 Park Lane",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.506292,
+"lon": -0.151539,
+"url": "https://www.dorchestercollection.com/london/45-park-lane",
+"mail": "info.45l@dorchestercollection.com",
+"a": 2011
+},
+{
+"n": "Coworth Park",
+"ville": "Ascot",
+"pays": "GBR",
+"lat": 51.403935,
+"lon": -0.620977,
+"url": "https://www.dorchestercollection.com/ascot/coworth-park",
+"mail": "info.cpa@dorchestercollection.com",
+"a": 2010
+},
+{
+"n": "Le Meurice",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.865275,
+"lon": 2.328221,
+"url": "https://www.dorchestercollection.com/paris/le-meurice",
+"mail": "info.lmp@dorchestercollection.com",
+"a": 1815
+},
+{
+"n": "Hôtel Plaza Athénée",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.866382,
+"lon": 2.303893,
+"url": "https://www.dorchestercollection.com/paris/hotel-plaza-athenee",
+"mail": "info.hpa@dorchestercollection.com",
+"a": 1913
+},
+{
+"n": "Hotel Principe di Savoia",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.479788,
+"lon": 9.196394,
+"url": "https://www.dorchestercollection.com/milan/hotel-principe-di-savoia",
+"mail": "info.hps@dorchestercollection.com",
+"a": 1927
+},
+{
+"n": "Hotel Eden",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.906625,
+"lon": 12.486307,
+"url": "https://www.dorchestercollection.com/rome/hotel-eden",
+"mail": "info.her@dorchestercollection.com",
+"a": 1889
+},
+{
+"n": "The Lana",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.188041,
+"lon": 55.288265,
+"url": "https://www.dorchestercollection.com/dubai/the-lana",
+"mail": "info.lan@dorchestercollection.com",
+"a": 2024
+},
+{
+"n": "The Beverly Hills Hotel",
+"ville": "Beverly Hills",
+"pays": "USA",
+"lat": 34.081715,
+"lon": -118.413797,
+"url": "https://www.dorchestercollection.com/los-angeles/the-beverly-hills-hotel",
+"mail": "info.bhh@dorchestercollection.com",
+"a": 1912
+},
+{
+"n": "Hotel Bel-Air",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.086499,
+"lon": -118.44641,
+"url": "https://www.dorchestercollection.com/los-angeles/hotel-bel-air",
+"mail": "info.hba@dorchestercollection.com",
+"a": 1946
+},
+{
+"n": "The Alba",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.140059,
+"lon": 55.139483,
+"url": "https://www.dorchestercollection.com/dubai/the-alba",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Dorchester Collection Tokyo (Torch Tower)",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.684739,
+"lon": 139.769384,
+"url": "https://www.dorchestercollection.com/tokyo/tokyo-future-opening",
+"e": "chantier",
+"a": 2028,
+"approx": true
+}
+]
+}

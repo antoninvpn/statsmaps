@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester"];
   var CHAINES = {
     /* Les propriétaires, entre parenthèses et dans l'ordre : Aman et Janu
        appartiennent au groupe Aman, lui-même à Vladislav Doronin. Belmond :
@@ -58,6 +58,9 @@
                    proprio: [["🇺🇸", "Cascade Investment", 71.25], ["🇺🇸", "Bill Gates"],
                              ["🇸🇦", "Kingdom Holding Company", 23.75],
                              ["🇸🇦", "Al Waleed bin Talal Al Saud"]] },
+    /* Siège à Londres, appartient au fonds souverain du Brunei. */
+    dorchester: { nom: "Dorchester", chaine: "Dorchester Collection", d: "🇬🇧",
+                  proprio: [["🇧🇳", "Brunei Investment Agency"], ["🇧🇳", "Hassanal Bolkiah"]] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
@@ -648,7 +651,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
