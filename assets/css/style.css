@@ -1880,7 +1880,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--intercontinental { height: 22px; padding: 1px 0; }
 .ligne-hotel__logo--luxurycollection { height: 22px; padding: 1px 0; }
 .ligne-hotel__logo--sixsenses { height: 22px; padding: 1px 0; }
-.ligne-hotel__logo--ritzparis, .ligne-hotel__logo--ritzlondon { height: 22px; padding: 1px 0; }
+.ligne-hotel__logo--ritzparis, .ligne-hotel__logo--ritzlondon, .ligne-hotel__logo--summerpalace { height: 22px; padding: 1px 0; }
 .ligne-hotel__logo--dorchester { flex-basis: 70px; width: 70px; padding: 0 2px; }
 .ligne-hotel__logo.est-chantier { box-shadow: 0 0 0 1.5px #E8833A; }
 
@@ -1907,7 +1907,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--intercontinental { height: 36px; padding: 3px; }
 .bulle-hotel__logo--luxurycollection { height: 36px; padding: 3px; }
 .bulle-hotel__logo--sixsenses { height: 36px; padding: 3px; }
-.bulle-hotel__logo--ritzparis, .bulle-hotel__logo--ritzlondon { height: 36px; padding: 3px; }
+.bulle-hotel__logo--ritzparis, .bulle-hotel__logo--ritzlondon, .bulle-hotel__logo--summerpalace { height: 36px; padding: 3px; }
 .bulle-hotel__logo--dorchester { width: 130px; flex-basis: 130px; padding: 8px 6px; }
 .bulle-hotel__nom { font-weight: 700; font-size: 15px; }
 .bulle-hotel__lieu { color: var(--texte-doux); font-size: 12px; }

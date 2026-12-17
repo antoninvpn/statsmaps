@@ -180,7 +180,8 @@ TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
 SIX_SENSES = os.path.join(RACINE, "scripts", "hotels-six-senses.json")
 
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
-# Ritz London (sans lien avec Ritz-Carlton). Chacun a son logo (« l ») et ses
+# Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
+# (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
 # propriétaires (« p ») ; sur la carte, ils sont rangés sous « Indépendant ».
 INDEPENDANTS = os.path.join(RACINE, "scripts", "hotels-independants.json")
 
@@ -321,7 +322,7 @@ def main():
                     "iso": r["pays"],
                     "lat": r["lat"],
                     "lon": r["lon"],
-                    "url": r["url"],
+                    "url": r.get("url"),
                 }
                 for k in ("a", "mail", "approx", "l", "p"):
                     if r.get(k):

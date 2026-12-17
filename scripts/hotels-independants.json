@@ -1,5 +1,5 @@
 {
-"source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom).",
+"source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom). Summer Palace Hotel (颐和宾馆, ex-Aman Summer Palace jusqu'au 30/12/2025) : position OSM (颐和安缦), année Trip.com ; ni site, ni e-mail, ni logo trouvés : son « logo » est son nom écrit.",
 "hotels": [
 {
 "n": "Ritz Paris",
@@ -11,7 +11,15 @@
 "mail": "reservations@ritzparis.com",
 "a": 1898,
 "l": "ritzparis",
-"p": [["🇪🇬", {"fr": "Famille Al-Fayed", "en": "Al-Fayed family"}]]
+"p": [
+[
+"🇪🇬",
+{
+"fr": "Famille Al-Fayed",
+"en": "Al-Fayed family"
+}
+]
+]
 },
 {
 "n": "The Ritz London",
@@ -23,7 +31,34 @@
 "mail": "reservations@theritzlondon.com",
 "a": 1906,
 "l": "ritzlondon",
-"p": [["🇶🇦", "Abdulhadi Mana Al-Hajri"]]
+"p": [
+[
+"🇶🇦",
+"Abdulhadi Mana Al-Hajri"
+]
+]
+},
+{
+"n": "Summer Palace Hotel",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.998049,
+"lon": 116.2760263,
+"a": 2008,
+"l": "summerpalace",
+"p": [
+[
+"🇨🇳",
+"Beijing Tourism Group"
+],
+[
+"🇨🇳",
+{
+"fr": "État chinois",
+"en": "Chinese state"
+}
+]
+]
 }
 ]
 }
