@@ -205,9 +205,16 @@ DORCHESTER = os.path.join(RACINE, "scripts", "hotels-dorchester.json")
 # d'après imperialhotel.co.jp. Les hôtels hawaïens « affiliés » sont laissés de côté.
 IMPERIAL = os.path.join(RACINE, "scripts", "hotels-imperial.json")
 
+# INTERCONTINENTAL (ajouté le 17/12/2026) : 222 hôtels ouverts et 4 « Ouverture
+# prochaine », avec position et e-mail lus sur la fiche de chaque hôtel (ihg.com).
+# Pas d'année : le site n'en donne pas. Laissés de côté : un Holiday Inn Express
+# rangé par erreur dans la liste, et le Parisian Macao (marque « IC Alliance »).
+INTERCONTINENTAL = os.path.join(RACINE, "scripts", "hotels-intercontinental.json")
+
 # Les marques dont la liste est dans un fichier à part.
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
-          ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL)]
+          ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
+          ("intercontinental", INTERCONTINENTAL)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -231,6 +238,7 @@ VILLES_FR = {
     "Siem Reap": "Siem Reap", "Phnom Penh": "Phnom Penh", "East Cape": "East Cape",
     "Marrakesh": "Marrakech", "Euboea": "Eubée", "North Malé Atoll": "Atoll de Malé Nord",
     "St. Moritz": "Saint-Moritz", "Sainte-Anne Island": "Île Sainte-Anne", "Oman": "Oman",
+    "Bucharest": "Bucarest", "Edinburgh": "Édimbourg", "Guatemala City": "Guatemala", "Panama City": "Panama", "Beirut": "Beyrouth", "Fujairah": "Fujaïrah", "Tashkent": "Tachkent", "Hanoi": "Hanoï", "Da Nang": "Đà Nẵng", "Raa Atoll": "Atoll Raa", "Ras Al Khaimah": "Ras el Khaïmah", "Lhasa": "Lhassa",
     "Florence": "Florence", "Milan": "Milan", "Venice": "Venise", "Prague": "Prague",
     "Lisbon": "Lisbonne", "Seville": "Séville", "Alexandria": "Alexandrie", "Medina": "Médine",
     "Kuwait City": "Koweït", "Athens": "Athènes", "Baa Atoll": "Atoll Baa",

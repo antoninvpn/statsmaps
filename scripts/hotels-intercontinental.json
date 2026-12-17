@@ -1,0 +1,2038 @@
+{
+"source": "ihg.com : page « Destinations » d'InterContinental et fiche de chaque hôtel (position, e-mail), 17/12/2026. Laissés de côté : un Holiday Inn Express et le Parisian Macao (marque « IC Alliance »).",
+"hotels": [
+{
+"n": "InterContinental Crete",
+"ville": "Agios Nikolaos",
+"pays": "GRC",
+"lat": 35.194227,
+"lon": 25.717077,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/crete/herct/hoteldetail",
+"mail": "info@ic-crete.com"
+},
+{
+"n": "InterContinental The Red Sea Resort",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.508459,
+"lon": 36.953844,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/saudi-arabia/ruhsi/hoteldetail",
+"mail": "intercontinental.theredsea@ihg.com"
+},
+{
+"n": "InterContinental San Antonio Riverwalk",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.428918,
+"lon": -98.492618,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-antonio/satpn/hoteldetail",
+"mail": "icsanantoniosales@ihg.com"
+},
+{
+"n": "InterContinental Table Bay Cape Town",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.901649,
+"lon": 18.42354,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cape-town/cpttb/hoteldetail",
+"mail": "reservations@ictablebay.com"
+},
+{
+"n": "InterContinental Grand Ankara",
+"ville": "Ankara",
+"pays": "TUR",
+"lat": 39.910693,
+"lon": 32.856225,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/ankara/ankct/hoteldetail",
+"mail": "info.icgrandankara@ihg.com"
+},
+{
+"n": "InterContinental Grenada Resort & Spa",
+"ville": "La Sagesse",
+"pays": "GRD",
+"lat": 12.02366,
+"lon": -61.67382,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/la-sagesse/skblg/hoteldetail",
+"mail": "reservations-grenada@ihg.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "InterContinental Luanda Miramar",
+"ville": "Luanda",
+"pays": "AGO",
+"lat": -8.811444,
+"lon": 13.242333,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/luanda/ladha/hoteldetail",
+"mail": "intercontinental.luanda@ihg.com"
+},
+{
+"n": "InterContinental Cairo Semiramis",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.04306,
+"lon": 31.23199,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cairo/croha/hoteldetail",
+"mail": "info.semiramisic@ihg.com"
+},
+{
+"n": "InterContinental Citystars Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.072501,
+"lon": 31.347137,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cairo/crohc/hoteldetail",
+"mail": "info.iccitystars@ihg.com"
+},
+{
+"n": "InterContinental Mauritius Resort",
+"ville": "Balaclava",
+"pays": "MUS",
+"lat": -20.071446,
+"lon": 57.512948,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/balaclava/mruma/hoteldetail",
+"mail": "info.icmauritius@ihg.com"
+},
+{
+"n": "InterContinental Lusaka",
+"ville": "Lusaka",
+"pays": "ZMB",
+"lat": -15.41845,
+"lon": 28.30831,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lusaka/lunha/hoteldetail",
+"mail": "reservations@ihglusaka.com"
+},
+{
+"n": "InterContinental Dhaka",
+"ville": "Dhaka",
+"pays": "BGD",
+"lat": 23.741239,
+"lon": 90.397072,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dhaka/dachb/hoteldetail",
+"mail": "dhaka@intercontinental-dhaka.com"
+},
+{
+"n": "InterContinental Marine Drive-Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.935049,
+"lon": 72.824066,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/mumbai/bomhb/hoteldetail",
+"mail": "info@intercontinentalmumbai.com"
+},
+{
+"n": "InterContinental Bali Resort",
+"ville": "Jimbaran",
+"pays": "IDN",
+"lat": -8.779029,
+"lon": 115.166907,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bali/dpsha/hoteldetail",
+"mail": "bali@ihg.com"
+},
+{
+"n": "InterContinental Bali Sanur Resort",
+"ville": "Sanur",
+"pays": "IDN",
+"lat": -8.706016,
+"lon": 115.262987,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bali/dpsps/hoteldetail",
+"mail": "reservations.icbalisanur@ihg.com"
+},
+{
+"n": "InterContinental Bandung Dago Pakar",
+"ville": "Bandung",
+"pays": "IDN",
+"lat": -6.866587,
+"lon": 107.642283,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bandung/bdoic/hoteldetail",
+"mail": "icbandung.reservation@ihg.com"
+},
+{
+"n": "InterContinental Jakarta Pondok Indah",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.264619,
+"lon": 106.782179,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jakarta/jktpi/hoteldetail",
+"mail": "instantservice.icjakarta@ihg.com"
+},
+{
+"n": "InterContinental Residence Jakarta Pondok Indah",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.26491,
+"lon": 106.782328,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jakarta/jktpr/hoteldetail",
+"mail": "dm.icjakarta@ihg.com"
+},
+{
+"n": "InterContinental Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.70659,
+"lon": 135.49427,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/osaka/osaha/hoteldetail",
+"mail": "intercontinental.osaka@ihg.com"
+},
+{
+"n": "InterContinental Sapporo",
+"ville": "Sapporo",
+"pays": "JPN",
+"lat": 43.048,
+"lon": 141.356889,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sapporo/spkha/hoteldetail",
+"mail": "info.icsapporo@ihg.com"
+},
+{
+"n": "InterContinental Tokyo Shinagawa",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.627897,
+"lon": 139.740761,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tokyo/tyose/hoteldetail",
+"mail": "reservations-tyose@icshinagawa.com"
+},
+{
+"n": "InterContinental Tokyo Bay",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.653042,
+"lon": 139.762316,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tokyo/tyohb/hoteldetail",
+"mail": "reservation@interconti-tokyo.com"
+},
+{
+"n": "InterContinental Yokohama Grand",
+"ville": "Yokohama",
+"pays": "JPN",
+"lat": 35.457611,
+"lon": 139.637196,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/yokohama/yokha/hoteldetail",
+"mail": "info@icyokohama.com"
+},
+{
+"n": "InterContinental Yokohama Pier 8",
+"ville": "Yokohama",
+"pays": "JPN",
+"lat": 35.45624,
+"lon": 139.641951,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/yokohama/tyoyh/hoteldetail",
+"mail": "info.pier8@ihg.com"
+},
+{
+"n": "ANA InterContinental Appi Kogen Resort",
+"ville": "Hachimantai",
+"pays": "JPN",
+"lat": 40.001614,
+"lon": 140.967511,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hachimantai/axtap/hoteldetail",
+"mail": "ana_ic_ap@ihr.co.jp"
+},
+{
+"n": "ANA InterContinental Beppu Resort & Spa",
+"ville": "Beppu",
+"pays": "JPN",
+"lat": 33.318116,
+"lon": 131.460582,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/beppu/oitky/hoteldetail",
+"mail": "reservations.icbeppu@ihg.com"
+},
+{
+"n": "ANA InterContinental Ishigaki Resort",
+"ville": "Ishigaki",
+"pays": "JPN",
+"lat": 24.335953,
+"lon": 124.189239,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/okinawa/okahb/hoteldetail",
+"mail": "reservation.icishigaki@ihg.com"
+},
+{
+"n": "ANA InterContinental Manza Beach Resort",
+"ville": "Okinawa",
+"pays": "JPN",
+"lat": 26.508368,
+"lon": 127.85807,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/okinawa/okaha/hoteldetail",
+"mail": "info@anaintercontinental-manza.jp"
+},
+{
+"n": "ANA InterContinental Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.668192,
+"lon": 139.740987,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tokyo/tyohc/hoteldetail",
+"mail": "info.tyohc@ihg.com"
+},
+{
+"n": "InterContinental Alpensia Pyeongchang Resort",
+"ville": "Pyeongchang",
+"pays": "KOR",
+"lat": 37.65846,
+"lon": 128.66973,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/gangwon-do/kagha/hoteldetail",
+"mail": "icr.front@ihg.com"
+},
+{
+"n": "InterContinental Grand Seoul Parnas",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.508858,
+"lon": 127.060769,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/seoul/seoha/hoteldetail",
+"mail": "grandic@parnas.co.kr"
+},
+{
+"n": "InterContinental Beijing Beichen",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.998374,
+"lon": 116.388001,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/beijing/peghc/hoteldetail",
+"mail": "inquiry@icbjb.com"
+},
+{
+"n": "InterContinental Beijing Sanlitun",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.932708,
+"lon": 116.455052,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/beijing/peghe/hoteldetail",
+"mail": "guest@interconsanlitunbj.com"
+},
+{
+"n": "InterContinental Century City Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.559748,
+"lon": 104.072145,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chengdu/ctuha/hoteldetail",
+"mail": "rsvn.icchengdu@ihg-ccecg.com"
+},
+{
+"n": "InterContinental Changchun High Tech Zone",
+"ville": "Changchun",
+"pays": "CHN",
+"lat": 43.821827,
+"lon": 125.293484,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/changchun/cgqtz/hoteldetail",
+"mail": "ichotel@icchangchun.com"
+},
+{
+"n": "InterContinental Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.239253,
+"lon": 112.978557,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/changsha/csxic/hoteldetail",
+"mail": "intercontinental@icchangsha.com"
+},
+{
+"n": "InterContinental Changzhou",
+"ville": "Changzhou",
+"pays": "CHN",
+"lat": 31.664844,
+"lon": 119.958227,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/changzhou/czxcz/hoteldetail",
+"mail": "info@icfdchangzhou.com"
+},
+{
+"n": "InterContinental Chengdu Global Center",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.56874,
+"lon": 104.063401,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chengdu/ctuic/hoteldetail",
+"mail": "rsvn.icgc@sunachotels.com.cn"
+},
+{
+"n": "InterContinental Chengdu Qionglai",
+"ville": "Qionglai",
+"pays": "CHN",
+"lat": 30.399273,
+"lon": 103.440881,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/qionglai/ctuqi/hoteldetail"
+},
+{
+"n": "InterContinental Chongli",
+"ville": "Zhangjiakou",
+"pays": "CHN",
+"lat": 40.910774,
+"lon": 115.453994,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/zhangjiakou/zqzzc/hoteldetail",
+"mail": "rsvn@intercontinentalcl.com"
+},
+{
+"n": "InterContinental Chongqing Raffles City",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.566243,
+"lon": 106.58746,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chongqing/chghb/hoteldetail",
+"mail": "guest@intercontinentalrafflescity.com"
+},
+{
+"n": "InterContinental Dalian",
+"ville": "Dalian",
+"pays": "CHN",
+"lat": 38.92007,
+"lon": 121.640706,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dalian/dlcha/hoteldetail",
+"mail": "info@intercontidl.com"
+},
+{
+"n": "InterContinental Dongguan",
+"ville": "Dongguan",
+"pays": "CHN",
+"lat": 23.012555,
+"lon": 113.761887,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dongguan/xhodg/hoteldetail",
+"mail": "reservation@intercontinentaldg.com"
+},
+{
+"n": "InterContinental Foshan",
+"ville": "Foshan",
+"pays": "CHN",
+"lat": 23.056607,
+"lon": 113.148076,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/foshan/zcpnh/hoteldetail",
+"mail": "enquiry.icfs@polyhotels.com"
+},
+{
+"n": "InterContinental Foshan Dongping",
+"ville": "Foshan",
+"pays": "CHN",
+"lat": 22.965967,
+"lon": 113.130576,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/foshan/zcpfd/hoteldetail",
+"mail": "icxc@polyhotels.com"
+},
+{
+"n": "InterContinental Fuzhou",
+"ville": "Fuzhou",
+"pays": "CHN",
+"lat": 26.068599,
+"lon": 119.306554,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/fuzhou/focha/hoteldetail",
+"mail": "info@icfuzhou.com"
+},
+{
+"n": "InterContinental Guangzhou Exhibition Center",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.104045,
+"lon": 113.384223,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/guangzhou/canec/hoteldetail",
+"mail": "gsc.icgz@polyhotels.com"
+},
+{
+"n": "InterContinental Guangzhou Science City",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.164212,
+"lon": 113.473222,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/guangzhou/canha/hoteldetail"
+},
+{
+"n": "InterContinental Haikou Seaview",
+"ville": "Haikou",
+"pays": "CHN",
+"lat": 20.055094,
+"lon": 110.315723,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/haikou/hakul/hoteldetail",
+"mail": "info@ichaikou.com"
+},
+{
+"n": "InterContinental Hangzhou ICC",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.242048,
+"lon": 120.214189,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hangzhou/hghha/hoteldetail",
+"mail": "reservation@hangzhouic.com"
+},
+{
+"n": "InterContinental Hangzhou Liangzhu",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.362643,
+"lon": 120.05723,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hangzhou/hghhl/hoteldetail",
+"mail": "reservation@ichzlz.com"
+},
+{
+"n": "InterContinental Hangzhou Wulin",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.269104,
+"lon": 120.162034,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hangzhou/hghws/hoteldetail",
+"mail": "reservation@icwulin.com"
+},
+{
+"n": "InterContinental Hefei",
+"ville": "Hefei",
+"pays": "CHN",
+"lat": 31.811569,
+"lon": 117.232436,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hefei/hfeha/hoteldetail",
+"mail": "ichefei@intercontinentalhefei.com"
+},
+{
+"n": "InterContinental Jinan City Center",
+"ville": "Jinan",
+"pays": "CHN",
+"lat": 36.664508,
+"lon": 117.025577,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jinan/tnach/hoteldetail",
+"mail": "hotel@intercontinentaljinan.cn"
+},
+{
+"n": "InterContinental Kunming",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 24.979104,
+"lon": 102.655407,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/kunming/kmgyr/hoteldetail",
+"mail": "reservation@ickunming.com"
+},
+{
+"n": "InterContinental Lhasa Paradise",
+"ville": "Lhasa",
+"pays": "CHN",
+"lat": 29.651728,
+"lon": 91.189032,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lhasa/lxaha/hoteldetail",
+"mail": "rsvn@iclhasa.com"
+},
+{
+"n": "InterContinental Lijiang Ancient Town Resort",
+"ville": "Lijiang",
+"pays": "CHN",
+"lat": 26.865998,
+"lon": 100.237526,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lijiang/ljgac/hoteldetail",
+"mail": "reservation@iclijiang.com"
+},
+{
+"n": "InterContinental Maotai Town",
+"ville": "Renhuai",
+"pays": "CHN",
+"lat": 27.880092,
+"lon": 106.365589,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/renhuai/zyimt/hoteldetail",
+"mail": "reservation@icmaotai.com"
+},
+{
+"n": "InterContinental Nanchang",
+"ville": "Nanchang",
+"pays": "CHN",
+"lat": 28.675357,
+"lon": 115.907702,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/nanchang/khnnj/hoteldetail"
+},
+{
+"n": "InterContinental Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.060754,
+"lon": 118.783038,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/nanjing/nkgha/hoteldetail",
+"mail": "fom@nkgha.com"
+},
+{
+"n": "InterContinental Nantong",
+"ville": "Nantong",
+"pays": "CHN",
+"lat": 31.962316,
+"lon": 120.874383,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/nantong/ntgha/hoteldetail",
+"mail": "reservation@icnantong.com"
+},
+{
+"n": "InterContinental Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.056971,
+"lon": 120.398472,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/qingdao/daoha/hoteldetail",
+"mail": "qingdao@icqingdao.com"
+},
+{
+"n": "InterContinental Quanzhou",
+"ville": "Quanzhou",
+"pays": "CHN",
+"lat": 24.87135,
+"lon": 118.63934,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/quanzhou/jjnqc/hoteldetail",
+"mail": "gsm@icquanzhou.com"
+},
+{
+"n": "InterContinental Resort Jiuzhai Paradise",
+"ville": "Jiuzhaigou",
+"pays": "CHN",
+"lat": 33.262948,
+"lon": 103.771485,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jiuzhaigou/jzhha/hoteldetail",
+"mail": "rsvn.jiuzhai@ihg-ccecg.com"
+},
+{
+"n": "InterContinental Hainan Clear Water Bay Resort",
+"ville": "Lingshui",
+"pays": "CHN",
+"lat": 18.418655,
+"lon": 109.936343,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sanya/syxhc/hoteldetail",
+"mail": "reservation@icclearwaterbay.com",
+"e": "chantier"
+},
+{
+"n": "InterContinental Huzhou Taihu South",
+"ville": "Huzhou",
+"pays": "CHN",
+"lat": 30.944981,
+"lon": 120.126104,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/huzhou/hzcha/hoteldetail",
+"mail": "reservations@fengfanic.com"
+},
+{
+"n": "InterContinental Sanya Haitang Bay Resort",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.373927,
+"lon": 109.753879,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sanya/syxic/hoteldetail",
+"mail": "reservation@ichaitangbay.com"
+},
+{
+"n": "InterContinental Sanya Resort",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.211224,
+"lon": 109.502866,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sanya/syxha/hoteldetail",
+"mail": "enquiry@icsanya.com"
+},
+{
+"n": "InterContinental Shanghai Expo",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.198891,
+"lon": 121.505369,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shghb/hoteldetail",
+"mail": "expo@shdchotel.com"
+},
+{
+"n": "InterContinental Shanghai Harbour City",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 30.890282,
+"lon": 121.936902,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shgwr/hoteldetail",
+"mail": "reservation.shgwr@ihg.com"
+},
+{
+"n": "InterContinental Shanghai Hongqiao NECC",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.185918,
+"lon": 121.300801,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shgic/hoteldetail",
+"mail": "info@icnecc.com"
+},
+{
+"n": "InterContinental Shanghai Jing'An",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.244409,
+"lon": 121.453203,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shgzd/hoteldetail",
+"mail": "hotel@icshanghaijingan.com"
+},
+{
+"n": "InterContinental Shanghai Jing'an Serviced Apartments",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.24467,
+"lon": 121.4536,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shaes/hoteldetail",
+"mail": "reservations@ic-aptshanghaijingan.com"
+},
+{
+"n": "InterContinental Shanghai Pudong",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.229467,
+"lon": 121.521663,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shgha/hoteldetail",
+"mail": "shanghai@ihg.com"
+},
+{
+"n": "InterContinental Shanghai Pudong Airport",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.147072,
+"lon": 121.807218,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shair/hoteldetail"
+},
+{
+"n": "InterContinental Shanghai Ruijin",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.213136,
+"lon": 121.464161,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shgsr/hoteldetail",
+"mail": "shgsr.reservation@ihg.com"
+},
+{
+"n": "InterContinental Shanghai Wonderland",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.058172,
+"lon": 121.155661,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shanghai/shghe/hoteldetail",
+"mail": "guest@interconwonderland.com"
+},
+{
+"n": "InterContinental Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.532356,
+"lon": 113.984581,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shenzhen/szxha/hoteldetail",
+"mail": "gsc@icshenzhen.com"
+},
+{
+"n": "InterContinental Shenzhen Dameisha Resort",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.597794,
+"lon": 114.314663,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shenzhen/szxdr/hoteldetail",
+"mail": "info@icszdameisha.com"
+},
+{
+"n": "InterContinental Shenzhen ICSZ",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.543326,
+"lon": 114.027739,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shenzhen/szxft/hoteldetail",
+"mail": "gsc@icicsz.com"
+},
+{
+"n": "InterContinental Shenzhen WECC",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.702469,
+"lon": 113.782249,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shenzhen/szxsw/hoteldetail",
+"mail": "info@icwecc.com"
+},
+{
+"n": "InterContinental Shijiazhuang",
+"ville": "Shijiazhuang",
+"pays": "CHN",
+"lat": 38.023075,
+"lon": 114.541698,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/shijiazhuang/sjwhh/hoteldetail",
+"mail": "reservation@icshijiazhuang.com"
+},
+{
+"n": "InterContinental Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.319302,
+"lon": 120.710218,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/suzhou/suzha/hoteldetail",
+"mail": "reservations@intercontisuzhou.com"
+},
+{
+"n": "InterContinental Taiyuan",
+"ville": "Taiyuan",
+"pays": "CHN",
+"lat": 37.803362,
+"lon": 112.530199,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/taiyuan/tynha/hoteldetail",
+"mail": "info@ictaiyuan.com"
+},
+{
+"n": "InterContinental Tangshan",
+"ville": "Tangshan",
+"pays": "CHN",
+"lat": 39.623206,
+"lon": 118.184351,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tangshan/tvszw/hoteldetail",
+"mail": "rsvns@ictangshan.com"
+},
+{
+"n": "InterContinental Tianjin Yujiapu Hotel & Residences",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 38.999632,
+"lon": 117.679604,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tianjin/tsnha/hoteldetail",
+"mail": "reservations@intercontitj.com"
+},
+{
+"n": "InterContinental Wuhan",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.505219,
+"lon": 114.245217,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/wuhan/wuhha/hoteldetail",
+"mail": "rsvn@intercontinentalwuhan.com"
+},
+{
+"n": "InterContinental Wuxi",
+"ville": "Wuxi",
+"pays": "CHN",
+"lat": 31.554,
+"lon": 120.303375,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/wuxi/wuxha/hoteldetail",
+"mail": "information@intercontinentalwuxi.com"
+},
+{
+"n": "InterContinental Wuxi Taihu New City",
+"ville": "Wuxi",
+"pays": "CHN",
+"lat": 31.472429,
+"lon": 120.322913,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/wuxi/wuxta/hoteldetail",
+"mail": "reservation@intercon-indigowuxi.com"
+},
+{
+"n": "InterContinental Xi'an Hi-tech Zone",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.23082,
+"lon": 108.882935,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/xian/siahz/hoteldetail",
+"mail": "info@icshaanxi.com"
+},
+{
+"n": "InterContinental Xi'an North",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.33946,
+"lon": 108.945358,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/xi-an/siacp/hoteldetail",
+"mail": "info.xian@icxian.com"
+},
+{
+"n": "InterContinental Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.474296,
+"lon": 118.182745,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/xiamen/xmnlr/hoteldetail",
+"mail": "reservation@icxiamen.com"
+},
+{
+"n": "InterContinental Xiangyang",
+"ville": "Xiangyang",
+"pays": "CHN",
+"lat": 32.006648,
+"lon": 112.155963,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/xiangyang/kljxy/hoteldetail",
+"mail": "guest@intercontinentalxiangyang.com"
+},
+{
+"n": "InterContinental Xishuangbanna Resort",
+"ville": "Xishuangbanna",
+"pays": "CHN",
+"lat": 21.97689,
+"lon": 100.827755,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jing-hong/jhgxa/hoteldetail",
+"mail": "reservation@icbanna.com"
+},
+{
+"n": "InterContinental Yantai",
+"ville": "Yantai",
+"pays": "CHN",
+"lat": 37.536223,
+"lon": 121.42439,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/yantai/yntha/hoteldetail"
+},
+{
+"n": "InterContinental Yining",
+"ville": "Yining",
+"pays": "CHN",
+"lat": 43.903556,
+"lon": 81.281676,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/yining/yinng/hoteldetail",
+"mail": "reservations@icxinjiang.com"
+},
+{
+"n": "InterContinental Zhengzhou",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.758637,
+"lon": 113.666081,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/zhengzhou/cgozw/hoteldetail",
+"mail": "info.zhengzhou@iczhengzhou.com"
+},
+{
+"n": "InterContinental Zhengzhou Zhengdong",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.761492,
+"lon": 113.771787,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/zhengzhou/cgozn/hoteldetail",
+"mail": "info@iczhengdong.com"
+},
+{
+"n": "InterContinental Zhuhai",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.220726,
+"lon": 113.558937,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/zhuhai/zuhzh/hoteldetail",
+"mail": "hotel@iczhuhai.com"
+},
+{
+"n": "InterContinental Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.159583,
+"lon": 101.717933,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/kuala-lumpur/kulha/hoteldetail",
+"mail": "intercontinental.kualalumpur@ihg.com"
+},
+{
+"n": "InterContinental Penang Resort",
+"ville": "Teluk Bahang",
+"pays": "MYS",
+"lat": 5.459761,
+"lon": 100.216762,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/pulau-pinang/penpa/hoteldetail",
+"mail": "intercontinental.penangresort@ihg.com",
+"e": "chantier"
+},
+{
+"n": "InterContinental Maldives Maamunagau Resort",
+"ville": "Raa Atoll",
+"pays": "MDV",
+"lat": 5.360317,
+"lon": 72.919411,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/maamunagau-island/mlemm/hoteldetail",
+"mail": "intercontinental.maldives@ihg.com"
+},
+{
+"n": "InterContinental Kaohsiung",
+"ville": "Kaohsiung",
+"pays": "TWN",
+"lat": 22.610946,
+"lon": 120.303326,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/kaohsiung-city/khhkt/hoteldetail",
+"mail": "info@ickaohsiung.com"
+},
+{
+"n": "InterContinental Taichung",
+"ville": "Taichung",
+"pays": "TWN",
+"lat": 24.152667,
+"lon": 120.663583,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/taichung/rmqtt/hoteldetail",
+"mail": "guest@taichungic.com"
+},
+{
+"n": "InterContinental Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.04271,
+"lon": 121.561791,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/taipei/tpepi/hoteldetail",
+"mail": "reservation@ictaipei.com"
+},
+{
+"n": "InterContinental Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.745117,
+"lon": 100.541338,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bangkok/bkkhb/hoteldetail",
+"mail": "intercontinental.bkkhb@ihg.com"
+},
+{
+"n": "InterContinental Bangkok Sukhumvit",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.722417,
+"lon": 100.581276,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bangkok/bkktl/hoteldetail",
+"mail": "bkktl.rsvn@ihg.com"
+},
+{
+"n": "InterContinental Hua Hin Resort",
+"ville": "Hua Hin",
+"pays": "THA",
+"lat": 12.548698,
+"lon": 99.963558,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hua-hin/hhqha/hoteldetail",
+"mail": "ichh.rsvn@ihg.com"
+},
+{
+"n": "InterContinental Pattaya Resort",
+"ville": "Pattaya",
+"pays": "THA",
+"lat": 12.925554,
+"lon": 100.862191,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/pattaya/pyxha/hoteldetail",
+"mail": "reservations.icpattaya@ihg.com"
+},
+{
+"n": "InterContinental Phuket Resort",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.961988,
+"lon": 98.283796,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/phuket/phukb/hoteldetail",
+"mail": "icphuket.info@ihg.com"
+},
+{
+"n": "InterContinental Danang Sun Peninsula Resort",
+"ville": "Da Nang",
+"pays": "VNM",
+"lat": 16.120285,
+"lon": 108.30657,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/danang-city/dadha/hoteldetail",
+"mail": "reservations.icdanang@ihg.com"
+},
+{
+"n": "InterContinental Grand Ho Tram",
+"ville": "Ho Tram",
+"pays": "VNM",
+"lat": 10.4847,
+"lon": 107.454557,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/ba-ria-vung-tau/vtgvt/hoteldetail",
+"mail": "info@thegrandhotram.com"
+},
+{
+"n": "InterContinental Hanoi Landmark72",
+"ville": "Hanoi",
+"pays": "VNM",
+"lat": 21.016973,
+"lon": 105.78422,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hanoi/hanha/hoteldetail",
+"mail": "hanoilandmark72@ihg.com"
+},
+{
+"n": "InterContinental Hanoi Westlake",
+"ville": "Hanoi",
+"pays": "VNM",
+"lat": 21.057839,
+"lon": 105.831481,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hanoi/hanhb/hoteldetail",
+"mail": "res.hanoi@ihg.com"
+},
+{
+"n": "InterContinental Nha Trang",
+"ville": "Nha Trang",
+"pays": "VNM",
+"lat": 12.244886,
+"lon": 109.195823,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/nha-trang/nhach/hoteldetail",
+"mail": "reservation.icnt@ihg.com"
+},
+{
+"n": "InterContinental Phu Quoc Long Beach Resort",
+"ville": "Phu Quoc",
+"pays": "VNM",
+"lat": 10.112443,
+"lon": 103.983512,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/phu-quoc/pqccp/hoteldetail",
+"mail": "reservations.icpq@ihg.com"
+},
+{
+"n": "InterContinental Residences Nha Trang",
+"ville": "Nha Trang",
+"pays": "VNM",
+"lat": 12.245173,
+"lon": 109.195885,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/khanh-hoa-province/nhaco/hoteldetail",
+"mail": "info@icnhatrang.com"
+},
+{
+"n": "InterContinental Adelaide",
+"ville": "Adelaide",
+"pays": "AUS",
+"lat": -34.920709,
+"lon": 138.596553,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/adelaide/adlha/hoteldetail",
+"mail": "adelaide.reception@ihg.com"
+},
+{
+"n": "InterContinental Brisbane",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.469325,
+"lon": 153.027168,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/brisbane/bnehb/hoteldetail",
+"mail": "general.icb@ihg.com"
+},
+{
+"n": "InterContinental Hayman Great Barrier Reef",
+"ville": "Hayman Island",
+"pays": "AUS",
+"lat": -20.056397,
+"lon": 148.886599,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hayman-island/hisha/hoteldetail",
+"mail": "hayman.reservations@ihg.com"
+},
+{
+"n": "InterContinental Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.818032,
+"lon": 144.957778,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/melbourne/melha/hoteldetail",
+"mail": "icmelbourne@ihg.com"
+},
+{
+"n": "InterContinental Perth City Centre",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.953155,
+"lon": 115.854921,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/perth/perha/hoteldetail",
+"mail": "icperth@ihg.com"
+},
+{
+"n": "InterContinental Sanctuary Cove Resort",
+"ville": "Sanctuary Cove",
+"pays": "AUS",
+"lat": -27.852301,
+"lon": 153.35979,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sanctuary-cove/bneql/hoteldetail",
+"mail": "info.sanctuarycove@ihg.com"
+},
+{
+"n": "InterContinental Sorrento Mornington Peninsula",
+"ville": "Sorrento",
+"pays": "AUS",
+"lat": -38.339671,
+"lon": 144.741756,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sorrento/melst/hoteldetail",
+"mail": "reservations.icsorrento@ihg.com"
+},
+{
+"n": "InterContinental Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.863111,
+"lon": 151.212108,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sydney/sydha/hoteldetail",
+"mail": "reservations.sydney@ihg.com"
+},
+{
+"n": "InterContinental Sydney Coogee Beach",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.922344,
+"lon": 151.256123,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sydney/sydcb/hoteldetail",
+"mail": "reservations.coogee@ihg.com"
+},
+{
+"n": "InterContinental Sydney Double Bay",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.876206,
+"lon": 151.242986,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sydney/sydic/hoteldetail",
+"mail": "enquiries.doublebay@ihg.com"
+},
+{
+"n": "InterContinental Fiji Golf Resort & Spa",
+"ville": "Natadola",
+"pays": "FJI",
+"lat": -18.107717,
+"lon": 177.321568,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/natadola/nanha/hoteldetail",
+"mail": "enquiries.fiji@ihg.com"
+},
+{
+"n": "InterContinental Bora Bora Le Moana Resort",
+"ville": "Bora Bora",
+"pays": "PYF",
+"lat": -16.543797,
+"lon": -151.738697,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bora-bora/bobpf/hoteldetail",
+"mail": "intercontinental.borabora.lemoana@ihg.com"
+},
+{
+"n": "InterContinental Tahiti Resort",
+"ville": "Faa'a",
+"pays": "PYF",
+"lat": -17.570928,
+"lon": -149.618749,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/faa-a/pptpf/hoteldetail",
+"mail": "intercontinental.tahiti@ihg.com"
+},
+{
+"n": "InterContinental Auckland",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.843217,
+"lon": 174.766588,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/auckland/aklha/hoteldetail",
+"mail": "enquiries.icauckland@ihg.com"
+},
+{
+"n": "InterContinental Wellington",
+"ville": "Wellington",
+"pays": "NZL",
+"lat": -41.2849,
+"lon": 174.777,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/wellington/wlggs/hoteldetail",
+"mail": "wellington@ihg.com"
+},
+{
+"n": "InterContinental Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.371434,
+"lon": 49.845368,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/baku/bakha/hoteldetail",
+"mail": "info@icbaku.com"
+},
+{
+"n": "InterContinental Sofia",
+"ville": "Sofia",
+"pays": "BGR",
+"lat": 42.693295,
+"lon": 23.332245,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sofia/sofco/hoteldetail",
+"mail": "info.icsofia@ihg.com"
+},
+{
+"n": "InterContinental Bordeaux - Le Grand Hôtel",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.842396,
+"lon": -0.57458,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bordeaux/bodha/hoteldetail",
+"mail": "info@ic-bordeaux.com"
+},
+{
+"n": "InterContinental Chantilly Château Mont Royal",
+"ville": "La Chapelle-en-Serval",
+"pays": "FRA",
+"lat": 49.122672,
+"lon": 2.549503,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chantilly/parcl/hoteldetail",
+"mail": "info.chantilly@ihg.com"
+},
+{
+"n": "InterContinental Marseille - Hotel Dieu",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.298395,
+"lon": 5.369745,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/marseille/mrsha/hoteldetail",
+"mail": "marseille@ihg.com"
+},
+{
+"n": "InterContinental Paris Champs-Élysées Étoile",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.87007,
+"lon": 2.298041,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/paris/parat/hoteldetail",
+"mail": "reception@ic-champselysees.com"
+},
+{
+"n": "InterContinental Paris - Le Grand",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.87023,
+"lon": 2.32996,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/paris/parhb/hoteldetail",
+"mail": "legrand.reservation@ihg.com"
+},
+{
+"n": "InterContinental Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.50671,
+"lon": 13.34591,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/berlin/berha/hoteldetail",
+"mail": "berlin@ihg.com"
+},
+{
+"n": "InterContinental Athenaeum Athens",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.959611,
+"lon": 23.721136,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/athens/athha/hoteldetail",
+"mail": "athens-ic@donkeyhotels.gr"
+},
+{
+"n": "InterContinental Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.4977,
+"lon": 19.04767,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/budapest/budhb/hoteldetail",
+"mail": "budapest@ihg.com"
+},
+{
+"n": "InterContinental Dublin",
+"ville": "Dublin",
+"pays": "IRL",
+"lat": 53.326661,
+"lon": -6.225819,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dublin/dblic/hoteldetail",
+"mail": "reservations@icdublin.com"
+},
+{
+"n": "InterContinental David Tel Aviv",
+"ville": "Tel Aviv",
+"pays": "ISR",
+"lat": 32.065645,
+"lon": 34.761949,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tel-aviv/tlvha/hoteldetail",
+"mail": "telaviv@ihg.com"
+},
+{
+"n": "InterContinental Rome Ambasciatori Palace",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.906342,
+"lon": 12.489627,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/rome/romra/hoteldetail",
+"mail": "info@ic-rome.com"
+},
+{
+"n": "InterContinental Almaty",
+"ville": "Almaty",
+"pays": "KAZ",
+"lat": 43.235886,
+"lon": 76.94026,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/almaty/alaha/hoteldetail",
+"mail": "reservation@interconti-almaty.kz"
+},
+{
+"n": "InterContinental Malta",
+"ville": "St. Julian's",
+"pays": "MLT",
+"lat": 35.923897,
+"lon": 14.488006,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/malta/malha/hoteldetail",
+"mail": "malta@ihg.com"
+},
+{
+"n": "InterContinental Amstel Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.3601,
+"lon": 4.9049,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/amsterdam/amsha/hoteldetail",
+"mail": "amstel@ihg.com"
+},
+{
+"n": "InterContinental Warsaw",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.2326,
+"lon": 21.0071,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/warsaw/wrsha/hoteldetail",
+"mail": "warsaw@ihg.com"
+},
+{
+"n": "InterContinental Estoril",
+"ville": "Estoril",
+"pays": "PRT",
+"lat": 38.704123,
+"lon": -9.406207,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cascais-estoril/liset/hoteldetail",
+"mail": "reservations@iccascais-estoril.com"
+},
+{
+"n": "InterContinental Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.726758,
+"lon": -9.155076,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lisbon/lisha/hoteldetail",
+"mail": "lisha.reservations@ihg.com"
+},
+{
+"n": "InterContinental Porto - Palacio das Cardosas",
+"ville": "Porto",
+"pays": "PRT",
+"lat": 41.145951,
+"lon": -8.611586,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/porto/prtha/hoteldetail",
+"mail": "icporto.info@ihg.com"
+},
+{
+"n": "InterContinental Athénée Palace Bucharest",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.441102,
+"lon": 26.095898,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bucharest/buhap/hoteldetail",
+"mail": "buhap.info@ihg.com"
+},
+{
+"n": "InterContinental Belgrade",
+"ville": "Belgrade",
+"pays": "SRB",
+"lat": 44.812507,
+"lon": 20.433374,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/belgrade/begvp/hoteldetail",
+"mail": "begvp.reservations@ihg.com",
+"e": "chantier"
+},
+{
+"n": "InterContinental Ljubljana",
+"ville": "Ljubljana",
+"pays": "SVN",
+"lat": 46.057068,
+"lon": 14.505498,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/ljubljana/ljuha/hoteldetail",
+"mail": "ljuha.info@ihg.com"
+},
+{
+"n": "InterContinental Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.43651,
+"lon": -3.69006,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/madrid/mddha/hoteldetail",
+"mail": "icmadrid@ihg.com"
+},
+{
+"n": "InterContinental Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.039436,
+"lon": 28.987566,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/istanbul/istha/hoteldetail",
+"mail": "istanbul@intercontinentalistanbul.com"
+},
+{
+"n": "InterContinental Edinburgh The George",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.953934,
+"lon": -3.196295,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/edinburgh/edigs/hoteldetail",
+"mail": "edinburghthegeorgereservations@ihg.com"
+},
+{
+"n": "InterContinental London - The O2",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.502297,
+"lon": -0.000455,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/london/lonic/hoteldetail",
+"mail": "info@iclondon-theo2.com"
+},
+{
+"n": "InterContinental London Park Lane",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5036,
+"lon": -0.1498,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/london/lonhb/hoteldetail",
+"mail": "london@ihg.com"
+},
+{
+"n": "InterContinental Tashkent",
+"ville": "Tashkent",
+"pays": "UZB",
+"lat": 41.315732,
+"lon": 69.283043,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tashkent/tasat/hoteldetail",
+"mail": "tashkent@ihg.com"
+},
+{
+"n": "InterContinental Costa Rica at Multiplaza Mall",
+"ville": "San José",
+"pays": "CRI",
+"lat": 9.946342,
+"lon": -84.153986,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-jose/sjoha/hoteldetail",
+"mail": "inter.sjo@r-hr.com"
+},
+{
+"n": "InterContinental Dominica Cabrits Resort & Spa",
+"ville": "Portsmouth",
+"pays": "DMA",
+"lat": 15.590595,
+"lon": -61.464919,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/portsmouth/dompr/hoteldetail",
+"mail": "reservations.dominica@ihg.com"
+},
+{
+"n": "InterContinental Real Santo Domingo",
+"ville": "Santo Domingo",
+"pays": "DOM",
+"lat": 18.468374,
+"lon": -69.938876,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/santo-domingo/sdqic/hoteldetail",
+"mail": "recepcion.sdqic@r-hr.com"
+},
+{
+"n": "InterContinental San Salvador-Metrocentro Mall",
+"ville": "San Salvador",
+"pays": "SLV",
+"lat": 13.707409,
+"lon": -89.213126,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-salvador/sslhb/hoteldetail",
+"mail": "inter.sal@r-hr.com"
+},
+{
+"n": "InterContinental Real Guatemala",
+"ville": "Guatemala City",
+"pays": "GTM",
+"lat": 14.598433,
+"lon": -90.514722,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/guatemala-city/guaha/hoteldetail",
+"mail": "inter.gua@r-hr.com"
+},
+{
+"n": "InterContinental Tegucigalpa at Multiplaza Mall",
+"ville": "Tegucigalpa",
+"pays": "HND",
+"lat": 14.093645,
+"lon": -87.206769,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/tegucigalpa/tguha/hoteldetail",
+"mail": "inter.tgu@r-hr.com"
+},
+{
+"n": "InterContinental Presidente Cancun Resort",
+"ville": "Cancún",
+"pays": "MEX",
+"lat": 21.1356,
+"lon": -86.763,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cancun/cunhc/hoteldetail",
+"mail": "osiris_soto@grupopresidente.com"
+},
+{
+"n": "InterContinental Presidente Cozumel Resort Spa",
+"ville": "Cozumel",
+"pays": "MEX",
+"lat": 20.4484,
+"lon": -86.9943,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cozumel/czmha/hoteldetail",
+"mail": "cozumel_concierge@grupopresidente.com"
+},
+{
+"n": "InterContinental Presidente Guadalajara",
+"ville": "Guadalajara",
+"pays": "MEX",
+"lat": 20.6491,
+"lon": -103.4037,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/guadalajara/gdlha/hoteldetail",
+"mail": "guadalajara@grupopresidente.com"
+},
+{
+"n": "InterContinental Presidente Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.42798,
+"lon": -99.19327,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/mexico/mexha/hoteldetail",
+"mail": "polanco_reservaciones@grupopresidente.com"
+},
+{
+"n": "InterContinental Presidente Mexico City Miyana",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.438731,
+"lon": -99.19996,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/ciudad-de-mexico/mexmc/hoteldetail",
+"mail": "miyana_reservaciones@grupopresidente.com"
+},
+{
+"n": "InterContinental Presidente Monterrey",
+"ville": "San Pedro Garza García",
+"pays": "MEX",
+"lat": 25.64826,
+"lon": -100.338683,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/monterrey/mtymt/hoteldetail",
+"mail": "mtymt_reservaciones@grupopresidente.com"
+},
+{
+"n": "InterContinental Presidente Puebla",
+"ville": "Puebla",
+"pays": "MEX",
+"lat": 19.0621,
+"lon": -98.223,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/puebla/puegh/hoteldetail",
+"mail": "puegh_reservaciones@grupopresidente.com"
+},
+{
+"n": "InterContinental Managua at Metrocentro Mall",
+"ville": "Managua",
+"pays": "NIC",
+"lat": 12.15,
+"lon": -86.283302,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/managua/mgahb/hoteldetail",
+"mail": "inter.mga@r-hr.com"
+},
+{
+"n": "InterContinental Miramar Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.974928,
+"lon": -79.525942,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/panama-city/pcyha/hoteldetail",
+"mail": "miramarpty@miramarpanama.com"
+},
+{
+"n": "InterContinental Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.9499,
+"lon": 35.9333,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/amman/ammha/hoteldetail",
+"mail": "ammha@ihg.com"
+},
+{
+"n": "InterContinental Aqaba Resort",
+"ville": "Aqaba",
+"pays": "JOR",
+"lat": 29.533846,
+"lon": 34.995252,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/aqaba/aqjha/hoteldetail",
+"mail": "info.aqjha@ihg.com"
+},
+{
+"n": "InterContinental Mzaar Mountain Resort & Spa",
+"ville": "Mzaar",
+"pays": "LBN",
+"lat": 33.98321,
+"lon": 35.747797,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/mzaar/mzrha/hoteldetail",
+"mail": "resort.icmzaar@ihg.com"
+},
+{
+"n": "InterContinental Phoenicia Beirut",
+"ville": "Beirut",
+"pays": "LBN",
+"lat": 33.900734,
+"lon": 35.49498,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/beirut/beyha/hoteldetail",
+"mail": "phoenicia@phoeniciabeirut.com"
+},
+{
+"n": "InterContinental Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.616217,
+"lon": 58.464539,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/muscat/mscha/hoteldetail",
+"mail": "rooms.icm@ihg.com"
+},
+{
+"n": "InterContinental Doha Beach & Spa",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.350698,
+"lon": 51.531514,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/doha/dohha/hoteldetail",
+"mail": "icdoha@ihg.com"
+},
+{
+"n": "InterContinental Al Ahsa",
+"ville": "Al Ahsa",
+"pays": "SAU",
+"lat": 25.388,
+"lon": 49.581599,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/al-ahsa/hofha/hoteldetail",
+"mail": "hofha.reservations@ihg.com"
+},
+{
+"n": "InterContinental Al Jubail",
+"ville": "Jubail",
+"pays": "SAU",
+"lat": 27.099126,
+"lon": 49.579947,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/al-jubail/dhahc/hoteldetail",
+"mail": "reservation.aljubail@ihg.com"
+},
+{
+"n": "InterContinental Al Khobar",
+"ville": "Khobar",
+"pays": "SAU",
+"lat": 26.303615,
+"lon": 50.211049,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/al-khobar/dhaha/hoteldetail",
+"mail": "reservation.icalkhobar@ihg.com"
+},
+{
+"n": "InterContinental Dar Al Tawhid Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.421031,
+"lon": 39.822831,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/makkah/qcahd/hoteldetail",
+"mail": "intercontinental.daraltawhid@ihg.com"
+},
+{
+"n": "InterContinental Durrat Al Riyadh Resort & Spa",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 25.000933,
+"lon": 46.510416,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/riyadh/ruhrr/hoteldetail",
+"mail": "hotel.icdurratalriyadh@ihg.com"
+},
+{
+"n": "InterContinental Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.515895,
+"lon": 39.155459,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jeddah/jedha/hoteldetail",
+"mail": "intercontinental.jeddah@ihg.com"
+},
+{
+"n": "InterContinental Dar Al Iman Madinah",
+"ville": "Medina",
+"pays": "SAU",
+"lat": 24.471403,
+"lon": 39.608829,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/madinah/medha/hoteldetail",
+"mail": "reservations.icdaraliman@ihg.com"
+},
+{
+"n": "InterContinental Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.668417,
+"lon": 46.690881,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/riyadh/ruhha/hoteldetail",
+"mail": "intercontinental.riyadh@ihg.com"
+},
+{
+"n": "InterContinental Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.457658,
+"lon": 54.328916,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/abu-dhabi/auhha/hoteldetail",
+"mail": "intercontinental.abudhabi@ihg.com"
+},
+{
+"n": "InterContinental Dubai Festival City",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.22332,
+"lon": 55.349767,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dubai/dxbhb/hoteldetail",
+"mail": "reservation.dfc@ihg.com"
+},
+{
+"n": "InterContinental Fujairah Resort",
+"ville": "Fujairah",
+"pays": "ARE",
+"lat": 25.504994,
+"lon": 56.362428,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/fujairah/fjrae/hoteldetail",
+"mail": "info.fjrae@ihg.com"
+},
+{
+"n": "InterContinental Ras Al Khaimah Resort and Spa",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.726613,
+"lon": 55.84713,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/ras-al-khaimah/rktha/hoteldetail",
+"mail": "info.rktha@ihg.com"
+},
+{
+"n": "InterContinental Residence Suites Dubai Festival City",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.231967,
+"lon": 55.346552,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dubai/dxbrs/hoteldetail",
+"mail": "reception.rsdfc@ihg.com"
+},
+{
+"n": "InterContinental Toronto Centre",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.6447,
+"lon": -79.3851,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/toronto/yyztc/hoteldetail",
+"mail": "resyyztc@ihg.com"
+},
+{
+"n": "InterContinental at Doral Miami",
+"ville": "Doral",
+"pays": "USA",
+"lat": 25.796928,
+"lon": -80.336955,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/doral/miahc/hoteldetail",
+"mail": "inter.mia@r-hr.com"
+},
+{
+"n": "InterContinental Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.353872,
+"lon": -71.05189,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/boston/bosha/hoteldetail",
+"mail": "icboston@ihg.com"
+},
+{
+"n": "InterContinental Buckhead Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.845923,
+"lon": -84.368102,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/atlanta/atlbh/hoteldetail",
+"mail": "icbsales@ihg.com"
+},
+{
+"n": "InterContinental Chicago Magnificent Mile",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.891076,
+"lon": -87.624124,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chicago/ordha/hoteldetail",
+"mail": "ordha.guestservice@ihg.com"
+},
+{
+"n": "InterContinental Cleveland",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.501052,
+"lon": -81.619287,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cleveland/cleha/hoteldetail",
+"mail": "clevelandconferencecenter@ihg.com"
+},
+{
+"n": "InterContinental Houston",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.707549,
+"lon": -95.404468,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/houston/houit/hoteldetail",
+"mail": "intercontinentalhouston@ihg.com"
+},
+{
+"n": "InterContinental Indianapolis",
+"ville": "Indianapolis",
+"pays": "USA",
+"lat": 39.768384,
+"lon": -86.158915,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/indianapolis/indmk/hoteldetail",
+"mail": "indmk.fdagents@ihg.com"
+},
+{
+"n": "InterContinental Kansas City at the Plaza",
+"ville": "Kansas City",
+"pays": "USA",
+"lat": 39.0405,
+"lon": -94.5919,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/kansas-city/mkcha/hoteldetail",
+"mail": "sales@kansascityic.com"
+},
+{
+"n": "InterContinental Los Angeles Downtown",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.050072,
+"lon": -118.259214,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/los-angeles/laxhc/hoteldetail"
+},
+{
+"n": "InterContinental Mark Hopkins San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.7916,
+"lon": -122.4104,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-francisco/sfoha/hoteldetail",
+"mail": "icmarkhopkins@ihg.com"
+},
+{
+"n": "InterContinental Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.772851,
+"lon": -80.185109,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/miami/miaha/hoteldetail",
+"mail": "icmiami@ihg.com"
+},
+{
+"n": "InterContinental Minneapolis - St. Paul Airport",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.879649,
+"lon": -93.201263,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/minneapolis/mspha/hoteldetail",
+"mail": "info@intercontinentalmsp.com"
+},
+{
+"n": "InterContinental New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.950096,
+"lon": -90.070425,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/new-orleans/msyha/hoteldetail",
+"mail": "msyha-isc@icneworleans.com"
+},
+{
+"n": "InterContinental New York Barclay",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.75544,
+"lon": -73.973728,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/new-york/nycha/hoteldetail",
+"mail": "barclay@ihg.com"
+},
+{
+"n": "InterContinental New York Times Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.758541,
+"lon": -73.988838,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/new-york/nychc/hoteldetail",
+"mail": "icnytsres@ihg.com"
+},
+{
+"n": "InterContinental Saint Paul Riverfront",
+"ville": "St. Paul",
+"pays": "USA",
+"lat": 44.944242,
+"lon": -93.092537,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/st-paul/mspsp/hoteldetail",
+"mail": "reservations@intercontinentalstp.com"
+},
+{
+"n": "InterContinental San Diego",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.716314,
+"lon": -117.171877,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-diego/sanhb/hoteldetail",
+"mail": "ic-sandiego@ihg.com"
+},
+{
+"n": "InterContinental San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.781705,
+"lon": -122.404681,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-francisco/sfohb/hoteldetail",
+"mail": "icsf@ihg.com"
+},
+{
+"n": "InterContinental Seattle Bellevue",
+"ville": "Bellevue",
+"pays": "USA",
+"lat": 47.61778,
+"lon": -122.20299,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/bellevue/seaha/hoteldetail",
+"mail": "info@icbellevue.com"
+},
+{
+"n": "InterContinental Suites Hotel Cleveland",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.5034,
+"lon": -81.6247,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cleveland/clehb/hoteldetail",
+"mail": "clevelandsuiteshotel@ihg.com"
+},
+{
+"n": "InterContinental The Clement Monterey",
+"ville": "Monterey",
+"pays": "USA",
+"lat": 36.616608,
+"lon": -121.900805,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/monterey/mryha/hoteldetail",
+"mail": "icreservation@pahotel.com"
+},
+{
+"n": "InterContinental The Willard Washington D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.896102,
+"lon": -77.031939,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/washington/washa/hoteldetail",
+"mail": "washington@ihg.com"
+},
+{
+"n": "InterContinental Washington D.C. - The Wharf",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.879376,
+"lon": -77.024796,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/washington/washc/hoteldetail",
+"mail": "washc.frontoffice@ihg.com"
+},
+{
+"n": "InterContinental Buenos Aires",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.6117,
+"lon": -58.377784,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/buenos-aires/bueha/hoteldetail",
+"mail": "bueha.reservas@ihg.com"
+},
+{
+"n": "InterContinental São Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.566072,
+"lon": -46.654043,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/sao-paulo/saoha/hoteldetail",
+"mail": "reception.saoha@ihg.com"
+},
+{
+"n": "InterContinental Santiago",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.41269,
+"lon": -70.602983,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/santiago/sclha/hoteldetail",
+"mail": "santiago@interconti.cl"
+},
+{
+"n": "InterContinental Cali",
+"ville": "Cali",
+"pays": "COL",
+"lat": 3.450323,
+"lon": -76.539339,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cali/cloha/hoteldetail",
+"mail": "caliconcierge@intercontinental.com"
+},
+{
+"n": "InterContinental Cartagena de Indias",
+"ville": "Cartagena",
+"pays": "COL",
+"lat": 10.400196,
+"lon": -75.559103,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/cartagena/ctgha/hoteldetail",
+"mail": "cartagena@ihg.com"
+},
+{
+"n": "InterContinental Medellín - Movich",
+"ville": "Medellín",
+"pays": "COL",
+"lat": 6.213663,
+"lon": -75.558203,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/medellin/mdeha/hoteldetail",
+"mail": "mdeha.reservas@ihg.com"
+},
+{
+"n": "InterContinental Real Lima Miraflores",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.132896,
+"lon": -77.029266,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lima/limha/hoteldetail",
+"mail": "reservas.limha@r-hr.com"
+}
+]
+}
