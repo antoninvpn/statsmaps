@@ -59,7 +59,7 @@ HOTELS = [
     ("Janu Turks & Caicos", "janu", CHANTIER, 2030, "Providenciales", "TCA", "~21.84", -72.29, JANU + "/janu-turks-and-caicos/", "reservations@janu.com"),
     ("Amancaya", "aman", CHANTIER, None, "Exuma", "BHS", "~23.44", -75.82, AMAN + "/amancaya", None),
     ("Amanera", "aman", REOUVERTURE, 2015, "Río San Juan", "DOM", 19.6782, -70.0182, AMAN + "/resorts/amanera", "amanera.res@aman.com"),
-    ("Amanvari", "aman", OUVERT, 2026, "Los Cabos", "MEX", 23.6094, -109.5883, AMAN + "/resorts/amanvari", "amanvari.res@aman.com"),
+    ("Amanvari", "aman", OUVERT, 2026, "Los Cabos", "MEX", 23.61055494754138, -109.60099733642303, AMAN + "/resorts/amanvari", "amanvari.res@aman.com"),
     # --- Europe ------------------------------------------------------------
     ("Aman Le Mélézin", "aman", OUVERT, 1992, "Courchevel", "FRA", 45.4129, 6.6362, AMAN + "/resorts/aman-le-melezin", "lemelezin@aman.com"),
     ("Aman Venice", "aman", OUVERT, 2013, "Venise", "ITA", 45.4368, 12.3320, AMAN + "/hotels/aman-venice", "amanvenice.res@aman.com"),
