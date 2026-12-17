@@ -1887,6 +1887,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--corinthia { height: 22px; padding: 5px 2px; }
 .ligne-hotel__logo--oetker { height: 22px; padding: 7px 2px; }
 .ligne-hotel__logo--chevalblanc { height: 22px; padding: 5px 2px; }
+.ligne-hotel__logo--langham { height: 22px; padding: 7px 2px; }
 .ligne-hotel__logo--ritzparis, .ligne-hotel__logo--ritzlondon, .ligne-hotel__logo--summerpalace { height: 22px; padding: 1px 0; }
 .ligne-hotel__logo--dorchester { flex-basis: 70px; width: 70px; padding: 0 2px; }
 .ligne-hotel__logo.est-chantier { box-shadow: 0 0 0 1.5px #E8833A; }
@@ -1921,6 +1922,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--corinthia { height: 36px; padding: 9px 3px; }
 .bulle-hotel__logo--oetker { height: 36px; padding: 12px 3px; }
 .bulle-hotel__logo--chevalblanc { height: 36px; padding: 9px 3px; }
+.bulle-hotel__logo--langham { height: 36px; padding: 12px 3px; }
 .bulle-hotel__logo--ritzparis, .bulle-hotel__logo--ritzlondon, .bulle-hotel__logo--summerpalace { height: 36px; padding: 3px; }
 .bulle-hotel__logo--dorchester { width: 130px; flex-basis: 130px; padding: 8px 6px; }
 .bulle-hotel__nom { font-weight: 700; font-size: 15px; }

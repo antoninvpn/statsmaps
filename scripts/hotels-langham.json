@@ -1,0 +1,279 @@
+{
+"source": "langhamhotels.com « Our destinations », 17/12/2026 : 14 hôtels The Langham et 4 Langham Place ouverts, 12 The Langham annoncés (« coming soon », Venise 2027). Cordis (autre marque du groupe) laissé de côté. Positions : fiche de chaque hôtel (données structurées), sinon OpenStreetMap ; projets sans adresse placés au centre de la ville (approché). E-mails : fiche de chaque hôtel. Année : Londres 1865 (site officiel).",
+"hotels": [
+{
+"n": "The Langham, London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5186,
+"lon": -0.1441,
+"url": "https://www.langhamhotels.com/en/the-langham/london/",
+"mail": "tllon.info@langhamhotels.com",
+"a": 1865
+},
+{
+"n": "The Langham, Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.29633,
+"lon": 114.17014,
+"url": "https://www.langhamhotels.com/en/the-langham/hong-kong/",
+"mail": "tlhkg.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Shanghai, Xintiandi",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.221,
+"lon": 121.474,
+"url": "https://www.langhamhotels.com/en/the-langham/shanghai/",
+"mail": "tlshx.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.5333,
+"lon": 114.133301,
+"url": "https://www.langhamhotels.com/en/the-langham/shenzhen/",
+"mail": "tlszx.reservation@langhamhotels.com"
+},
+{
+"n": "The Langham, Haikou",
+"ville": "Haikou",
+"pays": "CHN",
+"lat": 20.031573,
+"lon": 110.311685,
+"url": "https://www.langhamhotels.com/en/the-langham/haikou/",
+"mail": "tlhak.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Hefei",
+"ville": "Hefei",
+"pays": "CHN",
+"lat": 31.800844,
+"lon": 117.218698,
+"url": "https://www.langhamhotels.com/en/the-langham/hefei/",
+"mail": "tlhfe.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.227357,
+"lon": 106.806435,
+"url": "https://www.langhamhotels.com/en/the-langham/jakarta/",
+"mail": "tljkt.info@langhamhotels.com"
+},
+{
+"n": "The Langham, New York, Fifth Avenue",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.75005,
+"lon": -73.98339,
+"url": "https://www.langhamhotels.com/en/the-langham/new-york/",
+"mail": "tlnyc.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.3565,
+"lon": -71.054,
+"url": "https://www.langhamhotels.com/en/the-langham/boston/",
+"mail": "tlbos.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.888681,
+"lon": -87.627182,
+"url": "https://www.langhamhotels.com/en/the-langham/chicago/",
+"mail": "tlchi.info@langhamhotels.com"
+},
+{
+"n": "The Langham Huntington, Pasadena",
+"ville": "Pasadena",
+"pays": "USA",
+"lat": 34.121404,
+"lon": -118.133335,
+"url": "https://www.langhamhotels.com/en/the-langham/los-angeles/",
+"mail": "tllax.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Gold Coast",
+"ville": "Gold Coast",
+"pays": "AUS",
+"lat": -28.015,
+"lon": 153.43221,
+"url": "https://www.langhamhotels.com/en/the-langham/gold-coast/",
+"mail": "tlgdc.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.860475,
+"lon": 151.203454,
+"url": "https://www.langhamhotels.com/en/the-langham/sydney/",
+"mail": "tlsyd.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.820578,
+"lon": 144.96574,
+"url": "https://www.langhamhotels.com/en/the-langham/melbourne/",
+"mail": "tlmel.info@langhamhotels.com"
+},
+{
+"n": "Langham Place, Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.099473,
+"lon": 113.354591,
+"url": "https://www.langhamhotels.com/en/the-langham/guangzhou/",
+"mail": "lpcan.info@langhamhotels.com"
+},
+{
+"n": "Langham Place, Ningbo Culture Plaza",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.859311,
+"lon": 121.615165,
+"url": "https://www.langhamhotels.com/en/the-langham/ningbo/",
+"mail": "lpnbo.info@langhamhotels.com"
+},
+{
+"n": "Langham Place, Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.50875,
+"lon": 118.173765,
+"url": "https://www.langhamhotels.com/en/the-langham/xiamen/",
+"mail": "lpxia.info@langhamhotels.com"
+},
+{
+"n": "Langham Place, Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.088827,
+"lon": 112.90954,
+"url": "https://www.langhamhotels.com/en/the-langham/changsha/",
+"mail": "lpcsx.info@langhamhotels.com"
+},
+{
+"n": "The Langham, Venice",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.452271,
+"lon": 12.351771,
+"url": "https://www.langhamhotels.com/en/the-langham/venice/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The Langham, Custom House, Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.7262,
+"lon": 100.5136,
+"url": "https://www.langhamhotels.com/en/the-langham/bangkok/",
+"mail": "tlbnk.info@langhamhotels.com",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Foshan",
+"ville": "Foshan",
+"pays": "CHN",
+"lat": 23.0215,
+"lon": 113.1214,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.0603,
+"lon": 118.7969,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.6812,
+"lon": 139.7671,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Xiamen, Seaworld",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.4798,
+"lon": 118.0894,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.1478,
+"lon": 101.7068,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Jinan",
+"ville": "Jinan",
+"pays": "CHN",
+"lat": 36.6512,
+"lon": 117.1201,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Ningbo",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.8683,
+"lon": 121.544,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Diriyah",
+"ville": "Diriyah",
+"pays": "SAU",
+"lat": 24.734,
+"lon": 46.575,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.7879,
+"lon": -122.4075,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Langham, Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.6097,
+"lon": -122.3331,
+"e": "chantier",
+"approx": true
+}
+]
+}
