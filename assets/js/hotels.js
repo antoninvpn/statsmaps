@@ -106,7 +106,10 @@
   var donnees = null;          /* data/hotels/hotels.json */
   var hotelParId = {};
   var paysParIso = {};         /* "FRA" -> {fr, en, d (drapeau)} */
-  var marqueChoisie = "";      /* "", "aman" ou "janu" */
+  /* Les chaînes décochées dans la case « Chaînes » (Antonin, 17/12/2026) :
+     au départ, toutes sont cochées. */
+  var chainesCachees = {};
+  function montre(h) { return !chainesCachees[h.m]; }
   var bulle = null;
   var geoFrontieres = null;
 
@@ -297,7 +300,7 @@
     return {
       type: "FeatureCollection",
       features: donnees.hotels.filter(function (h) {
-        return !marqueChoisie || h.m === marqueChoisie;
+        return montre(h);
       }).map(function (h) {
         return {
           type: "Feature",
@@ -545,29 +548,68 @@
     retour: document.getElementById("retour"),
   };
 
+  /* La case « Chaînes » : un bouton qui déplie la liste des chaînes, chacune
+     avec sa case à cocher, son logo et son nombre d'hôtels. On coche celles
+     qu'on veut voir sur la carte et dans la liste (Antonin, 17/12/2026). */
+  var chainesOuvert = false;
   function fabriquerOnglets() {
-    panneau.onglets.innerHTML = "";
-    [["", t("hotels_toutes")]].concat(MARQUES.map(function (m) { return [m, CHAINES[m].nom]; }))
-      .forEach(function (o) {
+    var o = panneau.onglets;
+    o.className = "choix-chaines" + (chainesOuvert ? " est-ouvert" : "");
+    o.innerHTML = "";
+    var visibles = MARQUES.filter(function (m) { return !chainesCachees[m]; }).length;
+
+    var bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "choix-chaines__bouton";
+    bouton.setAttribute("aria-expanded", chainesOuvert ? "true" : "false");
+    bouton.innerHTML = '<span>' + echapper(t("hotels_chaines")) + '</span>' +
+      '<span class="choix-chaines__compte">' + (visibles === MARQUES.length ? echapper(t("hotels_toutes"))
+        : visibles + "/" + MARQUES.length) + '</span><span class="choix-chaines__fleche" aria-hidden="true">▾</span>';
+    bouton.addEventListener("click", function () { chainesOuvert = !chainesOuvert; fabriquerOnglets(); });
+    o.appendChild(bouton);
+    if (!chainesOuvert) return;
+
+    function changer() {
+      fabriquerOnglets();
+      dessinerListe();
+      if (carte && carte.getSource("hotels")) carte.getSource("hotels").setData(hotelsGeoJSON());
+    }
+    var tout = document.createElement("div");
+    tout.className = "choix-chaines__tout";
+    [["hotels_tout_cocher", false], ["hotels_tout_decocher", true]].forEach(function (x) {
       var b = document.createElement("button");
       b.type = "button";
-      b.className = "onglet";
-      b.textContent = o[1];
-      b.setAttribute("aria-selected", marqueChoisie === o[0] ? "true" : "false");
+      b.textContent = t(x[0]);
       b.addEventListener("click", function () {
-        marqueChoisie = o[0];
-        fabriquerOnglets();
-        dessinerListe();
-        if (carte && carte.getSource("hotels")) carte.getSource("hotels").setData(hotelsGeoJSON());
+        MARQUES.forEach(function (m) { chainesCachees[m] = x[1]; });
+        changer();
       });
-      panneau.onglets.appendChild(b);
+      tout.appendChild(b);
     });
+    o.appendChild(tout);
+
+    var ul = document.createElement("ul");
+    ul.className = "choix-chaines__liste";
+    MARQUES.forEach(function (m) {
+      var nb = donnees.hotels.filter(function (h) { return h.m === m; }).length;
+      var li = document.createElement("li");
+      li.innerHTML = '<label><input type="checkbox"' + (chainesCachees[m] ? "" : " checked") + '>' +
+        '<img class="ligne-hotel__logo ligne-hotel__logo--' + m + '" src="' + fichierDuLogo(m) + '" alt="">' +
+        '<span class="choix-chaines__nom">' + drapeauImage(CHAINES[m].d) + echapper(CHAINES[m].chaine || CHAINES[m].nom) + '</span>' +
+        '<span class="choix-chaines__nb">' + nb + '</span></label>';
+      li.querySelector("input").addEventListener("change", function (e) {
+        chainesCachees[m] = !e.target.checked;
+        changer();
+      });
+      ul.appendChild(li);
+    });
+    o.appendChild(ul);
   }
 
   function dessinerListe() {
     var cherche = sansAccents(panneau.recherche.value.trim());
     var liste = donnees.hotels.filter(function (h) {
-      if (marqueChoisie && h.m !== marqueChoisie) return false;
+      if (!montre(h)) return false;
       if (!cherche) return true;
       return sansAccents([h.n, villeDe(h), h.v && h.v.en, nomDuPays(h.iso),
                           (paysParIso[h.iso] || {}).en].join(" ")).indexOf(cherche) >= 0;
@@ -598,7 +640,7 @@
         .forEach(function (h) { panneau.liste.appendChild(ligneHotel(h)); });
     });
 
-    var n = donnees.hotels.filter(function (h) { return !marqueChoisie || h.m === marqueChoisie; });
+    var n = donnees.hotels.filter(montre);
     var ouverts = n.filter(function (h) { return h.e !== "chantier"; }).length;
     panneau.soustitre.textContent =
       t("hotels_compteur").replace("{n}", ouverts).replace("{c}", n.length - ouverts);

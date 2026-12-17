@@ -1947,8 +1947,31 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__groupe { display: inline; color: var(--texte-doux); font-size: 11px; }
 .bulle-hotel__sites a:hover { border-color: var(--accent); color: var(--accent); }
 .bulle-hotel__note { margin-top: 9px; font-size: 12px; color: var(--texte-doux); }
-/* Cinq onglets de marques : chacun sur une seule ligne. */
-body[data-indicateur="hotels"] .onglets--criteres .onglet { white-space: nowrap; padding: 5px 2px; }
-/* Huit onglets et plus : ils passent sur deux lignes plutôt que de déborder. */
-body[data-indicateur="hotels"] .onglets--criteres { flex-wrap: wrap; row-gap: 2px; }
-body[data-indicateur="hotels"] .onglets--criteres .onglet { flex: 1 0 30%; padding: 5px 2px; }
+/* La case « Chaînes » (à la place des onglets de marques, 17/12/2026). */
+.choix-chaines { margin: 9px 0 0; padding: 3px; background: var(--fond-doux); border-radius: 9px; }
+.choix-chaines__bouton {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  padding: 6px 9px; border: none; border-radius: 7px; background: var(--panneau);
+  box-shadow: var(--ombre); color: var(--texte); font: inherit; font-size: 13px; cursor: pointer;
+}
+.choix-chaines__compte { margin-left: auto; color: var(--texte-doux); font-size: 12px; }
+.choix-chaines__fleche { color: var(--texte-doux); transition: transform .15s; }
+.choix-chaines.est-ouvert .choix-chaines__fleche { transform: rotate(180deg); }
+.choix-chaines__tout { display: flex; gap: 4px; margin: 6px 2px 2px; }
+.choix-chaines__tout button {
+  flex: 1; padding: 4px 6px; border: none; border-radius: 6px; background: none;
+  color: var(--accent); font: inherit; font-size: 12px; cursor: pointer;
+}
+.choix-chaines__tout button:hover { background: var(--panneau); }
+.choix-chaines__liste { list-style: none; margin: 0; padding: 0 0 2px; max-height: 38vh; overflow-y: auto; }
+.choix-chaines__liste label {
+  display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 6px;
+  font-size: 12.5px; color: var(--texte); cursor: pointer;
+}
+.choix-chaines__liste label:hover { background: var(--panneau); }
+.choix-chaines__liste input { margin: 0; accent-color: var(--accent); }
+/* Même boîte pour tous les logos, quelle que soit la marque. */
+.choix-chaines__liste .ligne-hotel__logo[class] { flex: 0 0 46px; width: 46px; height: 22px; padding: 2px 3px; object-fit: contain; }
+.choix-chaines__nom { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.choix-chaines__nom .drapeau-img { width: 16px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 5px; }
+.choix-chaines__nb { color: var(--texte-doux); font-size: 11.5px; font-variant-numeric: tabular-nums; }
