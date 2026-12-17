@@ -1,5 +1,5 @@
 {
-"source": "ihg.com : page « Destinations » d'InterContinental et fiche de chaque hôtel (position, e-mail), 17/12/2026. Laissés de côté : un Holiday Inn Express et le Parisian Macao (marque « IC Alliance »).",
+"source": "ihg.com : page « Destinations » d'InterContinental et fiche de chaque hôtel (position, e-mail), 17/12/2026. Laissés de côté : un Holiday Inn Express et le Parisian Macao (marque « IC Alliance »). Ajouté à la main : l'InterContinental Kyiv, absent de la page « Destinations » mais bien sur ihg.com (fiche kbpha).",
 "hotels": [
 {
 "n": "InterContinental Crete",
@@ -2033,6 +2033,15 @@
 "lon": -77.029266,
 "url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lima/limha/hoteldetail",
 "mail": "reservas.limha@r-hr.com"
+},
+{
+"n": "InterContinental Kyiv",
+"ville": "Kyiv",
+"pays": "UKR",
+"lat": 50.455497,
+"lon": 30.519387,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/kiev/kbpha/hoteldetail",
+"mail": "Info@ickyiv.com"
 }
 ]
 }
