@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "independant"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
   var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace"];
@@ -83,6 +83,7 @@
     shangrila: { nom: "Shangri-La", d: "🇨🇳🇭🇰", proprio: [["🇨🇳🇭🇰", "Kerry Properties"]] },
     waldorf: { nom: "Waldorf Astoria", d: "🇺🇸", proprio: [["🇺🇸", "Hilton Worldwide"]] },
     mandarin: { nom: "Mandarin Oriental", d: "🇨🇳🇭🇰", proprio: [["🇨🇳🇭🇰", "Jardine Matheson Holdings Limited"]] },
+    corinthia: { nom: "Corinthia", d: "🇲🇹", proprio: [["🇲🇹", "Corinthia Group of Companies"]] },
     independant: { nom: "Indépendant", d: "", proprio: [] },
   };
 
@@ -719,7 +720,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

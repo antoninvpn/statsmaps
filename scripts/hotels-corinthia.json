@@ -1,0 +1,211 @@
+{
+"source": "corinthia.com « Découvrez les hôtels Corinthia » et menu « Destinations », 17/12/2026 : 11 hôtels ouverts et 10 projets (Maldives et Puglia viennent du menu). Le site ne donne pas de positions : OpenStreetMap (Nominatim) pour les hôtels ouverts, positions approchées pour les projets. E-mails : fiche de chaque hôtel. Années : Corinthia Palace 1968 (premier hôtel, site officiel), Tripoli 2003, Rome 2025.",
+"hotels": [
+{
+"n": "Corinthia London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.506532,
+"lon": -0.123897,
+"url": "https://www.corinthia.com/en-gb/london/",
+"mail": "london@corinthia.com"
+},
+{
+"n": "The Surrey, A Corinthia Hotel",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.774332,
+"lon": -73.964026,
+"url": "https://www.corinthia.com/en-gb/new-york/",
+"mail": "info.newyork@corinthia.com"
+},
+{
+"n": "Corinthia Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.902468,
+"lon": 12.478957,
+"url": "https://www.corinthia.com/en-gb/rome/",
+"mail": "reception.rome@corinthia.com",
+"a": 2025
+},
+{
+"n": "Corinthia Brussels",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.85124,
+"lon": 4.365301,
+"url": "https://www.corinthia.com/en-gb/brussels/",
+"mail": "brussels@corinthia.com"
+},
+{
+"n": "Corinthia Palace",
+"ville": "Attard",
+"pays": "MLT",
+"lat": 35.894043,
+"lon": 14.449159,
+"url": "https://www.corinthia.com/en-gb/palace/",
+"mail": "sananton.palace@corinthia.com",
+"a": 1968
+},
+{
+"n": "Corinthia Bucharest",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.434538,
+"lon": 26.097822,
+"url": "https://www.corinthia.com/en-gb/bucharest/",
+"mail": "bucharest@corinthia.com"
+},
+{
+"n": "Corinthia Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.738765,
+"lon": -9.16649,
+"url": "https://www.corinthia.com/en-gb/lisbon/",
+"mail": "lisbon@corinthia.com"
+},
+{
+"n": "Corinthia Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.502672,
+"lon": 19.066793,
+"url": "https://www.corinthia.com/en-gb/budapest/",
+"mail": "budapest@corinthia.com"
+},
+{
+"n": "Corinthia St Petersburg",
+"ville": "Saint Petersburg",
+"pays": "RUS",
+"lat": 59.931613,
+"lon": 30.350628,
+"url": "https://www.corinthia.com/en-gb/st-petersburg/"
+},
+{
+"n": "Corinthia St George's Bay",
+"ville": "St Julian's",
+"pays": "MLT",
+"lat": 35.928766,
+"lon": 14.490953,
+"url": "https://www.corinthia.com/en-gb/st-georges-bay/",
+"mail": "stgeorges@corinthia.com"
+},
+{
+"n": "Corinthia Tripoli",
+"ville": "Tripoli",
+"pays": "LBY",
+"lat": 32.897089,
+"lon": 13.170241,
+"url": "https://www.corinthia.com/en-gb/tripoli/",
+"mail": "reservations.tripoli@corinthia.com",
+"a": 2003
+},
+{
+"n": "Corinthia Gewan Island",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.356,
+"lon": 51.546,
+"url": "https://www.corinthia.com/en-gb/gewan-island/",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Corinthia Riyadh",
+"ville": "Diriyah",
+"pays": "SAU",
+"lat": 24.734,
+"lon": 46.575,
+"url": "https://www.corinthia.com/en-gb/riyadh/",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Corinthia Borgo di Perolla",
+"ville": "Massa Marittima",
+"pays": "ITA",
+"lat": 43.019133,
+"lon": 10.964257,
+"url": "https://www.corinthia.com/en-gb/borgo-di-perolla-tuscany/",
+"e": "chantier",
+"a": 2030,
+"approx": true
+},
+{
+"n": "Corinthia Lake Como",
+"ville": "Menaggio",
+"pays": "ITA",
+"lat": 46.019784,
+"lon": 9.238951,
+"url": "https://www.corinthia.com/en-gb/lake-como/",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Corinthia Oasis",
+"ville": "Mellieħa",
+"pays": "MLT",
+"lat": 35.931,
+"lon": 14.348,
+"url": "https://www.corinthia.com/en-gb/oasis/",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Corinthia Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.56,
+"lon": 104.06,
+"url": "https://www.corinthia.com/en-gb/chengdu/",
+"e": "chantier",
+"a": 2032,
+"approx": true
+},
+{
+"n": "Corinthia Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.2185,
+"lon": 55.2805,
+"url": "https://www.corinthia.com/en-gb/dubai/",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Corinthia Turks & Caicos",
+"ville": "Grace Bay",
+"pays": "TCA",
+"lat": 21.799767,
+"lon": -72.188725,
+"url": "https://www.corinthia.com/en-gb/turks-and-caicos/",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Corinthia Maldives",
+"ville": "Kaafu Atoll",
+"pays": "MDV",
+"lat": 4.3,
+"lon": 73.5,
+"url": "https://www.corinthia.com/en-gb/maldives/",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Corinthia Il Melograno, Puglia",
+"ville": "Monopoli",
+"pays": "ITA",
+"lat": 40.93,
+"lon": 17.27,
+"url": "https://www.corinthia.com/en-gb/puglia/",
+"e": "chantier",
+"approx": true
+}
+]
+}

@@ -204,6 +204,11 @@ WALDORF = os.path.join(RACINE, "scripts", "hotels-waldorf-astoria.json")
 # ouverts directement sous la marque.
 MANDARIN = os.path.join(RACINE, "scripts", "hotels-mandarin-oriental.json")
 
+# CORINTHIA (ajouté le 17/12/2026) : 11 hôtels ouverts et 10 projets de
+# corinthia.com. Le site ne donne pas de positions : OpenStreetMap pour les
+# hôtels ouverts, positions approchées pour les projets.
+CORINTHIA = os.path.join(RACINE, "scripts", "hotels-corinthia.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -258,11 +263,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Attard": "Attard", "St Julian's": "Saint-Julian's", "Saint Petersburg": "Saint-Pétersbourg", "Tripoli": "Tripoli", "Diriyah": "Diriyah", "Kaafu Atoll": "Atoll Kaafu", "Brussels": "Bruxelles",
     "Aswan": "Assouan", "Lucerne": "Lucerne", "Mallorca": "Majorque", "Desaru": "Desaru",
     "Platte Island": "Île Platte", "Jerusalem": "Jérusalem", "Puerto Morelos": "Puerto Morelos",
     "Ulaanbaatar": "Oulan-Bator", "Addu Atoll": "Atoll d'Addu", "Yanuca Island": "Île Yanuca", "Taipei": "Taipei",
