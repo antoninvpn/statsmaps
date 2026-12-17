@@ -157,7 +157,10 @@ CATEGORIES = [
                         "millionnaires",
                         "entreprises"]),
     ("demographie", "👥", ["population"]),
-    ("infrastructure", "🏗️", ["metro", "hotels"]),
+    ("infrastructure", "🏗️", ["metro"]),
+    # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
+    # passent depuis Infrastructure.
+    ("voyage", "🧳", ["hotels"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     ("armee", "🛡️", []),
 ]
@@ -301,7 +304,14 @@ LANGUES.append({
             "nom": "Infrastructure",
             "texte": "Les réseaux qui font tenir une ville et un pays.",
             "h1": "Les infrastructures du monde, en cartes.",
-            "intro": "Les métros du monde, ville par ville et ligne par ligne, dans leurs vraies couleurs, et les hôtels du monde, ouverts et en construction.",
+            "intro": "Les métros du monde, ville par ville et ligne par ligne, dans leurs vraies couleurs.",
+        },
+        "voyage": {
+            "slug": "voyage",
+            "nom": "Voyage",
+            "texte": "Où dormir dans le monde, et comment réserver.",
+            "h1": "Le voyage, en cartes.",
+            "intro": "Les hôtels du monde, ouverts et en construction, avec leur site officiel et les sites où les réserver.",
         },
         "politique": {
             "slug": "politique",
@@ -477,7 +487,14 @@ LANGUES.append({
             "nom": "Infrastructure",
             "texte": "The networks that hold a city and a country together.",
             "h1": "The world’s infrastructure, mapped.",
-            "intro": "The world’s metro systems, city by city and line by line, in their real colours, and the world’s hotels, open and under construction.",
+            "intro": "The world’s metro systems, city by city and line by line, in their real colours.",
+        },
+        "voyage": {
+            "slug": "travel",
+            "nom": "Travel",
+            "texte": "Where to stay around the world, and how to book.",
+            "h1": "Travel, mapped.",
+            "intro": "The world’s hotels, open and under construction, with their official website and the sites where you can book them.",
         },
         "politique": {
             "slug": "politics",
