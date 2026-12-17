@@ -1923,5 +1923,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   text-decoration: none;
   color: var(--texte);
 }
+.bulle-hotel__sites a { display: inline-flex; align-items: center; gap: 5px; }
+.bulle-hotel__sites .drapeau-img { width: 16px; height: 12px; border-radius: 2px; }
+.bulle-hotel__groupe { display: inline-flex; align-items: center; gap: 4px; color: var(--texte-doux); font-size: 11px; }
 .bulle-hotel__sites a:hover { border-color: var(--accent); color: var(--accent); }
 .bulle-hotel__note { margin-top: 9px; font-size: 12px; color: var(--texte-doux); }

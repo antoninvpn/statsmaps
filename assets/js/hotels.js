@@ -398,14 +398,25 @@
       ? "https://www.agoda.com/" + enAdresse(h.n) + "/hotel/" + enAdresse(ville) + "-" +
         code2(h.iso) + ".html"
       : "https://www.agoda.com/";
+    /* Dans l'ordre alphabétique, chacun précédé du drapeau du pays de son
+       siège (demande d'Antonin, 17/12/2026) : Agoda à Singapour, Booking.com
+       à Amsterdam, Expedia et Hotels.com (même groupe) à Seattle, Trip.com à
+       Shanghai. Agoda et Booking.com appartiennent à l'américain Booking
+       Holdings : on l'écrit entre parenthèses, avec son drapeau. Les drapeaux
+       sont les images du site (drapeaux.js), jamais des émojis. */
     return [
+      ["Agoda", agoda, "🇸🇬", ["🇺🇸", "Booking Holdings"]],
       ["Booking.com", "https://www.booking.com/searchresults.html?ss=" + q +
-        "&lang=" + (langue === "en" ? "en-gb" : langue)],
-      ["Agoda", agoda],
-      ["Trip.com", "https://www.trip.com/global-search/searchlist/search?keyword=" + qNom],
-      ["Expedia", "https://www.expedia.com/Hotel-Search?destination=" + q],
-      ["Hotels.com", "https://www.hotels.com/Hotel-Search?destination=" + q],
+        "&lang=" + (langue === "en" ? "en-gb" : langue), "🇳🇱",
+        ["🇺🇸", "Booking Holdings"]],
+      ["Expedia", "https://www.expedia.com/Hotel-Search?destination=" + q, "🇺🇸"],
+      ["Hotels.com", "https://www.hotels.com/Hotel-Search?destination=" + q, "🇺🇸"],
+      ["Trip.com", "https://www.trip.com/global-search/searchlist/search?keyword=" + qNom, "🇨🇳"],
     ];
+  }
+
+  function drapeauImage(emoji) {
+    return window.StatsMapsDrapeau ? window.StatsMapsDrapeau(emoji) : "";
   }
 
   function etatDe(h) {
@@ -440,7 +451,9 @@
         '<div class="bulle-hotel__sites">' +
         liensDeReservation(h).map(function (s) {
           return '<a href="' + echapper(s[1]) + '" target="_blank" rel="noopener">' +
-            echapper(s[0]) + '</a>';
+            drapeauImage(s[2]) + echapper(s[0]) +
+            (s[3] ? '<span class="bulle-hotel__groupe">(' + drapeauImage(s[3][0]) +
+              echapper(s[3][1]) + ')</span>' : "") + '</a>';
         }).join("") + '</div>';
     } else {
       html += '<div class="bulle-hotel__note">' + echapper(t("hotels_pas_encore")) + '</div>';
