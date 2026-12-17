@@ -437,6 +437,12 @@
         '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
           drapeauDuPays(h.iso) + '</span> ' + echapper(lieu) + '</div></div>' +
       '</div>' +
+      /* La chaîne, suisse (siège à Baar), et son propriétaire entre
+         parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
+      '<div class="bulle-hotel__chaine">' + echapper(t("hotels_chaine")) + " " +
+        drapeauImage("🇨🇭") + (h.m === "janu" ? "Janu" : "Aman") +
+        ' <span class="bulle-hotel__groupe">(' + drapeauImage("🇷🇺") +
+        'Vladislav Doronin)</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
         echapper(etatDe(h)) +
         (h.approx ? ' · ' + echapper(t("hotels_approx")) : "") + '</div>' +

@@ -1887,6 +1887,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__nom { font-weight: 700; font-size: 15px; }
 .bulle-hotel__lieu { color: var(--texte-doux); font-size: 12px; }
 .bulle-hotel__lieu .drapeau-img { width: 16px; height: 12px; vertical-align: -1px; }
+.bulle-hotel__chaine { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 12px; color: var(--texte-doux); margin-bottom: 4px; }
+.bulle-hotel__chaine .drapeau-img { width: 16px; height: 12px; border-radius: 2px; }
 .bulle-hotel__etat { color: var(--texte-doux); font-size: 12px; margin-bottom: 9px; }
 .bulle-hotel__etat.est-chantier { color: #c96a22; font-weight: 600; }
 .bulle-hotel__officiel {
