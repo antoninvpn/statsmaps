@@ -1,5 +1,5 @@
 {
-"source": "oetkerhotels.com/hotels, 17/12/2026 : 12 hôtels. Positions (liens de carte) et e-mails : fiche de chaque hôtel. Années : année d'ouverture de l'hôtel (Bristol 1925 et La Palma 1822 d'après le site).",
+"source": "oetkerhotels.com/hotels, 17/12/2026 : 12 hôtels. Positions (liens de carte) et e-mails : fiche de chaque hôtel. Années : année d'ouverture de l'hôtel (Bristol 1925 et La Palma 1822 d'après le site). Le Mas Bellevue : « Debuting June 2027 » sur sa fiche.",
 "hotels": [
 {
 "n": "The Vineta Hotel",
@@ -114,7 +114,9 @@
 "lat": 43.25682,
 "lon": 6.65121,
 "url": "https://www.oetkerhotels.com/hotels/le-mas-bellevue-saint-tropez/",
-"mail": "reservations.mbv@oetkerhotels.com"
+"mail": "reservations.mbv@oetkerhotels.com",
+"e": "chantier",
+"a": 2027
 }
 ]
 }
