@@ -400,8 +400,8 @@ LANGUES.append({
             "nav": "Hôtels", "nav_court": "Hôtels",
             "texte": "Les hôtels du monde, ouverts et en construction, avec de quoi les réserver.",
             "h1": "Carte des hôtels du monde",
-            "titre": "Carte des hôtels du monde — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental et Corinthia, ouverts et en construction | StatsMaps",
-            "description": "La carte des hôtels Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental et Corinthia dans le monde, plus le Ritz Paris et le Ritz London, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
+            "titre": "Carte des hôtels du monde — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia et Oetker Hotels, ouverts et en construction | StatsMaps",
+            "description": "La carte des hôtels Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia et Oetker Hotels dans le monde, plus le Ritz Paris et le Ritz London, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
         },
         "metro": {
             "slug": "metro",
@@ -579,8 +579,8 @@ LANGUES.append({
             "nav": "Hotels", "nav_court": "Hotels",
             "texte": "The world’s hotels, open and under construction, with links to book them.",
             "h1": "Map of the world’s hotels",
-            "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental and Corinthia, open and under construction | StatsMaps",
-            "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental and Corinthia hotels around the world, plus the Ritz Paris and the Ritz London, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
+            "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia and Oetker Hotels, open and under construction | StatsMaps",
+            "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia and Oetker hotels around the world, plus the Ritz Paris and the Ritz London, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
         },
         "metro": {
             "slug": "metro",

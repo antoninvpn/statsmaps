@@ -1,0 +1,120 @@
+{
+"source": "oetkerhotels.com/hotels, 17/12/2026 : 12 hôtels. Positions (liens de carte) et e-mails : fiche de chaque hôtel. Années : année d'ouverture de l'hôtel (Bristol 1925 et La Palma 1822 d'après le site).",
+"hotels": [
+{
+"n": "The Vineta Hotel",
+"ville": "Palm Beach",
+"pays": "USA",
+"lat": 26.70317,
+"lon": -80.0407,
+"url": "https://www.oetkerhotels.com/hotels/the-vineta-hotel/",
+"mail": "reservations.vineta@oetkerhotels.com"
+},
+{
+"n": "Brenners Park-Hotel & Spa",
+"ville": "Baden-Baden",
+"pays": "DEU",
+"lat": 48.75605,
+"lon": 8.240007,
+"url": "https://www.oetkerhotels.com/hotels/brenners-park-hotel-spa/",
+"mail": "reservations.brenners@oetkerhotels.com",
+"a": 1872
+},
+{
+"n": "Hotel La Palma",
+"ville": "Capri",
+"pays": "ITA",
+"lat": 40.55036,
+"lon": 14.24366,
+"url": "https://www.oetkerhotels.com/hotels/hotel-la-palma/",
+"mail": "reservations.lpa@oetkerhotels.com",
+"a": 1822
+},
+{
+"n": "Château Saint-Martin & Spa",
+"ville": "Vence",
+"pays": "FRA",
+"lat": 43.73099,
+"lon": 7.106221,
+"url": "https://www.oetkerhotels.com/hotels/chateau-saint-martin/",
+"mail": "reservations.csm@oetkerhotels.com"
+},
+{
+"n": "Le Bristol Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.87199,
+"lon": 2.314957,
+"url": "https://www.oetkerhotels.com/hotels/le-bristol-paris/",
+"mail": "reservations.lebristolparis@oetkerhotels.com",
+"a": 1925
+},
+{
+"n": "The Lanesborough",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.50315,
+"lon": -0.15359,
+"url": "https://www.oetkerhotels.com/hotels/the-lanesborough/",
+"mail": "reservations@lanesborough.com",
+"a": 1991
+},
+{
+"n": "L'Apogée Courchevel",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.41124,
+"lon": 6.632575,
+"url": "https://www.oetkerhotels.com/hotels/lapogee-courchevel/",
+"mail": "reservations.apg@oetkerhotels.com",
+"a": 2013
+},
+{
+"n": "Jumby Bay Island",
+"ville": "Long Island",
+"pays": "ATG",
+"lat": 17.154438,
+"lon": -61.760075,
+"url": "https://www.oetkerhotels.com/hotels/jumby-bay-island/",
+"mail": "jumbybay@oetkerhotels.com"
+},
+{
+"n": "Eden Rock - St Barths",
+"ville": "Saint-Jean",
+"pays": "BLM",
+"lat": 17.90508,
+"lon": -62.8374,
+"url": "https://www.oetkerhotels.com/hotels/eden-rock-st-barths/",
+"mail": "reservations.edenrock@oetkerhotels.com"
+},
+{
+"n": "Palácio Tangará",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.632,
+"lon": -46.7226,
+"url": "https://www.oetkerhotels.com/hotels/palacio-tangara/",
+"mail": "reservas.tangara@oetkerhotels.com",
+"a": 2017
+},
+{
+"n": "Hotel du Cap-Eden-Roc",
+"ville": "Antibes",
+"pays": "FRA",
+"lat": 43.54799,
+"lon": 7.121468,
+"url": "https://www.oetkerhotels.com/hotels/hotel-du-cap-eden-roc/",
+"mail": "reservations.hdcer@oetkerhotels.com",
+"a": 1870
+},
+{
+"n": "Le Mas Bellevue Saint-Tropez",
+"ville": "Saint-Tropez",
+"pays": "FRA",
+"lat": 43.25682,
+"lon": 6.65121,
+"url": "https://www.oetkerhotels.com/hotels/le-mas-bellevue-saint-tropez/",
+"mail": "reservations.mbv@oetkerhotels.com"
+}
+]
+}

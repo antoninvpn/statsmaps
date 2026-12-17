@@ -148,6 +148,7 @@ HOTELS = [
 # Les pays que data/pays.json ne connaît pas (territoires sans fond de carte à
 # eux) : leur nom et leur drapeau, écrits ici.
 PAYS_EN_PLUS = {
+    "BLM": {"fr": "Saint-Barthélemy", "en": "Saint Barthélemy", "d": "🇫🇷"},
     "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧"},
     "AIA": {"fr": "Anguilla", "en": "Anguilla", "d": "🇬🇧"},
     "MAF": {"fr": "Saint-Martin", "en": "Saint Martin", "d": "🇫🇷"},
@@ -209,6 +210,10 @@ MANDARIN = os.path.join(RACINE, "scripts", "hotels-mandarin-oriental.json")
 # hôtels ouverts, positions approchées pour les projets.
 CORINTHIA = os.path.join(RACINE, "scripts", "hotels-corinthia.json")
 
+# OETKER HOTELS (ajouté le 17/12/2026) : les 12 hôtels de oetkerhotels.com,
+# position (lien de carte) et e-mail lus sur la fiche de chaque hôtel.
+OETKER = os.path.join(RACINE, "scripts", "hotels-oetker.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -263,7 +268,7 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
