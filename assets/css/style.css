@@ -1841,3 +1841,87 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .dirigeant__bulle .popup__detail { line-height: 1.4; }
 .dirigeant__credit { margin-top: 9px; font-size: 10px; line-height: 1.35; color: var(--texte-tres-doux); }
 .dirigeant__credit a { color: inherit; text-decoration: underline; }
+
+/* --- La carte des hôtels (assets/js/hotels.js) ---------------------------- */
+
+/* Les pays de la liste sont des titres : on n'y clique pas. */
+.classement .classement__pays--titre { cursor: default; font-weight: 600; }
+.classement .classement__pays--titre:hover { background: none; }
+.classement .classement__pays--titre .valeur { color: var(--texte-tres-doux); font-weight: 400; }
+
+.classement .ligne-hotel { padding-left: 18px; gap: 10px; }
+[dir="rtl"] .classement .ligne-hotel { padding-left: 15px; padding-right: 18px; }
+.classement .ligne-hotel .nom { display: flex; flex-direction: column; color: var(--texte); }
+.classement .ligne-hotel .nom small { color: var(--texte-doux); font-size: 11px; }
+.classement .ligne-hotel .valeur { font-size: 11px; color: var(--texte-doux); }
+.classement .ligne-hotel .valeur.est-chantier { color: #c96a22; font-weight: 600; }
+[data-theme="dark"] .classement .ligne-hotel .valeur.est-chantier { color: #e8934a; }
+
+/* Le logo de la marque, en petit : « AMAN » en largeur, le « J » de Janu. */
+.ligne-hotel__logo {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 12px;
+  object-fit: contain;
+  padding: 3px 0;
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--bordure);
+}
+.ligne-hotel__logo--janu { height: 18px; padding: 0; }
+.ligne-hotel__logo.est-chantier { box-shadow: 0 0 0 1.5px #E8833A; }
+
+/* La bulle d'un hôtel : de quoi réserver. */
+.bulle-hotel { font-size: 13px; line-height: 1.35; min-width: 230px; }
+.bulle-hotel__entete { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; padding-inline-end: 14px; }
+/* Sur une pastille blanche : les logos sont noirs, et la bulle est sombre en
+   thème sombre. */
+.bulle-hotel__logo {
+  width: 46px; height: 28px; flex: 0 0 46px;
+  object-fit: contain; padding: 8px 5px;
+  background: #fff; border-radius: 6px;
+  box-shadow: 0 0 0 1px var(--bordure);
+  box-sizing: border-box;
+}
+.bulle-hotel__logo--janu { padding: 3px; }
+.bulle-hotel__nom { font-weight: 700; font-size: 15px; }
+.bulle-hotel__lieu { color: var(--texte-doux); font-size: 12px; }
+.bulle-hotel__lieu .drapeau-img { width: 16px; height: 12px; vertical-align: -1px; }
+.bulle-hotel__etat { color: var(--texte-doux); font-size: 12px; margin-bottom: 9px; }
+.bulle-hotel__etat.est-chantier { color: #c96a22; font-weight: 600; }
+.bulle-hotel__officiel {
+  display: block;
+  text-align: center;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--texte);
+  color: var(--fond) !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+.bulle-hotel__officiel:hover { opacity: 0.85; }
+.bulle-hotel__mail {
+  display: block;
+  margin-top: 6px;
+  text-align: center;
+  font-size: 12px;
+  word-break: break-all;
+}
+.bulle-hotel__titre {
+  margin: 10px 0 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--texte-tres-doux);
+}
+.bulle-hotel__sites { display: flex; flex-wrap: wrap; gap: 5px; }
+.bulle-hotel__sites a {
+  padding: 4px 8px;
+  border: 1px solid var(--bordure);
+  border-radius: 999px;
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--texte);
+}
+.bulle-hotel__sites a:hover { border-color: var(--accent); color: var(--accent); }
+.bulle-hotel__note { margin-top: 9px; font-size: 12px; color: var(--texte-doux); }

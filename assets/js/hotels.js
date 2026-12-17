@@ -1,0 +1,624 @@
+/* ==========================================================================
+   hotels.js — le moteur de la carte des hôtels (rubrique Infrastructure).
+
+   Pour commencer, les hôtels des marques AMAN et JANU, ouverts et en
+   construction (data/hotels/hotels.json, écrit par scripts/build_hotels.py).
+
+   Chaque hôtel est marqué par le LOGO DE SA MARQUE sur une tuile blanche :
+   « AMAN » ou le « J » de Janu, en noir s'il est ouvert, en ORANGE s'il est
+   en construction (le orange des chantiers de la carte des métros).
+
+   LA CARTE SERT À RÉSERVER (demande d'Antonin, 17/12/2026) : un clic sur un
+   hôtel ouvre une bulle avec son site officiel, son adresse e-mail, et les
+   grands sites de réservation (Booking.com, Agoda, Trip.com, Expedia,
+   Hotels.com), qui s'ouvrent sur la recherche de cet hôtel.
+
+   Le fond est le même que celui des métros : photo satellite (Esri) ou plan
+   (OpenFreeMap), au choix du visiteur (interrupteur en bas à droite).
+
+   Déroulé du fichier :
+     1. Réglages et petits outils
+     2. Le fond de carte
+     3. La carte et ses logos
+     4. La bulle d'un hôtel (les liens de réservation)
+     5. Le panneau de gauche (la liste)
+     6. Démarrage
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  /* --- 1. Réglages et petits outils ---------------------------------------- */
+
+  var COULEUR_CHANTIER = "#E8833A";
+  var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
+  var ZOOM_HOTEL = 13;         /* le zoom auquel on arrive sur un hôtel */
+
+  var corps = document.body;
+  var langue = corps.getAttribute("data-langue") || "fr";
+  var base = corps.getAttribute("data-base") || "./";
+  var tousLesTextes = window.StatsMapsTextes || {};
+  var textes = tousLesTextes[langue] || tousLesTextes.fr || {};
+
+  function t(clef) {
+    return textes[clef] !== undefined ? textes[clef] : clef;
+  }
+
+  function echapper(texte) {
+    return String(texte === null || texte === undefined ? "" : texte)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function sansAccents(texte) {
+    return String(texte || "").normalize("NFD")
+      .replace(/[̀-ͯ]/g, "").toLowerCase();
+  }
+
+  function couleurCSS(nom) {
+    return getComputedStyle(document.documentElement).getPropertyValue(nom).trim();
+  }
+
+  function charger(chemin) {
+    return fetch(base + chemin, { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(chemin + " : " + r.status);
+      return r.json();
+    });
+  }
+
+  var carte = null;
+  var donnees = null;          /* data/hotels/hotels.json */
+  var hotelParId = {};
+  var paysParIso = {};         /* "FRA" -> {fr, en, d (drapeau)} */
+  var marqueChoisie = "";      /* "", "aman" ou "janu" */
+  var bulle = null;
+  var geoFrontieres = null;
+
+  function nomDuPays(iso) {
+    var p = paysParIso[iso] || {};
+    return p[langue] || p.en || iso;
+  }
+
+  function drapeauDuPays(iso) {
+    return window.StatsMapsDrapeau ? window.StatsMapsDrapeau((paysParIso[iso] || {}).d) : "";
+  }
+
+  function villeDe(h) {
+    return h.v ? (h.v[langue] || h.v.en || h.v.fr) : "";
+  }
+
+  /* --- 2. Le fond de carte (mêmes règles que metro.js) --------------------- */
+
+  var STYLE_PLAN = "https://tiles.openfreemap.org/styles/liberty";
+
+  var TERRITOIRES_SANS_NOM = ["Western Sahara", "Somaliland", "Northern Cyprus",
+    "Turkish Republic of Northern Cyprus", "Sahrawi Arab Democratic Republic"];
+
+  /* Les toponymes choisis par Antonin (voir metro.js). */
+  var NOMS_CORRIGES = {
+    fr: {
+      "Kyiv": "Kyiv", "Odesa": "Odesa", "Mumbai": "Mumbai", "Chennai": "Chennai",
+      "Kolkata": "Kolkata", "Kochi": "Kochi", "Cochin": "Kochi", "Busan": "Busan",
+      "Guangzhou": "Guangzhou", "Belarus": "Bélarus", "Czechia": "Tchéquie",
+      "Czech Republic": "Tchéquie",
+    },
+    de: { "Guangzhou": "Guangzhou" }, es: { "Guangzhou": "Guangzhou" },
+    it: { "Guangzhou": "Guangzhou" }, pt: { "Guangzhou": "Guangzhou" },
+    pl: { "Guangzhou": "Guangzhou" }, tr: { "Guangzhou": "Guangzhou" },
+  };
+
+  function nomDansLaLangue(expression) {
+    if (Array.isArray(expression)) {
+      if (expression[0] === "get" && expression[1] === "name:latin") {
+        var nom = ["coalesce", ["get", "name:" + langue], ["get", "name:latin"]];
+        var corriges = NOMS_CORRIGES[langue];
+        if (!corriges) return nom;
+        var match = ["match", ["get", "name:en"]];
+        Object.keys(corriges).forEach(function (en) { match.push(en, corriges[en]); });
+        match.push(nom);
+        return match;
+      }
+      return expression.map(nomDansLaLangue);
+    }
+    return expression;
+  }
+
+  var fonds = {};
+  function telechargerFond() {
+    var veut = !window.StatsMapsSatellite || window.StatsMapsSatellite.veutLeSatellite();
+    var cle = veut ? "satellite" : "plan";
+    if (!fonds[cle]) {
+      var satellite = window.StatsMapsSatellite && veut
+        ? window.StatsMapsSatellite.telecharger(langue, true)
+        : Promise.reject(new Error("plan choisi"));
+      fonds[cle] = satellite
+        .catch(function (e) {
+          if (veut) console.warn("[StatsMaps] satellite :", e.message);
+          return fetch(STYLE_PLAN).then(function (r) {
+            if (!r.ok) throw new Error(STYLE_PLAN + " : " + r.status);
+            return r.json();
+          });
+        })
+        .catch(function (e) {
+          console.error("[StatsMaps] fond de carte :", e);
+          return null;
+        });
+    }
+    return fonds[cle];
+  }
+
+  var fondActuel = null;
+  function fabriquerFond(fond) {
+    fondActuel = fond;
+    if (!fond) {
+      return { version: 8, name: "StatsMaps", sources: {},
+        layers: [{ id: "mer", type: "background",
+                   paint: { "background-color": couleurCSS("--fond-carte") } }] };
+    }
+    var style = JSON.parse(JSON.stringify(fond));
+    delete style.satellite;
+    style.layers = style.layers.filter(function (couche) {
+      return couche["source-layer"] !== "boundary";
+    }).map(function (couche) {
+      if (couche.layout && couche.layout["text-field"]) {
+        couche.layout["text-field"] = nomDansLaLangue(couche.layout["text-field"]);
+      }
+      if (couche["source-layer"] === "place") {
+        var sans = ["!", ["in", ["coalesce", ["get", "name:en"], ""],
+                         ["literal", TERRITOIRES_SANS_NOM]]];
+        couche.filter = couche.filter ? ["all", couche.filter, sans] : sans;
+      }
+      return couche;
+    });
+    return style;
+  }
+
+  function margesDuCadrage() {
+    var large = window.innerWidth > 860;
+    var place = large ? 340 : 24;
+    var rtl = document.documentElement.dir === "rtl";
+    return { top: 24, right: rtl ? place : 24, bottom: large ? 90 : 120, left: rtl ? 24 : place };
+  }
+
+  /* --- 3. La carte et ses logos -------------------------------------------- */
+
+  /* Les deux logos, chargés une fois (des SVG : nets à toutes les tailles). */
+  var logos = {};
+  function chargerLogo(marque) {
+    return new Promise(function (ok) {
+      var image = new Image();
+      image.onload = function () { logos[marque] = image; ok(); };
+      image.onerror = function () { ok(); };
+      image.src = base + "data/hotels/logos/" + marque + ".svg";
+    });
+  }
+
+  /* La tuile d'un hôtel : le logo de sa marque sur un carré blanc aux coins
+     arrondis, en noir (ouvert) ou en orange (en construction). Dessinée deux
+     fois plus grande qu'affichée, pour rester nette sur un écran Retina. */
+  function dessinerTuile(marque, chantier) {
+    var image = logos[marque];
+    var H = TAILLE_LOGO, marge = 5, rayon = 10, interieur = 9;
+    var rapport = image ? image.width / image.height : 1;
+    /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
+    var hLogo = marque === "janu" ? H - 2 * marge - 6 : (H - 2 * marge - 2 * interieur) * 0.62;
+    var L = Math.round(Math.max(H, hLogo * rapport + 2 * marge + 2 * interieur));
+    var toile = document.createElement("canvas");
+    toile.width = L;
+    toile.height = H;
+    var c = toile.getContext("2d");
+    var x0 = marge, y0 = marge, x1 = L - marge, y1 = H - marge;
+    c.beginPath();
+    c.moveTo(x0 + rayon, y0);
+    c.arcTo(x1, y0, x1, y1, rayon);
+    c.arcTo(x1, y1, x0, y1, rayon);
+    c.arcTo(x0, y1, x0, y0, rayon);
+    c.arcTo(x0, y0, x1, y0, rayon);
+    c.closePath();
+    c.shadowColor = "rgba(0, 0, 0, 0.35)";
+    c.shadowBlur = 4;
+    c.shadowOffsetY = 1;
+    c.fillStyle = "#ffffff";
+    c.fill();
+    c.shadowColor = "transparent";
+    if (chantier) {
+      c.lineWidth = 3;
+      c.strokeStyle = COULEUR_CHANTIER;
+      c.stroke();
+    }
+    if (image) {
+      var l = hLogo * rapport, h = hLogo;
+      /* Le logo est peint dans sa couleur sur une petite toile à part : on
+         garde sa forme et on remplace le noir par l'orange des chantiers. */
+      var calque = document.createElement("canvas");
+      calque.width = Math.ceil(l);
+      calque.height = Math.ceil(h);
+      var cc = calque.getContext("2d");
+      cc.drawImage(image, 0, 0, l, h);
+      cc.globalCompositeOperation = "source-in";
+      cc.fillStyle = chantier ? COULEUR_CHANTIER : "#16191d";
+      cc.fillRect(0, 0, l, h);
+      c.drawImage(calque, (L - l) / 2, (H - h) / 2);
+    }
+    return c.getImageData(0, 0, L, H);
+  }
+
+  function ajouterImages() {
+    ["aman", "janu"].forEach(function (marque) {
+      [false, true].forEach(function (chantier) {
+        var id = "hotel-" + marque + (chantier ? "-chantier" : "");
+        if (!carte.hasImage(id)) carte.addImage(id, dessinerTuile(marque, chantier), { pixelRatio: 2 });
+      });
+    });
+  }
+
+  function hotelsGeoJSON() {
+    return {
+      type: "FeatureCollection",
+      features: donnees.hotels.filter(function (h) {
+        return !marqueChoisie || h.m === marqueChoisie;
+      }).map(function (h) {
+        return {
+          type: "Feature",
+          properties: {
+            id: h.id,
+            image: "hotel-" + h.m + (h.e === "chantier" ? "-chantier" : ""),
+            /* Les hôtels ouverts passent devant ceux en construction. */
+            ordre: h.e === "chantier" ? 1 : 0,
+          },
+          geometry: { type: "Point", coordinates: [h.lon, h.lat] },
+        };
+      }),
+    };
+  }
+
+  function ajouterCouches() {
+    var satellite = !!(fondActuel && fondActuel.satellite);
+    ajouterImages();
+    if (geoFrontieres) {
+      carte.addSource("frontieres", { type: "geojson", data: geoFrontieres });
+      carte.addLayer({
+        id: "pays-contour", type: "line", source: "frontieres",
+        paint: {
+          "line-color": satellite ? "rgba(255, 255, 255, 0.75)" : "#7d8699",
+          "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 6, 1.3, 12, 2],
+          "line-opacity": ["interpolate", ["linear"], ["zoom"], 1, 0.9, 12, 0.75],
+        },
+      });
+    }
+    carte.addSource("hotels", { type: "geojson", data: hotelsGeoJSON() });
+    carte.addLayer({
+      id: "hotels", type: "symbol", source: "hotels",
+      layout: {
+        "icon-image": ["get", "image"],
+        "icon-size": ["interpolate", ["linear"], ["zoom"], 0.5, 0.55, 4, 0.75, 8, 1],
+        /* Toujours tous visibles, même serrés (Bali, Tokyo) : on vient ici
+           pour trouver un hôtel, aucun ne doit disparaître. */
+        "icon-allow-overlap": true,
+        "symbol-sort-key": ["get", "ordre"],
+      },
+    });
+    if (window.StatsMapsFrontieres && fondActuel && geoFrontieres) {
+      window.StatsMapsFrontieres.poser(carte, "hotels");
+    }
+  }
+
+  function construireCarte(fond) {
+    carte = new maplibregl.Map({
+      container: "carte",
+      style: fabriquerFond(fond),
+      bounds: [[-150, -40], [160, 60]],
+      fitBoundsOptions: { padding: margesDuCadrage() },
+      minZoom: 0.5,
+      maxZoom: 17,
+      attributionControl: false,
+      dragRotate: false,
+      pitchWithRotate: false,
+    });
+    carte.touchZoomRotate.disableRotation();
+
+    var boite = document.getElementById("carte");
+    boite.classList.add("en-attente");
+    var montrer = function () { boite.classList.remove("en-attente"); };
+    carte.once("idle", montrer);
+    setTimeout(montrer, 4000);
+
+    carte.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+    carte.addControl(new maplibregl.AttributionControl({
+      compact: true,
+      customAttribution:
+        '<a href="https://www.naturalearthdata.com/">Natural Earth</a> · ' +
+        '<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
+        '<a href="https://www.wikidata.org/">Wikidata</a>',
+    }), "bottom-right");
+
+    carte.on("error", function (e) {
+      console.error("[StatsMaps] carte :", (e && e.error && e.error.message) || e);
+    });
+
+    carte.on("load", function () {
+      if (window.StatsMapsSatellite) {
+        window.StatsMapsSatellite.ajouterMention();
+        window.StatsMapsSatellite.ajouterInterrupteur(
+          { titre: t("fond_titre"), satellite: t("fond_satellite"), plan: t("fond_plan") },
+          changerDeFond);
+        window.StatsMapsSatellite.montrerFond(!!(fond && fond.satellite));
+      }
+      ajouterCouches();
+    });
+
+    carte.on("mouseenter", "hotels", function () { carte.getCanvas().style.cursor = "pointer"; });
+    carte.on("mouseleave", "hotels", function () { carte.getCanvas().style.cursor = ""; });
+    carte.on("click", "hotels", function (e) {
+      var f = e.features && e.features[0];
+      if (f) ouvrirHotel(f.properties.id, false);
+    });
+  }
+
+  /* Satellite ou plan : le nouveau fond efface les couches, on les repose. */
+  function changerDeFond() {
+    if (!carte) return;
+    telechargerFond().then(function (fond) {
+      carte.once("style.load", ajouterCouches);
+      carte.setStyle(fabriquerFond(fond), { diff: false });
+      if (window.StatsMapsSatellite) window.StatsMapsSatellite.montrerFond(!!(fond && fond.satellite));
+    });
+  }
+
+  /* --- 4. La bulle d'un hôtel (les liens de réservation) ------------------- */
+
+  /* « aman-tokyo », « luang-prabang » : un nom écrit comme dans une adresse. */
+  function enAdresse(texte) {
+    return sansAccents(texte).replace(/&/g, " ").replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+  }
+
+  /* Le code du pays à deux lettres (« jp »), lu dans son drapeau (🇯🇵). */
+  function code2(iso) {
+    var lettres = Array.from((paysParIso[iso] || {}).d || "");
+    if (lettres.length < 2) return "";
+    return String.fromCharCode(97 + lettres[0].codePointAt(0) - 0x1f1e6,
+                               97 + lettres[1].codePointAt(0) - 0x1f1e6);
+  }
+
+  /* Les sites de réservation, ouverts sur la recherche de l'hôtel par son nom
+     et sa ville : aucun ne donne d'adresse fixe par hôtel sans inscription à
+     son programme de partenaires.
+     ATTENTION (vérifié le 17/12/2026) : Aman vend surtout en direct, et ses
+     hôtels manquent souvent sur ces sites. Booking.com, Expedia et Hotels.com
+     montrent alors les hôtels de la ville. Agoda n'a pas de recherche par
+     nom : on vise l'adresse de la page de l'hôtel, et Agoda retombe sur les
+     hôtels de la ville s'il ne le vend pas. Trip.com passe par sa recherche
+     générale (sa recherche d'hôtels ne trouve rien par le nom). */
+  function liensDeReservation(h) {
+    var ville = h.v ? (h.v.en || h.v.fr) : "";
+    var q = encodeURIComponent(h.n + (ville ? " " + ville : ""));
+    var qNom = encodeURIComponent(h.n);
+    var agoda = ville && code2(h.iso)
+      ? "https://www.agoda.com/" + enAdresse(h.n) + "/hotel/" + enAdresse(ville) + "-" +
+        code2(h.iso) + ".html"
+      : "https://www.agoda.com/";
+    return [
+      ["Booking.com", "https://www.booking.com/searchresults.html?ss=" + q +
+        "&lang=" + (langue === "en" ? "en-gb" : langue)],
+      ["Agoda", agoda],
+      ["Trip.com", "https://www.trip.com/global-search/searchlist/search?keyword=" + qNom],
+      ["Expedia", "https://www.expedia.com/Hotel-Search?destination=" + q],
+      ["Hotels.com", "https://www.hotels.com/Hotel-Search?destination=" + q],
+    ];
+  }
+
+  function etatDe(h) {
+    if (h.e === "chantier") {
+      return h.a ? t("hotels_prevu").replace("{annee}", h.a) : t("hotels_chantier_sans_date");
+    }
+    if (h.e === "reouverture") return t("hotels_reouverture");
+    return h.a ? t("hotels_ouvert_en").replace("{annee}", h.a) : "";
+  }
+
+  function contenuDeLaBulle(h) {
+    var lieu = [villeDe(h), nomDuPays(h.iso)].filter(Boolean).join(", ");
+    var html = '<div class="bulle-hotel">' +
+      '<div class="bulle-hotel__entete">' +
+        '<img class="bulle-hotel__logo bulle-hotel__logo--' + h.m + '" src="' + base +
+          'data/hotels/logos/' + h.m + '.svg" alt="' + (h.m === "janu" ? "Janu" : "Aman") + '">' +
+        '<div><div class="bulle-hotel__nom">' + echapper(h.n) + '</div>' +
+        '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
+          drapeauDuPays(h.iso) + '</span> ' + echapper(lieu) + '</div></div>' +
+      '</div>' +
+      '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
+        echapper(etatDe(h)) +
+        (h.approx ? ' · ' + echapper(t("hotels_approx")) : "") + '</div>' +
+      '<a class="bulle-hotel__officiel" href="' + echapper(h.url) +
+        '" target="_blank" rel="noopener">' + echapper(t("hotels_site_officiel")) + ' ↗</a>';
+    if (h.mail) {
+      html += '<a class="bulle-hotel__mail" href="mailto:' + echapper(h.mail) + '">✉ ' +
+        echapper(h.mail) + '</a>';
+    }
+    if (h.e !== "chantier") {
+      html += '<div class="bulle-hotel__titre">' + echapper(t("hotels_reserver_sur")) + '</div>' +
+        '<div class="bulle-hotel__sites">' +
+        liensDeReservation(h).map(function (s) {
+          return '<a href="' + echapper(s[1]) + '" target="_blank" rel="noopener">' +
+            echapper(s[0]) + '</a>';
+        }).join("") + '</div>';
+    } else {
+      html += '<div class="bulle-hotel__note">' + echapper(t("hotels_pas_encore")) + '</div>';
+    }
+    return html + "</div>";
+  }
+
+  var hotelChoisi = null;
+  function ouvrirHotel(id, voler) {
+    var h = hotelParId[id];
+    if (!h) return;
+    hotelChoisi = id;
+    if (bulle) bulle.remove();
+    bulle = new maplibregl.Popup({ offset: 16, maxWidth: "300px", focusAfterOpen: false })
+      .setLngLat([h.lon, h.lat])
+      .setHTML(contenuDeLaBulle(h))
+      .addTo(carte);
+    bulle.on("close", function () {
+      if (hotelChoisi === id) { hotelChoisi = null; dessinerListe(); }
+    });
+    if (voler) {
+      carte.flyTo({ center: [h.lon, h.lat], zoom: Math.max(carte.getZoom(), h.approx ? 9 : ZOOM_HOTEL),
+                    padding: margesDuCadrage(), speed: 1.2 });
+      /* Sur téléphone, le panneau couvre la carte : on le referme. */
+      if (window.innerWidth <= 860) fermerTiroir();
+    }
+    dessinerListe();
+  }
+
+  /* --- 5. Le panneau de gauche (la liste) ---------------------------------- */
+
+  var panneau = {
+    titre: document.getElementById("titre-panneau"),
+    soustitre: document.getElementById("compteur-pays"),
+    recherche: document.getElementById("recherche"),
+    liste: document.getElementById("classement"),
+    onglets: document.getElementById("criteres"),
+    source: document.getElementById("source"),
+    retour: document.getElementById("retour"),
+  };
+
+  function fabriquerOnglets() {
+    panneau.onglets.innerHTML = "";
+    [["", t("hotels_toutes")], ["aman", "Aman"], ["janu", "Janu"]].forEach(function (o) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "onglet";
+      b.textContent = o[1];
+      b.setAttribute("aria-selected", marqueChoisie === o[0] ? "true" : "false");
+      b.addEventListener("click", function () {
+        marqueChoisie = o[0];
+        fabriquerOnglets();
+        dessinerListe();
+        if (carte && carte.getSource("hotels")) carte.getSource("hotels").setData(hotelsGeoJSON());
+      });
+      panneau.onglets.appendChild(b);
+    });
+  }
+
+  function dessinerListe() {
+    var cherche = sansAccents(panneau.recherche.value.trim());
+    var liste = donnees.hotels.filter(function (h) {
+      if (marqueChoisie && h.m !== marqueChoisie) return false;
+      if (!cherche) return true;
+      return sansAccents([h.n, villeDe(h), h.v && h.v.en, nomDuPays(h.iso),
+                          (paysParIso[h.iso] || {}).en].join(" ")).indexOf(cherche) >= 0;
+    });
+
+    /* Par pays (dans l'ordre alphabétique de la langue), puis par nom. */
+    var parPays = {};
+    liste.forEach(function (h) { (parPays[h.iso] = parPays[h.iso] || []).push(h); });
+    var pays = Object.keys(parPays).sort(function (a, b) {
+      return nomDuPays(a).localeCompare(nomDuPays(b), langue);
+    });
+
+    panneau.liste.innerHTML = "";
+    if (!liste.length) {
+      var vide = document.createElement("li");
+      vide.className = "classement__vide";
+      vide.textContent = t("hotels_rien_trouve");
+      panneau.liste.appendChild(vide);
+    }
+    pays.forEach(function (iso) {
+      var li = document.createElement("li");
+      li.className = "classement__pays classement__pays--titre";
+      li.innerHTML = '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(iso) + '</span>' +
+        '<span class="nom">' + echapper(nomDuPays(iso)) + '</span>' +
+        '<span class="valeur">' + parPays[iso].length + '</span>';
+      panneau.liste.appendChild(li);
+      parPays[iso].sort(function (a, b) { return a.n.localeCompare(b.n, langue); })
+        .forEach(function (h) { panneau.liste.appendChild(ligneHotel(h)); });
+    });
+
+    var n = donnees.hotels.filter(function (h) { return !marqueChoisie || h.m === marqueChoisie; });
+    var ouverts = n.filter(function (h) { return h.e !== "chantier"; }).length;
+    panneau.soustitre.textContent =
+      t("hotels_compteur").replace("{n}", ouverts).replace("{c}", n.length - ouverts);
+  }
+
+  function ligneHotel(h) {
+    var li = document.createElement("li");
+    li.className = "classement__ville ligne-hotel" + (hotelChoisi === h.id ? " est-choisi" : "");
+    var etat = h.e === "chantier" ? (h.a ? String(h.a) : t("hotels_bientot"))
+             : h.e === "reouverture" ? t("hotels_reouverture_court") : "";
+    li.innerHTML =
+      '<img class="ligne-hotel__logo ligne-hotel__logo--' + h.m +
+        (h.e === "chantier" ? " est-chantier" : "") + '" src="' + base + 'data/hotels/logos/' +
+        h.m + '.svg" alt="">' +
+      '<span class="nom">' + echapper(h.n) +
+        (villeDe(h) ? '<small>' + echapper(villeDe(h)) + '</small>' : "") + '</span>' +
+      '<span class="valeur' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
+        echapper(etat) + '</span>';
+    li.addEventListener("click", function () { ouvrirHotel(h.id, true); });
+    return li;
+  }
+
+  function fermerTiroir() {
+    var bouton = document.getElementById("bouton-panneau");
+    var boite = document.getElementById("panneau");
+    if (!boite || !boite.classList.contains("est-ouvert")) return;
+    boite.classList.remove("est-ouvert");
+    bouton.setAttribute("aria-expanded", "false");
+    bouton.textContent = "☰ " + t("hotels_titre");
+  }
+
+  function brancherTiroir() {
+    var bouton = document.getElementById("bouton-panneau");
+    var boite = document.getElementById("panneau");
+    if (!bouton || !boite) return;
+    bouton.textContent = "☰ " + t("hotels_titre");
+    bouton.addEventListener("click", function () {
+      var ouvert = boite.classList.toggle("est-ouvert");
+      bouton.setAttribute("aria-expanded", ouvert ? "true" : "false");
+      bouton.textContent = ouvert ? "✕" : "☰ " + t("hotels_titre");
+    });
+  }
+
+  /* --- 6. Démarrage -------------------------------------------------------- */
+
+  function demarrer() {
+    var chargement = document.getElementById("chargement");
+    chargement.textContent = t("chargement");
+
+    Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
+                 telechargerFond(),
+                 charger("data/frontieres.json").catch(function () { return null; }),
+                 chargerLogo("aman"), chargerLogo("janu")])
+      .then(function (r) {
+        donnees = r[0];
+        donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
+        r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
+        Object.keys(donnees.pays || {}).forEach(function (iso) {
+          if (!paysParIso[iso]) paysParIso[iso] = donnees.pays[iso];
+        });
+        geoFrontieres = r[3] || r[1];
+
+        panneau.retour.hidden = true;
+        panneau.recherche.placeholder = t("hotels_recherche");
+        panneau.recherche.addEventListener("input", dessinerListe);
+        panneau.source.innerHTML = t("hotels_source");
+
+        fabriquerOnglets();
+        dessinerListe();
+        brancherTiroir();
+        construireCarte(r[2]);
+        chargement.hidden = true;
+      })
+      .catch(function (e) {
+        console.error("[StatsMaps] hôtels :", e);
+        chargement.textContent = t("erreur");
+      });
+  }
+
+  window.addEventListener("statsmaps:theme", changerDeFond);
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", demarrer);
+  } else {
+    demarrer();
+  }
+})();

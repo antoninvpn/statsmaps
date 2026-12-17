@@ -95,6 +95,7 @@ CARTES = [
     ("millionnaires",           "💎", None,               None,      True),
     ("population",              "👥", None,               None,      True),
     ("metro",                   "🚇", None,               None,      True),
+    ("hotels",                  "🏨", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
@@ -115,16 +116,17 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro"}
+SANS_LEGENDE = {"metro", "hotels"}
 
 # Les cartes qui ne colorient pas des pays et ont donc leur propre moteur.
 # La carte des métros dessine des lignes sur des villes : ni curseur des
 # années, ni classement de pays coloriés, ni comparateur.
 MOTEURS = {
     "metro": "metro.js",
+    "hotels": "hotels.js",
     "entreprises": "bourse.js",
     "dirigeants": "dirigeants.js",
     "dirigeants-regions": "dirigeants.js",
@@ -135,6 +137,7 @@ MOTEURS = {
 # à le télécharger sans attendre d'avoir lu tout le reste.
 PRECHARGES = {
     "metro": "data/metro/monde.json",
+    "hotels": "data/hotels/hotels.json",
     "entreprises": "data/bourse/entreprises.json",
     "dirigeants": "data/dirigeants.json",
     "dirigeants-regions": "data/regions.json",
@@ -154,7 +157,7 @@ CATEGORIES = [
                         "millionnaires",
                         "entreprises"]),
     ("demographie", "👥", ["population"]),
-    ("infrastructure", "🏗️", ["metro"]),
+    ("infrastructure", "🏗️", ["metro", "hotels"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     ("armee", "🛡️", []),
 ]
@@ -298,7 +301,7 @@ LANGUES.append({
             "nom": "Infrastructure",
             "texte": "Les réseaux qui font tenir une ville et un pays.",
             "h1": "Les infrastructures du monde, en cartes.",
-            "intro": "Première carte de la rubrique : les métros du monde, ville par ville et ligne par ligne, dans leurs vraies couleurs.",
+            "intro": "Les métros du monde, ville par ville et ligne par ligne, dans leurs vraies couleurs, et les hôtels du monde, ouverts et en construction.",
         },
         "politique": {
             "slug": "politique",
@@ -381,6 +384,15 @@ LANGUES.append({
         # La carte des métros ne parle pas de pays mais de villes : ni le titre
         # type (« …, par pays »), ni la description type (« 197 pays, de 1980 à
         # 2031, données du FMI ») ne lui vont. Elle écrit donc les siens.
+        "hotels": {
+            "slug": "hotels",
+            "nom": "Hôtels",
+            "nav": "Hôtels", "nav_court": "Hôtels",
+            "texte": "Les hôtels du monde, ouverts et en construction, avec de quoi les réserver.",
+            "h1": "Carte des hôtels du monde",
+            "titre": "Carte des hôtels du monde — Aman et Janu, ouverts et en construction | StatsMaps",
+            "description": "La carte des hôtels Aman et Janu dans le monde, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Booking.com, Agoda, Trip.com, Expedia et Hotels.com.",
+        },
         "metro": {
             "slug": "metro",
             "nom": "Métros",
@@ -465,7 +477,7 @@ LANGUES.append({
             "nom": "Infrastructure",
             "texte": "The networks that hold a city and a country together.",
             "h1": "The world’s infrastructure, mapped.",
-            "intro": "The first map in this section: the world’s metro systems, city by city and line by line, in their real colours.",
+            "intro": "The world’s metro systems, city by city and line by line, in their real colours, and the world’s hotels, open and under construction.",
         },
         "politique": {
             "slug": "politics",
@@ -543,6 +555,15 @@ LANGUES.append({
             "par": "population",
             "nav": "Population", "nav_court": "Population",
             "texte": "How many people live in each country, in millions.",
+        },
+        "hotels": {
+            "slug": "hotels",
+            "nom": "Hotels",
+            "nav": "Hotels", "nav_court": "Hotels",
+            "texte": "The world’s hotels, open and under construction, with links to book them.",
+            "h1": "Map of the world’s hotels",
+            "titre": "Map of the world’s hotels — Aman and Janu, open and under construction | StatsMaps",
+            "description": "A map of Aman and Janu hotels around the world, open and under construction: for each one, its official website, its email address and links to book on Booking.com, Agoda, Trip.com, Expedia and Hotels.com.",
         },
         "metro": {
             "slug": "metro",
@@ -869,7 +890,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels"}
 
 
 def chiffres_presents(id_carte):

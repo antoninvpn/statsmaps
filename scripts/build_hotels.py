@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""
+build_hotels.py — la carte des hôtels (rubrique Infrastructure).
+
+Écrit data/hotels/hotels.json, que lit assets/js/hotels.js.
+
+POUR COMMENCER (demande d'Antonin, 17 décembre 2026) : les hôtels des deux
+marques du groupe Aman, AMAN et JANU, ouverts et en construction. La carte doit
+servir à RÉSERVER : chaque fiche renvoie au site officiel de l'hôtel, à son
+adresse e-mail, et aux grands sites de réservation (Booking.com, Agoda,
+Trip.com, Expedia, Hotels.com).
+
+D'OÙ VIENNENT LES DONNÉES (le 17/12/2026) :
+  - la LISTE des hôtels et leur état (ouvert, réouverture, à venir), le lien
+    officiel et l'e-mail : les sites officiels, aman.com/destinations et
+    janu.com, qui font foi (choix d'Antonin) ;
+  - l'ANNÉE D'OUVERTURE : le tableau « Locations » de l'article Wikipédia
+    anglais « Aman Resorts » ; pour les hôtels à venir, l'année annoncée par
+    aman.com ou janu.com (« Opening 2028 ») ;
+  - la POSITION : OpenStreetMap et Wikidata pour les hôtels ouverts ; pour ceux
+    en construction, le lieu annoncé par le site officiel (quartier, île,
+    vallée), marqué « approx » parce que le terrain exact n'est pas publié.
+
+Laissés de côté, parce que ce ne sont pas des hôtels où l'on dort : Aman Spa at
+The Connaught (un spa dans un hôtel d'une autre marque), Aman Residences Tokyo
+(des appartements à vendre), Amandira (un bateau).
+
+Pour ajouter un hôtel : une ligne dans HOTELS, puis
+    python3 scripts/build_hotels.py
+"""
+
+import json
+import os
+import shutil
+
+RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SORTIE = os.path.join(RACINE, "data", "hotels", "hotels.json")
+
+OUVERT = "ouvert"
+REOUVERTURE = "reouverture"   # fermé pour travaux, rouvre bientôt
+CHANTIER = "chantier"         # pas encore ouvert
+
+AMAN = "https://www.aman.com"
+JANU = "https://www.janu.com"
+
+# nom, marque, état, année, ville, pays (ISO3), lat, lon, lien officiel, e-mail
+# Une position suivie de « ~ » est approximative (hôtel en construction dont le
+# terrain exact n'est pas publié) : la fiche le dit.
+HOTELS = [
+    # --- Amériques ---------------------------------------------------------
+    ("Amangiri", "aman", OUVERT, 2009, "Canyon Point", "USA", 37.0145, -111.6114, AMAN + "/resorts/amangiri", "amangirires@aman.com"),
+    ("Amangani", "aman", REOUVERTURE, 1998, "Jackson Hole", "USA", 43.5040, -110.7744, AMAN + "/resorts/amangani", "amanganires@aman.com"),
+    ("Aman New York", "aman", OUVERT, 2022, "New York", "USA", 40.7628, -73.9746, AMAN + "/hotels/aman-new-york", "reservations.ny@aman.com"),
+    ("Aman Miami Beach", "aman", CHANTIER, 2028, "Miami Beach", "USA", 25.8110, -80.1225, AMAN + "/hotels/aman-miami-beach", None),
+    ("Aman Beverly Hills", "aman", CHANTIER, 2028, "Beverly Hills", "USA", 34.0668, -118.4040, AMAN + "/hotels/aman-beverly-hills", None),
+    ("Amansanu", "aman", CHANTIER, None, "Texas Hill Country", "USA", "~30.10", -98.60, AMAN + "/resorts/amansanu", None),
+    ("Amantaru", "aman", CHANTIER, None, "Cabo Rojo", "PRI", "~18.03", -67.18, AMAN + "/amantaru", None),
+    ("Amanyara", "aman", OUVERT, 2006, "Providenciales", "TCA", 21.8265, -72.3377, AMAN + "/resorts/amanyara", "amanyara@aman.com"),
+    ("Janu Turks & Caicos", "janu", CHANTIER, 2030, "Providenciales", "TCA", "~21.84", -72.29, JANU + "/janu-turks-and-caicos/", "reservations@janu.com"),
+    ("Amancaya", "aman", CHANTIER, None, "Exuma", "BHS", "~23.44", -75.82, AMAN + "/amancaya", None),
+    ("Amanera", "aman", REOUVERTURE, 2015, "Río San Juan", "DOM", 19.6782, -70.0182, AMAN + "/resorts/amanera", "amanera.res@aman.com"),
+    ("Amanvari", "aman", OUVERT, 2026, "Los Cabos", "MEX", 23.6094, -109.5883, AMAN + "/resorts/amanvari", "amanvari.res@aman.com"),
+    # --- Europe ------------------------------------------------------------
+    ("Aman Le Mélézin", "aman", OUVERT, 1992, "Courchevel", "FRA", 45.4129, 6.6362, AMAN + "/resorts/aman-le-melezin", "lemelezin@aman.com"),
+    ("Aman Venice", "aman", OUVERT, 2013, "Venise", "ITA", 45.4368, 12.3320, AMAN + "/hotels/aman-venice", "amanvenice.res@aman.com"),
+    ("Aman Rosa Alpina", "aman", OUVERT, 2020, "San Cassiano", "ITA", 46.5714, 11.9313, AMAN + "/resorts/aman-rosa-alpina", "rosaalpina.res@aman.com"),
+    ("Aman Sveti Stefan", "aman", OUVERT, 2008, "Sveti Stefan", "MNE", 42.2558, 18.8913, AMAN + "/resorts/aman-sveti-stefan", "amansvetistefanres@aman.com"),
+    ("Janu Montenegro", "janu", CHANTIER, None, "", "MNE", "~42.78", 19.26, JANU + "/destinations/", "reservations@janu.com"),
+    ("Amanzoe", "aman", OUVERT, 2012, "Porto Heli", "GRC", 37.3701, 23.1168, AMAN + "/resorts/amanzoe", "amanzoe.res@aman.com"),
+    ("Amanruya", "aman", OUVERT, 2011, "Bodrum", "TUR", 37.0979, 27.4444, AMAN + "/resorts/amanruya", "amanruya.res@aman.com"),
+    # --- Afrique et Moyen-Orient -------------------------------------------
+    ("Amanjena", "aman", OUVERT, 2000, "Marrakech", "MAR", 31.6091, -7.9332, AMAN + "/resorts/amanjena", "amanjena@aman.com"),
+    ("Aman Karingani", "aman", CHANTIER, None, "Karingani", "MOZ", -24.2802, 32.1325, AMAN + "/resorts/aman-karingani", None),
+    ("Amansamar", "aman", CHANTIER, None, "Wadi Safar", "SAU", "~24.73", 46.47, AMAN + "/resorts/amansamar", None),
+    ("Aman Dubai", "aman", CHANTIER, None, "Dubaï", "ARE", "~25.2165", 55.2530, AMAN + "/aman-dubai", None),
+    ("Janu Dubai", "janu", CHANTIER, 2029, "Dubaï", "ARE", "~25.2125", 55.2800, JANU + "/janu-dubai/", "reservations@janu.com"),
+    ("Janu Al Marjan Island", "janu", CHANTIER, 2028, "Al Marjan Island", "ARE", 25.6811, 55.7433, JANU + "/janu-al-marjan-island/", "reservations@janu.com"),
+    # --- Asie --------------------------------------------------------------
+    ("Amanolu", "aman", CHANTIER, None, "Atoll de Vaavu", "MDV", "~3.43", 73.52, AMAN + "/resorts/amanolu", None),
+    ("Aman-i-Khas", "aman", OUVERT, 2003, "Sawai Madhopur", "IND", 26.0637, 76.4412, AMAN + "/resorts/aman-i-khas", "aman-i-khasres@aman.com"),
+    ("Amanbagh", "aman", OUVERT, 2005, "Alwar", "IND", 27.1689, 76.2946, AMAN + "/resorts/amanbagh", "amanbaghres@aman.com"),
+    ("Amangalla", "aman", OUVERT, 2005, "Galle", "LKA", 6.0286, 80.2170, AMAN + "/resorts/amangalla", "amansrilankares@aman.com"),
+    ("Amanwella", "aman", OUVERT, 2005, "Tangalle", "LKA", 6.0071, 80.7762, AMAN + "/resorts/amanwella", "amansrilankares@aman.com"),
+    ("Amankora", "aman", OUVERT, 2004, "Thimphu", "BTN", 27.4786, 89.6120, AMAN + "/resorts/amankora", "amankorares@aman.com"),
+    ("Amanpuri", "aman", OUVERT, 1988, "Phuket", "THA", 7.9846, 98.2762, AMAN + "/resorts/amanpuri", "amanpurires@aman.com"),
+    ("Aman Nai Lert Bangkok", "aman", OUVERT, 2025, "Bangkok", "THA", 13.7463, 100.5470, AMAN + "/hotels/aman-nai-lert-bangkok", "anlb.res@aman.com"),
+    ("Amansara", "aman", OUVERT, 2002, "Siem Reap", "KHM", 13.3614, 103.8672, AMAN + "/resorts/amansara", "amansarares@aman.com"),
+    ("Amantaka", "aman", OUVERT, 2009, "Luang Prabang", "LAO", 19.8870, 102.1387, AMAN + "/resorts/amantaka", "amantakares@aman.com"),
+    ("Amanoi", "aman", OUVERT, 2013, "Ninh Hải", "VNM", 11.7087, 109.1988, AMAN + "/resorts/amanoi", "amanoi.res@aman.com"),
+    ("Aman Singapore", "aman", CHANTIER, None, "Singapour", "SGP", 1.2760, 103.8465, AMAN + "/resorts/aman-singapore", None),
+    ("Amanjiwo", "aman", OUVERT, 1997, "Magelang", "IDN", -7.6318, 110.2021, AMAN + "/resorts/amanjiwo", "amanjiwo@aman.com"),
+    ("Amandari", "aman", OUVERT, 1989, "Ubud", "IDN", -8.4886, 115.2447, AMAN + "/resorts/amandari", "amandari@aman.com"),
+    ("Amankila", "aman", OUVERT, 1992, "Karangasem", "IDN", -8.5009, 115.5281, AMAN + "/resorts/amankila", "amankila@aman.com"),
+    ("Aman Villas at Nusa Dua", "aman", OUVERT, 1992, "Nusa Dua", "IDN", -8.8052, 115.2233, AMAN + "/villas/aman-villas-at-nusa-dua", "indonesia.res@aman.com"),
+    ("Amanwana", "aman", OUVERT, 1993, "Île de Moyo", "IDN", -8.2619, 117.4978, AMAN + "/resorts/amanwana", "indonesia.res@aman.com"),
+    ("Amanpulo", "aman", OUVERT, 1993, "Pamalican", "PHL", 11.3558, 120.7292, AMAN + "/resorts/amanpulo", "amanpulores@aman.com"),
+    ("Amandayan", "aman", OUVERT, 2015, "Lijiang", "CHN", 26.8774, 100.2307, AMAN + "/resorts/amandayan", "amandayan.res@aman.com"),
+    ("Amanfayun", "aman", OUVERT, 2010, "Hangzhou", "CHN", 30.2363, 120.0974, AMAN + "/resorts/amanfayun", "amanfayun.res@aman.com"),
+    ("Amanyangyun", "aman", OUVERT, 2017, "Shanghai", "CHN", 31.0375, 121.3574, AMAN + "/resorts/amanyangyun", "amanyangyun.res@aman.com"),
+    ("Aman Seoul", "aman", CHANTIER, None, "Séoul", "KOR", "~37.5240", 127.0480, AMAN + "/aman-seoul", None),
+    ("Aman Tokyo", "aman", OUVERT, 2014, "Tokyo", "JPN", 35.6856, 139.7654, AMAN + "/hotels/aman-tokyo", "amantokyo.res@aman.com"),
+    ("Janu Tokyo", "janu", OUVERT, 2024, "Tokyo", "JPN", 35.6608, 139.7407, JANU + "/janu-tokyo/", "janutokyo.res@janu.com"),
+    ("Aman Kyoto", "aman", OUVERT, 2019, "Kyoto", "JPN", 35.0501, 135.7301, AMAN + "/resorts/aman-kyoto", "amankyoto.res@aman.com"),
+    ("Amanemu", "aman", OUVERT, 2016, "Shima", "JPN", 34.2944, 136.7966, AMAN + "/resorts/amanemu", "amanemu.res@aman.com"),
+    ("Aman Niseko", "aman", CHANTIER, 2030, "Niseko", "JPN", "~42.8750", 140.6280, AMAN + "/resorts/aman-niseko", None),
+]
+
+# Les pays que data/pays.json ne connaît pas (territoires sans fond de carte à
+# eux) : leur nom et leur drapeau, écrits ici.
+PAYS_EN_PLUS = {
+    "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧"},
+}
+
+# Les noms de villes écrits à la française dans la liste ci-dessus, et leur
+# forme anglaise.
+VILLES_EN = {
+    "Venise": "Venice", "Dubaï": "Dubai", "Singapour": "Singapore",
+    "Séoul": "Seoul", "Atoll de Vaavu": "Vaavu Atoll", "Île de Moyo": "Moyo Island",
+    "Marrakech": "Marrakesh",
+}
+
+
+def creneau(nom):
+    """« Aman Le Mélézin » -> « aman-le-melezin » (l'identifiant de l'hôtel)."""
+    import unicodedata
+    s = unicodedata.normalize("NFD", nom).encode("ascii", "ignore").decode().lower()
+    return "-".join("".join(c if c.isalnum() else " " for c in s).split())
+
+
+def main():
+    hotels = []
+    for nom, marque, etat, annee, ville, iso, lat, lon, lien, mail in HOTELS:
+        approx = isinstance(lat, str)
+        h = {
+            "id": creneau(nom),
+            "n": nom,
+            "m": marque,
+            "e": etat,
+            "v": {"fr": ville, "en": VILLES_EN.get(ville, ville)} if ville else None,
+            "iso": iso,
+            "lat": float(str(lat).lstrip("~")),
+            "lon": lon,
+            "url": lien,
+        }
+        if annee:
+            h["a"] = annee
+        if mail:
+            h["mail"] = mail
+        if approx:
+            h["approx"] = True
+        hotels.append(h)
+
+    os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
+    with open(SORTIE, "w", encoding="utf-8") as f:
+        json.dump({"maj": "2026-12-17", "pays": PAYS_EN_PLUS, "hotels": hotels},
+                  f, ensure_ascii=False, separators=(",", ":"))
+    n = {e: sum(1 for h in hotels if h["e"] == e) for e in (OUVERT, REOUVERTURE, CHANTIER)}
+    print("%d hôtels : %d ouverts, %d en réouverture, %d en construction -> %s"
+          % (len(hotels), n[OUVERT], n[REOUVERTURE], n[CHANTIER],
+             os.path.relpath(SORTIE, RACINE)))
+
+
+if __name__ == "__main__":
+    main()
