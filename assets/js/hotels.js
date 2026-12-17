@@ -68,7 +68,7 @@
     intercontinental: { nom: "InterContinental", d: "🇬🇧", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
     /* Marque de Marriott, comme The Ritz-Carlton (Antonin, 17/12/2026). */
     luxurycollection: { nom: "The Luxury Collection", d: "🇺🇸", proprio: [["🇺🇸", "Marriott International"]] },
-    sixsenses: { nom: "Six Senses", d: "🇹🇭", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
+    sixsenses: { nom: "Six Senses", d: "🇬🇧", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
