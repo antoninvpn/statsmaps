@@ -1,0 +1,576 @@
+{
+"source": "rosewoodhotels.com : liste des hôtels (fichier rosewood-hotel.json du site) et page « Hotel contacts » pour les e-mails, 17/12/2026. Positions : OpenStreetMap, Wikidata (Luang Prabang) ; approchées pour les projets et quelques hôtels absents d'OSM. Années : Wikipédia (seulement quand c'est l'ouverture de l'hôtel, pas l'arrivée de Rosewood). Laissés de côté : les entrées cachées du site (Le Guanahani, Hoi An, Ningbo, The Raleigh).",
+"hotels": [
+{
+"n": "Rosewood Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.3654297,
+"lon": 4.8833807,
+"url": "https://www.rosewoodhotels.com/en/amsterdam",
+"mail": "amsterdam@rosewoodhotels.com",
+"a": 2025
+},
+{
+"n": "Rosewood Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.7435351,
+"lon": 100.548994,
+"url": "https://www.rosewoodhotels.com/en/bangkok",
+"mail": "bangkok@rosewoodhotels.com",
+"a": 2019
+},
+{
+"n": "Rosewood Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.9188259,
+"lon": 116.4545206,
+"url": "https://www.rosewoodhotels.com/en/beijing",
+"mail": "beijing@rosewoodhotels.com",
+"a": 2014
+},
+{
+"n": "Rosewood Bermuda",
+"ville": "Hamilton Parish",
+"pays": "BMU",
+"lat": 32.3394067,
+"lon": -64.7013668,
+"url": "https://www.rosewoodhotels.com/en/bermuda",
+"mail": "Bermuda@rosewoodhotels.com",
+"a": 2009
+},
+{
+"n": "Rosewood Mansion on Turtle Creek",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.8034141,
+"lon": -96.806794,
+"url": "https://www.rosewoodhotels.com/en/mansion-on-turtle-creek-dallas",
+"mail": "themansion@rosewoodhotels.com",
+"a": 1981
+},
+{
+"n": "Castiglion del Bosco, A Rosewood Hotel",
+"ville": "Montalcino",
+"pays": "ITA",
+"lat": 43.0838546,
+"lon": 11.421947,
+"url": "https://www.rosewoodhotels.com/en/castiglion-del-bosco",
+"mail": "cdelbosco@rosewoodhotels.com"
+},
+{
+"n": "Rosewood Doha",
+"ville": "Lusail",
+"pays": "QAT",
+"lat": 25.3838945,
+"lon": 51.5321028,
+"url": "https://www.rosewoodhotels.com/en/doha",
+"mail": "doha@rosewoodhotels.com",
+"a": 2025
+},
+{
+"n": "Rosewood Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.1206,
+"lon": 113.3245,
+"url": "https://www.rosewoodhotels.com/en/guangzhou",
+"mail": "Guangzhou@rosewoodhotels.com",
+"a": 2019,
+"approx": true
+},
+{
+"n": "Hôtel de Crillon, A Rosewood Hotel",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.8676142,
+"lon": 2.3213457,
+"url": "https://www.rosewoodhotels.com/en/hotel-de-crillon",
+"mail": "crillon@rosewoodhotels.com",
+"a": 1909
+},
+{
+"n": "Rosewood Hotel Georgia",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.2835501,
+"lon": -123.119045,
+"url": "https://www.rosewoodhotels.com/en/hotel-georgia-vancouver",
+"mail": "hotelgeorgia@rosewoodhotels.com"
+},
+{
+"n": "Rosewood Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.5765046,
+"lon": 39.1103476,
+"url": "https://www.rosewoodhotels.com/en/jeddah",
+"mail": "Jeddah@rosewoodhotels.com",
+"a": 2007
+},
+{
+"n": "Rosewood Kauri Cliffs",
+"ville": "Matauri Bay",
+"pays": "NZL",
+"lat": -35.0766501,
+"lon": 173.9225377,
+"url": "https://www.rosewoodhotels.com/en/kauri-cliffs",
+"mail": "kauricliffs@rosewoodhotels.com"
+},
+{
+"n": "Kona Village, A Rosewood Resort",
+"ville": "Kailua-Kona",
+"pays": "USA",
+"lat": 19.8321377,
+"lon": -155.9853814,
+"url": "https://www.rosewoodhotels.com/en/kona-village",
+"mail": "konavillage.concierge@rosewoodhotels.com"
+},
+{
+"n": "Las Ventanas al Paraíso, A Rosewood Resort",
+"ville": "San José del Cabo",
+"pays": "MEX",
+"lat": 22.9775324,
+"lon": -109.769259,
+"url": "https://www.rosewoodhotels.com/en/las-ventanas-los-cabos",
+"mail": "lasventanas@rosewoodhotels.com",
+"a": 1997
+},
+{
+"n": "Rosewood Little Dix Bay",
+"ville": "Virgin Gorda",
+"pays": "VGB",
+"lat": 18.4593492,
+"lon": -64.4335826,
+"url": "https://www.rosewoodhotels.com/en/little-dix-bay-virgin-gorda",
+"mail": "LittleDixBay.Reservations@rosewoodhotels.com"
+},
+{
+"n": "Rosewood London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5174302,
+"lon": -0.1178083,
+"url": "https://www.rosewoodhotels.com/en/london",
+"mail": "london@rosewoodhotels.com",
+"a": 2013
+},
+{
+"n": "Rosewood Luang Prabang",
+"ville": "Luang Prabang",
+"pays": "LAO",
+"lat": 19.85752,
+"lon": 102.11294,
+"url": "https://www.rosewoodhotels.com/en/luang-prabang",
+"mail": "luangprabang@rosewoodhotels.com",
+"a": 2018
+},
+{
+"n": "Rosewood Matakauri",
+"ville": "Queenstown",
+"pays": "NZL",
+"lat": -45.0444,
+"lon": 168.5895,
+"url": "https://www.rosewoodhotels.com/en/matakauri",
+"mail": "matakauri@rosewoodhotels.com",
+"approx": true
+},
+{
+"n": "Rosewood Miramar Beach",
+"ville": "Montecito",
+"pays": "USA",
+"lat": 34.4210414,
+"lon": -119.6302495,
+"url": "https://www.rosewoodhotels.com/en/miramar-beach-montecito",
+"mail": "miramar@rosewoodhotels.com",
+"a": 2019
+},
+{
+"n": "Rosewood Munich",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.1411146,
+"lon": 11.5744216,
+"url": "https://www.rosewoodhotels.com/en/munich",
+"mail": "munich@rosewoodhotels.com",
+"a": 2023
+},
+{
+"n": "Rosewood Phnom Penh",
+"ville": "Phnom Penh",
+"pays": "KHM",
+"lat": 11.5733665,
+"lon": 104.9192306,
+"url": "https://www.rosewoodhotels.com/en/phnom-penh",
+"mail": "phnompenh@rosewoodhotels.com",
+"a": 2018
+},
+{
+"n": "Rosewood Phuket",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.8847114,
+"lon": 98.2739182,
+"url": "https://www.rosewoodhotels.com/en/phuket",
+"mail": "phuket@rosewoodhotels.com",
+"a": 2017
+},
+{
+"n": "Rosewood Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.4998311,
+"lon": 54.3873104,
+"url": "https://www.rosewoodhotels.com/en/abu-dhabi",
+"mail": "abudhabi@rosewoodhotels.com",
+"a": 2013
+},
+{
+"n": "Rosewood AMAALA",
+"ville": "AMAALA",
+"pays": "SAU",
+"lat": 26.98,
+"lon": 36.03,
+"url": "https://www.rosewoodhotels.com/en/amaala",
+"mail": "amaala@rosewoodhotels.com",
+"approx": true
+},
+{
+"n": "Rosewood Baha Mar",
+"ville": "Nassau",
+"pays": "BHS",
+"lat": 25.0708378,
+"lon": -77.3951699,
+"url": "https://www.rosewoodhotels.com/en/baha-mar",
+"mail": "bahamar@rosewoodhotels.com",
+"a": 2018
+},
+{
+"n": "Rosewood Cape Kidnappers",
+"ville": "Hawke's Bay",
+"pays": "NZL",
+"lat": -39.6675224,
+"lon": 177.0326469,
+"url": "https://www.rosewoodhotels.com/en/cape-kidnappers",
+"mail": "capekidnappers@rosewoodhotels.com"
+},
+{
+"n": "Rosewood Courchevel Le Jardin Alpin",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.4111,
+"lon": 6.6338,
+"url": "https://www.rosewoodhotels.com/en/courchevel",
+"mail": "courchevel.reservations@rosewoodhotels.com",
+"approx": true
+},
+{
+"n": "Rosewood Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.2947013,
+"lon": 114.1758053,
+"url": "https://www.rosewoodhotels.com/en/hong-kong",
+"mail": "HongKong@rosewoodhotels.com",
+"a": 2019
+},
+{
+"n": "Rosewood Inn of the Anasazi",
+"ville": "Santa Fe",
+"pays": "USA",
+"lat": 35.6880812,
+"lon": -105.9372505,
+"url": "https://www.rosewoodhotels.com/en/inn-of-the-anasazi-santa-fe",
+"mail": "anasazi@rosewoodhotels.com",
+"a": 1991
+},
+{
+"n": "Rosewood Mandarina",
+"ville": "Riviera Nayarit",
+"pays": "MEX",
+"lat": 20.98,
+"lon": -105.32,
+"url": "https://www.rosewoodhotels.com/en/mandarina",
+"mail": "Mandarina.Reservations@rosewoodhotels.com",
+"a": 2025,
+"approx": true
+},
+{
+"n": "Rosewood Mayakoba",
+"ville": "Riviera Maya",
+"pays": "MEX",
+"lat": 20.6936192,
+"lon": -87.0264003,
+"url": "https://www.rosewoodhotels.com/en/mayakoba-riviera-maya",
+"mail": "mayakoba@rosewoodhotels.com",
+"a": 2007
+},
+{
+"n": "Rosewood Miyakojima",
+"ville": "Miyakojima",
+"pays": "JPN",
+"lat": 24.83,
+"lon": 125.29,
+"url": "https://www.rosewoodhotels.com/en/miyakojima",
+"mail": "miyakojima@rosewoodhotels.com",
+"a": 2025,
+"approx": true
+},
+{
+"n": "Rosewood San Miguel de Allende",
+"ville": "San Miguel de Allende",
+"pays": "MEX",
+"lat": 20.909345,
+"lon": -100.744873,
+"url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende",
+"mail": "sanmiguel@rosewoodhotels.com",
+"a": 2011
+},
+{
+"n": "Rosewood Sand Hill",
+"ville": "Menlo Park",
+"pays": "USA",
+"lat": 37.4195144,
+"lon": -122.2123501,
+"url": "https://www.rosewoodhotels.com/en/sand-hill-menlo-park",
+"mail": "sandhill@rosewoodhotels.com",
+"a": 2009
+},
+{
+"n": "Rosewood Schloss Fuschl",
+"ville": "Salzburg",
+"pays": "AUT",
+"lat": 47.8087072,
+"lon": 13.2548852,
+"url": "https://www.rosewoodhotels.com/en/schloss-fuschl-salzburg",
+"mail": "fuschl.reservations@rosewoodhotels.com"
+},
+{
+"n": "Rosewood Washington, D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.9039903,
+"lon": -77.0614547,
+"url": "https://www.rosewoodhotels.com/en/washington-dc",
+"mail": "washingtondc@rosewoodhotels.com"
+},
+{
+"n": "Rosewood Sanya",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.3257876,
+"lon": 109.726861,
+"url": "https://www.rosewoodhotels.com/en/sanya",
+"mail": "sanya@rosewoodhotels.com",
+"a": 2017,
+"approx": true
+},
+{
+"n": "Rosewood São Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.5598796,
+"lon": -46.6526114,
+"url": "https://www.rosewoodhotels.com/en/sao-paulo",
+"mail": "saopaulo@rosewoodhotels.com",
+"a": 2022
+},
+{
+"n": "The Carlyle, A Rosewood Hotel",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.7743867,
+"lon": -73.9629902,
+"url": "https://www.rosewoodhotels.com/en/the-carlyle-new-york",
+"mail": "thecarlyle@rosewoodhotels.com",
+"a": 1930
+},
+{
+"n": "The Chancery Rosewood",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5121,
+"lon": -0.1528,
+"url": "https://www.rosewoodhotels.com/en/the-chancery-rosewood",
+"mail": "chancery@rosewoodhotels.com",
+"a": 2025,
+"approx": true
+},
+{
+"n": "Rosewood Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.2096199,
+"lon": 16.3696161,
+"url": "https://www.rosewoodhotels.com/en/vienna",
+"mail": "vienna.reservations@rosewoodhotels.com",
+"a": 2022
+},
+{
+"n": "Rosewood Villa Magna",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.4299368,
+"lon": -3.6881595,
+"url": "https://www.rosewoodhotels.com/en/villa-magna",
+"mail": "villamagna@rosewoodhotels.com"
+},
+{
+"n": "Rosewood Blue Palace",
+"ville": "Elounda",
+"pays": "GRC",
+"lat": 35.2940347,
+"lon": 25.7257221,
+"url": "https://www.rosewoodhotels.com/en/blue-palace",
+"mail": "bluepalace.reservations@rosewoodhotels.com",
+"e": "reouverture"
+},
+{
+"n": "Rosewood Calistoga",
+"ville": "Calistoga",
+"pays": "USA",
+"lat": 38.5736822,
+"lon": -122.574421,
+"url": "https://www.rosewoodhotels.com/en/calistoga",
+"mail": "calistoga@rosewoodhotels.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Rosewood Hotel Bauer",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.4328621,
+"lon": 12.3358442,
+"url": "https://www.rosewoodhotels.com/en/hotel-bauer-venice",
+"e": "reouverture"
+},
+{
+"n": "Rosewood Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.187,
+"lon": 55.265,
+"url": "https://www.rosewoodhotels.com/en/dubai",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.274,
+"lon": 120.155,
+"url": "https://www.rosewoodhotels.com/en/hangzhou",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Exuma",
+"ville": "Exuma",
+"pays": "BHS",
+"lat": 24.21,
+"lon": -76.48,
+"url": "https://www.rosewoodhotels.com/en/exuma",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Rosewood Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.4394,
+"lon": -99.2018,
+"url": "https://www.rosewoodhotels.com/en/mexico-city",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.4654,
+"lon": 9.19,
+"url": "https://www.rosewoodhotels.com/en/milan",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Ranfaru",
+"ville": "Haa Alif Atoll",
+"pays": "MDV",
+"lat": 6.82,
+"lon": 73.02,
+"url": "https://www.rosewoodhotels.com/en/ranfaru",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Rosewood Red Sea",
+"ville": "Shura Island",
+"pays": "SAU",
+"lat": 25.62,
+"lon": 36.95,
+"url": "https://www.rosewoodhotels.com/en/red-sea",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.909,
+"lon": 12.4887,
+"url": "https://www.rosewoodhotels.com/en/rome",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.5665,
+"lon": 126.978,
+"url": "https://www.rosewoodhotels.com/en/seoul",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Rosewood Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.23,
+"lon": 121.47,
+"url": "https://www.rosewoodhotels.com/en/shanghai",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Rosewood Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.54,
+"lon": 114.05,
+"url": "https://www.rosewoodhotels.com/en/shenzhen",
+"mail": "Shenzhen@rosewoodhotels.com",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Rosewood Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.6625,
+"lon": 139.734,
+"url": "https://www.rosewoodhotels.com/en/tokyo",
+"e": "chantier",
+"approx": true
+}
+]
+}

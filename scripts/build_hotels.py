@@ -156,6 +156,8 @@ PAYS_EN_PLUS = {
     "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷"},
     "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷"},
     "PYF": {"fr": "Polynésie française", "en": "French Polynesia", "d": "🇫🇷"},
+    "VGB": {"fr": "Îles Vierges britanniques", "en": "British Virgin Islands", "d": "🇬🇧"},
+    "BMU": {"fr": "Bermudes", "en": "Bermuda", "d": "🇬🇧"},
 }
 
 # THE RITZ-CARLTON (ajouté le 17/12/2026) : ses 124 adresses, avec leur
@@ -178,6 +180,11 @@ TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
 # chaque hôtel. Positions OpenStreetMap ; pour AMAALA et les projets, position
 # approchée. Les résidences privées seules sont laissées de côté.
 SIX_SENSES = os.path.join(RACINE, "scripts", "hotels-six-senses.json")
+
+# ROSEWOOD (ajouté le 17/12/2026) : 42 hôtels ouverts et 15 bientôt (ouverture ou
+# réouverture), d'après la liste du site rosewoodhotels.com et sa page de contacts
+# (e-mails). Les entrées cachées du site sont laissées de côté.
+ROSEWOOD = os.path.join(RACINE, "scripts", "hotels-rosewood.json")
 
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
@@ -233,11 +240,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Shura Island": "Île Shura", "Haa Alif Atoll": "Atoll Haa Alif",
     "Malolo Island": "Île Malolo", "Félicité Island": "Île Félicité", "Lhaviyani Atoll": "Atoll Lhaviyani", "Laamu Atoll": "Atoll Laamu", "Ko Samui": "Koh Samui", "Ko Yao Noi": "Koh Yao Noi", "Con Dao": "Côn Đảo",
     "Krakow": "Cracovie", "Corfu": "Corfou", "Cusco": "Cuzco", "Tbilisi": "Tbilissi", "Yerevan": "Erevan", "Addis Ababa": "Addis-Abeba", "Santorini": "Santorin", "Salzburg": "Salzbourg", "Zakynthos": "Zante", "Chania": "La Canée", "Palma de Mallorca": "Palma de Majorque", "San Sebastian": "Saint-Sébastien",
     "Beijing": "Pékin", "Cairo": "Le Caire", "Geneva": "Genève", "Vienna": "Vienne",
