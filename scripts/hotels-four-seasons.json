@@ -1,0 +1,1405 @@
+{
+"source": "fourseasons.com : « Find a hotel or resort » (fiche, page Getting here et page Contact de chaque hôtel) et « New openings », 17/12/2026 ; quelques positions : OpenStreetMap",
+"hotels": [
+{
+"n": "Four Seasons Resort and Residences Anguilla",
+"ville": "West End",
+"pays": "AIA",
+"lat": 18.178302,
+"lon": -63.14397,
+"url": "https://www.fourseasons.com/anguilla/"
+},
+{
+"n": "Four Seasons Hotel Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.786373,
+"lon": -84.385305,
+"url": "https://www.fourseasons.com/atlanta/"
+},
+{
+"n": "Four Seasons Hotel Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.261986,
+"lon": -97.742357,
+"url": "https://www.fourseasons.com/austin/"
+},
+{
+"n": "The Ocean Club A Four Seasons Resort, Bahamas",
+"ville": "Paradise Island",
+"pays": "BHS",
+"lat": 25.083873,
+"lon": -77.311684,
+"url": "https://www.fourseasons.com/oceanclub/"
+},
+{
+"n": "Four Seasons Hotel Baltimore",
+"ville": "Baltimore",
+"pays": "USA",
+"lat": 39.282397,
+"lon": -76.602387,
+"url": "https://www.fourseasons.com/baltimore/"
+},
+{
+"n": "Four Seasons Hotel Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.352051,
+"lon": -71.068315,
+"url": "https://www.fourseasons.com/boston/"
+},
+{
+"n": "Four Seasons Hotel One Dalton Street, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.345665,
+"lon": -71.084253,
+"url": "https://www.fourseasons.com/onedalton/",
+"mail": "reservations.onedalton@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.899183,
+"lon": -87.625629,
+"url": "https://www.fourseasons.com/chicago/"
+},
+{
+"n": "Four Seasons Hotel Denver",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.746151,
+"lon": -104.998319,
+"url": "https://www.fourseasons.com/denver/"
+},
+{
+"n": "Four Seasons Resort and Residences Dominican Republic at Tropicalia",
+"ville": "Miches",
+"pays": "DOM",
+"lat": 19.024694,
+"lon": -68.976687,
+"url": "https://www.fourseasons.com/dominicanrepublic/"
+},
+{
+"n": "Four Seasons Hotel and Residences Fort Lauderdale",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.130087,
+"lon": -80.103828,
+"url": "https://www.fourseasons.com/fortlauderdale/"
+},
+{
+"n": "Four Seasons Resort Hualalai",
+"ville": "Kailua-Kona",
+"pays": "USA",
+"lat": 19.8281,
+"lon": -155.992001,
+"url": "https://www.fourseasons.com/hualalai/"
+},
+{
+"n": "Four Seasons Resort Lanai",
+"ville": "Lanai City",
+"pays": "USA",
+"lat": 20.779775,
+"lon": -156.963276,
+"url": "https://www.fourseasons.com/lanai/"
+},
+{
+"n": "Four Seasons Resort Lanai at Koele",
+"ville": "Lanai City",
+"pays": "USA",
+"lat": 20.813425,
+"lon": -156.952676,
+"url": "https://www.fourseasons.com/lanaikoele/"
+},
+{
+"n": "Four Seasons Resort Maui at Wailea",
+"ville": "Wailea",
+"pays": "USA",
+"lat": 20.68024,
+"lon": -156.44246,
+"url": "https://www.fourseasons.com/maui/"
+},
+{
+"n": "Four Seasons Resort O‘ahu at Ko Olina",
+"ville": "Kapolei",
+"pays": "USA",
+"lat": 21.339623,
+"lon": -158.125749,
+"url": "https://www.fourseasons.com/oahu/"
+},
+{
+"n": "Four Seasons Hotel Houston",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.754328,
+"lon": -95.363045,
+"url": "https://www.fourseasons.com/houston/"
+},
+{
+"n": "Four Seasons Resort and Residences Jackson Hole",
+"ville": "Teton Village",
+"pays": "USA",
+"lat": 43.5888,
+"lon": -110.827,
+"url": "https://www.fourseasons.com/jacksonhole/"
+},
+{
+"n": "Four Seasons Hotel Las Vegas",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.09017,
+"lon": -115.17427,
+"url": "https://www.fourseasons.com/lasvegas/"
+},
+{
+"n": "Four Seasons Hotel Los Angeles at Beverly Hills",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.073086,
+"lon": -118.389226,
+"url": "https://www.fourseasons.com/losangeles/"
+},
+{
+"n": "Beverly Wilshire, Beverly Hills (A Four Seasons Hotel)",
+"ville": "Beverly Hills",
+"pays": "USA",
+"lat": 34.066894,
+"lon": -118.400758,
+"url": "https://www.fourseasons.com/beverlywilshire/"
+},
+{
+"n": "Four Seasons Hotel Westlake Village",
+"ville": "Westlake Village",
+"pays": "USA",
+"lat": 34.15175,
+"lon": -118.804266,
+"url": "https://www.fourseasons.com/westlakevillage/"
+},
+{
+"n": "Four Seasons Resort and Residences Cabo San Lucas at Cabo Del Sol",
+"ville": "Cabo San Lucas",
+"pays": "MEX",
+"lat": 22.915688,
+"lon": -109.833986,
+"url": "https://www.fourseasons.com/cabodelsol/",
+"mail": "reservations.cabodelsol@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Los Cabos at Costa Palmas",
+"ville": "East Cape",
+"pays": "MEX",
+"lat": 23.609605,
+"lon": -109.588864,
+"url": "https://www.fourseasons.com/eastcape/",
+"mail": "res.loscabos@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.42313,
+"lon": -99.174528,
+"url": "https://www.fourseasons.com/mexico/"
+},
+{
+"n": "Four Seasons Hotel Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.759469,
+"lon": -80.192351,
+"url": "https://www.fourseasons.com/miami/"
+},
+{
+"n": "Four Seasons Hotel The Surf Club Surfside, Florida",
+"ville": "Surfside",
+"pays": "USA",
+"lat": 25.877881,
+"lon": -80.120241,
+"url": "https://www.fourseasons.com/surfside/"
+},
+{
+"n": "Four Seasons Hotel Minneapolis",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.981595,
+"lon": -93.269473,
+"url": "https://www.fourseasons.com/minneapolis/"
+},
+{
+"n": "Four Seasons Hotel Montreal",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.498328,
+"lon": -73.576326,
+"url": "https://www.fourseasons.com/montreal/"
+},
+{
+"n": "Four Seasons Resort and Residences Napa Valley",
+"ville": "Calistoga",
+"pays": "USA",
+"lat": 38.583201,
+"lon": -122.565469,
+"url": "https://www.fourseasons.com/napavalley/"
+},
+{
+"n": "Naples Beach Club, A Four Seasons Resort",
+"ville": "Naples",
+"pays": "USA",
+"lat": 26.157005,
+"lon": -81.808903,
+"url": "https://www.fourseasons.com/naplesbeachclub/",
+"mail": "reservations.naplesbeachclub@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.160165,
+"lon": -86.773595,
+"url": "https://www.fourseasons.com/nashville/"
+},
+{
+"n": "Four Seasons Resort Nevis",
+"ville": "Nevis",
+"pays": "KNA",
+"lat": 17.15825,
+"lon": -62.629649,
+"url": "https://www.fourseasons.com/nevis/"
+},
+{
+"n": "Four Seasons Hotel New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.94893,
+"lon": -90.063792,
+"url": "https://www.fourseasons.com/neworleans/"
+},
+{
+"n": "Four Seasons Hotel New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.761914,
+"lon": -73.971482,
+"url": "https://www.fourseasons.com/newyork/"
+},
+{
+"n": "Four Seasons Hotel New York Downtown",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.712576,
+"lon": -74.009114,
+"url": "https://www.fourseasons.com/newyorkdowntown/"
+},
+{
+"n": "Four Seasons Resort Orlando at Walt Disney World® Resort",
+"ville": "Lake Buena Vista",
+"pays": "USA",
+"lat": 28.401952,
+"lon": -81.545427,
+"url": "https://www.fourseasons.com/orlando/"
+},
+{
+"n": "Four Seasons Resort Palm Beach",
+"ville": "Palm Beach",
+"pays": "USA",
+"lat": 26.618609,
+"lon": -80.037613,
+"url": "https://www.fourseasons.com/palmbeach/"
+},
+{
+"n": "Four Seasons Hotel Silicon Valley at East Palo Alto",
+"ville": "East Palo Alto",
+"pays": "USA",
+"lat": 37.460382,
+"lon": -122.142355,
+"url": "https://www.fourseasons.com/siliconvalley/"
+},
+{
+"n": "Four Seasons Hotel Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.954979,
+"lon": -75.170344,
+"url": "https://www.fourseasons.com/philadelphia/"
+},
+{
+"n": "Four Seasons Resort and Residences Puerto Rico",
+"ville": "Río Grande",
+"pays": "PRI",
+"lat": 18.410991,
+"lon": -65.817684,
+"url": "https://www.fourseasons.com/puertorico/",
+"mail": "reservations.puertorico@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Punta Mita México",
+"ville": "Punta Mita",
+"pays": "MEX",
+"lat": 20.728999,
+"lon": -105.521165,
+"url": "https://www.fourseasons.com/puntamita/"
+},
+{
+"n": "Naviva, A Four Seasons Resort, Punta Mita",
+"ville": "Punta Mita",
+"pays": "MEX",
+"lat": 20.781395,
+"lon": -105.5294,
+"url": "https://www.fourseasons.com/naviva/",
+"approx": true
+},
+{
+"n": "Four Seasons Hotel San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.786403,
+"lon": -122.403778,
+"url": "https://www.fourseasons.com/sanfrancisco/"
+},
+{
+"n": "Four Seasons Hotel San Francisco at Embarcadero",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.792532,
+"lon": -122.400707,
+"url": "https://www.fourseasons.com/embarcadero/"
+},
+{
+"n": "Four Seasons Resort The Biltmore Santa Barbara",
+"ville": "Santa Barbara",
+"pays": "USA",
+"lat": 34.416611,
+"lon": -119.641542,
+"url": "https://www.fourseasons.com/santabarbara/"
+},
+{
+"n": "Four Seasons Resort Rancho Encantado Santa Fe",
+"ville": "Santa Fe",
+"pays": "USA",
+"lat": 35.80011,
+"lon": -105.921987,
+"url": "https://www.fourseasons.com/santafe/"
+},
+{
+"n": "Four Seasons Resort Scottsdale at Troon North",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.73187,
+"lon": -111.85286,
+"url": "https://www.fourseasons.com/scottsdale/"
+},
+{
+"n": "Four Seasons Hotel Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.607841,
+"lon": -122.33911,
+"url": "https://www.fourseasons.com/seattle/"
+},
+{
+"n": "Four Seasons Hotel St. Louis",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.632968,
+"lon": -90.184025,
+"url": "https://www.fourseasons.com/stlouis/"
+},
+{
+"n": "Four Seasons Resort Tamarindo, México",
+"ville": "La Huerta",
+"pays": "MEX",
+"lat": 19.210008,
+"lon": -104.743491,
+"url": "https://www.fourseasons.com/tamarindo/",
+"mail": "reservations.tamarindo@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.67141,
+"lon": -79.39008,
+"url": "https://www.fourseasons.com/toronto/"
+},
+{
+"n": "Four Seasons Resort and Residences Vail",
+"ville": "Vail",
+"pays": "USA",
+"lat": 39.64354,
+"lon": -106.37911,
+"url": "https://www.fourseasons.com/vail/"
+},
+{
+"n": "Four Seasons Hotel Washington, DC",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.904607,
+"lon": -77.057562,
+"url": "https://www.fourseasons.com/washington/"
+},
+{
+"n": "Four Seasons Resort and Residences Whistler",
+"ville": "Whistler",
+"pays": "CAN",
+"lat": 50.118812,
+"lon": -122.9457,
+"url": "https://www.fourseasons.com/whistler/"
+},
+{
+"n": "Four Seasons Hotel Bogotá",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.669745,
+"lon": -74.053054,
+"url": "https://www.fourseasons.com/bogota/"
+},
+{
+"n": "Four Seasons Hotel Bogotá Casa Medina",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.652386,
+"lon": -74.056441,
+"url": "https://www.fourseasons.com/casamedina/"
+},
+{
+"n": "Four Seasons Hotel Buenos Aires",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.590559,
+"lon": -58.382582,
+"url": "https://www.fourseasons.com/buenosaires/",
+"mail": "res.buenosaires@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel and Residences Cartagena",
+"ville": "Cartagena",
+"pays": "COL",
+"lat": 10.421994,
+"lon": -75.548102,
+"url": "https://www.fourseasons.com/cartagena/"
+},
+{
+"n": "Four Seasons Resort Costa Rica at Peninsula Papagayo",
+"ville": "Papagayo Peninsula",
+"pays": "CRI",
+"lat": 10.628064,
+"lon": -85.680759,
+"url": "https://www.fourseasons.com/costarica/",
+"mail": "concierge.costarica@fourseasons.com"
+},
+{
+"n": "Four Seasons Astir Palace Hotel Athens",
+"ville": "Vouliagmeni",
+"pays": "GRC",
+"lat": 37.806773,
+"lon": 23.768075,
+"url": "https://www.fourseasons.com/athens/",
+"mail": "reservations.athens@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.363556,
+"lon": 49.834928,
+"url": "https://www.fourseasons.com/baku/"
+},
+{
+"n": "Four Seasons Hotel Gresham Palace Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.499902,
+"lon": 19.047776,
+"url": "https://www.fourseasons.com/budapest/"
+},
+{
+"n": "Four Seasons Hotel Firenze",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.777051,
+"lon": 11.266435,
+"url": "https://www.fourseasons.com/florence/"
+},
+{
+"n": "Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel",
+"ville": "Saint-Jean-Cap-Ferrat",
+"pays": "FRA",
+"lat": 43.677387,
+"lon": 7.331037,
+"url": "https://www.fourseasons.com/capferrat/"
+},
+{
+"n": "Four Seasons Hotel des Bergues Geneva",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.206997,
+"lon": 6.146922,
+"url": "https://www.fourseasons.com/geneva/"
+},
+{
+"n": "The Park Gstaad, A Four Seasons Hotel",
+"ville": "Gstaad",
+"pays": "CHE",
+"lat": 46.47104,
+"lon": 7.28916,
+"url": "https://www.fourseasons.com/gstaad/",
+"mail": "reservations.gstaad@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Hampshire",
+"ville": "Dogmersfield",
+"pays": "GBR",
+"lat": 51.257302,
+"lon": -0.896135,
+"url": "https://www.fourseasons.com/hampshire/"
+},
+{
+"n": "Four Seasons Hotel Istanbul at the Bosphorus",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.042527,
+"lon": 29.011807,
+"url": "https://www.fourseasons.com/bosphorus/",
+"mail": "reservations.istanbul@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Istanbul at Sultanahmet",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.006496,
+"lon": 28.980264,
+"url": "https://www.fourseasons.com/istanbul/",
+"mail": "reservations.istanbul@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Ritz Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.72552,
+"lon": -9.15519,
+"url": "https://www.fourseasons.com/lisbon/"
+},
+{
+"n": "Four Seasons Hotel London at Park Lane",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.504268,
+"lon": -0.149753,
+"url": "https://www.fourseasons.com/london/"
+},
+{
+"n": "Four Seasons Hotel London at Tower Bridge",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.510036,
+"lon": -0.07792,
+"url": "https://www.fourseasons.com/towerbridge/"
+},
+{
+"n": "Four Seasons Hotel Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.417391,
+"lon": -3.700251,
+"url": "https://www.fourseasons.com/madrid/"
+},
+{
+"n": "Four Seasons Resort Mallorca at Formentor",
+"ville": "Port de Pollença",
+"pays": "ESP",
+"lat": 39.925861,
+"lon": 3.14503,
+"url": "https://www.fourseasons.com/mallorca/",
+"mail": "reservations.mallorca@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Megève",
+"ville": "Megève",
+"pays": "FRA",
+"lat": 45.846825,
+"lon": 6.643069,
+"url": "https://www.fourseasons.com/megeve/"
+},
+{
+"n": "Four Seasons Hotel Milano",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.469435,
+"lon": 9.195159,
+"url": "https://www.fourseasons.com/milan/"
+},
+{
+"n": "Four Seasons Hotel Mykonos",
+"ville": "Mykonos",
+"pays": "GRC",
+"lat": 37.425579,
+"lon": 25.398901,
+"url": "https://www.fourseasons.com/mykonos/",
+"mail": "concierge.mykonos@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel George V, Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.868512,
+"lon": 2.301136,
+"url": "https://www.fourseasons.com/paris/",
+"mail": "reservation.paris@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Prague",
+"ville": "Prague",
+"pays": "CZE",
+"lat": 50.087658,
+"lon": 14.415105,
+"url": "https://www.fourseasons.com/prague/"
+},
+{
+"n": "San Domenico Palace, Taormina, A Four Seasons Hotel",
+"ville": "Taormina",
+"pays": "ITA",
+"lat": 37.850133,
+"lon": 15.283336,
+"url": "https://www.fourseasons.com/taormina/"
+},
+{
+"n": "Danieli, Venezia, A Four Seasons Hotel",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.43399,
+"lon": 12.3421,
+"url": "https://www.fourseasons.com/venice/",
+"mail": "reservations.danieli@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Abu Dhabi at Al Maryah Island",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.503155,
+"lon": 54.387852,
+"url": "https://www.fourseasons.com/abudhabi/"
+},
+{
+"n": "Four Seasons Hotel Alexandria at San Stefano",
+"ville": "Alexandria",
+"pays": "EGY",
+"lat": 31.245719,
+"lon": 29.96574,
+"url": "https://www.fourseasons.com/alexandria/"
+},
+{
+"n": "Four Seasons Resort and Residences AMAALA at Triple Bay",
+"ville": "AMAALA",
+"pays": "SAU",
+"lat": 26.647437,
+"lon": 36.219962,
+"url": "https://www.fourseasons.com/amaalaredsea/"
+},
+{
+"n": "Four Seasons Hotel Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.962339,
+"lon": 35.881283,
+"url": "https://www.fourseasons.com/amman/"
+},
+{
+"n": "Four Seasons Hotel Bahrain Bay",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.247068,
+"lon": 50.581323,
+"url": "https://www.fourseasons.com/bahrain/"
+},
+{
+"n": "Four Seasons Hotel Beirut",
+"ville": "Beirut",
+"pays": "LBN",
+"lat": 33.9019,
+"lon": 35.49919,
+"url": "https://www.fourseasons.com/beirut/"
+},
+{
+"n": "Four Seasons Hotel Cairo at Nile Plaza",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.036188,
+"lon": 31.229439,
+"url": "https://www.fourseasons.com/caironp/"
+},
+{
+"n": "Four Seasons Hotel Cairo at The First Residence",
+"ville": "Giza",
+"pays": "EGY",
+"lat": 30.02499,
+"lon": 31.218929,
+"url": "https://www.fourseasons.com/cairofr/"
+},
+{
+"n": "Four Seasons Hotel Casablanca",
+"ville": "Casablanca",
+"pays": "MAR",
+"lat": 33.598794,
+"lon": -7.664081,
+"url": "https://www.fourseasons.com/casablanca/"
+},
+{
+"n": "Four Seasons Hotel Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.324294,
+"lon": 51.539244,
+"url": "https://www.fourseasons.com/doha/",
+"mail": "res.doha@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort and Residences The Pearl-Qatar",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.362632,
+"lon": 51.543187,
+"url": "https://www.fourseasons.com/thepearlqatar/",
+"mail": "res.thepearlqatar@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Dubai at Jumeirah Beach",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.202718,
+"lon": 55.239039,
+"url": "https://www.fourseasons.com/dubaijb/"
+},
+{
+"n": "Four Seasons Hotel Dubai International Financial Centre",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.212703,
+"lon": 55.282654,
+"url": "https://www.fourseasons.com/dubaidifc/"
+},
+{
+"n": "Four Seasons Hotel The Westcliff Johannesburg",
+"ville": "Johannesburg",
+"pays": "ZAF",
+"lat": -26.171084,
+"lon": 28.031991,
+"url": "https://www.fourseasons.com/johannesburg/"
+},
+{
+"n": "Four Seasons Hotel Kuwait at Burj Alshaya",
+"ville": "Kuwait City",
+"pays": "KWT",
+"lat": 29.362034,
+"lon": 47.981901,
+"url": "https://www.fourseasons.com/kuwait/"
+},
+{
+"n": "Four Seasons Hotel Madinah",
+"ville": "Medina",
+"pays": "SAU",
+"lat": 24.464718,
+"lon": 39.613259,
+"url": "https://www.fourseasons.com/madinah/"
+},
+{
+"n": "Four Seasons Resort Marrakech",
+"ville": "Marrakesh",
+"pays": "MAR",
+"lat": 31.619382,
+"lon": -8.017213,
+"url": "https://www.fourseasons.com/marrakech/"
+},
+{
+"n": "Four Seasons Resort Mauritius at Anahita",
+"ville": "Beau Champ",
+"pays": "MUS",
+"lat": -20.28363,
+"lon": 57.79428,
+"url": "https://www.fourseasons.com/mauritius/"
+},
+{
+"n": "Four Seasons Hotel Rabat at Kasr Al Bahr",
+"ville": "Rabat",
+"pays": "MAR",
+"lat": 34.025519,
+"lon": -6.836477,
+"url": "https://www.fourseasons.com/rabat/"
+},
+{
+"n": "Four Seasons Resort and Residences Red Sea at Shura Island",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.494999,
+"lon": 36.982255,
+"url": "https://www.fourseasons.com/redseashuraisland/",
+"mail": "contactus.redsea@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Riyadh at Kingdom Centre",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.711367,
+"lon": 46.674395,
+"url": "https://www.fourseasons.com/riyadh/"
+},
+{
+"n": "Four Seasons Safari Lodge Serengeti",
+"ville": "Serengeti",
+"pays": "TZA",
+"lat": -2.23451,
+"lon": 34.919056,
+"url": "https://www.fourseasons.com/serengeti/"
+},
+{
+"n": "Four Seasons Resort Seychelles",
+"ville": "Mahé",
+"pays": "SYC",
+"lat": -4.753848,
+"lon": 55.465508,
+"url": "https://www.fourseasons.com/seychelles/"
+},
+{
+"n": "Four Seasons Resort Seychelles at Desroches Island",
+"ville": "Desroches Island",
+"pays": "SYC",
+"lat": -5.68907,
+"lon": 53.670214,
+"url": "https://www.fourseasons.com/seychellesdesroches/"
+},
+{
+"n": "Four Seasons Resort Sharm El Sheikh",
+"ville": "Sharm El Sheikh",
+"pays": "EGY",
+"lat": 27.956292,
+"lon": 34.39232,
+"url": "https://www.fourseasons.com/sharmelsheikh/"
+},
+{
+"n": "Four Seasons Hotel Tunis",
+"ville": "Gammarth",
+"pays": "TUN",
+"lat": 36.92053,
+"lon": 10.294668,
+"url": "https://www.fourseasons.com/tunis/"
+},
+{
+"n": "Four Seasons Resort Bali at Jimbaran Bay",
+"ville": "Jimbaran",
+"pays": "IDN",
+"lat": -8.783382,
+"lon": 115.159078,
+"url": "https://www.fourseasons.com/jimbaranbay/"
+},
+{
+"n": "Four Seasons Resort Bali at Sayan",
+"ville": "Ubud",
+"pays": "IDN",
+"lat": -8.501689,
+"lon": 115.243922,
+"url": "https://www.fourseasons.com/sayan/"
+},
+{
+"n": "Four Seasons Hotel Bangkok at Chao Phraya River",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.7121,
+"lon": 100.510063,
+"url": "https://www.fourseasons.com/bangkok/",
+"mail": "reservations.bangkok@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.950395,
+"lon": 116.466447,
+"url": "https://www.fourseasons.com/beijing/"
+},
+{
+"n": "Four Seasons Hotel Bengaluru at Embassy ONE",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.019215,
+"lon": 77.584521,
+"url": "https://www.fourseasons.com/bengaluru/"
+},
+{
+"n": "Four Seasons Resort Bora Bora",
+"ville": "Bora Bora",
+"pays": "PYF",
+"lat": -16.473136,
+"lon": -151.705691,
+"url": "https://www.fourseasons.com/borabora/",
+"mail": "reservations.borabora@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Chiang Mai",
+"ville": "Chiang Mai",
+"pays": "THA",
+"lat": 18.916193,
+"lon": 98.931627,
+"url": "https://www.fourseasons.com/chiangmai/",
+"mail": "reservations.thailand@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Dalian",
+"ville": "Dalian",
+"pays": "CHN",
+"lat": 38.92613,
+"lon": 121.66489,
+"url": "https://www.fourseasons.com/dalian/"
+},
+{
+"n": "Four Seasons Tented Camp Golden Triangle",
+"ville": "Chiang Rai",
+"pays": "THA",
+"lat": 20.372998,
+"lon": 100.076882,
+"url": "https://www.fourseasons.com/goldentriangle/",
+"mail": "reservations.thailand@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.117623,
+"lon": 113.323529,
+"url": "https://www.fourseasons.com/guangzhou/"
+},
+{
+"n": "Four Seasons Hotel Hangzhou at Hangzhou Centre",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.273287,
+"lon": 120.16615,
+"url": "https://www.fourseasons.com/hangzhoucentre/"
+},
+{
+"n": "Four Seasons Hotel Hangzhou at West Lake",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.251194,
+"lon": 120.127713,
+"url": "https://www.fourseasons.com/hangzhou/"
+},
+{
+"n": "Four Seasons Resort The Nam Hai, Hoi An",
+"ville": "Hoi An",
+"pays": "VNM",
+"lat": 15.940699,
+"lon": 108.306456,
+"url": "https://www.fourseasons.com/hoian/"
+},
+{
+"n": "Four Seasons Hotel Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.286793,
+"lon": 114.156543,
+"url": "https://www.fourseasons.com/hongkong/",
+"mail": "res.hongkong@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.232623,
+"lon": 106.819604,
+"url": "https://www.fourseasons.com/jakarta/"
+},
+{
+"n": "Four Seasons Resort Koh Samui",
+"ville": "Koh Samui",
+"pays": "THA",
+"lat": 9.572493,
+"lon": 99.923902,
+"url": "https://www.fourseasons.com/kohsamui/",
+"mail": "reservations.thailand@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.158042,
+"lon": 101.713754,
+"url": "https://www.fourseasons.com/kualalumpur/",
+"mail": "res.kualalumpur@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.989766,
+"lon": 135.775972,
+"url": "https://www.fourseasons.com/kyoto/",
+"mail": "reservations.kyo@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Langkawi",
+"ville": "Langkawi",
+"pays": "MYS",
+"lat": 6.446299,
+"lon": 99.807723,
+"url": "https://www.fourseasons.com/langkawi/",
+"mail": "res.langkawi@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Macao",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.146426,
+"lon": 113.562538,
+"url": "https://www.fourseasons.com/macau/"
+},
+{
+"n": "The Grand Suites at Four Seasons, Macao",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.146001,
+"lon": 113.561871,
+"url": "https://www.fourseasons.com/grandsuitesmacau/"
+},
+{
+"n": "Four Seasons Resort Maldives at Kuda Huraa",
+"ville": "North Malé Atoll",
+"pays": "MDV",
+"lat": 4.327518,
+"lon": 73.597223,
+"url": "https://www.fourseasons.com/maldiveskh/",
+"mail": "reservations.mal@fourseasons.com"
+},
+{
+"n": "Four Seasons Resort Maldives at Landaa Giraavaru",
+"ville": "Baa Atoll",
+"pays": "MDV",
+"lat": 5.286363,
+"lon": 73.112077,
+"url": "https://www.fourseasons.com/maldiveslg/",
+"mail": "reservations.mal@fourseasons.com"
+},
+{
+"n": "Maldives Private Island at Voavah",
+"ville": "Baa Atoll",
+"pays": "MDV",
+"lat": 5.316465,
+"lon": 73.07763,
+"url": "https://www.fourseasons.com/maldivesvoavah/",
+"mail": "reservations.mal@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.994229,
+"lon": 72.820323,
+"url": "https://www.fourseasons.com/mumbai/"
+},
+{
+"n": "Four Seasons Hotel Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.696182,
+"lon": 135.493438,
+"url": "https://www.fourseasons.com/osaka/",
+"mail": "contactus.osaka@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.570376,
+"lon": 126.975152,
+"url": "https://www.fourseasons.com/seoul/"
+},
+{
+"n": "Four Seasons Hotel Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.534296,
+"lon": 114.058079,
+"url": "https://www.fourseasons.com/shenzhen/"
+},
+{
+"n": "Four Seasons Hotel Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.304514,
+"lon": 103.828053,
+"url": "https://www.fourseasons.com/singapore/"
+},
+{
+"n": "Four Seasons Hotel Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.303316,
+"lon": 120.701365,
+"url": "https://www.fourseasons.com/suzhou/"
+},
+{
+"n": "Four Seasons Hotel Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.861822,
+"lon": 151.207795,
+"url": "https://www.fourseasons.com/sydney/"
+},
+{
+"n": "Four Seasons Hotel Tianjin",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.119938,
+"lon": 117.198773,
+"url": "https://www.fourseasons.com/tianjin/"
+},
+{
+"n": "Four Seasons Hotel Tokyo at Marunouchi",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.677865,
+"lon": 139.76704,
+"url": "https://www.fourseasons.com/tokyo/"
+},
+{
+"n": "Four Seasons Hotel Tokyo at Otemachi",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.687606,
+"lon": 139.763269,
+"url": "https://www.fourseasons.com/otemachi/",
+"mail": "contactus.otemachi@fourseasons.com"
+},
+{
+"n": "Four Seasons Hotel and Private Residences Jacksonville",
+"ville": "Jacksonville",
+"pays": "USA",
+"lat": 30.326224,
+"lon": -81.657917,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Resort and Residences Caye Chapel",
+"ville": "Caye Chapel",
+"pays": "BLZ",
+"lat": 17.695585,
+"lon": -88.042148,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Resort and Residences Deer Valley",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.63823,
+"lon": -111.47706,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Resort and Residences Telluride",
+"ville": "Telluride",
+"pays": "USA",
+"lat": 37.937493,
+"lon": -107.81228,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Hotel Rio de Janeiro",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.91101,
+"lon": -43.20937,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2029
+},
+{
+"n": "Four Seasons Hotel and Residences Charleston",
+"ville": "Charleston",
+"pays": "USA",
+"lat": 32.821009,
+"lon": -79.956114,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2030
+},
+{
+"n": "Four Seasons Hotel Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.517388,
+"lon": 13.395131,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Hotel and Private Residences Jeddah at the Corniche",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.629046,
+"lon": 39.105768,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Hotel Luxor",
+"ville": "Luxor",
+"pays": "EGY",
+"lat": 25.702096,
+"lon": 32.647186,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty",
+"ville": "Madinaty",
+"pays": "EGY",
+"lat": 30.091736,
+"lon": 31.638061,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Resort and Residences Porto Heli",
+"ville": "Porto Heli",
+"pays": "GRC",
+"lat": 37.325567,
+"lon": 23.143341,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Resort Zanzibar",
+"ville": "Zanzibar",
+"pays": "TZA",
+"lat": -6.09997,
+"lon": 39.320954,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Hotel Diriyah",
+"ville": "Diriyah",
+"pays": "SAU",
+"lat": 24.7336,
+"lon": 46.5725,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Resort NEOM at Sindalah",
+"ville": "Sindalah",
+"pays": "SAU",
+"lat": 28.041766,
+"lon": 34.70806,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Resort Ajman at Al Zorah",
+"ville": "Ajman",
+"pays": "ARE",
+"lat": 25.422039,
+"lon": 55.492019,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Hotel Sevilla",
+"ville": "Seville",
+"pays": "ESP",
+"lat": 37.38863,
+"lon": -5.99534,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Resort and Residences Ras Al Khaimah at Mina",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.722154,
+"lon": 55.839048,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2030
+},
+{
+"n": "Four Seasons Resort Puglia",
+"ville": "Puglia",
+"pays": "ITA",
+"lat": 40.984253,
+"lon": 16.621003,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Four Seasons Resort and Residences Okinawa",
+"ville": "Okinawa",
+"pays": "JPN",
+"lat": 26.570775,
+"lon": 128.02559,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Four Seasons Hotel Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.037519,
+"lon": 121.563679,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Four Seasons Hotel Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.23127,
+"lon": 121.470015,
+"url": "https://www.fourseasons.com/newopenings/",
+"e": "chantier",
+"approx": true,
+"a": 2028
+}
+]
+}

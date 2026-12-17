@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons"];
   var CHAINES = {
     /* Les propriétaires, entre parenthèses et dans l'ordre : Aman et Janu
        appartiennent au groupe Aman, lui-même à Vladislav Doronin. Belmond :
@@ -52,6 +52,12 @@
     /* Née à Singapour (le Raffles Hotel), filiale du groupe français Accor. */
     raffles: { nom: "Raffles", d: "🇸🇬", proprio: [["🇫🇷", "Accor"]] },
     clubmed: { nom: "Club Med", d: "🇫🇷", proprio: [["🇨🇳", "Fosun International"]] },
+    /* Siège à Toronto. Un 3e élément donne la part du capital : il ouvre un
+       nouveau groupe de propriétaires, précédé de « et » (Antonin, 17/12/2026). */
+    fourseasons: { nom: "Four Seasons", d: "🇨🇦",
+                   proprio: [["🇺🇸", "Cascade Investment", 71.25], ["🇺🇸", "Bill Gates"],
+                             ["🇸🇦", "Kingdom Holding Company", 23.75],
+                             ["🇸🇦", "Al Waleed bin Talal Al Saud"]] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
@@ -230,7 +236,7 @@
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
        toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
-    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" ? H - 2 * marge - 6
+    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" ? H - 2 * marge - 6
               : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
@@ -473,9 +479,11 @@
          parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
       '<div class="bulle-hotel__chaine">' + echapper(t("hotels_chaine")) + " " +
         drapeauImage(CHAINES[h.m].d) + echapper(CHAINES[h.m].chaine || CHAINES[h.m].nom) +
-        ' <span class="bulle-hotel__groupe">(' + CHAINES[h.m].proprio.map(function (p) {
-          return drapeauImage(p[0]) + echapper(p[1]);
-        }).join(", ") + ')</span></div>' +
+        ' <span class="bulle-hotel__groupe">(' + CHAINES[h.m].proprio.map(function (p, i) {
+          var part = p[2] ? p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ") : "";
+          var avant = i === 0 ? "" : (p[2] ? " " + t("hotels_et") + " " : ", ");
+          return avant + echapper(part) + drapeauImage(p[0]) + echapper(p[1]);
+        }).join("") + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
         echapper(etatDe(h)) +
         (h.approx ? ' · ' + echapper(t("hotels_approx")) : "") + '</div>' +
@@ -640,7 +648,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

@@ -400,8 +400,8 @@ LANGUES.append({
             "nav": "Hôtels", "nav_court": "Hôtels",
             "texte": "Les hôtels du monde, ouverts et en construction, avec de quoi les réserver.",
             "h1": "Carte des hôtels du monde",
-            "titre": "Carte des hôtels du monde — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles et Club Med, ouverts et en construction | StatsMaps",
-            "description": "La carte des hôtels Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles et Club Med dans le monde, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
+            "titre": "Carte des hôtels du monde — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med et Four Seasons, ouverts et en construction | StatsMaps",
+            "description": "La carte des hôtels Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med et Four Seasons dans le monde, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
         },
         "metro": {
             "slug": "metro",
@@ -579,8 +579,8 @@ LANGUES.append({
             "nav": "Hotels", "nav_court": "Hotels",
             "texte": "The world’s hotels, open and under construction, with links to book them.",
             "h1": "Map of the world’s hotels",
-            "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles and Club Med, open and under construction | StatsMaps",
-            "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles and Club Med hotels around the world, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
+            "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med and Four Seasons, open and under construction | StatsMaps",
+            "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med and Four Seasons hotels around the world, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
         },
         "metro": {
             "slug": "metro",

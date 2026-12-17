@@ -155,6 +155,7 @@ PAYS_EN_PLUS = {
     "CYM": {"fr": "Îles Caïmans", "en": "Cayman Islands", "d": "🇬🇧"},
     "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷"},
     "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷"},
+    "PYF": {"fr": "Polynésie française", "en": "French Polynesia", "d": "🇫🇷"},
 }
 
 # THE RITZ-CARLTON (ajouté le 17/12/2026) : ses 124 adresses, avec leur
@@ -188,7 +189,16 @@ RAFFLES = os.path.join(RACINE, "scripts", "hotels-raffles.json")
 CLUB_MED = os.path.join(RACINE, "scripts", "hotels-club-med.json")
 
 # Les marques dont la liste est dans un fichier à part.
-LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED)]
+# FOUR SEASONS (ajouté le 17/12/2026) : 142 hôtels ouverts, avec position
+# (page « Getting here ») et e-mail (page « Contact ») lus sur fourseasons.com,
+# et 21 ouvertures annoncées (« New openings »), placées à peu près. Laissés de
+# côté : le bateau Four Seasons Explorer, la Residence Club de San Diego et les
+# résidences privées seules. Pas d'année : ni le site ni Wikipédia n'en donnent.
+FOUR_SEASONS = os.path.join(RACINE, "scripts", "hotels-four-seasons.json")
+
+# Les marques dont la liste est dans un fichier à part.
+LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
+          ("fourseasons", FOUR_SEASONS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -212,6 +222,12 @@ VILLES_FR = {
     "Siem Reap": "Siem Reap", "Phnom Penh": "Phnom Penh", "East Cape": "East Cape",
     "Marrakesh": "Marrakech", "Euboea": "Eubée", "North Malé Atoll": "Atoll de Malé Nord",
     "St. Moritz": "Saint-Moritz", "Sainte-Anne Island": "Île Sainte-Anne", "Oman": "Oman",
+    "Florence": "Florence", "Milan": "Milan", "Venice": "Venise", "Prague": "Prague",
+    "Lisbon": "Lisbonne", "Seville": "Séville", "Alexandria": "Alexandrie", "Medina": "Médine",
+    "Kuwait City": "Koweït", "Athens": "Athènes", "Baa Atoll": "Atoll Baa",
+    "Desroches Island": "Île Desroches", "Papagayo Peninsula": "Péninsule de Papagayo",
+    "Bogotá": "Bogota", "Cartagena": "Carthagène", "Hoi An": "Hội An", "Seoul": "Séoul",
+    "Teton Village": "Teton Village", "Puglia": "Pouilles", "Zanzibar": "Zanzibar",
 }
 
 # Les noms de villes écrits à la française dans la liste ci-dessus, et leur
