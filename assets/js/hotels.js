@@ -38,12 +38,15 @@
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
   var MARQUES = ["aman", "janu", "belmond", "ritz"];
   var CHAINES = {
-    aman: { nom: "Aman", d: "🇨🇭", proprio: ["🇷🇺", "Vladislav Doronin"] },
-    janu: { nom: "Janu", d: "🇨🇭", proprio: ["🇷🇺", "Vladislav Doronin"] },
-    belmond: { nom: "Belmond", d: "🇬🇧", proprio: ["🇫🇷", "LVMH"] },
+    /* Les propriétaires, entre parenthèses et dans l'ordre : Aman et Janu
+       appartiennent au groupe Aman, lui-même à Vladislav Doronin. Belmond :
+       Royaume-Uni puis Bermudes, où est enregistrée Belmond Ltd. */
+    aman: { nom: "Aman", d: "🇨🇭", proprio: [["🇨🇭", "Aman"], ["🇷🇺", "Vladislav Doronin"]] },
+    janu: { nom: "Janu", d: "🇨🇭", proprio: [["🇨🇭", "Aman"], ["🇷🇺", "Vladislav Doronin"]] },
+    belmond: { nom: "Belmond", d: "🇬🇧🇧🇲", proprio: [["🇫🇷", "LVMH"]] },
     /* Siège à Chevy Chase (Maryland), filiale de Marriott International. */
-    ritz: { nom: "Ritz-Carlton", chaine: "The Ritz-Carlton Hotel Company", d: "🇺🇸",
-            proprio: ["🇺🇸", "Marriott International"] },
+    ritz: { nom: "Ritz-Carlton", chaine: "The Ritz-Carlton", d: "🇺🇸",
+            proprio: [["🇺🇸", "Marriott International"]] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
@@ -465,8 +468,9 @@
          parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
       '<div class="bulle-hotel__chaine">' + echapper(t("hotels_chaine")) + " " +
         drapeauImage(CHAINES[h.m].d) + echapper(CHAINES[h.m].chaine || CHAINES[h.m].nom) +
-        ' <span class="bulle-hotel__groupe">(' + drapeauImage(CHAINES[h.m].proprio[0]) +
-        echapper(CHAINES[h.m].proprio[1]) + ')</span></div>' +
+        ' <span class="bulle-hotel__groupe">(' + CHAINES[h.m].proprio.map(function (p) {
+          return drapeauImage(p[0]) + echapper(p[1]);
+        }).join(", ") + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
         echapper(etatDe(h)) +
         (h.approx ? ' · ' + echapper(t("hotels_approx")) : "") + '</div>' +
