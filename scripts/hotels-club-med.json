@@ -1,0 +1,582 @@
+{
+"source": "clubmed.fr : recherche (clubmed.fr/s) et page « Nouveautés », 17/12/2026",
+"hotels": [
+{
+"n": "Club Med Alpe d'Huez",
+"ville": "L'Alpe d'Huez",
+"pays": "FRA",
+"lat": 45.08912,
+"lon": 6.081218,
+"url": "https://www.clubmed.fr/r/alpe-d-huez/w"
+},
+{
+"n": "Club Med Columbus Isle",
+"ville": "San Salvador",
+"pays": "BHS",
+"lat": 24.070996,
+"lon": -74.533151,
+"url": "https://www.clubmed.fr/r/columbus-isle/y"
+},
+{
+"n": "Club Med Serre Chevalier",
+"ville": "Serre Chevalier",
+"pays": "FRA",
+"lat": 44.945823,
+"lon": 6.55092,
+"url": "https://www.clubmed.fr/r/serre-chevalier/w"
+},
+{
+"n": "Club Med Cancún",
+"ville": "Cancún",
+"pays": "MEX",
+"lat": 21.035714,
+"lon": -86.778388,
+"url": "https://www.clubmed.fr/r/cancun/y"
+},
+{
+"n": "Club Med Val Thorens Sensations",
+"ville": "Val Thorens",
+"pays": "FRA",
+"lat": 45.298609,
+"lon": 6.578728,
+"url": "https://www.clubmed.fr/r/val-thorens-sensations/w"
+},
+{
+"n": "Club Med Seychelles",
+"ville": "Sainte-Anne Island",
+"pays": "SYC",
+"lat": -4.61275,
+"lon": 55.497417,
+"url": "https://www.clubmed.fr/r/seychelles/y"
+},
+{
+"n": "Club Med Tignes",
+"ville": "Tignes",
+"pays": "FRA",
+"lat": 45.4539,
+"lon": 6.89756,
+"url": "https://www.clubmed.fr/r/tignes/w"
+},
+{
+"n": "Club Med Michès Playa Esmeralda",
+"ville": "Miches",
+"pays": "DOM",
+"lat": 19.01473,
+"lon": -69.00967,
+"url": "https://www.clubmed.fr/r/miches-playa-esmeralda/y"
+},
+{
+"n": "Club Med Valmorel",
+"ville": "Valmorel",
+"pays": "FRA",
+"lat": 45.456088,
+"lon": 6.444722,
+"url": "https://www.clubmed.fr/r/valmorel/w"
+},
+{
+"n": "Club Med South Africa Beach & Safari",
+"ville": "Ballito",
+"pays": "ZAF",
+"lat": -29.44093,
+"lon": 31.291967,
+"url": "https://www.clubmed.fr/r/south-africa-beach-and-safari/y"
+},
+{
+"n": "Club Med Peisey-Vallandry",
+"ville": "Peisey-Vallandry",
+"pays": "FRA",
+"lat": 45.552831,
+"lon": 6.763305,
+"url": "https://www.clubmed.fr/r/peisey-vallandry/w"
+},
+{
+"n": "Club Med Magna Marbella",
+"ville": "Marbella",
+"pays": "ESP",
+"lat": 36.525705,
+"lon": -4.892989,
+"url": "https://www.clubmed.fr/r/magna-marbella/y"
+},
+{
+"n": "Club Med La Rosière",
+"ville": "La Rosière",
+"pays": "FRA",
+"lat": 45.62983,
+"lon": 6.856679,
+"url": "https://www.clubmed.fr/r/la-rosiere/w"
+},
+{
+"n": "Club Med La Caravelle",
+"ville": "Sainte-Anne",
+"pays": "GLP",
+"lat": 16.219761,
+"lon": -61.397151,
+"url": "https://www.clubmed.fr/r/la-caravelle/y"
+},
+{
+"n": "Club Med Pragelato Sestriere",
+"ville": "Pragelato",
+"pays": "ITA",
+"lat": 44.988584,
+"lon": 6.919152,
+"url": "https://www.clubmed.fr/r/pragelato-sestriere/w"
+},
+{
+"n": "Les Boucaniers",
+"ville": "Sainte-Anne",
+"pays": "MTQ",
+"lat": 14.446572,
+"lon": -60.884758,
+"url": "https://www.clubmed.fr/r/les-boucaniers/y"
+},
+{
+"n": "Les Arcs Panorama",
+"ville": "Les Arcs",
+"pays": "FRA",
+"lat": 45.596767,
+"lon": 6.800975,
+"url": "https://www.clubmed.fr/r/les-arcs-panorama/w"
+},
+{
+"n": "Club Med Punta Cana",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.545213,
+"lon": -68.350668,
+"url": "https://www.clubmed.fr/r/punta-cana/y"
+},
+{
+"n": "Club Med Val d'Isère",
+"ville": "Val d'Isère",
+"pays": "FRA",
+"lat": 45.441918,
+"lon": 6.976552,
+"url": "https://www.clubmed.fr/r/val-d-isere/w"
+},
+{
+"n": "Club Med Kani",
+"ville": "North Malé Atoll",
+"pays": "MDV",
+"lat": 4.342659,
+"lon": 73.606974,
+"url": "https://www.clubmed.fr/r/kani/y"
+},
+{
+"n": "Les Appartements-Chalets de Valmorel",
+"ville": "Valmorel",
+"pays": "FRA",
+"lat": 45.456088,
+"lon": 6.444722,
+"url": "https://www.clubmed.fr/r/les-appartements-chalets-de-valmorel/w",
+"approx": true
+},
+{
+"n": "Vikela Safari Lodge",
+"ville": "Hluhluwe",
+"pays": "ZAF",
+"lat": -27.57962,
+"lon": 31.666528,
+"url": "https://www.clubmed.fr/r/vikela-safari-lodge/y"
+},
+{
+"n": "Club Med La Pointe aux Canonniers",
+"ville": "Grand Baie",
+"pays": "MUS",
+"lat": -20.004722,
+"lon": 57.553835,
+"url": "https://www.clubmed.fr/r/la-pointe-aux-canonniers/y"
+},
+{
+"n": "Club Med Grand Massif Samoëns Morillon",
+"ville": "Samoëns",
+"pays": "FRA",
+"lat": 46.054303,
+"lon": 6.696667,
+"url": "https://www.clubmed.fr/r/grand-massif-samoens-morillon/w"
+},
+{
+"n": "Club Med Marrakech la Palmeraie",
+"ville": "Marrakesh",
+"pays": "MAR",
+"lat": 31.660024,
+"lon": -7.979626,
+"url": "https://www.clubmed.fr/r/marrakech-la-palmeraie/y"
+},
+{
+"n": "Les Appartements-Chalets de Grand Massif Samoëns Morillon",
+"ville": "Samoëns",
+"pays": "FRA",
+"lat": 46.054303,
+"lon": 6.696667,
+"url": "https://www.clubmed.fr/r/les-appartements-chalets-de-grand-massif-samoens-morillon/w",
+"approx": true
+},
+{
+"n": "Club Med Cap Skirring",
+"ville": "Cap Skirring",
+"pays": "SEN",
+"lat": 12.383741,
+"lon": -16.740413,
+"url": "https://www.clubmed.fr/r/cap-skirring/y"
+},
+{
+"n": "Club Med La Plagne 2100",
+"ville": "La Plagne",
+"pays": "FRA",
+"lat": 45.509334,
+"lon": 6.668202,
+"url": "https://www.clubmed.fr/r/la-plagne-2100/w"
+},
+{
+"n": "Club Med Saint-Moritz Roi Soleil",
+"ville": "St. Moritz",
+"pays": "CHE",
+"lat": 46.484459,
+"lon": 9.838593,
+"url": "https://www.clubmed.fr/r/saint-moritz-roi-soleil/w"
+},
+{
+"n": "Club Med Turkoise",
+"ville": "Providenciales",
+"pays": "TCA",
+"lat": 21.803613,
+"lon": -72.168328,
+"url": "https://www.clubmed.fr/r/turkoise/y"
+},
+{
+"n": "Club Med Québec Charlevoix",
+"ville": "Petite-Rivière-Saint-François",
+"pays": "CAN",
+"lat": 47.28569,
+"lon": -70.570503,
+"url": "https://www.clubmed.fr/r/quebec-charlevoix/w"
+},
+{
+"n": "Club Med La Plantation d'Albion",
+"ville": "Albion",
+"pays": "MUS",
+"lat": -20.217505,
+"lon": 57.398998,
+"url": "https://www.clubmed.fr/r/la-plantation-d-albion-club-med/y"
+},
+{
+"n": "Club Med Gregolimano",
+"ville": "Euboea",
+"pays": "GRC",
+"lat": 38.834146,
+"lon": 22.940592,
+"url": "https://www.clubmed.fr/r/gregolimano/y"
+},
+{
+"n": "Club Med Djerba la Douce",
+"ville": "Djerba",
+"pays": "TUN",
+"lat": 33.78022,
+"lon": 11.048822,
+"url": "https://www.clubmed.fr/r/djerba-la-douce/y"
+},
+{
+"n": "Club Med Da Balaia",
+"ville": "Albufeira",
+"pays": "PRT",
+"lat": 37.090809,
+"lon": -8.203356,
+"url": "https://www.clubmed.fr/r/da-balaia/y"
+},
+{
+"n": "Club Med Cefalù",
+"ville": "Cefalù",
+"pays": "ITA",
+"lat": 38.033301,
+"lon": 13.999138,
+"url": "https://www.clubmed.fr/r/cefalu/y"
+},
+{
+"n": "Club Med La Palmyre Atlantique",
+"ville": "Les Mathes",
+"pays": "FRA",
+"lat": 45.677346,
+"lon": -1.163404,
+"url": "https://www.clubmed.fr/r/la-palmyre-atlantique/y"
+},
+{
+"n": "Club Med Bodrum",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 36.989252,
+"lon": 27.536564,
+"url": "https://www.clubmed.fr/r/bodrum/y"
+},
+{
+"n": "Club Med Palmiye",
+"ville": "Kemer",
+"pays": "TUR",
+"lat": 36.636552,
+"lon": 30.556147,
+"url": "https://www.clubmed.fr/r/palmiye/y"
+},
+{
+"n": "Club Med Opio en Provence",
+"ville": "Opio",
+"pays": "FRA",
+"lat": 43.651004,
+"lon": 6.997074,
+"url": "https://www.clubmed.fr/r/opio-en-provence/y"
+},
+{
+"n": "Club Med Vittel Ermitage",
+"ville": "Vittel",
+"pays": "FRA",
+"lat": 48.212009,
+"lon": 5.949611,
+"url": "https://www.clubmed.fr/r/vittel-ermitage/y"
+},
+{
+"n": "Les Villas d'Albion",
+"ville": "Albion",
+"pays": "MUS",
+"lat": -20.219407,
+"lon": 57.394631,
+"url": "https://www.clubmed.fr/r/les-villas-d-albion/y"
+},
+{
+"n": "Les Villas de Finolhu",
+"ville": "North Malé Atoll",
+"pays": "MDV",
+"lat": 4.361575,
+"lon": 73.626201,
+"url": "https://www.clubmed.fr/r/les-villas-de-finolhu/y"
+},
+{
+"n": "Club Med Rio das Pedras",
+"ville": "Mangaratiba",
+"pays": "BRA",
+"lat": -22.997029,
+"lon": -44.097946,
+"url": "https://www.clubmed.fr/r/rio-das-pedras/y"
+},
+{
+"n": "Club Med Trancoso",
+"ville": "Trancoso",
+"pays": "BRA",
+"lat": -16.545206,
+"lon": -39.08431,
+"url": "https://www.clubmed.fr/r/trancoso/y"
+},
+{
+"n": "Club Med Bornéo",
+"ville": "Sabah",
+"pays": "MYS",
+"lat": 5.417272,
+"lon": 115.417029,
+"url": "https://www.clubmed.fr/r/club-med-borneo/y"
+},
+{
+"n": "Club Med Phuket",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.822306,
+"lon": 98.298121,
+"url": "https://www.clubmed.fr/r/phuket/y"
+},
+{
+"n": "Club Med Bintan Island",
+"ville": "Bintan",
+"pays": "IDN",
+"lat": 1.199388,
+"lon": 104.406663,
+"url": "https://www.clubmed.fr/r/bintan-island/y"
+},
+{
+"n": "Club Med Bali",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.790546,
+"lon": 115.228501,
+"url": "https://www.clubmed.fr/r/bali/y"
+},
+{
+"n": "Club Med Sahoro Hokkaido",
+"ville": "Shintoku",
+"pays": "JPN",
+"lat": 43.16997,
+"lon": 142.809316,
+"url": "https://www.clubmed.fr/r/sahoro-hokkaido/w"
+},
+{
+"n": "Club Med Changbaishan",
+"ville": "Changbaishan",
+"pays": "CHN",
+"lat": 41.96718,
+"lon": 127.51839,
+"url": "https://www.clubmed.fr/r/changbaishan/w"
+},
+{
+"n": "Club Med Tomamu Hokkaido",
+"ville": "Shimukappu",
+"pays": "JPN",
+"lat": 43.064081,
+"lon": 142.61988,
+"url": "https://www.clubmed.fr/r/tomamu-hokkaido/w"
+},
+{
+"n": "Club Med Yabuli",
+"ville": "Yabuli",
+"pays": "CHN",
+"lat": 44.7864,
+"lon": 128.4818,
+"url": "https://www.clubmed.fr/r/yabuli/w"
+},
+{
+"n": "Club Med Kiroro Peak",
+"ville": "Akaigawa",
+"pays": "JPN",
+"lat": 43.067572,
+"lon": 140.989007,
+"url": "https://www.clubmed.fr/r/kiroro-peak/w"
+},
+{
+"n": "Club Med Kabira Ishigaki",
+"ville": "Ishigaki",
+"pays": "JPN",
+"lat": 24.480472,
+"lon": 124.120324,
+"url": "https://www.clubmed.fr/r/kabira-ishigaki/y"
+},
+{
+"n": "Club Med Lake Paradise",
+"ville": "Mogi das Cruzes",
+"pays": "BRA",
+"lat": -23.594967,
+"lon": -46.257355,
+"url": "https://www.clubmed.fr/r/lake-paradise/y"
+},
+{
+"n": "Club Med Guilin",
+"ville": "Guilin",
+"pays": "CHN",
+"lat": 25.044995,
+"lon": 110.334078,
+"url": "https://www.clubmed.fr/r/guilin/y"
+},
+{
+"n": "Club Med Lijiang",
+"ville": "Lijiang",
+"pays": "CHN",
+"lat": 26.982279,
+"lon": 100.218946,
+"url": "https://www.clubmed.fr/r/lijiang/y"
+},
+{
+"n": "Club Med Kiroro Grand",
+"ville": "Akaigawa",
+"pays": "JPN",
+"lat": 43.075232,
+"lon": 140.982956,
+"url": "https://www.clubmed.fr/r/kiroro-grand/y"
+},
+{
+"n": "Club Med Beidahu",
+"ville": "Beidahu",
+"pays": "CHN",
+"lat": 43.42109,
+"lon": 126.628713,
+"url": "https://www.clubmed.fr/r/beidahu/y"
+},
+{
+"n": "Club Med Yasmina",
+"ville": "Cabo Negro",
+"pays": "MAR",
+"lat": 35.665805,
+"lon": -5.287465,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "reouverture"
+},
+{
+"n": "Club Med Cherating",
+"ville": "Cherating",
+"pays": "MYS",
+"lat": 4.138977,
+"lon": 103.40803,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "reouverture"
+},
+{
+"n": "Club Med St. Croix",
+"ville": "Saint Croix",
+"pays": "VIR",
+"lat": 17.729124,
+"lon": -64.75891,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Club Med Gramado",
+"ville": "Gramado",
+"pays": "BRA",
+"lat": -29.37928,
+"lon": -50.8737,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Club Med Mont-Tremblant",
+"ville": "Mont-Tremblant",
+"pays": "CAN",
+"lat": 46.11588,
+"lon": -74.58914,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Club Med Oman (Exclusive Collection)",
+"ville": "Oman",
+"pays": "OMN",
+"lat": 23.612362,
+"lon": 58.593813,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Club Med San Sicario",
+"ville": "San Sicario",
+"pays": "ITA",
+"lat": 44.958267,
+"lon": 6.805867,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Club Med Koh Samui",
+"ville": "Koh Samui",
+"pays": "THA",
+"lat": 9.501395,
+"lon": 99.995619,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Club Med Essaouira",
+"ville": "Essaouira",
+"pays": "MAR",
+"lat": 31.511828,
+"lon": -9.76209,
+"url": "https://www.clubmed.fr/l/nouveautes",
+"e": "chantier",
+"a": 2029,
+"approx": true
+}
+]
+}

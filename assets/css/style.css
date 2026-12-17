@@ -1873,6 +1873,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--ritz { height: 20px; padding: 1px 0; }
 .ligne-hotel__logo--taj { height: 20px; padding: 2px 0; }
 .ligne-hotel__logo--raffles { height: 20px; padding: 1px 0; }
+.ligne-hotel__logo--clubmed { height: 34px; padding: 0 2px; }
 .ligne-hotel__logo.est-chantier { box-shadow: 0 0 0 1.5px #E8833A; }
 
 /* La bulle d'un hôtel : de quoi réserver. */
@@ -1892,6 +1893,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--ritz { height: 36px; padding: 3px; }
 .bulle-hotel__logo--taj { height: 36px; padding: 5px; }
 .bulle-hotel__logo--raffles { height: 36px; padding: 3px; }
+.bulle-hotel__logo--clubmed { width: 64px; flex-basis: 64px; height: 36px; padding: 6px 4px; }
 .bulle-hotel__nom { font-weight: 700; font-size: 15px; }
 .bulle-hotel__lieu { color: var(--texte-doux); font-size: 12px; }
 .bulle-hotel__lieu .drapeau-img { width: 16px; height: 12px; vertical-align: -1px; }
@@ -1940,3 +1942,6 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__note { margin-top: 9px; font-size: 12px; color: var(--texte-doux); }
 /* Cinq onglets de marques : chacun sur une seule ligne. */
 body[data-indicateur="hotels"] .onglets--criteres .onglet { white-space: nowrap; padding: 5px 2px; }
+/* Huit onglets et plus : ils passent sur deux lignes plutôt que de déborder. */
+body[data-indicateur="hotels"] .onglets--criteres { flex-wrap: wrap; row-gap: 2px; }
+body[data-indicateur="hotels"] .onglets--criteres .onglet { flex: 1 0 23%; padding: 5px 2px; }

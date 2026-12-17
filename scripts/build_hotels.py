@@ -153,6 +153,8 @@ PAYS_EN_PLUS = {
     "MAF": {"fr": "Saint-Martin", "en": "Saint Martin", "d": "🇫🇷"},
     "VIR": {"fr": "Îles Vierges des États-Unis", "en": "United States Virgin Islands", "d": "🇺🇸"},
     "CYM": {"fr": "Îles Caïmans", "en": "Cayman Islands", "d": "🇬🇧"},
+    "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷"},
+    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷"},
 }
 
 # THE RITZ-CARLTON (ajouté le 17/12/2026) : ses 124 adresses, avec leur
@@ -179,7 +181,14 @@ TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
 RAFFLES = os.path.join(RACINE, "scripts", "hotels-raffles.json")
 
 # Les marques dont la liste est dans un fichier à part.
-LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES)]
+# CLUB MED (ajouté le 17/12/2026) : ses 60 villages, villas, chalets et
+# lodge, avec leur position, tirés de la recherche de clubmed.fr (circuits et
+# croisières laissés de côté), plus 2 villages en rénovation et 7 ouvertures
+# annoncées (page « Nouveautés »). Ni e-mail ni année sur le site.
+CLUB_MED = os.path.join(RACINE, "scripts", "hotels-club-med.json")
+
+# Les marques dont la liste est dans un fichier à part.
+LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -201,6 +210,8 @@ VILLES_FR = {
     "Jim Corbett National Park": "Parc national Jim Corbett",
     "Warsaw": "Varsovie", "Mecca": "La Mecque", "Lake Como": "Lac de Côme",
     "Siem Reap": "Siem Reap", "Phnom Penh": "Phnom Penh", "East Cape": "East Cape",
+    "Marrakesh": "Marrakech", "Euboea": "Eubée", "North Malé Atoll": "Atoll de Malé Nord",
+    "St. Moritz": "Saint-Moritz", "Sainte-Anne Island": "Île Sainte-Anne", "Oman": "Oman",
 }
 
 # Les noms de villes écrits à la française dans la liste ci-dessus, et leur

@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed"];
   var CHAINES = {
     /* Les propriétaires, entre parenthèses et dans l'ordre : Aman et Janu
        appartiennent au groupe Aman, lui-même à Vladislav Doronin. Belmond :
@@ -51,6 +51,7 @@
            proprio: [["🇮🇳", "Indian Hotels Company Limited"], ["🇮🇳", "Tata Group"]] },
     /* Née à Singapour (le Raffles Hotel), filiale du groupe français Accor. */
     raffles: { nom: "Raffles", d: "🇸🇬", proprio: [["🇫🇷", "Accor"]] },
+    clubmed: { nom: "Club Med", d: "🇫🇷", proprio: [["🇨🇳", "Fosun International"]] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
@@ -639,7 +640,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
