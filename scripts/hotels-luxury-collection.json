@@ -1,0 +1,1166 @@
+{
+"source": "Liste officielle de the-luxury-collection.marriott.com (fichier marriott_properties_LC), 17/12/2026 : position, e-mail, date d'ouverture. L'année n'est gardée que pour les hôtels récents : pour les anciens, Marriott donne la date d'entrée dans la marque, pas l'ouverture de l'hôtel.",
+"hotels": [
+{
+"n": "Sheraton Addis, a Luxury Collection Hotel, Addis Ababa",
+"ville": "Addis Ababa",
+"pays": "ETH",
+"lat": 9.020516,
+"lon": 38.759937,
+"url": "https://www.marriott.com/ADDLC",
+"mail": "reservations.addisethiopia@luxurycollection.com",
+"a": 1998
+},
+{
+"n": "Kinara, A Luxury Collection Safari Camp, Masai Mara",
+"ville": "Masai Mara",
+"pays": "KEN",
+"lat": -1.40961,
+"lon": 35.046625,
+"url": "https://www.marriott.com/NBOMM",
+"mail": "reservations@kinara.ke",
+"a": 2026
+},
+{
+"n": "Na Lotus Hotel, a Luxury Collection Hotel, Nanning",
+"ville": "Nanning",
+"pays": "CHN",
+"lat": 22.808491,
+"lon": 108.399743,
+"url": "https://www.marriott.com/NNGLC",
+"mail": "reservation.nnglc@luxurycollection.com",
+"a": 2019
+},
+{
+"n": "Meixi Lake Hotel, a Luxury Collection Hotel, Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.195456,
+"lon": 112.90429,
+"url": "https://www.marriott.com/CSXLC",
+"mail": "lcchangsha.reservation@luxurycollection.com",
+"a": 2016
+},
+{
+"n": "The Castle Hotel, a Luxury Collection Hotel, Dalian",
+"ville": "Dalian",
+"pays": "CHN",
+"lat": 38.877305225,
+"lon": 121.590341596,
+"url": "https://www.marriott.com/DLCLC",
+"mail": "gsm.castle@luxurycollection.com",
+"a": 2014
+},
+{
+"n": "Londoner Grand, a Luxury Collection Hotel, Macao",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.1446,
+"lon": 113.5647,
+"url": "https://www.marriott.com/MFMLC",
+"mail": "londonergrand@luxurycollection.com",
+"a": 2025
+},
+{
+"n": "The Hongta Hotel, a Luxury Collection Hotel, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.223699,
+"lon": 121.528321,
+"url": "https://www.marriott.com/SHAHL",
+"mail": "reservation.shanghai@theluxurycollectionhotels.com",
+"a": 2001
+},
+{
+"n": "THE AMNIS, a Luxury Collection Hotel, Kaohsiung",
+"ville": "Kaohsiung",
+"pays": "CHN",
+"lat": 22.61070038,
+"lon": 120.305627,
+"url": "https://www.marriott.com/KHHLC",
+"mail": "info@theamnistlc.com"
+},
+{
+"n": "The Azure Qiantang, a Luxury Collection Hotel, Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.2244951,
+"lon": 120.1966556,
+"url": "https://www.marriott.com/HGHLC",
+"mail": "reservation@azureluxurycollection.com",
+"a": 2014
+},
+{
+"n": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+"ville": "Agra",
+"pays": "IND",
+"lat": 27.159556,
+"lon": 78.043535,
+"url": "https://www.marriott.com/AGRLC",
+"mail": "conferences.itcmughal@itchotels.in"
+},
+{
+"n": "ITC Narmada, a Luxury Collection Hotel, Ahmedabad",
+"ville": "Ahmedabad",
+"pays": "IND",
+"lat": 23.029633,
+"lon": 72.529972,
+"url": "https://www.marriott.com/AMDLC",
+"mail": "conferences.itcnarmada@itchotels.in",
+"a": 2022
+},
+{
+"n": "ITC Gardenia, a Luxury Collection Hotel, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.967228,
+"lon": 77.595117,
+"url": "https://www.marriott.com/BLRGL",
+"mail": "reservations@itchotels.in",
+"a": 2009
+},
+{
+"n": "ITC Windsor, a Luxury Collection Hotel, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.994088,
+"lon": 77.586027,
+"url": "https://www.marriott.com/BLRLC",
+"mail": "conferences.itcwindsor@itchotels.in"
+},
+{
+"n": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.329414,
+"lon": 73.899156,
+"url": "https://www.marriott.com/GOILC",
+"mail": "conferences.itcgrandgoa@itchotels.in"
+},
+{
+"n": "ITC Grand Bharat, a Luxury Collection Retreat, Gurgaon, New Delhi Capital Region",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.302298,
+"lon": 76.976636,
+"url": "https://www.marriott.com/DELBL",
+"mail": "businesscentre.itcgrandbharat@itchotels.in",
+"a": 2014
+},
+{
+"n": "ITC Kohenur, a Luxury Collection Hotel, Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.432392,
+"lon": 78.385592,
+"url": "https://www.marriott.com/HYDLK",
+"mail": "reservations@itchotels.com",
+"a": 2018
+},
+{
+"n": "ITC Kakatiya, a Luxury Collection Hotel, Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.439531,
+"lon": 78.457965,
+"url": "https://www.marriott.com/HYDLC",
+"mail": "reservations@itchotels.in"
+},
+{
+"n": "ITC Rajputana, a Luxury Collection Hotel, Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.919747,
+"lon": 75.791499,
+"url": "https://www.marriott.com/JAILC",
+"mail": "itcrajputana@itchotels.in",
+"a": 1993
+},
+{
+"n": "ITC Royal Bengal, a Luxury Collection Hotel, Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.546072,
+"lon": 88.397336,
+"url": "https://www.marriott.com/CCULR",
+"mail": "reservations@itchotels.in",
+"a": 2019
+},
+{
+"n": "ITC Sonar, a Luxury Collection Hotel, Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.544253,
+"lon": 88.398109,
+"url": "https://www.marriott.com/CCULC",
+"mail": "reservations@itchotels.in",
+"a": 2003
+},
+{
+"n": "ITC Grand Central, a Luxury Collection Hotel, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.9982434,
+"lon": 72.8390524,
+"url": "https://www.marriott.com/BOMRL",
+"mail": "itcgrandcentral@itchotels.in",
+"a": 2004
+},
+{
+"n": "ITC Maratha, a Luxury Collection Hotel, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.10377,
+"lon": 72.870195,
+"url": "https://www.marriott.com/BOMLC",
+"mail": "reservations.itcmaratha@itchotels.com",
+"a": 2001
+},
+{
+"n": "ITC Maurya, a Luxury Collection Hotel, New Delhi",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.596111,
+"lon": 77.173611,
+"url": "https://www.marriott.com/DELLC",
+"mail": "itcmaurya@itchotels.com"
+},
+{
+"n": "KARV, a Luxury Collection Resort & Spa Jimbaran, Bali",
+"ville": "Jimbaran",
+"pays": "IDN",
+"lat": -8.78127,
+"lon": 115.15453,
+"url": "https://www.marriott.com/DPSJL",
+"mail": "tlc.dpsjl.reservations@luxurycollection.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "TA’AKTANA, a Luxury Collection Resort & Spa, Labuan Bajo",
+"ville": "Labuan Bajo",
+"pays": "IDN",
+"lat": -8.476456085,
+"lon": 119.880588927,
+"url": "https://www.marriott.com/LBJLC",
+"mail": "tlc.lbjlc.reservation@marriott.com",
+"a": 2024
+},
+{
+"n": "The Sira, a Luxury Collection Resort and Spa, Lombok",
+"ville": "Lombok",
+"pays": "IDN",
+"lat": -8.362022,
+"lon": 116.099444,
+"url": "https://www.marriott.com/LOPLC",
+"mail": "alex.gares@luxurycollection.com"
+},
+{
+"n": "The Laguna, a Luxury Collection Resort & Spa, Nusa Dua, Bali",
+"ville": "Nusa Dua",
+"pays": "IDN",
+"lat": -8.797506,
+"lon": 115.231178,
+"url": "https://www.marriott.com/DPSLC",
+"mail": "secretary.thelagunabali@luxurycollection.com",
+"a": 1991
+},
+{
+"n": "HOTEL THE MITSUI HAKONE, a Luxury Collection Hotel & Spa",
+"ville": "Hakone",
+"pays": "JPN",
+"lat": 35.239868205,
+"lon": 139.053880608,
+"url": "https://www.marriott.com/TYOMH",
+"mail": "reservations.hakone@hotelthemitsui.com",
+"a": 2026
+},
+{
+"n": "Suiran, a Luxury Collection Hotel, Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.0138012,
+"lon": 135.673519873,
+"url": "https://www.marriott.com/UKYLC",
+"mail": "info@suirankyoto.com",
+"a": 2015
+},
+{
+"n": "HOTEL THE MITSUI KYOTO, a Luxury Collection Hotel & Spa",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.012892,
+"lon": 135.75349,
+"url": "https://www.marriott.com/OSALC",
+"mail": "reservations.kyoto@hotelthemitsui.com",
+"a": 2020
+},
+{
+"n": "IRAPH SUI, a Luxury Collection Hotel, Miyako Okinawa",
+"ville": "Miyakojima",
+"pays": "JPN",
+"lat": 24.809381272,
+"lon": 125.188748864,
+"url": "https://www.marriott.com/OKALC",
+"mail": "info-ip@suihotels.com",
+"a": 2018
+},
+{
+"n": "Shisui, a Luxury Collection Hotel, Nara",
+"ville": "Nara",
+"pays": "JPN",
+"lat": 34.68562,
+"lon": 135.83547,
+"url": "https://www.marriott.com/OSANL",
+"mail": "info-sh@suihotels.com",
+"a": 2023
+},
+{
+"n": "The Laurus, a Luxury Collection Resort, Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.257838,
+"lon": 103.818901,
+"url": "https://www.marriott.com/SINSL",
+"mail": "sinsl.ays@theluxurycollectionhotels.com"
+},
+{
+"n": "Frasers House, a Luxury Collection Hotel, Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.298491,
+"lon": 103.854866,
+"url": "https://www.marriott.com/SINLB",
+"mail": "tlc.sinlb.reservations@luxurycollection.com"
+},
+{
+"n": "L’Escape, a Luxury Collection Hotel, Seoul Myeongdong",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.560126,
+"lon": 126.979605,
+"url": "https://www.marriott.com/SELLM",
+"mail": "contact@lescapehotel.com"
+},
+{
+"n": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.503417,
+"lon": 127.041599,
+"url": "https://www.marriott.com/SELLC",
+"mail": "serviceone@josunpalace.com",
+"a": 2021
+},
+{
+"n": "ITC Ratnadipa, a Luxury Collection Hotel, Colombo",
+"ville": "Colombo",
+"pays": "LKA",
+"lat": 6.925,
+"lon": 79.8455,
+"url": "https://www.marriott.com/CMBLC",
+"mail": "reservations.itcratnadipa@itchotels.com",
+"a": 2024
+},
+{
+"n": "The Athenee Hotel, a Luxury Collection Hotel, Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.741353901,
+"lon": 100.547774359,
+"url": "https://www.marriott.com/BKKLA",
+"mail": "reservation.theathenee@luxurycollection.com"
+},
+{
+"n": "Sheraton Grande Sukhumvit, a Luxury Collection Hotel, Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.737467,
+"lon": 100.559106,
+"url": "https://www.marriott.com/BKKLC",
+"mail": "grande.sukhumvit@luxurycollection.com",
+"a": 1996
+},
+{
+"n": "Vana Belle, a Luxury Collection Resort, Koh Samui",
+"ville": "Koh Samui",
+"pays": "THA",
+"lat": 9.507911872,
+"lon": 100.055439312,
+"url": "https://www.marriott.com/USMVL",
+"mail": "luxurycollection.vanabelle@luxurycollection.com",
+"a": 2013
+},
+{
+"n": "The Tasman, a Luxury Collection Hotel, Hobart",
+"ville": "Hobart",
+"pays": "AUS",
+"lat": -42.884769,
+"lon": 147.329962,
+"url": "https://www.marriott.com/HBALC",
+"mail": "hobart@luxurycollection.com",
+"a": 2021
+},
+{
+"n": "Colony Club, a Luxury Collection Resort, Barbados",
+"ville": "St. James",
+"pays": "BRB",
+"lat": 13.197073337,
+"lon": -59.636885447,
+"url": "https://www.marriott.com/BGILC",
+"mail": "reservations.bgi@marriott.com"
+},
+{
+"n": "Sanctuary Cap Cana, a Luxury Collection Resort, Dominican Republic, Adult All-Inclusive",
+"ville": "Cap Cana",
+"pays": "DOM",
+"lat": 18.4725778,
+"lon": -68.4008175,
+"url": "https://www.marriott.com/PUJLC",
+"mail": "info@sanctuarycapcana.com"
+},
+{
+"n": "The Ocean Club, a Luxury Collection Resort, Costa Norte",
+"ville": "Sosua",
+"pays": "DOM",
+"lat": 19.768669,
+"lon": -70.515983,
+"url": "https://www.marriott.com/POPLC",
+"mail": "sales@theoceanclubdr.com"
+},
+{
+"n": "Solaz, a Luxury Collection Resort, Los Cabos",
+"ville": "San Jose del Cabo",
+"pays": "MEX",
+"lat": 22.972973,
+"lon": -109.782971,
+"url": "https://www.marriott.com/SJDLC",
+"mail": "solaz@luxurycollection.com",
+"a": 2018
+},
+{
+"n": "Las Alcobas, a Luxury Collection Hotel, Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.432932,
+"lon": -99.197182,
+"url": "https://www.marriott.com/MEXLC",
+"mail": "reservations@lasalcobas.com"
+},
+{
+"n": "Almare, a Luxury Collection Resort, Isla Mujeres Cancun, Adult All-Inclusive",
+"ville": "Isla Mujeres",
+"pays": "MEX",
+"lat": 21.21833,
+"lon": -86.72872,
+"url": "https://www.marriott.com/CUNIM",
+"mail": "lc.cunim.pbx@luxurycollection.com"
+},
+{
+"n": "Paraiso de la Bonita, a Luxury Collection Resort, Riviera Maya, Adult All-Inclusive",
+"ville": "Puerto Morelos",
+"pays": "MEX",
+"lat": 20.91219605,
+"lon": -86.84687964,
+"url": "https://www.marriott.com/CUNPB"
+},
+{
+"n": "The Santa Maria, a Luxury Collection Hotel & Golf Resort, Panama City",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 9.027639,
+"lon": -79.451167,
+"url": "https://www.marriott.com/PTYLC",
+"mail": "reservations@thesantamariahotel.com",
+"a": 2018
+},
+{
+"n": "Salterra, a Luxury Collection Resort & Spa, South Caicos",
+"ville": "South Caicos",
+"pays": "TCA",
+"lat": 21.4908884,
+"lon": -71.5222719,
+"url": "https://www.marriott.com/XSCLC",
+"mail": "info@salterra.com",
+"a": 2025
+},
+{
+"n": "The Alexander, a Luxury Collection Hotel, Yerevan",
+"ville": "Yerevan",
+"pays": "ARM",
+"lat": 40.180687,
+"lon": 44.514998,
+"url": "https://www.marriott.com/EVNLC",
+"mail": "reservations@thealexanderyerevan.com",
+"a": 2018
+},
+{
+"n": "Hotel Goldener Hirsch, a Luxury Collection Hotel, Salzburg",
+"ville": "Salzburg",
+"pays": "AUT",
+"lat": 47.79962,
+"lon": 13.040935,
+"url": "https://www.marriott.com/SZGLC",
+"mail": "goldener.hirsch@luxurycollection.com"
+},
+{
+"n": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.201204,
+"lon": 16.373144,
+"url": "https://www.marriott.com/VIEIL",
+"mail": "hotel.imperial@luxurycollection.com"
+},
+{
+"n": "Parklane, a Luxury Collection Resort & Spa, Limassol",
+"ville": "Limassol",
+"pays": "CYP",
+"lat": 34.7137126,
+"lon": 33.1749197,
+"url": "https://www.marriott.com/PFOMD",
+"mail": "info@parklanecyprus.com"
+},
+{
+"n": "Hôtel du Couvent, a Luxury Collection Hotel, Nice, France",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.697171,
+"lon": 7.278817,
+"url": "https://www.marriott.com/NCEHC",
+"mail": "contact@hotelducouvent.com",
+"a": 2024
+},
+{
+"n": "Hôtel de Berri Champs-Élysées, a Luxury Collection Hotel, Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.872764,
+"lon": 2.305547,
+"url": "https://www.marriott.com/PARBE",
+"mail": "reception.deberri@dokhanluxuryhotels.com",
+"a": 2018
+},
+{
+"n": "Paragraph Freedom Square, a Luxury Collection Hotel, Tbilisi",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.69491,
+"lon": 44.80156,
+"url": "https://www.marriott.com/TBSLC",
+"mail": "luxury@paragraphhotels.com",
+"a": 2023
+},
+{
+"n": "Roomers ParkView, a Luxury Collection Hotel, Frankfurt",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.123232,
+"lon": 8.665664,
+"url": "https://www.marriott.com/FRARP",
+"a": 2026
+},
+{
+"n": "King George, a Luxury Collection Hotel, Athens",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.976435,
+"lon": 23.734889,
+"url": "https://www.marriott.com/ATHGL",
+"mail": "reservations.kg@luxurycollection.com"
+},
+{
+"n": "Hotel Grande Bretagne, a Luxury Collection Hotel, Athens",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.97636,
+"lon": 23.73529,
+"url": "https://www.marriott.com/ATHLC",
+"mail": "reservations.gb@luxurycollection.com"
+},
+{
+"n": "Domes Zeen Chania, a Luxury Collection Resort, Crete",
+"ville": "Chania",
+"pays": "GRC",
+"lat": 35.5085729,
+"lon": 23.9971236,
+"url": "https://www.marriott.com/CHQLC",
+"mail": "info@domeszeenchania.com",
+"a": 2020
+},
+{
+"n": "Domes Miramare, a Luxury Collection Resort, Corfu",
+"ville": "Corfu",
+"pays": "GRC",
+"lat": 39.489523,
+"lon": 19.927387,
+"url": "https://www.marriott.com/CFULC",
+"mail": "info@domesmiramare.com"
+},
+{
+"n": "Domes White Coast Milos",
+"ville": "Milos",
+"pays": "GRC",
+"lat": 36.74472738,
+"lon": 24.48174326,
+"url": "https://www.marriott.com/MLOWC",
+"mail": "info@domeswhitecoastmilos.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Santa Marina, a Luxury Collection Resort, Mykonos",
+"ville": "Mykonos",
+"pays": "GRC",
+"lat": 37.41851,
+"lon": 25.325987,
+"url": "https://www.marriott.com/JMKLC",
+"mail": "info@santa-marina.gr"
+},
+{
+"n": "Cosme, a Luxury Collection Resort, Paros",
+"ville": "Paros",
+"pays": "GRC",
+"lat": 37.125135,
+"lon": 25.2487087,
+"url": "https://www.marriott.com/PASLC",
+"mail": "info@cosmehotelparos.com",
+"a": 2021
+},
+{
+"n": "Amoh, a Luxury Collection Resort, Rhodes",
+"ville": "Rhodes",
+"pays": "GRC",
+"lat": 36.0674765,
+"lon": 28.0526195,
+"url": "https://www.marriott.com/RHOPA",
+"a": 2026
+},
+{
+"n": "Mystique, a Luxury Collection Hotel, Santorini",
+"ville": "Santorini",
+"pays": "GRC",
+"lat": 36.462094,
+"lon": 25.385314,
+"url": "https://www.marriott.com/JTRML",
+"mail": "info@mystique.gr"
+},
+{
+"n": "Vedema, a Luxury Collection Resort, Santorini",
+"ville": "Santorini",
+"pays": "GRC",
+"lat": 36.375647,
+"lon": 25.432351,
+"url": "https://www.marriott.com/JTRLC",
+"mail": "info@vedema.gr"
+},
+{
+"n": "Hymnos, a Luxury Collection Resort & Spa, Zakynthos",
+"ville": "Zakynthos",
+"pays": "GRC",
+"lat": 37.78399,
+"lon": 20.89836,
+"url": "https://www.marriott.com/ZTHBB",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Matild Palace, a Luxury Collection Hotel, Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.492512,
+"lon": 19.054193,
+"url": "https://www.marriott.com/BUDLC",
+"mail": "inquiries@matildpalace.com"
+},
+{
+"n": "Pazziella, a Luxury Collection Hotel, Capri",
+"ville": "Capri",
+"pays": "ITA",
+"lat": 40.55091,
+"lon": 14.24581,
+"url": "https://www.marriott.com/NAPPG",
+"mail": "info@pazziella.it"
+},
+{
+"n": "The Excelsior, a Luxury Collection Hotel, Florence",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.77187,
+"lon": 11.245408,
+"url": "https://www.marriott.com/FLRHE",
+"mail": "excelsiorflorence@luxurycollection.com"
+},
+{
+"n": "Excelsior Hotel Gallia, a Luxury Collection Hotel, Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.48544,
+"lon": 9.201329,
+"url": "https://www.marriott.com/MILLC",
+"mail": "excelsior.hotelgallia@luxurycollection.com"
+},
+{
+"n": "Hotel Cala di Volpe, a Luxury Collection Hotel, Costa Smeralda",
+"ville": "Porto Cervo",
+"pays": "ITA",
+"lat": 41.090228,
+"lon": 9.541143,
+"url": "https://www.marriott.com/OLBLC",
+"mail": "caladivolpe@luxurycollection.com"
+},
+{
+"n": "The Gritti Palace, a Luxury Collection Hotel, Venice",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.431637,
+"lon": 12.33325,
+"url": "https://www.marriott.com/VCEGL",
+"mail": "grittipalace@luxurycollection.com"
+},
+{
+"n": "Tenuta di Menelao, a Luxury Collection Resort & Spa, Turi",
+"ville": "Turi",
+"pays": "ITA",
+"lat": 40.93297,
+"lon": 17.01258,
+"url": "https://www.marriott.com/BRIMM",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "H15 Palace, a Luxury Collection Hotel, Krakow",
+"ville": "Krakow",
+"pays": "POL",
+"lat": 50.06451,
+"lon": 19.93963,
+"url": "https://www.marriott.com/KRKHP"
+},
+{
+"n": "Hotel Bristol, a Luxury Collection Hotel, Warsaw",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.242306,
+"lon": 21.015889,
+"url": "https://www.marriott.com/WAWLC",
+"mail": "bristol@luxurycollection.com"
+},
+{
+"n": "Pine Cliffs Residence, a Luxury Collection Resort, Algarve",
+"ville": "Albufeira",
+"pays": "PRT",
+"lat": 37.092333,
+"lon": -8.170833,
+"url": "https://www.marriott.com/FAOLC",
+"mail": "pinecliffs.reservations@pinecliffs.com"
+},
+{
+"n": "Grand Hotel River Park, a Luxury Collection Hotel, Bratislava",
+"ville": "Bratislava",
+"pays": "SVK",
+"lat": 48.14157,
+"lon": 17.09035,
+"url": "https://www.marriott.com/BTSLC",
+"mail": "reception@grandriverpark.com"
+},
+{
+"n": "Hotel Marqués de Riscal, a Luxury Collection Hotel, Elciego",
+"ville": "Elciego",
+"pays": "ESP",
+"lat": 42.511461,
+"lon": -2.617841,
+"url": "https://www.marriott.com/BIOLC",
+"mail": "marquesderiscal@luxurycollection.com",
+"a": 2006
+},
+{
+"n": "The Palace, a Luxury Collection Hotel, Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.415205,
+"lon": -3.694835,
+"url": "https://www.marriott.com/MADCL",
+"mail": "reservations@thepalacemadrid.com"
+},
+{
+"n": "Castillo Hotel Son Vida, a Luxury Collection Hotel, Mallorca",
+"ville": "Palma de Mallorca",
+"pays": "ESP",
+"lat": 39.592438,
+"lon": 2.595332,
+"url": "https://www.marriott.com/PMILC",
+"mail": "info.castillomallorca@arabella.com"
+},
+{
+"n": "Hotel Maria Cristina, a Luxury Collection Hotel, San Sebastian",
+"ville": "San Sebastian",
+"pays": "ESP",
+"lat": 43.32116,
+"lon": -1.98073,
+"url": "https://www.marriott.com/EASLC",
+"mail": "hmc@luxurycollection.com"
+},
+{
+"n": "Hotel Alfonso XIII, a Luxury Collection Hotel, Seville",
+"ville": "Seville",
+"pays": "ESP",
+"lat": 37.38184,
+"lon": -5.992581,
+"url": "https://www.marriott.com/SVQLC",
+"mail": "reservation.00088@luxurycollection.com"
+},
+{
+"n": "Hotel President Wilson, a Luxury Collection Hotel, Geneva",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.21403,
+"lon": 6.15207,
+"url": "https://www.marriott.com/GVALC",
+"mail": "resident@hotelpresident.com"
+},
+{
+"n": "Grand Hotel Locarno, a Luxury Collection Hotel & Spa, Lago Maggiore",
+"ville": "Locarno",
+"pays": "CHE",
+"lat": 46.17237,
+"lon": 8.79854,
+"url": "https://www.marriott.com/MILGL",
+"mail": "info.grandhotellocarno@arabella.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Lugal, a Luxury Collection Hotel, Ankara",
+"ville": "Ankara",
+"pays": "TUR",
+"lat": 39.899716,
+"lon": 32.86522,
+"url": "https://www.marriott.com/ESBLC",
+"mail": "ankara.reservations@luxurycollection.com"
+},
+{
+"n": "Caresse, a Luxury Collection Resort & Spa, Bodrum",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.021901,
+"lon": 27.390892,
+"url": "https://www.marriott.com/BJVLC",
+"mail": "info@caresse.com",
+"a": 2015
+},
+{
+"n": "Sanasaryan Han, a Luxury Collection Hotel, Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.015774989,
+"lon": 28.974692408,
+"url": "https://www.marriott.com/ISTLC",
+"mail": "sanasaryanhan@luxurycollection.com"
+},
+{
+"n": "The Edinburgh Grand, a Luxury Collection Hotel, Edinburgh",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.9538853,
+"lon": -3.1941833,
+"url": "https://www.marriott.com/EDILG",
+"mail": "info@theedinburghgrand.com"
+},
+{
+"n": "The Langley, a Luxury Collection Hotel, Buckinghamshire",
+"ville": "Iver",
+"pays": "GBR",
+"lat": 51.52426,
+"lon": -0.54683,
+"url": "https://www.marriott.com/LONIV",
+"mail": "reception@thelangley.com"
+},
+{
+"n": "The Park Tower Knightsbridge, a Luxury Collection Hotel, London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.501761,
+"lon": -0.158841,
+"url": "https://www.marriott.com/LONLC",
+"mail": "00412guestservicecentre@marriott.com"
+},
+{
+"n": "Al Manara, a Luxury Collection Hotel, Saraya Aqaba",
+"ville": "Aqaba",
+"pays": "JOR",
+"lat": 29.534943,
+"lon": 34.994911,
+"url": "https://www.marriott.com/AQJLC",
+"mail": "3104.reservations@luxurycollection.com",
+"a": 2018
+},
+{
+"n": "Al Messila, a Luxury Collection Resort & Spa, Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.302769,
+"lon": 51.475347,
+"url": "https://www.marriott.com/DOHLA",
+"mail": "lc.dohla.ays@marriott.com",
+"a": 2019
+},
+{
+"n": "Assila, a Luxury Collection Hotel, Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.552065,
+"lon": 39.162344,
+"url": "https://www.marriott.com/JEDLA",
+"mail": "cec.jedla@marriott.com"
+},
+{
+"n": "Bab Samhan, a Luxury Collection Hotel, Diriyah",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.739472,
+"lon": 46.572306,
+"url": "https://www.marriott.com/RUHLC",
+"mail": "babsamhan@luxurycollection.com",
+"a": 2024
+},
+{
+"n": "Al Wathba, a Luxury Collection Desert Resort & Spa, Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.138204,
+"lon": 54.742328,
+"url": "https://www.marriott.com/AUHLC",
+"mail": "info.alwathba@luxurycollection.com",
+"a": 2020
+},
+{
+"n": "Ajman Saray, a Luxury Collection Resort, Ajman",
+"ville": "Ajman",
+"pays": "ARE",
+"lat": 25.421336,
+"lon": 55.441077,
+"url": "https://www.marriott.com/SHJLC",
+"mail": "reservations.ajman@luxurycollection.com"
+},
+{
+"n": "Al Maha, a Luxury Collection Desert Resort & Spa, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 24.81517,
+"lon": 55.66053,
+"url": "https://www.marriott.com/DXBAM",
+"mail": "reservation.almaha@luxurycollection.com"
+},
+{
+"n": "Grosvenor House, a Luxury Collection Hotel, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.08518,
+"lon": 55.14382,
+"url": "https://www.marriott.com/DXBGL",
+"mail": "reservations.lrmgh@marriott.com",
+"a": 2005
+},
+{
+"n": "Muir, a Luxury Collection Hotel, Halifax",
+"ville": "Halifax",
+"pays": "CAN",
+"lat": 44.648077,
+"lon": -63.571564,
+"url": "https://www.marriott.com/YHZLC",
+"mail": "executiveoffice@muirhotel.com"
+},
+{
+"n": "The Phoenician, a Luxury Collection Resort, Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.505689,
+"lon": -111.949482,
+"url": "https://www.marriott.com/PHXLC",
+"mail": "phxlcinfo@marriott.com"
+},
+{
+"n": "The Canyon Suites at The Phoenician, a Luxury Collection Resort, Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.506843,
+"lon": -111.951971,
+"url": "https://www.marriott.com/PHXPC",
+"mail": "phxlcinfo@marriott.com"
+},
+{
+"n": "The US Grant, a Luxury Collection Hotel, San Diego",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.715699,
+"lon": -117.161663,
+"url": "https://www.marriott.com/SANLC",
+"mail": "theusgrant@theusgranthotel.com"
+},
+{
+"n": "Palace Hotel, a Luxury Collection Hotel, San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.788599,
+"lon": -122.402019,
+"url": "https://www.marriott.com/SFOLC",
+"mail": "sfolcreservations@marriott.com"
+},
+{
+"n": "Hotel Clio, a Luxury Collection Hotel, Denver Cherry Creek",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.718954,
+"lon": -104.955756,
+"url": "https://www.marriott.com/DENLD"
+},
+{
+"n": "The Hythe, a Luxury Collection Resort, Vail",
+"ville": "Vail",
+"pays": "USA",
+"lat": 39.642621,
+"lon": -106.392061,
+"url": "https://www.marriott.com/EGELC",
+"mail": "reservations@thehythevail.com"
+},
+{
+"n": "The Whitley, a Luxury Collection Hotel, Atlanta Buckhead",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.850379,
+"lon": -84.363105,
+"url": "https://www.marriott.com/ATLLU",
+"mail": "info@thewhitleyhotel.com"
+},
+{
+"n": "Perry Lane Hotel, a Luxury Collection Hotel, Savannah",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.074685,
+"lon": -81.091542,
+"url": "https://www.marriott.com/SAVLC",
+"mail": "information@perrylanehotel.com",
+"a": 2018
+},
+{
+"n": "The Royal Hawaiian, a Luxury Collection Resort, Waikiki",
+"ville": "Honolulu",
+"pays": "USA",
+"lat": 21.276908,
+"lon": -157.828357,
+"url": "https://www.marriott.com/HNLLC",
+"mail": "res376.royalhawaiian@marriott.com"
+},
+{
+"n": "The Gwen, a Luxury Collection Hotel, Michigan Avenue Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.891036,
+"lon": -87.625191,
+"url": "https://www.marriott.com/CHILC",
+"mail": "info@thegwenhotel.com"
+},
+{
+"n": "The Liberty, a Luxury Collection Hotel, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.361946,
+"lon": -71.069946,
+"url": "https://www.marriott.com/BOSLC"
+},
+{
+"n": "The Ballantyne, a Luxury Collection Hotel, Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.0552,
+"lon": -80.846999,
+"url": "https://www.marriott.com/CLTLC",
+"mail": "info@theballantyne.com"
+},
+{
+"n": "Bellagio, a Luxury Collection Resort & Casino, Las Vegas",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.113326863,
+"lon": -115.176463785,
+"url": "https://www.marriott.com/LASBL",
+"mail": "guestservices@bellagioresort.com"
+},
+{
+"n": "The Nines, a Luxury Collection Hotel, Portland",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.519173,
+"lon": -122.677932,
+"url": "https://www.marriott.com/PDXLN",
+"mail": "concierge@thenines.com"
+},
+{
+"n": "The Joseph, a Luxury Collection Hotel, Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.156547,
+"lon": -86.774742,
+"url": "https://www.marriott.com/BNALJ",
+"mail": "info@thejosephnashville.com",
+"a": 2020
+},
+{
+"n": "Houston Grand Hotel - River Oaks",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.748701,
+"lon": -95.451041,
+"url": "https://www.marriott.com/HOULX",
+"mail": "sales@houstongrandhotel.com"
+},
+{
+"n": "The St. Anthony, a Luxury Collection Hotel, San Antonio",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.4274,
+"lon": -98.489475,
+"url": "https://www.marriott.com/SATLC",
+"mail": "info@thestanthonyhotel.com"
+},
+{
+"n": "Park Tower, a Luxury Collection Hotel, Buenos Aires",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.59312,
+"lon": -58.373623,
+"url": "https://www.marriott.com/BUEPL",
+"mail": "reservations.buenosaires@marriott.com",
+"a": 1996
+},
+{
+"n": "Palacio del Inka, a Luxury Collection Hotel, Cusco",
+"ville": "Cusco",
+"pays": "PER",
+"lat": -13.519027,
+"lon": -71.975491,
+"url": "https://www.marriott.com/CUZLC",
+"mail": "reservascusco@palaciodelinka.com.pe"
+},
+{
+"n": "Hotel Paracas, a Luxury Collection Resort, Paracas",
+"ville": "Paracas",
+"pays": "PER",
+"lat": -13.836194,
+"lon": -76.254417,
+"url": "https://www.marriott.com/PIOLC",
+"mail": "reservas@hotelparacas.com.pe",
+"a": 2009
+},
+{
+"n": "Tambo del Inka, a Luxury Collection Resort & Spa, Valle Sagrado",
+"ville": "Urubamba",
+"pays": "PER",
+"lat": -13.304167,
+"lon": -72.116667,
+"url": "https://www.marriott.com/CUZTL",
+"mail": "conciergeurubamba@tambodelinka.com.pe",
+"a": 2010
+}
+]
+}

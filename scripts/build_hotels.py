@@ -211,14 +211,21 @@ IMPERIAL = os.path.join(RACINE, "scripts", "hotels-imperial.json")
 # rangé par erreur dans la liste, et le Parisian Macao (marque « IC Alliance »).
 INTERCONTINENTAL = os.path.join(RACINE, "scripts", "hotels-intercontinental.json")
 
+# THE LUXURY COLLECTION (Marriott, ajouté le 17/12/2026) : 118 hôtels ouverts et 5
+# ouvertures annoncées, d'après la liste officielle du site de la marque (fichier
+# marriott_properties_LC). Année gardée seulement pour les hôtels récents : pour
+# les anciens, Marriott donne la date d'entrée dans la marque (souvent 1994).
+LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.json")
+
 # Les marques dont la liste est dans un fichier à part.
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
-          ("intercontinental", INTERCONTINENTAL)]
+          ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Krakow": "Cracovie", "Corfu": "Corfou", "Cusco": "Cuzco", "Tbilisi": "Tbilissi", "Yerevan": "Erevan", "Addis Ababa": "Addis-Abeba", "Santorini": "Santorin", "Salzburg": "Salzbourg", "Zakynthos": "Zante", "Chania": "La Canée", "Palma de Mallorca": "Palma de Majorque", "San Sebastian": "Saint-Sébastien",
     "Beijing": "Pékin", "Cairo": "Le Caire", "Geneva": "Genève", "Vienna": "Vienne",
     "Mexico City": "Mexico", "Singapore": "Singapour", "Dubai": "Dubaï",
     "Abu Dhabi": "Abou Dabi", "Riyadh": "Riyad", "Jeddah": "Djeddah", "Baku": "Bakou",
