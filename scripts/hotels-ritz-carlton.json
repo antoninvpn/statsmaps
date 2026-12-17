@@ -1,0 +1,997 @@
+{
+"source": "ritzcarlton.com, carte « Hotels & Resorts » (hotelMap.json), 17/12/2026",
+"hotels": [
+{
+"n": "The Ritz-Carlton, Los Angeles",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.045474,
+"lon": -118.265777,
+"url": "https://www.ritzcarlton.com/en/hotels/laxlz-the-ritz-carlton-los-angeles/overview/"
+},
+{
+"n": "The Ritz-Carlton, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.353165,
+"lon": -71.063194,
+"url": "https://www.ritzcarlton.com/en/hotels/bosrt-the-ritz-carlton-boston/overview/"
+},
+{
+"n": "The Ritz-Carlton, San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.791447,
+"lon": -122.40728,
+"url": "https://www.ritzcarlton.com/en/hotels/sforz-the-ritz-carlton-san-francisco/overview/"
+},
+{
+"n": "The Ritz-Carlton, Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.645718,
+"lon": -79.386975,
+"url": "https://www.ritzcarlton.com/en/hotels/yyzrz-the-ritz-carlton-toronto/overview/"
+},
+{
+"n": "The Ritz-Carlton, Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.9521,
+"lon": -75.16525,
+"url": "https://www.ritzcarlton.com/en/hotels/phlrt-the-ritz-carlton-philadelphia/overview/"
+},
+{
+"n": "The Ritz-Carlton New York, Central Park",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.7652719,
+"lon": -73.9759992,
+"url": "https://www.ritzcarlton.com/en/hotels/nyccp-the-ritz-carlton-new-york-central-park/overview/"
+},
+{
+"n": "The Ritz-Carlton Georgetown, Washington, D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.903263,
+"lon": -77.061275,
+"url": "https://www.ritzcarlton.com/en/hotels/wasgo-the-ritz-carlton-georgetown-washington-d-c/overview/"
+},
+{
+"n": "The Ritz-Carlton, Dove Mountain",
+"ville": "Marana",
+"pays": "USA",
+"lat": 32.467144,
+"lon": -111.100096,
+"url": "https://www.ritzcarlton.com/en/hotels/tusrz-the-ritz-carlton-dove-mountain/overview/"
+},
+{
+"n": "The Ritz-Carlton, Half Moon Bay",
+"ville": "Half Moon Bay",
+"pays": "USA",
+"lat": 37.4339295,
+"lon": -122.4415033,
+"url": "https://www.ritzcarlton.com/en/hotels/hafrz-the-ritz-carlton-half-moon-bay/overview/"
+},
+{
+"n": "The Ritz-Carlton, Laguna Niguel",
+"ville": "Dana Point",
+"pays": "USA",
+"lat": 33.47599792480469,
+"lon": -117.7197952270508,
+"url": "https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/"
+},
+{
+"n": "The Ritz-Carlton, Lake Tahoe",
+"ville": "Truckee",
+"pays": "USA",
+"lat": 39.267454609782746,
+"lon": -120.12784654645367,
+"url": "https://www.ritzcarlton.com/en/hotels/rnorz-the-ritz-carlton-lake-tahoe/overview/"
+},
+{
+"n": "The Ritz-Carlton, Marina del Rey",
+"ville": "Marina del Rey",
+"pays": "USA",
+"lat": 33.98469161987305,
+"lon": -118.4512557983398,
+"url": "https://www.ritzcarlton.com/en/hotels/laxmd-the-ritz-carlton-marina-del-rey/overview/"
+},
+{
+"n": "The Ritz-Carlton, Rancho Mirage",
+"ville": "Rancho Mirage",
+"pays": "USA",
+"lat": 33.766673,
+"lon": -116.458386,
+"url": "https://www.ritzcarlton.com/en/hotels/pspps-the-ritz-carlton-rancho-mirage/overview/"
+},
+{
+"n": "The Ritz-Carlton Bacara, Santa Barbara",
+"ville": "Santa Barbara",
+"pays": "USA",
+"lat": 34.433981,
+"lon": -119.920475,
+"url": "https://www.ritzcarlton.com/en/hotels/sbarz-the-ritz-carlton-bacara-santa-barbara/overview/"
+},
+{
+"n": "The Ritz-Carlton, Montreal",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.500377,
+"lon": -73.578022,
+"url": "https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/"
+},
+{
+"n": "The Ritz-Carlton, Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.226166414886876,
+"lon": -80.84152921957397,
+"url": "https://www.ritzcarlton.com/en/hotels/cltrz-the-ritz-carlton-charlotte/overview/"
+},
+{
+"n": "The Ritz-Carlton, Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.89801,
+"lon": -87.62292,
+"url": "https://www.ritzcarlton.com/en/hotels/chirz-the-ritz-carlton-chicago/overview/"
+},
+{
+"n": "The Ritz-Carlton, Cleveland",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.497425,
+"lon": -81.694672,
+"url": "https://www.ritzcarlton.com/en/hotels/clerz-the-ritz-carlton-cleveland/overview/"
+},
+{
+"n": "The Ritz-Carlton, Bachelor Gulch",
+"ville": "Avon",
+"pays": "USA",
+"lat": 39.622746,
+"lon": -106.540728,
+"url": "https://www.ritzcarlton.com/en/hotels/whrrz-the-ritz-carlton-bachelor-gulch/overview/"
+},
+{
+"n": "The Ritz-Carlton, Denver",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.74991757527231,
+"lon": -104.99173136938096,
+"url": "https://www.ritzcarlton.com/en/hotels/denrz-the-ritz-carlton-denver/overview/"
+},
+{
+"n": "The Ritz-Carlton Club, Vail",
+"ville": "Vail",
+"pays": "USA",
+"lat": 39.643302,
+"lon": -106.391473,
+"url": "https://www.ritzcarlton.com/en/hotels/whrlh-the-ritz-carlton-club-vail/overview/"
+},
+{
+"n": "The Ritz-Carlton, Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.791854,
+"lon": -96.803214,
+"url": "https://www.ritzcarlton.com/en/hotels/dalrz-the-ritz-carlton-dallas/overview/"
+},
+{
+"n": "The Ritz-Carlton, Amelia Island",
+"ville": "Amelia Island",
+"pays": "USA",
+"lat": 30.594186,
+"lon": -81.445161,
+"url": "https://www.ritzcarlton.com/en/hotels/jaxam-the-ritz-carlton-amelia-island/overview/"
+},
+{
+"n": "The Ritz-Carlton, Fort Lauderdale",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.122631,
+"lon": -80.104097,
+"url": "https://www.ritzcarlton.com/en/hotels/fllrz-the-ritz-carlton-fort-lauderdale/overview/"
+},
+{
+"n": "The Ritz-Carlton Orlando, Grande Lakes",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.410082,
+"lon": -81.424057,
+"url": "https://www.ritzcarlton.com/en/hotels/mcorz-the-ritz-carlton-orlando-grande-lakes/overview/"
+},
+{
+"n": "The Ritz-Carlton, Sarasota",
+"ville": "Sarasota",
+"pays": "USA",
+"lat": 27.337632,
+"lon": -82.548484,
+"url": "https://www.ritzcarlton.com/en/hotels/srqrz-the-ritz-carlton-sarasota/overview/"
+},
+{
+"n": "The Ritz-Carlton Reynolds, Lake Oconee",
+"ville": "Greensboro",
+"pays": "USA",
+"lat": 33.438987,
+"lon": -83.194186,
+"url": "https://www.ritzcarlton.com/en/hotels/ahnrz-the-ritz-carlton-reynolds-lake-oconee/overview/"
+},
+{
+"n": "The Ritz-Carlton, Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.758579,
+"lon": -84.387154,
+"url": "https://www.ritzcarlton.com/en/hotels/atlrz-the-ritz-carlton-atlanta/overview/"
+},
+{
+"n": "The Ritz-Carlton Residences, Waikiki Beach",
+"ville": "Waikiki Beach",
+"pays": "USA",
+"lat": 21.282114,
+"lon": -157.830469,
+"url": "https://www.ritzcarlton.com/en/hotels/hnlrr-the-ritz-carlton-residences-waikiki-beach/overview/"
+},
+{
+"n": "The Ritz-Carlton Maui, Kapalua",
+"ville": "Kapalua",
+"pays": "USA",
+"lat": 21.000783,
+"lon": -156.654042,
+"url": "https://www.ritzcarlton.com/en/hotels/jhmrz-the-ritz-carlton-maui-kapalua/overview/"
+},
+{
+"n": "The Ritz-Carlton Bal Harbour, Miami",
+"ville": "Bal Harbour",
+"pays": "USA",
+"lat": 25.898738,
+"lon": -80.1239,
+"url": "https://www.ritzcarlton.com/en/hotels/miazl-the-ritz-carlton-bal-harbour-miami/overview/"
+},
+{
+"n": "The Ritz-Carlton Coconut Grove, Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.731483,
+"lon": -80.237671,
+"url": "https://www.ritzcarlton.com/en/hotels/miarz-the-ritz-carlton-coconut-grove-miami/overview/"
+},
+{
+"n": "The Ritz-Carlton Key Biscayne, Miami",
+"ville": "Key Biscayne",
+"pays": "USA",
+"lat": 25.6918851,
+"lon": -80.162717,
+"url": "https://www.ritzcarlton.com/en/hotels/miakb-the-ritz-carlton-key-biscayne-miami/overview/"
+},
+{
+"n": "The Ritz-Carlton, South Beach",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.7909251,
+"lon": -80.128964,
+"url": "https://www.ritzcarlton.com/en/hotels/miasb-the-ritz-carlton-south-beach/overview/"
+},
+{
+"n": "The Ritz-Carlton, Naples",
+"ville": "Naples",
+"pays": "USA",
+"lat": 26.25308036804199,
+"lon": -81.82048797607422,
+"url": "https://www.ritzcarlton.com/en/hotels/rswrz-the-ritz-carlton-naples/overview/"
+},
+{
+"n": "The Ritz-Carlton Naples, Tiburón",
+"ville": "Naples",
+"pays": "USA",
+"lat": 26.249098,
+"lon": -81.767888,
+"url": "https://www.ritzcarlton.com/en/hotels/rswgr-the-ritz-carlton-naples-tiburon/overview/"
+},
+{
+"n": "The Ritz-Carlton, New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.954464,
+"lon": -90.071053,
+"url": "https://www.ritzcarlton.com/en/hotels/msyrz-the-ritz-carlton-new-orleans/overview/"
+},
+{
+"n": "The Ritz-Carlton, Portland",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.5210485983637,
+"lon": -122.68058148459319,
+"url": "https://www.ritzcarlton.com/en/hotels/pdxrz-the-ritz-carlton-portland/overview/"
+},
+{
+"n": "The Ritz-Carlton O‘ahu, Turtle Bay",
+"ville": "Kahuku",
+"pays": "USA",
+"lat": 21.70476,
+"lon": -157.998,
+"url": "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/overview/"
+},
+{
+"n": "The Ritz-Carlton, St. Louis",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.64865112304688,
+"lon": -90.33403015136719,
+"url": "https://www.ritzcarlton.com/en/hotels/stlrz-the-ritz-carlton-st-louis/overview/"
+},
+{
+"n": "The Ritz-Carlton, Washington, D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.904434,
+"lon": -77.049034,
+"url": "https://www.ritzcarlton.com/en/hotels/wasrt-the-ritz-carlton-washington-d-c/overview/"
+},
+{
+"n": "The Ritz-Carlton, Pentagon City",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 38.86352920532227,
+"lon": -77.05940246582031,
+"url": "https://www.ritzcarlton.com/en/hotels/waspc-the-ritz-carlton-pentagon-city/overview/"
+},
+{
+"n": "The Ritz-Carlton, Tysons Corner",
+"ville": "McLean",
+"pays": "USA",
+"lat": 38.924376658324235,
+"lon": -77.22350588440847,
+"url": "https://www.ritzcarlton.com/en/hotels/wasty-the-ritz-carlton-tysons-corner/overview/"
+},
+{
+"n": "The Ritz-Carlton New York, NoMad",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.74576306440844,
+"lon": -73.98887688924425,
+"url": "https://www.ritzcarlton.com/en/hotels/nycro-the-ritz-carlton-new-york-nomad/overview/"
+},
+{
+"n": "The Ritz-Carlton Dallas, Las Colinas",
+"ville": "Irving",
+"pays": "USA",
+"lat": 32.862801592741505,
+"lon": -96.95840616414942,
+"url": "https://www.ritzcarlton.com/en/hotels/dalil-the-ritz-carlton-dallas-las-colinas/overview/"
+},
+{
+"n": "The Ritz-Carlton, Perth",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.958524550759442,
+"lon": 115.85828098678148,
+"url": "https://www.ritzcarlton.com/en/hotels/perrz-the-ritz-carlton-perth/overview/"
+},
+{
+"n": "The Ritz-Carlton, Bangalore",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.968189,
+"lon": 77.601325,
+"url": "https://www.ritzcarlton.com/en/hotels/blrrz-the-ritz-carlton-bangalore/overview/"
+},
+{
+"n": "The Ritz-Carlton, Pune",
+"ville": "Pune",
+"pays": "IND",
+"lat": 18.552467770010395,
+"lon": 73.89099790656931,
+"url": "https://www.ritzcarlton.com/en/hotels/pnqrz-the-ritz-carlton-pune/overview/"
+},
+{
+"n": "The Ritz-Carlton, Millenia Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.290527,
+"lon": 103.860062,
+"url": "https://www.ritzcarlton.com/en/hotels/sinrz-the-ritz-carlton-millenia-singapore/overview/"
+},
+{
+"n": "The Ritz-Carlton, Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.910619,
+"lon": 116.480779,
+"url": "https://www.ritzcarlton.com/en/hotels/bjsrz-the-ritz-carlton-beijing/overview/"
+},
+{
+"n": "The Ritz-Carlton Beijing, Financial Street",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.9153673,
+"lon": 116.3624485,
+"url": "https://www.ritzcarlton.com/en/hotels/bjsfs-the-ritz-carlton-beijing-financial-street/overview/"
+},
+{
+"n": "The Ritz-Carlton, Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.663913,
+"lon": 104.069935,
+"url": "https://www.ritzcarlton.com/en/hotels/cturz-the-ritz-carlton-chengdu/overview/"
+},
+{
+"n": "The Ritz-Carlton, Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.11651,
+"lon": 113.3270924,
+"url": "https://www.ritzcarlton.com/en/hotels/canrz-the-ritz-carlton-guangzhou/overview/"
+},
+{
+"n": "The Ritz-Carlton, Haikou",
+"ville": "Haikou",
+"pays": "CHN",
+"lat": 19.91386,
+"lon": 110.311111,
+"url": "https://www.ritzcarlton.com/en/hotels/hakrz-the-ritz-carlton-haikou/overview/"
+},
+{
+"n": "The Ritz-Carlton, Harbin",
+"ville": "Harbin",
+"pays": "CHN",
+"lat": 45.758823,
+"lon": 126.589257,
+"url": "https://www.ritzcarlton.com/en/hotels/hrbrz-the-ritz-carlton-harbin/overview/"
+},
+{
+"n": "The Ritz-Carlton, Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.3034608,
+"lon": 114.1602184,
+"url": "https://www.ritzcarlton.com/en/hotels/hkgkw-the-ritz-carlton-hong-kong/overview/"
+},
+{
+"n": "The Ritz-Carlton, Macau",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.1465151,
+"lon": 113.5549631,
+"url": "https://www.ritzcarlton.com/en/hotels/mfmmr-the-ritz-carlton-macau/overview/"
+},
+{
+"n": "The Ritz-Carlton, Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.042683,
+"lon": 118.78415,
+"url": "https://www.ritzcarlton.com/en/hotels/nkgrz-the-ritz-carlton-nanjing/overview/"
+},
+{
+"n": "The Ritz-Carlton Sanya, Yalong Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.224293,
+"lon": 109.626075,
+"url": "https://www.ritzcarlton.com/en/hotels/syxrz-the-ritz-carlton-sanya-yalong-bay/overview/"
+},
+{
+"n": "The Portman Ritz-Carlton, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.227128,
+"lon": 121.451653,
+"url": "https://www.ritzcarlton.com/en/hotels/sharz-the-portman-ritz-carlton-shanghai/overview/"
+},
+{
+"n": "The Ritz-Carlton Shanghai, Pudong",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.236467,
+"lon": 121.501224,
+"url": "https://www.ritzcarlton.com/en/hotels/shasz-the-ritz-carlton-shanghai-pudong/overview/"
+},
+{
+"n": "The Ritz-Carlton, Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.533603,
+"lon": 114.061573,
+"url": "https://www.ritzcarlton.com/en/hotels/szxrz-the-ritz-carlton-shenzhen/overview/"
+},
+{
+"n": "The Ritz-Carlton, Tianjin",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.121113,
+"lon": 117.214977,
+"url": "https://www.ritzcarlton.com/en/hotels/tsnrz-the-ritz-carlton-tianjin/overview/"
+},
+{
+"n": "The Ritz-Carlton, Xi'an",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.223663,
+"lon": 108.89789,
+"url": "https://www.ritzcarlton.com/en/hotels/xiyrz-the-ritz-carlton-xian/overview/"
+},
+{
+"n": "The Ritz-Carlton, Bali",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.829901,
+"lon": 115.214159,
+"url": "https://www.ritzcarlton.com/en/hotels/dpssw-the-ritz-carlton-bali/overview/"
+},
+{
+"n": "The Ritz-Carlton Jakarta, Mega Kuningan",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.228870214,
+"lon": 106.82757309999434,
+"url": "https://www.ritzcarlton.com/en/hotels/jktrz-the-ritz-carlton-jakarta-mega-kuningan/overview/"
+},
+{
+"n": "The Ritz-Carlton Jakarta, Pacific Place",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.2235027207483204,
+"lon": 106.80982827116394,
+"url": "https://www.ritzcarlton.com/en/hotels/jktrt-the-ritz-carlton-jakarta-pacific-place/overview/"
+},
+{
+"n": "Mandapa, a Ritz-Carlton Reserve",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.48588722247867,
+"lon": 115.24423884852287,
+"url": "https://www.ritzcarlton.com/en/hotels/dpsub-mandapa-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "Higashiyama Niseko Village, a Ritz-Carlton Reserve",
+"ville": "Niseko",
+"pays": "JPN",
+"lat": 42.845738,
+"lon": 140.684978,
+"url": "https://www.ritzcarlton.com/en/hotels/ctsrz-higashiyama-niseko-village-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "The Ritz-Carlton, Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.01362,
+"lon": 135.77087,
+"url": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/"
+},
+{
+"n": "The Ritz-Carlton, Nikko",
+"ville": "Nikko",
+"pays": "JPN",
+"lat": 36.738361,
+"lon": 139.497583,
+"url": "https://www.ritzcarlton.com/en/hotels/tyonz-the-ritz-carlton-nikko/overview/"
+},
+{
+"n": "The Ritz-Carlton, Okinawa",
+"ville": "Nago City",
+"pays": "JPN",
+"lat": 26.528241,
+"lon": 127.939879,
+"url": "https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/"
+},
+{
+"n": "The Ritz-Carlton, Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.69888,
+"lon": 135.49275,
+"url": "https://www.ritzcarlton.com/en/hotels/osarz-the-ritz-carlton-osaka/overview/"
+},
+{
+"n": "The Ritz-Carlton, Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.665981,
+"lon": 139.731122,
+"url": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/"
+},
+{
+"n": "The Ritz-Carlton, Koh Samui",
+"ville": "Koh Samui",
+"pays": "THA",
+"lat": 9.57944988043911,
+"lon": 100.07461096560671,
+"url": "https://www.ritzcarlton.com/en/hotels/usmrz-the-ritz-carlton-koh-samui/overview/"
+},
+{
+"n": "The Ritz-Carlton, Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.1469192789984857,
+"lon": 101.71537048738894,
+"url": "https://www.ritzcarlton.com/en/hotels/kulrz-the-ritz-carlton-kuala-lumpur/overview/"
+},
+{
+"n": "The Ritz-Carlton, Langkawi",
+"ville": "Langkawi",
+"pays": "MYS",
+"lat": 6.358956112956866,
+"lon": 99.6952805166094,
+"url": "https://www.ritzcarlton.com/en/hotels/lgkrz-the-ritz-carlton-langkawi/overview/"
+},
+{
+"n": "The Ritz-Carlton Maldives, Fari Islands",
+"ville": "Male",
+"pays": "MDV",
+"lat": 4.60433269,
+"lon": 73.580433,
+"url": "https://www.ritzcarlton.com/en/hotels/mlera-the-ritz-carlton-maldives-fari-islands/overview/"
+},
+{
+"n": "Phulay Bay, a Ritz-Carlton Reserve",
+"ville": "Krabi",
+"pays": "THA",
+"lat": 8.08494,
+"lon": 98.74568,
+"url": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "The Ritz-Carlton, Fukuoka",
+"ville": "Fukuoka",
+"pays": "JPN",
+"lat": 33.5896572,
+"lon": 130.3948037,
+"url": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/"
+},
+{
+"n": "The Ritz-Carlton, Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.8140262535783,
+"lon": 144.95309589802784,
+"url": "https://www.ritzcarlton.com/en/hotels/melrz-the-ritz-carlton-melbourne/overview/"
+},
+{
+"n": "Rissai Valley, a Ritz-Carlton Reserve",
+"ville": "Jiuzhaigou",
+"pays": "CHN",
+"lat": 33.291758,
+"lon": 103.813581,
+"url": "https://www.ritzcarlton.com/en/hotels/jzhrz-rissai-valley-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "The Ritz-Carlton, Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.728714427887912,
+"lon": 100.54528778744708,
+"url": "https://www.ritzcarlton.com/en/hotels/bkkrb-the-ritz-carlton-bangkok/overview/"
+},
+{
+"n": "The Ritz-Carlton, Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.3110486,
+"lon": 120.5978958,
+"url": "https://www.ritzcarlton.com/en/hotels/wuxsz-the-ritz-carlton-suzhou/overview/"
+},
+{
+"n": "The Ritz-Carlton, Wuhan",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.584507,
+"lon": 114.278323,
+"url": "https://www.ritzcarlton.com/en/hotels/wuhrz-the-ritz-carlton-wuhan/overview/"
+},
+{
+"n": "Emirates Wolgan Valley, a Ritz-Carlton Lodge",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.228361,
+"lon": 150.206925,
+"url": "https://www.ritzcarlton.com/en/hotels/sydew-emirates-wolgan-valley-a-ritz-carlton-lodge/overview/"
+},
+{
+"n": "The Ritz-Carlton, Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.423964,
+"lon": -99.17572,
+"url": "https://www.ritzcarlton.com/en/hotels/mexrz-the-ritz-carlton-mexico-city/overview/"
+},
+{
+"n": "The Ritz-Carlton, St. Thomas",
+"ville": "St. Thomas",
+"pays": "VIR",
+"lat": 18.3247417,
+"lon": -64.8406,
+"url": "https://www.ritzcarlton.com/en/hotels/sttrz-the-ritz-carlton-st-thomas/overview/"
+},
+{
+"n": "The Ritz-Carlton, Grand Cayman",
+"ville": "Grand Cayman",
+"pays": "CYM",
+"lat": 19.336547,
+"lon": -81.380392,
+"url": "https://www.ritzcarlton.com/en/hotels/gcmrz-the-ritz-carlton-grand-cayman/overview/"
+},
+{
+"n": "The Ritz-Carlton, Aruba",
+"ville": "Aruba",
+"pays": "ABW",
+"lat": 12.582794,
+"lon": -70.042858,
+"url": "https://www.ritzcarlton.com/en/hotels/auart-the-ritz-carlton-aruba/overview/"
+},
+{
+"n": "The Ritz-Carlton, Turks & Caicos",
+"ville": "Providenciales",
+"pays": "TCA",
+"lat": 21.79653614253835,
+"lon": -72.1779126734717,
+"url": "https://www.ritzcarlton.com/en/hotels/plsrt-the-ritz-carlton-turks-and-caicos/overview/"
+},
+{
+"n": "Zadun Los Cabos, a Ritz-Carlton Reserve",
+"ville": "San Jose del Cabo",
+"pays": "MEX",
+"lat": 23.068597,
+"lon": -109.646831,
+"url": "https://www.ritzcarlton.com/en/hotels/sjdzr-zadun-los-cabos-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "Dorado Beach, a Ritz-Carlton Reserve",
+"ville": "Dorado",
+"pays": "PRI",
+"lat": 18.47518,
+"lon": -66.301174,
+"url": "https://www.ritzcarlton.com/en/hotels/sjudo-dorado-beach-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "The Ritz-Carlton, Santiago",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.41589,
+"lon": -70.59539,
+"url": "https://www.ritzcarlton.com/en/hotels/sclrz-the-ritz-carlton-santiago/overview/"
+},
+{
+"n": "Nekajui Peninsula Papagayo, a Ritz-Carlton Reserve",
+"ville": "Nacascolo Liberia",
+"pays": "CRI",
+"lat": 10.6300932827117,
+"lon": -85.6833404539518,
+"url": "https://www.ritzcarlton.com/en/hotels/lirrz-nekajui-peninsula-papagayo-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "Siari Riviera Nayarit, a Ritz-Carlton Reserve",
+"ville": "La Peñita de Jaltemba, Compostela",
+"pays": "MEX",
+"lat": 21.115389929110204,
+"lon": -105.2258593283145,
+"url": "https://www.ritzcarlton.com/en/hotels/pvrcc-siari-riviera-nayarit-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "Hotel Arts Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.386936,
+"lon": 2.196468,
+"url": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/"
+},
+{
+"n": "The Ritz-Carlton, Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.510052,
+"lon": 13.375555,
+"url": "https://www.ritzcarlton.com/en/hotels/berzt-the-ritz-carlton-berlin/overview/"
+},
+{
+"n": "The Ritz-Carlton, Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.20241174,
+"lon": 16.37602597,
+"url": "https://www.ritzcarlton.com/en/hotels/vierz-the-ritz-carlton-vienna/overview/"
+},
+{
+"n": "The Ritz-Carlton Hotel de la Paix, Geneva",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.207864,
+"lon": 6.148653,
+"url": "https://www.ritzcarlton.com/en/hotels/gvarz-the-ritz-carlton-hotel-de-la-paix-geneva/overview/"
+},
+{
+"n": "The Ritz-Carlton, Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.04054696135315,
+"lon": 28.992089675880397,
+"url": "https://www.ritzcarlton.com/en/hotels/istrz-the-ritz-carlton-istanbul/overview/"
+},
+{
+"n": "Penha Longa Resort",
+"ville": "Sintra",
+"pays": "PRT",
+"lat": 38.767636,
+"lon": -9.395944,
+"url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/overview/"
+},
+{
+"n": "The Ritz-Carlton, Wolfsburg",
+"ville": "Wolfsburg",
+"pays": "DEU",
+"lat": 52.432983,
+"lon": 10.792591,
+"url": "https://www.ritzcarlton.com/en/hotels/wfgrz-the-ritz-carlton-wolfsburg/overview/"
+},
+{
+"n": "The Ritz-Carlton, Almaty",
+"ville": "Almaty",
+"pays": "KAZ",
+"lat": 43.219028,
+"lon": 76.929161,
+"url": "https://www.ritzcarlton.com/en/hotels/alarz-the-ritz-carlton-almaty/overview/"
+},
+{
+"n": "The Ritz-Carlton, Astana",
+"ville": "Astana",
+"pays": "KAZ",
+"lat": 51.124651185622,
+"lon": 71.431560518754,
+"url": "https://www.ritzcarlton.com/en/hotels/tserz-the-ritz-carlton-astana/overview/"
+},
+{
+"n": "The Ritz-Carlton Tenerife, Abama",
+"ville": "Tenerife",
+"pays": "ESP",
+"lat": 28.17185,
+"lon": -16.79941,
+"url": "https://www.ritzcarlton.com/en/hotels/tfsrz-the-ritz-carlton-abama/overview/"
+},
+{
+"n": "The Ritz-Carlton, Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.38925,
+"lon": 49.8651388889,
+"url": "https://www.ritzcarlton.com/en/hotels/gydrz-the-ritz-carlton-baku/overview/"
+},
+{
+"n": "The Ritz-Carlton Abu Dhabi, Grand Canal",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.412,
+"lon": 54.486061,
+"url": "https://www.ritzcarlton.com/en/hotels/auhrz-the-ritz-carlton-abu-dhabi-grand-canal/overview/"
+},
+{
+"n": "The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.690351,
+"lon": 55.777233,
+"url": "https://www.ritzcarlton.com/en/hotels/rktrz-the-ritz-carlton-ras-al-khaimah-al-hamra-beach/overview/"
+},
+{
+"n": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.584408,
+"lon": 55.834847,
+"url": "https://www.ritzcarlton.com/en/hotels/rktrw-the-ritz-carlton-ras-al-khaimah-al-wadi-desert/overview/"
+},
+{
+"n": "The Ritz-Carlton, Dubai International Financial Centre",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.2125165,
+"lon": 55.2793989,
+"url": "https://www.ritzcarlton.com/en/hotels/dxbif-the-ritz-carlton-dubai-international-financial-centre/overview/"
+},
+{
+"n": "The Ritz-Carlton, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.082334,
+"lon": 55.137956,
+"url": "https://www.ritzcarlton.com/en/hotels/dxbrz-the-ritz-carlton-dubai/overview/"
+},
+{
+"n": "The Ritz-Carlton, Bahrain",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.243756,
+"lon": 50.538086,
+"url": "https://www.ritzcarlton.com/en/hotels/bahrz-the-ritz-carlton-bahrain/overview/"
+},
+{
+"n": "The Nile Ritz-Carlton, Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.045796,
+"lon": 31.232163,
+"url": "https://www.ritzcarlton.com/en/hotels/cairz-the-nile-ritz-carlton-cairo/overview/"
+},
+{
+"n": "The Ritz-Carlton, Herzliya",
+"ville": "Herzliya",
+"pays": "ISR",
+"lat": 32.163575,
+"lon": 34.797711,
+"url": "https://www.ritzcarlton.com/en/hotels/tlvrz-the-ritz-carlton-herzliya/overview/"
+},
+{
+"n": "The Ritz-Carlton Rabat, Dar Es Salam",
+"ville": "Rabat",
+"pays": "MAR",
+"lat": 33.918792,
+"lon": -6.843708,
+"url": "https://www.ritzcarlton.com/en/hotels/rbarz-the-ritz-carlton-rabat-dar-es-salam/overview/"
+},
+{
+"n": "Al Bustan Palace, a Ritz-Carlton Hotel",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.566741,
+"lon": 58.615311,
+"url": "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/overview/"
+},
+{
+"n": "The Ritz-Carlton, Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.379402,
+"lon": 51.531815,
+"url": "https://www.ritzcarlton.com/en/hotels/dohrz-the-ritz-carlton-doha/overview/"
+},
+{
+"n": "Sharq Village & Spa, a Ritz-Carlton Hotel",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.284423,
+"lon": 51.556665,
+"url": "https://www.ritzcarlton.com/en/hotels/dohsq-sharq-village-and-spa-a-ritz-carlton-hotel/overview/"
+},
+{
+"n": "The Ritz-Carlton Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.5247892,
+"lon": 39.1516916,
+"url": "https://www.ritzcarlton.com/en/hotels/jedrj-the-ritz-carlton-jeddah/overview/"
+},
+{
+"n": "The Ritz-Carlton, Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.665848968283527,
+"lon": 46.630880151593885,
+"url": "https://www.ritzcarlton.com/en/hotels/ruhrz-the-ritz-carlton-riyadh/overview/"
+},
+{
+"n": "The Ritz-Carlton, Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.96101,
+"lon": 35.88206,
+"url": "https://www.ritzcarlton.com/en/hotels/ammrz-the-ritz-carlton-amman/overview/"
+},
+{
+"n": "Nujuma, a Ritz-Carlton Reserve",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.528096,
+"lon": 36.77356,
+"url": "https://www.ritzcarlton.com/en/hotels/ejhrz-nujuma-a-ritz-carlton-reserve/overview/"
+},
+{
+"n": "The Ritz-Carlton, Masai Mara Safari Camp",
+"ville": "Narok",
+"pays": "KEN",
+"lat": -1.556113,
+"lon": 35.030998,
+"url": "https://www.ritzcarlton.com/en/hotels/nbomr-the-ritz-carlton-masai-mara-safari-camp/overview/"
+}
+]
+}

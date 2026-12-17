@@ -36,12 +36,20 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz"];
   var CHAINES = {
     aman: { nom: "Aman", d: "🇨🇭", proprio: ["🇷🇺", "Vladislav Doronin"] },
     janu: { nom: "Janu", d: "🇨🇭", proprio: ["🇷🇺", "Vladislav Doronin"] },
     belmond: { nom: "Belmond", d: "🇬🇧", proprio: ["🇫🇷", "LVMH"] },
+    /* Siège à Chevy Chase (Maryland), filiale de Marriott International. */
+    ritz: { nom: "Ritz-Carlton", chaine: "The Ritz-Carlton Hotel Company", d: "🇺🇸",
+            proprio: ["🇺🇸", "Marriott International"] },
   };
+
+  /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
+  function fichierDuLogo(marque) {
+    return base + "data/hotels/logos/" + marque + (marque === "ritz" ? ".png" : ".svg");
+  }
   var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
   var ZOOM_HOTEL = 13;         /* le zoom auquel on arrive sur un hôtel */
 
@@ -200,7 +208,7 @@
       var image = new Image();
       image.onload = function () { logos[marque] = image; ok(); };
       image.onerror = function () { ok(); };
-      image.src = base + "data/hotels/logos/" + marque + ".svg";
+      image.src = fichierDuLogo(marque);
     });
   }
 
@@ -212,7 +220,10 @@
     var H = TAILLE_LOGO, marge = 5, rayon = 10, interieur = 9;
     var rapport = image ? image.width / image.height : 1;
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
-    var hLogo = marque === "janu" ? H - 2 * marge - 6 : (H - 2 * marge - 2 * interieur) * 0.62;
+    /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
+       toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
+    var hLogo = marque === "janu" || marque === "ritz" ? H - 2 * marge - 6
+              : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
     var L = Math.round(Math.max(H, hLogo * rapport + 2 * marge + 2 * interieur));
@@ -444,8 +455,8 @@
     var lieu = [villeDe(h), nomDuPays(h.iso)].filter(Boolean).join(", ");
     var html = '<div class="bulle-hotel">' +
       '<div class="bulle-hotel__entete">' +
-        '<img class="bulle-hotel__logo bulle-hotel__logo--' + h.m + '" src="' + base +
-          'data/hotels/logos/' + h.m + '.svg" alt="' + CHAINES[h.m].nom + '">' +
+        '<img class="bulle-hotel__logo bulle-hotel__logo--' + h.m + '" src="' + fichierDuLogo(h.m) +
+          '" alt="' + CHAINES[h.m].nom + '">' +
         '<div><div class="bulle-hotel__nom">' + echapper(h.n) + '</div>' +
         '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
           drapeauDuPays(h.iso) + '</span> ' + echapper(lieu) + '</div></div>' +
@@ -453,7 +464,7 @@
       /* La chaîne, suisse (siège à Baar), et son propriétaire entre
          parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
       '<div class="bulle-hotel__chaine">' + echapper(t("hotels_chaine")) + " " +
-        drapeauImage(CHAINES[h.m].d) + CHAINES[h.m].nom +
+        drapeauImage(CHAINES[h.m].d) + echapper(CHAINES[h.m].chaine || CHAINES[h.m].nom) +
         ' <span class="bulle-hotel__groupe">(' + drapeauImage(CHAINES[h.m].proprio[0]) +
         echapper(CHAINES[h.m].proprio[1]) + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
@@ -580,8 +591,8 @@
              : h.e === "reouverture" ? t("hotels_reouverture_court") : "";
     li.innerHTML =
       '<img class="ligne-hotel__logo ligne-hotel__logo--' + h.m +
-        (h.e === "chantier" ? " est-chantier" : "") + '" src="' + base + 'data/hotels/logos/' +
-        h.m + '.svg" alt="">' +
+        (h.e === "chantier" ? " est-chantier" : "") + '" src="' + fichierDuLogo(h.m) +
+        '" alt="">' +
       '<span class="nom">' + echapper(h.n) +
         (villeDe(h) ? '<small>' + echapper(villeDe(h)) + '</small>' : "") + '</span>' +
       '<span class="valeur' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
@@ -620,7 +631,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

@@ -1870,6 +1870,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 }
 .ligne-hotel__logo--janu { height: 18px; padding: 0; }
 .ligne-hotel__logo--belmond { padding: 4px 2px; }
+.ligne-hotel__logo--ritz { height: 20px; padding: 1px 0; }
 .ligne-hotel__logo.est-chantier { box-shadow: 0 0 0 1.5px #E8833A; }
 
 /* La bulle d'un hôtel : de quoi réserver. */
@@ -1886,6 +1887,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 }
 .bulle-hotel__logo--janu { padding: 3px; }
 .bulle-hotel__logo--belmond { width: 64px; flex-basis: 64px; padding: 10px 4px; }
+.bulle-hotel__logo--ritz { height: 36px; padding: 3px; }
 .bulle-hotel__nom { font-weight: 700; font-size: 15px; }
 .bulle-hotel__lieu { color: var(--texte-doux); font-size: 12px; }
 .bulle-hotel__lieu .drapeau-img { width: 16px; height: 12px; vertical-align: -1px; }
@@ -1932,3 +1934,5 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__groupe { display: inline-flex; align-items: center; gap: 4px; color: var(--texte-doux); font-size: 11px; }
 .bulle-hotel__sites a:hover { border-color: var(--accent); color: var(--accent); }
 .bulle-hotel__note { margin-top: 9px; font-size: 12px; color: var(--texte-doux); }
+/* Cinq onglets de marques : chacun sur une seule ligne. */
+body[data-indicateur="hotels"] .onglets--criteres .onglet { white-space: nowrap; padding: 5px 2px; }

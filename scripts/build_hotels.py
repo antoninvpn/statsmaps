@@ -151,6 +151,29 @@ PAYS_EN_PLUS = {
     "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧"},
     "AIA": {"fr": "Anguilla", "en": "Anguilla", "d": "🇬🇧"},
     "MAF": {"fr": "Saint-Martin", "en": "Saint Martin", "d": "🇫🇷"},
+    "VIR": {"fr": "Îles Vierges des États-Unis", "en": "United States Virgin Islands", "d": "🇺🇸"},
+    "CYM": {"fr": "Îles Caïmans", "en": "Cayman Islands", "d": "🇬🇧"},
+}
+
+# THE RITZ-CARLTON (ajouté le 17/12/2026) : ses 124 adresses, avec leur
+# position et leur page, sont recopiées de la carte « Hotels & Resorts » de
+# ritzcarlton.com dans scripts/hotels-ritz-carlton.json (Ritz-Carlton Reserve,
+# la lodge de Wolgan Valley et le camp du Masai Mara compris ; les yachts et
+# les résidences à vendre, non). Le site ne donne ni e-mail ni année
+# d'ouverture, et n'annonce aucun hôtel en construction.
+RITZ_CARLTON = os.path.join(RACINE, "scripts", "hotels-ritz-carlton.json")
+
+# Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
+# français.
+VILLES_FR = {
+    "Beijing": "Pékin", "Cairo": "Le Caire", "Geneva": "Genève", "Vienna": "Vienne",
+    "Mexico City": "Mexico", "Singapore": "Singapour", "Dubai": "Dubaï",
+    "Abu Dhabi": "Abou Dabi", "Riyadh": "Riyad", "Jeddah": "Djeddah", "Baku": "Bakou",
+    "Barcelona": "Barcelone", "Macau": "Macao", "Philadelphia": "Philadelphie",
+    "New Orleans": "La Nouvelle-Orléans", "St. Louis": "Saint-Louis",
+    "Red Sea": "Mer Rouge", "Male": "Malé", "Xi'an": "Xi’an", "Tenerife": "Tenerife",
+    "St. Thomas": "Saint-Thomas", "Bengaluru": "Bangalore", "Muscat": "Mascate",
+    "Sydney": "Sydney", "Nago City": "Nago",
 }
 
 # Les noms de villes écrits à la française dans la liste ci-dessus, et leur
@@ -194,6 +217,25 @@ def main():
         if approx:
             h["approx"] = True
         hotels.append(h)
+
+    with open(RITZ_CARLTON, encoding="utf-8") as f:
+        for r in json.load(f)["hotels"]:
+            hotels.append({
+                "id": creneau(r["n"]),
+                "n": r["n"],
+                "m": "ritz",
+                "e": OUVERT,
+                "v": {"fr": VILLES_FR.get(r["ville"], r["ville"]), "en": r["ville"]} if r["ville"] else None,
+                "iso": r["pays"],
+                "lat": r["lat"],
+                "lon": r["lon"],
+                "url": r["url"],
+            })
+
+    ids = [h["id"] for h in hotels]
+    doublons = sorted(set(i for i in ids if ids.count(i) > 1))
+    if doublons:
+        raise SystemExit("identifiants en double : %s" % doublons)
 
     os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
     with open(SORTIE, "w", encoding="utf-8") as f:
