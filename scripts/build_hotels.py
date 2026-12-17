@@ -134,7 +134,7 @@ HOTELS = [
     ("Copacabana Palace", "belmond", OUVERT, 1923, "Rio de Janeiro", "BRA", -22.966877, -43.178995, BELMOND + "/en/hotels/south-america/brazil/copacabana-palace-rio-de-janeiro", "reservations.cop@belmond.com"),
     ("Hotel das Cataratas", "belmond", OUVERT, None, "Foz do Iguaçu", "BRA", -25.683893, -54.438679, BELMOND + "/en/hotels/south-america/brazil/hotel-das-cataratas-iguassu-falls", "reservations.cat@belmond.com"),
     ("Miraflores Park", "belmond", OUVERT, None, "Lima", "PER", -12.135146, -77.027493, BELMOND + "/en/hotels/south-america/peru/miraflores-park-lima", "perures.fits@belmond.com"),
-    ("Monasterio", "belmond", OUVERT, None, "Cuzco", "PER", -13.510931, -71.976946, BELMOND + "/en/hotels/south-america/peru/monasterio-cusco", "concierge.mon@belmond.com"),
+    ("Monasterio", "belmond", OUVERT, 1995, "Cuzco", "PER", -13.510931, -71.976946, BELMOND + "/en/hotels/south-america/peru/monasterio-cusco", "concierge.mon@belmond.com"),
     ("Palacio Nazarenas", "belmond", OUVERT, 2012, "Cuzco", "PER", -13.514797, -71.976713, BELMOND + "/en/hotels/south-america/peru/palacio-nazarenas-cusco", "guestservice.naz@belmond.com"),
     ("Rio Sagrado", "belmond", OUVERT, 2009, "Vallée sacrée", "PER", -13.290215, -72.145005, BELMOND + "/en/hotels/south-america/peru/rio-sagrado-sacred-valley", "recepcion.rsg@belmond.com"),
     ("Sanctuary Lodge", "belmond", OUVERT, None, "Machu Picchu", "PER", -13.16602, -72.542983, BELMOND + "/en/hotels/south-america/peru/sanctuary-lodge-machu-picchu", "perures.fits@belmond.com"),
