@@ -198,6 +198,12 @@ SHANGRI_LA = os.path.join(RACINE, "scripts", "hotels-shangri-la.json")
 # dates données sont celles de l'entrée dans la marque).
 WALDORF = os.path.join(RACINE, "scripts", "hotels-waldorf-astoria.json")
 
+# MANDARIN ORIENTAL (ajouté le 17/12/2026) : les 53 hôtels du menu « Our Hotels &
+# Resorts » de mandarinoriental.com (ouverts et annoncés), position et e-mail lus
+# sur la fiche de chaque hôtel. Années de Wikipédia, seulement pour les hôtels
+# ouverts directement sous la marque.
+MANDARIN = os.path.join(RACINE, "scripts", "hotels-mandarin-oriental.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -252,11 +258,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Aswan": "Assouan", "Lucerne": "Lucerne", "Mallorca": "Majorque", "Desaru": "Desaru",
     "Platte Island": "Île Platte", "Jerusalem": "Jérusalem", "Puerto Morelos": "Puerto Morelos",
     "Ulaanbaatar": "Oulan-Bator", "Addu Atoll": "Atoll d'Addu", "Yanuca Island": "Île Yanuca", "Taipei": "Taipei",
     "Shura Island": "Île Shura", "Haa Alif Atoll": "Atoll Haa Alif",

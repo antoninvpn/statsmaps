@@ -1,0 +1,522 @@
+{
+"source": "mandarinoriental.com, menu « Our Hotels & Resorts » et carte « our-hotels-map », 17/12/2026 : 53 hôtels (les hôtels Oberoi de l'alliance laissés de côté). Positions et e-mails : fiche de chaque hôtel (approchées pour Suzhou et Rome). Années : Wikipédia, seulement quand l'hôtel a ouvert directement comme Mandarin Oriental. Projets annoncés seulement sur Wikipédia non repris.",
+"hotels": [
+{
+"n": "Mandarin Oriental, Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.723993,
+"lon": 100.514241,
+"url": "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river",
+"mail": "mobkk-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental Qianmen, Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.896876,
+"lon": 116.40967,
+"url": "https://www.mandarinoriental.com/en/beijing/qianmen",
+"mail": "moqnm-reservations@mohg.com",
+"a": 2024
+},
+{
+"n": "Mandarin Oriental Wangfujing, Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.912287,
+"lon": 116.411085,
+"url": "https://www.mandarinoriental.com/en/beijing/wangfujing",
+"mail": "mowfj-reservations@mohg.com",
+"a": 2019
+},
+{
+"n": "Mandarin Oriental, Desaru Coast",
+"ville": "Desaru",
+"pays": "MYS",
+"lat": 1.530859,
+"lon": 104.276854,
+"url": "https://www.mandarinoriental.com/en/desaru-coast/kota-tinggi",
+"mail": "modes-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.134865,
+"lon": 113.333205,
+"url": "https://www.mandarinoriental.com/en/guangzhou/tianhe",
+"mail": "mogzh-reservations@mohg.com",
+"a": 2013
+},
+{
+"n": "Mandarin Oriental, Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.264813,
+"lon": 120.207696,
+"url": "https://www.mandarinoriental.com/en/hangzhou/wulin",
+"mail": "mohgz-reservations@mohg.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Mandarin Oriental, Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.282098,
+"lon": 114.159551,
+"url": "https://www.mandarinoriental.com/en/hong-kong/victoria-harbour",
+"mail": "mohkg-reservations@mohg.com",
+"a": 1963
+},
+{
+"n": "Mandarin Oriental The Landmark, Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.280541,
+"lon": 114.158005,
+"url": "https://www.mandarinoriental.com/en/hong-kong/the-landmark",
+"mail": "lmhkg-reservations@mohg.com",
+"a": 2005
+},
+{
+"n": "Mandarin Oriental, Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.196165,
+"lon": 106.823914,
+"url": "https://www.mandarinoriental.com/en/jakarta/jalan-mh-thamrin",
+"mail": "mojkt-reservations@mohg.com",
+"a": 1978
+},
+{
+"n": "Mandarin Oriental, Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.155781,
+"lon": 101.711843,
+"url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers",
+"mail": "mokul-reservations@mohg.com",
+"a": 1998
+},
+{
+"n": "Mandarin Oriental, Macau",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.184541,
+"lon": 113.547113,
+"url": "https://www.mandarinoriental.com/en/macau/one-central",
+"mail": "momac-reservations@mohg.com",
+"a": 2010
+},
+{
+"n": "Mandarin Oriental Makati, Manila",
+"ville": "Makati",
+"pays": "PHL",
+"lat": 14.558033,
+"lon": 121.025597,
+"url": "https://www.mandarinoriental.com/en/manila/makati",
+"mail": "momnl-reservations@mohg.com",
+"a": 2026
+},
+{
+"n": "Mandarin Oriental, Sanya",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.212868,
+"lon": 109.536698,
+"url": "https://www.mandarinoriental.com/en/sanya/dadonghai",
+"mail": "mosan-reservations@mohg.com",
+"a": 2009
+},
+{
+"n": "Mandarin Oriental Pudong, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.243605,
+"lon": 121.507282,
+"url": "https://www.mandarinoriental.com/en/shanghai/pudong",
+"mail": "mopud-reservations@mohg.com",
+"a": 2013
+},
+{
+"n": "Mandarin Oriental, Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.556851,
+"lon": 114.072192,
+"url": "https://www.mandarinoriental.com/en/shenzhen/futian",
+"mail": "moszn-reservations@mohg.com",
+"a": 2022
+},
+{
+"n": "Mandarin Oriental, Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.290267,
+"lon": 103.857825,
+"url": "https://www.mandarinoriental.com/en/singapore/marina-bay",
+"mail": "mosin-reservations@mohg.com",
+"a": 1987
+},
+{
+"n": "Mandarin Oriental, Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.3175,
+"lon": 120.6705,
+"url": "https://www.mandarinoriental.com/en/suzhou/jinji-lake",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Mandarin Oriental, Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.055728,
+"lon": 121.548015,
+"url": "https://www.mandarinoriental.com/en/taipei/songshan",
+"mail": "motpe-reservations@mohg.com",
+"a": 2014
+},
+{
+"n": "Mandarin Oriental, Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.68701,
+"lon": 139.772954,
+"url": "https://www.mandarinoriental.com/en/tokyo/nihonbashi",
+"mail": "motyo-reservations@mohg.com",
+"a": 2005
+},
+{
+"n": "Mandarin Oriental Conservatorium, Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.358563,
+"lon": 4.879523,
+"url": "https://www.mandarinoriental.com/en/amsterdam/conservatorium",
+"mail": "moams-info@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.391269,
+"lon": 2.166637,
+"url": "https://www.mandarinoriental.com/en/barcelona/passeig-de-gracia",
+"mail": "mobcn-reservations@mohg.com",
+"a": 2009
+},
+{
+"n": "Mandarin Oriental, Bodrum",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.126079,
+"lon": 27.410891,
+"url": "https://www.mandarinoriental.com/en/bodrum/paradise-bay",
+"mail": "mobod-reservations@mohg.com",
+"a": 2017
+},
+{
+"n": "Mandarin Oriental Cristallo, Cortina",
+"ville": "Cortina d'Ampezzo",
+"pays": "ITA",
+"lat": 46.533038,
+"lon": 12.146653,
+"url": "https://www.mandarinoriental.com/en/cortina/cristallo",
+"mail": "mocor-reservations@mohg.com",
+"e": "reouverture",
+"a": 2027
+},
+{
+"n": "Mandarin Oriental, Costa Navarino",
+"ville": "Pylos",
+"pays": "GRC",
+"lat": 36.936098,
+"lon": 21.713516,
+"url": "https://www.mandarinoriental.com/en/costa-navarino/messenia",
+"mail": "mocna-reservations@mohg.com",
+"a": 2023
+},
+{
+"n": "Mandarin Oriental, Geneva",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.205569,
+"lon": 6.140932,
+"url": "https://www.mandarinoriental.com/en/geneva/rhone-river",
+"mail": "mogva-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental Bosphorus, Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.057262,
+"lon": 29.035396,
+"url": "https://www.mandarinoriental.com/en/istanbul/bosphorus",
+"mail": "moist-reservations@mohg.com",
+"a": 2021
+},
+{
+"n": "Mandarin Oriental, Lago di Como",
+"ville": "Lake Como",
+"pays": "ITA",
+"lat": 45.843283,
+"lon": 9.105049,
+"url": "https://www.mandarinoriental.com/en/lake-como/blevio",
+"mail": "mocmo-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental Hyde Park, London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.502083,
+"lon": -0.159996,
+"url": "https://www.mandarinoriental.com/en/london/hyde-park",
+"mail": "molon-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental Mayfair, London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51348,
+"lon": -0.14411,
+"url": "https://www.mandarinoriental.com/en/london/mayfair",
+"mail": "momay-reservations@mohg.com",
+"a": 2024
+},
+{
+"n": "Mandarin Oriental Palace, Luzern",
+"ville": "Lucerne",
+"pays": "CHE",
+"lat": 47.0552,
+"lon": 8.3198,
+"url": "https://www.mandarinoriental.com/en/luzern/palace",
+"mail": "molzn-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental Ritz, Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.415361,
+"lon": -3.692758,
+"url": "https://www.mandarinoriental.com/en/madrid/hotel-ritz",
+"mail": "mrmad-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental Punta Negra, Mallorca",
+"ville": "Mallorca",
+"pays": "ESP",
+"lat": 39.526738,
+"lon": 2.553147,
+"url": "https://www.mandarinoriental.com/en/mallorca/punta-negra",
+"mail": "momal-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.469479,
+"lon": 9.191068,
+"url": "https://www.mandarinoriental.com/en/milan/la-scala",
+"mail": "momln-reservations@mohg.com",
+"a": 2015
+},
+{
+"n": "Mandarin Oriental, Munich",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.137148,
+"lon": 11.580885,
+"url": "https://www.mandarinoriental.com/en/munich/altstadt",
+"mail": "momuc-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.8671,
+"lon": 2.327158,
+"url": "https://www.mandarinoriental.com/en/paris/place-vendome",
+"mail": "mopar-reservations@mohg.com",
+"a": 2011
+},
+{
+"n": "Mandarin Oriental Lutetia, Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.85111,
+"lon": 2.3275,
+"url": "https://www.mandarinoriental.com/en/paris/lutetia",
+"mail": "molut-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Prague",
+"ville": "Prague",
+"pays": "CZE",
+"lat": 50.085378,
+"lon": 14.405401,
+"url": "https://www.mandarinoriental.com/en/prague/mala-strana",
+"mail": "moprg-reservations@mohg.com",
+"a": 2006
+},
+{
+"n": "Mandarin Oriental, Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.9085,
+"lon": 12.4925,
+"url": "https://www.mandarinoriental.com/en/rome/via-veneto",
+"mail": "morom-reservations@mohg.com",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Mandarin Oriental, Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.207313,
+"lon": 16.377161,
+"url": "https://www.mandarinoriental.com/en/vienna/inner-city",
+"mail": "movie-reservations@mohg.com",
+"a": 2025
+},
+{
+"n": "Mandarin Oriental Savoy, Zurich",
+"ville": "Zurich",
+"pays": "CHE",
+"lat": 47.370139,
+"lon": 8.540736,
+"url": "https://www.mandarinoriental.com/en/zurich/savoy",
+"mail": "mozrh-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.3488,
+"lon": -71.081382,
+"url": "https://www.mandarinoriental.com/en/boston/back-bay",
+"mail": "mobos-reservations@mohg.com",
+"a": 2008
+},
+{
+"n": "Mandarin Oriental, Canouan",
+"ville": "Canouan",
+"pays": "VCT",
+"lat": 12.713406,
+"lon": -61.322039,
+"url": "https://www.mandarinoriental.com/en/canouan/caribbean",
+"mail": "mocan-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.765415,
+"lon": -80.185622,
+"url": "https://www.mandarinoriental.com/en/miami/brickell-key",
+"e": "reouverture",
+"a": 2030
+},
+{
+"n": "Mandarin Oriental, New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.769009,
+"lon": -73.983011,
+"url": "https://www.mandarinoriental.com/en/new-york/manhattan",
+"mail": "monyc-reservations@mohg.com",
+"a": 2003
+},
+{
+"n": "Mandarin Oriental, Santiago",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.40387,
+"lon": -70.582998,
+"url": "https://www.mandarinoriental.com/en/santiago/las-condes",
+"mail": "mostg-reservations@mohg.com"
+},
+{
+"n": "Emirates Palace Mandarin Oriental",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.461446,
+"lon": 54.3184,
+"url": "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace",
+"mail": "moauh-reservations@mohg.com"
+},
+{
+"n": "Old Cataract, Aswan",
+"ville": "Aswan",
+"pays": "EGY",
+"lat": 24.082476,
+"lon": 32.888462,
+"url": "https://www.mandarinoriental.com/en/aswan/old-cataract",
+"mail": "moasw-reservations@mohg.com"
+},
+{
+"n": "Mandarin Oriental, Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.286095,
+"lon": 51.525879,
+"url": "https://www.mandarinoriental.com/en/doha/msheireb",
+"mail": "modoh-reservations@mohg.com",
+"a": 2019
+},
+{
+"n": "Mandarin Oriental Downtown, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.2032,
+"lon": 55.2687,
+"url": "https://www.mandarinoriental.com/en/dubai/downtown",
+"mail": "modtd-info@mohg.com",
+"a": 2025
+},
+{
+"n": "Mandarin Oriental Jumeira, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.217673,
+"lon": 55.251285,
+"url": "https://www.mandarinoriental.com/en/dubai/jumeira-beach",
+"mail": "modub-reservations@mohg.com",
+"a": 2019
+},
+{
+"n": "Mandarin Oriental, Marrakech",
+"ville": "Marrakech",
+"pays": "MAR",
+"lat": 31.606827,
+"lon": -7.953793,
+"url": "https://www.mandarinoriental.com/en/marrakech/la-medina",
+"mail": "momrk-reservations@mohg.com",
+"a": 2015
+},
+{
+"n": "Mandarin Oriental, Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.613618,
+"lon": 58.457315,
+"url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurum",
+"mail": "momct-reservations@mohg.com",
+"a": 2024
+},
+{
+"n": "Mandarin Oriental Al Faisaliah, Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.69063,
+"lon": 46.684124,
+"url": "https://www.mandarinoriental.com/en/riyadh/olaya",
+"mail": "moryd-reservations@mohg.com"
+}
+]
+}
