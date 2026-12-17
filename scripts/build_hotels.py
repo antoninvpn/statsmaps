@@ -214,6 +214,10 @@ CORINTHIA = os.path.join(RACINE, "scripts", "hotels-corinthia.json")
 # position (lien de carte) et e-mail lus sur la fiche de chaque hôtel.
 OETKER = os.path.join(RACINE, "scripts", "hotels-oetker.json")
 
+# CHEVAL BLANC (LVMH, ajouté le 17/12/2026) : 7 maisons de chevalblanc.com et le
+# projet de Naïa Island à Dubaï (2029). Pas de page Wikipédia.
+CHEVAL_BLANC = os.path.join(RACINE, "scripts", "hotels-cheval-blanc.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -268,11 +272,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Flamands": "Flamands", "Noonu Atoll": "Atoll Noonu",
     "Attard": "Attard", "St Julian's": "Saint-Julian's", "Saint Petersburg": "Saint-Pétersbourg", "Tripoli": "Tripoli", "Diriyah": "Diriyah", "Kaafu Atoll": "Atoll Kaafu", "Brussels": "Bruxelles",
     "Aswan": "Assouan", "Lucerne": "Lucerne", "Mallorca": "Majorque", "Desaru": "Desaru",
     "Platte Island": "Île Platte", "Jerusalem": "Jérusalem", "Puerto Morelos": "Puerto Morelos",

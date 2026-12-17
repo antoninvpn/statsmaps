@@ -1,0 +1,85 @@
+{
+"source": "chevalblanc.com, 17/12/2026 : 7 maisons (e-mails sur la page contact de chacune) + Naïa Island à Dubaï (annoncé en août 2025 avec Shamal Holding, ouverture 2029). Positions : OpenStreetMap (approchée pour Naïa Island). Années : données par Antonin (St-Tropez sans année : hôtel existant repris en 2019). Pitrizza : hôtel existant qui rouvre en Cheval Blanc à l'été 2027.",
+"hotels": [
+{
+"n": "Cheval Blanc Courchevel",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.4095,
+"lon": 6.633632,
+"url": "https://www.chevalblanc.com/fr/maison/courchevel/",
+"mail": "info.courchevel@chevalblanc.com",
+"a": 2006
+},
+{
+"n": "Cheval Blanc St-Tropez",
+"ville": "Saint-Tropez",
+"pays": "FRA",
+"lat": 43.266483,
+"lon": 6.626566,
+"url": "https://www.chevalblanc.com/fr/maison/st-tropez/",
+"mail": "info.sttropez@chevalblanc.com"
+},
+{
+"n": "Cheval Blanc Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.858857,
+"lon": 2.342179,
+"url": "https://www.chevalblanc.com/fr/maison/paris/",
+"mail": "res.paris@chevalblanc.com",
+"a": 2021
+},
+{
+"n": "Cheval Blanc St-Barth",
+"ville": "Flamands",
+"pays": "BLM",
+"lat": 17.91914,
+"lon": -62.854492,
+"url": "https://www.chevalblanc.com/fr/maison/st-barth/",
+"mail": "res.stbarth@chevalblanc.com",
+"a": 2014
+},
+{
+"n": "Cheval Blanc Randheli",
+"ville": "Noonu Atoll",
+"pays": "MDV",
+"lat": 5.691961,
+"lon": 73.340988,
+"url": "https://www.chevalblanc.com/fr/maison/randheli/",
+"mail": "res.randheli@chevalblanc.com",
+"a": 2013
+},
+{
+"n": "Cheval Blanc Seychelles",
+"ville": "Takamaka",
+"pays": "SYC",
+"lat": -4.781576,
+"lon": 55.495856,
+"url": "https://www.chevalblanc.com/fr/maison/seychelles/",
+"mail": "info.seychelles@chevalblanc.com",
+"a": 2024
+},
+{
+"n": "Cheval Blanc Pitrizza - Costa Smeralda",
+"ville": "Porto Cervo",
+"pays": "ITA",
+"lat": 41.140432,
+"lon": 9.509217,
+"url": "https://www.chevalblanc.com/fr/maison/pitrizza/",
+"mail": "res.pitrizza@chevalblanc.com",
+"e": "reouverture",
+"a": 2027
+},
+{
+"n": "Cheval Blanc Dubai, Naïa Island",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.177931,
+"lon": 55.209975,
+"e": "chantier",
+"a": 2029,
+"approx": true
+}
+]
+}
