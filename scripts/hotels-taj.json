@@ -1,0 +1,937 @@
+{
+"source": "tajhotels.com, page « Hotels » et fiche de chaque hôtel, 17/12/2026 ; années : Wikipédia",
+"hotels": [
+{
+"n": "Baghvan, A Taj Safari – Pench National Park",
+"ville": "Pench National Park",
+"pays": "IND",
+"lat": 21.733233,
+"lon": 79.34541,
+"url": "https://www.tajhotels.com/en-in/hotels/baghvan-pench-national-park",
+"mail": "tajsafaris@tajhotels.com"
+},
+{
+"n": "Banjaar Tola, A Taj Safari – Kanha National Park",
+"ville": "Kanha National Park",
+"pays": "IND",
+"lat": 22.1748,
+"lon": 81.653959,
+"url": "https://www.tajhotels.com/en-in/hotels/banjaar-tola-kanha-national-park",
+"mail": "tajsafaris@tajhotels.com"
+},
+{
+"n": "Jai Mahal Palace, Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.912133,
+"lon": 75.785171,
+"url": "https://www.tajhotels.com/en-in/hotels/jai-mahal-palace-jaipur",
+"mail": "jaimahal.jaipur@tajhotels.com"
+},
+{
+"n": "Mahua Kothi, A Taj Safari – Bandhavgarh National Park",
+"ville": "Bandhavgarh",
+"pays": "IND",
+"lat": 23.727885,
+"lon": 81.014047,
+"url": "https://www.tajhotels.com/en-in/hotels/mahua-kothi-bandhavgarh-national-park",
+"mail": "tajsafaris@tajhotels.com"
+},
+{
+"n": "Meghauli Serai, A Taj Safari – Chitwan National Park",
+"ville": "Chitwan National Park",
+"pays": "NPL",
+"lat": 27.569553,
+"lon": 84.201904,
+"url": "https://www.tajhotels.com/en-in/hotels/meghauli-serai-chitwan-national-park",
+"mail": "tajsafaris@tajhotels.com"
+},
+{
+"n": "Pashan Garh, A Taj Safari – Panna National Park",
+"ville": "Panna National Park",
+"pays": "IND",
+"lat": 24.672657,
+"lon": 80.177986,
+"url": "https://www.tajhotels.com/en-in/hotels/pashan-garh-panna-national-park",
+"mail": "tajsafaris@tajhotels.com"
+},
+{
+"n": "Rambagh Palace, Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.898106,
+"lon": 75.808149,
+"url": "https://www.tajhotels.com/en-in/hotels/rambagh-palace-jaipur",
+"mail": "rambagh.jaipur@tajhotels.com"
+},
+{
+"n": "Sawai Man Mahal, Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.89759,
+"lon": 75.81004,
+"url": "https://www.tajhotels.com/en-in/hotels/sawai-man-mahal-jaipur",
+"mail": "sawaimanmahal.jaipur@tajhotels.com"
+},
+{
+"n": "St. James' Court, A Taj Hotel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.498615,
+"lon": -0.137368,
+"url": "https://www.tajhotels.com/en-in/hotels/st-james-court-a-taj-hotel-london",
+"mail": "booksjc.london@tajhotels.com"
+},
+{
+"n": "Taj 51 Buckingham Gate Suites & Residences, London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.498626,
+"lon": -0.13776,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-51-buckingham-gate-suites-and-residences",
+"mail": "booktaj51.london@tajhotels.com"
+},
+{
+"n": "Taj Agra",
+"ville": "Agra",
+"pays": "IND",
+"lat": 27.162892,
+"lon": 78.056508,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-agra",
+"mail": "reservations.agra@tajhotels.com"
+},
+{
+"n": "Taj Alibaug Resort & Spa, Maharashtra",
+"ville": "Alibaug",
+"pays": "IND",
+"lat": 18.64588,
+"lon": 72.87748,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-alibaug",
+"mail": "reservations.alibaug@tajhotels.com"
+},
+{
+"n": "Taj Amer, Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 27.016668,
+"lon": 75.880849,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-amer-jaipur",
+"mail": "reservations.amer@tajhotels.com"
+},
+{
+"n": "Taj Bangalore, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.19712,
+"lon": 77.71052,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-bangalore",
+"mail": "taj.bangalore@tajhotels.com"
+},
+{
+"n": "Taj Bekal Resort & Spa, Kerala",
+"ville": "Bekal",
+"pays": "IND",
+"lat": 12.424286,
+"lon": 75.014185,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-bekal-kerala",
+"mail": "bekal.kerala@tajhotels.com"
+},
+{
+"n": "Taj Bengal, Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.537692,
+"lon": 88.334454,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-bengal-kolkata",
+"mail": "bengal.calcutta@tajhotels.com",
+"a": 1989
+},
+{
+"n": "Taj Bentota Resort & Spa, Sri Lanka",
+"ville": "Bentota",
+"pays": "LKA",
+"lat": 6.416685,
+"lon": 79.996787,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-bentota-sri-lanka",
+"mail": "bookings.bentota@tajhotels.com"
+},
+{
+"n": "Taj Bush Lodge, Greater Kruger, South Africa",
+"ville": "Greater Kruger",
+"pays": "ZAF",
+"lat": -24.200898,
+"lon": 30.888708,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-bush-lodge-greater-kruger-south-africa",
+"mail": "reservations.bushlodge@tajhotels.com"
+},
+{
+"n": "Taj Campton Place, San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.789239,
+"lon": -122.406871,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-campton-place-san-francisco",
+"mail": "reservations.campton@tajhotels.com"
+},
+{
+"n": "Taj Cape Town, South Africa",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.924467,
+"lon": 18.419717,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-cape-town",
+"mail": "res.capetown@tajhotels.com"
+},
+{
+"n": "Taj Chandigarh",
+"ville": "Chandigarh",
+"pays": "IND",
+"lat": 30.745268,
+"lon": 76.784795,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-chandigarh",
+"mail": "taj.chandigarh@tajhotels.com"
+},
+{
+"n": "Taj Chia Kutir Resort & Spa, Darjeeling",
+"ville": "Darjeeling",
+"pays": "IND",
+"lat": 26.858485,
+"lon": 88.26388,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-chia-kutir-darjeeling",
+"mail": "reservations.chiakutir@tajhotels.com"
+},
+{
+"n": "Taj Cidade de Goa Heritage, Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.456672,
+"lon": 73.81331,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-cidade-de-goa-heritage",
+"mail": "reservations.tcdgheritage@tajhotels.com"
+},
+{
+"n": "Taj Cidade de Goa Horizon, Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.457284,
+"lon": 73.811748,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-cidade-de-goa-horizon",
+"mail": "reservations.tcdghorizon@tajhotels.com"
+},
+{
+"n": "Taj City Centre New Town, Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.622845,
+"lon": 88.449837,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-city-centre-new-town-kolkata",
+"mail": "reservations.newtown@tajhotels.com"
+},
+{
+"n": "Taj City Centre, Gurugram",
+"ville": "Gurugram",
+"pays": "IND",
+"lat": 28.456088,
+"lon": 77.070617,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-city-centre-gurugram",
+"mail": "citycentre.gurugram@tajhotels.com"
+},
+{
+"n": "Taj City Centre, Patna",
+"ville": "Patna",
+"pays": "IND",
+"lat": 25.6176,
+"lon": 85.13545,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-city-centre-patna",
+"mail": "reservations.patna@tajhotels.com"
+},
+{
+"n": "Taj Club House, Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 13.061538,
+"lon": 80.264029,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-club-house-chennai",
+"mail": "clubhouse.chennai@tajhotels.com",
+"a": 2008
+},
+{
+"n": "Taj Cochin International Airport, Kerala",
+"ville": "Kochi",
+"pays": "IND",
+"lat": 10.15984,
+"lon": 76.39015,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-cochin-international-airport-kerala",
+"mail": "reservations.cochinairport@tajhotels.com"
+},
+{
+"n": "Taj Connemara, Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 13.062952,
+"lon": 80.259081,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-connemara-chennai",
+"mail": "reservations.connemara@tajhotels.com",
+"a": 1854
+},
+{
+"n": "Taj Coral Reef Resort & Spa, Maldives",
+"ville": "Hembadhoo",
+"pays": "MDV",
+"lat": 4.482054,
+"lon": 73.39402,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-coral-reef-maldives",
+"mail": "reservations.maldives@tajhotels.com"
+},
+{
+"n": "Taj Corbett Resort & Spa, Uttarakhand",
+"ville": "Jim Corbett National Park",
+"pays": "IND",
+"lat": 29.478367,
+"lon": 79.146016,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-corbett-uttarakhand",
+"mail": "reservations.corbett@tajhotels.com"
+},
+{
+"n": "Taj Coromandel, Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 13.05826,
+"lon": 80.247812,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-coromandel-chennai",
+"mail": "coromandel.chennai@tajhotels.com",
+"a": 1974
+},
+{
+"n": "Taj Dal View, Srinagar",
+"ville": "Srinagar",
+"pays": "IND",
+"lat": 34.102803,
+"lon": 74.882064,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-dal-view-srinagar",
+"mail": "reservations.dalview@tajhotels.com"
+},
+{
+"n": "Taj Damdama Lake Resort & Spa, Gurugram",
+"ville": "Gurugram",
+"pays": "IND",
+"lat": 28.302196,
+"lon": 77.123056,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-damdama",
+"mail": "taj.damdama@tajhotels.com"
+},
+{
+"n": "Taj Deccan, Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.417924,
+"lon": 78.450765,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-deccan-hyderabad",
+"mail": "reservations.hyderabad@tajhotels.com"
+},
+{
+"n": "Taj Devi Ratn Resort & Spa, Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.9168,
+"lon": 75.8807,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-devi-ratn-jaipur",
+"mail": "reservations.deviratn@tajhotels.com"
+},
+{
+"n": "Taj Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.192458,
+"lon": 55.267292,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-dubai",
+"mail": "reservations.tthdxb@tajhotels.com"
+},
+{
+"n": "Taj Exotica Resort & Spa, Andamans",
+"ville": "Havelock",
+"pays": "IND",
+"lat": 11.984374,
+"lon": 92.955979,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-exotica-andamans",
+"mail": "exotica.andamans@tajhotels.com"
+},
+{
+"n": "Taj Exotica Resort & Spa, Aravali, Udaipur",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.5791,
+"lon": 73.612,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-exotica-aravali-udaipur",
+"mail": "exotica.aravali@tajhotels.com"
+},
+{
+"n": "Taj Exotica Resort & Spa, Goa",
+"ville": "Benaulim",
+"pays": "IND",
+"lat": 15.245238,
+"lon": 73.924812,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-exotica-goa",
+"mail": "exotica.goa@tajhotels.com"
+},
+{
+"n": "Taj Exotica Resort & Spa, Maldives",
+"ville": "Emboodhu Finolhu",
+"pays": "MDV",
+"lat": 4.10096,
+"lon": 73.526132,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-exotica-maldives",
+"mail": "reservations.maldives@tajhotels.com"
+},
+{
+"n": "Taj Exotica Resort & Spa, The Palm, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.124632,
+"lon": 55.154381,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-exotica-dubai",
+"mail": "reservations.exoticadubai@tajhotels.com",
+"a": 2022
+},
+{
+"n": "Taj Falaknuma Palace, Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.331482,
+"lon": 78.467464,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-falaknuma-palace-hyderabad",
+"mail": "falaknuma.hyderabad@tajhotels.com",
+"a": 2010
+},
+{
+"n": "Taj Fateh Prakash Palace, Udaipur",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.574993,
+"lon": 73.683442,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-fateh-prakash-palace-udaipur",
+"mail": "fatehprakash.udaipur@tajhotels.com"
+},
+{
+"n": "Taj Fisherman's Cove Resort & Spa, Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 12.79757,
+"lon": 80.248219,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-fishermans-cove-chennai",
+"mail": "reservations.fishcove@tajhotels.com",
+"a": 1974
+},
+{
+"n": "Taj Fort Aguada Resort & Spa, Goa",
+"ville": "Candolim",
+"pays": "IND",
+"lat": 15.497558,
+"lon": 73.767075,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-fort-aguada-goa",
+"mail": "fortaguada.goa@tajhotels.com",
+"a": 1974
+},
+{
+"n": "Taj Gandhinagar Resort & Spa, Gujarat",
+"ville": "Gandhinagar",
+"pays": "IND",
+"lat": 23.37554,
+"lon": 72.691016,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-gandhinagar-gujarat",
+"mail": "reservations.gandhinagar@tajhotels.com"
+},
+{
+"n": "Taj Ganga Kutir Resort & Spa, Raichak",
+"ville": "Raichak",
+"pays": "IND",
+"lat": 22.205598,
+"lon": 88.130337,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-ganga-kutir-raichak",
+"mail": "reservations.gangakutir@tajhotels.com"
+},
+{
+"n": "Taj Ganges, Varanasi",
+"ville": "Varanasi",
+"pays": "IND",
+"lat": 25.33585,
+"lon": 82.986258,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-ganges-varanasi",
+"mail": "tajganges.varanasi@tajhotels.com"
+},
+{
+"n": "Taj Gangtey Resort & Spa, Bhutan",
+"ville": "Gangtey",
+"pays": "BTN",
+"lat": 27.485294,
+"lon": 90.164855,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-gangtey-bhutan",
+"approx": true,
+"mail": "reservations.gangtey@tajhotels.com"
+},
+{
+"n": "Taj Gorbandh Palace, Jaisalmer",
+"ville": "Jaisalmer",
+"pays": "IND",
+"lat": 26.91602,
+"lon": 70.88896,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-gorbandh-palace-jaisalmer",
+"mail": "reservations.gorbandh@tajhotels.com"
+},
+{
+"n": "Taj Green Cove Resort & Spa, Kovalam",
+"ville": "Kovalam",
+"pays": "IND",
+"lat": 8.404377,
+"lon": 76.973335,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-green-cove",
+"mail": "reservations.kovalam@tajhotels.com"
+},
+{
+"n": "Taj Guras Kutir Resort & Spa, Gangtok",
+"ville": "Gangtok",
+"pays": "IND",
+"lat": 27.372284,
+"lon": 88.584328,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-guras-kutir-gangtok",
+"mail": "reservations.guraskutir@tajhotels.com"
+},
+{
+"n": "Taj Hampi Resort & Spa, Karnataka",
+"ville": "Hampi",
+"pays": "IND",
+"lat": 15.284738,
+"lon": 76.481993,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-hampi",
+"mail": "reservations.hampi@tajhotels.com"
+},
+{
+"n": "Taj Hari Mahal, Jodhpur",
+"ville": "Jodhpur",
+"pays": "IND",
+"lat": 26.267416,
+"lon": 73.016683,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-hari-mahal-jodhpur",
+"mail": "harimahal.jodhpur@tajhotels.com"
+},
+{
+"n": "Taj Hessischer Hof, Frankfurt",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.11231,
+"lon": 8.65571,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-hessischer-hof-frankfurt",
+"mail": "reservations.frankfurt@tajhotels.com"
+},
+{
+"n": "Taj Holiday Village Resort & Spa, Goa",
+"ville": "Candolim",
+"pays": "IND",
+"lat": 15.49961,
+"lon": 73.769251,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-holiday-village-goa",
+"mail": "holidayvillage.goa@tajhotels.com"
+},
+{
+"n": "Taj Jumeirah Lakes Towers, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.080624,
+"lon": 55.154152,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-jumeirah-lakes-towers",
+"mail": "reservations.jltdubai@tajhotels.com"
+},
+{
+"n": "Taj Krishna, Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.416361,
+"lon": 78.449677,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-krishna-hyderabad",
+"mail": "tkhresv.hyd@tajhotels.com"
+},
+{
+"n": "Taj Kumarakom Resort & Spa, Kerala",
+"ville": "Kumarakom",
+"pays": "IND",
+"lat": 9.62641,
+"lon": 76.42909,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-kumarakom-kerala",
+"mail": "reservations.kumarakom@tajhotels.com"
+},
+{
+"n": "Taj Lake Palace, Udaipur",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.575499,
+"lon": 73.679935,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-lake-palace-udaipur",
+"mail": "lakepalace.udaipur@tajhotels.com",
+"a": 1971
+},
+{
+"n": "Taj Lakefront, Bhopal",
+"ville": "Bhopal",
+"pays": "IND",
+"lat": 23.215926,
+"lon": 77.383398,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-lakefront-bhopal",
+"mail": "reservations.lakefront@tajhotels.com"
+},
+{
+"n": "Taj Lalit Bagh, Udaipur",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.5137,
+"lon": 73.5974,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-lalit-bagh-udaipur",
+"mail": "reservations.lalitbagh@tajhotels.com"
+},
+{
+"n": "Taj Lands End, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.043919,
+"lon": 72.81927,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-lands-end-mumbai",
+"mail": "reservations.mumbai@ihcltata.com"
+},
+{
+"n": "Taj Madikeri Resort & Spa, Coorg",
+"ville": "Madikeri",
+"pays": "IND",
+"lat": 12.446078,
+"lon": 75.684997,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-madikeri-coorg",
+"mail": "reservations.coorg@tajhotels.com"
+},
+{
+"n": "Taj Mahal Tower, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.921463,
+"lon": 72.833261,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-mahal-tower-mumbai",
+"mail": "reservations.mumbai@ihcltata.com"
+},
+{
+"n": "Taj Mahal, Lucknow",
+"ville": "Lucknow",
+"pays": "IND",
+"lat": 26.851593,
+"lon": 80.973571,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-mahal-lucknow",
+"mail": "bookmahal.lucknow@tajhotels.com"
+},
+{
+"n": "Taj Mahal, New Delhi",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.604807,
+"lon": 77.223356,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi",
+"mail": "mahal.delhi@tajhotels.com",
+"a": 1978
+},
+{
+"n": "Taj Malabar Resort & Spa, Cochin",
+"ville": "Kochi",
+"pays": "IND",
+"lat": 9.969498,
+"lon": 76.255685,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-malabar-cochin",
+"mail": "reservations.malabar@tajhotels.com",
+"a": 1935
+},
+{
+"n": "Taj MG Road, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.97336,
+"lon": 77.619637,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-mg-road-bangalore",
+"mail": "reservations.karnataka@ihcltata.com"
+},
+{
+"n": "Taj Mussoorie Foothills, Dehradun",
+"ville": "Dehradun",
+"pays": "IND",
+"lat": 30.37709,
+"lon": 78.082155,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-mussoorie-foothills-dehradun",
+"mail": "reservations.dehradun@tajhotels.com"
+},
+{
+"n": "Taj Nadesar Palace, Varanasi",
+"ville": "Varanasi",
+"pays": "IND",
+"lat": 25.33585,
+"lon": 82.98626,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-nadesar-palace-varanasi",
+"mail": "nadesar.varanasi@tajhotels.com"
+},
+{
+"n": "Taj Palace, Lucknow",
+"ville": "Lucknow",
+"pays": "IND",
+"lat": 26.866635,
+"lon": 81.001457,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-palace-lucknow",
+"mail": "reservations.palacelucknow@tajhotels.com"
+},
+{
+"n": "Taj Palace, New Delhi",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.595084,
+"lon": 77.170919,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-palace-new-delhi",
+"mail": "palace.delhi@tajhotels.com"
+},
+{
+"n": "Taj Paro Resort & Spa, Bhutan",
+"ville": "Paro",
+"pays": "BTN",
+"lat": 27.461096,
+"lon": 89.336633,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-paro-bhutan",
+"mail": "reservations.parobhutan@tajhotels.com"
+},
+{
+"n": "Taj Puri Resort & Spa, Odisha",
+"ville": "Puri",
+"pays": "IND",
+"lat": 19.784503,
+"lon": 84.783518,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-puri-odisha",
+"mail": "reservations.puri@tajhotels.com"
+},
+{
+"n": "Taj Pushkar Resort & Spa, Rajasthan",
+"ville": "Pushkar",
+"pays": "IND",
+"lat": 26.48927,
+"lon": 74.54746,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-pushkar",
+"mail": "reservations.pushkar@tajhotels.com"
+},
+{
+"n": "Taj Rishikesh Resort & Spa, Uttarakhand",
+"ville": "Rishikesh",
+"pays": "IND",
+"lat": 30.057871,
+"lon": 78.481966,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-rishikesh",
+"mail": "reservations.rishikesh@tajhotels.com"
+},
+{
+"n": "Taj Samudra, Colombo",
+"ville": "Colombo",
+"pays": "LKA",
+"lat": 6.922665,
+"lon": 79.846775,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-samudra-colombo",
+"mail": "reservations.samudra@tajhotels.com"
+},
+{
+"n": "Taj Santacruz, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.092608,
+"lon": 72.854341,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-santacruz-mumbai",
+"mail": "reservations.mumbai@ihcltata.com"
+},
+{
+"n": "Taj Sawai, Ranthambore",
+"ville": "Sawai Madhopur",
+"pays": "IND",
+"lat": 26.050917,
+"lon": 76.405145,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-sawai-ranthambore",
+"mail": "reservations.jaipur@ihcltata.com"
+},
+{
+"n": "Taj Skyline, Ahmedabad",
+"ville": "Ahmedabad",
+"pays": "IND",
+"lat": 23.044156,
+"lon": 72.482277,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-skyline-ahmedabad",
+"mail": "reservations.ahmedabad@tajhotels.com"
+},
+{
+"n": "Taj Surajkund Resort & Spa, Delhi NCR",
+"ville": "Faridabad",
+"pays": "IND",
+"lat": 28.489635,
+"lon": 77.284571,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-surajkund-ncr",
+"mail": "reservations.surajkund@tajhotels.com"
+},
+{
+"n": "Taj Swarna, Amritsar",
+"ville": "Amritsar",
+"pays": "IND",
+"lat": 31.659543,
+"lon": 74.878874,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-amritsar",
+"mail": "reservations.amritsar@tajhotels.com"
+},
+{
+"n": "Taj Taal Kutir, Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.593925,
+"lon": 88.467554,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-taal-kutir-kolkata"
+},
+{
+"n": "Taj Tadoba Resort & Spa, Nagpur",
+"ville": "Tadoba",
+"pays": "IND",
+"lat": 20.408411,
+"lon": 79.406929,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-tadoba-nagpur",
+"mail": "reservations.tadoba@tajhotels.com"
+},
+{
+"n": "Taj The Trees, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.092741,
+"lon": 72.921735,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-the-trees",
+"mail": "reservations.mumbai@ihcltata.com"
+},
+{
+"n": "Taj Theog Resort & Spa, Shimla",
+"ville": "Theog",
+"pays": "IND",
+"lat": 31.122441,
+"lon": 77.365138,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-theog",
+"mail": "reservations.theog@tajhotels.com"
+},
+{
+"n": "Taj Tirupati",
+"ville": "Tirupati",
+"pays": "IND",
+"lat": 13.607639,
+"lon": 79.437511,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-tirupati",
+"mail": "reservations.tirupati@tajhotels.com"
+},
+{
+"n": "Taj Usha Kiran Palace, Gwalior",
+"ville": "Gwalior",
+"pays": "IND",
+"lat": 26.203894,
+"lon": 78.166529,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-usha-kiran-palace-gwalior",
+"mail": "ushakiran.gwalior@tajhotels.com"
+},
+{
+"n": "Taj Wayanad Resort & Spa, Kerala",
+"ville": "Wayanad",
+"pays": "IND",
+"lat": 11.656419,
+"lon": 75.958927,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-wayanad-kerala",
+"mail": "reservations.wayanad@tajhotels.com"
+},
+{
+"n": "Taj Wellington Mews, Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 12.991093,
+"lon": 80.250245,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-wellington-mews-chennai",
+"mail": "reservations.twmchennai@tajhotels.com"
+},
+{
+"n": "Taj Wellington Mews, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.922007,
+"lon": 72.828449,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-wellington-mews-luxury-residences-mumbai",
+"mail": "twmresv.mumbai@tajhotels.com"
+},
+{
+"n": "Taj West End, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.984315,
+"lon": 77.584558,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-west-end-bengaluru",
+"mail": "reservations.karnataka@ihcltata.com",
+"a": 1887
+},
+{
+"n": "Taj Yelahanka, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.093197,
+"lon": 77.598575,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-yelahanka-bengaluru",
+"mail": "reservations.yelahankabangalore@tajhotels.com"
+},
+{
+"n": "Taj Yeshwantpur, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.029088,
+"lon": 77.540761,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-yeshwantpur-bangalore",
+"mail": "tajgm.yeshwantpur@tajhotels.com"
+},
+{
+"n": "The Gateway Hotel Beach Road, Calicut",
+"ville": "Kozhikode",
+"pays": "IND",
+"lat": 11.25896,
+"lon": 75.773552,
+"url": "https://www.tajhotels.com/en-in/hotels/the-gateway-hotel-beach-road-calicut",
+"mail": "gateway.calicut@tajhotels.com"
+},
+{
+"n": "The Maharaja's Lodge, Ranthambore",
+"ville": "Sawai Madhopur",
+"pays": "IND",
+"lat": 26.014704,
+"lon": 76.36275,
+"url": "https://www.tajhotels.com/en-in/hotels/the-maharajas-lodge-ranthambore",
+"mail": "maharajaslodge.ranthambore@tajhotels.com"
+},
+{
+"n": "The Pierre, A Taj Hotel, New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.765183,
+"lon": -73.971894,
+"url": "https://www.tajhotels.com/en-in/hotels/the-pierre-new-york",
+"mail": "thepierre.ny@tajhotels.com",
+"a": 1930
+},
+{
+"n": "The Taj Mahal Palace, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.921666,
+"lon": 72.833202,
+"url": "https://www.tajhotels.com/en-in/hotels/taj-mahal-palace-mumbai",
+"mail": "reservations.mumbai@ihcltata.com",
+"a": 1903
+},
+{
+"n": "Umaid Bhawan Palace, Jodhpur",
+"ville": "Jodhpur",
+"pays": "IND",
+"lat": 26.281128,
+"lon": 73.047239,
+"url": "https://www.tajhotels.com/en-in/hotels/umaid-bhawan-palace-jodhpur",
+"mail": "umaidbhawan.jodhpur@tajhotels.com"
+}
+]
+}

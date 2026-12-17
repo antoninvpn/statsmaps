@@ -163,6 +163,16 @@ PAYS_EN_PLUS = {
 # d'ouverture, et n'annonce aucun hôtel en construction.
 RITZ_CARLTON = os.path.join(RACINE, "scripts", "hotels-ritz-carlton.json")
 
+# TAJ (ajouté le 17/12/2026) : ses 102 hôtels, avec position et e-mail, sont
+# recopiés des fiches de tajhotels.com dans scripts/hotels-taj.json. Quelques
+# positions fausses sur le site ont été corrigées avec OpenStreetMap
+# (Andamans, Theog, Surajkund, Taj Samudra, Fateh Prakash, les deux hôtels de
+# Londres) ; Gangtey reste approximatif. Années : Wikipédia, quand il les donne.
+TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
+
+# Les marques dont la liste est dans un fichier à part.
+LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ)]
+
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
@@ -174,6 +184,13 @@ VILLES_FR = {
     "Red Sea": "Mer Rouge", "Male": "Malé", "Xi'an": "Xi’an", "Tenerife": "Tenerife",
     "St. Thomas": "Saint-Thomas", "Bengaluru": "Bangalore", "Muscat": "Mascate",
     "Sydney": "Sydney", "Nago City": "Nago",
+    "London": "Londres", "Cape Town": "Le Cap", "Frankfurt": "Francfort",
+    "New Delhi": "New Delhi", "Greater Kruger": "Grand Kruger",
+    "Chitwan National Park": "Parc national de Chitwan",
+    "Pench National Park": "Parc national de Pench",
+    "Kanha National Park": "Parc national de Kanha",
+    "Panna National Park": "Parc national de Panna",
+    "Jim Corbett National Park": "Parc national Jim Corbett",
 }
 
 # Les noms de villes écrits à la française dans la liste ci-dessus, et leur
@@ -218,19 +235,24 @@ def main():
             h["approx"] = True
         hotels.append(h)
 
-    with open(RITZ_CARLTON, encoding="utf-8") as f:
-        for r in json.load(f)["hotels"]:
-            hotels.append({
-                "id": creneau(r["n"]),
-                "n": r["n"],
-                "m": "ritz",
-                "e": OUVERT,
-                "v": {"fr": VILLES_FR.get(r["ville"], r["ville"]), "en": r["ville"]} if r["ville"] else None,
-                "iso": r["pays"],
-                "lat": r["lat"],
-                "lon": r["lon"],
-                "url": r["url"],
-            })
+    for marque, fichier in LISTES:
+        with open(fichier, encoding="utf-8") as f:
+            for r in json.load(f)["hotels"]:
+                h = {
+                    "id": creneau(r["n"]),
+                    "n": r["n"],
+                    "m": marque,
+                    "e": OUVERT,
+                    "v": {"fr": VILLES_FR.get(r["ville"], r["ville"]), "en": r["ville"]} if r["ville"] else None,
+                    "iso": r["pays"],
+                    "lat": r["lat"],
+                    "lon": r["lon"],
+                    "url": r["url"],
+                }
+                for k in ("a", "mail", "approx"):
+                    if r.get(k):
+                        h[k] = r[k]
+                hotels.append(h)
 
     ids = [h["id"] for h in hotels]
     doublons = sorted(set(i for i in ids if ids.count(i) > 1))
