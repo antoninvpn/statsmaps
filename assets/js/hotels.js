@@ -714,7 +714,7 @@
         panneau.retour.hidden = true;
         panneau.recherche.placeholder = t("hotels_recherche");
         panneau.recherche.addEventListener("input", dessinerListe);
-        panneau.source.innerHTML = t("hotels_source");
+        panneau.source.hidden = true; // sources déjà citées ailleurs sur le site
 
         fabriquerOnglets();
         dessinerListe();
