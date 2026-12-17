@@ -31,6 +31,17 @@
   /* --- 1. Réglages et petits outils ---------------------------------------- */
 
   var COULEUR_CHANTIER = "#E8833A";
+
+  /* Les marques de la carte, et pour chacune la ligne « Chaîne » de la fiche :
+     le pays de son siège, puis son propriétaire entre parenthèses (choix
+     d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
+     de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
+  var MARQUES = ["aman", "janu", "belmond"];
+  var CHAINES = {
+    aman: { nom: "Aman", d: "🇨🇭", proprio: ["🇷🇺", "Vladislav Doronin"] },
+    janu: { nom: "Janu", d: "🇨🇭", proprio: ["🇷🇺", "Vladislav Doronin"] },
+    belmond: { nom: "Belmond", d: "🇬🇧", proprio: ["🇫🇷", "LVMH"] },
+  };
   var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
   var ZOOM_HOTEL = 13;         /* le zoom auquel on arrive sur un hôtel */
 
@@ -202,6 +213,8 @@
     var rapport = image ? image.width / image.height : 1;
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     var hLogo = marque === "janu" ? H - 2 * marge - 6 : (H - 2 * marge - 2 * interieur) * 0.62;
+    /* « BELMOND » est très large : on le limite en largeur. */
+    if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
     var L = Math.round(Math.max(H, hLogo * rapport + 2 * marge + 2 * interieur));
     var toile = document.createElement("canvas");
     toile.width = L;
@@ -244,7 +257,7 @@
   }
 
   function ajouterImages() {
-    ["aman", "janu"].forEach(function (marque) {
+    MARQUES.forEach(function (marque) {
       [false, true].forEach(function (chantier) {
         var id = "hotel-" + marque + (chantier ? "-chantier" : "");
         if (!carte.hasImage(id)) carte.addImage(id, dessinerTuile(marque, chantier), { pixelRatio: 2 });
@@ -432,7 +445,7 @@
     var html = '<div class="bulle-hotel">' +
       '<div class="bulle-hotel__entete">' +
         '<img class="bulle-hotel__logo bulle-hotel__logo--' + h.m + '" src="' + base +
-          'data/hotels/logos/' + h.m + '.svg" alt="' + (h.m === "janu" ? "Janu" : "Aman") + '">' +
+          'data/hotels/logos/' + h.m + '.svg" alt="' + CHAINES[h.m].nom + '">' +
         '<div><div class="bulle-hotel__nom">' + echapper(h.n) + '</div>' +
         '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
           drapeauDuPays(h.iso) + '</span> ' + echapper(lieu) + '</div></div>' +
@@ -440,9 +453,9 @@
       /* La chaîne, suisse (siège à Baar), et son propriétaire entre
          parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
       '<div class="bulle-hotel__chaine">' + echapper(t("hotels_chaine")) + " " +
-        drapeauImage("🇨🇭") + (h.m === "janu" ? "Janu" : "Aman") +
-        ' <span class="bulle-hotel__groupe">(' + drapeauImage("🇷🇺") +
-        'Vladislav Doronin)</span></div>' +
+        drapeauImage(CHAINES[h.m].d) + CHAINES[h.m].nom +
+        ' <span class="bulle-hotel__groupe">(' + drapeauImage(CHAINES[h.m].proprio[0]) +
+        echapper(CHAINES[h.m].proprio[1]) + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
         echapper(etatDe(h)) +
         (h.approx ? ' · ' + echapper(t("hotels_approx")) : "") + '</div>' +
@@ -503,7 +516,8 @@
 
   function fabriquerOnglets() {
     panneau.onglets.innerHTML = "";
-    [["", t("hotels_toutes")], ["aman", "Aman"], ["janu", "Janu"]].forEach(function (o) {
+    [["", t("hotels_toutes")]].concat(MARQUES.map(function (m) { return [m, CHAINES[m].nom]; }))
+      .forEach(function (o) {
       var b = document.createElement("button");
       b.type = "button";
       b.className = "onglet";
@@ -606,7 +620,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

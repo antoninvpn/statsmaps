@@ -42,6 +42,7 @@ CHANTIER = "chantier"         # pas encore ouvert
 
 AMAN = "https://www.aman.com"
 JANU = "https://www.janu.com"
+BELMOND = "https://www.belmond.com"
 
 # nom, marque, état, année, ville, pays (ISO3), lat, lon, lien officiel, e-mail
 # Une position suivie de « ~ » est approximative (hôtel en construction dont le
@@ -103,12 +104,53 @@ HOTELS = [
     ("Aman Kyoto", "aman", OUVERT, 2019, "Kyoto", "JPN", 35.0501, 135.7301, AMAN + "/resorts/aman-kyoto", "amankyoto.res@aman.com"),
     ("Amanemu", "aman", OUVERT, 2016, "Shima", "JPN", 34.2944, 136.7966, AMAN + "/resorts/amanemu", "amanemu.res@aman.com"),
     ("Aman Niseko", "aman", CHANTIER, 2030, "Niseko", "JPN", "~42.8750", 140.6280, AMAN + "/resorts/aman-niseko", None),
+
+    # === BELMOND (ajouté le 17/12/2026) ======================================
+    # Liste, positions et e-mails : les pages de belmond.com/en/destinations.
+    # Années : Wikipédia, quand l'article de l'hôtel la donne. Les trains et les
+    # péniches de Belmond sont laissés de côté (on n'y dort pas comme à l'hôtel).
+    # Milaroca et Katanchel ne sont pas encore sur belmond.com : annoncés par
+    # Belmond (mediahub.belmond.com) pour 2027.
+    ("Hotel Cipriani", "belmond", OUVERT, None, "Venise", "ITA", 45.427167, 12.34114, BELMOND + "/en/hotels/europe/italy/hotel-cipriani-venice", "reservations.cip@belmond.com"),
+    ("Splendido", "belmond", OUVERT, 1902, "Portofino", "ITA", 44.305811, 9.21148, BELMOND + "/en/hotels/europe/italy/splendido-portofino", "reservations.spl@belmond.com"),
+    ("Splendido Mare", "belmond", OUVERT, 1998, "Portofino", "ITA", 44.303349, 9.209142, BELMOND + "/en/hotels/europe/italy/splendido-mare-portofino", "reservations.spm@belmond.com"),
+    ("Villa San Michele", "belmond", OUVERT, None, "Florence", "ITA", 43.8027142, 11.2984461, BELMOND + "/en/hotels/europe/italy/villa-san-michele-florence", "reservations.vsm@belmond.com"),
+    ("Castello di Casole", "belmond", OUVERT, None, "Casole d’Elsa", "ITA", 43.324854, 11.084229, BELMOND + "/en/hotels/europe/italy/castello-di-casole-tuscany", "reservations.cdc@belmond.com"),
+    ("Caruso", "belmond", OUVERT, 1893, "Ravello", "ITA", 40.651427, 14.612948, BELMOND + "/en/hotels/europe/italy/caruso-amalfi-coast", "reservations.car@belmond.com"),
+    ("Villa Margherita", "belmond", OUVERT, None, "Ravello", "ITA", 40.651536, 14.612971, BELMOND + "/en/hotels/europe/italy/villa-margherita-amalfi-coast", "reservations.vmar@belmond.com"),
+    ("Grand Hotel Timeo", "belmond", OUVERT, None, "Taormine", "ITA", 37.85265, 15.291335, BELMOND + "/en/hotels/europe/italy/grand-hotel-timeo-taormina", "reservations.ght@belmond.com"),
+    ("Villa Sant’Andrea", "belmond", OUVERT, None, "Taormine", "ITA", 37.854352, 15.302774, BELMOND + "/en/hotels/europe/italy/villa-sant-andrea-taormina-mare", "reservations.vsa@belmond.com"),
+    ("Romazzino", "belmond", OUVERT, None, "Costa Smeralda", "ITA", 41.099, 9.5637, BELMOND + "/en/hotels/europe/italy/romazzino-costa-smeralda", "reservations.rom@belmond.com"),
+    ("La Residencia", "belmond", OUVERT, 1984, "Deià", "ESP", 39.749288, 2.649154, BELMOND + "/en/hotels/europe/spain/la-residencia-mallorca", "reservations.lrs@belmond.com"),
+    ("Reid’s Palace", "belmond", OUVERT, 1891, "Funchal", "PRT", 32.640836, -16.924231, BELMOND + "/en/hotels/europe/portugal/reids-palace-madeira", "reservations.rds@belmond.com"),
+    ("The Cadogan", "belmond", OUVERT, None, "Londres", "GBR", 51.497019, -0.159461, BELMOND + "/en/hotels/europe/uk/the-cadogan-london", "reservations.cad@belmond.com"),
+    ("Le Manoir aux Quat’Saisons", "belmond", OUVERT, 1984, "Great Milton", "GBR", 51.716092, -1.09124, BELMOND + "/en/hotels/europe/uk/le-manoir-aux-quat-saisons-oxfordshire", "manoir.mqs@belmond.com"),
+    ("La Samanna", "belmond", OUVERT, None, "Baie Longue", "MAF", 18.055964, -63.138659, BELMOND + "/en/hotels/north-america/caribbean/la-samanna-st-martin", "reservations.las@belmond.com"),
+    ("Cap Juluca", "belmond", OUVERT, None, "Maundays Bay", "AIA", 18.166425, -63.141769, BELMOND + "/en/hotels/north-america/caribbean/cap-juluca-anguilla", "reservations.cap@belmond.com"),
+    ("Maroma", "belmond", OUVERT, 1995, "Riviera Maya", "MEX", 20.740554, -86.965923, BELMOND + "/en/hotels/north-america/mexico/maroma-riviera-maya", "reservations.mar@belmond.com"),
+    ("Casa de Sierra Nevada", "belmond", OUVERT, None, "San Miguel de Allende", "MEX", 20.912999588214745, -100.74243592040943, BELMOND + "/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende", "reservations.csn@belmond.com"),
+    ("Milaroca", "belmond", CHANTIER, 2027, "Riviera Nayarit", "MEX", "~21.02", -105.28, "https://mediahub.belmond.com/?p=18697", None),
+    ("Katanchel", "belmond", CHANTIER, 2027, "Mérida", "MEX", "~21.027", -89.526, "https://www.hospitalitynet.org/announcement/41010413.html", None),
+    ("Copacabana Palace", "belmond", OUVERT, 1923, "Rio de Janeiro", "BRA", -22.966877, -43.178995, BELMOND + "/en/hotels/south-america/brazil/copacabana-palace-rio-de-janeiro", "reservations.cop@belmond.com"),
+    ("Hotel das Cataratas", "belmond", OUVERT, None, "Foz do Iguaçu", "BRA", -25.683893, -54.438679, BELMOND + "/en/hotels/south-america/brazil/hotel-das-cataratas-iguassu-falls", "reservations.cat@belmond.com"),
+    ("Miraflores Park", "belmond", OUVERT, None, "Lima", "PER", -12.135146, -77.027493, BELMOND + "/en/hotels/south-america/peru/miraflores-park-lima", "perures.fits@belmond.com"),
+    ("Monasterio", "belmond", OUVERT, None, "Cuzco", "PER", -13.510931, -71.976946, BELMOND + "/en/hotels/south-america/peru/monasterio-cusco", "concierge.mon@belmond.com"),
+    ("Palacio Nazarenas", "belmond", OUVERT, 2012, "Cuzco", "PER", -13.514797, -71.976713, BELMOND + "/en/hotels/south-america/peru/palacio-nazarenas-cusco", "guestservice.naz@belmond.com"),
+    ("Rio Sagrado", "belmond", OUVERT, 2009, "Vallée sacrée", "PER", -13.290215, -72.145005, BELMOND + "/en/hotels/south-america/peru/rio-sagrado-sacred-valley", "recepcion.rsg@belmond.com"),
+    ("Sanctuary Lodge", "belmond", OUVERT, None, "Machu Picchu", "PER", -13.16602, -72.542983, BELMOND + "/en/hotels/south-america/peru/sanctuary-lodge-machu-picchu", "perures.fits@belmond.com"),
+    ("Las Casitas", "belmond", OUVERT, None, "Canyon de Colca", "PER", -15.661144, -71.677297, BELMOND + "/en/hotels/south-america/peru/las-casitas-colca-canyon", "cdc.recepcion@belmond.com"),
+    ("Mount Nelson", "belmond", OUVERT, 1899, "Le Cap", "ZAF", -33.93204, 18.411685, BELMOND + "/en/hotels/africa/south-africa/mount-nelson-cape-town", "reservations.mnh@belmond.com"),
+    ("Savute Elephant Lodge", "belmond", OUVERT, None, "Parc national de Chobe", "BWA", -18.56996, 24.0549, BELMOND + "/en/lodges/africa/botswana/savute-elephant-lodge-chobe-national-park", "safaris@belmond.com"),
+    ("Eagle Island Lodge", "belmond", OUVERT, None, "Delta de l’Okavango", "BWA", -19.54549, 23.04864, BELMOND + "/en/lodges/africa/botswana/eagle-island-lodge-okavango-delta", "safaris@belmond.com"),
+    ("Jimbaran Puri", "belmond", OUVERT, None, "Jimbaran", "IDN", -8.771517, 115.168927, BELMOND + "/en/hotels/asia/indonesia/jimbaran-puri-bali", "info.jpb@belmond.com"),
 ]
 
 # Les pays que data/pays.json ne connaît pas (territoires sans fond de carte à
 # eux) : leur nom et leur drapeau, écrits ici.
 PAYS_EN_PLUS = {
     "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧"},
+    "AIA": {"fr": "Anguilla", "en": "Anguilla", "d": "🇬🇧"},
+    "MAF": {"fr": "Saint-Martin", "en": "Saint Martin", "d": "🇫🇷"},
 }
 
 # Les noms de villes écrits à la française dans la liste ci-dessus, et leur
@@ -116,7 +158,10 @@ PAYS_EN_PLUS = {
 VILLES_EN = {
     "Venise": "Venice", "Dubaï": "Dubai", "Singapour": "Singapore",
     "Séoul": "Seoul", "Atoll de Vaavu": "Vaavu Atoll", "Île de Moyo": "Moyo Island",
-    "Marrakech": "Marrakesh",
+    "Marrakech": "Marrakesh", "Taormine": "Taormina", "Londres": "London",
+    "Cuzco": "Cusco", "Vallée sacrée": "Sacred Valley", "Canyon de Colca": "Colca Canyon",
+    "Le Cap": "Cape Town", "Parc national de Chobe": "Chobe National Park",
+    "Delta de l’Okavango": "Okavango Delta", "Baie Longue": "Baie Longue",
 }
 
 

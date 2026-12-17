@@ -390,8 +390,8 @@ LANGUES.append({
             "nav": "Hôtels", "nav_court": "Hôtels",
             "texte": "Les hôtels du monde, ouverts et en construction, avec de quoi les réserver.",
             "h1": "Carte des hôtels du monde",
-            "titre": "Carte des hôtels du monde — Aman et Janu, ouverts et en construction | StatsMaps",
-            "description": "La carte des hôtels Aman et Janu dans le monde, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Booking.com, Agoda, Trip.com, Expedia et Hotels.com.",
+            "titre": "Carte des hôtels du monde — Aman, Janu et Belmond, ouverts et en construction | StatsMaps",
+            "description": "La carte des hôtels Aman, Janu et Belmond dans le monde, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
         },
         "metro": {
             "slug": "metro",
@@ -562,8 +562,8 @@ LANGUES.append({
             "nav": "Hotels", "nav_court": "Hotels",
             "texte": "The world’s hotels, open and under construction, with links to book them.",
             "h1": "Map of the world’s hotels",
-            "titre": "Map of the world’s hotels — Aman and Janu, open and under construction | StatsMaps",
-            "description": "A map of Aman and Janu hotels around the world, open and under construction: for each one, its official website, its email address and links to book on Booking.com, Agoda, Trip.com, Expedia and Hotels.com.",
+            "titre": "Map of the world’s hotels — Aman, Janu and Belmond, open and under construction | StatsMaps",
+            "description": "A map of Aman, Janu and Belmond hotels around the world, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
         },
         "metro": {
             "slug": "metro",

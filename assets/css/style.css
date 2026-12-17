@@ -1869,6 +1869,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   box-shadow: 0 0 0 1px var(--bordure);
 }
 .ligne-hotel__logo--janu { height: 18px; padding: 0; }
+.ligne-hotel__logo--belmond { padding: 4px 2px; }
 .ligne-hotel__logo.est-chantier { box-shadow: 0 0 0 1.5px #E8833A; }
 
 /* La bulle d'un hôtel : de quoi réserver. */
@@ -1884,6 +1885,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   box-sizing: border-box;
 }
 .bulle-hotel__logo--janu { padding: 3px; }
+.bulle-hotel__logo--belmond { width: 64px; flex-basis: 64px; padding: 10px 4px; }
 .bulle-hotel__nom { font-weight: 700; font-size: 15px; }
 .bulle-hotel__lieu { color: var(--texte-doux); font-size: 12px; }
 .bulle-hotel__lieu .drapeau-img { width: 16px; height: 12px; vertical-align: -1px; }
