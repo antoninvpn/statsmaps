@@ -192,6 +192,12 @@ ROSEWOOD = os.path.join(RACINE, "scripts", "hotels-rosewood.json")
 # que les appartements et résidences, sont laissés de côté.
 SHANGRI_LA = os.path.join(RACINE, "scripts", "hotels-shangri-la.json")
 
+# WALDORF ASTORIA (ajouté le 17/12/2026) : les 45 adresses de hilton.com, moins
+# les Residences Costa Rica (au même endroit que l'hôtel). Positions lues sur la
+# fiche de chaque hôtel. Pas d'e-mail (Hilton n'en publie pas) ni d'années (les
+# dates données sont celles de l'entrée dans la marque).
+WALDORF = os.path.join(RACINE, "scripts", "hotels-waldorf-astoria.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -246,11 +252,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Platte Island": "Île Platte", "Jerusalem": "Jérusalem", "Puerto Morelos": "Puerto Morelos",
     "Ulaanbaatar": "Oulan-Bator", "Addu Atoll": "Atoll d'Addu", "Yanuca Island": "Île Yanuca", "Taipei": "Taipei",
     "Shura Island": "Île Shura", "Haa Alif Atoll": "Atoll Haa Alif",
     "Malolo Island": "Île Malolo", "Félicité Island": "Île Félicité", "Lhaviyani Atoll": "Atoll Lhaviyani", "Laamu Atoll": "Atoll Laamu", "Ko Samui": "Koh Samui", "Ko Yao Noi": "Koh Yao Noi", "Con Dao": "Côn Đảo",

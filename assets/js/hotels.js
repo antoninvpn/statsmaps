@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "independant"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
   var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace"];
@@ -81,6 +81,7 @@
     sixsenses: { nom: "Six Senses", d: "🇬🇧", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
     rosewood: { nom: "Rosewood", d: "🇨🇳🇭🇰", proprio: [["🇨🇳🇭🇰", "Rosewood Hotel Group"], ["🇨🇳🇭🇰", "Chow Tai Fook"]] },
     shangrila: { nom: "Shangri-La", d: "🇨🇳🇭🇰", proprio: [["🇨🇳🇭🇰", "Kerry Properties"]] },
+    waldorf: { nom: "Waldorf Astoria", d: "🇺🇸", proprio: [["🇺🇸", "Hilton Worldwide"]] },
     independant: { nom: "Indépendant", d: "", proprio: [] },
   };
 
@@ -263,7 +264,7 @@
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
        toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
-    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "shangrila" || marque === "ritzparis" || marque === "ritzlondon" || marque === "summerpalace" ? H - 2 * marge - 6
+    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "shangrila" || marque === "waldorf" || marque === "ritzparis" || marque === "ritzlondon" || marque === "summerpalace" ? H - 2 * marge - 6
               : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
@@ -717,7 +718,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

@@ -1,0 +1,359 @@
+{
+"source": "hilton.com « Waldorf Astoria Hotel Locations », 17/12/2026 : 45 adresses, moins les Waldorf Astoria Residences Costa Rica (même endroit que l'hôtel). Positions : fiche de chaque hôtel sur hilton.com. Pas d'e-mail (Hilton n'en publie pas) ni d'années (les dates de Hilton et de Wikipédia sont celles de l'entrée dans la marque, pas de l'ouverture), sauf Londres (ouverture prévue en janvier 2027).",
+"hotels": [
+{
+"n": "Waldorf Astoria Versailles - Trianon Palace",
+"ville": "Versailles",
+"pays": "FRA",
+"lat": 48.8101,
+"lon": 2.1202,
+"url": "https://www.hilton.com/fr/hotels/cdgtpwa-waldorf-astoria-versailles-trianon-palace/"
+},
+{
+"n": "Waldorf Astoria London - Admiralty Arch",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.50682,
+"lon": -0.128655,
+"url": "https://www.hilton.com/fr/hotels/lonenwa-waldorf-astoria-london-admiralty-arch/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Waldorf Astoria Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.3646,
+"lon": 4.8967,
+"url": "https://www.hilton.com/fr/hotels/amswawa-waldorf-astoria-amsterdam/"
+},
+{
+"n": "Waldorf Astoria Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.5055,
+"lon": 13.3331,
+"url": "https://www.hilton.com/fr/hotels/berwawa-waldorf-astoria-berlin/"
+},
+{
+"n": "Rome Cavalieri, A Waldorf Astoria Hotel",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.91721,
+"lon": 12.44575,
+"url": "https://www.hilton.com/fr/hotels/romhiwa-rome-cavalieri/"
+},
+{
+"n": "Waldorf Astoria Rabat Salé",
+"ville": "Salé",
+"pays": "MAR",
+"lat": 34.01893,
+"lon": -6.80523,
+"url": "https://www.hilton.com/fr/hotels/rbartwa-waldorf-astoria-rabat-sale/"
+},
+{
+"n": "Waldorf Astoria Minsk",
+"ville": "Minsk",
+"pays": "BLR",
+"lat": 53.907592,
+"lon": 27.559894,
+"url": "https://www.hilton.com/fr/hotels/msqwawa-waldorf-astoria-minsk/"
+},
+{
+"n": "Waldorf Astoria Helsinki",
+"ville": "Helsinki",
+"pays": "FIN",
+"lat": 60.173685,
+"lon": 24.956535,
+"url": "https://www.hilton.com/fr/hotels/helwcwa-waldorf-astoria-helsinki/"
+},
+{
+"n": "Waldorf Astoria Cairo Heliopolis",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.107498,
+"lon": 31.36621,
+"url": "https://www.hilton.com/fr/hotels/caiwewa-waldorf-astoria-cairo-heliopolis/"
+},
+{
+"n": "Waldorf Astoria Jerusalem",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.777469,
+"lon": 35.222178,
+"url": "https://www.hilton.com/fr/hotels/jrswawa-waldorf-astoria-jerusalem/"
+},
+{
+"n": "Waldorf Astoria Kuwait",
+"ville": "Kuwait City",
+"pays": "KWT",
+"lat": 29.302385,
+"lon": 47.942183,
+"url": "https://www.hilton.com/fr/hotels/kwiwawa-waldorf-astoria-kuwait/"
+},
+{
+"n": "Waldorf Astoria Jeddah - Qasr Al Sharq",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.6035,
+"lon": 39.1092,
+"url": "https://www.hilton.com/fr/hotels/jedwawa-waldorf-astoria-jeddah-qasr-al-sharq/"
+},
+{
+"n": "Waldorf Astoria Doha Lusail",
+"ville": "Lusail",
+"pays": "QAT",
+"lat": 25.407906,
+"lon": 51.520672,
+"url": "https://www.hilton.com/fr/hotels/dohqtwa-waldorf-astoria-doha-lusail/"
+},
+{
+"n": "Waldorf Astoria Doha West Bay",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.3274,
+"lon": 51.5331,
+"url": "https://www.hilton.com/fr/hotels/dohnzwa-waldorf-astoria-doha-west-bay/"
+},
+{
+"n": "Waldorf Astoria Dubai Palm Jumeirah",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.134374,
+"lon": 55.150574,
+"url": "https://www.hilton.com/fr/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/"
+},
+{
+"n": "Waldorf Astoria Ras Al Khaimah",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.686194,
+"lon": 55.774357,
+"url": "https://www.hilton.com/fr/hotels/rktwawa-waldorf-astoria-ras-al-khaimah/"
+},
+{
+"n": "Waldorf Astoria Dubai International Financial Centre",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.210536,
+"lon": 55.282307,
+"url": "https://www.hilton.com/fr/hotels/dxbwawa-waldorf-astoria-dubai-international-financial-centre/"
+},
+{
+"n": "Al Husn Hotel Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.552155,
+"lon": 58.659083,
+"url": "https://www.hilton.com/fr/hotels/mctahwa-al-husn-hotel-muscat/"
+},
+{
+"n": "Waldorf Astoria New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.756504,
+"lon": -73.973351,
+"url": "https://www.hilton.com/fr/hotels/nycwawa-waldorf-astoria-new-york/"
+},
+{
+"n": "Waldorf Astoria Washington DC",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.894097,
+"lon": -77.027622,
+"url": "https://www.hilton.com/fr/hotels/dcawawa-waldorf-astoria-washington-dc/"
+},
+{
+"n": "Waldorf Astoria Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.900101,
+"lon": -87.627907,
+"url": "https://www.hilton.com/fr/hotels/chiwawa-waldorf-astoria-chicago/"
+},
+{
+"n": "Waldorf Astoria Atlanta Buckhead",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.849075,
+"lon": -84.366285,
+"url": "https://www.hilton.com/fr/hotels/atlwawa-waldorf-astoria-atlanta-buckhead/"
+},
+{
+"n": "Waldorf Astoria Orlando",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.3533,
+"lon": -81.53251,
+"url": "https://www.hilton.com/fr/hotels/orlbcwa-waldorf-astoria-orlando/"
+},
+{
+"n": "The Roosevelt New Orleans, A Waldorf Astoria Hotel",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.9541,
+"lon": -90.0713,
+"url": "https://www.hilton.com/fr/hotels/msyrhwa-the-roosevelt-new-orleans/"
+},
+{
+"n": "Waldorf Astoria Seychelles Platte Island",
+"ville": "Platte Island",
+"pays": "SYC",
+"lat": -5.863483,
+"lon": 55.3828,
+"url": "https://www.hilton.com/fr/hotels/sezpiwa-waldorf-astoria-seychelles-platte-island/"
+},
+{
+"n": "Waldorf Astoria Park City",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.690242,
+"lon": -111.550003,
+"url": "https://www.hilton.com/fr/hotels/slcdmwa-waldorf-astoria-park-city/"
+},
+{
+"n": "Waldorf Astoria Riviera Maya",
+"ville": "Puerto Morelos",
+"pays": "MEX",
+"lat": 20.952196,
+"lon": -86.836648,
+"url": "https://www.hilton.com/fr/hotels/cunwawa-waldorf-astoria-riviera-maya/"
+},
+{
+"n": "Waldorf Astoria Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.916124,
+"lon": 116.414047,
+"url": "https://www.hilton.com/fr/hotels/bjswawa-waldorf-astoria-beijing/"
+},
+{
+"n": "Waldorf Astoria Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.587229,
+"lon": 104.066362,
+"url": "https://www.hilton.com/fr/hotels/ctuwawa-waldorf-astoria-chengdu/"
+},
+{
+"n": "Waldorf Astoria Maldives Ithaafushi",
+"ville": "Male",
+"pays": "MDV",
+"lat": 4.014491,
+"lon": 73.394851,
+"url": "https://www.hilton.com/fr/hotels/mleonwa-waldorf-astoria-maldives-ithaafushi/"
+},
+{
+"n": "Waldorf Astoria Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.976932,
+"lon": -79.525126,
+"url": "https://www.hilton.com/fr/hotels/ptytpwa-waldorf-astoria-panama/"
+},
+{
+"n": "Waldorf Astoria Las Vegas",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.106113,
+"lon": -115.174042,
+"url": "https://www.hilton.com/fr/hotels/laswdwa-waldorf-astoria-las-vegas/"
+},
+{
+"n": "Waldorf Astoria Costa Rica Punta Cacique",
+"ville": "Guanacaste",
+"pays": "CRI",
+"lat": 10.571987,
+"lon": -85.697359,
+"url": "https://www.hilton.com/fr/hotels/lirguwa-waldorf-astoria-costa-rica-punta-cacique/"
+},
+{
+"n": "Waldorf Astoria Beverly Hills",
+"ville": "Beverly Hills",
+"pays": "USA",
+"lat": 34.066878,
+"lon": -118.41113,
+"url": "https://www.hilton.com/fr/hotels/laxwawa-waldorf-astoria-beverly-hills/"
+},
+{
+"n": "Waldorf Astoria Monarch Beach",
+"ville": "Dana Point",
+"pays": "USA",
+"lat": 33.4823,
+"lon": -117.715337,
+"url": "https://www.hilton.com/fr/hotels/snamowa-waldorf-astoria-monarch-beach/"
+},
+{
+"n": "Waldorf Astoria Shanghai on the Bund",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.233567,
+"lon": 121.49003,
+"url": "https://www.hilton.com/fr/hotels/shawawa-waldorf-astoria-shanghai-on-the-bund/"
+},
+{
+"n": "Waldorf Astoria Shanghai Qiantan",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.15895,
+"lon": 121.47378,
+"url": "https://www.hilton.com/fr/hotels/shaqtwa-waldorf-astoria-shanghai-qiantan/"
+},
+{
+"n": "Waldorf Astoria Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.742447,
+"lon": 100.540421,
+"url": "https://www.hilton.com/fr/hotels/bkkwawa-waldorf-astoria-bangkok/"
+},
+{
+"n": "Waldorf Astoria Los Cabos Pedregal",
+"ville": "Cabo San Lucas",
+"pays": "MEX",
+"lat": 22.874364,
+"lon": -109.912086,
+"url": "https://www.hilton.com/fr/hotels/sjdwawa-waldorf-astoria-los-cabos-pedregal/"
+},
+{
+"n": "Waldorf Astoria Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.703148,
+"lon": 135.491589,
+"url": "https://www.hilton.com/fr/hotels/osawawa-waldorf-astoria-osaka/"
+},
+{
+"n": "Waldorf Astoria Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.481788,
+"lon": 118.120262,
+"url": "https://www.hilton.com/fr/hotels/xmnwawa-waldorf-astoria-xiamen/"
+},
+{
+"n": "Waldorf Astoria Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.149774,
+"lon": 101.709938,
+"url": "https://www.hilton.com/fr/hotels/kulwawa-waldorf-astoria-kuala-lumpur/"
+},
+{
+"n": "Grand Wailea, A Waldorf Astoria Resort",
+"ville": "Wailea",
+"pays": "USA",
+"lat": 20.684615,
+"lon": -156.440895,
+"url": "https://www.hilton.com/fr/hotels/jhmgwwa-grand-wailea/"
+},
+{
+"n": "Ho'olei at Grand Wailea",
+"ville": "Wailea",
+"pays": "USA",
+"lat": 20.683082,
+"lon": -156.43873,
+"url": "https://www.hilton.com/fr/hotels/ogghowa-ho-olei-at-grand-wailea/"
+}
+]
+}
