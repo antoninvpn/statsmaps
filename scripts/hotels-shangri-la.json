@@ -1,0 +1,837 @@
+{
+"source": "shangri-la.com « Find a hotel », 17/12/2026 : marque Shangri-La seulement (Traders, Kerry et JEN laissés de côté, ainsi que les appartements et résidences de Jakarta, Singapour et Yangon). Positions et e-mails : fiche de chaque hôtel sur le site ; approchées pour The Silk Lakehouse (même adresse que Shangri-La Hangzhou) et Songtei Kyoto (ouverture début 2027). Années : Wikipédia ne donne que Singapour (1971).",
+"hotels": [
+{
+"n": "Shangri-La Phnom Penh",
+"ville": "Phnom Penh",
+"pays": "KHM",
+"lat": 11.552187,
+"lon": 104.938165,
+"url": "https://www.shangri-la.com/en/phnompenh/shangrila/",
+"mail": "phnompenh@shangri-la.com"
+},
+{
+"n": "Shangri-La Baotou",
+"ville": "Baotou",
+"pays": "CHN",
+"lat": 40.666267,
+"lon": 109.857371,
+"url": "https://www.shangri-la.com/en/baotou/shangrila/",
+"mail": "slbt@shangri-la.com"
+},
+{
+"n": "Shangri-La Beihai",
+"ville": "Beihai",
+"pays": "CHN",
+"lat": 21.496056,
+"lon": 109.140892,
+"url": "https://www.shangri-la.com/en/beihai/shangrila/",
+"mail": "beihai@shangri-la.com"
+},
+{
+"n": "Shangri-La Shougang Park, Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.921909,
+"lon": 116.156159,
+"url": "https://www.shangri-la.com/en/beijing/shangrilashougangpark/",
+"mail": "shougang@shangri-la.com"
+},
+{
+"n": "China World Hotel, Beijing, A Shangri-La Hotel",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.915548,
+"lon": 116.466054,
+"url": "https://www.shangri-la.com/en/beijing/chinaworld/",
+"mail": "cwh@shangri-la.com"
+},
+{
+"n": "China World Summit Wing, Beijing, A Shangri-La Hotel",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.917977,
+"lon": 116.46503,
+"url": "https://www.shangri-la.com/en/beijing/chinaworldsummitwing/",
+"mail": "cwsw@shangri-la.com"
+},
+{
+"n": "Shangri-La Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.95041,
+"lon": 116.314523,
+"url": "https://www.shangri-la.com/en/beijing/shangrila/",
+"mail": "beijing@shangri-la.com"
+},
+{
+"n": "Shangri-La Changchun",
+"ville": "Changchun",
+"pays": "CHN",
+"lat": 43.895528,
+"lon": 125.325005,
+"url": "https://www.shangri-la.com/en/changchun/shangrila/",
+"mail": "changchun@shangri-la.com"
+},
+{
+"n": "Shangri-La Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.648795,
+"lon": 104.09276,
+"url": "https://www.shangri-la.com/en/chengdu/shangrila/",
+"mail": "slcd@shangri-la.com"
+},
+{
+"n": "Shangri-La Dalian",
+"ville": "Dalian",
+"pays": "CHN",
+"lat": 38.931385,
+"lon": 121.660163,
+"url": "https://www.shangri-la.com/en/dalian/shangrila/",
+"mail": "slda@shangri-la.com"
+},
+{
+"n": "Shangri-La Fuzhou",
+"ville": "Fuzhou",
+"pays": "CHN",
+"lat": 26.080514,
+"lon": 119.312304,
+"url": "https://www.shangri-la.com/en/fuzhou/shangrila/",
+"mail": "slfz@shangri-la.com"
+},
+{
+"n": "Shangri-La Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.108666,
+"lon": 113.376647,
+"url": "https://www.shangri-la.com/en/guangzhou/shangrila/",
+"mail": "slpg@shangri-la.com"
+},
+{
+"n": "Shangri-La Guilin",
+"ville": "Guilin",
+"pays": "CHN",
+"lat": 25.301368,
+"lon": 110.313829,
+"url": "https://www.shangri-la.com/en/guilin/shangrila/",
+"mail": "slgl@shangri-la.com"
+},
+{
+"n": "Midtown Shangri-La, Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.265725,
+"lon": 120.168283,
+"url": "https://www.shangri-la.com/en/hangzhou/midtownshangrila/",
+"mail": "hangzhoumidtown@shangri-la.com"
+},
+{
+"n": "Shangri-La Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.258608,
+"lon": 120.143322,
+"url": "https://www.shangri-la.com/en/hangzhou/shangrila/",
+"mail": "hangzhou@shangri-la.com"
+},
+{
+"n": "The Silk Lakehouse, Shangri-La Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.2592,
+"lon": 120.1425,
+"url": "https://www.shangri-la.com/en/hangzhou/signatures/thesilklakehouse/",
+"mail": "hangzhou@shangri-la.com",
+"approx": true
+},
+{
+"n": "Shangri-La Harbin",
+"ville": "Harbin",
+"pays": "CHN",
+"lat": 45.770827,
+"lon": 126.601541,
+"url": "https://www.shangri-la.com/en/harbin/shangrila/",
+"mail": "harbin@shangri-la.com"
+},
+{
+"n": "Shangri-La Songbei, Harbin",
+"ville": "Harbin",
+"pays": "CHN",
+"lat": 45.808062,
+"lon": 126.561593,
+"url": "https://www.shangri-la.com/en/harbin/songbeishangrila/",
+"mail": "harbinsongbei@shangri-la.com"
+},
+{
+"n": "Shangri-La Hefei",
+"ville": "Hefei",
+"pays": "CHN",
+"lat": 31.886023,
+"lon": 117.275041,
+"url": "https://www.shangri-la.com/en/hefei/shangrila/",
+"mail": "hefei@shangri-la.com"
+},
+{
+"n": "Shangri-La Huhhot",
+"ville": "Hohhot",
+"pays": "CHN",
+"lat": 40.815892,
+"lon": 111.679154,
+"url": "https://www.shangri-la.com/en/huhhot/shangrila/",
+"mail": "slhh@shangri-la.com"
+},
+{
+"n": "Shangri-La Jinan",
+"ville": "Jinan",
+"pays": "CHN",
+"lat": 36.665691,
+"lon": 117.028808,
+"url": "https://www.shangri-la.com/en/jinan/shangrila/",
+"mail": "Jinan@shangri-la.com"
+},
+{
+"n": "Shangri-La Kunming",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 25.044773,
+"lon": 102.734369,
+"url": "https://www.shangri-la.com/en/kunming/shangrila/",
+"mail": "kunming@shangri-la.com"
+},
+{
+"n": "Shangri-La Lhasa",
+"ville": "Lhasa",
+"pays": "CHN",
+"lat": 29.656428,
+"lon": 91.108241,
+"url": "https://www.shangri-la.com/en/lhasa/shangrila/",
+"mail": "slls@shangri-la.com"
+},
+{
+"n": "Shangri-La Manzhouli",
+"ville": "Manzhouli",
+"pays": "CHN",
+"lat": 49.600194,
+"lon": 117.46333,
+"url": "https://www.shangri-la.com/en/manzhouli/shangrila/",
+"mail": "manzhouli@shangri-la.com"
+},
+{
+"n": "Shangri-La Nanchang",
+"ville": "Nanchang",
+"pays": "CHN",
+"lat": 28.6861,
+"lon": 115.865455,
+"url": "https://www.shangri-la.com/en/nanchang/shangrila/",
+"mail": "nanchang@shangri-la.com"
+},
+{
+"n": "Shangri-La Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.084566,
+"lon": 118.789288,
+"url": "https://www.shangri-la.com/en/nanjing/shangrila/",
+"mail": "nanjing@shangri-la.com"
+},
+{
+"n": "Shangri-La Nanning",
+"ville": "Nanning",
+"pays": "CHN",
+"lat": 22.818431,
+"lon": 108.401626,
+"url": "https://www.shangri-la.com/en/nanning/shangrila/",
+"mail": "nanning@shangri-la.com"
+},
+{
+"n": "Shangri-La Ningbo",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.873736,
+"lon": 121.568075,
+"url": "https://www.shangri-la.com/en/ningbo/shangrila/",
+"mail": "slnb@shangri-la.com"
+},
+{
+"n": "Shangri-La Putian",
+"ville": "Putian",
+"pays": "CHN",
+"lat": 25.47708,
+"lon": 119.029474,
+"url": "https://www.shangri-la.com/en/putian/shangrila/",
+"mail": "Putian@shangri-la.com"
+},
+{
+"n": "Shangri-La Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.071072,
+"lon": 120.3851,
+"url": "https://www.shangri-la.com/en/qingdao/shangrila/",
+"mail": "slq@shangri-la.com"
+},
+{
+"n": "Shangri-La Qinhuangdao",
+"ville": "Qinhuangdao",
+"pays": "CHN",
+"lat": 39.909068,
+"lon": 119.562747,
+"url": "https://www.shangri-la.com/en/qinhuangdao/shangrila/",
+"mail": "qinhuangdao@shangri-la.com"
+},
+{
+"n": "Shangri-La Qufu",
+"ville": "Qufu",
+"pays": "CHN",
+"lat": 35.58761,
+"lon": 116.996781,
+"url": "https://www.shangri-la.com/en/qufu/shangrila/",
+"mail": "slqf@shangri-la.com"
+},
+{
+"n": "Shangri-La Sanya",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.356158,
+"lon": 109.748936,
+"url": "https://www.shangri-la.com/en/sanya/shangrilasanya/",
+"mail": "Sanya@shangri-la.com"
+},
+{
+"n": "Jing An Shangri-La, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.229402,
+"lon": 121.456894,
+"url": "https://www.shangri-la.com/en/shanghai/jinganshangrila/",
+"mail": "shanghaijingan@shangri-la.com"
+},
+{
+"n": "Pudong Shangri-La, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.2415,
+"lon": 121.506232,
+"url": "https://www.shangri-la.com/en/shanghai/pudongshangrila/",
+"mail": "shanghaipudong@shangri-la.com"
+},
+{
+"n": "Shangri-La Hongqiao Airport, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.202328,
+"lon": 121.334367,
+"url": "https://www.shangri-la.com/en/shanghai/shangrilahongqiaoairport/",
+"mail": "shanghaihongqiao@shangri-la.com"
+},
+{
+"n": "Shangri-La Qiantan, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.15723,
+"lon": 121.487842,
+"url": "https://www.shangri-la.com/en/shanghai/qiantanshangrila/",
+"mail": "shanghaiqiantan@shangri-la.com"
+},
+{
+"n": "Shangri-La Shenyang",
+"ville": "Shenyang",
+"pays": "CHN",
+"lat": 41.783381,
+"lon": 123.443394,
+"url": "https://www.shangri-la.com/en/shenyang/shangrila/",
+"mail": "slsh@shangri-la.com"
+},
+{
+"n": "Futian Shangri-La, Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.541965,
+"lon": 114.064204,
+"url": "https://www.shangri-la.com/en/shenzhen/futianshangrila/",
+"mail": "shenzhenfutian@shangri-la.com"
+},
+{
+"n": "Shangri-La Nanshan, Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.530327,
+"lon": 113.977011,
+"url": "https://www.shangri-la.com/en/shenzhen/nanshanshangrila/",
+"mail": "shenzhennanshan@shangri-la.com"
+},
+{
+"n": "Shangri-La Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.539926,
+"lon": 114.12476,
+"url": "https://www.shangri-la.com/en/shenzhen/shangrila/",
+"mail": "slz@shangri-la.com"
+},
+{
+"n": "Shangri-La Yuanqu, Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.330752,
+"lon": 120.721864,
+"url": "https://www.shangri-la.com/en/suzhou/jinjilakeshangrila/",
+"mail": "suzhouyuanqu@shangri-la.com"
+},
+{
+"n": "Shangri-La Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.298243,
+"lon": 120.56534,
+"url": "https://www.shangri-la.com/en/suzhou/shangrila/",
+"mail": "suzhou@shangri-la.com"
+},
+{
+"n": "Shangri-La Tangshan",
+"ville": "Tangshan",
+"pays": "CHN",
+"lat": 39.656118,
+"lon": 118.153849,
+"url": "https://www.shangri-la.com/en/tangshan/shangrila/",
+"mail": "slts@shangri-la.com"
+},
+{
+"n": "Shangri-La Tianjin",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.132368,
+"lon": 117.222412,
+"url": "https://www.shangri-la.com/en/tianjin/shangrila/",
+"mail": "sltj@shangri-la.com"
+},
+{
+"n": "Shangri-La Wenzhou",
+"ville": "Wenzhou",
+"pays": "CHN",
+"lat": 28.021063,
+"lon": 120.72988,
+"url": "https://www.shangri-la.com/en/wenzhou/shangrila/",
+"mail": "wenzhou@shangri-la.com"
+},
+{
+"n": "Shangri-La Wuhan",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.608522,
+"lon": 114.289648,
+"url": "https://www.shangri-la.com/en/wuhan/shangrila/",
+"mail": "wuhan@shangri-la.com"
+},
+{
+"n": "Shangri-La Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.490492,
+"lon": 118.196093,
+"url": "https://www.shangri-la.com/en/xiamen/shangrila/",
+"mail": "xiamen@shangri-la.com"
+},
+{
+"n": "Shangri-La Xian",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.23898,
+"lon": 108.904073,
+"url": "https://www.shangri-la.com/en/xian/shangrila/",
+"mail": "slxn@shangri-la.com"
+},
+{
+"n": "Shangri-La Yangzhou",
+"ville": "Yangzhou",
+"pays": "CHN",
+"lat": 32.396602,
+"lon": 119.375232,
+"url": "https://www.shangri-la.com/en/yangzhou/shangrila/",
+"mail": "slyz@shangri-la.com"
+},
+{
+"n": "Shangri-La Yiwu",
+"ville": "Yiwu",
+"pays": "CHN",
+"lat": 29.33174,
+"lon": 120.113062,
+"url": "https://www.shangri-la.com/en/yiwu/shangrila/",
+"mail": "yiwu@shangri-la.com"
+},
+{
+"n": "Shangri-La Resort, Shangri-La",
+"ville": "Shangri-La",
+"pays": "CHN",
+"lat": 27.829379,
+"lon": 99.712394,
+"url": "https://www.shangri-la.com/en/yunnan/shangrila/",
+"mail": "Reservations.SLDQ@shangri-la.com"
+},
+{
+"n": "Shangri-La Zhoushan",
+"ville": "Zhoushan",
+"pays": "CHN",
+"lat": 29.985737,
+"lon": 122.209194,
+"url": "https://www.shangri-la.com/en/zhoushan/shangrila/",
+"mail": "slzo@shangri-la.com"
+},
+{
+"n": "Kowloon Shangri-La, Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.300037,
+"lon": 114.188452,
+"url": "https://www.shangri-la.com/en/hongkong/kowloonshangrila/",
+"mail": "kowloon@shangri-la.com"
+},
+{
+"n": "Island Shangri-La, Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.280184,
+"lon": 114.175851,
+"url": "https://www.shangri-la.com/en/hongkong/islandshangrila/",
+"mail": "hongkong@shangri-la.com"
+},
+{
+"n": "Shangri-La Far Eastern, Tainan",
+"ville": "Tainan",
+"pays": "TWN",
+"lat": 22.996462,
+"lon": 120.214366,
+"url": "https://www.shangri-la.com/en/tainan/fareasternplazashangrila/",
+"mail": "sltn@shangri-la.com"
+},
+{
+"n": "Shangri-La Far Eastern, Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.026265,
+"lon": 121.54956,
+"url": "https://www.shangri-la.com/en/taipei/fareasternplazashangrila/",
+"mail": "Taipei@shangri-la.com"
+},
+{
+"n": "Shangri-La Eros New Delhi",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.621202,
+"lon": 77.218179,
+"url": "https://www.shangri-la.com/en/newdelhi/erosshangrila/",
+"mail": "slnd@shangri-la.com"
+},
+{
+"n": "Shangri-La Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.202521,
+"lon": 106.818746,
+"url": "https://www.shangri-la.com/en/jakarta/shangrila/",
+"mail": "slj@shangri-la.com"
+},
+{
+"n": "Shangri-La Surabaya",
+"ville": "Surabaya",
+"pays": "IDN",
+"lat": -7.290886,
+"lon": 112.715486,
+"url": "https://www.shangri-la.com/en/surabaya/shangrila/",
+"mail": "sur@shangri-la.com"
+},
+{
+"n": "Shangri-La Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.682903,
+"lon": 139.769439,
+"url": "https://www.shangri-la.com/en/tokyo/shangrila/",
+"mail": "tokyo@shangri-la.com"
+},
+{
+"n": "Shangri-La Tanjung Aru, Kota Kinabalu",
+"ville": "Kota Kinabalu",
+"pays": "MYS",
+"lat": 5.956001,
+"lon": 116.041301,
+"url": "https://www.shangri-la.com/en/kotakinabalu/tanjungaruresort/",
+"mail": "kotakinabalu@shangri-la.com"
+},
+{
+"n": "Shangri-La Rasa Ria, Kota Kinabalu",
+"ville": "Kota Kinabalu",
+"pays": "MYS",
+"lat": 6.153927,
+"lon": 116.148166,
+"url": "https://www.shangri-la.com/en/kotakinabalu/rasariaresort/",
+"mail": "malaysiarasaria@shangri-la.com"
+},
+{
+"n": "Shangri-La Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.154123,
+"lon": 101.706325,
+"url": "https://www.shangri-la.com/en/kualalumpur/shangrila/",
+"mail": "kualalumpur@shangri-la.com"
+},
+{
+"n": "Shangri-La Golden Sands, Penang",
+"ville": "Penang",
+"pays": "MYS",
+"lat": 5.476864,
+"lon": 100.251734,
+"url": "https://www.shangri-la.com/en/penang/goldensandsresort/",
+"mail": "penanggoldensands@shangri-la.com"
+},
+{
+"n": "Shangri-La Rasa Sayang, Penang",
+"ville": "Penang",
+"pays": "MYS",
+"lat": 5.479523,
+"lon": 100.25475,
+"url": "https://www.shangri-la.com/en/penang/rasasayangresort/",
+"mail": "penangrasasayang@shangri-la.com"
+},
+{
+"n": "Shangri-La Villingili, Maldives",
+"ville": "Addu Atoll",
+"pays": "MDV",
+"lat": -0.675836,
+"lon": 73.19478,
+"url": "https://www.shangri-la.com/en/male/villingiliresort/",
+"mail": "slmd@shangri-la.com"
+},
+{
+"n": "Shangri-La Ulaanbaatar",
+"ville": "Ulaanbaatar",
+"pays": "MNG",
+"lat": 47.913169,
+"lon": 106.920231,
+"url": "https://www.shangri-la.com/en/ulaanbaatar/shangrila/",
+"mail": "slub@shangri-la.com"
+},
+{
+"n": "Sule Shangri-La, Yangon",
+"ville": "Yangon",
+"pays": "MMR",
+"lat": 16.77906,
+"lon": 96.158401,
+"url": "https://www.shangri-la.com/en/yangon/suleshangrila/",
+"mail": "yangon@shangri-la.com"
+},
+{
+"n": "Shangri-La Boracay",
+"ville": "Boracay",
+"pays": "PHL",
+"lat": 11.987741,
+"lon": 121.906176,
+"url": "https://www.shangri-la.com/en/boracay/boracayresort/",
+"mail": "boracay@shangri-la.com"
+},
+{
+"n": "Shangri-La Mactan, Cebu",
+"ville": "Cebu",
+"pays": "PHL",
+"lat": 10.308238,
+"lon": 124.019446,
+"url": "https://www.shangri-la.com/en/cebu/mactanresort/",
+"mail": "Mactan@shangri-la.com"
+},
+{
+"n": "Edsa Shangri-La, Manila",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.581788,
+"lon": 121.056825,
+"url": "https://www.shangri-la.com/en/manila/edsashangrila/",
+"mail": "manilaedsa@shangri-la.com"
+},
+{
+"n": "Shangri-La The Fort, Manila",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.552697,
+"lon": 121.04717,
+"url": "https://www.shangri-la.com/en/manila/shangrilaatthefort/",
+"mail": "manilafort@shangri-la.com"
+},
+{
+"n": "Makati Shangri-La, Manila",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.55399,
+"lon": 121.024758,
+"url": "https://www.shangri-la.com/en/manila/makatishangrila/",
+"mail": "makati@shangri-la.com"
+},
+{
+"n": "Shangri-La Rasa Sentosa, Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.257588,
+"lon": 103.809731,
+"url": "https://www.shangri-la.com/en/singapore/rasasentosaresort/",
+"mail": "sen@shangri-la.com"
+},
+{
+"n": "Shangri-La Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.310917,
+"lon": 103.826793,
+"url": "https://www.shangri-la.com/en/singapore/shangrila/",
+"mail": "singapore@shangri-la.com",
+"a": 1971
+},
+{
+"n": "Shangri-La Colombo",
+"ville": "Colombo",
+"pays": "LKA",
+"lat": 6.927696,
+"lon": 79.844642,
+"url": "https://www.shangri-la.com/en/colombo/shangrila/",
+"mail": "slcb@shangri-la.com"
+},
+{
+"n": "Shangri-La Hambantota",
+"ville": "Hambantota",
+"pays": "LKA",
+"lat": 6.112341,
+"lon": 81.063859,
+"url": "https://www.shangri-la.com/en/hambantota/shangrila/",
+"mail": "slht@shangri-la.com"
+},
+{
+"n": "Shangri-La Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.721216,
+"lon": 100.514037,
+"url": "https://www.shangri-la.com/en/bangkok/shangrila/",
+"mail": "bangkok@shangri-la.com"
+},
+{
+"n": "Shangri-La Chiang Mai",
+"ville": "Chiang Mai",
+"pays": "THA",
+"lat": 18.778766,
+"lon": 99.000322,
+"url": "https://www.shangri-la.com/en/chiangmai/shangrila/",
+"mail": "chiangmai@shangri-la.com"
+},
+{
+"n": "Shangri-La Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.62307,
+"lon": 39.108374,
+"url": "https://www.shangri-la.com/en/jeddah/shangrila/",
+"mail": "jeddah@shangri-la.com"
+},
+{
+"n": "Shangri-La Qaryat Al Beri, Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.40689,
+"lon": 54.490749,
+"url": "https://www.shangri-la.com/en/abudhabi/shangrila/",
+"mail": "abudhabi@shangri-la.com"
+},
+{
+"n": "Shangri-La Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.208068,
+"lon": 55.272076,
+"url": "https://www.shangri-la.com/en/dubai/shangrila/",
+"mail": "sldb@shangri-la.com"
+},
+{
+"n": "Shangri-La Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.86389,
+"lon": 2.29339,
+"url": "https://www.shangri-la.com/en/paris/shangrila/",
+"mail": "paris@shangri-la.com"
+},
+{
+"n": "Shangri-La Bosphorus, Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.041374,
+"lon": 29.004881,
+"url": "https://www.shangri-la.com/en/istanbul/shangrila/",
+"mail": "slib@shangri-la.com"
+},
+{
+"n": "Shangri-La The Shard, London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.504571,
+"lon": -0.086796,
+"url": "https://www.shangri-la.com/en/london/shangrila/",
+"mail": "london@shangri-la.com"
+},
+{
+"n": "Shangri-La Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.649221,
+"lon": -79.386203,
+"url": "https://www.shangri-la.com/en/toronto/shangrila/",
+"mail": "slto@shangri-la.com"
+},
+{
+"n": "Shangri-La The Marina, Cairns",
+"ville": "Cairns",
+"pays": "AUS",
+"lat": -16.920153,
+"lon": 145.780463,
+"url": "https://www.shangri-la.com/en/cairns/shangrila/",
+"mail": "slmc@shangri-la.com"
+},
+{
+"n": "Shangri-La Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.861281,
+"lon": 151.206642,
+"url": "https://www.shangri-la.com/en/sydney/shangrila/",
+"mail": "sydney@shangri-la.com"
+},
+{
+"n": "Shangri-La Yanuca Island, Fiji",
+"ville": "Yanuca Island",
+"pays": "FJI",
+"lat": -18.13986,
+"lon": 177.420735,
+"url": "https://www.shangri-la.com/en/yanucaisland/fijianresort/",
+"mail": "fij@shangri-la.com"
+},
+{
+"n": "Shangri-La Le Touessrok, Mauritius",
+"ville": "Trou d'Eau Douce",
+"pays": "MUS",
+"lat": -20.251688,
+"lon": 57.797469,
+"url": "https://www.shangri-la.com/en/mauritius/shangrila/",
+"mail": "mauritius@shangri-la.com"
+},
+{
+"n": "Songtei Kyoto, Shangri-La Signatures",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.0142,
+"lon": 135.748,
+"url": "https://www.shangri-la.com/en/kyoto/signatures/songtei/",
+"e": "chantier",
+"a": 2027,
+"approx": true
+}
+]
+}

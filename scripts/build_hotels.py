@@ -186,6 +186,12 @@ SIX_SENSES = os.path.join(RACINE, "scripts", "hotels-six-senses.json")
 # (e-mails). Les entrées cachées du site sont laissées de côté.
 ROSEWOOD = os.path.join(RACINE, "scripts", "hotels-rosewood.json")
 
+# SHANGRI-LA (ajouté le 17/12/2026) : 91 hôtels ouverts et 1 en construction
+# (Songtei Kyoto), avec position et e-mail lus sur la fiche de chaque hôtel
+# (shangri-la.com). Marque Shangri-La seulement : Traders, Kerry et JEN, ainsi
+# que les appartements et résidences, sont laissés de côté.
+SHANGRI_LA = os.path.join(RACINE, "scripts", "hotels-shangri-la.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -240,11 +246,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Ulaanbaatar": "Oulan-Bator", "Addu Atoll": "Atoll d'Addu", "Yanuca Island": "Île Yanuca", "Taipei": "Taipei",
     "Shura Island": "Île Shura", "Haa Alif Atoll": "Atoll Haa Alif",
     "Malolo Island": "Île Malolo", "Félicité Island": "Île Félicité", "Lhaviyani Atoll": "Atoll Lhaviyani", "Laamu Atoll": "Atoll Laamu", "Ko Samui": "Koh Samui", "Ko Yao Noi": "Koh Yao Noi", "Con Dao": "Côn Đảo",
     "Krakow": "Cracovie", "Corfu": "Corfou", "Cusco": "Cuzco", "Tbilisi": "Tbilissi", "Yerevan": "Erevan", "Addis Ababa": "Addis-Abeba", "Santorini": "Santorin", "Salzburg": "Salzbourg", "Zakynthos": "Zante", "Chania": "La Canée", "Palma de Mallorca": "Palma de Majorque", "San Sebastian": "Saint-Sébastien",
