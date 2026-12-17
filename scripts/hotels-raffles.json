@@ -1,0 +1,326 @@
+{
+"source": "raffles.com (liste « Hôtels et resorts » et « Ouverture prochaine »), 17/12/2026 ; positions : OpenStreetMap ; années : Wikipédia (Raffles Hotels & Resorts) et sites des hôtels",
+"hotels": [
+{
+"n": "Raffles Europejski Warsaw",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.241902,
+"lon": 21.01462,
+"url": "https://www.raffles.com/fr/warsaw/",
+"a": 1857,
+"mail": "warsaw@raffles.com"
+},
+{
+"n": "Raffles Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.066486,
+"lon": 29.018037,
+"url": "https://www.raffles.com/fr/istanbul/",
+"a": 2014,
+"approx": true,
+"mail": "reservation.istanbul@raffles.com"
+},
+{
+"n": "Le Royal Monceau – Raffles Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.875549,
+"lon": 2.29986,
+"url": "https://www.raffles.com/fr/paris/",
+"a": 1928,
+"mail": "paris@raffles.com"
+},
+{
+"n": "Raffles London at The OWO",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.505538,
+"lon": -0.126173,
+"url": "https://www.raffles.com/fr/london/",
+"a": 2023,
+"mail": "london@raffles.com"
+},
+{
+"n": "Raffles Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.510117,
+"lon": 113.937853,
+"url": "https://www.raffles.com/fr/shenzhen/",
+"a": 2021,
+"approx": true,
+"mail": "shenzhen@raffles.com"
+},
+{
+"n": "Raffles Hainan Clear Water Bay",
+"ville": "Hainan",
+"pays": "CHN",
+"lat": 18.397519,
+"lon": 109.862125,
+"url": "https://www.raffles.com/fr/hainan/",
+"a": 2013,
+"mail": "hainan@raffles.com"
+},
+{
+"n": "Raffles at Galaxy Macau",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.148868,
+"lon": 113.555164,
+"url": "https://www.raffles.com/fr/macau/",
+"a": 2023,
+"mail": "info@rafflesmacau.com"
+},
+{
+"n": "Raffles Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.294682,
+"lon": 103.854641,
+"url": "https://www.raffles.com/fr/singapore/",
+"a": 1887,
+"mail": "singapore@raffles.com"
+},
+{
+"n": "Raffles Sentosa Singapore",
+"ville": "Sentosa",
+"pays": "SGP",
+"lat": 1.247135,
+"lon": 103.826472,
+"url": "https://www.raffles.com/fr/sentosa/",
+"a": 2025
+},
+{
+"n": "Raffles Hotel Le Royal",
+"ville": "Phnom Penh",
+"pays": "KHM",
+"lat": 11.576257,
+"lon": 104.918365,
+"url": "https://www.raffles.com/fr/phnom-penh/",
+"a": 1929,
+"mail": "bookus.phnompenh@raffles.com"
+},
+{
+"n": "Raffles Grand Hotel d’Angkor",
+"ville": "Siem Reap",
+"pays": "KHM",
+"lat": 13.364362,
+"lon": 103.859801,
+"url": "https://www.raffles.com/fr/siem-reap/",
+"a": 1932,
+"mail": "bookus.siemreap@raffles.com"
+},
+{
+"n": "Raffles Makati",
+"ville": "Makati",
+"pays": "PHL",
+"lat": 14.550632,
+"lon": 121.023141,
+"url": "https://www.raffles.com/fr/makati/",
+"a": 2012,
+"mail": "makati@raffles.com"
+},
+{
+"n": "Raffles Udaipur",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.573138,
+"lon": 73.810985,
+"url": "https://www.raffles.com/fr/udaipur/",
+"a": 2021,
+"mail": "udaipur@raffles.com"
+},
+{
+"n": "Raffles Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 27.042079,
+"lon": 75.894263,
+"url": "https://www.raffles.com/fr/jaipur/",
+"a": 2024,
+"approx": true,
+"mail": "reservations.jaipur@raffles.com"
+},
+{
+"n": "Raffles Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.224151,
+"lon": 106.823932,
+"url": "https://www.raffles.com/fr/jakarta/",
+"a": 2015,
+"mail": "jakarta@raffles.com"
+},
+{
+"n": "Raffles Bali",
+"ville": "Jimbaran",
+"pays": "IDN",
+"lat": -8.788696,
+"lon": 115.156925,
+"url": "https://www.raffles.com/fr/bali/",
+"a": 2020,
+"approx": true,
+"mail": "bali@raffles.com"
+},
+{
+"n": "Raffles Seychelles",
+"ville": "Praslin",
+"pays": "SYC",
+"lat": -4.307514,
+"lon": 55.717119,
+"url": "https://www.raffles.com/fr/seychelles/",
+"a": 2011,
+"mail": "praslin@raffles.com"
+},
+{
+"n": "Raffles Doha",
+"ville": "Lusail",
+"pays": "QAT",
+"lat": 25.390062,
+"lon": 51.531766,
+"url": "https://www.raffles.com/fr/doha/",
+"a": 2022,
+"mail": "info.doha@raffles.com"
+},
+{
+"n": "Raffles Makkah Palace",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.419224,
+"lon": 39.824979,
+"url": "https://www.raffles.com/fr/makkah/",
+"a": 2010,
+"mail": "bookus.makkah@raffles.com"
+},
+{
+"n": "Raffles Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.57466,
+"lon": 39.11058,
+"url": "https://www.raffles.com/fr/jeddah/",
+"a": 2026,
+"mail": "raffles.jeddah@raffles.com"
+},
+{
+"n": "Raffles The Red Sea",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.501995,
+"lon": 36.960304,
+"url": "https://www.raffles.com/fr/the-red-sea/",
+"a": 2026,
+"approx": true,
+"mail": "raffles.theredsea@raffles.com"
+},
+{
+"n": "Raffles Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.22793,
+"lon": 55.320481,
+"url": "https://www.raffles.com/fr/dubai/",
+"a": 2007,
+"mail": "dubai@raffles.com"
+},
+{
+"n": "Raffles The Palm Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.110424,
+"lon": 55.109205,
+"url": "https://www.raffles.com/fr/thepalm-dubai/",
+"a": 2021,
+"approx": true,
+"mail": "info.thepalm@raffles.com"
+},
+{
+"n": "Raffles Al Areen Palace Bahrain",
+"ville": "Al Areen",
+"pays": "BHR",
+"lat": 26.003276,
+"lon": 50.517575,
+"url": "https://www.raffles.com/fr/bahrain/",
+"a": 2023,
+"mail": "reservations.bahrain@raffles.com"
+},
+{
+"n": "Raffles Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.348428,
+"lon": -71.075014,
+"url": "https://www.raffles.com/fr/boston/",
+"a": 2023,
+"mail": "boston@raffles.com"
+},
+{
+"n": "Raffles Diriyah",
+"ville": "Diriyah",
+"pays": "SAU",
+"lat": 24.7336,
+"lon": 46.5725,
+"url": "https://www.raffles.com/fr/opening-soon/",
+"a": 2027,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Raffles Courchevel",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.4153,
+"lon": 6.6347,
+"url": "https://www.raffles.com/fr/opening-soon/",
+"a": 2028,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Raffles Lake Como",
+"ville": "Lake Como",
+"pays": "ITA",
+"lat": 45.9851,
+"lon": 9.2581,
+"url": "https://www.raffles.com/fr/opening-soon/",
+"a": 2027,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Raffles Ranthambore",
+"ville": "Sawai Madhopur",
+"pays": "IND",
+"lat": 26.0173,
+"lon": 76.3523,
+"url": "https://www.raffles.com/fr/opening-soon/",
+"a": 2027,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Raffles Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.6812,
+"lon": 139.7671,
+"url": "https://www.raffles.com/fr/opening-soon/",
+"a": 2028,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Raffles Estera East Cape",
+"ville": "East Cape",
+"pays": "MEX",
+"lat": 23.45,
+"lon": -109.43,
+"url": "https://www.raffles.com/fr/opening-soon/",
+"a": 2029,
+"e": "chantier",
+"approx": true
+}
+]
+}

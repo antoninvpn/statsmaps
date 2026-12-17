@@ -171,7 +171,15 @@ RITZ_CARLTON = os.path.join(RACINE, "scripts", "hotels-ritz-carlton.json")
 TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
 
 # Les marques dont la liste est dans un fichier à part.
-LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ)]
+# RAFFLES (ajouté le 17/12/2026) : 25 hôtels ouverts et 6 annoncés, d'après
+# raffles.com, dans scripts/hotels-raffles.json. Le site ne donne pas de
+# positions : elles viennent d'OpenStreetMap (approximatives quand l'hôtel
+# n'y est pas). Années : le tableau de Wikipédia, ou l'année d'origine des
+# hôtels historiques (Singapour 1887, Varsovie 1857…).
+RAFFLES = os.path.join(RACINE, "scripts", "hotels-raffles.json")
+
+# Les marques dont la liste est dans un fichier à part.
+LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -191,6 +199,8 @@ VILLES_FR = {
     "Kanha National Park": "Parc national de Kanha",
     "Panna National Park": "Parc national de Panna",
     "Jim Corbett National Park": "Parc national Jim Corbett",
+    "Warsaw": "Varsovie", "Mecca": "La Mecque", "Lake Como": "Lac de Côme",
+    "Siem Reap": "Siem Reap", "Phnom Penh": "Phnom Penh", "East Cape": "East Cape",
 }
 
 # Les noms de villes écrits à la française dans la liste ci-dessus, et leur
@@ -242,7 +252,7 @@ def main():
                     "id": creneau(r["n"]),
                     "n": r["n"],
                     "m": marque,
-                    "e": OUVERT,
+                    "e": r.get("e", OUVERT),
                     "v": {"fr": VILLES_FR.get(r["ville"], r["ville"]), "en": r["ville"]} if r["ville"] else None,
                     "iso": r["pays"],
                     "lat": r["lat"],

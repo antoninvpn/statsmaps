@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles"];
   var CHAINES = {
     /* Les propriétaires, entre parenthèses et dans l'ordre : Aman et Janu
        appartiennent au groupe Aman, lui-même à Vladislav Doronin. Belmond :
@@ -49,6 +49,8 @@
             proprio: [["🇺🇸", "Marriott International"]] },
     taj: { nom: "Taj", chaine: "Taj Hotels", d: "🇮🇳",
            proprio: [["🇮🇳", "Indian Hotels Company Limited"], ["🇮🇳", "Tata Group"]] },
+    /* Née à Singapour (le Raffles Hotel), filiale du groupe français Accor. */
+    raffles: { nom: "Raffles", d: "🇸🇬", proprio: [["🇫🇷", "Accor"]] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
@@ -227,7 +229,7 @@
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
        toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
-    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" ? H - 2 * marge - 6
+    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" ? H - 2 * marge - 6
               : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
@@ -637,7 +639,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
