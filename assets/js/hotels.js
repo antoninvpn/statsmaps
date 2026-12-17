@@ -36,7 +36,17 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "independant"];
+  /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
+     propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
+  var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon"];
+  function logoDe(h) { return h.l || h.m; }
+  function nomDeLaChaine(m) {
+    return m === "independant" ? t("hotels_independant") : (CHAINES[m].chaine || CHAINES[m].nom);
+  }
+  function nomDuProprio(nom) {
+    return typeof nom === "string" ? nom : (nom[langue] || nom.en);
+  }
   var CHAINES = {
     /* Les propriétaires, entre parenthèses et dans l'ordre : Aman et Janu
        appartiennent au groupe Aman, lui-même à Vladislav Doronin. Belmond :
@@ -69,6 +79,7 @@
     /* Marque de Marriott, comme The Ritz-Carlton (Antonin, 17/12/2026). */
     luxurycollection: { nom: "The Luxury Collection", d: "🇺🇸", proprio: [["🇺🇸", "Marriott International"]] },
     sixsenses: { nom: "Six Senses", d: "🇬🇧", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
+    independant: { nom: "Indépendant", d: "", proprio: [] },
   };
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
@@ -250,7 +261,7 @@
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
        toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
-    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" ? H - 2 * marge - 6
+    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "ritzparis" || marque === "ritzlondon" ? H - 2 * marge - 6
               : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
@@ -296,7 +307,7 @@
   }
 
   function ajouterImages() {
-    MARQUES.forEach(function (marque) {
+    MARQUES.filter(function (m) { return m !== "independant"; }).concat(LOGOS_INDEPENDANTS).forEach(function (marque) {
       [false, true].forEach(function (chantier) {
         var id = "hotel-" + marque + (chantier ? "-chantier" : "");
         if (!carte.hasImage(id)) carte.addImage(id, dessinerTuile(marque, chantier), { pixelRatio: 2 });
@@ -314,7 +325,7 @@
           type: "Feature",
           properties: {
             id: h.id,
-            image: "hotel-" + h.m + (h.e === "chantier" ? "-chantier" : ""),
+            image: "hotel-" + logoDe(h) + (h.e === "chantier" ? "-chantier" : ""),
             /* Les hôtels ouverts passent devant ceux en construction. */
             ordre: h.e === "chantier" ? 1 : 0,
           },
@@ -483,20 +494,21 @@
     var lieu = [villeDe(h), nomDuPays(h.iso)].filter(Boolean).join(", ");
     var html = '<div class="bulle-hotel">' +
       '<div class="bulle-hotel__entete">' +
-        '<img class="bulle-hotel__logo bulle-hotel__logo--' + h.m + '" src="' + fichierDuLogo(h.m) +
-          '" alt="' + CHAINES[h.m].nom + '">' +
+        '<img class="bulle-hotel__logo bulle-hotel__logo--' + logoDe(h) + '" src="' + fichierDuLogo(logoDe(h)) +
+          '" alt="' + echapper(h.l ? h.n : CHAINES[h.m].nom) + '">' +
         '<div><div class="bulle-hotel__nom">' + echapper(h.n) + '</div>' +
         '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
           drapeauDuPays(h.iso) + '</span> ' + echapper(lieu) + '</div></div>' +
       '</div>' +
       /* La chaîne, suisse (siège à Baar), et son propriétaire entre
          parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
-      '<div class="bulle-hotel__chaine">' + echapper(t("hotels_chaine")) + " " +
-        drapeauImage(CHAINES[h.m].d) + echapper(CHAINES[h.m].chaine || CHAINES[h.m].nom) +
-        ' <span class="bulle-hotel__groupe">(' + CHAINES[h.m].proprio.map(function (p, i) {
+      /* Un hôtel indépendant : son nom puis son propriétaire, « Ritz Paris (🇪🇬 Famille Al-Fayed) ». */
+      '<div class="bulle-hotel__chaine">' + (h.m === "independant" ? echapper(h.n) :
+        echapper(t("hotels_chaine")) + " " + drapeauImage(CHAINES[h.m].d) + echapper(nomDeLaChaine(h.m))) +
+        ' <span class="bulle-hotel__groupe">(' + (h.p || CHAINES[h.m].proprio).map(function (p, i) {
           var part = p[2] ? p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ") : "";
           var avant = i === 0 ? "" : (p[2] ? " " + t("hotels_et") + " " : ", ");
-          return avant + echapper(part) + drapeauImage(p[0]) + echapper(p[1]);
+          return avant + echapper(part) + drapeauImage(p[0]) + echapper(nomDuProprio(p[1]));
         }).join("") + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
         echapper(etatDe(h)) +
@@ -602,8 +614,9 @@
       var nb = donnees.hotels.filter(function (h) { return h.m === m; }).length;
       var li = document.createElement("li");
       li.innerHTML = '<label><input type="checkbox"' + (chainesCachees[m] ? "" : " checked") + '>' +
-        '<img class="ligne-hotel__logo ligne-hotel__logo--' + m + '" src="' + fichierDuLogo(m) + '" alt="">' +
-        '<span class="choix-chaines__nom">' + drapeauImage(CHAINES[m].d) + echapper(CHAINES[m].chaine || CHAINES[m].nom) + '</span>' +
+        (m === "independant" ? '<span class="ligne-hotel__logo"></span>'
+          : '<img class="ligne-hotel__logo ligne-hotel__logo--' + m + '" src="' + fichierDuLogo(m) + '" alt="">') +
+        '<span class="choix-chaines__nom">' + drapeauImage(CHAINES[m].d) + echapper(nomDeLaChaine(m)) + '</span>' +
         '<span class="choix-chaines__nb">' + nb + '</span></label>';
       li.querySelector("input").addEventListener("change", function (e) {
         chainesCachees[m] = !e.target.checked;
@@ -660,8 +673,8 @@
     var etat = h.e === "chantier" ? (h.a ? String(h.a) : t("hotels_bientot"))
              : h.e === "reouverture" ? t("hotels_reouverture_court") : "";
     li.innerHTML =
-      '<img class="ligne-hotel__logo ligne-hotel__logo--' + h.m +
-        (h.e === "chantier" ? " est-chantier" : "") + '" src="' + fichierDuLogo(h.m) +
+      '<img class="ligne-hotel__logo ligne-hotel__logo--' + logoDe(h) +
+        (h.e === "chantier" ? " est-chantier" : "") + '" src="' + fichierDuLogo(logoDe(h)) +
         '" alt="">' +
       '<span class="nom">' + echapper(h.n) +
         (villeDe(h) ? '<small>' + echapper(villeDe(h)) + '</small>' : "") + '</span>' +
@@ -701,7 +714,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("ritzparis"), chargerLogo("ritzlondon")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

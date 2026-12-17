@@ -179,6 +179,11 @@ TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
 # approchée. Les résidences privées seules sont laissées de côté.
 SIX_SENSES = os.path.join(RACINE, "scripts", "hotels-six-senses.json")
 
+# HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
+# Ritz London (sans lien avec Ritz-Carlton). Chacun a son logo (« l ») et ses
+# propriétaires (« p ») ; sur la carte, ils sont rangés sous « Indépendant ».
+INDEPENDANTS = os.path.join(RACINE, "scripts", "hotels-independants.json")
+
 # Les marques dont la liste est dans un fichier à part.
 # RAFFLES (ajouté le 17/12/2026) : 25 hôtels ouverts et 6 annoncés, d'après
 # raffles.com, dans scripts/hotels-raffles.json. Le site ne donne pas de
@@ -227,7 +232,7 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES)]
+          ("sixsenses", SIX_SENSES), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -318,7 +323,7 @@ def main():
                     "lon": r["lon"],
                     "url": r["url"],
                 }
-                for k in ("a", "mail", "approx"):
+                for k in ("a", "mail", "approx", "l", "p"):
                     if r.get(k):
                         h[k] = r[k]
                 hotels.append(h)

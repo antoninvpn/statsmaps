@@ -1,0 +1,29 @@
+{
+"source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom).",
+"hotels": [
+{
+"n": "Ritz Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.8679688,
+"lon": 2.3288445,
+"url": "https://www.ritzparis.com/fr",
+"mail": "reservations@ritzparis.com",
+"a": 1898,
+"l": "ritzparis",
+"p": [["🇪🇬", {"fr": "Famille Al-Fayed", "en": "Al-Fayed family"}]]
+},
+{
+"n": "The Ritz London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5071911,
+"lon": -0.1414246,
+"url": "https://www.theritzlondon.com/",
+"mail": "reservations@theritzlondon.com",
+"a": 1906,
+"l": "ritzlondon",
+"p": [["🇶🇦", "Abdulhadi Mana Al-Hajri"]]
+}
+]
+}
