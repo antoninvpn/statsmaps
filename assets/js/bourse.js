@@ -228,13 +228,16 @@
      ou à défaut OpenFreeMap. */
   var stylesTelecharges = {};
   function telechargerStyle(theme) {
-    if (!stylesTelecharges[theme]) {
-      var satellite = window.StatsMapsSatellite
+    /* Le visiteur peut préférer le plan (interrupteur en bas à droite). */
+    var veut = !window.StatsMapsSatellite || window.StatsMapsSatellite.veutLeSatellite();
+    var cle = theme + (veut ? "-satellite" : "-plan");
+    if (!stylesTelecharges[cle]) {
+      var satellite = window.StatsMapsSatellite && veut
         ? window.StatsMapsSatellite.telecharger(langue)
-        : Promise.reject(new Error("pas de fond satellite"));
-      stylesTelecharges[theme] = satellite
+        : Promise.reject(new Error(veut ? "pas de fond satellite" : "plan choisi"));
+      stylesTelecharges[cle] = satellite
         .catch(function (e) {
-          console.warn("[StatsMaps] satellite :", e.message);
+          if (veut) console.warn("[StatsMaps] satellite :", e.message);
           return fetch(STYLES[theme]).then(function (r) {
             if (!r.ok) throw new Error(STYLES[theme] + " : " + r.status);
             return r.json();
@@ -245,7 +248,7 @@
           return null;  /* repli : la carte sans fond détaillé */
         });
     }
-    return stylesTelecharges[theme];
+    return stylesTelecharges[cle];
   }
 
   /* Les noms que le fond de carte écrit à la russe ou à l'ancienne, et
@@ -446,7 +449,13 @@
     carte.on("styleimagemissing", dessinerUnLogo);
 
     carte.on("load", function () {
-      if (fond && fond.satellite) window.StatsMapsSatellite.ajouterMention();
+      if (window.StatsMapsSatellite) {
+        window.StatsMapsSatellite.ajouterMention();
+        window.StatsMapsSatellite.ajouterInterrupteur(
+          { titre: t("fond_titre"), satellite: t("fond_satellite"), plan: t("fond_plan") },
+          changerDeFond);
+        window.StatsMapsSatellite.montrerFond(!!(fond && fond.satellite));
+      }
       if (fond && window.StatsMapsFrontieres) window.StatsMapsFrontieres.poser(carte, "points");
       brancherInteractions();
       dessinerLegende();
@@ -940,7 +949,8 @@
   /* Le fond est le même en clair et en sombre, mais le secours peut différer.
      On refabrique le style entier ; les entreprises et la fiche
      ouverte sont gardés, et les logos se redessinent d'eux-mêmes. */
-  window.addEventListener("statsmaps:theme", function () {
+  /* Même chose quand le visiteur passe du satellite au plan. */
+  function changerDeFond() {
     if (!carte || !geoPaysGarde) return;
     telechargerStyle(themeSombre() ? "sombre" : "clair").then(function (fond) {
       carte.once("style.load", function () {
@@ -948,8 +958,10 @@
       });
       carte.setStyle(fabriquerStyle(fond, geoPaysGarde, geoFrontieresGarde), { diff: false });
       dessinerLegende();
+      if (window.StatsMapsSatellite) window.StatsMapsSatellite.montrerFond(!!(fond && fond.satellite));
     });
-  });
+  }
+  window.addEventListener("statsmaps:theme", changerDeFond);
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", demarrer);

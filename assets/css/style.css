@@ -1314,6 +1314,36 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   .page-carte--satellite .maplibregl-ctrl-attrib { max-width: calc(100vw - 24px); }
 }
 
+/* L'interrupteur « Satellite | Plan », en bas à droite, au-dessus des
+   sources (choix d'Antonin du 17/12/2026). */
+.choix-fond {
+  position: absolute;
+  bottom: 52px;
+  inset-inline-end: 10px;
+  z-index: 5;
+  display: flex;
+  padding: 2px;
+  border-radius: 8px;
+  background: rgba(22, 25, 29, 0.85);
+}
+.choix-fond button {
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.choix-fond button[aria-pressed="true"] { background: #ffffff; color: #16191d; cursor: default; }
+.choix-fond button:focus-visible { outline: 2px solid #378add; outline-offset: 1px; }
+/* La légende de la carte des entreprises, en bas à droite elle aussi,
+   passe au-dessus de l'interrupteur. */
+@media (min-width: 861px) {
+  .zone-carte:has(.choix-fond) .legende { bottom: 94px; }
+}
+
 /* L'étiquette des sources, en bas à droite : blanche par défaut, elle éblouit
    la nuit. */
 [data-theme="dark"] .maplibregl-ctrl-attrib.maplibregl-compact { background: rgba(8, 18, 34, 0.80); color: rgba(255, 255, 255, 0.85); }

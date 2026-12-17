@@ -97,5 +97,59 @@ window.StatsMapsSatellite = (function () {
     }
   }
 
-  return { telecharger: telecharger, ajouterMention: ajouterMention };
+  /* L'INTERRUPTEUR « Satellite | Plan », en bas à droite (option C choisie
+     par Antonin le 17/12/2026). Le satellite reste le fond par défaut ; le
+     choix du visiteur est retenu pour sa prochaine visite. Le plan est le
+     fond OpenStreetMap (OpenFreeMap) qui servait déjà de secours. */
+  var CLE_CHOIX = "statsmaps-fond";
+
+  function veutLeSatellite() {
+    try { return localStorage.getItem(CLE_CHOIX) !== "plan"; } catch (e) { return true; }
+  }
+
+  function retenirChoix(satellite) {
+    try { localStorage.setItem(CLE_CHOIX, satellite ? "satellite" : "plan"); } catch (e) { /* navigation privée */ }
+  }
+
+  /* textes : { titre, satellite, plan } ; changer() refait le fond. */
+  function ajouterInterrupteur(textes, changer) {
+    var zone = document.querySelector(".zone-carte");
+    if (!zone || zone.querySelector(".choix-fond")) return;
+    var boite = document.createElement("div");
+    boite.className = "choix-fond";
+    boite.setAttribute("role", "group");
+    boite.setAttribute("aria-label", textes.titre);
+    [["satellite", textes.satellite], ["plan", textes.plan]].forEach(function (o) {
+      var bouton = document.createElement("button");
+      bouton.type = "button";
+      bouton.setAttribute("data-fond", o[0]);
+      bouton.textContent = o[1];
+      bouton.addEventListener("click", function () {
+        var satellite = o[0] === "satellite";
+        if (bouton.getAttribute("aria-pressed") === "true") return;
+        retenirChoix(satellite);
+        changer();
+      });
+      boite.appendChild(bouton);
+    });
+    zone.appendChild(boite);
+  }
+
+  /* Montre le fond réellement affiché (le satellite peut avoir échoué), et
+     la mention d'Esri seulement sur les photos. */
+  function montrerFond(surSatellite) {
+    var zone = document.querySelector(".zone-carte");
+    if (!zone) return;
+    zone.querySelectorAll(".choix-fond button").forEach(function (b) {
+      var actif = b.getAttribute("data-fond") === (surSatellite ? "satellite" : "plan");
+      b.setAttribute("aria-pressed", actif ? "true" : "false");
+    });
+    var mention = zone.querySelector(".mention-esri");
+    if (mention) mention.hidden = !surSatellite;
+    document.body.classList.toggle("page-carte--satellite", surSatellite);
+  }
+
+  return { telecharger: telecharger, ajouterMention: ajouterMention,
+           veutLeSatellite: veutLeSatellite, ajouterInterrupteur: ajouterInterrupteur,
+           montrerFond: montrerFond };
 })();

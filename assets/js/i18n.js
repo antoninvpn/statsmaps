@@ -118,6 +118,9 @@ window.StatsMapsTextes = {
     metro_pays_avec_metro: "pays",
     metro_villes: "villes",
     metro_retour: "← Tous les pays",
+    fond_titre: "Fond de carte",
+    fond_satellite: "Satellite",
+    fond_plan: "Plan",
 
     /* Les cinq critères de classement */
     metro_par_reseaux: "Réseaux",
@@ -323,6 +326,9 @@ window.StatsMapsTextes = {
     metro_pays_avec_metro: "countries",
     metro_villes: "cities",
     metro_retour: "← All countries",
+    fond_titre: "Base map",
+    fond_satellite: "Satellite",
+    fond_plan: "Map",
     metro_par_reseaux: "Systems",
     metro_par_km: "Km",
     metro_par_stations: "Stations",
