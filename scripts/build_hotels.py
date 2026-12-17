@@ -173,6 +173,12 @@ RITZ_CARLTON = os.path.join(RACINE, "scripts", "hotels-ritz-carlton.json")
 # Londres) ; Gangtey reste approximatif. Années : Wikipédia, quand il les donne.
 TAJ = os.path.join(RACINE, "scripts", "hotels-taj.json")
 
+# SIX SENSES (IHG, ajouté le 17/12/2026) : 28 hôtels ouverts et 6 ouvertures
+# annoncées (2027-2028), d'après sixsenses.com, avec l'e-mail de réservation de
+# chaque hôtel. Positions OpenStreetMap ; pour AMAALA et les projets, position
+# approchée. Les résidences privées seules sont laissées de côté.
+SIX_SENSES = os.path.join(RACINE, "scripts", "hotels-six-senses.json")
+
 # Les marques dont la liste est dans un fichier à part.
 # RAFFLES (ajouté le 17/12/2026) : 25 hôtels ouverts et 6 annoncés, d'après
 # raffles.com, dans scripts/hotels-raffles.json. Le site ne donne pas de
@@ -220,11 +226,13 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 # Les marques dont la liste est dans un fichier à part.
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
-          ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION)]
+          ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
+          ("sixsenses", SIX_SENSES)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Malolo Island": "Île Malolo", "Félicité Island": "Île Félicité", "Lhaviyani Atoll": "Atoll Lhaviyani", "Laamu Atoll": "Atoll Laamu", "Ko Samui": "Koh Samui", "Ko Yao Noi": "Koh Yao Noi", "Con Dao": "Côn Đảo",
     "Krakow": "Cracovie", "Corfu": "Corfou", "Cusco": "Cuzco", "Tbilisi": "Tbilissi", "Yerevan": "Erevan", "Addis Ababa": "Addis-Abeba", "Santorini": "Santorin", "Salzburg": "Salzbourg", "Zakynthos": "Zante", "Chania": "La Canée", "Palma de Mallorca": "Palma de Majorque", "San Sebastian": "Saint-Sébastien",
     "Beijing": "Pékin", "Cairo": "Le Caire", "Geneva": "Genève", "Vienna": "Vienne",
     "Mexico City": "Mexico", "Singapore": "Singapour", "Dubai": "Dubaï",

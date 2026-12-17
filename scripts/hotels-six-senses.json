@@ -1,0 +1,324 @@
+{
+"source": "sixsenses.com « Hôtels et resorts » et « Nouvelles ouvertures », 17/12/2026 ; positions : OpenStreetMap (Nominatim pour Kyoto, Qing Cheng et les projets) ; e-mails : pages des hôtels. Résidences seules laissées de côté.",
+"hotels": [
+{
+"n": "Six Senses Bhutan",
+"ville": "Thimphu",
+"pays": "BTN",
+"lat": 27.418275,
+"lon": 89.663045,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/bhutan/bhutan/",
+"mail": "reservations-bhutan@sixsenses.com"
+},
+{
+"n": "Six Senses Krabey Island",
+"ville": "Ream",
+"pays": "KHM",
+"lat": 10.509841,
+"lon": 103.565107,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/cambodia/krabey-island/",
+"mail": "reservations-krabey@sixsenses.com"
+},
+{
+"n": "Six Senses Qing Cheng Mountain",
+"ville": "Dujiangyan",
+"pays": "CHN",
+"lat": 30.8961,
+"lon": 103.589554,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/china/qing-cheng-mountain/",
+"mail": "reservations-qingcheng@sixsenses.com"
+},
+{
+"n": "Six Senses Fiji",
+"ville": "Malolo Island",
+"pays": "FJI",
+"lat": -17.75836,
+"lon": 177.158853,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/fiji/fiji/",
+"mail": "reservations-fiji@sixsenses.com"
+},
+{
+"n": "Six Senses Fort Barwara",
+"ville": "Chauth Ka Barwara",
+"pays": "IND",
+"lat": 26.050543,
+"lon": 76.157976,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/india/fort-barwara/",
+"mail": "reservations-fortbarwara@sixsenses.com"
+},
+{
+"n": "Six Senses Vana",
+"ville": "Dehradun",
+"pays": "IND",
+"lat": 30.373575,
+"lon": 78.076483,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/india/vana/",
+"mail": "reservations-vana@sixsenses.com"
+},
+{
+"n": "Six Senses Uluwatu",
+"ville": "Uluwatu",
+"pays": "IDN",
+"lat": -8.844574,
+"lon": 115.129931,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/indonesia/bali/",
+"mail": "reservations-bali@sixsenses.com"
+},
+{
+"n": "Six Senses Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.991115,
+"lon": 135.773996,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/japan/kyoto/",
+"mail": "reservations-kyoto@sixsenses.com"
+},
+{
+"n": "Six Senses Kanuhura",
+"ville": "Lhaviyani Atoll",
+"pays": "MDV",
+"lat": 5.533705,
+"lon": 73.506118,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/maldives/kanuhura/",
+"mail": "reservations-maldives@sixsenses.com"
+},
+{
+"n": "Six Senses Laamu",
+"ville": "Laamu Atoll",
+"pays": "MDV",
+"lat": 1.817291,
+"lon": 73.404869,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/maldives/laamu/",
+"mail": "reservations-maldives@sixsenses.com"
+},
+{
+"n": "Six Senses Samui",
+"ville": "Ko Samui",
+"pays": "THA",
+"lat": 9.591274,
+"lon": 100.067716,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/thailand/samui/",
+"mail": "reservations-samui@sixsenses.com"
+},
+{
+"n": "Six Senses Yao Noi",
+"ville": "Ko Yao Noi",
+"pays": "THA",
+"lat": 8.120636,
+"lon": 98.625471,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/thailand/yao-noi/",
+"mail": "reservations-yaonoi@sixsenses.com"
+},
+{
+"n": "Six Senses Con Dao",
+"ville": "Con Dao",
+"pays": "VNM",
+"lat": 8.700988,
+"lon": 106.633847,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/vietname/con-dao/",
+"mail": "mail@sixsenses.com"
+},
+{
+"n": "Six Senses Ninh Van Bay",
+"ville": "Nha Trang",
+"pays": "VNM",
+"lat": 12.359322,
+"lon": 109.277653,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/asia-the-pacific/vietname/ninh-van-bay/",
+"mail": "mail@sixsenses.com"
+},
+{
+"n": "Six Senses Residences Courchevel",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.415015,
+"lon": 6.637173,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/france/residences-courchevel/",
+"mail": "reservations-courchevel@sixsenses.com"
+},
+{
+"n": "Six Senses Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.898793,
+"lon": 12.481629,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/italy/rome/",
+"mail": "reservations-rome@sixsenses.com"
+},
+{
+"n": "Six Senses Douro Valley",
+"ville": "Lamego",
+"pays": "PRT",
+"lat": 41.143805,
+"lon": -7.811628,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/portugal/douro-valley/",
+"mail": "reservations-dourovalley@sixsenses.com"
+},
+{
+"n": "Six Senses Ibiza",
+"ville": "Ibiza",
+"pays": "ESP",
+"lat": 39.110467,
+"lon": 1.508806,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/spain/ibiza/",
+"mail": "reservations-ibiza@sixsenses.com"
+},
+{
+"n": "Six Senses Crans-Montana",
+"ville": "Crans-Montana",
+"pays": "CHE",
+"lat": 46.309772,
+"lon": 7.466188,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/switzerland/crans-montana/",
+"mail": "reservations-cransmontana@sixsenses.com"
+},
+{
+"n": "Six Senses Kaplankaya",
+"ville": "Milas",
+"pays": "TUR",
+"lat": 37.311494,
+"lon": 27.410271,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/turkey/kaplankaya/",
+"mail": "reservations-kaplankaya@sixsenses.com"
+},
+{
+"n": "Six Senses London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.515227,
+"lon": -0.188551,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/europe/united-kingdom/london/",
+"mail": "reservations-london@sixsenses.com"
+},
+{
+"n": "Six Senses Shaharut",
+"ville": "Shaharut",
+"pays": "ISR",
+"lat": 29.917054,
+"lon": 35.002809,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/middle-east-africa/israel/shaharut/",
+"mail": "reservations-shaharut@sixsenses.com"
+},
+{
+"n": "Six Senses Zighy Bay",
+"ville": "Dibba",
+"pays": "OMN",
+"lat": 25.710023,
+"lon": 56.272654,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/middle-east-africa/oman/zighy-bay/",
+"mail": "reservations-zighy@sixsenses.com"
+},
+{
+"n": "Six Senses Southern Dunes, The Red Sea",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.380043,
+"lon": 37.332798,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/middle-east-africa/saudi-arabia/southern-dunes-the-red-sea/",
+"mail": "reservations-southerndunes@sixsenses.com"
+},
+{
+"n": "Six Senses AMAALA",
+"ville": "AMAALA",
+"pays": "SAU",
+"lat": 26.98,
+"lon": 36.03,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/middle-east-africa/saudi-arabia/amaala/",
+"mail": "reservations-amaala@sixsenses.com",
+"approx": true
+},
+{
+"n": "Six Senses Zil Pasyon",
+"ville": "Félicité Island",
+"pays": "SYC",
+"lat": -4.319094,
+"lon": 55.870396,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/middle-east-africa/seychelles/zil-pasyon/",
+"mail": "reservations-zilpasyon@sixsenses.com"
+},
+{
+"n": "Six Senses The Palm, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.101233,
+"lon": 55.116597,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/middle-east-africa/united-arab-emirates/the-palm-dubai/",
+"mail": "reservations-thepalm@sixsenses.com"
+},
+{
+"n": "Six Senses La Sagesse",
+"ville": "St. David's",
+"pays": "GRD",
+"lat": 12.021214,
+"lon": -61.673998,
+"url": "https://www.sixsenses.com/fr/hotels-resorts/the-americas/grenada/la-sagesse/",
+"mail": "reservations-lasagesse@sixsenses.com"
+},
+{
+"n": "Six Senses Quexigal Palace",
+"ville": "Cebreros",
+"pays": "ESP",
+"lat": 40.457954,
+"lon": -4.35175,
+"url": "https://www.sixsenses.com/fr/new-openings/quexigal-palace/",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Six Senses Tel Aviv",
+"ville": "Tel Aviv",
+"pays": "ISR",
+"lat": 32.072115,
+"lon": 34.785904,
+"url": "https://www.sixsenses.com/fr/new-openings/tel-aviv/",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Six Senses Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.4654,
+"lon": 9.1859,
+"url": "https://www.sixsenses.com/fr/new-openings/milan/",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Six Senses Wadi Safar",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.7,
+"lon": 46.45,
+"url": "https://www.sixsenses.com/fr/new-openings/wadi-safar/",
+"approx": true,
+"e": "chantier",
+"a": 2028
+},
+{
+"n": "Six Senses Xala",
+"ville": "Costalegre",
+"pays": "MEX",
+"lat": 19.45,
+"lon": -105.04,
+"url": "https://www.sixsenses.com/fr/new-openings/xala/",
+"approx": true,
+"e": "chantier",
+"a": 2028
+},
+{
+"n": "Six Senses Porto Heli",
+"ville": "Porto Heli",
+"pays": "GRC",
+"lat": 37.32,
+"lon": 23.14,
+"url": "https://www.sixsenses.com/fr/new-openings/porto-heli/",
+"approx": true,
+"e": "chantier",
+"a": 2028
+}
+]
+}
