@@ -302,7 +302,7 @@ LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed"
 # français.
 VILLES_FR = {
     "Edinburgh": "Édimbourg", "St Peter Port": "Saint-Pierre-Port",
-    "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif",
+    "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif", "Taif": "Taëf", "New Taipei": "Nouveau Taipei",
     "Cave Cay": "Cave Cay",
     "Haikou": "Haikou", "Foshan": "Foshan", "Jinan": "Jinan",
     "Flamands": "Flamands", "Noonu Atoll": "Atoll Noonu",

@@ -1,5 +1,5 @@
 {
-"source": "ihg.com : page « Destinations » d'InterContinental et fiche de chaque hôtel (position, e-mail), 17/12/2026. Laissés de côté : un Holiday Inn Express et le Parisian Macao (marque « IC Alliance »). Ajouté à la main : l'InterContinental Kyiv, absent de la page « Destinations » mais bien sur ihg.com (fiche kbpha).",
+"source": "ihg.com : page « Destinations » d'InterContinental et fiche de chaque hôtel (position, e-mail), 17/12/2026. Laissés de côté : un Holiday Inn Express et le Parisian Macao (marque « IC Alliance »). Ajouté à la main : l'InterContinental Kyiv, absent de la page « Destinations » mais bien sur ihg.com (fiche kbpha). Complété le 18/12/2026 avec le plan du site ihg.com (sitemap.intercontinental.fr-fr.hoteldetail.xml) : 20 hôtels oubliés par la page « Destinations » (Barcelone, Genève, Vienne, Lyon, Singapour…). Laissés de côté : résidences d'Abu Dhabi, Dubai Business Bay et Doha ; Venetian, Parisian et Holiday Inn de Macao ; Meishan et Shenzhen (pages renvoyées ailleurs). Ajouté aussi : Chiang Mai (fiche cnxwc, absente du plan du site). Vérifiés et écartés : Montréal et Los Angeles Century City (plus chez IHG), Colombo et Tirana (annoncés, ouverture non confirmée).",
 "hotels": [
 {
 "n": "InterContinental Crete",
@@ -2042,6 +2042,195 @@
 "lon": 30.519387,
 "url": "https://www.ihg.com/intercontinental/hotels/fr/fr/kiev/kbpha/hoteldetail",
 "mail": "Info@ickyiv.com"
+},
+{
+"n": "InterContinental Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.372879,
+"lon": 2.154867,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/barcelona/bcncp/hoteldetail",
+"mail": "reception@icbarcelona.com"
+},
+{
+"n": "InterContinental Chennai Mahabalipuram Resort",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 12.735872,
+"lon": 80.236303,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chennai/maamr/hoteldetail",
+"mail": "reservations@icresortchennai.com"
+},
+{
+"n": "InterContinental Doha - The City",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.3269016,
+"lon": 51.524705,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/doha/dohwb/hoteldetail",
+"mail": "icdohatc.info@ihg.com"
+},
+{
+"n": "InterContinental Dubai Marina",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.078611,
+"lon": 55.137779,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/dubai/dxbpl/hoteldetail",
+"mail": "res.icdubaimarina@ihg.com"
+},
+{
+"n": "InterContinental Genève",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.224355,
+"lon": 6.132711,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/geneva/gvaha/hoteldetail",
+"mail": "gvaha.info@ihg.com"
+},
+{
+"n": "InterContinental Halong Bay Resort",
+"ville": "Ha Long",
+"pays": "VNM",
+"lat": 20.953747,
+"lon": 107.003211,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/ha-long-bay/hphhl/hoteldetail",
+"mail": "intercontinental.halongbay@ihg.com"
+},
+{
+"n": "InterContinental Grand Stanford Hong Kong",
+"ville": "Hong Kong",
+"pays": "HKG",
+"lat": 22.299494,
+"lon": 114.17928,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/hong-kong/hkghb/hoteldetail",
+"mail": "info@icgrandstanford.com"
+},
+{
+"n": "InterContinental Jaipur Tonk Road",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.77989,
+"lon": 75.82773,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jaipur/jaitr/hoteldetail",
+"mail": "reservations@icjaipur.com"
+},
+{
+"n": "InterContinental Jerusalem",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.776861,
+"lon": 35.216727,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/jerusalem/jrsha/hoteldetail",
+"mail": "info.icjerusalem@ihg.com"
+},
+{
+"n": "InterContinental Johannesburg O.R. Tambo Airport",
+"ville": "Johannesburg",
+"pays": "ZAF",
+"lat": -26.132983,
+"lon": 28.230741,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/johannesburg/jnbhc/hoteldetail",
+"mail": "reservations@icairport.com"
+},
+{
+"n": "InterContinental Khao Yai Resort",
+"ville": "Khao Yai",
+"pays": "THA",
+"lat": 14.511306,
+"lon": 101.534717,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/khao-yai/bkksw/hoteldetail",
+"mail": "intercontinental.khaoyai@ihg.com"
+},
+{
+"n": "InterContinental Koh Samui Resort",
+"ville": "Koh Samui",
+"pays": "THA",
+"lat": 9.462158,
+"lon": 99.934143,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/koh-samui/usmks/hoteldetail",
+"mail": "icsamui.rsvn@ihg.com"
+},
+{
+"n": "InterContinental Lyon - Hôtel-Dieu",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.758649,
+"lon": 4.836915,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/lyon/lysha/hoteldetail",
+"mail": "lyon@ihg.com"
+},
+{
+"n": "InterContinental Bahrain",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.234424,
+"lon": 50.57146,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/manama/bahha/hoteldetail",
+"mail": "info.icbahrain@ihg.com"
+},
+{
+"n": "InterContinental New Taipei Hot Spring",
+"ville": "New Taipei",
+"pays": "TWN",
+"lat": 25.21824,
+"lon": 121.634043,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/new-taipei-city/tpehs/hoteldetail",
+"mail": "journey@icnewtaipeihotspring.com"
+},
+{
+"n": "InterContinental Pokhara Resort",
+"ville": "Pokhara",
+"pays": "NPL",
+"lat": 28.165024,
+"lon": 84.1048,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/pokhara/pkrbl/hoteldetail",
+"mail": "intercontinental.pokhara@ihg.com"
+},
+{
+"n": "InterContinental Real San Pedro Sula",
+"ville": "San Pedro Sula",
+"pays": "HND",
+"lat": 15.494513,
+"lon": -88.03511,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/san-pedro-sula/sapha/hoteldetail",
+"mail": "inter.sap@r-hr.com"
+},
+{
+"n": "InterContinental Singapore Robertson Quay",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.2902668,
+"lon": 103.8364924,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/singapore/sinic/hoteldetail",
+"mail": "info.sinic@ihg.com"
+},
+{
+"n": "InterContinental Taif",
+"ville": "Taif",
+"pays": "SAU",
+"lat": 21.371069,
+"lon": 40.462002,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/taif/tifha/hoteldetail",
+"mail": "intercontinental.taif@ihg.com"
+},
+{
+"n": "InterContinental Vienne",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.202,
+"lon": 16.3789,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/vienna/vieha/hoteldetail",
+"mail": "vienna@ihg.com"
+},
+{
+"n": "InterContinental Chiang Mai The Mae Ping",
+"ville": "Chiang Mai",
+"pays": "THA",
+"lat": 18.78291,
+"lon": 98.99801,
+"url": "https://www.ihg.com/intercontinental/hotels/fr/fr/chiang-mai/cnxwc/hoteldetail",
+"mail": "chiangmai@ihg.com"
 }
 ]
 }
