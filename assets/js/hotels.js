@@ -613,6 +613,7 @@
      avec sa case à cocher, son logo et son nombre d'hôtels. On coche celles
      qu'on veut voir sur la carte et dans la liste (Antonin, 17/12/2026). */
   var chainesOuvert = false;
+  var filtreChaine = "";
   function fabriquerOnglets() {
     var o = panneau.onglets;
     o.className = "choix-chaines" + (chainesOuvert ? " est-ouvert" : "");
@@ -626,7 +627,7 @@
     bouton.innerHTML = '<span>' + echapper(t("hotels_chaines")) + '</span>' +
       '<span class="choix-chaines__compte">' + (visibles === MARQUES.length ? echapper(t("hotels_toutes"))
         : visibles + "/" + MARQUES.length) + '</span><span class="choix-chaines__fleche" aria-hidden="true">▾</span>';
-    bouton.addEventListener("click", function () { chainesOuvert = !chainesOuvert; fabriquerOnglets(); });
+    bouton.addEventListener("click", function () { chainesOuvert = !chainesOuvert; filtreChaine = ""; fabriquerOnglets(); });
 
     function changer() {
       fabriquerOnglets();
@@ -639,7 +640,7 @@
     var chantiers = document.createElement("label");
     chantiers.className = "choix-chaines__chantiers";
     chantiers.innerHTML = '<input type="checkbox"' + (voirChantiers ? " checked" : "") + '>' +
-      '<span class="choix-chaines__pastille" aria-hidden="true"></span>' + echapper(t("hotels_en_construction"));
+      echapper(t("hotels_en_construction"));
     chantiers.querySelector("input").addEventListener("change", function (e) {
       voirChantiers = e.target.checked;
       changer();
@@ -661,23 +662,77 @@
     });
     o.appendChild(tout);
 
+    /* Une ligne pour écrire la chaîne cherchée : la liste se réduit à mesure ;
+       « seule » (ou Entrée) n'affiche que celle-là (Antonin, 18/12/2026). */
+    var champ = document.createElement("input");
+    champ.type = "search";
+    champ.className = "panneau__recherche choix-chaines__cherche";
+    champ.placeholder = t("hotels_chercher_chaine");
+    champ.value = filtreChaine;
+    champ.setAttribute("aria-label", t("hotels_chercher_chaine"));
+    o.appendChild(champ);
+
+    function seulement(liste) {
+      MARQUES.forEach(function (m) { chainesCachees[m] = liste.indexOf(m) < 0; });
+      filtreChaine = "";
+      changer();
+    }
+    function trouvees() {
+      var c = sansAccents(filtreChaine.trim());
+      return ordreDesChaines().filter(function (m) {
+        return !c || sansAccents(nomDeLaChaine(m) + " " + CHAINES[m].nom).indexOf(c) >= 0;
+      });
+    }
+
     var ul = document.createElement("ul");
-    ul.className = "choix-chaines__liste";
-    MARQUES.forEach(function (m) {
+    ul.className = "choix-chaines__liste" + (filtreChaine.trim() ? " est-filtre" : "");
+    function filtrer() {
+      var ok = trouvees();
+      ul.className = "choix-chaines__liste" + (filtreChaine.trim() ? " est-filtre" : "");
+      Array.prototype.forEach.call(ul.children, function (li) {
+        li.hidden = ok.indexOf(li.getAttribute("data-m")) < 0;
+      });
+    }
+    champ.addEventListener("input", function () { filtreChaine = champ.value; filtrer(); });
+    champ.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); var ok = trouvees(); if (ok.length) seulement(ok); }
+    });
+
+    ordreDesChaines().forEach(function (m) {
       var nb = donnees.hotels.filter(function (h) { return h.m === m; }).length;
       var li = document.createElement("li");
       li.innerHTML = '<label><input type="checkbox"' + (chainesCachees[m] ? "" : " checked") + '>' +
         (m === "independant" ? '<span class="ligne-hotel__logo"></span>'
           : '<img class="ligne-hotel__logo ligne-hotel__logo--' + m + '" src="' + fichierDuLogo(m) + '" alt="">') +
         '<span class="choix-chaines__nom">' + drapeauImage(CHAINES[m].d) + echapper(nomDeLaChaine(m)) + '</span>' +
-        '<span class="choix-chaines__nb">' + nb + '</span></label>';
+        '<span class="choix-chaines__nb">' + nb + '</span></label>' +
+        '<button type="button" class="choix-chaines__seule">' + echapper(t("hotels_seulement")) + '</button>';
+      li.setAttribute("data-m", m);
       li.querySelector("input").addEventListener("change", function (e) {
         chainesCachees[m] = !e.target.checked;
         changer();
       });
+      li.querySelector("button").addEventListener("click", function () { seulement([m]); });
       ul.appendChild(li);
     });
     o.appendChild(ul);
+    filtrer();
+    if (filtreChaine) { champ.focus(); champ.setSelectionRange(champ.value.length, champ.value.length); }
+  }
+
+  /* Dans la case « Chaînes », les chaînes sont rangées par pays (celui du
+     premier drapeau), dans l'ordre voulu par Antonin (18/12/2026), puis par
+     nom ; les indépendants en dernier. */
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇮🇳", "🇨🇳", "🇯🇵", "🇸🇬"];
+  function ordreDesChaines() {
+    function rang(m) {
+      if (m === "independant") return 999;
+      var i = ORDRE_PAYS.indexOf((CHAINES[m].d || "").slice(0, 4));
+      return i < 0 ? 900 : i;
+    }
+    return MARQUES.slice().sort(function (a, b) {
+      return rang(a) - rang(b) || nomDeLaChaine(a).localeCompare(nomDeLaChaine(b), langue);
+    });
   }
 
   function dessinerListe() {
