@@ -148,6 +148,7 @@ HOTELS = [
 # Les pays que data/pays.json ne connaît pas (territoires sans fond de carte à
 # eux) : leur nom et leur drapeau, écrits ici.
 PAYS_EN_PLUS = {
+    "GGY": {"fr": "Guernesey", "en": "Guernsey", "d": "🇬🇧"},
     "BLM": {"fr": "Saint-Barthélemy", "en": "Saint Barthélemy", "d": "🇫🇷"},
     "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧"},
     "AIA": {"fr": "Anguilla", "en": "Anguilla", "d": "🇬🇧"},
@@ -234,6 +235,9 @@ FAIRMONT = os.path.join(RACINE, "scripts", "hotels-fairmont.json")
 # AIRELLES (ajouté le 18/12/2026) : les 8 hôtels d'airelles.com (sans les villas privées).
 AIRELLES = os.path.join(RACINE, "scripts", "hotels-airelles.json")
 
+# RED CARNATION (ajouté le 18/12/2026) : les 14 hôtels de redcarnationhotels.com.
+RED_CARNATION = os.path.join(RACINE, "scripts", "hotels-red-carnation.json")
+
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
 # (l'ancien Aman Summer Palace, sans site à lui : pas de bouton « site officiel »). Chacun a son logo (« l ») et ses
@@ -288,11 +292,12 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
+    "Edinburgh": "Édimbourg", "St Peter Port": "Saint-Pierre-Port",
     "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan",
     "Cave Cay": "Cave Cay",
     "Haikou": "Haikou", "Foshan": "Foshan", "Jinan": "Jinan",

@@ -1,0 +1,131 @@
+{
+"source": "redcarnationhotels.com « Our hotels », 18/12/2026 : 14 hôtels. Positions : page de chaque hôtel sur le site (Twelve Apostles et Oyster Box corrigés avec OpenStreetMap). Liens et e-mails de réservation : site de chaque hôtel. Pas d'années (pas de page Wikipédia de la chaîne).",
+"hotels": [
+{
+"n": "100 Princes Street",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.95165,
+"lon": -3.20025,
+"url": "https://100princes-street.com/",
+"mail": "bookps@100princes-street.com"
+},
+{
+"n": "Hotel d'Angleterre",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.209493,
+"lon": 6.150501,
+"url": "https://dangleterrehotel.com/",
+"mail": "reservations@dangleterrehotel.com"
+},
+{
+"n": "The Old Government House Hotel & Spa",
+"ville": "St Peter Port",
+"pays": "GGY",
+"lat": 49.457418,
+"lon": -2.538768,
+"url": "https://theoghhotel.com/",
+"mail": "reservations@theoghhotel.com"
+},
+{
+"n": "Ashford Castle",
+"ville": "Cong",
+"pays": "IRL",
+"lat": 53.534084,
+"lon": -9.28525,
+"url": "https://ashfordcastle.com/",
+"mail": "reservations@ashfordcastle.com"
+},
+{
+"n": "The Lodge at Ashford Castle",
+"ville": "Cong",
+"pays": "IRL",
+"lat": 53.534601,
+"lon": -9.274827,
+"url": "https://thelodgeac.com/",
+"mail": "reservations@thelodgeac.com"
+},
+{
+"n": "Hotel 41",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.498224,
+"lon": -0.143572,
+"url": "https://41hotel.com/",
+"mail": "book41@41hotel.com"
+},
+{
+"n": "The Chesterfield Mayfair",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.507632,
+"lon": -0.147071,
+"url": "https://chesterfieldmayfair.com/",
+"mail": "bookch@chesterfieldmayfair.com"
+},
+{
+"n": "The Egerton House Hotel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.496808,
+"lon": -0.167582,
+"url": "https://egertonhousehotel.com/",
+"mail": "bookeg@egertonhousehotel.com"
+},
+{
+"n": "The Milestone Hotel & Residences",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.501581,
+"lon": -0.18672,
+"url": "https://milestonehotel.com/",
+"mail": "bookms@milestonehotel.com"
+},
+{
+"n": "The Montague on the Gardens",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.520132,
+"lon": -0.125819,
+"url": "https://montaguehotel.com/",
+"mail": "bookmt@montaguehotel.com"
+},
+{
+"n": "The Rubens at the Palace",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.498256,
+"lon": -0.143436,
+"url": "https://rubenshotel.com/",
+"mail": "bookrb@rubenshotel.com"
+},
+{
+"n": "Bushmans Kloof Wilderness Reserve & Wellness Retreat",
+"ville": "Clanwilliam",
+"pays": "ZAF",
+"lat": -32.073789,
+"lon": 19.095099,
+"url": "https://bushmanskloof.co.za/",
+"mail": "reservations@bushmanskloof.co.za"
+},
+{
+"n": "The Oyster Box",
+"ville": "Umhlanga",
+"pays": "ZAF",
+"lat": -29.728337,
+"lon": 31.087197,
+"url": "https://oysterboxhotel.com/",
+"mail": "reservations@oysterbox.co.za"
+},
+{
+"n": "The Twelve Apostles Hotel & Spa",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.983322,
+"lon": 18.35918,
+"url": "https://12apostleshotel.com/",
+"mail": "reservations1@12apostles.co.za"
+}
+]
+}
