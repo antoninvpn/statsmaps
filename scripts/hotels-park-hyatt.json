@@ -1,0 +1,445 @@
+{
+"source": "hyatt.com/park-hyatt « Explore », liste collée par Antonin le 18/12/2026 (le site bloque les robots) : 51 ouverts, Dubai « Opening Soon » (rouvre), Riviera Maya et Vancouver à venir. Positions : OpenStreetMap et Wikidata ; Phu Quoc, Guangzhou, Cabo del Sol, Mexico Polanco et Riviera Maya approchés. Pas d'e-mails (site illisible) ni d'années (pas de page Wikipédia).",
+"hotels": [
+{
+"n": "Park Hyatt Marrakech",
+"ville": "Marrakesh",
+"pays": "MAR",
+"lat": 31.591286,
+"lon": -7.936153,
+"url": "https://www.hyatt.com/park-hyatt/en-US/marph-park-hyatt-marrakech"
+},
+{
+"n": "Park Hyatt Johannesburg",
+"ville": "Johannesburg",
+"pays": "ZAF",
+"lat": -26.148173,
+"lon": 28.045745,
+"url": "https://www.hyatt.com/park-hyatt/en-US/johpj-park-hyatt-johannesburg"
+},
+{
+"n": "Park Hyatt Zanzibar",
+"ville": "Zanzibar",
+"pays": "TZA",
+"lat": -6.162458,
+"lon": 39.186042,
+"url": "https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar"
+},
+{
+"n": "Park Hyatt Siem Reap",
+"ville": "Siem Reap",
+"pays": "KHM",
+"lat": 13.358364,
+"lon": 103.853925,
+"url": "https://www.hyatt.com/park-hyatt/en-US/repph-park-hyatt-siem-reap"
+},
+{
+"n": "Park Hyatt Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 13.010642,
+"lon": 80.223495,
+"url": "https://www.hyatt.com/park-hyatt/en-US/cheph-park-hyatt-chennai"
+},
+{
+"n": "Park Hyatt Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.424798,
+"lon": 78.429615,
+"url": "https://www.hyatt.com/park-hyatt/en-US/hydph-park-hyatt-hyderabad"
+},
+{
+"n": "Park Hyatt Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.184,
+"lon": 106.830697,
+"url": "https://www.hyatt.com/park-hyatt/en-US/cgkph-park-hyatt-jakarta"
+},
+{
+"n": "Park Hyatt Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.998989,
+"lon": 135.781048,
+"url": "https://www.hyatt.com/park-hyatt/en-US/itmph-park-hyatt-kyoto"
+},
+{
+"n": "Park Hyatt Niseko Hanazono",
+"ville": "Niseko",
+"pays": "JPN",
+"lat": 42.893336,
+"lon": 140.697368,
+"url": "https://www.hyatt.com/park-hyatt/en-US/ctsph-park-hyatt-niseko-hanazono"
+},
+{
+"n": "Park Hyatt Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.685135,
+"lon": 139.69096,
+"url": "https://www.hyatt.com/park-hyatt/en-US/tyoph-park-hyatt-tokyo"
+},
+{
+"n": "Park Hyatt Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.141916,
+"lon": 101.700827,
+"url": "https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur"
+},
+{
+"n": "Park Hyatt Maldives Hadahaa",
+"ville": "Gaafu Alif Atoll",
+"pays": "MDV",
+"lat": 0.506082,
+"lon": 73.453761,
+"url": "https://www.hyatt.com/park-hyatt/en-US/mldph-park-hyatt-maldives-hadahaa"
+},
+{
+"n": "Park Hyatt Busan",
+"ville": "Busan",
+"pays": "KOR",
+"lat": 35.156536,
+"lon": 129.141852,
+"url": "https://www.hyatt.com/park-hyatt/en-US/busph-park-hyatt-busan"
+},
+{
+"n": "Park Hyatt Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.508602,
+"lon": 127.064178,
+"url": "https://www.hyatt.com/park-hyatt/en-US/selph-park-hyatt-seoul"
+},
+{
+"n": "Park Hyatt Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.743899,
+"lon": 100.547138,
+"url": "https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok"
+},
+{
+"n": "Park Hyatt Phu Quoc",
+"ville": "Phu Quoc",
+"pays": "VNM",
+"lat": 10.1,
+"lon": 103.98,
+"url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+"approx": true
+},
+{
+"n": "Park Hyatt Saigon",
+"ville": "Ho Chi Minh City",
+"pays": "VNM",
+"lat": 10.777534,
+"lon": 106.703416,
+"url": "https://www.hyatt.com/park-hyatt/en-US/saiph-park-hyatt-saigon"
+},
+{
+"n": "Park Hyatt Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.906268,
+"lon": 116.453512,
+"url": "https://www.hyatt.com/park-hyatt/en-US/beiph-park-hyatt-beijing"
+},
+{
+"n": "Park Hyatt Changbaishan",
+"ville": "Changbaishan",
+"pays": "CHN",
+"lat": 42.105066,
+"lon": 127.503294,
+"url": "https://www.hyatt.com/park-hyatt/en-US/nbsph-park-hyatt-changbaishan"
+},
+{
+"n": "Park Hyatt Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.195936,
+"lon": 112.974553,
+"url": "https://www.hyatt.com/park-hyatt/en-US/csxph-park-hyatt-changsha"
+},
+{
+"n": "Park Hyatt Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.1197,
+"lon": 113.3285,
+"url": "https://www.hyatt.com/park-hyatt/en-US/guaph-park-hyatt-guangzhou",
+"approx": true
+},
+{
+"n": "Park Hyatt Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.256137,
+"lon": 120.210559,
+"url": "https://www.hyatt.com/park-hyatt/en-US/hanph-park-hyatt-hangzhou"
+},
+{
+"n": "Park Hyatt Ningbo Resort and Spa",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.770015,
+"lon": 121.63847,
+"url": "https://www.hyatt.com/park-hyatt/en-US/ninph-park-hyatt-ningbo-resort-and-spa"
+},
+{
+"n": "Park Hyatt Sanya Sunny Bay Resort",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.190681,
+"lon": 109.60613,
+"url": "https://www.hyatt.com/park-hyatt/en-US/sanph-park-hyatt-sanya"
+},
+{
+"n": "Park Hyatt Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.23633,
+"lon": 121.502974,
+"url": "https://www.hyatt.com/park-hyatt/en-US/shaph-park-hyatt-shanghai"
+},
+{
+"n": "Park Hyatt Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.534578,
+"lon": 114.050613,
+"url": "https://www.hyatt.com/park-hyatt/en-US/szxph-park-hyatt-shenzhen"
+},
+{
+"n": "Park Hyatt Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.315524,
+"lon": 120.71496,
+"url": "https://www.hyatt.com/park-hyatt/en-US/suzph-park-hyatt-suzhou"
+},
+{
+"n": "Hyatt Hotel Canberra - A Park Hyatt Hotel",
+"ville": "Canberra",
+"pays": "AUS",
+"lat": -35.2993,
+"lon": 149.124073,
+"url": "https://www.hyatt.com/park-hyatt/en-US/canbe-hyatt-hotel-canberra-a-park-hyatt-hotel"
+},
+{
+"n": "Park Hyatt Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.811421,
+"lon": 144.976491,
+"url": "https://www.hyatt.com/park-hyatt/en-US/melph-park-hyatt-melbourne"
+},
+{
+"n": "Park Hyatt Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.856,
+"lon": 151.209422,
+"url": "https://www.hyatt.com/park-hyatt/en-US/sydph-park-hyatt-sydney"
+},
+{
+"n": "Park Hyatt Auckland",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.841898,
+"lon": 174.75849,
+"url": "https://www.hyatt.com/park-hyatt/en-US/aklph-park-hyatt-auckland"
+},
+{
+"n": "Park Hyatt St. Kitts Christophe Harbour",
+"ville": "Christophe Harbour",
+"pays": "KNA",
+"lat": 17.22704,
+"lon": -62.639526,
+"url": "https://www.hyatt.com/park-hyatt/en-US/skbph-park-hyatt-st-kitts"
+},
+{
+"n": "Park Hyatt Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.210474,
+"lon": 16.368402,
+"url": "https://www.hyatt.com/park-hyatt/en-US/vieph-park-hyatt-vienna"
+},
+{
+"n": "Park Hyatt Paris-Vendôme",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.869022,
+"lon": 2.33049,
+"url": "https://www.hyatt.com/park-hyatt/en-US/parph-park-hyatt-paris-vendome"
+},
+{
+"n": "Park Hyatt Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.4652874,
+"lon": 9.1888701,
+"url": "https://www.hyatt.com/park-hyatt/en-US/milph-park-hyatt-milan"
+},
+{
+"n": "Park Hyatt Zurich",
+"ville": "Zurich",
+"pays": "CHE",
+"lat": 47.366357,
+"lon": 8.536091,
+"url": "https://www.hyatt.com/park-hyatt/en-US/zurph-park-hyatt-zurich"
+},
+{
+"n": "Park Hyatt Istanbul - Maçka Palas",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.047542,
+"lon": 28.993683,
+"url": "https://www.hyatt.com/park-hyatt/en-US/istph-park-hyatt-istanbul-macka-palas"
+},
+{
+"n": "Park Hyatt London River Thames",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.484232,
+"lon": -0.127831,
+"url": "https://www.hyatt.com/park-hyatt/en-US/lhrph-park-hyatt-london-river-thames"
+},
+{
+"n": "Palacio Duhau - Park Hyatt Buenos Aires",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.58933,
+"lon": -58.386366,
+"url": "https://www.hyatt.com/park-hyatt/en-US/bueph-palacio-duhau-park-hyatt-buenos-aires"
+},
+{
+"n": "Park Hyatt Mendoza",
+"ville": "Mendoza",
+"pays": "ARG",
+"lat": -32.888797,
+"lon": -68.846303,
+"url": "https://www.hyatt.com/park-hyatt/en-US/menph-park-hyatt-mendoza-hotel-casino-and-spa"
+},
+{
+"n": "Park Hyatt Cabo Del Sol",
+"ville": "Cabo San Lucas",
+"pays": "MEX",
+"lat": 22.918,
+"lon": -109.838,
+"url": "https://www.hyatt.com/park-hyatt/en-US/cabph-park-hyatt-cabo-del-sol",
+"approx": true
+},
+{
+"n": "Park Hyatt Mexico City Polanco",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.4296,
+"lon": -99.196,
+"url": "https://www.hyatt.com/park-hyatt/en-US/mexph-park-hyatt-mexico-city-polanco",
+"approx": true
+},
+{
+"n": "Park Hyatt Riviera Maya",
+"ville": "Riviera Maya",
+"pays": "MEX",
+"lat": 20.63,
+"lon": -87.08,
+"url": "https://www.hyatt.com/park-hyatt/en-US/canph-park-hyatt-riviera-maya",
+"approx": true,
+"e": "chantier"
+},
+{
+"n": "Park Hyatt Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.284233,
+"lon": 51.527797,
+"url": "https://www.hyatt.com/park-hyatt/en-US/dohph-park-hyatt-doha"
+},
+{
+"n": "Park Hyatt Jeddah – Marina, Club and Spa",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.513706,
+"lon": 39.154595,
+"url": "https://www.hyatt.com/park-hyatt/en-US/jedph-park-hyatt-jeddah-marina-club-and-spa"
+},
+{
+"n": "Park Hyatt Abu Dhabi Hotel and Villas",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.545217,
+"lon": 54.4348,
+"url": "https://www.hyatt.com/park-hyatt/en-US/abuph-park-hyatt-abu-dhabi-hotel-and-villas"
+},
+{
+"n": "Park Hyatt Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.244147,
+"lon": 55.332788,
+"url": "https://www.hyatt.com/park-hyatt/en-US/dxbph-park-hyatt-dubai",
+"e": "reouverture"
+},
+{
+"n": "Park Hyatt Vancouver",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.285731,
+"lon": -123.1238,
+"url": "https://www.hyatt.com/hyatt-hotels/en-US/yvrph-hyatt-vancouver-downtown-alberni",
+"e": "chantier"
+},
+{
+"n": "Park Hyatt Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.669196,
+"lon": -79.394618,
+"url": "https://www.hyatt.com/park-hyatt/en-US/torph-park-hyatt-toronto"
+},
+{
+"n": "Park Hyatt Aviara Resort, Golf Club & Spa",
+"ville": "Carlsbad",
+"pays": "USA",
+"lat": 33.099319,
+"lon": -117.285636,
+"url": "https://www.hyatt.com/park-hyatt/en-US/sanpa-park-hyatt-aviara-resort"
+},
+{
+"n": "Park Hyatt Beaver Creek Resort and Spa",
+"ville": "Beaver Creek",
+"pays": "USA",
+"lat": 39.604508,
+"lon": -106.515676,
+"url": "https://www.hyatt.com/park-hyatt/en-US/beave-park-hyatt-beaver-creek-resort-and-spa"
+},
+{
+"n": "Park Hyatt Washington D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.905797,
+"lon": -77.051092,
+"url": "https://www.hyatt.com/park-hyatt/en-US/wasph-park-hyatt-washington-dc"
+},
+{
+"n": "Park Hyatt Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.897235,
+"lon": -87.625267,
+"url": "https://www.hyatt.com/park-hyatt/en-US/chiph-park-hyatt-chicago"
+},
+{
+"n": "Park Hyatt New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.76542,
+"lon": -73.979056,
+"url": "https://www.hyatt.com/park-hyatt/en-US/nycph-park-hyatt-new-york"
+}
+]
+}
