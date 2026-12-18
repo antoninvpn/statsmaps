@@ -311,12 +311,11 @@
 "n": "Rosewood Miyakojima",
 "ville": "Miyakojima",
 "pays": "JPN",
-"lat": 24.83,
-"lon": 125.29,
+"lat": 24.841647,
+"lon": 125.287568,
 "url": "https://www.rosewoodhotels.com/en/miyakojima",
 "mail": "miyakojima@rosewoodhotels.com",
-"a": 2025,
-"approx": true
+"a": 2025
 },
 {
 "n": "Rosewood San Miguel de Allende",
