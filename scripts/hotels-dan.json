@@ -1,0 +1,144 @@
+{
+"source": "Site officiel danhotels.com, 18/12/2026 : 17 hôtels (16 en Israël + The Den Bengaluru en Inde). Le site ne donne ni positions ni e-mails par hôtel : positions OpenStreetMap ; Nazareth, Safed et Bengaluru approchées. Pas d'années.",
+"hotels": [
+{
+"n": "King David Hotel",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.7743582,
+"lon": 35.2225158,
+"url": "https://www.danhotels.com/JerusalemHotels/KingDavidJerusalemHotel"
+},
+{
+"n": "Dan Jerusalem Hotel",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.7975843,
+"lon": 35.2358804,
+"url": "https://www.danhotels.com/JerusalemHotels/DanJerusalemHotel"
+},
+{
+"n": "Dan Panorama Jerusalem",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.7727793,
+"lon": 35.221501,
+"url": "https://www.danhotels.com/JerusalemHotels/DanPanoramaJerusalemHotel"
+},
+{
+"n": "Dan Boutique Jerusalem",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.7663661,
+"lon": 35.2262094,
+"url": "https://www.danhotels.com/JerusalemHotels/DanBoutiqueJerusalemHotel"
+},
+{
+"n": "Dan Tel Aviv Hotel",
+"ville": "Tel Aviv",
+"pays": "ISR",
+"lat": 32.0794625,
+"lon": 34.7676254,
+"url": "https://www.danhotels.com/TelAvivHotels/DanTelAvivHotel"
+},
+{
+"n": "Dan Panorama Tel Aviv",
+"ville": "Tel Aviv",
+"pays": "ISR",
+"lat": 32.0647852,
+"lon": 34.763066,
+"url": "https://www.danhotels.com/TelAvivHotels/DanPanoramaTelAvivHotel"
+},
+{
+"n": "Link Hotel & Hub TLV",
+"ville": "Tel Aviv",
+"pays": "ISR",
+"lat": 32.0778183,
+"lon": 34.7904329,
+"url": "https://www.danhotels.com/TelAvivHotels/LinkHotelHubHotel"
+},
+{
+"n": "Dan Accadia Herzliya",
+"ville": "Herzliya",
+"pays": "ISR",
+"lat": 32.1664792,
+"lon": 34.799161,
+"url": "https://www.danhotels.com/TelAvivHotels/DanAccadiaHerzliyaHotel"
+},
+{
+"n": "Dan Eilat Hotel",
+"ville": "Eilat",
+"pays": "ISR",
+"lat": 29.5486357,
+"lon": 34.9651927,
+"url": "https://www.danhotels.com/EilatHotels/DanEilatHotel"
+},
+{
+"n": "Dan Panorama Eilat",
+"ville": "Eilat",
+"pays": "ISR",
+"lat": 29.5527202,
+"lon": 34.958583,
+"url": "https://www.danhotels.com/EilatHotels/DanPanoramaEilatHotel"
+},
+{
+"n": "Neptune Eilat",
+"ville": "Eilat",
+"pays": "ISR",
+"lat": 29.550782,
+"lon": 34.9573719,
+"url": "https://www.danhotels.com/EilatHotels/NeptuneEilatHotel"
+},
+{
+"n": "Dan Carmel Haifa",
+"ville": "Haifa",
+"pays": "ISR",
+"lat": 32.8100043,
+"lon": 34.984995,
+"url": "https://www.danhotels.com/HaifaHotels/DanCarmelHaifaHotel"
+},
+{
+"n": "Dan Panorama Haifa",
+"ville": "Haifa",
+"pays": "ISR",
+"lat": 32.8064966,
+"lon": 34.9874705,
+"url": "https://www.danhotels.com/HaifaHotels/DanPanoramaHaifaHotel"
+},
+{
+"n": "Dan Caesarea Resort",
+"ville": "Caesarea",
+"pays": "ISR",
+"lat": 32.4981262,
+"lon": 34.9054965,
+"url": "https://www.danhotels.com/CaesareaHotels/DanCaesareaHotel"
+},
+{
+"n": "Mary's Well Nazareth Hotel",
+"ville": "Nazareth",
+"pays": "ISR",
+"lat": 32.7025,
+"lon": 35.2978,
+"url": "https://www.danhotels.com/NorthHotels/MarysWellNazarethHotel",
+"approx": true
+},
+{
+"n": "Ruth Safed Hotel",
+"ville": "Safed",
+"pays": "ISR",
+"lat": 32.964,
+"lon": 35.495,
+"url": "https://www.danhotels.com/NorthHotels/RuthSafedHotel",
+"approx": true
+},
+{
+"n": "The Den Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.9845,
+"lon": 77.7293,
+"url": "https://www.denhotels.com",
+"approx": true
+}
+]
+}
