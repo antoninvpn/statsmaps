@@ -1,0 +1,646 @@
+{
+"source": "Liste officielle de stregis.com (fichier Marriott marriott_properties_XR), 18/12/2026 : position, e-mail, date d'ouverture. Écartés : résidences (Bermudes, Cap Cana, Residence Club d'Aspen) et ARTEZIA Bengaluru (ex-St. Regis, rebaptisé). E-mails nominatifs (personnes) retirés. Année gardée seulement si l'hôtel a ouvert directement sous St. Regis (date d'ouverture ≈ année de construction) ; New York = 1904 (le St. Regis d'origine). Londres : ouverture prévue en 2027.",
+"hotels": [
+{
+"n": "The St. Regis New Capital, Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.006611,
+"lon": 31.729028,
+"url": "https://www.marriott.com/CAIXA"
+},
+{
+"n": "The St. Regis Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.063008,
+"lon": 31.227337,
+"url": "https://www.marriott.com/CAIXR",
+"mail": "info.cairo@stregis.com",
+"a": 2020
+},
+{
+"n": "The St. Regis Le Morne Resort, Mauritius",
+"ville": "Le Morne",
+"pays": "MUS",
+"lat": -20.461354,
+"lon": 57.310266,
+"url": "https://www.marriott.com/MRUXM",
+"mail": "reservations@stregislemorne.com"
+},
+{
+"n": "The St. Regis La Bahia Blanca Resort, Tamuda Bay",
+"ville": "Tamuda Bay",
+"pays": "MAR",
+"lat": 35.774547,
+"lon": -5.346533,
+"url": "https://www.marriott.com/TTUBB",
+"mail": "sr.ttubb.reservation@stregis.com",
+"a": 2023
+},
+{
+"n": "The St. Regis Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.910847,
+"lon": 116.440155,
+"url": "https://www.marriott.com/BJSXR",
+"mail": "reservation.beijing@stregis.com",
+"a": 1997
+},
+{
+"n": "The St. Regis Shenzhen Bao'an",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.551509,
+"lon": 113.881151,
+"url": "https://www.marriott.com/SZXXS",
+"mail": "szbaoan.butler@stregis.com",
+"a": 2025
+},
+{
+"n": "The St. Regis Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.543076,
+"lon": 114.106664,
+"url": "https://www.marriott.com/SZXXR",
+"mail": "stregis.shenzhen@stregis.com",
+"a": 2011
+},
+{
+"n": "The St. Regis Zhuhai",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.171623,
+"lon": 113.526596,
+"url": "https://www.marriott.com/ZUHXR",
+"mail": "stregis.zhuhai@stregis.com",
+"a": 2018
+},
+{
+"n": "The St. Regis Sanya Yalong Bay Resort",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.218383,
+"lon": 109.612113,
+"url": "https://www.marriott.com/SYXXR",
+"mail": "reservations.sanya@stregis.com",
+"a": 2011
+},
+{
+"n": "The St. Regis Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.279865,
+"lon": 114.174898,
+"url": "https://www.marriott.com/HKGXR",
+"mail": "stregis.hongkong@stregis.com",
+"a": 2019
+},
+{
+"n": "The St. Regis Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.169556,
+"lon": 113.044209,
+"url": "https://www.marriott.com/CSXXR",
+"mail": "stregis.changsha@stregishotels.com",
+"a": 2017
+},
+{
+"n": "The St. Regis Macao",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.147532,
+"lon": 113.565496,
+"url": "https://www.marriott.com/MFMXR",
+"mail": "reservation.macao@stregis.com",
+"a": 2015
+},
+{
+"n": "The St. Regis Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.6605,
+"lon": 104.0743,
+"url": "https://www.marriott.com/CTUXR",
+"mail": "chengdu.butler@stregis.com",
+"a": 2014
+},
+{
+"n": "The St. Regis Shanghai Jingan",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.231014,
+"lon": 121.456309,
+"url": "https://www.marriott.com/SHAXR",
+"mail": "reservations.shanghai@stregis.com",
+"a": 2017
+},
+{
+"n": "The St. Regis on the Bund, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.228094,
+"lon": 121.496578,
+"url": "https://www.marriott.com/SHAXB",
+"mail": "sr.shaxb.reservation@stregis.com"
+},
+{
+"n": "The St. Regis Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.0565,
+"lon": 120.3699,
+"url": "https://www.marriott.com/TAOXR",
+"a": 2021
+},
+{
+"n": "The St. Regis Tianjin",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.129677,
+"lon": 117.197406,
+"url": "https://www.marriott.com/TSNXR",
+"mail": "stregis.tianjin@stregis.com",
+"a": 2011
+},
+{
+"n": "The St. Regis Lhasa Resort",
+"ville": "Lhasa",
+"pays": "CHN",
+"lat": 29.646377,
+"lon": 91.141901,
+"url": "https://www.marriott.com/LXAXR",
+"mail": "reservation.lhasa@marriott.com",
+"a": 2010
+},
+{
+"n": "The St. Regis Bora Bora Resort",
+"ville": "Bora Bora",
+"pays": "PYF",
+"lat": -16.486419,
+"lon": -151.696515,
+"url": "https://www.marriott.com/BOBXR",
+"mail": "reservations1@stregis.com",
+"a": 2006
+},
+{
+"n": "The St. Regis Goa Resort",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.15613,
+"lon": 73.94828,
+"url": "https://www.marriott.com/GOIXR",
+"mail": "sr.goixr.reservations.goa@stregis.com"
+},
+{
+"n": "The St. Regis Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.993561,
+"lon": 72.823818,
+"url": "https://www.marriott.com/BOMXR",
+"mail": "stregis.mumbai@stregis.com",
+"a": 2015
+},
+{
+"n": "The St. Regis Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.206329,
+"lon": 106.827502,
+"url": "https://www.marriott.com/JKTXR",
+"mail": "reservation.stregisjakarta@stregis.com",
+"a": 2022
+},
+{
+"n": "The St. Regis Bali Resort",
+"ville": "Nusa Dua",
+"pays": "IDN",
+"lat": -8.812646,
+"lon": 115.226592,
+"url": "https://www.marriott.com/DPSXR",
+"mail": "stregis.bali@stregis.com",
+"a": 2008
+},
+{
+"n": "The St. Regis Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.683244,
+"lon": 135.501152,
+"url": "https://www.marriott.com/OSAXR",
+"mail": "stregis.osaka@stregis.com",
+"a": 2010
+},
+{
+"n": "The St. Regis Astana",
+"ville": "Astana",
+"pays": "KAZ",
+"lat": 51.152944,
+"lon": 71.425252,
+"url": "https://www.marriott.com/TSEXR",
+"mail": "reservations.astana@stregis.com",
+"a": 2017
+},
+{
+"n": "The St. Regis Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.13684,
+"lon": 101.6891,
+"url": "https://www.marriott.com/KULXR",
+"mail": "stregis.kualalumpur@stregis.com",
+"a": 2016
+},
+{
+"n": "The St. Regis Langkawi",
+"ville": "Langkawi",
+"pays": "MYS",
+"lat": 6.296172,
+"lon": 99.862571,
+"url": "https://www.marriott.com/LGKXR",
+"mail": "reservation.langkawi@stregis.com",
+"a": 2016
+},
+{
+"n": "The St. Regis Maldives Vommuli Resort",
+"ville": "Dhaalu Atoll",
+"pays": "MDV",
+"lat": 2.910811,
+"lon": 72.865534,
+"url": "https://www.marriott.com/MLEXR",
+"mail": "reservations.vommuli@stregishotels.com",
+"a": 2016
+},
+{
+"n": "The St. Regis Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.306069,
+"lon": 103.826112,
+"url": "https://www.marriott.com/SINXR",
+"mail": "singapore.butler@stregis.com",
+"a": 2007
+},
+{
+"n": "The St. Regis Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.739983,
+"lon": 100.539877,
+"url": "https://www.marriott.com/BKKXR",
+"mail": "stregis.bangkok@stregis.com",
+"a": 2011
+},
+{
+"n": "The St. Regis Aruba Resort",
+"ville": "Aruba",
+"pays": "ABW",
+"lat": 12.565053,
+"lon": -70.049418,
+"url": "https://www.marriott.com/AUAXR",
+"mail": "sr.auaxr.guestrelations@stregis.com",
+"a": 2025
+},
+{
+"n": "The St. Regis Bermuda Resort",
+"ville": "St. George's",
+"pays": "BMU",
+"lat": 32.389437,
+"lon": -64.674464,
+"url": "https://www.marriott.com/BDAXR",
+"mail": "sr.bdaxr.leadership@stregis.com",
+"a": 2021
+},
+{
+"n": "The St. Regis Cap Cana Resort",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.456149,
+"lon": -68.415118,
+"url": "https://www.marriott.com/PUJXR",
+"mail": "reservations.capcana@stregis.com",
+"a": 2025
+},
+{
+"n": "The St. Regis Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.425627,
+"lon": -99.172356,
+"url": "https://www.marriott.com/MEXXR",
+"mail": "mexico.city@stregis.com",
+"a": 2009
+},
+{
+"n": "The St. Regis Punta Mita Resort",
+"ville": "Punta Mita",
+"pays": "MEX",
+"lat": 20.76791,
+"lon": -105.538033,
+"url": "https://www.marriott.com/PVRXR",
+"mail": "puntamita.butler@stregis.com",
+"a": 2008
+},
+{
+"n": "The St. Regis Costa Mujeres Resort, Cancun",
+"ville": "Cancún",
+"pays": "MEX",
+"lat": 21.213111,
+"lon": -86.802417,
+"url": "https://www.marriott.com/CUNCM",
+"a": 2026
+},
+{
+"n": "The St. Regis Kanai Resort, Riviera Maya",
+"ville": "Playa del Carmen",
+"pays": "MEX",
+"lat": 20.718149,
+"lon": -86.988858,
+"url": "https://www.marriott.com/CUNXR",
+"mail": "sr.cunxr.reservations@marriott.com",
+"a": 2023
+},
+{
+"n": "The St. Regis Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.492728,
+"lon": 19.053754,
+"url": "https://www.marriott.com/BUDXR",
+"mail": "reservations.budapest@stregis.com"
+},
+{
+"n": "The St. Regis Florence",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.77208,
+"lon": 11.24494,
+"url": "https://www.marriott.com/FLRXR",
+"mail": "stregisflorence@stregis.com"
+},
+{
+"n": "The St. Regis Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.9037,
+"lon": 12.495,
+"url": "https://www.marriott.com/ROMXR",
+"mail": "stregisrome@stregis.com"
+},
+{
+"n": "The St. Regis Venice",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.431933,
+"lon": 12.33549,
+"url": "https://www.marriott.com/VCEXR",
+"mail": "stregisvenice@stregis.com"
+},
+{
+"n": "The St. Regis Belgrade",
+"ville": "Belgrade",
+"pays": "SRB",
+"lat": 44.805436,
+"lon": 20.446451,
+"url": "https://www.marriott.com/BEGXR",
+"mail": "butlerbelgrade@stregis.com",
+"a": 2024
+},
+{
+"n": "The St. Regis Mardavall Mallorca Resort",
+"ville": "Mallorca",
+"pays": "ESP",
+"lat": 39.527402,
+"lon": 2.550695,
+"url": "https://www.marriott.com/PMIXR",
+"mail": "info.mardavall@stregis.com",
+"a": 2002
+},
+{
+"n": "The St. Regis Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.047946,
+"lon": 28.992727,
+"url": "https://www.marriott.com/ISTXR",
+"mail": "istanbul.butler@stregis.com",
+"a": 2015
+},
+{
+"n": "The St. Regis London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.511115,
+"lon": -0.143057,
+"url": "https://www.marriott.com/LONXR",
+"mail": "reservations.london@stregis.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The St. Regis Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.957958,
+"lon": 35.877922,
+"url": "https://www.marriott.com/AMMXR",
+"mail": "ammaninfo.sr@stregishotels.com",
+"a": 2019
+},
+{
+"n": "The St. Regis Kuwait",
+"ville": "Kuwait City",
+"pays": "KWT",
+"lat": 29.36157,
+"lon": 47.96212,
+"url": "https://www.marriott.com/KWIXR",
+"a": 2022
+},
+{
+"n": "The St. Regis Al Mouj Muscat Resort",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.618599,
+"lon": 58.28518,
+"url": "https://www.marriott.com/MCTXR",
+"mail": "reservations.muscat@stregis.com",
+"a": 2024
+},
+{
+"n": "The St. Regis Marsa Arabia Island, The Pearl Qatar",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.369321,
+"lon": 51.543705,
+"url": "https://www.marriott.com/DOHXP",
+"mail": "reservations.doha@stregis.com",
+"a": 2022
+},
+{
+"n": "The St. Regis Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.351085,
+"lon": 51.530514,
+"url": "https://www.marriott.com/DOHXR",
+"mail": "doha.butler@stregis.com",
+"a": 2012
+},
+{
+"n": "The St. Regis Red Sea Resort",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.547435,
+"lon": 36.745282,
+"url": "https://www.marriott.com/EJHXR",
+"a": 2023
+},
+{
+"n": "The St. Regis Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.667347,
+"lon": 46.626019,
+"url": "https://www.marriott.com/RUHXR",
+"mail": "stregis.riyadh@stregis.com",
+"a": 2023
+},
+{
+"n": "The St. Regis Saadiyat Island Resort, Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.541121,
+"lon": 54.424746,
+"url": "https://www.marriott.com/AUHXR",
+"mail": "reservations.saadiyat@stregis.com",
+"a": 2011
+},
+{
+"n": "The St. Regis Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.463583,
+"lon": 54.327589,
+"url": "https://www.marriott.com/AUHRX",
+"mail": "info.abudhabi@stregis.com"
+},
+{
+"n": "The St. Regis Downtown Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.185858,
+"lon": 55.273609,
+"url": "https://www.marriott.com/DXBDX",
+"mail": "sr.dxbdx.butler@stregis.com"
+},
+{
+"n": "The St. Regis Dubai, The Palm",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.1142,
+"lon": 55.139812,
+"url": "https://www.marriott.com/DXBPX",
+"mail": "stregispalm.res@stregis.com",
+"a": 2021
+},
+{
+"n": "The St. Regis Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.64976,
+"lon": -79.380411,
+"url": "https://www.marriott.com/YYZXR",
+"mail": "toronto.butlers@stregis.com"
+},
+{
+"n": "The St. Regis San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.785924,
+"lon": -122.401551,
+"url": "https://www.marriott.com/SFOXR",
+"mail": "sfoxr.frontofficemgrs@marriott.com",
+"a": 2005
+},
+{
+"n": "The St. Regis Aspen Resort",
+"ville": "Aspen",
+"pays": "USA",
+"lat": 39.187117,
+"lon": -106.821312,
+"url": "https://www.marriott.com/ASEXR",
+"mail": "aspen.reservations@stregis.com"
+},
+{
+"n": "The St. Regis Washington, D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.90166,
+"lon": -77.036351,
+"url": "https://www.marriott.com/WASSX"
+},
+{
+"n": "The St. Regis Bal Harbour Resort",
+"ville": "Bal Harbour",
+"pays": "USA",
+"lat": 25.888394,
+"lon": -80.123152,
+"url": "https://www.marriott.com/MIAXR",
+"mail": "info.balharbour@stregis.com",
+"a": 2011
+},
+{
+"n": "The St. Regis Longboat Key Resort",
+"ville": "Longboat Key",
+"pays": "USA",
+"lat": 27.352702,
+"lon": -82.610538,
+"url": "https://www.marriott.com/SRQLS",
+"a": 2024
+},
+{
+"n": "The St. Regis Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.839975,
+"lon": -84.382508,
+"url": "https://www.marriott.com/ATLXR",
+"mail": "stregisatlantaleads.01714@stregis.com",
+"a": 2009
+},
+{
+"n": "The St. Regis Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.887286,
+"lon": -87.617631,
+"url": "https://www.marriott.com/CHIXR",
+"mail": "info.chicago@stregis.com",
+"a": 2023
+},
+{
+"n": "The St. Regis New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.761302,
+"lon": -73.974807,
+"url": "https://www.marriott.com/NYCXR",
+"mail": "stregisny.res@stregis.com",
+"a": 1904
+},
+{
+"n": "The St. Regis Deer Valley",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.638315,
+"lon": -111.477115,
+"url": "https://www.marriott.com/SLCXR",
+"mail": "slcxr.reservations@stregis.com",
+"a": 2009
+}
+]
+}
