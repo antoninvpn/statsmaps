@@ -1,0 +1,1366 @@
+{
+"source": "Liste officielle de jwmarriott.com (fichier Marriott marriott_properties_JW), 18/12/2026 : position, e-mail, date d'ouverture. Écarté : Jubilee Prestige Hotel Ratchadapisek (Bangkok), rangé sous JW Marriott par Marriott mais pas encore à ce nom. Gardé : JW Marriott Saigon, The Apartments (choix d'Antonin de garder ce genre de doublon). E-mails nominatifs ou internes retirés. Année seulement si l'hôtel a ouvert directement sous JW Marriott (date d'ouverture ≈ année de construction).",
+"hotels": [
+{
+"n": "JW Marriott Hotel Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.07191,
+"lon": 31.434422,
+"url": "https://www.marriott.com/CAIJW",
+"mail": "mhrs.caijw.Pro.Team@marriott.com"
+},
+{
+"n": "JW Marriott Mount Kenya Rhino Reserve Safari Camp",
+"ville": "Laikipia",
+"pays": "KEN",
+"lat": -0.202543,
+"lon": 36.89708,
+"url": "https://www.marriott.com/NBORJ",
+"a": 2026
+},
+{
+"n": "JW Marriott Masai Mara Lodge",
+"ville": "Masai Mara",
+"pays": "KEN",
+"lat": -1.46312,
+"lon": 35.26767,
+"url": "https://www.marriott.com/NBOMJ",
+"mail": "info@jwmarriottmasaimara.com",
+"a": 2023
+},
+{
+"n": "JW Marriott Hotel Nairobi",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.269095,
+"lon": 36.81,
+"url": "https://www.marriott.com/NBOJW",
+"mail": "mhrs.nbojw.reservteam@marriott.com",
+"a": 2024
+},
+{
+"n": "JW Marriott Hotel Beijing Dongzhimen",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.94394,
+"lon": 116.438543,
+"url": "https://www.marriott.com/BJSJD",
+"mail": "bjsjd.reservation@jwmarriott.com",
+"a": 2026
+},
+{
+"n": "JW Marriott Hotel Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.91019,
+"lon": 116.48198,
+"url": "https://www.marriott.com/BJSJW",
+"mail": "jwmarriottbeijing@marriotthotels.com",
+"a": 2007
+},
+{
+"n": "JW Marriott Hotel Beijing Central",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.89547,
+"lon": 116.375638,
+"url": "https://www.marriott.com/BJSJC",
+"mail": "mhrs.bjsjc.ays@marriott.com",
+"a": 2014
+},
+{
+"n": "JW Marriott Hotel Chongqing",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.556886,
+"lon": 106.571024,
+"url": "https://www.marriott.com/CKGJW",
+"mail": "mhrs.ckgjw.reservation@marriott.com",
+"a": 2014
+},
+{
+"n": "JW Marriott Hotel Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.536325,
+"lon": 114.032304,
+"url": "https://www.marriott.com/SZXJW",
+"mail": "jw.szxjw.rsvn@marriott.com",
+"a": 2009
+},
+{
+"n": "JW Marriott Hotel Shenzhen Snow World",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.71538,
+"lon": 113.770228,
+"url": "https://www.marriott.com/SZXJQ",
+"mail": "jw.szxjq.rev@marriott.com",
+"a": 2026
+},
+{
+"n": "JW Marriott Hotel Shenzhen Bao'an",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.546621,
+"lon": 113.880745,
+"url": "https://www.marriott.com/SZXBA",
+"mail": "jwmarriottshenzhenbaoan@marriott.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Hotel Sanya Dadonghai Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.215442,
+"lon": 109.513639,
+"url": "https://www.marriott.com/SYXDB",
+"mail": "mhrs.syxdb.reservation@marriotthotels.com",
+"a": 2014
+},
+{
+"n": "JW Marriott Sanya Haitang Bay Resort & Spa",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.349307,
+"lon": 109.738156,
+"url": "https://www.marriott.com/SYXJW",
+"mail": "mhrs.syxjw.gsm@jwmarriotthotels.com"
+},
+{
+"n": "JW Marriott Hotel Harbin River North",
+"ville": "Harbin",
+"pays": "CHN",
+"lat": 45.795757,
+"lon": 126.52244,
+"url": "https://www.marriott.com/HRBJW"
+},
+{
+"n": "JW Marriott Hotel Zhengzhou",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.770492,
+"lon": 113.721479,
+"url": "https://www.marriott.com/CGOJW",
+"a": 2014
+},
+{
+"n": "JW Marriott Hotel Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.277509,
+"lon": 114.166341,
+"url": "https://www.marriott.com/HKGDT",
+"mail": "jwmarriott.hk@marriotthotels.com",
+"a": 1989
+},
+{
+"n": "JW Marriott Hotel Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.151135,
+"lon": 112.986075,
+"url": "https://www.marriott.com/CSXJC",
+"mail": "jw.csxjc.gsm@jwmarriott.com",
+"a": 2022
+},
+{
+"n": "JW Marriott Hotel Wuxi",
+"ville": "Wuxi",
+"pays": "CHN",
+"lat": 31.576128,
+"lon": 120.303066,
+"url": "https://www.marriott.com/WUXJW",
+"mail": "jw.wuxjw.gsm@marriott.com"
+},
+{
+"n": "JW Marriott Hotel Macau",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.146725,
+"lon": 113.555455,
+"url": "https://www.marriott.com/MFMJW",
+"mail": "jwreservation@galaxyentertainment.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Hotel Yinchuan",
+"ville": "Yinchuan",
+"pays": "CHN",
+"lat": 38.48281,
+"lon": 106.227126,
+"url": "https://www.marriott.com/INCJW",
+"mail": "mhrs.incjw.gsm@marriott.com",
+"a": 2020
+},
+{
+"n": "JW Marriott Hotel Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.65681,
+"lon": 104.070995,
+"url": "https://www.marriott.com/CTUMJ",
+"mail": "mhrs.ctumj.reservations@marriotthotels.com",
+"a": 2016
+},
+{
+"n": "JW Marriott Marquis Hotel Shanghai Pudong",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.217075,
+"lon": 121.51408,
+"url": "https://www.marriott.com/SHAMJ",
+"mail": "mhrs.shamj.ays@marriott.com",
+"a": 2019
+},
+{
+"n": "JW Marriott Hotel Shanghai Fengxian",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 30.934653,
+"lon": 121.499225,
+"url": "https://www.marriott.com/SHAJF",
+"mail": "mhrs.shajf.gsm@marriott.com",
+"a": 2021
+},
+{
+"n": "JW Marriott Hotel Shanghai at Tomorrow Square",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.230711,
+"lon": 121.469886,
+"url": "https://www.marriott.com/SHAJW",
+"mail": "mhrs.shajw.reservations@marriott.com",
+"a": 2003
+},
+{
+"n": "JW Marriott Hotel Qufu",
+"ville": "Qufu",
+"pays": "CHN",
+"lat": 35.602454,
+"lon": 116.994246,
+"url": "https://www.marriott.com/JNGJW",
+"mail": "jw.jngjw.marcom@marriott.com",
+"a": 2019
+},
+{
+"n": "JW Marriott Hotel Taiyuan",
+"ville": "Taiyuan",
+"pays": "CHN",
+"lat": 37.824594,
+"lon": 112.568768,
+"url": "https://www.marriott.com/TYNJW",
+"mail": "tynjw.taiyuan@marriott.com"
+},
+{
+"n": "JW Marriott Hotel Xi'an",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.338308,
+"lon": 108.936307,
+"url": "https://www.marriott.com/XIYJW",
+"mail": "GSM.XIYJW@JWMARRIOTT.COM"
+},
+{
+"n": "JW Marriott Hotel Xi'an Southwest",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.227814,
+"lon": 108.890396,
+"url": "https://www.marriott.com/XIYJS"
+},
+{
+"n": "JW Marriott Hotel Zhejiang Anji",
+"ville": "Anji",
+"pays": "CHN",
+"lat": 30.614168,
+"lon": 119.707498,
+"url": "https://www.marriott.com/HGHAJ",
+"mail": "mhrs.hghaj.service@marriott.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Hotel Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.274641,
+"lon": 120.15737,
+"url": "https://www.marriott.com/HGHJW",
+"mail": "mhrs.hghjw.gsm@marriotthotels.com",
+"a": 2010
+},
+{
+"n": "JW Marriott Bengaluru Prestige Golfshire Resort & Spa",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.3115,
+"lon": 77.69202,
+"url": "https://www.marriott.com/BLRNH",
+"mail": "jw.blrnh.reservations@marriott.com",
+"a": 2022
+},
+{
+"n": "JW Marriott Hotel Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.972581,
+"lon": 77.595199,
+"url": "https://www.marriott.com/BLRJW",
+"mail": "jw.blrjw.reservation.exec@marriotthotels.com"
+},
+{
+"n": "JW Marriott Hotel Chandigarh",
+"ville": "Chandigarh",
+"pays": "IND",
+"lat": 30.726606,
+"lon": 76.767223,
+"url": "https://www.marriott.com/IXCJW",
+"mail": "Reservations.chandigarh@marriott.com",
+"a": 2011
+},
+{
+"n": "JW Marriott Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.59957,
+"lon": 73.74498,
+"url": "https://www.marriott.com/GOIVM",
+"mail": "jw.goivm.reservation@jwmarriott.com",
+"a": 2023
+},
+{
+"n": "JW Marriott Hotel Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.548246,
+"lon": 88.3997,
+"url": "https://www.marriott.com/CCUJW",
+"mail": "jw.ccujw.reservations@marriotthotels.com",
+"a": 2016
+},
+{
+"n": "JW Marriott Mumbai Sahar",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.102659,
+"lon": 72.877801,
+"url": "https://www.marriott.com/BOMSA",
+"mail": "JWMumbaiSaharReservations@marriott.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Mumbai Juhu",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.101864,
+"lon": 72.826082,
+"url": "https://www.marriott.com/BOMJW",
+"mail": "mhrs.bomjw.reservations.dept@marriotthotels.com",
+"a": 2002
+},
+{
+"n": "JW Marriott Mussoorie Walnut Grove Resort & Spa",
+"ville": "Mussoorie",
+"pays": "IND",
+"lat": 30.481614,
+"lon": 78.046853,
+"url": "https://www.marriott.com/DEDJW",
+"mail": "jw.dedjw.reservations@marriotthotels.com",
+"a": 2014
+},
+{
+"n": "JW Marriott Hotel New Delhi Aerocity",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.552886,
+"lon": 77.121314,
+"url": "https://www.marriott.com/DELAP",
+"mail": "jw.delap.reservations@marriotthotels.com",
+"a": 2013
+},
+{
+"n": "JW Marriott Hotel Pune",
+"ville": "Pune",
+"pays": "IND",
+"lat": 18.53246,
+"lon": 73.829514,
+"url": "https://www.marriott.com/PNQMC",
+"mail": "jw.pnqmc.reservations@marriotthotels.com",
+"a": 2010
+},
+{
+"n": "JW Marriott Ranthambore Resort & Spa",
+"ville": "Sawai Madhopur",
+"pays": "IND",
+"lat": 26.078417,
+"lon": 76.429307,
+"url": "https://www.marriott.com/JAIRJ",
+"mail": "jw.jairj.reservations1@marriott.com",
+"a": 2026
+},
+{
+"n": "JW Marriott Hotel Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.227529,
+"lon": 106.826913,
+"url": "https://www.marriott.com/JKTJW",
+"mail": "mhrs.jktjw.res@marriott.com",
+"a": 2001
+},
+{
+"n": "JW Marriott Hotel Medan",
+"ville": "Medan",
+"pays": "IDN",
+"lat": 3.596476,
+"lon": 98.675817,
+"url": "https://www.marriott.com/MESMC",
+"mail": "jwmarriott.medan@marriott.com",
+"a": 2008
+},
+{
+"n": "JW Marriott Bali Ubud Resort & Spa",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.403609,
+"lon": 115.244205,
+"url": "https://www.marriott.com/DPSUJ",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "JW Marriott Hotel Surabaya",
+"ville": "Surabaya",
+"pays": "IDN",
+"lat": -7.260116,
+"lon": 112.734968,
+"url": "https://www.marriott.com/SUBJW",
+"mail": "mhrs.subjw.reservations@marriotthotels.com"
+},
+{
+"n": "JW Marriott Hotel Nara",
+"ville": "Nara",
+"pays": "JPN",
+"lat": 34.68375,
+"lon": 135.805333,
+"url": "https://www.marriott.com/OSAJW",
+"mail": "jw.osajw.roomreservation@marriott.com",
+"a": 2020
+},
+{
+"n": "JW Marriott Hotel Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.634389,
+"lon": 139.73925,
+"url": "https://www.marriott.com/TYOJW",
+"mail": "reservations.tokyo@jwmarriott.com",
+"a": 2025
+},
+{
+"n": "JW Marriott Hotel Johor Bahru",
+"ville": "Johor Bahru",
+"pays": "MYS",
+"lat": 1.4622,
+"lon": 103.7436,
+"url": "https://www.marriott.com/JHBJW",
+"mail": "enquiries@jwmarriottjb.com"
+},
+{
+"n": "JW Marriott Hotel Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.147866,
+"lon": 101.71395,
+"url": "https://www.marriott.com/KULDT",
+"mail": "reservation@jwmarriottkl.com",
+"a": 1997
+},
+{
+"n": "JW Marriott Maldives Kaafu Atoll Island Resort",
+"ville": "Kaafu Atoll",
+"pays": "MDV",
+"lat": 4.089934,
+"lon": 73.523756,
+"url": "https://www.marriott.com/MLEJM",
+"mail": "reservations.maldives@jwmarriott.com",
+"a": 2025
+},
+{
+"n": "JW Marriott Maldives Resort & Spa",
+"ville": "Shaviyani Atoll",
+"pays": "MDV",
+"lat": 6.089769,
+"lon": 73.203635,
+"url": "https://www.marriott.com/MLEJS",
+"mail": "jw.maldives.Reservation@jwmarriott.com"
+},
+{
+"n": "JW Marriott Hotel Singapore South Beach",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.294561,
+"lon": 103.856119,
+"url": "https://www.marriott.com/SINJW",
+"mail": "jw.sinjw.contactus@marriotthotels.com",
+"a": 2016
+},
+{
+"n": "JW Marriott Jeju Resort & Spa",
+"ville": "Jeju",
+"pays": "KOR",
+"lat": 33.242877,
+"lon": 126.538184,
+"url": "https://www.marriott.com/CJUJU",
+"mail": "contact.jwmarriottjeju@marriott.com"
+},
+{
+"n": "JW Marriott Hotel Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.504109,
+"lon": 127.004864,
+"url": "https://www.marriott.com/SELJW",
+"mail": "mhrs.seljw.contactus@marriott.com",
+"a": 2000
+},
+{
+"n": "JW Marriott Dongdaemun Square Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.570357,
+"lon": 127.008938,
+"url": "https://www.marriott.com/SELDP",
+"mail": "mhrs.seldp.reservations@marriott.com",
+"a": 2014
+},
+{
+"n": "JW Marriott Hotel Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.74168,
+"lon": 100.55203,
+"url": "https://www.marriott.com/BKKDT",
+"mail": "mhrs.bkkdt.reservation@marriotthotels.com",
+"a": 1997
+},
+{
+"n": "JW Marriott Khao Lak Resort & Spa",
+"ville": "Phang Nga",
+"pays": "THA",
+"lat": 8.70147,
+"lon": 98.24116,
+"url": "https://www.marriott.com/HKTKL",
+"mail": "jw.khaolak.reservation@marriott.com",
+"a": 2009
+},
+{
+"n": "JW Marriott Phuket Resort & Spa",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 8.16589,
+"lon": 98.29509,
+"url": "https://www.marriott.com/HKTJW",
+"mail": "mhrs.hktjw.reservations@marriotthotels.com",
+"a": 2001
+},
+{
+"n": "JW Marriott Hotel Tashkent",
+"ville": "Tashkent",
+"pays": "UZB",
+"lat": 41.314643,
+"lon": 69.251826,
+"url": "https://www.marriott.com/TASJW",
+"mail": "jw.tasjw.reservations@marriott.com",
+"a": 2025
+},
+{
+"n": "JW Marriott Hotel Hanoi",
+"ville": "Hanoi",
+"pays": "VNM",
+"lat": 21.00791,
+"lon": 105.78316,
+"url": "https://www.marriott.com/HANJW",
+"mail": "mhrs.hanjw.reservation@marriott.com",
+"a": 2013
+},
+{
+"n": "JW Marriott Hotel & Suites Saigon, The Apartments",
+"ville": "Ho Chi Minh City",
+"pays": "VNM",
+"lat": 10.781473,
+"lon": 106.70138,
+"url": "https://www.marriott.com/SGNJT",
+"mail": "jw.sgnjs.reservation@marriott.com"
+},
+{
+"n": "JW Marriott Hotel & Suites Saigon",
+"ville": "Ho Chi Minh City",
+"pays": "VNM",
+"lat": 10.781058,
+"lon": 106.700539,
+"url": "https://www.marriott.com/SGNJS",
+"mail": "jw.sgnjs.reservation@marriott.com"
+},
+{
+"n": "JW Marriott Cam Ranh Bay Resort & Spa",
+"ville": "Nha Trang",
+"pays": "VNM",
+"lat": 12.093405,
+"lon": 109.192203,
+"url": "https://www.marriott.com/CXRJW",
+"mail": "JWRS.CamRanh.Reservation@marriott.com",
+"a": 2025
+},
+{
+"n": "JW Marriott Phu Quoc Emerald Bay Resort & Spa",
+"ville": "Phu Quoc",
+"pays": "VNM",
+"lat": 10.032,
+"lon": 104.02825,
+"url": "https://www.marriott.com/PQCJW",
+"mail": "mhrs.pqcjw.reservations@marriotthotels.com",
+"a": 2017
+},
+{
+"n": "JW Marriott Gold Coast Resort & Spa",
+"ville": "Surfers Paradise",
+"pays": "AUS",
+"lat": -27.991251,
+"lon": 153.427865,
+"url": "https://www.marriott.com/OOLSP",
+"mail": "reservations.goldcoast@jwmarriott.com"
+},
+{
+"n": "JW Marriott Fiji Resort & Spa",
+"ville": "Nadi",
+"pays": "FJI",
+"lat": -17.769898,
+"lon": 177.369547,
+"url": "https://www.marriott.com/NANJW",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "JW Marriott Auckland",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.845478,
+"lon": 174.765259,
+"url": "https://www.marriott.com/AKLJW",
+"mail": "reservations.auckland@jwmarriott.com"
+},
+{
+"n": "JW Marriott Guanacaste Beach Resort",
+"ville": "Guanacaste",
+"pays": "CRI",
+"lat": 10.246671,
+"lon": -85.845637,
+"url": "https://www.marriott.com/SJOJW",
+"mail": "reservations.sjojw@R-HR.COM",
+"a": 2008
+},
+{
+"n": "JW Marriott Costa Elena Resort & Spa, All-Inclusive",
+"ville": "La Cruz",
+"pays": "CRI",
+"lat": 11.037795,
+"lon": -85.730844,
+"url": "https://www.marriott.com/LIRCJ",
+"mail": "reservations@jwmarriottcostaelena.com"
+},
+{
+"n": "JW Marriott Hotel Santo Domingo",
+"ville": "Santo Domingo",
+"pays": "DOM",
+"lat": 18.472633,
+"lon": -69.941275,
+"url": "https://www.marriott.com/SDQJW",
+"mail": "mhrs.sdqjw.clerkfd@marriotthotels.com",
+"a": 2014
+},
+{
+"n": "JW Marriott Hotel Mexico City Santa Fe",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.367221,
+"lon": -99.2601,
+"url": "https://www.marriott.com/MEXSF",
+"mail": "jwsf.concierge@grupodiestra.com",
+"a": 2012
+},
+{
+"n": "JW Marriott Hotel Mexico City Polanco",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.426955,
+"lon": -99.194999,
+"url": "https://www.marriott.com/MEXJW",
+"mail": "mhrs.mexjw.ays.agents@marriotthotels.com"
+},
+{
+"n": "Casa Maat at JW Marriott Los Cabos Beach Resort & Spa",
+"ville": "San José del Cabo",
+"pays": "MEX",
+"lat": 23.067037,
+"lon": -109.655852,
+"url": "https://www.marriott.com/SJDJC",
+"mail": "jwlc.prearrival@grupodiestra.com"
+},
+{
+"n": "JW Marriott Los Cabos Beach Resort & Spa",
+"ville": "San José del Cabo",
+"pays": "MEX",
+"lat": 23.065943,
+"lon": -109.656516,
+"url": "https://www.marriott.com/SJDJW",
+"mail": "jwlc.prearrival@grupodiestra.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Hotel Guadalajara",
+"ville": "Guadalajara",
+"pays": "MEX",
+"lat": 20.69721,
+"lon": -103.373073,
+"url": "https://www.marriott.com/GDLJW",
+"mail": "reservations.gdljw@aimbridge.com",
+"a": 2022
+},
+{
+"n": "JW Marriott Hotel Monterrey Valle",
+"ville": "San Pedro Garza Garcia",
+"pays": "MEX",
+"lat": 25.650019,
+"lon": -100.35544,
+"url": "https://www.marriott.com/MTYJW",
+"mail": "recepcion.mtyjw@fibrainn.mx",
+"a": 2021
+},
+{
+"n": "JW Marriott Cancun Resort & Spa",
+"ville": "Cancún",
+"pays": "MEX",
+"lat": 21.088253,
+"lon": -86.770869,
+"url": "https://www.marriott.com/CUNJW",
+"a": 2001
+},
+{
+"n": "JW Marriott Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.974486,
+"lon": -79.507294,
+"url": "https://www.marriott.com/PTYMJ",
+"mail": "jwpanama.reservations@marriott.com"
+},
+{
+"n": "JW Marriott St. Maarten Beach Resort & Spa",
+"ville": "Dawn Beach",
+"pays": "SXM",
+"lat": 18.047877,
+"lon": -63.017907,
+"url": "https://www.marriott.com/SXMDB",
+"mail": "concierge@jwmarriottsxm.com",
+"a": 2024
+},
+{
+"n": "JW Marriott Hotel Caracas",
+"ville": "Caracas",
+"pays": "VEN",
+"lat": 10.489653,
+"lon": -66.86437,
+"url": "https://www.marriott.com/CCSJW",
+"mail": "recepcion@jwmarriott.net.ve",
+"a": 2002
+},
+{
+"n": "JW Marriott Absheron Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.374359,
+"lon": 49.856606,
+"url": "https://www.marriott.com/GYDJW",
+"mail": "jw.baku.info@marriott.com",
+"a": 2012
+},
+{
+"n": "JW Marriott Cannes",
+"ville": "Cannes",
+"pays": "FRA",
+"lat": 43.549744,
+"lon": 7.02552,
+"url": "https://www.marriott.com/NCEJW",
+"mail": "atyourservice@jwmarriottcannes.com"
+},
+{
+"n": "JW Marriott Hotel Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.50762,
+"lon": 13.36396,
+"url": "https://www.marriott.com/BERJW",
+"mail": "mail.berjw@jwmarriott.com"
+},
+{
+"n": "JW Marriott Hotel Frankfurt",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.115324,
+"lon": 8.680379,
+"url": "https://www.marriott.com/FRAJW",
+"mail": "info@jwfrankfurt.com"
+},
+{
+"n": "JW Marriott Crete Resort & Spa",
+"ville": "Chania",
+"pays": "GRC",
+"lat": 35.504989,
+"lon": 24.178715,
+"url": "https://www.marriott.com/CHQMJ",
+"mail": "reservations@jwmarriottcrete.com",
+"a": 2025
+},
+{
+"n": "JW Marriott Venice Resort & Spa",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.405217,
+"lon": 12.319539,
+"url": "https://www.marriott.com/VCEJW",
+"mail": "info.venice@jwmarriotthotels.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Bucharest Grand Hotel",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.425406,
+"lon": 26.077037,
+"url": "https://www.marriott.com/BUHRO",
+"mail": "jw.bucharest@marriott.com",
+"a": 2000
+},
+{
+"n": "JW Marriott Hotel Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.416863,
+"lon": -3.7001,
+"url": "https://www.marriott.com/MADJW",
+"mail": "reservations.jwmadrid@jwmadrid.com",
+"a": 2023
+},
+{
+"n": "JW Marriott Hotel Ankara",
+"ville": "Ankara",
+"pays": "TUR",
+"lat": 39.9097,
+"lon": 32.80662,
+"url": "https://www.marriott.com/ESBJW",
+"mail": "mhrs.esbjw.info@marriott.com",
+"a": 2011
+},
+{
+"n": "JW Marriott Hotel Istanbul Marmara Sea",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.974883,
+"lon": 28.852737,
+"url": "https://www.marriott.com/ISTMS",
+"a": 2022
+},
+{
+"n": "JW Marriott Istanbul Bosphorus",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.02408,
+"lon": 28.97925,
+"url": "https://www.marriott.com/ISTJB",
+"mail": "info.istanbulbosphorus@jwmarriott.com",
+"a": 2019
+},
+{
+"n": "JW Marriott Grosvenor House London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.509914,
+"lon": -0.155057,
+"url": "https://www.marriott.com/LONGH",
+"mail": "mhrs.longh.ays@marriotthotels.com"
+},
+{
+"n": "JW Marriott Hotel Kuwait City",
+"ville": "Kuwait City",
+"pays": "KWT",
+"lat": 29.365019,
+"lon": 47.96774,
+"url": "https://www.marriott.com/KWIJW",
+"mail": "jwmarriottkuwait@marriott.com"
+},
+{
+"n": "JW Marriott Hotel Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.568847,
+"lon": 58.328075,
+"url": "https://www.marriott.com/MCTMJ",
+"mail": "jwmarriott.muscat@marriott.com",
+"a": 2019
+},
+{
+"n": "JW Marriott Marquis City Center Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.324745,
+"lon": 51.533464,
+"url": "https://www.marriott.com/DOHJB",
+"mail": "mhrs.dohmq.ays@marriott.com"
+},
+{
+"n": "JW Marriott Hotel Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.792204,
+"lon": 46.632664,
+"url": "https://www.marriott.com/RUHJB",
+"mail": "jw.ruhjb.roomcontrollers@marriott.com"
+},
+{
+"n": "JW Marriott Marquis Hotel Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.185624,
+"lon": 55.258214,
+"url": "https://www.marriott.com/DXBJW",
+"mail": "jwmarquis.dubai@marriott.com",
+"a": 2012
+},
+{
+"n": "JW Marriott Hotel Marina",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.07721,
+"lon": 55.14059,
+"url": "https://www.marriott.com/DXBJM",
+"mail": "reservations.DXBJM@adnhmc.com"
+},
+{
+"n": "JW Marriott Edmonton ICE District",
+"ville": "Edmonton",
+"pays": "CAN",
+"lat": 53.545722,
+"lon": -113.495869,
+"url": "https://www.marriott.com/YEGJW",
+"mail": "mhrs.yegjw.concierge@marriott.com",
+"a": 2019
+},
+{
+"n": "JW Marriott Parq Vancouver",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.275435,
+"lon": -123.112862,
+"url": "https://www.marriott.com/YVRJW",
+"mail": "jwmarriottvancouverfrontofficeleadership@marriott.com",
+"a": 2017
+},
+{
+"n": "JW Marriott The Rosseau Muskoka Resort & Spa",
+"ville": "Muskoka Lakes",
+"pays": "CAN",
+"lat": 45.16859,
+"lon": -79.641883,
+"url": "https://www.marriott.com/YQAJW",
+"mail": "jwrosseau.reservations@marriott.com",
+"a": 2008
+},
+{
+"n": "JW Marriott Phoenix Desert Ridge Resort & Spa",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.681415,
+"lon": -111.968234,
+"url": "https://www.marriott.com/PHXDR",
+"mail": "mbs.customer.svc@marriott.com",
+"a": 2002
+},
+{
+"n": "JW Marriott Scottsdale Camelback Inn Resort & Spa",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.532932,
+"lon": -111.964213,
+"url": "https://www.marriott.com/PHXCB"
+},
+{
+"n": "JW Marriott Tucson Starr Pass Resort & Spa",
+"ville": "Tucson",
+"pays": "USA",
+"lat": 32.216064,
+"lon": -111.05073,
+"url": "https://www.marriott.com/TUSSP",
+"mail": "tusspvacationplanning@jwmarriottstarrpass.com",
+"a": 2005
+},
+{
+"n": "JW Marriott, Anaheim Resort",
+"ville": "Anaheim",
+"pays": "USA",
+"lat": 33.806258,
+"lon": -117.910233,
+"url": "https://www.marriott.com/SNAJW",
+"a": 2020
+},
+{
+"n": "JW Marriott Los Angeles L.A. LIVE",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.045194,
+"lon": -118.266451,
+"url": "https://www.marriott.com/LAXJW",
+"mail": "jwlalive@marriott.com",
+"a": 2010
+},
+{
+"n": "JW Marriott Desert Springs Resort & Spa",
+"ville": "Palm Desert",
+"pays": "USA",
+"lat": 33.755603,
+"lon": -116.361633,
+"url": "https://www.marriott.com/CTDCA",
+"a": 1987
+},
+{
+"n": "JW Marriott San Francisco Union Square",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.78832,
+"lon": -122.41033,
+"url": "https://www.marriott.com/SFOJW",
+"mail": "mhrs.sfojw.dops@marriott.com"
+},
+{
+"n": "JW Marriott Washington, DC",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.89631,
+"lon": -77.031593,
+"url": "https://www.marriott.com/WASJW",
+"mail": "WASJWCustomerCareTeam@marriott.com",
+"a": 1984
+},
+{
+"n": "JW Marriott Miami Turnberry Resort & Spa",
+"ville": "Aventura",
+"pays": "USA",
+"lat": 25.960087,
+"lon": -80.139133,
+"url": "https://www.marriott.com/MIAJT",
+"mail": "reservationturnberry@jwturnberry.com"
+},
+{
+"n": "JW Marriott Clearwater Beach Resort & Spa",
+"ville": "Clearwater Beach",
+"pays": "USA",
+"lat": 27.966149,
+"lon": -82.824605,
+"url": "https://www.marriott.com/TPAJW",
+"a": 2023
+},
+{
+"n": "JW Marriott Marco Island Beach Resort",
+"ville": "Marco Island",
+"pays": "USA",
+"lat": 25.928441,
+"lon": -81.728186,
+"url": "https://www.marriott.com/MRKFL",
+"mail": "MBS.Customer.Svc@marriott.com"
+},
+{
+"n": "JW Marriott Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.762238,
+"lon": -80.191162,
+"url": "https://www.marriott.com/MIAJW",
+"mail": "jwmarriottmiami@mdmusa.com",
+"a": 2000
+},
+{
+"n": "JW Marriott Marquis Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.770977,
+"lon": -80.189453,
+"url": "https://www.marriott.com/MIAMJ",
+"a": 2010
+},
+{
+"n": "JW Marriott Orlando, Grande Lakes",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.401334,
+"lon": -81.428003,
+"url": "https://www.marriott.com/MCOJW",
+"mail": "mcojw-curatedservices@marriott.com",
+"a": 2003
+},
+{
+"n": "JW Marriott Orlando Bonnet Creek Resort & Spa",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.360428,
+"lon": -81.52775,
+"url": "https://www.marriott.com/MCOJB",
+"mail": "JW.MCOJB.AYS@marriott.com",
+"a": 2020
+},
+{
+"n": "JW Marriott Tampa Water Street",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.941519,
+"lon": -82.453887,
+"url": "https://www.marriott.com/TPAJD",
+"mail": "jwtampasalesinquiries@marriott.com",
+"a": 2020
+},
+{
+"n": "JW Marriott Atlanta Downtown",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.7647,
+"lon": -84.389079,
+"url": "https://www.marriott.com/ATLJD"
+},
+{
+"n": "JW Marriott Atlanta Buckhead",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.846165,
+"lon": -84.359274,
+"url": "https://www.marriott.com/ATLJW",
+"mail": "ATLJWFrontOfficeLeaders@marriott.com"
+},
+{
+"n": "JW Marriott Savannah Plant Riverside District",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.083242,
+"lon": -81.09515,
+"url": "https://www.marriott.com/SAVJW",
+"mail": "prdinfo@kesslercollection.com",
+"a": 2020
+},
+{
+"n": "JW Marriott Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.879313,
+"lon": -87.632999,
+"url": "https://www.marriott.com/CHIJW",
+"mail": "CHIJWconcierge@marriott.com"
+},
+{
+"n": "JW Marriott Indianapolis",
+"ville": "Indianapolis",
+"pays": "USA",
+"lat": 39.767165,
+"lon": -86.16718,
+"url": "https://www.marriott.com/INDJW",
+"mail": "jwayssup@marriott.com",
+"a": 2011
+},
+{
+"n": "JW Marriott New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.952773,
+"lon": -90.068605,
+"url": "https://www.marriott.com/MSYJW",
+"mail": "Msyjwfrontoffice@marriott.com"
+},
+{
+"n": "JW Marriott Detroit Water Square",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.325314,
+"lon": -83.052519,
+"url": "https://www.marriott.com/DTWJD",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "JW Marriott Grand Rapids",
+"ville": "Grand Rapids",
+"pays": "USA",
+"lat": 42.965466,
+"lon": -85.67367,
+"url": "https://www.marriott.com/GRRJW",
+"mail": "jwgrinfo@ahchospitality.com",
+"a": 2007
+},
+{
+"n": "JW Marriott Minneapolis Mall of America",
+"ville": "Bloomington",
+"pays": "USA",
+"lat": 44.856378,
+"lon": -93.240981,
+"url": "https://www.marriott.com/MSPJW",
+"mail": "MSPJW-BILLING@marriott.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.222472,
+"lon": -80.84796,
+"url": "https://www.marriott.com/CLTJW",
+"mail": "jwcharlottefrontofficemanagersandsupervisors@whitelodging.com",
+"a": 2021
+},
+{
+"n": "JW Marriott Las Vegas Resort & Spa",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.174361,
+"lon": -115.290639,
+"url": "https://www.marriott.com/LASJW"
+},
+{
+"n": "JW Marriott Essex House New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.766293,
+"lon": -73.978508,
+"url": "https://www.marriott.com/NYCEX"
+},
+{
+"n": "JW Marriott Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.156544,
+"lon": -86.780733,
+"url": "https://www.marriott.com/BNAJW",
+"mail": "jwnashvillefrontdeskmanagers@turnberry.com",
+"a": 2018
+},
+{
+"n": "JW Marriott Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.264292,
+"lon": -97.743891,
+"url": "https://www.marriott.com/AUSJW",
+"mail": "jwaustinfomanagersandsupervisors@whitelodging.com",
+"a": 2015
+},
+{
+"n": "JW Marriott Dallas Arts District",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.78642,
+"lon": -96.798583,
+"url": "https://www.marriott.com/DALJA",
+"a": 2023
+},
+{
+"n": "JW Marriott Houston Downtown",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.758412,
+"lon": -95.36418,
+"url": "https://www.marriott.com/HOUDJ"
+},
+{
+"n": "JW Marriott Houston by The Galleria",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.740638,
+"lon": -95.465656,
+"url": "https://www.marriott.com/HOUJW",
+"mail": "HOUJWFOleaders@marriott.com"
+},
+{
+"n": "JW Marriott San Antonio Hill Country Resort & Spa",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.666697,
+"lon": -98.401064,
+"url": "https://www.marriott.com/SATJW",
+"a": 2010
+},
+{
+"n": "JW Marriott Reston Station",
+"ville": "Reston",
+"pays": "USA",
+"lat": 38.94927,
+"lon": -77.33762,
+"url": "https://www.marriott.com/WASRJ",
+"a": 2025
+},
+{
+"n": "JW Marriott Hotel Sao Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.625082,
+"lon": -46.706991,
+"url": "https://www.marriott.com/SAOJW",
+"mail": "reservas.brasil@marriott.com"
+},
+{
+"n": "JW Marriott Hotel Rio de Janeiro",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.972211,
+"lon": -43.185391,
+"url": "https://www.marriott.com/RIOMC",
+"mail": "recepcao.jwrio@marriott.com",
+"a": 2001
+},
+{
+"n": "JW Marriott Hotel Bogota",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.6569,
+"lon": -74.055625,
+"url": "https://www.marriott.com/BOGJW",
+"mail": "fosupervisor.bogjw@r-hr.com",
+"a": 2010
+},
+{
+"n": "JW Marriott Quito",
+"ville": "Quito",
+"pays": "ECU",
+"lat": -0.197045,
+"lon": -78.489109,
+"url": "https://www.marriott.com/UIODT",
+"mail": "frontdesk@marriottquito.com",
+"a": 1999
+},
+{
+"n": "JW Marriott El Convento Cusco",
+"ville": "Cusco",
+"pays": "PER",
+"lat": -13.516837,
+"lon": -71.976122,
+"url": "https://www.marriott.com/CUZMC",
+"mail": "frontdesk.cusco@marriott.com",
+"a": 2012
+},
+{
+"n": "JW Marriott Hotel Lima",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.131926,
+"lon": -77.029251,
+"url": "https://www.marriott.com/LIMDT",
+"mail": "frontdesk.lima@marriott.com",
+"a": 2000
+}
+]
+}
