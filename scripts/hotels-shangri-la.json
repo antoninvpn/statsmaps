@@ -826,12 +826,11 @@
 "n": "Songtei Kyoto, Shangri-La Signatures",
 "ville": "Kyoto",
 "pays": "JPN",
-"lat": 35.0142,
-"lon": 135.748,
+"lat": 35.01633958250346,
+"lon": 135.7495344085282,
 "url": "https://www.shangri-la.com/en/kyoto/signatures/songtei/",
 "e": "chantier",
-"a": 2027,
-"approx": true
+"a": 2027
 }
 ]
 }
