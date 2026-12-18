@@ -153,7 +153,11 @@
   /* Les chaînes décochées dans la case « Chaînes » (Antonin, 17/12/2026) :
      au départ, toutes sont cochées. */
   var chainesCachees = {};
-  function montre(h) { return !chainesCachees[h.m]; }
+  /* La case « En construction », à côté du bouton « Chaînes » : décochée,
+     les hôtels en chantier disparaissent de la carte et de la liste
+     (Antonin, 18/12/2026). Cochée au départ. */
+  var voirChantiers = true;
+  function montre(h) { return !chainesCachees[h.m] && (voirChantiers || h.e !== "chantier"); }
   var bulle = null;
   var geoFrontieres = null;
 
@@ -617,14 +621,26 @@
       '<span class="choix-chaines__compte">' + (visibles === MARQUES.length ? echapper(t("hotels_toutes"))
         : visibles + "/" + MARQUES.length) + '</span><span class="choix-chaines__fleche" aria-hidden="true">▾</span>';
     bouton.addEventListener("click", function () { chainesOuvert = !chainesOuvert; fabriquerOnglets(); });
-    o.appendChild(bouton);
-    if (!chainesOuvert) return;
 
     function changer() {
       fabriquerOnglets();
       dessinerListe();
       if (carte && carte.getSource("hotels")) carte.getSource("hotels").setData(hotelsGeoJSON());
     }
+    var ligne = document.createElement("div");
+    ligne.className = "choix-chaines__ligne";
+    ligne.appendChild(bouton);
+    var chantiers = document.createElement("label");
+    chantiers.className = "choix-chaines__chantiers";
+    chantiers.innerHTML = '<input type="checkbox"' + (voirChantiers ? " checked" : "") + '>' +
+      '<span class="choix-chaines__pastille" aria-hidden="true"></span>' + echapper(t("hotels_en_construction"));
+    chantiers.querySelector("input").addEventListener("change", function (e) {
+      voirChantiers = e.target.checked;
+      changer();
+    });
+    ligne.appendChild(chantiers);
+    o.appendChild(ligne);
+    if (!chainesOuvert) return;
     var tout = document.createElement("div");
     tout.className = "choix-chaines__tout";
     [["hotels_tout_cocher", false], ["hotels_tout_decocher", true]].forEach(function (x) {

@@ -2002,6 +2002,15 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   padding: 6px 9px; border: none; border-radius: 7px; background: var(--panneau);
   box-shadow: var(--ombre); color: var(--texte); font: inherit; font-size: 13px; cursor: pointer;
 }
+/* Le bouton « Chaînes » et, à sa droite, la case « En construction ». */
+.choix-chaines__ligne { display: flex; align-items: center; gap: 6px; }
+.choix-chaines__ligne .choix-chaines__bouton { flex: 1; min-width: 0; }
+.choix-chaines__chantiers {
+  display: flex; align-items: center; gap: 5px; flex: 0 0 auto; padding: 6px 8px; border-radius: 7px;
+  background: var(--panneau); box-shadow: var(--ombre); font-size: 12.5px; color: var(--texte); cursor: pointer; white-space: nowrap;
+}
+.choix-chaines__chantiers input { margin: 0; accent-color: #E8833A; }
+.choix-chaines__pastille { width: 8px; height: 8px; border-radius: 50%; background: #E8833A; }
 .choix-chaines__compte { margin-left: auto; color: var(--texte-doux); font-size: 12px; }
 .choix-chaines__fleche { color: var(--texte-doux); transition: transform .15s; }
 .choix-chaines.est-ouvert .choix-chaines__fleche { transform: rotate(180deg); }
