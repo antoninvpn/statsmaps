@@ -1,0 +1,688 @@
+{
+"source": "Liste officielle de whotels.com/our-hotels (70 hôtels) + fichier Marriott marriott_properties_WH (position, e-mail, dates), 18/12/2026. Écartées : W Residences Algarve et The Sky Residences at W Aspen (résidences privées). W Taipei classé à Taïwan (TWN). E-mails nominatifs ou internes retirés. Année seulement si l'hôtel a ouvert directement sous W (date d'ouverture ≈ année de construction). Aucun projet dans les données officielles.",
+"hotels": [
+{
+"n": "W Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.121462,
+"lon": 113.328488,
+"url": "https://www.marriott.com/CANWG",
+"mail": "whotels.guangzhou@whotels.com",
+"a": 2013
+},
+{
+"n": "W Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.304938,
+"lon": 114.160669,
+"url": "https://www.marriott.com/HKGWH",
+"mail": "wreservations.hk@whotels.com",
+"a": 2008
+},
+{
+"n": "W Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.169698,
+"lon": 113.042548,
+"url": "https://www.marriott.com/CSXWH",
+"mail": "Reservation.Changsha@whotels.com",
+"a": 2021
+},
+{
+"n": "W Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.315696,
+"lon": 120.67569,
+"url": "https://www.marriott.com/SZVWH",
+"mail": "whotels.suzhou@whotels.com",
+"a": 2017
+},
+{
+"n": "W Macau - Studio City",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.142157,
+"lon": 113.558828,
+"url": "https://www.marriott.com/MFMWH",
+"mail": "w.mfmwh.ww@whotels.com",
+"a": 2023
+},
+{
+"n": "W Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.58325,
+"lon": 104.0552,
+"url": "https://www.marriott.com/CTUWH",
+"mail": "w.ctuwh.welcomedesk@whotels.com",
+"a": 2020
+},
+{
+"n": "W Shanghai - The Bund",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.248833,
+"lon": 121.496737,
+"url": "https://www.marriott.com/SHAWH",
+"mail": "whotels.shanghai@whotels.com",
+"a": 2017
+},
+{
+"n": "W Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.040752,
+"lon": 121.565741,
+"url": "https://www.marriott.com/TPEWH",
+"mail": "w.taipei@whotels.com",
+"a": 2011
+},
+{
+"n": "W Xi'an",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.197043,
+"lon": 108.989394,
+"url": "https://www.marriott.com/XIYWH",
+"mail": "WXianChinaReservation@marriott.com",
+"a": 2018
+},
+{
+"n": "W Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.485487,
+"lon": 118.170743,
+"url": "https://www.marriott.com/XMNWH",
+"mail": "w.xmnwh.reservation@whotels.com"
+},
+{
+"n": "W Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.604438,
+"lon": 73.733368,
+"url": "https://www.marriott.com/GOIWH",
+"mail": "reservations.goa@whotels.com",
+"a": 2016
+},
+{
+"n": "W Bali - Seminyak",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.677173,
+"lon": 115.150343,
+"url": "https://www.marriott.com/DPSWH",
+"mail": "whotels.bali@whotels.com",
+"a": 2011
+},
+{
+"n": "W Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.67781,
+"lon": 135.49992,
+"url": "https://www.marriott.com/OSAOW",
+"mail": "W.Osaka.WhateverWhenever@whotels.com",
+"a": 2021
+},
+{
+"n": "W Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.158468,
+"lon": 101.709407,
+"url": "https://www.marriott.com/KULWH",
+"mail": "reservations.wkualalumpur@whotels.com",
+"a": 2018
+},
+{
+"n": "W Maldives",
+"ville": "North Ari Atoll",
+"pays": "MDV",
+"lat": 4.007168,
+"lon": 72.811546,
+"url": "https://www.marriott.com/MLEWH",
+"mail": "reservations.wmaldives@whotels.com",
+"a": 2006
+},
+{
+"n": "W Singapore - Sentosa Cove",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.246442,
+"lon": 103.842339,
+"url": "https://www.marriott.com/SINWH",
+"mail": "whotels.singapore@whotels.com",
+"a": 2012
+},
+{
+"n": "W Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.722075,
+"lon": 100.528768,
+"url": "https://www.marriott.com/BKKWB",
+"mail": "whotels.bangkok@whotels.com",
+"a": 2012
+},
+{
+"n": "W Koh Samui",
+"ville": "Ko Samui",
+"pays": "THA",
+"lat": 9.572229,
+"lon": 100.016527,
+"url": "https://www.marriott.com/USMWH",
+"mail": "whateverwhenever.wkohsamui@whotels.com",
+"a": 2010
+},
+{
+"n": "W Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.873458,
+"lon": 151.201616,
+"url": "https://www.marriott.com/SYDWH",
+"mail": "w.sydney@whotels.com",
+"a": 2023
+},
+{
+"n": "W Brisbane",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.47046,
+"lon": 153.022144,
+"url": "https://www.marriott.com/BNEWH",
+"mail": "w.brisbane@whotels.com",
+"a": 2018
+},
+{
+"n": "W Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.818458,
+"lon": 144.960078,
+"url": "https://www.marriott.com/MELWH",
+"mail": "melbourne@whotels.com",
+"a": 2021
+},
+{
+"n": "W Costa Rica - Reserva Conchal",
+"ville": "Guanacaste",
+"pays": "CRI",
+"lat": 10.395328,
+"lon": -85.808118,
+"url": "https://www.marriott.com/LIRWH",
+"mail": "reservation.wconchal@marriott.com",
+"a": 2018
+},
+{
+"n": "W Punta Cana, Adult All-Inclusive",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.836325,
+"lon": -68.606867,
+"url": "https://www.marriott.com/PUJWH",
+"mail": "w.pujwh.reservations@whotels.com",
+"a": 2025
+},
+{
+"n": "W Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.42742,
+"lon": -99.195503,
+"url": "https://www.marriott.com/MEXWM",
+"mail": "reservations.mexicocity@whotels.com",
+"a": 2003
+},
+{
+"n": "W Punta de Mita",
+"ville": "Punta de Mita",
+"pays": "MEX",
+"lat": 20.748292,
+"lon": -105.431988,
+"url": "https://www.marriott.com/PVRWH",
+"mail": "reservations.04365@whotels.com",
+"a": 2016
+},
+{
+"n": "W Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.979842,
+"lon": -79.524911,
+"url": "https://www.marriott.com/PTYWH",
+"mail": "reservations.wpanama@whotels.com",
+"a": 2018
+},
+{
+"n": "W Prague",
+"ville": "Prague",
+"pays": "CZE",
+"lat": 50.082114,
+"lon": 14.427039,
+"url": "https://www.marriott.com/PRGWH",
+"mail": "w.prgwh.whateverwhenever@whotels.com"
+},
+{
+"n": "W Costa Navarino",
+"ville": "Pylos",
+"pays": "GRC",
+"lat": 36.93882,
+"lon": 21.71246,
+"url": "https://www.marriott.com/KLXWH",
+"mail": "w-info@costanavarino.com",
+"a": 2022
+},
+{
+"n": "W Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.502155,
+"lon": 19.059127,
+"url": "https://www.marriott.com/BUDWH",
+"mail": "reservations.wbudapest@whotels.com",
+"a": 2023
+},
+{
+"n": "W Florence",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.77488,
+"lon": 11.251183,
+"url": "https://www.marriott.com/FLRWH",
+"mail": "w.flrwh.whatwhen@whotels.com",
+"a": 2025
+},
+{
+"n": "W Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.90691,
+"lon": 12.48917,
+"url": "https://www.marriott.com/ROMWV",
+"mail": "wrome@whotels.com",
+"a": 2021
+},
+{
+"n": "W Sardinia - Poltu Quatu",
+"ville": "Porto Cervo",
+"pays": "ITA",
+"lat": 41.13488,
+"lon": 9.49653,
+"url": "https://www.marriott.com/OLBPQ",
+"mail": "reservations.wsardinia@whotels.com"
+},
+{
+"n": "W Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.372799,
+"lon": 4.88976,
+"url": "https://www.marriott.com/AMSWH",
+"mail": "reservations@wamsterdam.com"
+},
+{
+"n": "W Algarve",
+"ville": "Albufeira",
+"pays": "PRT",
+"lat": 37.0793,
+"lon": -8.301681,
+"url": "https://www.marriott.com/FAOWH",
+"mail": "reservations.walgarve@whotels.com",
+"a": 2022
+},
+{
+"n": "W Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.369512,
+"lon": 2.188879,
+"url": "https://www.marriott.com/BCNWH",
+"mail": "wbarcelona.reservations@whotels.com",
+"a": 2009
+},
+{
+"n": "W Ibiza",
+"ville": "Ibiza",
+"pays": "ESP",
+"lat": 38.981664,
+"lon": 1.53125,
+"url": "https://www.marriott.com/IBZWH",
+"mail": "reservations.wibiza@whotels.com"
+},
+{
+"n": "W Verbier",
+"ville": "Verbier",
+"pays": "CHE",
+"lat": 46.092594,
+"lon": 7.234347,
+"url": "https://www.marriott.com/GVAWH",
+"mail": "ww.verbier@whotels.com",
+"a": 2013
+},
+{
+"n": "W Edinburgh",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.95502,
+"lon": -3.18908,
+"url": "https://www.marriott.com/EDIWH",
+"mail": "reservations.edinburgh@whotels.com",
+"a": 2023
+},
+{
+"n": "W London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.510635,
+"lon": -0.131216,
+"url": "https://www.marriott.com/LONHW",
+"mail": "Whatever.Whenever@whotels.com",
+"a": 2011
+},
+{
+"n": "W Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.964214,
+"lon": 35.902891,
+"url": "https://www.marriott.com/AMMWI",
+"mail": "wamman@whotels.com",
+"a": 2018
+},
+{
+"n": "W Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.617931,
+"lon": 58.466199,
+"url": "https://www.marriott.com/MCTWH",
+"mail": "wmuscat.ww@whotelsworldwide.com",
+"a": 2019
+},
+{
+"n": "W Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.328637,
+"lon": 51.530106,
+"url": "https://www.marriott.com/DOHWH",
+"mail": "ww.wdoha@whotels.com",
+"a": 2009
+},
+{
+"n": "W Riyadh - KAFD",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.7641,
+"lon": 46.643703,
+"url": "https://www.marriott.com/RUHWH",
+"mail": "info.wriyadh@whotels.com",
+"a": 2026
+},
+{
+"n": "W Abu Dhabi - Yas Island",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.467483,
+"lon": 54.604431,
+"url": "https://www.marriott.com/AUHWH",
+"mail": "wabudhabi.info@whotels.com"
+},
+{
+"n": "W Dubai - The Palm",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.106338,
+"lon": 55.11117,
+"url": "https://www.marriott.com/DXBTP",
+"mail": "wpalmreservations@whotels.com"
+},
+{
+"n": "W Dubai – Mina Seyahi",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.091517,
+"lon": 55.14663,
+"url": "https://www.marriott.com/DXBMW",
+"mail": "Wdubaiminaseyahi.sales@whotels.com",
+"a": 2022
+},
+{
+"n": "W Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.671154,
+"lon": -79.385126,
+"url": "https://www.marriott.com/YYZWH",
+"mail": "wtoronto@whotels.com"
+},
+{
+"n": "W Montreal",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.501935,
+"lon": -73.562013,
+"url": "https://www.marriott.com/YULWH",
+"mail": "wmontreal@whotels.com"
+},
+{
+"n": "W Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.501789,
+"lon": -111.924001,
+"url": "https://www.marriott.com/PHXWH",
+"mail": "dl-phxwhwelcomeoffice@marriott.com",
+"a": 2009
+},
+{
+"n": "W Hollywood",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.100958,
+"lon": -118.325871,
+"url": "https://www.marriott.com/LAXWH",
+"a": 2010
+},
+{
+"n": "W Los Angeles - West Beverly Hills",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.062752,
+"lon": -118.441287,
+"url": "https://www.marriott.com/LAXWB",
+"mail": "laxwbreservation@marriott.com"
+},
+{
+"n": "W San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.785359,
+"lon": -122.400637,
+"url": "https://www.marriott.com/SFOWH",
+"mail": "whatever.wheneverSF@whotels.com",
+"a": 1999
+},
+{
+"n": "W Aspen",
+"ville": "Aspen",
+"pays": "USA",
+"lat": 39.1864,
+"lon": -106.816947,
+"url": "https://www.marriott.com/ASEWH",
+"mail": "waspenwelcome@marriott.com",
+"a": 2019
+},
+{
+"n": "W Fort Lauderdale Beach",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.128241,
+"lon": -80.104373,
+"url": "https://www.marriott.com/FLLWH",
+"mail": "wfll.reservations@whotels.com",
+"a": 2009
+},
+{
+"n": "W Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.768712,
+"lon": -80.189504,
+"url": "https://www.marriott.com/MIAWM"
+},
+{
+"n": "W Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.350901,
+"lon": -71.065289,
+"url": "https://www.marriott.com/BOSWH",
+"a": 2009
+},
+{
+"n": "W Minneapolis - The Foshay",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.974432,
+"lon": -93.272462,
+"url": "https://www.marriott.com/MSPWH",
+"mail": "mspwhwelcomeoffice@marriott.com",
+"a": 2008
+},
+{
+"n": "W Hoboken",
+"ville": "Hoboken",
+"pays": "USA",
+"lat": 40.73922,
+"lon": -74.02767,
+"url": "https://www.marriott.com/EWRHB",
+"mail": "winsider.hoboken@whotels.com",
+"a": 2009
+},
+{
+"n": "W Las Vegas",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.093361,
+"lon": -115.173222,
+"url": "https://www.marriott.com/LASDL",
+"mail": "guests@delanolasvegas.com"
+},
+{
+"n": "W New York - Times Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.759,
+"lon": -73.985,
+"url": "https://www.marriott.com/NYCWH",
+"a": 2001
+},
+{
+"n": "W New York – Union Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.73666,
+"lon": -73.98874,
+"url": "https://www.marriott.com/NYCNU",
+"mail": "winsider.nyunionsquare@whotels.com",
+"a": 2000
+},
+{
+"n": "W Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.951228,
+"lon": -75.164978,
+"url": "https://www.marriott.com/PHLWH",
+"mail": "PHLWHWelcomeOffice@marriott.com"
+},
+{
+"n": "W Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.15379,
+"lon": -86.785337,
+"url": "https://www.marriott.com/BNAWN",
+"mail": "w.bnawn.reservations@marriott.com",
+"a": 2021
+},
+{
+"n": "W Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.265257,
+"lon": -97.746841,
+"url": "https://www.marriott.com/AUSWH",
+"mail": "AUSWHWelcomeOffice@marriott.com",
+"a": 2010
+},
+{
+"n": "W Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.788808,
+"lon": -96.809304,
+"url": "https://www.marriott.com/DALWH",
+"mail": "dalwhwelcomeoffice@whotels.com",
+"a": 2006
+},
+{
+"n": "W Bellevue",
+"ville": "Bellevue",
+"pays": "USA",
+"lat": 47.615038,
+"lon": -122.200418,
+"url": "https://www.marriott.com/BVUWH",
+"mail": "winsider.bellevue@whotels.com",
+"a": 2017
+},
+{
+"n": "W Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.607519,
+"lon": -122.333711,
+"url": "https://www.marriott.com/SEAWH",
+"mail": "wseattle.whatwhen@whotels.com",
+"a": 1999
+},
+{
+"n": "W São Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.592737,
+"lon": -46.687159,
+"url": "https://www.marriott.com/SAOWH",
+"mail": "w.saopaulo@whotels.com",
+"a": 2024
+},
+{
+"n": "W Santiago",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.414029,
+"lon": -70.598719,
+"url": "https://www.marriott.com/SCLWH",
+"mail": "ww.santiago@whotels.com",
+"a": 2009
+},
+{
+"n": "W Bogota",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.693276,
+"lon": -74.034494,
+"url": "https://www.marriott.com/BOGWH",
+"mail": "wbogotareservations@whotels.com",
+"a": 2014
+}
+]
+}
