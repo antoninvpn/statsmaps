@@ -1,0 +1,858 @@
+{
+"source": "fairmont.com, 18/12/2026 : carte des hôtels du site (positions, 88 hôtels) + 5 hôtels de la liste absents de la carte (Southampton, Genève, Pékin, Chengdu, Yangcheng Lake ; positions dans leur page). Laissés de côté : 4 Fairmont Heritage Place et Fairmont Residences Rabat (résidences). Southampton, Pékin (fermé 01/09/2026) et Genève (2028) en réouverture. E-mails : page de chaque hôtel. Années : seulement les hôtels ouverts sous le nom Fairmont (Wikipédia).",
+"hotels": [
+{
+"n": "Cape Grace - A Fairmont Managed Hotel",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.908771,
+"lon": 18.42056,
+"url": "https://www.fairmont.com/fr/hotels/cape-town/cape-grace.html",
+"mail": "capegrace.info@fairmont.com"
+},
+{
+"n": "Carton House, A Fairmont Hotel",
+"ville": "Maynooth",
+"pays": "IRL",
+"lat": 53.3922,
+"lon": -6.5681,
+"url": "https://www.fairmont.com/fr/hotels/county-kildare/carton-house.html",
+"mail": "cartonhouse.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Ajman",
+"ville": "Ajman",
+"pays": "ARE",
+"lat": 25.418766,
+"lon": 55.439115,
+"url": "https://www.fairmont.com/fr/hotels/ajman/fairmont-ajman.html",
+"mail": "ajman@fairmont.com"
+},
+{
+"n": "Fairmont Ambassador Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.525269,
+"lon": 126.929134,
+"url": "https://www.fairmont.com/fr/hotels/seoul/fairmont-ambassador-seoul.html",
+"mail": "Fairmont.Seoul@fairmont.com"
+},
+{
+"n": "Fairmont Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.95987,
+"lon": 35.881184,
+"url": "https://www.fairmont.com/fr/hotels/amman/fairmont-amman.html",
+"mail": "Fairmont.Amman@Fairmont.com"
+},
+{
+"n": "Fairmont Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.263613,
+"lon": -97.740684,
+"url": "https://www.fairmont.com/fr/hotels/austin/fairmont-austin.html",
+"mail": "austin@fairmont.com"
+},
+{
+"n": "Fairmont Bab Al Bahr, Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.414524,
+"lon": 54.490128,
+"url": "https://www.fairmont.com/fr/hotels/abu-dhabi/fairmont-bab-al-bahr.html",
+"mail": "babalbahr@fairmont.com"
+},
+{
+"n": "Fairmont Baku Flame Towers",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.359608,
+"lon": 49.827179,
+"url": "https://www.fairmont.com/fr/hotels/baku/fairmont-baku-flame-towers.html",
+"mail": "baku@fairmont.com"
+},
+{
+"n": "Fairmont Banff Springs",
+"ville": "Banff",
+"pays": "CAN",
+"lat": 51.164332,
+"lon": -115.56183,
+"url": "https://www.fairmont.com/fr/hotels/banff/fairmont-banff-springs.html",
+"mail": "banffsprings@fairmont.com"
+},
+{
+"n": "Fairmont Bangkok Sukhumvit",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.73328,
+"lon": 100.56371,
+"url": "https://www.fairmont.com/fr/hotels/bangkok/fairmont-bangkok-sukhumvit.html",
+"mail": "fairmont.bangkok@fairmont.com"
+},
+{
+"n": "Fairmont Breakers Long Beach",
+"ville": "Long Beach",
+"pays": "USA",
+"lat": 33.76672,
+"lon": -118.19046,
+"url": "https://www.fairmont.com/fr/hotels/long-beach/fairmont-breakers-long-beach.html",
+"mail": "Breakers@Fairmont.com"
+},
+{
+"n": "Fairmont Century Plaza Los Angeles at Beverly Hills",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.05746,
+"lon": -118.41595,
+"url": "https://www.fairmont.com/fr/hotels/los-angeles/fairmont-century-plaza.html",
+"mail": "CPZ.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Chateau Lake Louise",
+"ville": "Lake Louise",
+"pays": "CAN",
+"lat": 51.416787,
+"lon": -116.212386,
+"url": "https://www.fairmont.com/fr/hotels/lake-louise/fairmont-chateau-lake-louise.html",
+"mail": "chateaulakelouise@fairmont.com"
+},
+{
+"n": "Fairmont Château Laurier",
+"ville": "Ottawa",
+"pays": "CAN",
+"lat": 45.425153,
+"lon": -75.69451,
+"url": "https://www.fairmont.com/fr/hotels/ottawa/fairmont-chateau-laurier.html",
+"mail": "chateaulaurier@fairmont.com"
+},
+{
+"n": "Fairmont Chateau Whistler",
+"ville": "Whistler",
+"pays": "CAN",
+"lat": 50.116925,
+"lon": -122.946233,
+"url": "https://www.fairmont.com/fr/hotels/whistler/fairmont-chateau-whistler.html",
+"mail": "chateauwhistlerresort@fairmont.com"
+},
+{
+"n": "Fairmont Cheshire The Mere",
+"ville": "Mere",
+"pays": "GBR",
+"lat": 53.332366,
+"lon": -2.40607,
+"url": "https://www.fairmont.com/fr/hotels/mere/fairmont-cheshire-the-mere.html",
+"mail": "reservations.themere@fairmont.com"
+},
+{
+"n": "Fairmont Chicago, Millennium Park",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.885956,
+"lon": -87.621116,
+"url": "https://www.fairmont.com/fr/hotels/chicago/fairmont-chicago-millennium-park.html",
+"mail": "chicago@fairmont.com"
+},
+{
+"n": "Fairmont Copley Plaza, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.349263,
+"lon": -71.076357,
+"url": "https://www.fairmont.com/fr/hotels/boston/fairmont-copley-plaza.html",
+"mail": "boston@fairmont.com"
+},
+{
+"n": "Fairmont Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.785499,
+"lon": -96.80117,
+"url": "https://www.fairmont.com/fr/hotels/dallas/fairmont-dallas.html",
+"mail": "dallas@fairmont.com"
+},
+{
+"n": "Fairmont Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.3885,
+"lon": 51.53125,
+"url": "https://www.fairmont.com/fr/hotels/doha/fairmont-doha.html",
+"mail": "info.doha@fairmont.com"
+},
+{
+"n": "Fairmont Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.2264,
+"lon": 55.284,
+"url": "https://www.fairmont.com/fr/hotels/dubai/fairmont-dubai.html",
+"mail": "dubai@fairmont.com"
+},
+{
+"n": "Fairmont El San Juan Hotel",
+"ville": "San Juan",
+"pays": "PRI",
+"lat": 18.442995,
+"lon": -66.019684,
+"url": "https://www.fairmont.com/fr/hotels/puerto-rico/fairmont-el-san-juan-hotel.html",
+"mail": "esj.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Empress",
+"ville": "Victoria",
+"pays": "CAN",
+"lat": 48.421596,
+"lon": -123.367422,
+"url": "https://www.fairmont.com/fr/hotels/victoria/fairmont-empress.html",
+"mail": "theempress@fairmont.com"
+},
+{
+"n": "Fairmont Fujairah Beach Resort",
+"ville": "Fujairah",
+"pays": "ARE",
+"lat": 25.586528,
+"lon": 56.355583,
+"url": "https://www.fairmont.com/fr/hotels/fujairah/fairmont-fujairah-beach-resort.html",
+"mail": "fujairah@fairmont.com"
+},
+{
+"n": "Fairmont Golden Prague",
+"ville": "Prague",
+"pays": "CZE",
+"lat": 50.091885,
+"lon": 14.418654,
+"url": "https://www.fairmont.com/fr/hotels/prague/fairmont-golden-prague.html",
+"mail": "prague@fairmont.com"
+},
+{
+"n": "Fairmont Grand Del Mar",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.935,
+"lon": -117.185556,
+"url": "https://www.fairmont.com/fr/hotels/san-diego/fairmont-grand-del-mar.html",
+"mail": "granddelmar@fairmont.com"
+},
+{
+"n": "Fairmont Grand Hotel Kyiv",
+"ville": "Kyiv",
+"pays": "UKR",
+"lat": 50.460256,
+"lon": 30.525422,
+"url": "https://www.fairmont.com/fr/hotels/kyiv/fairmont-grand-hotel-kyiv.html",
+"mail": "kyiv@fairmont.com"
+},
+{
+"n": "Fairmont Hanoi",
+"ville": "Hanoi",
+"pays": "VNM",
+"lat": 21.029183,
+"lon": 105.855786,
+"url": "https://www.fairmont.com/fr/hotels/hanoi/fairmont-hanoi.html",
+"mail": "Fairmont.hanoi@fairmont.com"
+},
+{
+"n": "Fairmont Hotel Macdonald",
+"ville": "Edmonton",
+"pays": "CAN",
+"lat": 53.540393,
+"lon": -113.489659,
+"url": "https://www.fairmont.com/fr/hotels/edmonton/fairmont-hotel-macdonald.html",
+"mail": "hotelmacdonald@fairmont.com"
+},
+{
+"n": "Fairmont Hotel Vancouver",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.284,
+"lon": -123.12,
+"url": "https://www.fairmont.com/fr/hotels/vancouver/fairmont-hotel-vancouver.html",
+"mail": "HVC.CentralServices@Fairmont.com"
+},
+{
+"n": "Fairmont Hotel Vier Jahreszeiten",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.555603,
+"lon": 9.991689,
+"url": "https://www.fairmont.com/fr/hotels/hamburg/fairmont-hotel-vier-jahreszeiten.html",
+"mail": "hamburg@fairmont.com"
+},
+{
+"n": "Fairmont Jaipur",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 27.0307,
+"lon": 75.8898,
+"url": "https://www.fairmont.com/fr/hotels/jaipur/fairmont-jaipur.html",
+"mail": "jai.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.221751,
+"lon": 106.798688,
+"url": "https://www.fairmont.com/fr/hotels/jakarta/fairmont-jakarta.html",
+"mail": "Reservations.Jakarta@fairmont.com"
+},
+{
+"n": "Fairmont Jasper Park Lodge",
+"ville": "Jasper",
+"pays": "CAN",
+"lat": 52.886133,
+"lon": -118.056721,
+"url": "https://www.fairmont.com/fr/hotels/jasper/fairmont-jasper-park-lodge.html",
+"mail": "jasperparklodge@fairmont.com"
+},
+{
+"n": "Fairmont Kea Lani, Maui",
+"ville": "Wailea",
+"pays": "USA",
+"lat": 20.675896,
+"lon": -156.440422,
+"url": "https://www.fairmont.com/fr/hotels/hawaii-maui/fairmont-kea-lani.html",
+"mail": "info@kealani.com"
+},
+{
+"n": "Fairmont La Hacienda Costa del Sol",
+"ville": "San Roque",
+"pays": "ESP",
+"lat": 36.246457,
+"lon": -5.310283,
+"url": "https://www.fairmont.com/fr/hotels/san-roque/fairmont-la-hacienda-costa-del-sol.html",
+"mail": "lahacienda@fairmont.com"
+},
+{
+"n": "Fairmont La Marina Rabat-Salé",
+"ville": "Salé",
+"pays": "MAR",
+"lat": 34.032585,
+"lon": -6.828915,
+"url": "https://www.fairmont.com/fr/hotels/rabat/fairmont-la-marina-rabat-sale.html",
+"mail": "Lamarinarabatsale.Reservations@fairmont.com"
+},
+{
+"n": "Fairmont Le Château Frontenac",
+"ville": "Quebec City",
+"pays": "CAN",
+"lat": 46.811864,
+"lon": -71.20626,
+"url": "https://www.fairmont.com/fr/hotels/quebec-city/fairmont-le-chateau-frontenac.html",
+"mail": "chateaufrontenac@fairmont.com"
+},
+{
+"n": "Fairmont Le Château Montebello",
+"ville": "Montebello",
+"pays": "CAN",
+"lat": 45.649998,
+"lon": -74.949409,
+"url": "https://www.fairmont.com/fr/hotels/montebello/fairmont-le-chateau-montebello.html",
+"mail": "chateaumontebello@fairmont.com"
+},
+{
+"n": "Fairmont Le Manoir Richelieu",
+"ville": "La Malbaie",
+"pays": "CAN",
+"lat": 47.623469,
+"lon": -70.14308,
+"url": "https://www.fairmont.com/fr/hotels/charlevoix/fairmont-le-manoir-richelieu.html",
+"mail": "manoirrichelieu@fairmont.com"
+},
+{
+"n": "Fairmont Le Montreux Palace",
+"ville": "Montreux",
+"pays": "CHE",
+"lat": 46.438279,
+"lon": 6.907105,
+"url": "https://www.fairmont.com/fr/hotels/montreux/fairmont-le-montreux-palace.html",
+"mail": "montreux@fairmont.com"
+},
+{
+"n": "Fairmont Makati",
+"ville": "Makati",
+"pays": "PHL",
+"lat": 14.5513,
+"lon": 121.0231,
+"url": "https://www.fairmont.com/fr/hotels/manila/fairmont-makati.html",
+"mail": "makati@fairmont.com"
+},
+{
+"n": "Fairmont Mara Safari Club",
+"ville": "Masai Mara",
+"pays": "KEN",
+"lat": -1.092444,
+"lon": 35.206291,
+"url": "https://www.fairmont.com/fr/hotels/masai-mara/fairmont-mara-safari-club.html",
+"mail": "mara.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Mayakoba",
+"ville": "Playa del Carmen",
+"pays": "MEX",
+"lat": 20.687637,
+"lon": -87.027426,
+"url": "https://www.fairmont.com/fr/hotels/riviera-maya/fairmont-mayakoba.html",
+"mail": "mayakoba@fairmont.com"
+},
+{
+"n": "Fairmont Miramar Hotel & Bungalows",
+"ville": "Santa Monica",
+"pays": "USA",
+"lat": 34.017873,
+"lon": -118.501602,
+"url": "https://www.fairmont.com/fr/hotels/santa-monica/fairmont-miramar-hotel-bungalows.html",
+"mail": "santamonica@fairmont.com"
+},
+{
+"n": "Fairmont Monte Carlo",
+"ville": "Monte Carlo",
+"pays": "MCO",
+"lat": 43.740065,
+"lon": 7.429895,
+"url": "https://www.fairmont.com/fr/hotels/monte-carlo/fairmont-monte-carlo.html",
+"mail": "montecarlo@fairmont.com"
+},
+{
+"n": "Fairmont Mount Kenya Safari Club",
+"ville": "Nanyuki",
+"pays": "KEN",
+"lat": -0.056074,
+"lon": 37.111923,
+"url": "https://www.fairmont.com/fr/hotels/nanyuki/fairmont-mount-kenya-safari-club.html",
+"mail": "mountkenya.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.101636,
+"lon": 72.877438,
+"url": "https://www.fairmont.com/fr/hotels/mumbai/fairmont-mumbai.html",
+"mail": "mumbai@fairmont.com"
+},
+{
+"n": "Fairmont New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.953674,
+"lon": -90.073699,
+"url": "https://www.fairmont.com/fr/hotels/new-orleans/fairmont-new-orleans.html",
+"mail": "Fairmont.NewOrleans@fairmont.com"
+},
+{
+"n": "Fairmont Nile City",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.072166,
+"lon": 31.227868,
+"url": "https://www.fairmont.com/fr/hotels/cairo/fairmont-nile-city.html",
+"mail": "nilecity.reservations@fairmont.com",
+"a": 2010
+},
+{
+"n": "Fairmont Olympic Hotel, Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.608172,
+"lon": -122.334036,
+"url": "https://www.fairmont.com/fr/hotels/seattle/fairmont-olympic-hotel.html",
+"mail": "olympic@fairmont.com"
+},
+{
+"n": "Fairmont Orchid",
+"ville": "Kohala",
+"pays": "USA",
+"lat": 19.951222,
+"lon": -155.859672,
+"url": "https://www.fairmont.com/fr/hotels/hawaii-big-island/fairmont-orchid.html",
+"mail": "orchid@fairmont.com"
+},
+{
+"n": "Fairmont Pacific Rim",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.288282,
+"lon": -123.11709,
+"url": "https://www.fairmont.com/fr/hotels/vancouver/fairmont-pacific-rim.html",
+"mail": "pacificrim@fairmont.com",
+"a": 2010
+},
+{
+"n": "Fairmont Palliser",
+"ville": "Calgary",
+"pays": "CAN",
+"lat": 51.04452,
+"lon": -114.064768,
+"url": "https://www.fairmont.com/fr/hotels/calgary/fairmont-palliser.html",
+"mail": "palliser@fairmont.com"
+},
+{
+"n": "Fairmont Peace Hotel",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.239114,
+"lon": 121.489455,
+"url": "https://www.fairmont.com/fr/hotels/shanghai/fairmont-peace-hotel.html",
+"mail": "peacehotel@fairmont.com"
+},
+{
+"n": "Fairmont Pittsburgh",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.441487,
+"lon": -80.001673,
+"url": "https://www.fairmont.com/fr/hotels/pittsburgh/fairmont-pittsburgh.html",
+"mail": "pittsburgh@fairmont.com"
+},
+{
+"n": "Fairmont Quasar Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.065599,
+"lon": 29.000436,
+"url": "https://www.fairmont.com/fr/hotels/istanbul/fairmont-quasar-istanbul.html",
+"mail": "Istanbul@fairmont.com"
+},
+{
+"n": "Fairmont Ramla Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.809596,
+"lon": 46.624826,
+"url": "https://www.fairmont.com/fr/hotels/riyadh/fairmont-ramla-riyadh.html",
+"mail": "info.ramla@fairmont.com"
+},
+{
+"n": "Fairmont Rio de Janeiro Copacabana",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.9858,
+"lon": -43.18949,
+"url": "https://www.fairmont.com/fr/hotels/rio-de-janeiro/fairmont-rio-de-janeiro-copacabana.html",
+"mail": "h1988-re@fairmont.com"
+},
+{
+"n": "Fairmont Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.808224,
+"lon": 46.716758,
+"url": "https://www.fairmont.com/fr/hotels/riyadh/fairmont-riyadh.html",
+"mail": "RIY.Reservations@Fairmont.com"
+},
+{
+"n": "Fairmont Royal Palm Marrakech",
+"ville": "Marrakech",
+"pays": "MAR",
+"lat": 31.51333,
+"lon": -8.0518,
+"url": "https://www.fairmont.com/fr/hotels/marrakech/fairmont-royal-palm-marrakech.html",
+"mail": "marrakech@fairmont.com"
+},
+{
+"n": "Fairmont Royal Pavilion",
+"ville": "Saint James",
+"pays": "BRB",
+"lat": 13.200975,
+"lon": -59.639516,
+"url": "https://www.fairmont.com/fr/hotels/barbados/fairmont-royal-pavilion.html",
+"mail": "rpv.reservations@fairmont.com"
+},
+{
+"n": "Fairmont Royal York",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.645546,
+"lon": -79.381735,
+"url": "https://www.fairmont.com/fr/hotels/toronto/fairmont-royal-york.html",
+"mail": "RYH.RoyalService@Fairmont.com"
+},
+{
+"n": "Fairmont San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.792581,
+"lon": -122.410513,
+"url": "https://www.fairmont.com/fr/hotels/san-francisco/fairmont-san-francisco.html",
+"mail": "sanfrancisco@fairmont.com",
+"a": 1907
+},
+{
+"n": "Fairmont Sanya Haitang Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.324088,
+"lon": 109.728506,
+"url": "https://www.fairmont.com/fr/hotels/sanya/fairmont-sanya-haitang-bay.html",
+"mail": "hb851@fairmont.com"
+},
+{
+"n": "Fairmont Scottsdale Princess",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.645647,
+"lon": -111.917102,
+"url": "https://www.fairmont.com/fr/hotels/scottsdale/fairmont-scottsdale-princess.html",
+"mail": "scottsdale@fairmont.com"
+},
+{
+"n": "Fairmont Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.294164,
+"lon": 103.853914,
+"url": "https://www.fairmont.com/fr/hotels/singapore/fairmont-singapore.html",
+"mail": "singapore@fairmont.com"
+},
+{
+"n": "Fairmont Sonoma Mission Inn & Spa",
+"ville": "Sonoma",
+"pays": "USA",
+"lat": 38.312967,
+"lon": -122.48246,
+"url": "https://www.fairmont.com/fr/hotels/sonoma/fairmont-sonoma-mission-inn-spa.html",
+"mail": "SMI.RESERVATIONS@fairmont.com"
+},
+{
+"n": "Fairmont St Andrews",
+"ville": "St Andrews",
+"pays": "GBR",
+"lat": 56.3203,
+"lon": -2.7308,
+"url": "https://www.fairmont.com/fr/hotels/st-andrews/fairmont-st-andrews.html",
+"mail": "standrews.scotland@fairmont.com"
+},
+{
+"n": "Fairmont Taghazout Bay",
+"ville": "Taghazout",
+"pays": "MAR",
+"lat": 30.5166,
+"lon": -9.6868,
+"url": "https://www.fairmont.com/fr/hotels/taghazout/fairmont-taghazout-bay.html",
+"mail": "Taghazout.Reservations@fairmont.com"
+},
+{
+"n": "Fairmont Tazi Palace Tangier",
+"ville": "Tangier",
+"pays": "MAR",
+"lat": 35.78195,
+"lon": -5.850756,
+"url": "https://www.fairmont.com/fr/hotels/tangier/fairmont-tazi-palace-tangier.html",
+"mail": "TaziPalaceTangier.Reservation@fairmont.com"
+},
+{
+"n": "Fairmont The Norfolk",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.278337,
+"lon": 36.815827,
+"url": "https://www.fairmont.com/fr/hotels/nairobi/fairmont-the-norfolk.html",
+"mail": "norfolk.reservations@fairmont.com"
+},
+{
+"n": "Fairmont The Palm",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.110152,
+"lon": 55.138845,
+"url": "https://www.fairmont.com/fr/hotels/dubai/fairmont-the-palm.html",
+"mail": "palmdubai@fairmont.com",
+"a": 2012
+},
+{
+"n": "Fairmont The Queen Elizabeth",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.500503,
+"lon": -73.568202,
+"url": "https://www.fairmont.com/fr/hotels/montreal/fairmont-the-queen-elizabeth.html",
+"mail": "queenelizabeth.hotel@fairmont.com"
+},
+{
+"n": "Fairmont The Red Sea",
+"ville": "Shura Island",
+"pays": "SAU",
+"lat": 25.50023,
+"lon": 36.94262,
+"url": "https://www.fairmont.com/fr/hotels/shura-island/fairmont-the-red-sea.html",
+"mail": "Fairmont.RedSea@fairmont.com"
+},
+{
+"n": "Fairmont Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.650898,
+"lon": 139.757598,
+"url": "https://www.fairmont.com/fr/hotels/tokyo/fairmont-tokyo.html",
+"mail": "fairmont.tokyo@fairmont.com"
+},
+{
+"n": "Fairmont Tremblant",
+"ville": "Mont-Tremblant",
+"pays": "CAN",
+"lat": 46.21218,
+"lon": -74.588193,
+"url": "https://www.fairmont.com/fr/hotels/tremblant/fairmont-tremblant.html",
+"mail": "fairmonttremblant@fairmont.com"
+},
+{
+"n": "Fairmont Udaipur Palace",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.55521,
+"lon": 73.65081,
+"url": "https://www.fairmont.com/fr/hotels/udaipur/fairmont-udaipur-palace.html",
+"mail": "udaipur@fairmont.com"
+},
+{
+"n": "Fairmont Vancouver Airport",
+"ville": "Richmond",
+"pays": "CAN",
+"lat": 49.194685,
+"lon": -123.17601,
+"url": "https://www.fairmont.com/fr/hotels/vancouver/fairmont-vancouver-airport.html",
+"mail": "vancouverairport@fairmont.com"
+},
+{
+"n": "Fairmont Washington D.C. Georgetown",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.905693,
+"lon": -77.051588,
+"url": "https://www.fairmont.com/fr/hotels/washington-dc/fairmont-washington.html",
+"mail": "washington@fairmont.com"
+},
+{
+"n": "Fairmont Waterfront",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.287287,
+"lon": -123.11373,
+"url": "https://www.fairmont.com/fr/hotels/vancouver/fairmont-waterfront.html",
+"mail": "waterfronthotel@fairmont.com"
+},
+{
+"n": "Fairmont Windsor Park",
+"ville": "Windsor",
+"pays": "GBR",
+"lat": 51.435767,
+"lon": -0.590998,
+"url": "https://www.fairmont.com/fr/hotels/windsor/fairmont-windsor-park.html",
+"mail": "royalservice.windsorpark@fairmont.com"
+},
+{
+"n": "Fairmont Winnipeg",
+"ville": "Winnipeg",
+"pays": "CAN",
+"lat": 49.895766,
+"lon": -97.137109,
+"url": "https://www.fairmont.com/fr/hotels/winnipeg/fairmont-winnipeg.html",
+"mail": "winnipeg@fairmont.com"
+},
+{
+"n": "Fairmont Wuhan",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.598859,
+"lon": 114.250471,
+"url": "https://www.fairmont.com/fr/hotels/wuhan/fairmont-wuhan.html",
+"mail": "wuhan@fairmont.com"
+},
+{
+"n": "Fairmont Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.509549,
+"lon": 118.185522,
+"url": "https://www.fairmont.com/fr/hotels/xiamen/fairmont-xiamen.html",
+"mail": "HB953@fairmont.com"
+},
+{
+"n": "Hamilton Princess & Beach Club - A Fairmont Hotel",
+"ville": "Hamilton",
+"pays": "BMU",
+"lat": 32.290477,
+"lon": -64.791909,
+"url": "https://www.fairmont.com/fr/hotels/bermuda/hamilton-princess-beach-club.html",
+"mail": "concierge.hamilton@fairmont.com"
+},
+{
+"n": "Makkah Clock Royal Tower - A Fairmont Hotel",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.417981,
+"lon": 39.825229,
+"url": "https://www.fairmont.com/fr/hotels/makkah/makkah-clock-royal-tower.html",
+"mail": "makkah@fairmont.com"
+},
+{
+"n": "The Plaza, A Fairmont Hotel",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.764268,
+"lon": -73.974155,
+"url": "https://www.fairmont.com/fr/hotels/new-york-city/the-plaza.html",
+"mail": "theplaza@fairmont.com"
+},
+{
+"n": "The Savoy - A Fairmont Hotel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.510401,
+"lon": -0.120182,
+"url": "https://www.fairmont.com/fr/hotels/london/the-savoy.html",
+"mail": "savoy@fairmont.com"
+},
+{
+"n": "Fairmont Southampton",
+"ville": "Southampton",
+"pays": "BMU",
+"lat": 32.253549,
+"lon": -64.826465,
+"url": "https://www.fairmont.com/fr/hotels/bermuda/fairmont-southampton.html",
+"e": "reouverture"
+},
+{
+"n": "Fairmont Grand Hotel Geneva",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.210178,
+"lon": 6.15088,
+"url": "https://www.fairmont.com/fr/hotels/geneva/fairmont-grand-hotel-geneva.html",
+"mail": "geneva@fairmont.com",
+"e": "reouverture",
+"a": 2028
+},
+{
+"n": "Fairmont Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.905488,
+"lon": 116.45205,
+"url": "https://www.fairmont.com/fr/hotels/beijing/fairmont-beijing.html",
+"mail": "beijing@fairmont.com",
+"e": "reouverture"
+},
+{
+"n": "Fairmont Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.553303,
+"lon": 104.069401,
+"url": "https://www.fairmont.com/fr/hotels/chengdu/fairmont-chengdu.html",
+"mail": "chengdu@fairmont.com"
+},
+{
+"n": "Fairmont Yangcheng Lake",
+"ville": "Kunshan",
+"pays": "CHN",
+"lat": 31.387146,
+"lon": 120.837469,
+"url": "https://www.fairmont.com/fr/hotels/kunshan/fairmont-yangcheng-lake.html",
+"mail": "yangchenglake@fairmont.com"
+}
+]
+}
