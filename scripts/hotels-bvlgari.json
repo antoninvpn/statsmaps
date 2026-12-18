@@ -1,0 +1,149 @@
+{
+"source": "bulgarihotels.com, 18/12/2026 : 9 hôtels ouverts et 5 projets (années du menu du site, Cave Cay 2030 confirmé par Antonin). Positions : données du site (Rome, Milan, Dubaï, Bali, Pékin), sinon OpenStreetMap ; Shanghai placé à la main au 33 Henan North Road (OSM erroné) ; Ranfushi, Bodrum, Abou Dabi approchés. E-mails : pages contact. Années : Wikipédia.",
+"hotels": [
+{
+"n": "Bvlgari Hotel Roma",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.90666,
+"lon": 12.47616,
+"url": "https://www.bulgarihotels.com/fr-FR/rome",
+"mail": "roma@bulgarihotels.com",
+"a": 2023
+},
+{
+"n": "Bvlgari Hotel Milano",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.470561,
+"lon": 9.190051,
+"url": "https://www.bulgarihotels.com/fr-FR/milan",
+"mail": "milano@bulgarihotels.com",
+"a": 2004
+},
+{
+"n": "Bvlgari Hotel Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.868325,
+"lon": 2.301551,
+"url": "https://www.bulgarihotels.com/fr-FR/paris",
+"mail": "paris@bulgarihotels.fr",
+"a": 2021
+},
+{
+"n": "Bvlgari Hotel London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.501356,
+"lon": -0.162775,
+"url": "https://www.bulgarihotels.com/fr-FR/london",
+"mail": "london@bulgarihotels.co.uk",
+"a": 2012
+},
+{
+"n": "Bvlgari Resort Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.21099,
+"lon": 55.23724,
+"url": "https://www.bulgarihotels.com/fr-FR/dubai",
+"mail": "dubai@bulgarihotels.com",
+"a": 2017
+},
+{
+"n": "Bvlgari Resort Bali",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.84385,
+"lon": 115.12066,
+"url": "https://www.bulgarihotels.com/fr-FR/bali",
+"mail": "infobali@bulgarihotels.com",
+"a": 2006
+},
+{
+"n": "Bvlgari Hotel Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.67891,
+"lon": 139.769101,
+"url": "https://www.bulgarihotels.com/fr-FR/tokyo",
+"mail": "tokyo.h@bulgarihotels.com",
+"a": 2023
+},
+{
+"n": "Bvlgari Hotel Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.94647,
+"lon": 116.45157,
+"url": "https://www.bulgarihotels.com/fr-FR/beijing",
+"mail": "beijing@bulgarihotels.com",
+"a": 2017
+},
+{
+"n": "Bvlgari Hotel Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.2448,
+"lon": 121.4787,
+"url": "https://www.bulgarihotels.com/fr-FR/shanghai",
+"mail": "shanghai@bulgarihotels.com",
+"a": 2018,
+"approx": true
+},
+{
+"n": "Bvlgari Resort Ranfushi",
+"ville": "Raa Atoll",
+"pays": "MDV",
+"lat": 5.62,
+"lon": 72.98,
+"url": "https://www.bulgarihotels.com/fr-FR/ranfushi",
+"e": "chantier",
+"a": 2027,
+"approx": true
+},
+{
+"n": "Bvlgari Resort Bodrum",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.0344,
+"lon": 27.4307,
+"url": "https://www.bulgarihotels.com/fr-FR/bodrum",
+"e": "chantier",
+"a": 2028,
+"approx": true
+},
+{
+"n": "Bvlgari Hotel Miami Beach",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.795812,
+"lon": -80.127885,
+"url": "https://www.bulgarihotels.com/fr-FR/miami-beach",
+"e": "chantier",
+"a": 2029
+},
+{
+"n": "Bvlgari Resort & Mansions Cave Cay",
+"ville": "Cave Cay",
+"pays": "BHS",
+"lat": 23.910539,
+"lon": -76.272792,
+"url": "https://www.bulgarihotels.com/fr-FR/cave-cay",
+"e": "chantier",
+"a": 2030
+},
+{
+"n": "Bvlgari Resort & Mansions Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.4538,
+"lon": 54.3774,
+"url": "https://www.bulgarihotels.com/fr-FR/abu-dhabi",
+"e": "chantier",
+"a": 2031,
+"approx": true
+}
+]
+}
