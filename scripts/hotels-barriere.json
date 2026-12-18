@@ -1,0 +1,196 @@
+{
+"source": "hotelsbarriere.com « Nos hôtels », 18/12/2026 : 21 hôtels (positions et e-mails de chaque fiche). Grand Hôtel d'Enghien fermé 21 mois pour travaux (annonce d'août 2026). Années : seulement Fouquet's Paris (2006) et Fouquet's New York (2022), construits ou ouverts par le groupe ; les autres hôtels sont plus anciens que la marque Barrière.",
+"hotels": [
+{
+"n": "Le Majestic",
+"ville": "Cannes",
+"pays": "FRA",
+"lat": 43.55151,
+"lon": 7.020055,
+"url": "https://www.hotelsbarriere.com/cannes/le-majestic",
+"mail": "reservations@cannesbarriere.com"
+},
+{
+"n": "Le Gray d'Albion",
+"ville": "Cannes",
+"pays": "FRA",
+"lat": 43.552205,
+"lon": 7.020832,
+"url": "https://www.hotelsbarriere.com/cannes/le-gray-d-albion",
+"mail": "reservations.graydalbion@cannesbarriere.com"
+},
+{
+"n": "Fouquet's Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.871481,
+"lon": 2.301301,
+"url": "https://www.hotelsbarriere.com/collection-fouquet-s/paris",
+"mail": "reservations.fouquets@groupebarriere.com",
+"a": 2006
+},
+{
+"n": "Maison Barrière Vendôme",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.8657333,
+"lon": 2.3280991,
+"url": "https://www.hotelsbarriere.com/maison-barriere-vendome",
+"mail": "reservation-vendome@groupebarriere.com"
+},
+{
+"n": "Fouquet's Courchevel",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.412404,
+"lon": 6.636794,
+"url": "https://www.hotelsbarriere.com/collection-fouquet-s/courchevel",
+"mail": "reservations-courchevel@fouquets.com"
+},
+{
+"n": "Fouquet's Gstaad",
+"ville": "Gstaad",
+"pays": "CHE",
+"lat": 46.465662,
+"lon": 7.285433,
+"url": "https://www.hotelsbarriere.com/collection-fouquet-s/gstaad",
+"mail": "reservations-gstaad@fouquets.com"
+},
+{
+"n": "Fouquet's Mykonos",
+"ville": "Mykonos",
+"pays": "GRC",
+"lat": 37.408666,
+"lon": 25.350953,
+"url": "https://www.hotelsbarriere.com/collection-fouquet-s/mykonos",
+"mail": "reservations-mykonos@fouquets.com"
+},
+{
+"n": "Fouquet's New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.723635,
+"lon": -74.009758,
+"url": "https://www.hotelsbarriere.com/collection-fouquet-s/new-york",
+"mail": "reservations-ny@fouquets.com",
+"a": 2022
+},
+{
+"n": "Fouquet's Saint-Barth",
+"ville": "Gustavia",
+"pays": "BLM",
+"lat": 17.894218,
+"lon": -62.847576,
+"url": "https://www.hotelsbarriere.com/collection-fouquet-s/saint-barth",
+"mail": "reservations-stbarth@fouquets.com"
+},
+{
+"n": "Le Normandy",
+"ville": "Deauville",
+"pays": "FRA",
+"lat": 49.359473,
+"lon": 0.070756,
+"url": "https://www.hotelsbarriere.com/deauville/le-normandy",
+"mail": "reservations.normandy@groupebarriere.com"
+},
+{
+"n": "Le Royal Deauville",
+"ville": "Deauville",
+"pays": "FRA",
+"lat": 49.358248,
+"lon": 0.067234,
+"url": "https://www.hotelsbarriere.com/deauville/le-royal-deauville",
+"mail": "reservations.royal@groupebarriere.com"
+},
+{
+"n": "L'Hôtel du Golf",
+"ville": "Deauville",
+"pays": "FRA",
+"lat": 49.339767,
+"lon": 0.080215,
+"url": "https://www.hotelsbarriere.com/deauville/l-hotel-du-golf",
+"mail": "reservations.hoteldugolf@lucienbarriere.com"
+},
+{
+"n": "Le Grand Hôtel Dinard",
+"ville": "Dinard",
+"pays": "FRA",
+"lat": 48.633008,
+"lon": -2.051336,
+"url": "https://www.hotelsbarriere.com/dinard/le-grand-hotel-dinard",
+"mail": "contact-dinard@groupebarriere.com"
+},
+{
+"n": "Le Grand Hôtel Enghien-les-Bains",
+"ville": "Enghien-les-Bains",
+"pays": "FRA",
+"lat": 48.968341,
+"lon": 2.305607,
+"url": "https://www.hotelsbarriere.com/enghien-les-bains/le-grand-hotel",
+"mail": "contact-grandhotel@groupebarriere.com",
+"e": "reouverture"
+},
+{
+"n": "L'Hermitage",
+"ville": "La Baule",
+"pays": "FRA",
+"lat": 47.280108,
+"lon": -2.41013,
+"url": "https://www.hotelsbarriere.com/la-baule/l-hermitage",
+"mail": "reservations.hermitage@lucienbarriere.com"
+},
+{
+"n": "Le Castel Marie-Louise",
+"ville": "La Baule",
+"pays": "FRA",
+"lat": 47.28112,
+"lon": -2.407948,
+"url": "https://www.hotelsbarriere.com/la-baule/le-castel-marie-louise",
+"mail": "contact-castelmarielouise@groupebarriere.com"
+},
+{
+"n": "Le Royal La Baule",
+"ville": "La Baule",
+"pays": "FRA",
+"lat": 47.281753,
+"lon": -2.404911,
+"url": "https://www.hotelsbarriere.com/la-baule/le-royal",
+"mail": "contact-royallabaule@groupebarriere.com"
+},
+{
+"n": "Le Westminster",
+"ville": "Le Touquet-Paris-Plage",
+"pays": "FRA",
+"lat": 50.522375,
+"lon": 1.591155,
+"url": "https://www.hotelsbarriere.com/le-touquet-paris-plage/le-westminster",
+"mail": "reservations.westminster@groupebarriere.com"
+},
+{
+"n": "Resort Barrière Lille",
+"ville": "Lille",
+"pays": "FRA",
+"lat": 50.637054,
+"lon": 3.077361,
+"url": "https://www.hotelsbarriere.com/lille/resort-barriere-lille",
+"mail": "reservations.lille@lucienbarriere.com"
+},
+{
+"n": "Resort Barrière Ribeauvillé",
+"ville": "Ribeauvillé",
+"pays": "FRA",
+"lat": 48.187891,
+"lon": 7.34874,
+"url": "https://www.hotelsbarriere.com/ribeauville/resort-barriere-ribeauville"
+},
+{
+"n": "Le Naoura",
+"ville": "Marrakesh",
+"pays": "MAR",
+"lat": 31.628672,
+"lon": -7.997077,
+"url": "https://www.hotelsbarriere.com/marrakech/le-naoura",
+"mail": "reservationsnaoura@groupebarriere.com"
+}
+]
+}
