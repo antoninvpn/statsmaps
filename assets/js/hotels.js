@@ -88,7 +88,7 @@
     chevalblanc: { nom: "Cheval Blanc", d: "🇫🇷", proprio: [["🇫🇷", "LVMH"]] },
     langham: { nom: "The Langham", d: "🇨🇳🇭🇰", proprio: [["🇨🇳🇭🇰", "Great Eagle Holdings"]] },
     peninsula: { nom: "The Peninsula", d: "🇨🇳🇭🇰", proprio: [["🇨🇳🇭🇰", "Hongkong and Shanghai Hotels"], ["🇨🇳🇭🇰", { fr: "famille Kadoorie", en: "Kadoorie family" }]] },
-    bvlgari: { nom: "Bvlgari", d: "🇮🇹", proprio: [["🇫🇷", "LVMH"], ["🇺🇸", "Marriott International"]] },
+    bvlgari: { nom: "Bvlgari", d: "🇮🇹", ensemble: true, proprio: [["🇫🇷", "LVMH"], ["🇺🇸", "Marriott International"]] },
     independant: { nom: "Indépendant", d: "", proprio: [] },
   };
 
@@ -517,7 +517,9 @@
         echapper(t("hotels_chaine")) + " " + drapeauImage(CHAINES[h.m].d) + echapper(nomDeLaChaine(h.m))) +
         ' <span class="bulle-hotel__groupe">(' + (h.p || CHAINES[h.m].proprio).map(function (p, i) {
           var part = p[2] ? p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ") : "";
-          var avant = i === 0 ? "" : (p[2] ? " " + t("hotels_et") + " " : ", ");
+          /* « ensemble » : deux propriétaires côte à côte, pas l'un au-dessus de
+             l'autre, donc « et » plutôt qu'une virgule (Bvlgari : LVMH et Marriott). */
+          var avant = i === 0 ? "" : (p[2] || CHAINES[h.m].ensemble ? " " + t("hotels_et") + " " : ", ");
           return avant + echapper(part) + drapeauImage(p[0]) + echapper(nomDuProprio(p[1]));
         }).join("") + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
