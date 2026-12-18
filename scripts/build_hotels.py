@@ -247,6 +247,8 @@ ST_REGIS = os.path.join(RACINE, "scripts", "hotels-st-regis.json")
 BARRIERE = os.path.join(RACINE, "scripts", "hotels-barriere.json")
 # JW Marriott (Marriott) : fichier officiel marriott_properties_JW.
 JW_MARRIOTT = os.path.join(RACINE, "scripts", "hotels-jw-marriott.json")
+# Kempinski : liste du site officiel kempinski.com/fr/destinations.
+KEMPINSKI = os.path.join(RACINE, "scripts", "hotels-kempinski.json")
 
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
@@ -302,13 +304,13 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
     "Edinburgh": "Édimbourg", "St Peter Port": "Saint-Pierre-Port",
-    "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif", "Taif": "Taëf", "New Taipei": "Nouveau Taipei", "Dhaalu Atoll": "Atoll Dhaalu", "Tamuda Bay": "Baie de Tamuda", "Shaviyani Atoll": "Atoll Shaviyani",
+    "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif", "Taif": "Taëf", "New Taipei": "Nouveau Taipei", "Dhaalu Atoll": "Atoll Dhaalu", "Tamuda Bay": "Baie de Tamuda", "Shaviyani Atoll": "Atoll Shaviyani", "Dresden": "Dresde", "Havana": "La Havane", "Dead Sea": "Mer Morte", "Masai Mara": "Masaï Mara",
     "Cave Cay": "Cave Cay",
     "Haikou": "Haikou", "Foshan": "Foshan", "Jinan": "Jinan",
     "Flamands": "Flamands", "Noonu Atoll": "Atoll Noonu",

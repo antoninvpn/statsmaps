@@ -1,0 +1,648 @@
+{
+"source": "Site officiel kempinski.com/fr/destinations (liste) + fiche de chaque hôtel (position et e-mail), 18/12/2026. Écartés : hôtels « Partner Hotel » qui ne portent pas le nom Kempinski (Augustine Prague, Hotel Das Tirol, Bristoria Erbil et Yangzhou). Gardé : Frutt Mountain Resort « Managed by Kempinski ». Projets : page « upcoming openings » (Médine, La Mecque, Canela, Lombok), positions approchées, sans année ; les lodges de Tanzanie (offres aux investisseurs) et les résidences à vendre ne sont pas mis. Années : tableau Wikipédia, seulement pour les hôtels ouverts directement sous Kempinski.",
+"hotels": [
+{
+"n": "Barbaros Reserve Bodrum Residences Managed by Kempinski",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 36.99205,
+"lon": 27.5097,
+"url": "https://www.kempinski.com/fr/barbaros-reserve-residences",
+"mail": "reservationoffice.barbaros@kempinski.com",
+"a": 2023
+},
+{
+"n": "Kempinski Central Avenue Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.199873,
+"lon": 55.277435,
+"url": "https://www.kempinski.com/fr/central-avenue-dubai",
+"mail": "reservations.centralavenue@kempinski.com"
+},
+{
+"n": "Ciragan Palace Kempinski Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.04461,
+"lon": 29.01662,
+"url": "https://www.kempinski.com/fr/ciragan-palace",
+"mail": "reservationoffice.ciraganpalace@kempinski.com",
+"a": 1991
+},
+{
+"n": "Djibouti Palace Kempinski",
+"ville": "Djibouti",
+"pays": "DJI",
+"lat": 11.61794,
+"lon": 43.14655,
+"url": "https://www.kempinski.com/fr/djibouti-palace",
+"mail": "reservations.djibouti@kempinski.com",
+"a": 2006
+},
+{
+"n": "Frutt Mountain Resort Managed by Kempinski",
+"ville": "Melchsee-Frutt",
+"pays": "CHE",
+"lat": 46.77395,
+"lon": 8.27015,
+"url": "https://www.kempinski.com/fr/frutt-mountain-resort",
+"mail": "reservation@fruttmountainresort.com"
+},
+{
+"n": "Gran Hotel Manzana Kempinski La Habana",
+"ville": "Havana",
+"pays": "CUB",
+"lat": 23.13786,
+"lon": -82.35823,
+"url": "https://www.kempinski.com/fr/gran-hotel-kempinski-la-habana",
+"mail": "reservations.lahabana@kempinski.co.cu",
+"a": 2017
+},
+{
+"n": "Grand Hotel des Bains Kempinski St. Moritz",
+"ville": "St. Moritz",
+"pays": "CHE",
+"lat": 46.482526,
+"lon": 9.8333,
+"url": "https://www.kempinski.com/fr/grand-hotel-des-bains",
+"mail": "info.stmoritz@kempinski.com"
+},
+{
+"n": "Grand Hotel Kempinski High Tatras",
+"ville": "Štrbské Pleso",
+"pays": "SVK",
+"lat": 49.11924,
+"lon": 20.05896,
+"url": "https://www.kempinski.com/fr/grand-hotel-high-tatras",
+"mail": "reservations.hightatras@kempinski.com"
+},
+{
+"n": "Grand Hotel Kempinski Riga",
+"ville": "Riga",
+"pays": "LVA",
+"lat": 56.949467,
+"lon": 24.112707,
+"url": "https://www.kempinski.com/fr/grand-hotel-kempinski-riga",
+"mail": "reservations.riga@kempinski.com",
+"a": 2017
+},
+{
+"n": "Grand Kempinski Hotel Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.244527,
+"lon": 121.499772,
+"url": "https://www.kempinski.com/fr/grand-kempinski-hotel-shanghai",
+"mail": "reservations.shanghaipudong@kempinski.com",
+"a": 2013
+},
+{
+"n": "Hotel Adlon Kempinski Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.516133,
+"lon": 13.380176,
+"url": "https://www.kempinski.com/fr/hotel-adlon",
+"mail": "hotel.adlon@kempinski.com",
+"a": 1997
+},
+{
+"n": "Kempinski Al Othman Hotel Al Khobar",
+"ville": "Al Khobar",
+"pays": "SAU",
+"lat": 26.366979,
+"lon": 50.177783,
+"url": "https://www.kempinski.com/fr/hotel-al-othman",
+"mail": "reservations.alkhobar@kempinski.com",
+"a": 2016
+},
+{
+"n": "Kempinski Hotel Aqaba Red Sea",
+"ville": "Aqaba",
+"pays": "JOR",
+"lat": 29.516619,
+"lon": 35.003022,
+"url": "https://www.kempinski.com/fr/hotel-aqaba",
+"mail": "reservation.aqaba@kempinski.com",
+"a": 2009
+},
+{
+"n": "Kempinski Hotel Barbaros Bay Bodrum",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 36.99205,
+"lon": 27.50959,
+"url": "https://www.kempinski.com/fr/hotel-barbaros-bay",
+"mail": "info.barbaros@kempinski.com",
+"a": 2005
+},
+{
+"n": "Kempinski Hotel Brazzaville Republic of the Congo",
+"ville": "Brazzaville",
+"pays": "COG",
+"lat": -4.274455,
+"lon": 15.287159,
+"url": "https://www.kempinski.com/fr/hotel-brazzaville",
+"mail": "info.brazzaville@kempinski.com",
+"a": 2025
+},
+{
+"n": "Kempinski Hotel Cancun",
+"ville": "Cancún",
+"pays": "MEX",
+"lat": 21.09357,
+"lon": -86.76783,
+"url": "https://www.kempinski.com/fr/hotel-cancun",
+"mail": "info.cancun@kempinski.com"
+},
+{
+"n": "Kempinski Hotel Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.61809,
+"lon": 104.06535,
+"url": "https://www.kempinski.com/fr/hotel-chengdu",
+"mail": "reservations.chengdu@kempinski.com",
+"a": 2004
+},
+{
+"n": "Kempinski Hotel Chongqing",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.53824,
+"lon": 106.556962,
+"url": "https://www.kempinski.com/fr/hotel-chongqing",
+"mail": "reservations.chongqing@kempinski.com",
+"a": 2012
+},
+{
+"n": "Kempinski Hotel Corvinus Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.49742,
+"lon": 19.05224,
+"url": "https://www.kempinski.com/fr/hotel-corvinus-budapest",
+"mail": "hotel.corvinus@kempinski.com",
+"a": 1992
+},
+{
+"n": "Kempinski Hotel Gold Coast City Accra",
+"ville": "Accra",
+"pays": "GHA",
+"lat": 5.554302,
+"lon": -0.197909,
+"url": "https://www.kempinski.com/fr/hotel-gold-coast-city",
+"mail": "reservations.accra@kempinski.com",
+"a": 2015
+},
+{
+"n": "Kempinski Hotel Grand Arena Bansko",
+"ville": "Bansko",
+"pays": "BGR",
+"lat": 41.826587,
+"lon": 23.478506,
+"url": "https://www.kempinski.com/fr/hotel-grand-arena",
+"mail": "reservations.grandarena@kempinski.com",
+"a": 2005
+},
+{
+"n": "Kempinski Hotel Guiyang",
+"ville": "Guiyang",
+"pays": "CHN",
+"lat": 26.5749,
+"lon": 106.717836,
+"url": "https://www.kempinski.com/fr/hotel-guiyang",
+"mail": "reservation.guiyang@kempinski.com",
+"a": 2009
+},
+{
+"n": "Kempinski Hotel Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.389974,
+"lon": 119.9735,
+"url": "https://www.kempinski.com/fr/hotel-hangzhou",
+"mail": "reservations.hangzhou@kempinski.com",
+"a": 2019
+},
+{
+"n": "Hotel Indonesia Kempinski Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.195206,
+"lon": 106.822354,
+"url": "https://www.kempinski.com/fr/hotel-indonesia",
+"mail": "info.jakarta@kempinski.com"
+},
+{
+"n": "Kempinski Hotel Ishtar Dead Sea",
+"ville": "Dead Sea",
+"pays": "JOR",
+"lat": 31.715363,
+"lon": 35.585677,
+"url": "https://www.kempinski.com/fr/hotel-ishtar",
+"mail": "reservation.ishtar@kempinski.com",
+"a": 2006
+},
+{
+"n": "Kempinski Hotel Khan Palace Ulaanbaatar",
+"ville": "Ulaanbaatar",
+"pays": "MNG",
+"lat": 47.920297,
+"lon": 106.9437,
+"url": "https://www.kempinski.com/fr/hotel-khan-palace",
+"mail": "reservations.ulaanbaatar@kempinski.com"
+},
+{
+"n": "Kempinski Hotel San Lawrenz Gozo Malta",
+"ville": "Gozo",
+"pays": "MLT",
+"lat": 36.05318,
+"lon": 14.20794,
+"url": "https://www.kempinski.com/fr/hotel-san-lawrenz",
+"mail": "info.sanlawrenz@kempinski.com"
+},
+{
+"n": "Kempinski Hotel Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.5178,
+"lon": 113.9393,
+"url": "https://www.kempinski.com/fr/hotel-shenzhen",
+"mail": "rsvn.shenzhen@kempinski.com",
+"a": 2006
+},
+{
+"n": "Kempinski Hotel Soma Bay",
+"ville": "Soma Bay",
+"pays": "EGY",
+"lat": 26.849293,
+"lon": 33.988028,
+"url": "https://www.kempinski.com/fr/hotel-soma-bay",
+"mail": "info.somabay@kempinski.com",
+"a": 2008
+},
+{
+"n": "Kempinski Hotel Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.284,
+"lon": 120.701,
+"url": "https://www.kempinski.com/fr/hotel-suzhou",
+"mail": "reservations.suzhou@kempinski.com",
+"a": 2008
+},
+{
+"n": "Kempinski Hotel Taiyuan",
+"ville": "Taiyuan",
+"pays": "CHN",
+"lat": 37.81882,
+"lon": 112.556229,
+"url": "https://www.kempinski.com/fr/hotel-taiyuan",
+"mail": "reservations.taiyuan@kempinski.com",
+"a": 2013
+},
+{
+"n": "Hotel Taschenbergpalais Kempinski Dresden",
+"ville": "Dresden",
+"pays": "DEU",
+"lat": 51.052223,
+"lon": 13.7354,
+"url": "https://www.kempinski.com/fr/hotel-taschenbergpalais",
+"mail": "reservations.taschenbergpalais@kempinski.com",
+"a": 1995
+},
+{
+"n": "Kempinski Hotel The Dome Belek",
+"ville": "Belek",
+"pays": "TUR",
+"lat": 36.85968,
+"lon": 30.99657,
+"url": "https://www.kempinski.com/fr/hotel-the-dome",
+"mail": "reservations.thedome@kempinski.com",
+"a": 2005
+},
+{
+"n": "Hotel Vier Jahreszeiten Kempinski Munich",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.1389,
+"lon": 11.5815,
+"url": "https://www.kempinski.com/fr/hotel-vier-jahreszeiten",
+"mail": "reservation.vierjahreszeiten@kempinski.com"
+},
+{
+"n": "Villa Rosa Kempinski Nairobi",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.27151,
+"lon": 36.80884,
+"url": "https://www.kempinski.com/fr/hotel-villa-rosa",
+"mail": "reservations.nairobi@kempinski.com",
+"a": 2013
+},
+{
+"n": "Kempinski Hotel Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.47469,
+"lon": 118.09602,
+"url": "https://www.kempinski.com/fr/hotel-xiamen",
+"mail": "reservations.xiamen@kempinski.com",
+"a": 2012
+},
+{
+"n": "Kempinski Hotel Yangzhou",
+"ville": "Yangzhou",
+"pays": "CHN",
+"lat": 32.329715,
+"lon": 119.417782,
+"url": "https://www.kempinski.com/fr/hotel-yangzhou",
+"mail": "reservations.yangzhou@kempinski.com"
+},
+{
+"n": "Kempinski Hotel Beijing Yansha Center",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.949,
+"lon": 116.464,
+"url": "https://www.kempinski.com/fr/hotel-yansha-center",
+"mail": "operator.beijing@kempinski.com",
+"a": 1992
+},
+{
+"n": "Kempinski Hotel Berchtesgaden",
+"ville": "Berchtesgaden",
+"pays": "DEU",
+"lat": 47.633625,
+"lon": 13.046882,
+"url": "https://www.kempinski.com/fr/kempinski-hotel-berchtesgaden",
+"mail": "info.berchtesgaden@kempinski.com"
+},
+{
+"n": "Kempinski Hotel Fuzhou",
+"ville": "Fuzhou",
+"pays": "CHN",
+"lat": 26.093,
+"lon": 119.333,
+"url": "https://www.kempinski.com/fr/kempinski-hotel-fuzhou",
+"mail": "reservations.fuzhou@kempinski.com",
+"a": 2016
+},
+{
+"n": "Kempinski Hotel Jinan",
+"ville": "Jinan",
+"pays": "CHN",
+"lat": 36.65216,
+"lon": 117.12009,
+"url": "https://www.kempinski.com/fr/kempinski-hotel-jinan",
+"mail": "reservation.jinan@kempinski.com",
+"a": 2021
+},
+{
+"n": "Kempinski Hotel Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.627383,
+"lon": 58.272011,
+"url": "https://www.kempinski.com/fr/kempinski-hotel-muscat",
+"mail": "reservations.muscat@kempinski.com",
+"a": 2018
+},
+{
+"n": "Kempinski Hotel Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.03529,
+"lon": 118.802976,
+"url": "https://www.kempinski.com/fr/kempinski-hotel-nanjing",
+"mail": "reservations.nanjing@kempinski.com",
+"a": 2019
+},
+{
+"n": "Kempinski Hotel Yinchuan",
+"ville": "Yinchuan",
+"pays": "CHN",
+"lat": 38.4817,
+"lon": 106.23198,
+"url": "https://www.kempinski.com/fr/kempinski-hotel-yinchuan",
+"mail": "resv.yinchuan@kempinski.com",
+"a": 2010
+},
+{
+"n": "Kempinski Palace Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.060417,
+"lon": 31.419194,
+"url": "https://www.kempinski.com/fr/kempinski-palace-cairo",
+"mail": "info.palacecairo@kempinski.com",
+"a": 2015
+},
+{
+"n": "Kempinski Palace Engelberg",
+"ville": "Engelberg",
+"pays": "CHE",
+"lat": 46.82063,
+"lon": 8.40254,
+"url": "https://www.kempinski.com/fr/kempinski-palace-engelberg",
+"mail": "info.engelberg@kempinski.com",
+"a": 2021
+},
+{
+"n": "Kempinski Residences Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.136035,
+"lon": 113.279529,
+"url": "https://www.kempinski.com/fr/kempinski-residences-guangzhou",
+"mail": "reservations.guangzhou@kempinski.com",
+"a": 2020
+},
+{
+"n": "Kempinski Summerland Hotel & Resort Beirut",
+"ville": "Beirut",
+"pays": "LBN",
+"lat": 33.86701,
+"lon": 35.482313,
+"url": "https://www.kempinski.com/fr/kempinski-summerland-hotel-resort",
+"mail": "reservations.summerland@kempinski.com"
+},
+{
+"n": "Kempinski Hotel Mall of the Emirates Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.11852,
+"lon": 55.19723,
+"url": "https://www.kempinski.com/fr/mall-of-the-emirates",
+"mail": "reservations.malloftheemirates@kempinski.com",
+"a": 2006
+},
+{
+"n": "Marsa Malaz Kempinski, The Pearl - Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.37635,
+"lon": 51.54947,
+"url": "https://www.kempinski.com/fr/marsa-malaz-kempinski-the-pearl-doha",
+"mail": "reservation.marsamalaz@kempinski.com",
+"a": 2015
+},
+{
+"n": "Kempinski Nile Hotel Cairo",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.038607,
+"lon": 31.230301,
+"url": "https://www.kempinski.com/fr/nile-hotel",
+"mail": "reservation.cairo@kempinski.com"
+},
+{
+"n": "Kempinski Royal Residence Nymphenburg",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.1583,
+"lon": 11.5033,
+"url": "https://www.kempinski.com/fr/nymphenburg",
+"mail": "reservation.nymphenburg@kempinski.com"
+},
+{
+"n": "Olare Mara Kempinski Masai Mara",
+"ville": "Masai Mara",
+"pays": "KEN",
+"lat": -1.317215,
+"lon": 35.188954,
+"url": "https://www.kempinski.com/fr/olare-mara",
+"mail": "reservations.olare@kempinski.com"
+},
+{
+"n": "Kempinski Hotel & Residences Palm Jumeirah",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.113162,
+"lon": 55.109845,
+"url": "https://www.kempinski.com/fr/palm-jumeirah",
+"mail": "reservation.thepalm@kempinski.com",
+"a": 2011
+},
+{
+"n": "Kempinski Residences and Suites, Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.328433,
+"lon": 51.530887,
+"url": "https://www.kempinski.com/fr/residences-doha",
+"mail": "info.doha@kempinski.com",
+"a": 2010
+},
+{
+"n": "Kempinski Seychelles Resort",
+"ville": "Mahé",
+"pays": "SYC",
+"lat": -4.755324,
+"lon": 55.475936,
+"url": "https://www.kempinski.com/fr/seychelles-resort",
+"mail": "reservations.seychelles@kempinski.com"
+},
+{
+"n": "Siam Kempinski Hotel Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.748514,
+"lon": 100.534829,
+"url": "https://www.kempinski.com/fr/siam-hotel",
+"mail": "info.siambangkok@kempinski.com",
+"a": 2010
+},
+{
+"n": "Sindhorn Kempinski Hotel Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.736684,
+"lon": 100.543608,
+"url": "https://www.kempinski.com/fr/sindhorn-hotel",
+"mail": "info.sindhorn@kempinski.com",
+"a": 2020
+},
+{
+"n": "The Apurva Kempinski Bali",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.828413,
+"lon": 115.216006,
+"url": "https://www.kempinski.com/fr/the-apurva-kempinski-bali",
+"mail": "info.bali@kempinski.com",
+"a": 2019
+},
+{
+"n": "Kempinski The Boulevard Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.201094,
+"lon": 55.276197,
+"url": "https://www.kempinski.com/fr/the-boulevard-dubai",
+"mail": "reservations.theboulevard@kempinski.com"
+},
+{
+"n": "The Capitol Kempinski Hotel Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.29366,
+"lon": 103.851639,
+"url": "https://www.kempinski.com/fr/the-capitol-singapore",
+"mail": "reservation.singapore@kempinski.com",
+"a": 2018
+},
+{
+"n": "The David Kempinski Tel Aviv",
+"ville": "Tel Aviv",
+"pays": "ISR",
+"lat": 32.074874,
+"lon": 34.766094,
+"url": "https://www.kempinski.com/fr/the-david-kempinski-tel-aviv",
+"mail": "hotel.telaviv@kempinski.com",
+"a": 2022
+},
+{
+"n": "Kempinski Hotel Al Madinah",
+"ville": "Medina",
+"pays": "SAU",
+"lat": 24.4686,
+"lon": 39.6142,
+"url": "https://www.kempinski.com/en/development/upcoming-openings/kempinski-hotel-al-madinah-saudi-arabia",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kempinski Hotel Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.418,
+"lon": 39.825,
+"url": "https://www.kempinski.com/en/development/upcoming-openings/kempinski-hotel-makkah-saudi-arabia",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kempinski Laje de Pedra Canela",
+"ville": "Canela",
+"pays": "BRA",
+"lat": -29.372,
+"lon": -50.82,
+"url": "https://www.kempinski.com/en/development/upcoming-openings/kempinski-laje-de-pedra-canela-brazil",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "The Apurva Kempinski Lombok",
+"ville": "Lombok",
+"pays": "IDN",
+"lat": -8.895,
+"lon": 116.29,
+"url": "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-lombok",
+"e": "chantier",
+"approx": true
+}
+]
+}

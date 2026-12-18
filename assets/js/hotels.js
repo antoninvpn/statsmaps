@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "independant"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
   var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace"];
@@ -97,6 +97,13 @@
     stregis: { nom: "St. Regis", d: "🇺🇸", proprio: [["🇺🇸", "Marriott International"]] },
     barriere: { nom: "Barrière", d: "🇫🇷", proprio: [["🇫🇷", "Groupe Barrière"]] },
     jwmarriott: { nom: "JW Marriott", d: "🇺🇸", proprio: [["🇺🇸", "Marriott International"]] },
+    /* Marque allemande, siège à Genève : la majorité est à la famille de
+       Khalifa bin Salman Al Khalifa (Bahreïn), la minorité au Crown Property
+       Bureau, c'est-à-dire la famille royale thaïlandaise (Antonin, 18/12/2026). */
+    kempinski: { nom: "Kempinski", d: "🇩🇪🇨🇭",
+                 proprio: [["🇧🇭", { fr: "famille de Khalifa bin Salman Al Khalifa", en: "Khalifa bin Salman Al Khalifa family" }, { fr: "majorité", en: "majority" }],
+                           ["🇹🇭", "Crown Property Bureau", { fr: "minorité", en: "minority" }],
+                           ["🇹🇭", { fr: "famille royale thaïlandaise", en: "Thai royal family" }]] },
     independant: { nom: "Indépendant", d: "", proprio: [] },
   };
 
@@ -524,7 +531,10 @@
       '<div class="bulle-hotel__chaine">' + (h.m === "independant" ? echapper(h.n) :
         echapper(t("hotels_chaine")) + " " + drapeauImage(CHAINES[h.m].d) + echapper(nomDeLaChaine(h.m))) +
         ' <span class="bulle-hotel__groupe">(' + (h.p || CHAINES[h.m].proprio).map(function (p, i) {
-          var part = p[2] ? p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ") : "";
+          /* La part est un pourcentage (Four Seasons) ou un mot, « majorité » /
+             « minorité » (Kempinski, Antonin, 18/12/2026). */
+          var part = !p[2] ? "" : typeof p[2] === "number" ?
+            p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ") : nomDuProprio(p[2]) + " ";
           /* « ensemble » : deux propriétaires côte à côte, pas l'un au-dessus de
              l'autre, donc « et » plutôt qu'une virgule (Bvlgari : LVMH et Marriott). */
           var avant = i === 0 ? "" : (p[2] || CHAINES[h.m].ensemble ? " " + t("hotels_et") + " " : ", ");
@@ -735,7 +745,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
