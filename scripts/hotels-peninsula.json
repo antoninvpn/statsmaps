@@ -1,0 +1,123 @@
+{
+"source": "peninsula.com (page d'accueil « nos hôtels »), 18/12/2026 : 12 hôtels ouverts, aucun projet annoncé (Yangon abandonné en 2025). Positions : OpenStreetMap. E-mails : page de chaque hôtel. Années : Wikipédia (New York et Pékin sans année : hôtels existants repris).",
+"hotels": [
+{
+"n": "The Peninsula Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.295066,
+"lon": 114.171789,
+"url": "https://www.peninsula.com/fr/hong-kong/5-star-luxury-hotel-kowloon",
+"mail": "phk@peninsula.com",
+"a": 1928
+},
+{
+"n": "The Peninsula Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.243257,
+"lon": 121.484758,
+"url": "https://www.peninsula.com/fr/shanghai/5-star-luxury-hotel-bund",
+"mail": "psh@peninsula.com",
+"a": 2009
+},
+{
+"n": "The Peninsula Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.913706,
+"lon": 116.410293,
+"url": "https://www.peninsula.com/fr/beijing/5-star-luxury-hotel-wangfujing",
+"mail": "pbj@peninsula.com"
+},
+{
+"n": "The Peninsula Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.674533,
+"lon": 139.760717,
+"url": "https://www.peninsula.com/fr/tokyo/5-star-luxury-hotel-ginza",
+"mail": "ptk@peninsula.com",
+"a": 2007
+},
+{
+"n": "The Peninsula Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.72322,
+"lon": 100.510361,
+"url": "https://www.peninsula.com/fr/bangkok/5-star-luxury-hotel-riverside",
+"mail": "pbk@peninsula.com",
+"a": 1998
+},
+{
+"n": "The Peninsula Manila",
+"ville": "Makati",
+"pays": "PHL",
+"lat": 14.554951,
+"lon": 121.025194,
+"url": "https://www.peninsula.com/fr/manila/5-star-luxury-hotel-makati",
+"mail": "pmn@peninsula.com",
+"a": 1976
+},
+{
+"n": "The Peninsula Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.02295,
+"lon": 28.978156,
+"url": "https://www.peninsula.com/fr/istanbul/5-star-luxury-hotel-bosphorus",
+"mail": "pit@peninsula.com",
+"a": 2023
+},
+{
+"n": "The Peninsula Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.870745,
+"lon": 2.293307,
+"url": "https://www.peninsula.com/fr/paris/5-star-luxury-hotel-16th-arrondissement",
+"mail": "ppr@peninsula.com",
+"a": 2014
+},
+{
+"n": "The Peninsula London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.501513,
+"lon": -0.151575,
+"url": "https://www.peninsula.com/fr/london/5-star-luxury-hotel-belgravia",
+"mail": "pln@peninsula.com",
+"a": 2023
+},
+{
+"n": "The Peninsula New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.761626,
+"lon": -73.975286,
+"url": "https://www.peninsula.com/fr/new-york/5-star-luxury-hotel-midtown-nyc",
+"mail": "pny@peninsula.com"
+},
+{
+"n": "The Peninsula Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.896289,
+"lon": -87.624981,
+"url": "https://www.peninsula.com/fr/chicago/5-star-luxury-hotel-downtown-chicago",
+"mail": "pch@peninsula.com",
+"a": 2001
+},
+{
+"n": "The Peninsula Beverly Hills",
+"ville": "Beverly Hills",
+"pays": "USA",
+"lat": 34.065748,
+"lon": -118.410552,
+"url": "https://www.peninsula.com/fr/beverly-hills/5-star-luxury-hotel-beverly-hills",
+"mail": "pbh@peninsula.com",
+"a": 1991
+}
+]
+}
