@@ -1,0 +1,219 @@
+{
+"source": "ihg.com/regent « Hotels & Resorts », 18/12/2026 : 10 hôtels ouverts (Regent Porto Montenegro n'y figure plus, laissé de côté). Projets : Wikipédia « Regent Hotels & Resorts » (Regent Jakarta, annoncé en 2017, laissé de côté). Positions : OpenStreetMap ; Phu Quoc et projets approchés. E-mails : page de chaque hôtel sur ihg.com. Années : seulement les hôtels ouverts directement sous Regent.",
+"hotels": [
+{
+"n": "Regent Bali Canggu",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.6557882,
+"lon": 115.1294053,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/bali/dpscr/hoteldetail",
+"mail": "reservations.regentbali@ihg.com",
+"a": 2025
+},
+{
+"n": "Regent Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.9146076,
+"lon": 116.4127365,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/beijing/pekjb/hoteldetail",
+"mail": "reservation@regent-beijing.com",
+"a": 2006
+},
+{
+"n": "Carlton Cannes, a Regent Hotel",
+"ville": "Cannes",
+"pays": "FRA",
+"lat": 43.550103,
+"lon": 7.0270598,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/cannes/ceqha/hoteldetail",
+"mail": "carlton@ihg.com"
+},
+{
+"n": "Regent Chongqing",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.5740074,
+"lon": 106.5668725,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/chongqing/ckgrh/hoteldetail",
+"mail": "regent.chongqing@ihg.com",
+"a": 2017
+},
+{
+"n": "Regent Hong Kong",
+"ville": "Hong Kong",
+"pays": "HKG",
+"lat": 22.293893,
+"lon": 114.1738373,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/hong-kong/hkghc/hoteldetail",
+"mail": "regent.hongkong@ihg.com",
+"a": 1980
+},
+{
+"n": "Regent Phu Quoc",
+"ville": "Phu Quoc",
+"pays": "VNM",
+"lat": 10.142,
+"lon": 103.968,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/phu-quoc/pqcrr/hoteldetail",
+"mail": "regent.phuquoc@ihg.com",
+"a": 2022,
+"approx": true
+},
+{
+"n": "Regent Santa Monica Beach",
+"ville": "Santa Monica",
+"pays": "USA",
+"lat": 34.0090939,
+"lon": -118.493151,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/santa-monica/smooa/hoteldetail",
+"mail": "santamonica@regenthotels.com"
+},
+{
+"n": "Regent Shanghai on the Bund",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.2457297,
+"lon": 121.4872012,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/shanghai/shabn/hoteldetail",
+"mail": "regent.shanghaionthebund@ihg.com"
+},
+{
+"n": "Regent Shanghai Pudong",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.2360672,
+"lon": 121.5057895,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/shanghai/shasd/hoteldetail",
+"mail": "info@regentpudong.com"
+},
+{
+"n": "Regent Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.054121,
+"lon": 121.5243094,
+"url": "https://www.ihg.com/regent/hotels/fr/fr/taipei/tperg/hoteldetail",
+"a": 1990
+},
+{
+"n": "Regent Haikou",
+"ville": "Haikou",
+"pays": "CHN",
+"lat": 20.03,
+"lon": 110.34,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Regent Jeddah Corniche",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.62,
+"lon": 39.105,
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Regent Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.142,
+"lon": 101.718,
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Regent Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.42,
+"lon": 39.83,
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Regent Bora Bora",
+"ville": "Bora Bora",
+"pays": "PYF",
+"lat": -16.5,
+"lon": -151.74,
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Regent Sanya Haitang Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.33,
+"lon": 109.74,
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Regent Riyadh KAFD",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.7636,
+"lon": 46.64,
+"e": "chantier",
+"approx": true,
+"a": 2027
+},
+{
+"n": "Regent Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.0116,
+"lon": 135.7681,
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Regent Karuizawa",
+"ville": "Karuizawa",
+"pays": "JPN",
+"lat": 36.348,
+"lon": 138.597,
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Regent Shenzhen Bay",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.515,
+"lon": 113.945,
+"e": "chantier",
+"approx": true,
+"a": 2028
+},
+{
+"n": "Regent Ho Tram",
+"ville": "Ho Tram",
+"pays": "VNM",
+"lat": 10.48,
+"lon": 107.43,
+"e": "chantier",
+"approx": true,
+"a": 2030
+},
+{
+"n": "Regent Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.8136,
+"lon": 144.9631,
+"e": "chantier",
+"approx": true,
+"a": 2030
+}
+]
+}
