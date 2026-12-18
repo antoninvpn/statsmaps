@@ -1,0 +1,79 @@
+{
+"source": "airelles.com « Iconic destinations », 18/12/2026 : 8 hôtels (Château d'Estoublon et Villa Baulieu laissés de côté : villas privées louées en entier) (Messardière et Gordes fermés pour la saison, réouverture avril 2027 : comptés ouverts). Positions : OpenStreetMap ; Pan Deï Palais placé boulevard Louis-Blanc (approché). E-mails : réservations sur le site. Année : seulement Le Grand Contrôle (ouvert directement sous Airelles en 2021).",
+"hotels": [
+{
+"n": "Airelles Château de la Messardière",
+"ville": "Saint-Tropez",
+"pays": "FRA",
+"lat": 43.253719,
+"lon": 6.65824,
+"url": "https://airelles.com/en/destination/chateau-de-la-messardiere-hotel",
+"mail": "reservation.sainttropez@airelles.com"
+},
+{
+"n": "Airelles Pan Deï Palais",
+"ville": "Saint-Tropez",
+"pays": "FRA",
+"lat": 43.2695,
+"lon": 6.6378,
+"url": "https://airelles.com/en/destination/pan-dei-palais-hotel",
+"mail": "reservation.sainttropez@airelles.com",
+"approx": true
+},
+{
+"n": "Airelles Le Grand Contrôle",
+"ville": "Versailles",
+"pays": "FRA",
+"lat": 48.801335,
+"lon": 2.120063,
+"url": "https://airelles.com/en/destination/chateau-de-versailles-hotel",
+"mail": "reservation.legrandcontrole@airelles.com",
+"a": 2021
+},
+{
+"n": "Les Airelles Courchevel",
+"ville": "Courchevel",
+"pays": "FRA",
+"lat": 45.409996,
+"lon": 6.634112,
+"url": "https://airelles.com/en/destination/courchevel-hotel",
+"mail": "reservation.lesairelles@airelles.com"
+},
+{
+"n": "Airelles La Bastide de Gordes",
+"ville": "Gordes",
+"pays": "FRA",
+"lat": 43.911225,
+"lon": 5.198868,
+"url": "https://airelles.com/en/destination/gordes-hotel",
+"mail": "reservation.labastide@airelles.com"
+},
+{
+"n": "Airelles Val d'Isère",
+"ville": "Val-d'Isère",
+"pays": "FRA",
+"lat": 45.447427,
+"lon": 6.97982,
+"url": "https://airelles.com/en/destination/val-d-isere-hotel",
+"mail": "reservation.valdisere@airelles.com"
+},
+{
+"n": "Airelles Le Guanahani",
+"ville": "Grand Cul-de-Sac",
+"pays": "BLM",
+"lat": 17.912307,
+"lon": -62.803728,
+"url": "https://airelles.com/en/destination/saint-barthelemy",
+"mail": "reservations.gsb@airelles.com"
+},
+{
+"n": "Airelles Venezia",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.426905,
+"lon": 12.33892,
+"url": "https://airelles.com/en/destination/venice",
+"mail": "reservations.ave@airelles.com"
+}
+]
+}
