@@ -1,0 +1,1032 @@
+{
+"source": "IHG, 18/12/2026 : page Destinations de Kimpton + plan du site ihg.com (fiches : position, e-mail) ; page « Nouvelles ouvertures » pour les projets. Tres Rios, Suntaya Ubud (« ouvertures prochaines »), Taormina, Grace Bay et Adélaïde ont déjà leur fiche mais n'ont pas ouvert. Les 17 autres « destinations à venir » n'ont qu'une ville : position approchée. Pas d'année (IHG n'en donne pas). E-mails nominatifs retirés (Taormina, Grace Bay).",
+"hotels": [
+{
+"n": "Kimpton Theta New York - Times Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.761212,
+"lon": -73.98651,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/theta-hotel-new-york-ny/nycea/hoteldetail",
+"mail": "info@hoteltheta.com"
+},
+{
+"n": "Kimpton Grand Roatan Resort and Spa",
+"ville": "Roatán",
+"pays": "HND",
+"lat": 16.272374,
+"lon": -86.599994,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/grand-roatan-resort-spa-roatan-honduras/rtbgr/hoteldetail",
+"mail": "talktous@grandroatanresortandspa.com"
+},
+{
+"n": "Kimpton Schofield Hotel",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.499811,
+"lon": -81.686762,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/schofield-hotel-cleveland-oh/clesh/hoteldetail",
+"mail": "TalkToUs@theschofieldhotel.com"
+},
+{
+"n": "Kimpton Marlowe Hotel",
+"ville": "Cambridge",
+"pays": "USA",
+"lat": 42.367896,
+"lon": -71.075234,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/marlowe-hotel-boston-ma/bosml/hoteldetail",
+"mail": "talktous@hotelmarlowe.com"
+},
+{
+"n": "Kimpton Aqeos Hainan",
+"ville": "Lingshui",
+"pays": "CHN",
+"lat": 18.407481,
+"lon": 109.886721,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hainan-clear-water-bay-lingshui-china/lqscl/hoteldetail",
+"mail": "gsc@hnkimpton.com"
+},
+{
+"n": "Kimpton Villa Miramare Taormina",
+"ville": "Taormina",
+"pays": "ITA",
+"lat": 37.8542,
+"lon": 15.292069,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/taormina/tfctg/hoteldetail",
+"e": "chantier"
+},
+{
+"n": "Kimpton Saint George Hotel",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.66731,
+"lon": -79.400719,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/saint-george-hotel-toronto-on/yyzbs/hoteldetail",
+"mail": "concierge@kimptonsaintgeorge.com"
+},
+{
+"n": "Kimpton St Honoré Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.870294,
+"lon": 2.330683,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/st-honore-hotel-paris-france/parbc/hoteldetail",
+"mail": "reservations@kimptonsthonoreparis.com"
+},
+{
+"n": "Kimpton Shinjuku Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.685944,
+"lon": 139.692333,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/shinjuku-hotel-tokyo-japan/tyosj/hoteldetail",
+"mail": "enquiries_tyosj@ihg.com"
+},
+{
+"n": "Kimpton Grace Turks & Caicos Grace Bay",
+"ville": "Grace Bay",
+"pays": "TCA",
+"lat": 21.786171,
+"lon": -72.201631,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/grace-bay/plsgr/hoteldetail",
+"e": "chantier"
+},
+{
+"n": "Kimpton Hotel Palomar South Beach",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.79268,
+"lon": -80.141594,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-palomar-south-beach-fl/miapa/hoteldetail",
+"mail": "frontdesk@hotelpalomar-southbeach.com"
+},
+{
+"n": "Kimpton Vividora Hotel",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.384655,
+"lon": 2.172935,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/vividora-hotel-barcelona-spain/bcnki/hoteldetail",
+"mail": "reservations@kimptonvividorahotel.com"
+},
+{
+"n": "Kimpton Gray Hotel",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.880875,
+"lon": -87.631752,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/gray-hotel-chicago-il/ordtg/hoteldetail",
+"mail": "talktous@grayhotelchicago.com"
+},
+{
+"n": "Kimpton Seafire Resort + Spa",
+"ville": "Grand Cayman",
+"pays": "CYM",
+"lat": 19.351856,
+"lon": -81.383008,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/seafire-resort-and-spa-grand-cayman/gcmse/hoteldetail",
+"mail": "talktous@seafireresortandspa.com"
+},
+{
+"n": "Kimpton Hotel Eventi",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.747202,
+"lon": -73.989978,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-eventi-chelsea-nyc/nycaa/hoteldetail",
+"mail": "talktous@eventihotel.com"
+},
+{
+"n": "Kimpton Hotel Monaco Baltimore Inner Harbor",
+"ville": "Baltimore",
+"pays": "USA",
+"lat": 39.289787,
+"lon": -76.615594,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-baltimore-md/balmn/hoteldetail",
+"mail": "talktous@monaco-baltimore.com"
+},
+{
+"n": "Kimpton Taconic Hotel",
+"ville": "Manchester (Vermont)",
+"pays": "USA",
+"lat": 43.165672,
+"lon": -73.070568,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/taconic-hotel-manchester-vt/rutth/hoteldetail",
+"mail": "TalkToUs@taconichotel.com"
+},
+{
+"n": "Kimpton Claret Hotel",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.625702,
+"lon": -104.905627,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/claret-hotel-denver-co/denim/hoteldetail",
+"mail": "info@clarethotel.com"
+},
+{
+"n": "Kimpton Las Mercedes",
+"ville": "Santo Domingo",
+"pays": "DOM",
+"lat": 18.475204,
+"lon": -69.886078,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/las-mercedes-santo-domingo/sdqlm/hoteldetail",
+"mail": "info@lasmercedeshotel.com"
+},
+{
+"n": "Kimpton Charlotte Square",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.951785,
+"lon": -3.206048,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/charlotte-square-hotel-edinburgh-uk/edics/hoteldetail",
+"mail": "reservations@kimptoncharlottesquare.com"
+},
+{
+"n": "Kimpton Hotel Vintage Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.607671,
+"lon": -122.332432,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-vintage-seattle-wa/seavp/hoteldetail",
+"mail": "dl_vpk_talktous@kimptonhotels.com"
+},
+{
+"n": "Kimpton Tsim Sha Tsui Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.29585,
+"lon": 114.17368,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hong-kong/hkgkh/hoteldetail",
+"mail": "kimptonhongkong@ihg.com"
+},
+{
+"n": "Kimpton Hotel Vintage Portland",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.520817,
+"lon": -122.678611,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-vintage-portland-or/pdxvp/hoteldetail",
+"mail": "Vintage_Portland_Front_Office@kimptonhotels.com"
+},
+{
+"n": "Kimpton Aysla Mallorca",
+"ville": "Mallorca",
+"pays": "ESP",
+"lat": 39.50923,
+"lon": 2.50314,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/aysla-mallorca-spain/pmims/hoteldetail",
+"mail": "reservations@kimptonayslamallorca.com"
+},
+{
+"n": "Kimpton Surfcomber Hotel",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.792814,
+"lon": -80.129078,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/surfcomber-south-beach-miami-fl/miass/hoteldetail",
+"mail": "talktous@surfcomber.com"
+},
+{
+"n": "Kimpton De Witt Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.377177,
+"lon": 4.896137,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/amsterdam/amsnl/hoteldetail",
+"mail": "info@kimptondewitthotel.com"
+},
+{
+"n": "Kimpton Alton Hotel",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.806631,
+"lon": -122.416839,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/alton-hotel-san-francisco-ca/sfofw/hoteldetail",
+"mail": "info@altonhotelsf.com"
+},
+{
+"n": "Kimpton Aertson Hotel",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.148569,
+"lon": -86.798659,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/aertson-hotel-nashville-tn/bnaae/hoteldetail",
+"mail": "reservations@aertsonhotel.com"
+},
+{
+"n": "Kimpton Sylvan Atlanta - Buckhead",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.839074,
+"lon": -84.374995,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/sylvan-hotel-atlanta-ga/atlkm/hoteldetail",
+"mail": "FO@thesylvanhotel.com"
+},
+{
+"n": "Kimpton Rowan Palm Springs",
+"ville": "Palm Springs",
+"pays": "USA",
+"lat": 33.823254,
+"lon": -116.547795,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/rowan-palm-springs-hotel-ca/pspnp/hoteldetail",
+"mail": "info@rowanpalmsprings.com"
+},
+{
+"n": "Kimpton Banneker Hotel",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.908249,
+"lon": -77.036188,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/banneker-hotel-washington-dc/wdcrg/hoteldetail",
+"mail": "talktous@thebanneker.com"
+},
+{
+"n": "Kimpton Ashbel New York, Park Avenue",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.750053,
+"lon": -73.979686,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/new-york/nycpk/hoteldetail",
+"mail": "talktous@ashbelhotelnewyork.com"
+},
+{
+"n": "Kimpton Mirador Pacific Grove Monterey",
+"ville": "Pacific Grove",
+"pays": "USA",
+"lat": 36.621813,
+"lon": -121.916505,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/pacific-grove/mrypg/hoteldetail",
+"mail": "info@miradorhotelpacificgrove.com"
+},
+{
+"n": "Kimpton Overland Hotel - Atlanta Airport",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.652565,
+"lon": -84.400605,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/overland-hotel-atlanta-ga/atlsl/hoteldetail",
+"mail": "kofd@kimptonoverlandhotel.com"
+},
+{
+"n": "Kimpton Era Midtown New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.757779,
+"lon": -73.979841,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/new-york/nycdd/hoteldetail",
+"mail": "info@erahotel.com"
+},
+{
+"n": "Kimpton Da An Hotel",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.040529,
+"lon": 121.54537,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/da-an-hotel-taipei/tpekm/hoteldetail",
+"mail": "kimptondaanhotel@ihg.com"
+},
+{
+"n": "Kimpton Harper Hotel",
+"ville": "Fort Worth",
+"pays": "USA",
+"lat": 32.752809,
+"lon": -97.330291,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/harper-hotel-fort-worth-tx/ftwms/hoteldetail",
+"mail": "741.frontoffice@hhmhotels.com"
+},
+{
+"n": "Kimpton Hotel Enso",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.78666,
+"lon": -122.430271,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/enso-hotel-san-francisco-ca/sfobc/hoteldetail",
+"mail": "frontdesk@ensohotelsf.com"
+},
+{
+"n": "Kimpton Brice Hotel",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.078807,
+"lon": -81.084669,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/brice-savannah-ga/savkb/hoteldetail",
+"mail": "ContactUs@bricehotel.com"
+},
+{
+"n": "Kimpton Canary Hotel",
+"ville": "Santa Barbara",
+"pays": "USA",
+"lat": 34.42042,
+"lon": -119.702533,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/canary-hotel-santa-barbara-ca/sabcn/hoteldetail",
+"mail": "dl_cnr_frontoffice@canarysantabarbara.com"
+},
+{
+"n": "Kimpton Atlântico Algarve",
+"ville": "Albufeira",
+"pays": "PRT",
+"lat": 37.077719,
+"lon": -8.281506,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/albufeira/faokm/hoteldetail",
+"mail": "info@kimptonatlantico.com"
+},
+{
+"n": "Kimpton BEM Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.51238,
+"lon": 19.03761,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/bem-budapest-hungary/budkm/hoteldetail",
+"mail": "kimptonbem.info@ihg.com"
+},
+{
+"n": "Kimpton Fitzroy London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.522773,
+"lon": -0.125178,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/fitzroy-london-hotel-uk/lonlp/hoteldetail",
+"mail": "hello@kimptonfitzroylondon.com"
+},
+{
+"n": "Kimpton Margot Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.875077,
+"lon": 151.207789,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/kimpton-hotel-sydney-australia/sydkm/hoteldetail",
+"mail": "reservations@kimptonmargotsydney.com"
+},
+{
+"n": "Kimpton Sawyer Hotel",
+"ville": "Sacramento",
+"pays": "USA",
+"lat": 38.582463,
+"lon": -121.49913,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/sawyer-hotel-sacramento-ca/smfkg/hoteldetail",
+"mail": "frontdesk@sawyerhotel.com"
+},
+{
+"n": "Kimpton Tres Rios",
+"ville": "Playa del Carmen",
+"pays": "MEX",
+"lat": 20.705867,
+"lon": -87.009939,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/tres-rios-riviera-maya/pcmht/hoteldetail",
+"mail": "reservations@tresriosallinclusive.com",
+"e": "chantier"
+},
+{
+"n": "Kimpton Nine Trees Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 30.941841,
+"lon": 121.487165,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/shanghai/shakp/hoteldetail",
+"mail": "reservations@kimpton9trees.com"
+},
+{
+"n": "Kimpton Clocktower Hotel",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.474484,
+"lon": -2.240256,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/clocktower-hotel-manchester-uk/manos/hoteldetail",
+"mail": "manchesterreservations@ihg.com"
+},
+{
+"n": "Kimpton Kitalay Samui",
+"ville": "Ko Samui",
+"pays": "THA",
+"lat": 9.573784,
+"lon": 100.07927,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/koh-samui/usmkm/hoteldetail",
+"mail": "kimptonkitalay.info@ihg.com"
+},
+{
+"n": "Kimpton Santo San Antonio - Riverwalk",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.41997,
+"lon": -98.488555,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/santo-hotel-san-antonio-tx/satas/hoteldetail",
+"mail": "info@santohotelsanantonio.com"
+},
+{
+"n": "Kimpton La Mer Crete",
+"ville": "Chania",
+"pays": "GRC",
+"lat": 35.350905,
+"lon": 24.312341,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/chania/chqdr/hoteldetail",
+"mail": "info@lamerresort.gr"
+},
+{
+"n": "Kimpton Hotel Monaco Pittsburgh",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.441418,
+"lon": -79.996329,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-pittsburgh-pa/pithm/hoteldetail",
+"mail": "talktous@monaco-pittsburgh.com"
+},
+{
+"n": "Kimpton Mas Olas Resort and Spa",
+"ville": "El Pescadero",
+"pays": "MEX",
+"lat": 23.35958,
+"lon": -110.19285,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/mas-olas-resort-spa-todos-santos/sjdtd/hoteldetail",
+"mail": "info@masolasresort.com"
+},
+{
+"n": "Kimpton Cottonwood Hotel",
+"ville": "Omaha",
+"pays": "USA",
+"lat": 41.257425,
+"lon": -95.96673,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/cottonwood-hotel-omaha-ne/omabs/hoteldetail",
+"mail": "info@thecottonwoodhotel.com"
+},
+{
+"n": "Kimpton Vero Beach Hotel and Spa",
+"ville": "Vero Beach",
+"pays": "USA",
+"lat": 27.655826,
+"lon": -80.356563,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/vero-beach-hotel-and-spa-vero-beach-fl/miavb/hoteldetail",
+"mail": "talktous@verobeachhotelandspa.com"
+},
+{
+"n": "Kimpton EPIC Hotel",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.770996,
+"lon": -80.190012,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/epic-hotel-miami-fl/miaep/hoteldetail",
+"mail": "talktous@epichotel.com"
+},
+{
+"n": "Kimpton KAFD Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.769306,
+"lon": 46.640028,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/riyadh/ruhka/hoteldetail",
+"mail": "Kimpton.KAFDriyadh@ihg.com"
+},
+{
+"n": "Kimpton Armory Hotel Bozeman",
+"ville": "Bozeman",
+"pays": "USA",
+"lat": 45.68003,
+"lon": -111.038324,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/armory-hotel-bozeman-mt/bznms/hoteldetail",
+"mail": "frontdesk@armoryhotelbzn.com"
+},
+{
+"n": "Kimpton Hotel Monaco Washington DC",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.896708,
+"lon": -77.022485,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-washington-dc/wdcmo/hoteldetail",
+"mail": "talktous@monaco-dc.com"
+},
+{
+"n": "Kimpton Hotel Palomar Beverly Hills",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.060048,
+"lon": -118.437397,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-palomar-la-beverly-hills/laxwp/hoteldetail",
+"mail": "G_LWP_FrontDesk@kimptonhotels.com"
+},
+{
+"n": "Kimpton Hotel Fontenot",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.948537,
+"lon": -90.067323,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-fontenot-new-orleans-la/msyps/hoteldetail",
+"mail": "frontdesk@hotelfontenot.com"
+},
+{
+"n": "Kimpton Palladian Hotel",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.611825,
+"lon": -122.341957,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/palladian-hotel-seattle-wa/seapd/hoteldetail",
+"mail": "info@palladianhotel.com"
+},
+{
+"n": "Kimpton Hotel Wilshire",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.063887,
+"lon": -118.36601,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-wilshire-los-angeles-ca/laxwm/hoteldetail",
+"mail": "talktous@hotelwilshire.com"
+},
+{
+"n": "Kimpton Hotel Arras",
+"ville": "Asheville",
+"pays": "USA",
+"lat": 35.595244,
+"lon": -82.552188,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-arras-asheville-nc/avlpa/hoteldetail",
+"mail": "frontdesk@hotelarras.com"
+},
+{
+"n": "Kimpton Mayfair Adelaide",
+"ville": "Adelaide",
+"pays": "AUS",
+"lat": -34.92353,
+"lon": 138.59919,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/adelaide/adlmf/hoteldetail",
+"mail": "general.adlmf@ihg.com",
+"e": "chantier"
+},
+{
+"n": "Kimpton Hotel Monaco Salt Lake City",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.765009,
+"lon": -111.891603,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-salt-lake-city/slcsl/hoteldetail",
+"mail": "talktous@monaco-saltlakecity.com"
+},
+{
+"n": "Kimpton Quinta da Marinha",
+"ville": "Cascais",
+"pays": "PRT",
+"lat": 38.707602,
+"lon": -9.457227,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/cascais/catoq/hoteldetail",
+"mail": "reservations@kimptoncascais.com"
+},
+{
+"n": "Kimpton The Forum Hotel",
+"ville": "Charlottesville",
+"pays": "USA",
+"lat": 38.052231,
+"lon": -78.511506,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/forum-hotel-charlottesville-va/chodd/hoteldetail",
+"mail": "info@forumhotelcharlottesville.com"
+},
+{
+"n": "Kimpton Hotel Monaco Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.949324,
+"lon": -75.148838,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-philadelphia-pa/phlpm/hoteldetail",
+"mail": "TalkToUs@monaco-philadelphia.com"
+},
+{
+"n": "Kimpton Shane Hotel",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.790974,
+"lon": -84.388439,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/shane-hotel-atlanta-ga/atlmu/hoteldetail",
+"mail": "frontdesk@shanehotelatlanta.com"
+},
+{
+"n": "Kimpton Naluria Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.142405,
+"lon": 101.71636,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/kuala-lumpur/kulte/hoteldetail",
+"mail": "kimptonnaluriakualalumpur@ihg.com"
+},
+{
+"n": "Kimpton La Peer Hotel",
+"ville": "West Hollywood",
+"pays": "USA",
+"lat": 34.081522,
+"lon": -118.386961,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/la-peer-hotel-los-angeles-ca/laxwe/hoteldetail",
+"mail": "frontdesk@lapeerhotel.com"
+},
+{
+"n": "Kimpton Cardinal Hotel",
+"ville": "Winston-Salem",
+"pays": "USA",
+"lat": 36.098673,
+"lon": -80.243808,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/cardinal-hotel-winston-salem-nc/intch/hoteldetail",
+"mail": "talktous@thecardinalhotel.com"
+},
+{
+"n": "Kimpton Hotel Palomar Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.950802,
+"lon": -75.168655,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-palomar-philadelphia-pa/phlpp/hoteldetail",
+"mail": "talktous@hotelpalomar-philadelphia.com"
+},
+{
+"n": "Kimpton Shorebreak Resort",
+"ville": "Huntington Beach",
+"pays": "USA",
+"lat": 33.65815,
+"lon": -118.002853,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/shorebreak-hotel-huntington-beach-ca/laxsb/hoteldetail",
+"mail": "talktous@shorebreakhotel.com"
+},
+{
+"n": "Kimpton Virgilio Polanco",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.430816,
+"lon": -99.197631,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/virgilio-mexico-city/mexpl/hoteldetail",
+"mail": "info@kimptonvirgilio.com"
+},
+{
+"n": "Kimpton Hotel Palomar Phoenix",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.447152,
+"lon": -112.073621,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-palomar-phoenix-az/phxpx/hoteldetail",
+"mail": "talktous@hotelpalomar-phoenix.com"
+},
+{
+"n": "Kimpton Hotel Monaco Denver",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.747735,
+"lon": -104.992376,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-denver-co/dendm/hoteldetail",
+"mail": "talktous@monaco-denver.com"
+},
+{
+"n": "Kimpton Maa-Lai Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.737735,
+"lon": 100.543456,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/maa-lai-bangkok-thailand/bkkls/hoteldetail",
+"mail": "kimptonmaalaibangkok@ihg.com"
+},
+{
+"n": "Kimpton Bamboo Grove Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.294564,
+"lon": 120.637322,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/bamboo-grove-suzhou-china/szvbg/hoteldetail",
+"mail": "hotel@kimptonsuzhou.com"
+},
+{
+"n": "Kimpton Main Frankfurt",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.112743,
+"lon": 8.674516,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/frankfurt/frajg/hoteldetail",
+"mail": "ktfrankfurt@ihg.com"
+},
+{
+"n": "Kimpton Qiantan Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.153406,
+"lon": 121.473431,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/shanghai/shanb/hoteldetail",
+"mail": "hotelinfo@kimptonshanghai.com"
+},
+{
+"n": "Kimpton Suntaya Bali Ubud",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.509004,
+"lon": 115.258827,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/bali/dpsud/hoteldetail",
+"mail": "Reservation.KimptonUbud@ihg.com",
+"e": "chantier"
+},
+{
+"n": "Kimpton Los Monteros Marbella",
+"ville": "Marbella",
+"pays": "ESP",
+"lat": 36.506295,
+"lon": -4.824638,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/los-monteros-marbella-spain/qrlkm/hoteldetail",
+"mail": "info.kimptonlosmonteros@ihg.com"
+},
+{
+"n": "Kimpton Pittman Hotel",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.78423,
+"lon": -96.787183,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/pittman-hotel-dallas-tx/daltp/hoteldetail",
+"mail": "frontdesk@pittmanhoteldallas.com"
+},
+{
+"n": "Kimpton Hotel Monaco Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.607081,
+"lon": -122.333837,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-monaco-seattle-wa/seasm/hoteldetail",
+"mail": "frontdesk@monaco-seattle.com"
+},
+{
+"n": "Kimpton Everly Hotel",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.103958,
+"lon": -118.324998,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/everly-hotel-los-angeles-ca/laxgy/hoteldetail",
+"mail": "talktous@everlyhotelhollywood.com"
+},
+{
+"n": "Kimpton Shorebreak Fort Lauderdale",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.128762,
+"lon": -80.106648,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/shorebreak-fort-lauderdale-beach-fl/fllrs/hoteldetail",
+"mail": "frontdesk@shorebreakfortlauderdale.com"
+},
+{
+"n": "Kimpton George Hotel",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.896392,
+"lon": -77.009963,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/hotel-george-capitol-hill/wdchg/hoteldetail",
+"mail": "talktous@hotelgeorge.com"
+},
+{
+"n": "Kimpton Journeyman Hotel",
+"ville": "Milwaukee",
+"pays": "USA",
+"lat": 43.032694,
+"lon": -87.906909,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/journeyman-hotel-milwaukee-wi/mketj/hoteldetail",
+"mail": "FrontDesk@journeymanhotel.com"
+},
+{
+"n": "Kimpton Tryon Park Hotel",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.226334,
+"lon": -80.846441,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/tryon-park-hotel-charlotte-nc/cltkm/hoteldetail",
+"mail": "frontdesk@tryonparkhotel.com"
+},
+{
+"n": "Kimpton El Castelar Polanco",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.430017,
+"lon": -99.196694,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/ciudad-de-mexico/mexkm/hoteldetail"
+},
+{
+"n": "Kimpton Blythswood Square Hotel & Spa",
+"ville": "Glasgow",
+"pays": "GBR",
+"lat": 55.863521,
+"lon": -4.26199,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/blythswood-square-hotel-glasgow-uk/glapg/hoteldetail",
+"mail": "reservations@kimptonblythswoodsquare.com"
+},
+{
+"n": "Kimpton Miralina Resort and Villas",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.541518,
+"lon": -111.92622,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/scottsdale/phxza/hoteldetail",
+"mail": "info@miralinaresort.com"
+},
+{
+"n": "Kimpton Al Rowda Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.274686,
+"lon": 51.510071,
+"url": "https://www.ihg.com/kimptonhotels/hotels/fr/fr/doha/dohdh/hoteldetail",
+"mail": "kimptondoha@ihg.com"
+},
+{
+"n": "Kimpton Brisbane",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.4558,
+"lon": 153.0466,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Chiang Rai",
+"ville": "Chiang Rai",
+"pays": "THA",
+"lat": 19.9105,
+"lon": 99.8406,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Garden Grove",
+"ville": "Garden Grove",
+"pays": "USA",
+"lat": 33.7745,
+"lon": -117.9145,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Greenville",
+"ville": "Greenville",
+"pays": "USA",
+"lat": 34.8526,
+"lon": -82.394,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Hua Hin",
+"ville": "Hua Hin",
+"pays": "THA",
+"lat": 12.5684,
+"lon": 99.9577,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Coco Palms, a Kimpton Resort",
+"ville": "Kauai",
+"pays": "USA",
+"lat": 22.0477,
+"lon": -159.3374,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Khao Yai",
+"ville": "Khao Yai",
+"pays": "THA",
+"lat": 14.529,
+"lon": 101.37,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.7275,
+"lon": -9.153,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Monterrey",
+"ville": "Monterrey",
+"pays": "MEX",
+"lat": 25.6714,
+"lon": -100.309,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Orlando",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.5395,
+"lon": -81.385,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Pattaya",
+"ville": "Pattaya",
+"pays": "THA",
+"lat": 12.9276,
+"lon": 100.8771,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Raleigh",
+"ville": "Raleigh",
+"pays": "USA",
+"lat": 35.7796,
+"lon": -78.6382,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Reno",
+"ville": "Reno",
+"pays": "USA",
+"lat": 39.5296,
+"lon": -119.8138,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Roswell",
+"ville": "Roswell",
+"pays": "USA",
+"lat": 34.0232,
+"lon": -84.3616,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Rotterdam",
+"ville": "Rotterdam",
+"pays": "NLD",
+"lat": 51.9225,
+"lon": 4.4792,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton Salt Lake City",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.762,
+"lon": -111.888,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Kimpton St. Louis",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.627,
+"lon": -90.1994,
+"url": "https://www.ihg.com/kimptonhotels/content/fr/fr/stay/new-kimpton-hotels",
+"e": "chantier",
+"approx": true
+}
+]
+}
