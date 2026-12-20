@@ -1,0 +1,118 @@
+{
+"source": "iconichotelsresorts.com/the-collection, 20/12/2026 : hôtels Luxury Collection et Operated by Iconic (les « Partner Hotels » sous Fairmont, Marriott, Courtyard ou Nobu ne sont pas mis ici). Positions OpenStreetMap ou sites des hôtels ; The Mole Resort au centre du code postal EX37 9HD. Pas d'années (hôtels achetés, pas ouverts sous Iconic).",
+"hotels": [
+{
+"n": "Hotel Excelsior Venice Lido Resort",
+"ville": "Venice",
+"pays": "ITA",
+"lat": 45.403843,
+"lon": 12.366287,
+"url": "https://www.hotelexcelsiorvenezia.com/"
+},
+{
+"n": "Palm House",
+"ville": "Palm Beach",
+"pays": "USA",
+"lat": 26.705173,
+"lon": -80.035589,
+"url": "https://www.palmhouse.com/"
+},
+{
+"n": "Cliveden House",
+"ville": "Taplow",
+"pays": "GBR",
+"lat": 51.558531,
+"lon": -0.688507,
+"url": "https://www.clivedenhouse.co.uk/"
+},
+{
+"n": "Chewton Glen Hotel & Spa",
+"ville": "New Milton",
+"pays": "GBR",
+"lat": 50.747255,
+"lon": -1.680484,
+"url": "https://www.chewtonglen.com/"
+},
+{
+"n": "The Mayfair Townhouse",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.50652,
+"lon": -0.1457911,
+"url": "https://www.themayfairtownhouse.com/"
+},
+{
+"n": "Gran Marbella Resort & Beach Club",
+"ville": "Marbella",
+"pays": "ESP",
+"lat": 36.49491,
+"lon": -4.784503,
+"url": "https://www.granmarbellaresort.com/"
+},
+{
+"n": "11 Cadogan Gardens",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.493623,
+"lon": -0.159206,
+"url": "https://www.11cadogangardens.com/"
+},
+{
+"n": "The Chelsea Townhouse",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.49308,
+"lon": -0.15972,
+"url": "https://www.thechelseatownhouse.com/"
+},
+{
+"n": "The Lygon Arms",
+"ville": "Broadway",
+"pays": "GBR",
+"lat": 52.036451,
+"lon": -1.86092,
+"url": "https://www.lygonarmshotel.co.uk/"
+},
+{
+"n": "Strand Palace",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.511077,
+"lon": -0.120883,
+"url": "https://www.strandpalacehotel.co.uk/"
+},
+{
+"n": "The Lensbury Resort",
+"ville": "Teddington",
+"pays": "GBR",
+"lat": 51.427928,
+"lon": -0.319305,
+"url": "https://www.lensbury.com/"
+},
+{
+"n": "The Mole Resort",
+"ville": "Chittlehamholt",
+"pays": "GBR",
+"lat": 50.966739,
+"lon": -3.916059,
+"url": "https://www.themoleresort.co.uk/",
+"approx": true
+},
+{
+"n": "Tapatio Springs Hill Country Resort",
+"ville": "Boerne",
+"pays": "USA",
+"lat": 29.775708,
+"lon": -98.808102,
+"url": "https://www.tapatiosprings.com/"
+},
+{
+"n": "Waymore's Guest House",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.175949,
+"lon": -86.757848,
+"url": "https://www.waymoresnashville.com/"
+}
+]
+}
