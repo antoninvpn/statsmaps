@@ -1,0 +1,5985 @@
+{
+"source": "all.accor.com (plan du site des fiches hôtels : 5 972 fiches lues une à une, 21/12/2026) : 679 ibis Styles ; position, e-mail et ville tirés de la fiche de chaque hôtel (communes françaises : geo.api.gouv.fr d'après la position). Chine continentale : positions Accor converties de GCJ-02 en WGS84. « Ouverture 2027 / prochaine / hiver 2026 » = en construction ; ouvertures annoncées pour décembre 2026 gardées comme ouvertes. La liste « destinations » d'ibis.accor.com est incomplète (elle ne montre qu'une sélection). Pas d'années (on ne sait pas si l'hôtel a ouvert directement sous la marque).",
+"hotels": [
+{
+"n": "ibis Styles Lyon Sud Vienne",
+"ville": "Chasse-sur-Rhône",
+"pays": "FRA",
+"lat": 45.575935,
+"lon": 4.807219,
+"url": "https://all.accor.com/hotel/0349/index.en.shtml",
+"mail": "H0349@accor.com"
+},
+{
+"n": "ibis Styles Beauvais",
+"ville": "Beauvais",
+"pays": "FRA",
+"lat": 49.412471,
+"lon": 2.106659,
+"url": "https://all.accor.com/hotel/0350/index.en.shtml",
+"mail": "H0350@accor.com"
+},
+{
+"n": "ibis Styles Chalon-sur-Saône",
+"ville": "Chalon-sur-Saône",
+"pays": "FRA",
+"lat": 46.799652,
+"lon": 4.832352,
+"url": "https://all.accor.com/hotel/0368/index.en.shtml",
+"mail": "H0368@accor.com"
+},
+{
+"n": "ibis Styles Angoulême Nord",
+"ville": "Champniers",
+"pays": "FRA",
+"lat": 45.693115,
+"lon": 0.179575,
+"url": "https://all.accor.com/hotel/0397/index.en.shtml",
+"mail": "H0397@accor.com"
+},
+{
+"n": "ibis Styles Avignon Sud",
+"ville": "Avignon",
+"pays": "FRA",
+"lat": 43.926057,
+"lon": 4.844466,
+"url": "https://all.accor.com/hotel/0399/index.en.shtml",
+"mail": "H0399@accor.com"
+},
+{
+"n": "ibis Styles Besançon",
+"ville": "Besançon",
+"pays": "FRA",
+"lat": 47.2546,
+"lon": 6.020859,
+"url": "https://all.accor.com/hotel/0400/index.en.shtml",
+"mail": "H0400@accor.com"
+},
+{
+"n": "ibis Styles Nancy Sud",
+"ville": "Houdemont",
+"pays": "FRA",
+"lat": 48.638531,
+"lon": 6.183448,
+"url": "https://all.accor.com/hotel/0408/index.en.shtml",
+"mail": "H0408@accor.com"
+},
+{
+"n": "ibis Styles Colmar Nord",
+"ville": "Colmar",
+"pays": "FRA",
+"lat": 48.110469,
+"lon": 7.362556,
+"url": "https://all.accor.com/hotel/0416/index.en.shtml",
+"mail": "H0416@accor.com"
+},
+{
+"n": "ibis Styles Lorient Caudan",
+"ville": "Caudan",
+"pays": "FRA",
+"lat": 47.787407,
+"lon": -3.330149,
+"url": "https://all.accor.com/hotel/0434/index.en.shtml",
+"mail": "H0434@accor.com"
+},
+{
+"n": "ibis Styles Marseille Provence Aéroport",
+"ville": "Vitrolles",
+"pays": "FRA",
+"lat": 43.426926,
+"lon": 5.257248,
+"url": "https://all.accor.com/hotel/0442/index.en.shtml",
+"mail": "H0442@accor.com"
+},
+{
+"n": "ibis Styles Toulon La Seyne-sur-Mer",
+"ville": "La Seyne-sur-Mer",
+"pays": "FRA",
+"lat": 43.121036,
+"lon": 5.850061,
+"url": "https://all.accor.com/hotel/0443/index.en.shtml",
+"mail": "h0443@accor.com"
+},
+{
+"n": "ibis Styles Tours Sud",
+"ville": "Chambray-lès-Tours",
+"pays": "FRA",
+"lat": 47.335727,
+"lon": 0.698803,
+"url": "https://all.accor.com/hotel/0453/index.en.shtml",
+"mail": "H0453@accor.com"
+},
+{
+"n": "ibis Styles Linz",
+"ville": "Linz",
+"pays": "AUT",
+"lat": 48.281067,
+"lon": 14.304692,
+"url": "https://all.accor.com/hotel/0519/index.en.shtml",
+"mail": "H0519@accor.com"
+},
+{
+"n": "ibis Styles Mt Isa Verona",
+"ville": "Mount Isa",
+"pays": "AUS",
+"lat": -20.726526,
+"lon": 139.493103,
+"url": "https://all.accor.com/hotel/0575/index.en.shtml",
+"mail": "h0575-RE@accor.com"
+},
+{
+"n": "ibis Styles Duesseldorf Neuss",
+"ville": "Neuss",
+"pays": "DEU",
+"lat": 51.193048,
+"lon": 6.706037,
+"url": "https://all.accor.com/hotel/0579/index.en.shtml",
+"mail": "h0579@accor.com"
+},
+{
+"n": "ibis Styles Dijon Central",
+"ville": "Dijon",
+"pays": "FRA",
+"lat": 47.323083,
+"lon": 5.037972,
+"url": "https://all.accor.com/hotel/0654/index.en.shtml",
+"mail": "H0654@accor.com"
+},
+{
+"n": "ibis Styles Abidjan Marcory",
+"ville": "Abidjan",
+"pays": "CIV",
+"lat": 5.29028,
+"lon": -3.973103,
+"url": "https://all.accor.com/hotel/0667/index.en.shtml",
+"mail": "abidjan.reservation@accor.com"
+},
+{
+"n": "ibis Styles Rouen Nord Barentin",
+"ville": "Barentin",
+"pays": "FRA",
+"lat": 49.533611,
+"lon": 0.964722,
+"url": "https://all.accor.com/hotel/0703/index.en.shtml",
+"mail": "H0703@accor.com"
+},
+{
+"n": "ibis Styles Rennes Centre Gare Nord",
+"ville": "Rennes",
+"pays": "FRA",
+"lat": 48.104279,
+"lon": -1.671091,
+"url": "https://all.accor.com/hotel/0731/index.en.shtml",
+"mail": "H0731@accor.com"
+},
+{
+"n": "ibis Styles Abidjan Plateau",
+"ville": "Abidjan",
+"pays": "CIV",
+"lat": 5.32651,
+"lon": -4.02292,
+"url": "https://all.accor.com/hotel/0732/index.en.shtml",
+"mail": "abidjan.reservation@accor.com"
+},
+{
+"n": "ibis Styles Rouen Parc expo zenith",
+"ville": "Saint-Étienne-du-Rouvray",
+"pays": "FRA",
+"lat": 49.391829,
+"lon": 1.058764,
+"url": "https://all.accor.com/hotel/0742/index.en.shtml",
+"mail": "H0742@accor.com"
+},
+{
+"n": "ibis Styles Paris République Le Marais",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.86914,
+"lon": 2.364099,
+"url": "https://all.accor.com/hotel/0751/index.en.shtml",
+"mail": "H0751@accor.com"
+},
+{
+"n": "ibis Styles Lyon Gerland",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.733239,
+"lon": 4.822805,
+"url": "https://all.accor.com/hotel/0778/index.en.shtml",
+"mail": "H0778@accor.com"
+},
+{
+"n": "ibis Styles Paris Roissy-CDG",
+"ville": "Roissy-en-France",
+"pays": "FRA",
+"lat": 49.006733,
+"lon": 2.519843,
+"url": "https://all.accor.com/hotel/0815/index.en.shtml",
+"mail": "h0815@accor.com"
+},
+{
+"n": "ibis Styles La Rochelle Centre Vieux Port",
+"ville": "La Rochelle",
+"pays": "FRA",
+"lat": 46.157924,
+"lon": -1.153785,
+"url": "https://all.accor.com/hotel/0914/index.en.shtml",
+"mail": "H0914@accor.com"
+},
+{
+"n": "ibis Styles Paris Bercy",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.83859,
+"lon": 2.381206,
+"url": "https://all.accor.com/hotel/0941/index.en.shtml",
+"mail": "H0941@accor.com"
+},
+{
+"n": "ibis Styles Caen Centre Historique",
+"ville": "Caen",
+"pays": "FRA",
+"lat": 49.181963,
+"lon": -0.365746,
+"url": "https://all.accor.com/hotel/1012/index.en.shtml",
+"mail": "h1012@accor.com"
+},
+{
+"n": "ibis Styles Château-Thierry",
+"ville": "Essômes-sur-Marne",
+"pays": "FRA",
+"lat": 49.035229,
+"lon": 3.380214,
+"url": "https://all.accor.com/hotel/1042/index.en.shtml",
+"mail": "H1042@accor.com"
+},
+{
+"n": "ibis Styles Perpignan Centre Gare",
+"ville": "Perpignan",
+"pays": "FRA",
+"lat": 42.699647,
+"lon": 2.886846,
+"url": "https://all.accor.com/hotel/1045/index.en.shtml",
+"mail": "H1045@accor.com"
+},
+{
+"n": "ibis Styles Brugge Centrum",
+"ville": "Bruges",
+"pays": "BEL",
+"lat": 51.202169,
+"lon": 3.226601,
+"url": "https://all.accor.com/hotel/1047/index.en.shtml"
+},
+{
+"n": "ibis Styles Saint Etienne Gare Châteaucreux",
+"ville": "Saint-Étienne",
+"pays": "FRA",
+"lat": 45.442645,
+"lon": 4.398946,
+"url": "https://all.accor.com/hotel/1115/index.en.shtml",
+"mail": "H1115@accor.com"
+},
+{
+"n": "ibis Styles La Rochelle Thalasso Châtelaillon",
+"ville": "Châtelaillon-Plage",
+"pays": "FRA",
+"lat": 46.059832,
+"lon": -1.089191,
+"url": "https://all.accor.com/hotel/1121/index.en.shtml",
+"mail": "H1121@accor.com"
+},
+{
+"n": "ibis Styles Den Haag Scheveningen",
+"ville": "The Hague",
+"pays": "NLD",
+"lat": 52.110927,
+"lon": 4.280848,
+"url": "https://all.accor.com/hotel/1153/index.en.shtml"
+},
+{
+"n": "ibis Styles Le Puy-en-Velay",
+"ville": "Le Puy-en-Velay",
+"pays": "FRA",
+"lat": 45.04288,
+"lon": 3.888229,
+"url": "https://all.accor.com/hotel/1197/index.en.shtml",
+"mail": "h1197@accor.com"
+},
+{
+"n": "ibis Styles Boulogne Sur Mer Centre Cathedrale",
+"ville": "Boulogne-sur-Mer",
+"pays": "FRA",
+"lat": 50.726683,
+"lon": 1.617125,
+"url": "https://all.accor.com/hotel/1367/index.en.shtml",
+"mail": "H1367@accor.com"
+},
+{
+"n": "ibis Styles Lille Centre Gare Beffroi",
+"ville": "Lille",
+"pays": "FRA",
+"lat": 50.632473,
+"lon": 3.068035,
+"url": "https://all.accor.com/hotel/1384/index.en.shtml",
+"mail": "H1384@accor.com"
+},
+{
+"n": "ibis Styles Paris Porte de Versailles - Mairie d'Issy",
+"ville": "Issy-les-Moulineaux",
+"pays": "FRA",
+"lat": 48.82338,
+"lon": 2.27483,
+"url": "https://all.accor.com/hotel/1402/index.en.shtml",
+"mail": "H1402@accor.com"
+},
+{
+"n": "ibis Styles Poissy Paris",
+"ville": "Poissy",
+"pays": "FRA",
+"lat": 48.933164,
+"lon": 2.042556,
+"url": "https://all.accor.com/hotel/1406/index.en.shtml",
+"mail": "H1406@accor.com"
+},
+{
+"n": "ibis Styles Luxembourg Centre Gare",
+"ville": "Luxembourg",
+"pays": "LUX",
+"lat": 49.600719,
+"lon": 6.131036,
+"url": "https://all.accor.com/hotel/1458/index.en.shtml",
+"mail": "H1458@accor.com"
+},
+{
+"n": "ibis Styles Lisieux Normandie",
+"ville": "Lisieux",
+"pays": "FRA",
+"lat": 49.145096,
+"lon": 0.260582,
+"url": "https://all.accor.com/hotel/1725/index.en.shtml",
+"mail": "h1725@accor.com"
+},
+{
+"n": "ibis Styles London Gatwick Airport",
+"ville": "Crawley",
+"pays": "GBR",
+"lat": 51.136654,
+"lon": -0.185629,
+"url": "https://all.accor.com/hotel/1889/index.en.shtml",
+"mail": "H1889@accor.com"
+},
+{
+"n": "ibis Styles Geraldton",
+"ville": "Geraldton",
+"pays": "AUS",
+"lat": -28.800346,
+"lon": 114.620132,
+"url": "https://all.accor.com/hotel/1903/index.en.shtml",
+"mail": "H1903@accor.com"
+},
+{
+"n": "ibis Styles Karratha",
+"ville": "Karratha",
+"pays": "AUS",
+"lat": -20.732172,
+"lon": 116.846733,
+"url": "https://all.accor.com/hotel/1904/index.en.shtml",
+"mail": "H1904@accor.com"
+},
+{
+"n": "ibis Styles Ouistreham",
+"ville": "Ouistreham",
+"pays": "FRA",
+"lat": 49.283309,
+"lon": -0.250744,
+"url": "https://all.accor.com/hotel/1967/index.en.shtml",
+"mail": "h1967@accor.com"
+},
+{
+"n": "ibis Styles Evry Lisses Paris Sud",
+"ville": "Lisses",
+"pays": "FRA",
+"lat": 48.605216,
+"lon": 2.431308,
+"url": "https://all.accor.com/hotel/1968/index.en.shtml",
+"mail": "h1968@accor.com"
+},
+{
+"n": "ibis Styles Evry Courcouronnes - Hotel et Events",
+"ville": "Évry-Courcouronnes",
+"pays": "FRA",
+"lat": 48.624892,
+"lon": 2.429312,
+"url": "https://all.accor.com/hotel/1986/index.en.shtml",
+"mail": "H1986@accor.com"
+},
+{
+"n": "ibis Styles Bordeaux Sud Villenave-d'Ornon",
+"ville": "Villenave-d'Ornon",
+"pays": "FRA",
+"lat": 44.780071,
+"lon": -0.569461,
+"url": "https://all.accor.com/hotel/1996/index.en.shtml",
+"mail": "H1996@accor.com"
+},
+{
+"n": "ibis Styles Budapest City",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.479285,
+"lon": 19.068385,
+"url": "https://all.accor.com/hotel/2025/index.en.shtml",
+"mail": "H2025@accor.com"
+},
+{
+"n": "ibis Styles Bordeaux Aéroport Mérignac",
+"ville": "Mérignac",
+"pays": "FRA",
+"lat": 44.835338,
+"lon": -0.688978,
+"url": "https://all.accor.com/hotel/2079/index.en.shtml",
+"mail": "H2079@accor.com"
+},
+{
+"n": "ibis Styles Toulon Centre Port",
+"ville": "Toulon",
+"pays": "FRA",
+"lat": 43.119537,
+"lon": 5.935626,
+"url": "https://all.accor.com/hotel/2095/index.en.shtml",
+"mail": "H2095@accor.com"
+},
+{
+"n": "ibis Styles Louvain-la-Neuve - Hotel & Events",
+"ville": "Louvain-la-Neuve",
+"pays": "BEL",
+"lat": 50.673359,
+"lon": 4.607381,
+"url": "https://all.accor.com/hotel/2200/index.en.shtml",
+"mail": "H2200@accor.com"
+},
+{
+"n": "ibis Styles Paris Gare de l'Est Château Landon",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.878845,
+"lon": 2.362408,
+"url": "https://all.accor.com/hotel/2730/index.en.shtml",
+"mail": "H2730@accor.com"
+},
+{
+"n": "ibis Styles Arles Palais des Congrès",
+"ville": "Arles",
+"pays": "FRA",
+"lat": 43.670944,
+"lon": 4.619171,
+"url": "https://all.accor.com/hotel/2738/index.en.shtml",
+"mail": "H2738@accor.com"
+},
+{
+"n": "ibis Styles Paris Gare de l'Est TGV",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.875852,
+"lon": 2.357706,
+"url": "https://all.accor.com/hotel/2753/index.en.shtml",
+"mail": "H2753@accor.com"
+},
+{
+"n": "ibis Styles Lille Aéroport",
+"ville": "Lesquin",
+"pays": "FRA",
+"lat": 50.580506,
+"lon": 3.091538,
+"url": "https://all.accor.com/hotel/2855/index.en.shtml",
+"mail": "H2855@accor.com"
+},
+{
+"n": "Hôtel ibis Styles Aix-les-Bains Domaine de Marlioz",
+"ville": "Aix-les-Bains",
+"pays": "FRA",
+"lat": 45.6763,
+"lon": 5.90942,
+"url": "https://all.accor.com/hotel/2944/index.en.shtml",
+"mail": "h2944@accor.com"
+},
+{
+"n": "ibis Styles Budapest Center",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.497886,
+"lon": 19.072613,
+"url": "https://all.accor.com/hotel/2997/index.en.shtml",
+"mail": "H2997@accor.com"
+},
+{
+"n": "ibis Styles Curitiba Centro Cívico",
+"ville": "Curitiba",
+"pays": "BRA",
+"lat": -25.42432,
+"lon": -49.2709,
+"url": "https://all.accor.com/hotel/3205/index.en.shtml",
+"mail": "H3205-re@accor.com"
+},
+{
+"n": "ibis Styles Napoli Garibaldi",
+"ville": "Naples",
+"pays": "ITA",
+"lat": 40.850639,
+"lon": 14.270296,
+"url": "https://all.accor.com/hotel/3243/index.en.shtml",
+"mail": "H3243-RE@accor.com"
+},
+{
+"n": "ibis Styles Barcelona Sant Joan Despi",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.375061,
+"lon": 2.071875,
+"url": "https://all.accor.com/hotel/3289/index.en.shtml",
+"mail": "H3289@accor.com"
+},
+{
+"n": "ibis Styles Madrid Centro Maravillas",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.428664,
+"lon": -3.703026,
+"url": "https://all.accor.com/hotel/3318/index.en.shtml",
+"mail": "h3318@accor.com"
+},
+{
+"n": "ibis Styles Bielsko Biala",
+"ville": "Bielsko-Biała",
+"pays": "POL",
+"lat": 49.806409,
+"lon": 19.05675,
+"url": "https://all.accor.com/hotel/3423/index.en.shtml",
+"mail": "H3423@accor.com"
+},
+{
+"n": "ibis Styles Quimper",
+"ville": "Quimper",
+"pays": "FRA",
+"lat": 47.979394,
+"lon": -4.102385,
+"url": "https://all.accor.com/hotel/3434/index.en.shtml",
+"mail": "H3434@accor.com"
+},
+{
+"n": "ibis Styles Ambassador Seoul Gangnam",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.505184,
+"lon": 127.057144,
+"url": "https://all.accor.com/hotel/3730/index.en.shtml"
+},
+{
+"n": "ibis Styles Pontivy Centre Bretagne",
+"ville": "Pontivy",
+"pays": "FRA",
+"lat": 48.070201,
+"lon": -2.943016,
+"url": "https://all.accor.com/hotel/3740/index.en.shtml",
+"mail": "h3740@accor.com"
+},
+{
+"n": "ibis Styles Hamburg Alster City",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.575149,
+"lon": 10.041821,
+"url": "https://all.accor.com/hotel/4993/index.en.shtml",
+"mail": "h4993@accor.com"
+},
+{
+"n": "ibis Styles Cognac",
+"ville": "Châteaubernard",
+"pays": "FRA",
+"lat": 45.682114,
+"lon": -0.29415,
+"url": "https://all.accor.com/hotel/5167/index.en.shtml",
+"mail": "h5167@accor.com"
+},
+{
+"n": "ibis Styles Toulouse Lavaur",
+"ville": "Lavaur",
+"pays": "FRA",
+"lat": 43.698908,
+"lon": 1.808961,
+"url": "https://all.accor.com/hotel/5230/index.en.shtml",
+"mail": "H5230@accor.com"
+},
+{
+"n": "ibis Styles Parc des Expositions de Villepinte",
+"ville": "Villepinte",
+"pays": "FRA",
+"lat": 48.972454,
+"lon": 2.511736,
+"url": "https://all.accor.com/hotel/5446/index.en.shtml",
+"mail": "h5446@accor.com"
+},
+{
+"n": "ibis Styles Nice Cap 3000 Aéroport",
+"ville": "Saint-Laurent-du-Var",
+"pays": "FRA",
+"lat": 43.661178,
+"lon": 7.19605,
+"url": "https://all.accor.com/hotel/5489/index.en.shtml",
+"mail": "H5489@accor.com"
+},
+{
+"n": "ibis Styles Béziers Centre",
+"ville": "Béziers",
+"pays": "FRA",
+"lat": 43.342369,
+"lon": 3.220518,
+"url": "https://all.accor.com/hotel/5639/index.en.shtml",
+"mail": "h5639@accor.com"
+},
+{
+"n": "ibis Styles Deauville Villers Plage",
+"ville": "Villers-sur-Mer",
+"pays": "FRA",
+"lat": 49.329105,
+"lon": 0.008507,
+"url": "https://all.accor.com/hotel/5643/index.en.shtml",
+"mail": "H5643@accor.com"
+},
+{
+"n": "ibis Styles Dinan Centre-Ville",
+"ville": "Dinan",
+"pays": "FRA",
+"lat": 48.454288,
+"lon": -2.048701,
+"url": "https://all.accor.com/hotel/5977/index.en.shtml",
+"mail": "H5977@accor.com"
+},
+{
+"n": "ibis Styles Strasbourg Stade de La Meinau",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.55611,
+"lon": 7.746123,
+"url": "https://all.accor.com/hotel/6202/index.en.shtml",
+"mail": "H6202@accor.com"
+},
+{
+"n": "ibis Styles York Centre",
+"ville": "York",
+"pays": "GBR",
+"lat": 53.953453,
+"lon": -1.094191,
+"url": "https://all.accor.com/hotel/6390/index.en.shtml",
+"mail": "H6390@accor.com"
+},
+{
+"n": "ibis Styles Solo",
+"ville": "Solo",
+"pays": "IDN",
+"lat": -7.567861,
+"lon": 110.817278,
+"url": "https://all.accor.com/hotel/6530/index.en.shtml"
+},
+{
+"n": "ibis Styles Budapest Heroes Square",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.515974,
+"lon": 19.075011,
+"url": "https://all.accor.com/hotel/6564/index.en.shtml",
+"mail": "H6564@accor.com"
+},
+{
+"n": "ibis Styles Albany",
+"ville": "Albany",
+"pays": "AUS",
+"lat": -35.001442,
+"lon": 117.863312,
+"url": "https://all.accor.com/hotel/6693/index.en.shtml"
+},
+{
+"n": "ibis Styles Kingsgate",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.816933,
+"lon": 144.955978,
+"url": "https://all.accor.com/hotel/6696/index.en.shtml"
+},
+{
+"n": "ibis Styles Dakar",
+"ville": "Dakar",
+"pays": "SEN",
+"lat": 14.669276,
+"lon": -17.427001,
+"url": "https://all.accor.com/hotel/6777/index.en.shtml",
+"mail": "dakar.reservation@accor.com"
+},
+{
+"n": "ibis Styles Strasbourg Centre Gare",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.584274,
+"lon": 7.736266,
+"url": "https://all.accor.com/hotel/6850/index.en.shtml",
+"mail": "H6850@accor.com"
+},
+{
+"n": "ibis Styles Nancy Centre Gare",
+"ville": "Nancy",
+"pays": "FRA",
+"lat": 48.690319,
+"lon": 6.171475,
+"url": "https://all.accor.com/hotel/6852/index.en.shtml",
+"mail": "H6852@accor.com"
+},
+{
+"n": "ibis Styles Mâcon Centre",
+"ville": "Mâcon",
+"pays": "FRA",
+"lat": 46.303623,
+"lon": 4.82718,
+"url": "https://all.accor.com/hotel/6853/index.en.shtml",
+"mail": "H6853@accor.com"
+},
+{
+"n": "ibis Styles Metz Centre Gare",
+"ville": "Metz",
+"pays": "FRA",
+"lat": 49.111404,
+"lon": 6.176702,
+"url": "https://all.accor.com/hotel/6854/index.en.shtml",
+"mail": "H6854@accor.com"
+},
+{
+"n": "ibis Styles Nantes Centre Place Royale",
+"ville": "Nantes",
+"pays": "FRA",
+"lat": 47.214027,
+"lon": -1.557138,
+"url": "https://all.accor.com/hotel/6855/index.en.shtml",
+"mail": "h6855@accor.com"
+},
+{
+"n": "ibis Styles Le Mans Centre Gare",
+"ville": "Le Mans",
+"pays": "FRA",
+"lat": 47.994743,
+"lon": 0.190837,
+"url": "https://all.accor.com/hotel/6859/index.en.shtml",
+"mail": "h6859@accor.com"
+},
+{
+"n": "ibis Styles Genève Carouge",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.179487,
+"lon": 6.138058,
+"url": "https://all.accor.com/hotel/6863/index.en.shtml",
+"mail": "h6863@accor.com"
+},
+{
+"n": "ibis Styles Bourges",
+"ville": "Bourges",
+"pays": "FRA",
+"lat": 47.04517,
+"lon": 2.350586,
+"url": "https://all.accor.com/hotel/6875/index.en.shtml",
+"mail": "H6875@accor.com"
+},
+{
+"n": "ibis Styles Angers Centre Gare",
+"ville": "Angers",
+"pays": "FRA",
+"lat": 47.465382,
+"lon": -0.550351,
+"url": "https://all.accor.com/hotel/6920/index.en.shtml",
+"mail": "H6920@accor.com"
+},
+{
+"n": "ibis Styles Paris Val de Fontenay",
+"ville": "Fontenay-sous-Bois",
+"pays": "FRA",
+"lat": 48.852646,
+"lon": 2.486206,
+"url": "https://all.accor.com/hotel/6923/index.en.shtml",
+"mail": "H6923@accor.com"
+},
+{
+"n": "ibis Styles Cholet",
+"ville": "Cholet",
+"pays": "FRA",
+"lat": 47.076435,
+"lon": -0.838373,
+"url": "https://all.accor.com/hotel/6924/index.en.shtml",
+"mail": "H6924@accor.com"
+},
+{
+"n": "ibis Styles Nice Vieux-Port",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.70031,
+"lon": 7.28317,
+"url": "https://all.accor.com/hotel/6991/index.en.shtml",
+"mail": "H6991@accor.com"
+},
+{
+"n": "ibis Styles Colmar Centre",
+"ville": "Colmar",
+"pays": "FRA",
+"lat": 48.076917,
+"lon": 7.35531,
+"url": "https://all.accor.com/hotel/7005/index.en.shtml",
+"mail": "h7005@accor.com"
+},
+{
+"n": "ibis Styles Segré",
+"ville": "Segré-en-Anjou Bleu",
+"pays": "FRA",
+"lat": 47.697437,
+"lon": -0.86704,
+"url": "https://all.accor.com/hotel/7006/index.en.shtml",
+"mail": "h7006@accor.com"
+},
+{
+"n": "Hotel Ibis Styles Nice Aéroport Arénas",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.669708,
+"lon": 7.216603,
+"url": "https://all.accor.com/hotel/7008/index.en.shtml",
+"mail": "H7008@accor.com"
+},
+{
+"n": "ibis Styles Menton Centre",
+"ville": "Menton",
+"pays": "FRA",
+"lat": 43.77573,
+"lon": 7.501852,
+"url": "https://all.accor.com/hotel/7009/index.en.shtml",
+"mail": "h7009@accor.com"
+},
+{
+"n": "ibis Styles Pertuis Portes du Luberon",
+"ville": "Pertuis",
+"pays": "FRA",
+"lat": 43.675409,
+"lon": 5.497323,
+"url": "https://all.accor.com/hotel/7010/index.en.shtml",
+"mail": "h7010@accor.com"
+},
+{
+"n": "ibis Styles Compiègne",
+"ville": "Jaux",
+"pays": "FRA",
+"lat": 49.40189,
+"lon": 2.775323,
+"url": "https://all.accor.com/hotel/7011/index.en.shtml",
+"mail": "H7011@accor.com"
+},
+{
+"n": "ibis Styles Krabi Ao Nang",
+"ville": "Krabi",
+"pays": "THA",
+"lat": 8.034267,
+"lon": 98.8311,
+"url": "https://all.accor.com/hotel/7020/index.en.shtml",
+"mail": "h7020-re1@accor.com"
+},
+{
+"n": "ibis Styles Saint-Dizier",
+"ville": "Saint-Dizier",
+"pays": "FRA",
+"lat": 48.636593,
+"lon": 4.953267,
+"url": "https://all.accor.com/hotel/7027/index.en.shtml",
+"mail": "h7027@accor.com"
+},
+{
+"n": "ibis Styles Nantes Rezé Aéroport",
+"ville": "Rezé",
+"pays": "FRA",
+"lat": 47.193016,
+"lon": -1.555738,
+"url": "https://all.accor.com/hotel/7054/index.en.shtml",
+"mail": "H7054@accor.com"
+},
+{
+"n": "ibis Styles Annemasse Genève",
+"ville": "Ambilly",
+"pays": "FRA",
+"lat": 46.193058,
+"lon": 6.225725,
+"url": "https://all.accor.com/hotel/7055/index.en.shtml",
+"mail": "H7055@accor.com"
+},
+{
+"n": "ibis Styles Hotel Berlin Mitte",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.530071,
+"lon": 13.401002,
+"url": "https://all.accor.com/hotel/7091/index.en.shtml",
+"mail": "H7091@accor.com"
+},
+{
+"n": "ibis Styles Wuhan Optics",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.499634,
+"lon": 114.392869,
+"url": "https://all.accor.com/hotel/7103/index.en.shtml"
+},
+{
+"n": "ibis Styles Bordeaux Saint-Médard",
+"ville": "Saint-Médard-en-Jalles",
+"pays": "FRA",
+"lat": 44.895069,
+"lon": -0.713199,
+"url": "https://all.accor.com/hotel/7208/index.en.shtml",
+"mail": "h7208@accor.com"
+},
+{
+"n": "ibis Styles Calais Centre",
+"ville": "Calais",
+"pays": "FRA",
+"lat": 50.957748,
+"lon": 1.849369,
+"url": "https://all.accor.com/hotel/7209/index.en.shtml",
+"mail": "h7209@accor.com"
+},
+{
+"n": "ibis Styles Paris 15 Lecourbe",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.838707,
+"lon": 2.289451,
+"url": "https://all.accor.com/hotel/7308/index.en.shtml",
+"mail": "H7308@accor.com"
+},
+{
+"n": "ibis Styles Belfort Centre",
+"ville": "Belfort",
+"pays": "FRA",
+"lat": 47.639038,
+"lon": 6.852912,
+"url": "https://all.accor.com/hotel/7331/index.en.shtml",
+"mail": "H7331@accor.com"
+},
+{
+"n": "ibis Styles Asnières Centre",
+"ville": "Asnières-sur-Seine",
+"pays": "FRA",
+"lat": 48.906558,
+"lon": 2.287427,
+"url": "https://all.accor.com/hotel/7351/index.en.shtml"
+},
+{
+"n": "ibis Styles Bordeaux Mériadeck",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.834141,
+"lon": -0.59112,
+"url": "https://all.accor.com/hotel/7368/index.en.shtml",
+"mail": "h7368@accor.com"
+},
+{
+"n": "ibis Styles Brest Centre Port",
+"ville": "Brest",
+"pays": "FRA",
+"lat": 48.383808,
+"lon": -4.4842,
+"url": "https://all.accor.com/hotel/7369/index.en.shtml",
+"mail": "H7369@accor.com"
+},
+{
+"n": "ibis Styles Lyon Centre - Gare Part-Dieu",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.759243,
+"lon": 4.86145,
+"url": "https://all.accor.com/hotel/7373/index.en.shtml",
+"mail": "h7373@accor.com"
+},
+{
+"n": "ibis Styles Rennes Saint-Grégoire",
+"ville": "Saint-Grégoire",
+"pays": "FRA",
+"lat": 48.133322,
+"lon": -1.692856,
+"url": "https://all.accor.com/hotel/7422/index.en.shtml"
+},
+{
+"n": "ibis Styles Saint-Malo Port",
+"ville": "Saint-Malo",
+"pays": "FRA",
+"lat": 48.639535,
+"lon": -2.014209,
+"url": "https://all.accor.com/hotel/7423/index.en.shtml"
+},
+{
+"n": "ibis Styles Saint-Julien-en-Genevois Vitam",
+"ville": "Neydens",
+"pays": "FRA",
+"lat": 46.12269,
+"lon": 6.09576,
+"url": "https://all.accor.com/hotel/7430/index.en.shtml",
+"mail": "H7430@accor.com"
+},
+{
+"n": "ibis Styles Yogyakarta",
+"ville": "Yogyakarta",
+"pays": "IDN",
+"lat": -7.793635,
+"lon": 110.3614,
+"url": "https://all.accor.com/hotel/7460/index.en.shtml"
+},
+{
+"n": "ibis Styles London Southwark, près de Borough Market",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.505771,
+"lon": -0.095191,
+"url": "https://all.accor.com/hotel/7465/index.en.shtml",
+"mail": "h7465-dm@accor.com"
+},
+{
+"n": "ibis Styles Brive La Gaillarde",
+"ville": "Brive-la-Gaillarde",
+"pays": "FRA",
+"lat": 45.145103,
+"lon": 1.474526,
+"url": "https://all.accor.com/hotel/7474/index.en.shtml",
+"mail": "h7474@accor.com"
+},
+{
+"n": "ibis Styles Saint-Brieuc Gare Centre",
+"ville": "Saint-Brieuc",
+"pays": "FRA",
+"lat": 48.508385,
+"lon": -2.764211,
+"url": "https://all.accor.com/hotel/7475/index.en.shtml",
+"mail": "h7475@accor.com"
+},
+{
+"n": "ibis Styles Toulouse Cité Espace",
+"ville": "Toulouse",
+"pays": "FRA",
+"lat": 43.577906,
+"lon": 1.496384,
+"url": "https://all.accor.com/hotel/7476/index.en.shtml",
+"mail": "h7476@accor.com"
+},
+{
+"n": "ibis Styles Troyes Centre",
+"ville": "Troyes",
+"pays": "FRA",
+"lat": 48.292896,
+"lon": 4.080933,
+"url": "https://all.accor.com/hotel/7496/index.en.shtml",
+"mail": "h7496@accor.com"
+},
+{
+"n": "ibis Styles Bali Denpasar",
+"ville": "Denpasar",
+"pays": "IDN",
+"lat": -8.679373,
+"lon": 115.204858,
+"url": "https://all.accor.com/hotel/7538/index.en.shtml"
+},
+{
+"n": "ibis Styles Catania Acireale",
+"ville": "Acireale",
+"pays": "ITA",
+"lat": 37.594682,
+"lon": 15.169405,
+"url": "https://all.accor.com/hotel/7557/index.en.shtml",
+"mail": "H7557@accor.com"
+},
+{
+"n": "ibis Styles Frankfurt City",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.107052,
+"lon": 8.667869,
+"url": "https://all.accor.com/hotel/7561/index.en.shtml",
+"mail": "H7561@accor.com"
+},
+{
+"n": "ibis Styles Beaune Centre",
+"ville": "Beaune",
+"pays": "FRA",
+"lat": 47.021299,
+"lon": 4.840178,
+"url": "https://all.accor.com/hotel/7572/index.en.shtml",
+"mail": "h7572@accor.com"
+},
+{
+"n": "ibis Styles Paris Porte d'Orléans",
+"ville": "Montrouge",
+"pays": "FRA",
+"lat": 48.818858,
+"lon": 2.325682,
+"url": "https://all.accor.com/hotel/7573/index.en.shtml",
+"mail": "h7573@accor.com"
+},
+{
+"n": "ibis Styles Nîmes Gare Centre",
+"ville": "Nîmes",
+"pays": "FRA",
+"lat": 43.831688,
+"lon": 4.366893,
+"url": "https://all.accor.com/hotel/7574/index.en.shtml",
+"mail": "h7574@accor.com"
+},
+{
+"n": "ibis Styles Tamworth",
+"ville": "Tamworth",
+"pays": "AUS",
+"lat": -31.092398,
+"lon": 150.923508,
+"url": "https://all.accor.com/hotel/7578/index.en.shtml"
+},
+{
+"n": "ibis Styles Liverpool Centre Dale Street - Cavern Quarter",
+"ville": "Liverpool",
+"pays": "GBR",
+"lat": 53.408451,
+"lon": -2.987728,
+"url": "https://all.accor.com/hotel/7601/index.en.shtml",
+"mail": "H7601@accor.com"
+},
+{
+"n": "ibis Styles Chinon",
+"ville": "Chinon",
+"pays": "FRA",
+"lat": 47.160828,
+"lon": 0.2342,
+"url": "https://all.accor.com/hotel/7864/index.en.shtml",
+"mail": "h7864@accor.com"
+},
+{
+"n": "ibis Styles Paris Montmartre Nord",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.895103,
+"lon": 2.340948,
+"url": "https://all.accor.com/hotel/7941/index.en.shtml",
+"mail": "H7941@accor.com"
+},
+{
+"n": "ibis Styles Paris Cadet Lafayette",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.878063,
+"lon": 2.347433,
+"url": "https://all.accor.com/hotel/7952/index.en.shtml",
+"mail": "H7952@accor.com"
+},
+{
+"n": "ibis Styles Grenoble Centre Gare",
+"ville": "Grenoble",
+"pays": "FRA",
+"lat": 45.191013,
+"lon": 5.719825,
+"url": "https://all.accor.com/hotel/7953/index.en.shtml",
+"mail": "h7953@accor.com"
+},
+{
+"n": "ibis Styles Arnsberg Sauerland",
+"ville": "Arnsberg",
+"pays": "DEU",
+"lat": 51.4544,
+"lon": 7.9667,
+"url": "https://all.accor.com/hotel/7963/index.en.shtml",
+"mail": "h7963@accor.com"
+},
+{
+"n": "ibis Styles Melun",
+"ville": "Rubelles",
+"pays": "FRA",
+"lat": 48.552357,
+"lon": 2.671467,
+"url": "https://all.accor.com/hotel/7972/index.en.shtml",
+"mail": "h7972@accor.com"
+},
+{
+"n": "ibis Styles Antibes",
+"ville": "Antibes",
+"pays": "FRA",
+"lat": 43.600863,
+"lon": 7.094269,
+"url": "https://all.accor.com/hotel/7973/index.en.shtml",
+"mail": "h7973@accor.com"
+},
+{
+"n": "ibis Styles  Marseille Centre Prado Place Castellane",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.28406,
+"lon": 5.385925,
+"url": "https://all.accor.com/hotel/7974/index.en.shtml",
+"mail": "H7974@accor.com"
+},
+{
+"n": "ibis Styles Bourg-en-Bresse Centre",
+"ville": "Bourg-en-Bresse",
+"pays": "FRA",
+"lat": 46.208681,
+"lon": 5.22543,
+"url": "https://all.accor.com/hotel/7975/index.en.shtml",
+"mail": "H7975@accor.com"
+},
+{
+"n": "ibis Styles Paris Tolbiac Bibliothèque",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.829025,
+"lon": 2.373995,
+"url": "https://all.accor.com/hotel/7976/index.en.shtml",
+"mail": "H7976@accor.com"
+},
+{
+"n": "ibis Styles Tours Centre",
+"ville": "Tours",
+"pays": "FRA",
+"lat": 47.379517,
+"lon": 0.692051,
+"url": "https://all.accor.com/hotel/8011/index.en.shtml",
+"mail": "H8011@accor.com"
+},
+{
+"n": "ibis Styles Madrid Prado",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.414825,
+"lon": -3.698831,
+"url": "https://all.accor.com/hotel/8052/index.en.shtml",
+"mail": "H8052@accor.com"
+},
+{
+"n": "ibis Styles Karlsruhe Ettlingen",
+"ville": "Ettlingen",
+"pays": "DEU",
+"lat": 48.94511,
+"lon": 8.40723,
+"url": "https://all.accor.com/hotel/8068/index.en.shtml"
+},
+{
+"n": "ibis Styles Nagold-Schwarzwald",
+"ville": "Nagold",
+"pays": "DEU",
+"lat": 48.54964,
+"lon": 8.72394,
+"url": "https://all.accor.com/hotel/8077/index.en.shtml",
+"mail": "h8077-FO1@accor.com"
+},
+{
+"n": "ibis Styles Paris Alésia Montparnasse",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.83017,
+"lon": 2.323451,
+"url": "https://all.accor.com/hotel/8078/index.en.shtml",
+"mail": "H8078@accor.com"
+},
+{
+"n": "ibis Styles Broken Hill",
+"ville": "Broken Hill",
+"pays": "AUS",
+"lat": -31.960792,
+"lon": 141.461116,
+"url": "https://all.accor.com/hotel/8085/index.en.shtml"
+},
+{
+"n": "ibis Styles Zeebrugge",
+"ville": "Zeebrugge",
+"pays": "BEL",
+"lat": 51.328954,
+"lon": 3.201527,
+"url": "https://all.accor.com/hotel/8091/index.en.shtml",
+"mail": "H8091@accor.com"
+},
+{
+"n": "ibis Styles Chiang Mai",
+"ville": "Chiang Mai",
+"pays": "THA",
+"lat": 18.80592,
+"lon": 98.960301,
+"url": "https://all.accor.com/hotel/8108/index.en.shtml",
+"mail": "h8108-fo9@accor.com"
+},
+{
+"n": "ibis Styles Bourbon-Lancy",
+"ville": "Bourbon-Lancy",
+"pays": "FRA",
+"lat": 46.622464,
+"lon": 3.752113,
+"url": "https://all.accor.com/hotel/8123/index.en.shtml",
+"mail": "H8123@accor.com"
+},
+{
+"n": "ibis Styles Honfleur Centre Historique",
+"ville": "Honfleur",
+"pays": "FRA",
+"lat": 49.419544,
+"lon": 0.235668,
+"url": "https://all.accor.com/hotel/8124/index.en.shtml",
+"mail": "H8124@accor.com"
+},
+{
+"n": "ibis Styles Blois Centre Gare",
+"ville": "Blois",
+"pays": "FRA",
+"lat": 47.583604,
+"lon": 1.322566,
+"url": "https://all.accor.com/hotel/8141/index.en.shtml",
+"mail": "h8141@accor.com"
+},
+{
+"n": "ibis Styles Périgueux Trélissac",
+"ville": "Trélissac",
+"pays": "FRA",
+"lat": 45.194351,
+"lon": 0.774019,
+"url": "https://all.accor.com/hotel/8174/index.en.shtml",
+"mail": "H8174@accor.com"
+},
+{
+"n": "ibis Styles Montbéliard Centre Velotte",
+"ville": "Montbéliard",
+"pays": "FRA",
+"lat": 47.511127,
+"lon": 6.800372,
+"url": "https://all.accor.com/hotel/8187/index.en.shtml",
+"mail": "H8187@accor.com"
+},
+{
+"n": "ibis Styles Saint-Malo Centre Historique",
+"ville": "Saint-Malo",
+"pays": "FRA",
+"lat": 48.648533,
+"lon": -2.024016,
+"url": "https://all.accor.com/hotel/8218/index.en.shtml"
+},
+{
+"n": "ibis Styles Amsterdam City",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.358044,
+"lon": 4.90056,
+"url": "https://all.accor.com/hotel/8220/index.en.shtml",
+"mail": "H8220@accor.com"
+},
+{
+"n": "ibis Styles Paris Charles-de-Gaulle Airport",
+"ville": "Tremblay-en-France",
+"pays": "FRA",
+"lat": 49.010575,
+"lon": 2.561965,
+"url": "https://all.accor.com/hotel/8231/index.en.shtml",
+"mail": "H8231@accor.com"
+},
+{
+"n": "ibis Styles Beaulieu-sur-Mer",
+"ville": "Beaulieu-sur-Mer",
+"pays": "FRA",
+"lat": 43.706236,
+"lon": 7.331051,
+"url": "https://all.accor.com/hotel/8234/index.en.shtml",
+"mail": "h8234@accor.com"
+},
+{
+"n": "ibis Styles Nivelles",
+"ville": "Nivelles",
+"pays": "BEL",
+"lat": 50.619038,
+"lon": 4.327693,
+"url": "https://all.accor.com/hotel/8246/index.en.shtml",
+"mail": "H8246@accor.com"
+},
+{
+"n": "ibis Styles Paris Maine Montparnasse",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.83168,
+"lon": 2.321731,
+"url": "https://all.accor.com/hotel/8282/index.en.shtml",
+"mail": "H8282@accor.com"
+},
+{
+"n": "ibis Styles Chaumont Centre Gare",
+"ville": "Chaumont",
+"pays": "FRA",
+"lat": 48.11039,
+"lon": 5.138812,
+"url": "https://all.accor.com/hotel/8283/index.en.shtml",
+"mail": "H8283@accor.com"
+},
+{
+"n": "ibis Styles Flers",
+"ville": "Flers",
+"pays": "FRA",
+"lat": 48.743057,
+"lon": -0.57303,
+"url": "https://all.accor.com/hotel/8440/index.en.shtml",
+"mail": "h8440@accor.com"
+},
+{
+"n": "ibis Styles Kota Kinabalu Inanam",
+"ville": "Kota Kinabalu",
+"pays": "MYS",
+"lat": 5.993711,
+"lon": 116.139461,
+"url": "https://all.accor.com/hotel/8457/index.en.shtml",
+"mail": "H8457@accor.com"
+},
+{
+"n": "ibis Styles Nantes Centre Place Graslin",
+"ville": "Nantes",
+"pays": "FRA",
+"lat": 47.214968,
+"lon": -1.560332,
+"url": "https://all.accor.com/hotel/8464/index.en.shtml",
+"mail": "h8464@accor.com"
+},
+{
+"n": "ibis Styles Quiberon Centre",
+"ville": "Quiberon",
+"pays": "FRA",
+"lat": 47.483946,
+"lon": -3.114774,
+"url": "https://all.accor.com/hotel/8466/index.en.shtml",
+"mail": "h8466@accor.com"
+},
+{
+"n": "ibis Styles Zaragoza Centro",
+"ville": "Zaragoza",
+"pays": "ESP",
+"lat": 41.651226,
+"lon": -0.87474,
+"url": "https://all.accor.com/hotel/8521/index.en.shtml",
+"mail": "H8521@accor.com"
+},
+{
+"n": "ibis Styles La Rioja Arnedo",
+"ville": "Arnedo",
+"pays": "ESP",
+"lat": 42.226213,
+"lon": -2.103104,
+"url": "https://all.accor.com/hotel/8523/index.en.shtml",
+"mail": "H8523@accor.com"
+},
+{
+"n": "ibis Styles Paris Saint-Denis Plaine",
+"ville": "Saint-Denis",
+"pays": "FRA",
+"lat": 48.914283,
+"lon": 2.358322,
+"url": "https://all.accor.com/hotel/8538/index.en.shtml",
+"mail": "h8538@accor.com"
+},
+{
+"n": "ibis Styles Luzern City",
+"ville": "Lucerne",
+"pays": "CHE",
+"lat": 47.056835,
+"lon": 8.311907,
+"url": "https://all.accor.com/hotel/8549/index.en.shtml",
+"mail": "H8549@accor.com"
+},
+{
+"n": "ibis Styles Kuala Lumpur Fraser Business Park",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.128646,
+"lon": 101.714889,
+"url": "https://all.accor.com/hotel/8552/index.en.shtml"
+},
+{
+"n": "ibis Styles Goa Calangute",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.540654,
+"lon": 73.762959,
+"url": "https://all.accor.com/hotel/8562/index.en.shtml",
+"mail": "h8562-re@accor.com"
+},
+{
+"n": "Hôtel Outback",
+"ville": "Yulara",
+"pays": "AUS",
+"lat": -25.24291,
+"lon": 130.990205,
+"url": "https://all.accor.com/hotel/8590/index.en.shtml"
+},
+{
+"n": "ibis Styles Jakarta Airport",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.115917,
+"lon": 106.683062,
+"url": "https://all.accor.com/hotel/8593/index.en.shtml"
+},
+{
+"n": "ibis Styles Canberra",
+"ville": "Canberra",
+"pays": "AUS",
+"lat": -35.339149,
+"lon": 149.148612,
+"url": "https://all.accor.com/hotel/8609/index.en.shtml"
+},
+{
+"n": "ibis Styles Vannes Gare Centre",
+"ville": "Vannes",
+"pays": "FRA",
+"lat": 47.664708,
+"lon": -2.75307,
+"url": "https://all.accor.com/hotel/8651/index.en.shtml",
+"mail": "h8651@accor.com"
+},
+{
+"n": "ibis Styles Speyer",
+"ville": "Speyer",
+"pays": "DEU",
+"lat": 49.312787,
+"lon": 8.441869,
+"url": "https://all.accor.com/hotel/8668/index.en.shtml",
+"mail": "h8668@accor.com"
+},
+{
+"n": "ibis Styles Jakarta Tanah Abang",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.183671,
+"lon": 106.815721,
+"url": "https://all.accor.com/hotel/8674/index.en.shtml"
+},
+{
+"n": "ibis Styles Dax Centre",
+"ville": "Dax",
+"pays": "FRA",
+"lat": 43.710895,
+"lon": -1.056282,
+"url": "https://all.accor.com/hotel/8709/index.en.shtml",
+"mail": "H8709@accor.com"
+},
+{
+"n": "ibis Styles Reims Centre Cathédrale",
+"ville": "Reims",
+"pays": "FRA",
+"lat": 49.24981,
+"lon": 4.02556,
+"url": "https://all.accor.com/hotel/8714/index.en.shtml",
+"mail": "H8714@accor.com"
+},
+{
+"n": "ibis Styles Bayonne Centre Gare",
+"ville": "Bayonne",
+"pays": "FRA",
+"lat": 43.495349,
+"lon": -1.470591,
+"url": "https://all.accor.com/hotel/8716/index.en.shtml",
+"mail": "h8716@accor.com"
+},
+{
+"n": "ibis Styles Romans Valence Gare TGV",
+"ville": "Alixan",
+"pays": "FRA",
+"lat": 44.9889,
+"lon": 4.97649,
+"url": "https://all.accor.com/hotel/8717/index.en.shtml",
+"mail": "h8717@accor.com"
+},
+{
+"n": "ibis Styles Annecy Centre",
+"ville": "Annecy",
+"pays": "FRA",
+"lat": 45.899133,
+"lon": 6.114621,
+"url": "https://all.accor.com/hotel/8722/index.en.shtml",
+"mail": "h8722@accor.com"
+},
+{
+"n": "ibis Styles Jerusalem City Center",
+"ville": "Jerusalem",
+"pays": "ISR",
+"lat": 31.781733,
+"lon": 35.218697,
+"url": "https://all.accor.com/hotel/8730/index.en.shtml"
+},
+{
+"n": "ibis Styles Roanne Centre Gare",
+"ville": "Roanne",
+"pays": "FRA",
+"lat": 46.038878,
+"lon": 4.064169,
+"url": "https://all.accor.com/hotel/8769/index.en.shtml",
+"mail": "h8769@accor.com"
+},
+{
+"n": "ibis Styles Stockholm Odenplan",
+"ville": "Stockholm",
+"pays": "SWE",
+"lat": 59.342447,
+"lon": 18.046764,
+"url": "https://all.accor.com/hotel/8774/index.en.shtml",
+"mail": "h8774@accor.com"
+},
+{
+"n": "ibis Styles Balneario Camboriu",
+"ville": "Balneário Camboriú",
+"pays": "BRA",
+"lat": -26.9905,
+"lon": -48.63291,
+"url": "https://all.accor.com/hotel/8807/index.en.shtml",
+"mail": "h8807-re@accor.com"
+},
+{
+"n": "ibis Styles Saumur Gare Centre",
+"ville": "Saumur",
+"pays": "FRA",
+"lat": 47.269066,
+"lon": -0.071014,
+"url": "https://all.accor.com/hotel/8820/index.en.shtml",
+"mail": "h8820@accor.com"
+},
+{
+"n": "ibis Styles Brisbane Elizabeth Street",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.471306,
+"lon": 153.02443,
+"url": "https://all.accor.com/hotel/8835/index.en.shtml",
+"mail": "H8835@accor.com"
+},
+{
+"n": "ibis Styles Malang",
+"ville": "Malang",
+"pays": "IDN",
+"lat": -7.952814,
+"lon": 112.638727,
+"url": "https://all.accor.com/hotel/8875/index.en.shtml"
+},
+{
+"n": "ibis Styles Saint-Gilles-Croix-de-Vie",
+"ville": "Saint-Gilles-Croix-de-Vie",
+"pays": "FRA",
+"lat": 46.6964,
+"lon": -1.92959,
+"url": "https://all.accor.com/hotel/8951/index.en.shtml"
+},
+{
+"n": "ibis Styles Cannes Le Cannet",
+"ville": "Le Cannet",
+"pays": "FRA",
+"lat": 43.56759,
+"lon": 7.015658,
+"url": "https://all.accor.com/hotel/8957/index.en.shtml",
+"mail": "h8957@accor.com"
+},
+{
+"n": "ibis Styles Orange",
+"ville": "Orange",
+"pays": "AUS",
+"lat": -33.295673,
+"lon": 149.116377,
+"url": "https://all.accor.com/hotel/8978/index.en.shtml"
+},
+{
+"n": "ibis Styles São Paulo Barra Funda",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.51896,
+"lon": -46.67687,
+"url": "https://all.accor.com/hotel/8990/index.en.shtml",
+"mail": "h8990-re@accor.com"
+},
+{
+"n": "ibis Styles Amsterdam Amstel",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.357897,
+"lon": 4.900304,
+"url": "https://all.accor.com/hotel/9009/index.en.shtml",
+"mail": "H9009@accor.com"
+},
+{
+"n": "ibis Styles Mexico Reforma",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.425025,
+"lon": -99.162914,
+"url": "https://all.accor.com/hotel/9010/index.en.shtml",
+"mail": "gabriela.mendezrueda@accor.com"
+},
+{
+"n": "ibis Styles Lyon Villeurbanne Parc de la Tête d'Or",
+"ville": "Villeurbanne",
+"pays": "FRA",
+"lat": 45.779291,
+"lon": 4.874588,
+"url": "https://all.accor.com/hotel/9012/index.en.shtml",
+"mail": "H9012@accor.com"
+},
+{
+"n": "ibis Styles Le Havre Centre Auguste Perret",
+"ville": "Le Havre",
+"pays": "FRA",
+"lat": 49.488491,
+"lon": 0.107371,
+"url": "https://all.accor.com/hotel/9017/index.en.shtml",
+"mail": "h9017@accor.com"
+},
+{
+"n": "ibis Styles Wien City",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.232676,
+"lon": 16.353806,
+"url": "https://all.accor.com/hotel/9034/index.en.shtml",
+"mail": "h9034@accor.com"
+},
+{
+"n": "ibis Styles Edinburgh St Andrew Square",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.954396,
+"lon": -3.194415,
+"url": "https://all.accor.com/hotel/9058/index.en.shtml",
+"mail": "H9058@accor.com"
+},
+{
+"n": "ibis Styles Bialystok",
+"ville": "Białystok",
+"pays": "POL",
+"lat": 53.135419,
+"lon": 23.162993,
+"url": "https://all.accor.com/hotel/9062/index.en.shtml",
+"mail": "H9062@accor.com"
+},
+{
+"n": "ibis Styles Regensburg",
+"ville": "Regensburg",
+"pays": "DEU",
+"lat": 49.02897,
+"lon": 12.0824,
+"url": "https://all.accor.com/hotel/9067/index.en.shtml",
+"mail": "h9067@accor.com"
+},
+{
+"n": "ibis Styles Lille Marcq-en-Baroeul",
+"ville": "Marcq-en-Barœul",
+"pays": "FRA",
+"lat": 50.675711,
+"lon": 3.117836,
+"url": "https://all.accor.com/hotel/9084/index.en.shtml",
+"mail": "H9084@accor.com"
+},
+{
+"n": "ibis Styles Strasbourg Centre Petite France",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.584256,
+"lon": 7.741434,
+"url": "https://all.accor.com/hotel/9085/index.en.shtml",
+"mail": "h9085@accor.com"
+},
+{
+"n": "ibis Styles Caen Centre Gare",
+"ville": "Caen",
+"pays": "FRA",
+"lat": 49.178982,
+"lon": -0.349159,
+"url": "https://all.accor.com/hotel/9086/index.en.shtml",
+"mail": "H9086@accor.com"
+},
+{
+"n": "ibis Styles Porto Alegre Centro",
+"ville": "Porto Alegre",
+"pays": "BRA",
+"lat": -30.02631,
+"lon": -51.21593,
+"url": "https://all.accor.com/hotel/9089/index.en.shtml",
+"mail": "h9089-re@accor.com"
+},
+{
+"n": "ibis Styles Jakarta Mangga Dua Square",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.138825,
+"lon": 106.832116,
+"url": "https://all.accor.com/hotel/9103/index.en.shtml",
+"mail": "h9103@accor.com"
+},
+{
+"n": "ibis Styles Poitiers Centre",
+"ville": "Poitiers",
+"pays": "FRA",
+"lat": 46.580575,
+"lon": 0.337999,
+"url": "https://all.accor.com/hotel/9119/index.en.shtml",
+"mail": "h9119@accor.com"
+},
+{
+"n": "ibis Styles Montpellier Centre Comédie",
+"ville": "Montpellier",
+"pays": "FRA",
+"lat": 43.608519,
+"lon": 3.881474,
+"url": "https://all.accor.com/hotel/9120/index.en.shtml",
+"mail": "H9120@accor.com"
+},
+{
+"n": "ibis Styles Niort Poitou-Charentes",
+"ville": "Vouillé",
+"pays": "FRA",
+"lat": 46.297774,
+"lon": -0.375638,
+"url": "https://all.accor.com/hotel/9122/index.en.shtml",
+"mail": "h9122@accor.com"
+},
+{
+"n": "ibis Styles Walbrzych",
+"ville": "Wałbrzych",
+"pays": "POL",
+"lat": 50.765568,
+"lon": 16.261616,
+"url": "https://all.accor.com/hotel/9123/index.en.shtml"
+},
+{
+"n": "ibis Styles Birmingham Centre",
+"ville": "Birmingham",
+"pays": "GBR",
+"lat": 52.481568,
+"lon": -1.906795,
+"url": "https://all.accor.com/hotel/9130/index.en.shtml",
+"mail": "h9130@accor.com"
+},
+{
+"n": "ibis Styles Amsterdam Central Station",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.378037,
+"lon": 4.89673,
+"url": "https://all.accor.com/hotel/9137/index.en.shtml",
+"mail": "H9137@accor.com"
+},
+{
+"n": "ibis Styles Béthune Bruay",
+"ville": "Bruay-la-Buissière",
+"pays": "FRA",
+"lat": 50.494924,
+"lon": 2.581255,
+"url": "https://all.accor.com/hotel/9188/index.en.shtml",
+"mail": "H9188@accor.com"
+},
+{
+"n": "ibis Styles Cikarang",
+"ville": "Bekasi",
+"pays": "IDN",
+"lat": -6.290175,
+"lon": 107.172134,
+"url": "https://all.accor.com/hotel/9196/index.en.shtml"
+},
+{
+"n": "ibis Styles Jakarta Sunter",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.140556,
+"lon": 106.885712,
+"url": "https://all.accor.com/hotel/9213/index.en.shtml",
+"mail": "H9213-re1@accor.com"
+},
+{
+"n": "ibis Styles Kuala Lumpur Sri Damansara",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.197637,
+"lon": 101.607614,
+"url": "https://all.accor.com/hotel/9216/index.en.shtml",
+"mail": "h9216-RE@accor.com"
+},
+{
+"n": "ibis Styles Siedlce",
+"ville": "Siedlce",
+"pays": "POL",
+"lat": 52.179126,
+"lon": 22.296932,
+"url": "https://all.accor.com/hotel/9259/index.en.shtml"
+},
+{
+"n": "ibis Styles Clermont-Ferrand Le Brézet Aéroport",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.787605,
+"lon": 3.139522,
+"url": "https://all.accor.com/hotel/9262/index.en.shtml",
+"mail": "H9262@accor.com"
+},
+{
+"n": "ibis Styles Lleida Torrefarrera",
+"ville": "Torrefarrera",
+"pays": "ESP",
+"lat": 41.663892,
+"lon": 0.605337,
+"url": "https://all.accor.com/hotel/9268/index.en.shtml",
+"mail": "h9268@accor.com"
+},
+{
+"n": "ibis Styles Konstanz",
+"ville": "Konstanz",
+"pays": "DEU",
+"lat": 47.674051,
+"lon": 9.157699,
+"url": "https://all.accor.com/hotel/9282/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris La Défense Courbevoie",
+"ville": "Courbevoie",
+"pays": "FRA",
+"lat": 48.8974,
+"lon": 2.2471,
+"url": "https://all.accor.com/hotel/9293/index.en.shtml",
+"mail": "h9293@accor.com"
+},
+{
+"n": "ibis Styles Rome Eur",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.828612,
+"lon": 12.454115,
+"url": "https://all.accor.com/hotel/9301/index.en.shtml",
+"mail": "H9301@accor.com"
+},
+{
+"n": "ibis Styles The Entrance",
+"ville": "The Entrance",
+"pays": "AUS",
+"lat": -33.352412,
+"lon": 151.489454,
+"url": "https://all.accor.com/hotel/9304/index.en.shtml"
+},
+{
+"n": "ibis Styles Ponta Pora",
+"ville": "Ponta Porã",
+"pays": "BRA",
+"lat": -22.55495,
+"lon": -55.71516,
+"url": "https://all.accor.com/hotel/9315/index.en.shtml",
+"mail": "h9315-re@accor.com"
+},
+{
+"n": "ibis Styles East Perth",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.961099,
+"lon": 115.874594,
+"url": "https://all.accor.com/hotel/9318/index.en.shtml",
+"mail": "h9318@accor.com"
+},
+{
+"n": "ibis Styles Goiania Marista",
+"ville": "Goiânia",
+"pays": "BRA",
+"lat": -16.70133,
+"lon": -49.26514,
+"url": "https://all.accor.com/hotel/9331/index.en.shtml",
+"mail": "h9331-re@accor.com"
+},
+{
+"n": "ibis Styles Bandung Grand Central",
+"ville": "Bandung",
+"pays": "IDN",
+"lat": -6.900046,
+"lon": 107.61741,
+"url": "https://all.accor.com/hotel/9339/index.en.shtml",
+"mail": "PullmanAndIbisstylesBandung.RSV@accor.com"
+},
+{
+"n": "ibis Styles Gien",
+"ville": "Gien",
+"pays": "FRA",
+"lat": 47.706929,
+"lon": 2.637671,
+"url": "https://all.accor.com/hotel/9344/index.en.shtml",
+"mail": "h9344@accor.com"
+},
+{
+"n": "ibis Styles WROCŁAW CENTRUM",
+"ville": "Wrocław",
+"pays": "POL",
+"lat": 51.099744,
+"lon": 17.040412,
+"url": "https://all.accor.com/hotel/9347/index.en.shtml",
+"mail": "H9347@accor.com"
+},
+{
+"n": "ibis Styles Nowy Sacz",
+"ville": "Nowy Sącz",
+"pays": "POL",
+"lat": 49.609369,
+"lon": 20.723932,
+"url": "https://all.accor.com/hotel/9391/index.en.shtml",
+"mail": "h9391@accor.com"
+},
+{
+"n": "ibis Styles Brussels Centre Stephanie",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.829984,
+"lon": 4.356208,
+"url": "https://all.accor.com/hotel/9401/index.en.shtml",
+"mail": "H9401@accor.com"
+},
+{
+"n": "ibis Styles Singapore On Macpherson",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.331718,
+"lon": 103.879274,
+"url": "https://all.accor.com/hotel/9411/index.en.shtml",
+"mail": "H9411@accor.com"
+},
+{
+"n": "ibis Styles Kyoto Station",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.983792,
+"lon": 135.758403,
+"url": "https://all.accor.com/hotel/9418/index.en.shtml",
+"mail": "H9418-RE1@accor.com"
+},
+{
+"n": "ibis Styles Lille Centre Grand-Place",
+"ville": "Lille",
+"pays": "FRA",
+"lat": 50.63749,
+"lon": 3.06679,
+"url": "https://all.accor.com/hotel/9420/index.en.shtml",
+"mail": "H9420@accor.com"
+},
+{
+"n": "ibis Styles Montélimar Centre",
+"ville": "Montélimar",
+"pays": "FRA",
+"lat": 44.562973,
+"lon": 4.753045,
+"url": "https://all.accor.com/hotel/9423/index.en.shtml",
+"mail": "H9423@accor.com"
+},
+{
+"n": "ibis Styles Les Sables-d'Olonne",
+"ville": "Les Sables-d'Olonne",
+"pays": "FRA",
+"lat": 46.513677,
+"lon": -1.76985,
+"url": "https://all.accor.com/hotel/9431/index.en.shtml",
+"mail": "h9431@accor.com"
+},
+{
+"n": "ibis Styles Antofagasta",
+"ville": "Antofagasta",
+"pays": "CHL",
+"lat": -23.654487,
+"lon": -70.400195,
+"url": "https://all.accor.com/hotel/9434/index.en.shtml",
+"mail": "h9434-re@accor.com"
+},
+{
+"n": "ibis Styles Sarrebourg",
+"ville": "Sarrebourg",
+"pays": "FRA",
+"lat": 48.721112,
+"lon": 7.0375,
+"url": "https://all.accor.com/hotel/9439/index.en.shtml",
+"mail": "h9439@accor.com"
+},
+{
+"n": "ibis Styles Ambassador Seoul Yongsan - Seoul Dragon City",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.531809,
+"lon": 126.96286,
+"url": "https://all.accor.com/hotel/9469/index.en.shtml"
+},
+{
+"n": "ibis Styles London Ealing",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5127,
+"lon": -0.3122,
+"url": "https://all.accor.com/hotel/9475/index.en.shtml"
+},
+{
+"n": "ibis Styles Marennes-Oléron",
+"ville": "Marennes-Hiers-Brouage",
+"pays": "FRA",
+"lat": 45.824318,
+"lon": -1.089761,
+"url": "https://all.accor.com/hotel/9493/index.en.shtml",
+"mail": "H9493@accor.com"
+},
+{
+"n": "ibis Styles Bogor Raya",
+"ville": "Bogor",
+"pays": "IDN",
+"lat": -6.604849,
+"lon": 106.837198,
+"url": "https://all.accor.com/hotel/9495/index.en.shtml",
+"mail": "h9495-re@accor.com"
+},
+{
+"n": "ibis Styles Paris Vélizy",
+"ville": "Vélizy-Villacoublay",
+"pays": "FRA",
+"lat": 48.7809,
+"lon": 2.218062,
+"url": "https://all.accor.com/hotel/9515/index.en.shtml",
+"mail": "H9515@accor.com"
+},
+{
+"n": "ibis Styles Paris Masséna Olympiades",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.823466,
+"lon": 2.371477,
+"url": "https://all.accor.com/hotel/9525/index.en.shtml",
+"mail": "H9525@accor.com"
+},
+{
+"n": "ibis Styles Chambéry Centre Gare",
+"ville": "Chambéry",
+"pays": "FRA",
+"lat": 45.569883,
+"lon": 5.920566,
+"url": "https://all.accor.com/hotel/9541/index.en.shtml",
+"mail": "h9541@accor.com"
+},
+{
+"n": "ibis Styles Crewe",
+"ville": "Crewe",
+"pays": "GBR",
+"lat": 53.09213,
+"lon": -2.418602,
+"url": "https://all.accor.com/hotel/9548/index.en.shtml",
+"mail": "H9548@accor.com"
+},
+{
+"n": "ibis Styles Haydock",
+"ville": "St Helens",
+"pays": "GBR",
+"lat": 53.472403,
+"lon": -2.665,
+"url": "https://all.accor.com/hotel/9553/index.en.shtml",
+"mail": "H9553@accor.com"
+},
+{
+"n": "ibis Styles Barnsley",
+"ville": "Barnsley",
+"pays": "GBR",
+"lat": 53.54862,
+"lon": -1.518688,
+"url": "https://all.accor.com/hotel/9554/index.en.shtml",
+"mail": "H9554@accor.com"
+},
+{
+"n": "ibis Styles Strasbourg Avenue du Rhin",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.569196,
+"lon": 7.777569,
+"url": "https://all.accor.com/hotel/9568/index.en.shtml",
+"mail": "h9568@accor.com"
+},
+{
+"n": "ibis Styles Chartres",
+"ville": "Le Coudray",
+"pays": "FRA",
+"lat": 48.427157,
+"lon": 1.513699,
+"url": "https://all.accor.com/hotel/9569/index.en.shtml",
+"mail": "h9569@accor.com"
+},
+{
+"n": "ibis Styles Nha Trang",
+"ville": "Nha Trang",
+"pays": "VNM",
+"lat": 12.237922,
+"lon": 109.19504,
+"url": "https://all.accor.com/hotel/9578/index.en.shtml",
+"mail": "h9578@accor.com"
+},
+{
+"n": "ibis Styles Paris Buttes-Chaumont",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.884484,
+"lon": 2.379372,
+"url": "https://all.accor.com/hotel/9586/index.en.shtml",
+"mail": "h9586@accor.com"
+},
+{
+"n": "ibis Styles Villeneuve-sur-Lot",
+"ville": "Villeneuve-sur-Lot",
+"pays": "FRA",
+"lat": 44.40815,
+"lon": 0.742693,
+"url": "https://all.accor.com/hotel/9593/index.en.shtml",
+"mail": "h9593@accor.com"
+},
+{
+"n": "ibis Styles A Coruna",
+"ville": "A Coruña",
+"pays": "ESP",
+"lat": 43.352491,
+"lon": -8.422647,
+"url": "https://all.accor.com/hotel/9595/index.en.shtml",
+"mail": "H9595@accor.com"
+},
+{
+"n": "ibis Styles Grudziadz",
+"ville": "Grudziądz",
+"pays": "POL",
+"lat": 53.48976,
+"lon": 18.757729,
+"url": "https://all.accor.com/hotel/9609/index.en.shtml",
+"mail": "h9609@accor.com"
+},
+{
+"n": "ibis Styles Birigui",
+"ville": "Birigui",
+"pays": "BRA",
+"lat": -21.30018,
+"lon": -50.36646,
+"url": "https://all.accor.com/hotel/9613/index.en.shtml",
+"mail": "h9613-re@accor.com"
+},
+{
+"n": "ibis Styles Dragon Mart Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.17448,
+"lon": 55.419968,
+"url": "https://all.accor.com/hotel/9633/index.en.shtml"
+},
+{
+"n": "Cooinda Lodge Kakadu",
+"ville": "Jabiru",
+"pays": "AUS",
+"lat": -13.042021,
+"lon": 132.393494,
+"url": "https://all.accor.com/hotel/9638/index.en.shtml"
+},
+{
+"n": "ibis Styles Meaux Centre",
+"ville": "Meaux",
+"pays": "FRA",
+"lat": 48.956487,
+"lon": 2.877501,
+"url": "https://all.accor.com/hotel/9657/index.en.shtml",
+"mail": "H9657@accor.com"
+},
+{
+"n": "ibis Styles Lyon Confluence",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.74358,
+"lon": 4.825826,
+"url": "https://all.accor.com/hotel/9659/index.en.shtml",
+"mail": "h9659@accor.com"
+},
+{
+"n": "ibis Styles Bern City",
+"ville": "Bern",
+"pays": "CHE",
+"lat": 46.942366,
+"lon": 7.430226,
+"url": "https://all.accor.com/hotel/9662/index.en.shtml",
+"mail": "h9662@accor.com"
+},
+{
+"n": "ibis Styles Barcelona City Bogatell",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.394737,
+"lon": 2.193474,
+"url": "https://all.accor.com/hotel/9663/index.en.shtml",
+"mail": "H9663@accor.com"
+},
+{
+"n": "ibis Styles Basel City",
+"ville": "Basel",
+"pays": "CHE",
+"lat": 47.545204,
+"lon": 7.601869,
+"url": "https://all.accor.com/hotel/9665/index.en.shtml",
+"mail": "h9665@accor.com"
+},
+{
+"n": "ibis Styles Glasgow Centre George Square",
+"ville": "Glasgow",
+"pays": "GBR",
+"lat": 55.859454,
+"lon": -4.250464,
+"url": "https://all.accor.com/hotel/9684/index.en.shtml",
+"mail": "H9684-RE@accor.com"
+},
+{
+"n": "ibis Styles Leeds City Centre Arena",
+"ville": "Leeds",
+"pays": "GBR",
+"lat": 53.801503,
+"lon": -1.543331,
+"url": "https://all.accor.com/hotel/9687/index.en.shtml",
+"mail": "H9687@accor.com"
+},
+{
+"n": "ibis Styles Lviv Center",
+"ville": "Lviv",
+"pays": "UKR",
+"lat": 49.836994,
+"lon": 24.034695,
+"url": "https://all.accor.com/hotel/9709/index.en.shtml",
+"mail": "H9709@accor.com"
+},
+{
+"n": "ibis Styles Montevideo Biarritz",
+"ville": "Montevideo",
+"pays": "URY",
+"lat": -34.918035,
+"lon": -56.156827,
+"url": "https://all.accor.com/hotel/9712/index.en.shtml",
+"mail": "h9712-fo1@accor.com"
+},
+{
+"n": "ibis Styles London Heathrow Airport",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.481458,
+"lon": -0.448434,
+"url": "https://all.accor.com/hotel/9714/index.en.shtml",
+"mail": "h9714@accor.com"
+},
+{
+"n": "ibis Styles Nieuwpoort",
+"ville": "Nieuwpoort",
+"pays": "BEL",
+"lat": 51.128902,
+"lon": 2.766894,
+"url": "https://all.accor.com/hotel/9716/index.en.shtml",
+"mail": "H9716@accor.com"
+},
+{
+"n": "ibis Styles Sapporo",
+"ville": "Sapporo",
+"pays": "JPN",
+"lat": 43.050211,
+"lon": 141.355046,
+"url": "https://all.accor.com/hotel/9730/index.en.shtml",
+"mail": "H9730-RE1@accor.com"
+},
+{
+"n": "ibis Styles Paris Jardin de la Villette",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.892483,
+"lon": 2.374565,
+"url": "https://all.accor.com/hotel/9733/index.en.shtml",
+"mail": "H9733@accor.com"
+},
+{
+"n": "ibis Styles Trier",
+"ville": "Trier",
+"pays": "DEU",
+"lat": 49.755417,
+"lon": 6.637639,
+"url": "https://all.accor.com/hotel/9752/index.en.shtml"
+},
+{
+"n": "ibis Styles Makassar Sam Ratulangi",
+"ville": "Makassar",
+"pays": "IDN",
+"lat": -5.14904,
+"lon": 119.41577,
+"url": "https://all.accor.com/hotel/9757/index.en.shtml"
+},
+{
+"n": "ibis Styles Batam Nagoya",
+"ville": "Batam",
+"pays": "IDN",
+"lat": 1.153341,
+"lon": 104.021147,
+"url": "https://all.accor.com/hotel/9758/index.en.shtml",
+"mail": "H9758@accor.com"
+},
+{
+"n": "ibis Styles Ambassador Seoul Myeongdong",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.561643,
+"lon": 126.989107,
+"url": "https://all.accor.com/hotel/9771/index.en.shtml"
+},
+{
+"n": "ibis Styles Vierzon",
+"ville": "Vierzon",
+"pays": "FRA",
+"lat": 47.246167,
+"lon": 2.067192,
+"url": "https://all.accor.com/hotel/9782/index.en.shtml",
+"mail": "h9782@accor.com"
+},
+{
+"n": "ibis Styles Campina Grande",
+"ville": "Campina Grande",
+"pays": "BRA",
+"lat": -7.21853,
+"lon": -35.88847,
+"url": "https://all.accor.com/hotel/9787/index.en.shtml",
+"mail": "h9787-re@accor.com"
+},
+{
+"n": "ibis Styles Bangkok Sukhumvit Phra Khanong",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.712501,
+"lon": 100.594477,
+"url": "https://all.accor.com/hotel/9790/index.en.shtml",
+"mail": "h9790-re@accor.com"
+},
+{
+"n": "ibis Styles Mandalay Centre",
+"ville": "Mandalay",
+"pays": "MMR",
+"lat": 21.967371,
+"lon": 96.125034,
+"url": "https://all.accor.com/hotel/9793/index.en.shtml",
+"mail": "H9793-gm@accor.com",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Ulaanbaatar Polaris",
+"ville": "Ulaanbaatar",
+"pays": "MNG",
+"lat": 47.895313,
+"lon": 106.883387,
+"url": "https://all.accor.com/hotel/9808/index.en.shtml"
+},
+{
+"n": "ibis Styles Tuebingen",
+"ville": "Tübingen",
+"pays": "DEU",
+"lat": 48.51692,
+"lon": 9.06162,
+"url": "https://all.accor.com/hotel/9841/index.en.shtml",
+"mail": "H9841@accor.com"
+},
+{
+"n": "ibis Styles Rastatt Baden-Baden",
+"ville": "Rastatt",
+"pays": "DEU",
+"lat": 48.85902,
+"lon": 8.20764,
+"url": "https://all.accor.com/hotel/9842/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris Mairie de Montreuil",
+"ville": "Montreuil",
+"pays": "FRA",
+"lat": 48.862518,
+"lon": 2.443581,
+"url": "https://all.accor.com/hotel/9880/index.en.shtml",
+"mail": "H9880@accor.com"
+},
+{
+"n": "ibis Styles Albi Centre Le Theatro",
+"ville": "Albi",
+"pays": "FRA",
+"lat": 43.924869,
+"lon": 2.148885,
+"url": "https://all.accor.com/hotel/9887/index.en.shtml"
+},
+{
+"n": "ibis Styles Barcelona Centre",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.397751,
+"lon": 2.165643,
+"url": "https://all.accor.com/hotel/9898/index.en.shtml",
+"mail": "H9898@accor.com"
+},
+{
+"n": "ibis Styles Nice Centre Gare",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.701544,
+"lon": 7.262489,
+"url": "https://all.accor.com/hotel/9907/index.en.shtml",
+"mail": "H9907-RE@accor.com"
+},
+{
+"n": "ibis Styles Toulouse Centre Capitole",
+"ville": "Toulouse",
+"pays": "FRA",
+"lat": 43.605027,
+"lon": 1.442863,
+"url": "https://all.accor.com/hotel/9912/index.en.shtml",
+"mail": "H9912@accor.com"
+},
+{
+"n": "ibis Styles Siem Reap",
+"ville": "Siem Reap",
+"pays": "KHM",
+"lat": 13.352908,
+"lon": 103.854033,
+"url": "https://all.accor.com/hotel/9914/index.en.shtml",
+"mail": "H9914@accor.com"
+},
+{
+"n": "ibis Styles Kota Bharu",
+"ville": "Kota Bharu",
+"pays": "MYS",
+"lat": 6.12253,
+"lon": 102.2343,
+"url": "https://all.accor.com/hotel/9928/index.en.shtml",
+"mail": "H9928-RE@accor.com"
+},
+{
+"n": "ibis Styles Phuket City",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.87828,
+"lon": 98.394467,
+"url": "https://all.accor.com/hotel/9929/index.en.shtml",
+"mail": "h9929@accor.com"
+},
+{
+"n": "ibis Styles Ajaccio Napoleon",
+"ville": "Ajaccio",
+"pays": "FRA",
+"lat": 41.929023,
+"lon": 8.738891,
+"url": "https://all.accor.com/hotel/9930/index.en.shtml"
+},
+{
+"n": "ibis Styles Sao Mateus",
+"ville": "São Mateus",
+"pays": "BRA",
+"lat": -18.75499,
+"lon": -39.86099,
+"url": "https://all.accor.com/hotel/A010/index.en.shtml",
+"mail": "ha010-re@accor.com"
+},
+{
+"n": "ibis Styles Milano Centro",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.479313,
+"lon": 9.209069,
+"url": "https://all.accor.com/hotel/A024/index.en.shtml",
+"mail": "HA024@accor.com"
+},
+{
+"n": "ibis Styles Paris Eiffel Cambronne",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.847862,
+"lon": 2.300135,
+"url": "https://all.accor.com/hotel/A028/index.en.shtml",
+"mail": "HA028@accor.com"
+},
+{
+"n": "ibis Styles Paris Boulogne Marcel Sembat",
+"ville": "Boulogne-Billancourt",
+"pays": "FRA",
+"lat": 48.83359,
+"lon": 2.243764,
+"url": "https://all.accor.com/hotel/A039/index.en.shtml",
+"mail": "HA039@accor.com"
+},
+{
+"n": "ibis Styles Mulhouse Centre Gare",
+"ville": "Mulhouse",
+"pays": "FRA",
+"lat": 47.743888,
+"lon": 7.345555,
+"url": "https://all.accor.com/hotel/A069/index.en.shtml",
+"mail": "HA069@accor.com"
+},
+{
+"n": "ibis Styles Antony Paris Sud",
+"ville": "Antony",
+"pays": "FRA",
+"lat": 48.732747,
+"lon": 2.313815,
+"url": "https://all.accor.com/hotel/A087/index.en.shtml"
+},
+{
+"n": "ibis Styles Dubai Jumeira",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.240313,
+"lon": 55.273209,
+"url": "https://all.accor.com/hotel/A089/index.en.shtml",
+"mail": "HA089@accor.com"
+},
+{
+"n": "ibis Styles Toulouse Labège",
+"ville": "Labège",
+"pays": "FRA",
+"lat": 43.549598,
+"lon": 1.500342,
+"url": "https://all.accor.com/hotel/A0A2/index.en.shtml",
+"mail": "HA0A2@accor.com"
+},
+{
+"n": "ibis Styles Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.432756,
+"lon": 39.852489,
+"url": "https://all.accor.com/hotel/A0A4/index.en.shtml",
+"mail": "ha0a4@accor.com"
+},
+{
+"n": "ibis Styles Hyères Rooftop & Spa",
+"ville": "Hyères",
+"pays": "FRA",
+"lat": 43.109167,
+"lon": 6.124722,
+"url": "https://all.accor.com/hotel/A0A9/index.en.shtml",
+"mail": "HA0A9@accor.com"
+},
+{
+"n": "ibis Styles Moulins Centre",
+"ville": "Moulins",
+"pays": "FRA",
+"lat": 46.565713,
+"lon": 3.327154,
+"url": "https://all.accor.com/hotel/A0B0/index.en.shtml",
+"mail": "HA0B0@accor.com"
+},
+{
+"n": "ibis Styles Invercargill",
+"ville": "Invercargill",
+"pays": "NZL",
+"lat": -46.413208,
+"lon": 168.348672,
+"url": "https://all.accor.com/hotel/A0B2/index.en.shtml"
+},
+{
+"n": "ibis Styles Deauville Centre",
+"ville": "Deauville",
+"pays": "FRA",
+"lat": 49.360282,
+"lon": 0.074078,
+"url": "https://all.accor.com/hotel/A0B4/index.en.shtml",
+"mail": "HA0B4@accor.com"
+},
+{
+"n": "ibis Styles Szczecin Stare Miasto",
+"ville": "Szczecin",
+"pays": "POL",
+"lat": 53.42598,
+"lon": 14.56138,
+"url": "https://all.accor.com/hotel/A0C7/index.en.shtml",
+"mail": "HA0C7@accor.com"
+},
+{
+"n": "ibis Styles Collioure Port-Vendres",
+"ville": "Port-Vendres",
+"pays": "FRA",
+"lat": 42.523056,
+"lon": 3.101111,
+"url": "https://all.accor.com/hotel/A0D4/index.en.shtml",
+"mail": "HA0D4@accor.com"
+},
+{
+"n": "ibis Styles Itauna",
+"ville": "Itaúna",
+"pays": "BRA",
+"lat": -20.07598,
+"lon": -44.58529,
+"url": "https://all.accor.com/hotel/A0G9/index.en.shtml",
+"mail": "ha0g9-gm@accor.com"
+},
+{
+"n": "ibis Styles Accra Airport",
+"ville": "Accra",
+"pays": "GHA",
+"lat": 5.60139,
+"lon": -0.177906,
+"url": "https://all.accor.com/hotel/A0K0/index.en.shtml",
+"mail": "HA0K0-RE@accor.com"
+},
+{
+"n": "ibis Styles Arad",
+"ville": "Arad",
+"pays": "ROU",
+"lat": 46.203244,
+"lon": 21.247761,
+"url": "https://all.accor.com/hotel/A0K3/index.en.shtml",
+"mail": "HA0K3-RE@accor.com"
+},
+{
+"n": "ibis Styles Johor Iskandar Puteri",
+"ville": "Johor Bahru",
+"pays": "MYS",
+"lat": 1.472139,
+"lon": 103.591225,
+"url": "https://all.accor.com/hotel/A0K9/index.en.shtml",
+"mail": "HA0K9@accor.com"
+},
+{
+"n": "ibis Styles Rouen Centre Cathédrale",
+"ville": "Rouen",
+"pays": "FRA",
+"lat": 49.437454,
+"lon": 1.096183,
+"url": "https://all.accor.com/hotel/A0X8/index.en.shtml",
+"mail": "HA0X8@accor.com"
+},
+{
+"n": "ibis Styles Marseille Vieux Port",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.296086,
+"lon": 5.378054,
+"url": "https://all.accor.com/hotel/A0X9/index.en.shtml",
+"mail": "HA0X9@accor.com"
+},
+{
+"n": "ibis Styles Paris Nation Porte de Montreuil",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.855163,
+"lon": 2.409515,
+"url": "https://all.accor.com/hotel/A0Y0/index.en.shtml",
+"mail": "HA0Y0@accor.com"
+},
+{
+"n": "ibis Styles Gniezno Stare Miasto",
+"ville": "Gniezno",
+"pays": "POL",
+"lat": 52.532955,
+"lon": 17.604251,
+"url": "https://all.accor.com/hotel/A0Y3/index.en.shtml"
+},
+{
+"n": "ibis Styles Dubai Airport Hotel",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.250213,
+"lon": 55.344354,
+"url": "https://all.accor.com/hotel/A102/index.en.shtml",
+"mail": "HA102-RE@accor.com"
+},
+{
+"n": "ibis Styles Lisboa Centro Liberdade NE",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.727135,
+"lon": -9.146098,
+"url": "https://all.accor.com/hotel/A146/index.en.shtml",
+"mail": "HA146@accor.com"
+},
+{
+"n": "ibis Styles Changsha International Exhibition Center",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.152399,
+"lon": 113.078147,
+"url": "https://all.accor.com/hotel/A160/index.en.shtml",
+"mail": "ha160-re@accor.com"
+},
+{
+"n": "ibis Styles SP Faria Lima",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.5703,
+"lon": -46.69167,
+"url": "https://all.accor.com/hotel/A1B6/index.en.shtml",
+"mail": "ha1b6-re@accor.com"
+},
+{
+"n": "ibis Styles Auxerre Nord",
+"ville": "Auxerre",
+"pays": "FRA",
+"lat": 47.816448,
+"lon": 3.560459,
+"url": "https://all.accor.com/hotel/A1B9/index.en.shtml",
+"mail": "HA1B9@accor.com"
+},
+{
+"n": "ibis Styles Warszawa Centrum",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.226595,
+"lon": 21.041959,
+"url": "https://all.accor.com/hotel/A1J0/index.en.shtml"
+},
+{
+"n": "ibis Styles Marseille Gare Saint-Charles",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.301132,
+"lon": 5.381003,
+"url": "https://all.accor.com/hotel/A1J8/index.en.shtml",
+"mail": "HA1J8@accor.com"
+},
+{
+"n": "ibis Styles Bogor Pajajaran",
+"ville": "Bogor",
+"pays": "IDN",
+"lat": -6.59776,
+"lon": 106.80506,
+"url": "https://all.accor.com/hotel/A1K4/index.en.shtml",
+"mail": "HA1K4@accor.com"
+},
+{
+"n": "ibis Styles Jakarta Simatupang",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.291772,
+"lon": 106.801817,
+"url": "https://all.accor.com/hotel/A1K5/index.en.shtml"
+},
+{
+"n": "ibis Styles Manama Diplomatic Area",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.242611,
+"lon": 50.589804,
+"url": "https://all.accor.com/hotel/A1X4/index.en.shtml",
+"mail": "H6303-RE1@accor.com"
+},
+{
+"n": "ibis Styles Châlons-en-Champagne Centre",
+"ville": "Châlons-en-Champagne",
+"pays": "FRA",
+"lat": 48.955389,
+"lon": 4.362644,
+"url": "https://all.accor.com/hotel/A212/index.en.shtml",
+"mail": "ha212@accor.com"
+},
+{
+"n": "ibis Styles Bangkok Sukhumvit 4",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.739265,
+"lon": 100.553094,
+"url": "https://all.accor.com/hotel/A237/index.en.shtml",
+"mail": "ibis.erawan@accor.com"
+},
+{
+"n": "ibis Styles Kortrijk Expo",
+"ville": "Kortrijk",
+"pays": "BEL",
+"lat": 50.803463,
+"lon": 3.273475,
+"url": "https://all.accor.com/hotel/A240/index.en.shtml",
+"mail": "Reservation.isk@accor.com"
+},
+{
+"n": "ibis Styles Toulouse Nord Sesquières",
+"ville": "Toulouse",
+"pays": "FRA",
+"lat": 43.652284,
+"lon": 1.425232,
+"url": "https://all.accor.com/hotel/A314/index.en.shtml",
+"mail": "HA314@accor.com"
+},
+{
+"n": "ibis Styles Nanchang Honggu New City",
+"ville": "Nanchang",
+"pays": "CHN",
+"lat": 28.677193,
+"lon": 115.803494,
+"url": "https://all.accor.com/hotel/A326/index.en.shtml"
+},
+{
+"n": "ibis Styles Warszawa West",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.215266,
+"lon": 20.860192,
+"url": "https://all.accor.com/hotel/A358/index.en.shtml",
+"mail": "ha358@accor.com"
+},
+{
+"n": "ibis Styles Paris Mairie de Clichy",
+"ville": "Clichy",
+"pays": "FRA",
+"lat": 48.903048,
+"lon": 2.305258,
+"url": "https://all.accor.com/hotel/A3C7/index.en.shtml",
+"mail": "ha3c7@accor.com"
+},
+{
+"n": "ibis Styles Rouen Val-de-Reuil",
+"ville": "Val-de-Reuil",
+"pays": "FRA",
+"lat": 49.247508,
+"lon": 1.186759,
+"url": "https://all.accor.com/hotel/A3N2/index.en.shtml",
+"mail": "hA3N2@accor.com"
+},
+{
+"n": "ibis Styles Bekasi Jatibening",
+"ville": "Bekasi",
+"pays": "IDN",
+"lat": -6.252186,
+"lon": 106.952499,
+"url": "https://all.accor.com/hotel/A3N3/index.en.shtml"
+},
+{
+"n": "ibis Styles Tbilisi Center",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.692093,
+"lon": 44.801471,
+"url": "https://all.accor.com/hotel/A413/index.en.shtml",
+"mail": "HA413@accor.com"
+},
+{
+"n": "ibis Styles Xiamen Zhongshan Rd Walking Street Hotel",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.456646,
+"lon": 118.078025,
+"url": "https://all.accor.com/hotel/A472/index.en.shtml"
+},
+{
+"n": "ibis Styles Carcassonne La Cité",
+"ville": "Carcassonne",
+"pays": "FRA",
+"lat": 43.207496,
+"lon": 2.372565,
+"url": "https://all.accor.com/hotel/A480/index.en.shtml",
+"mail": "HA480@accor.com"
+},
+{
+"n": "ibis Styles Paris Place d'Italie Butte-aux-Cailles",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.828509,
+"lon": 2.346857,
+"url": "https://all.accor.com/hotel/A4A6/index.en.shtml",
+"mail": "HA4A6@accor.com"
+},
+{
+"n": "ibis Styles Castres",
+"ville": "Castres",
+"pays": "FRA",
+"lat": 43.589679,
+"lon": 2.268181,
+"url": "https://all.accor.com/hotel/A4C1/index.en.shtml",
+"mail": "hA4C1@accor.com"
+},
+{
+"n": "ibis Styles Versailles Guyancourt",
+"ville": "Guyancourt",
+"pays": "FRA",
+"lat": 48.765792,
+"lon": 2.080092,
+"url": "https://all.accor.com/hotel/A548/index.en.shtml",
+"mail": "ha548@accor.com"
+},
+{
+"n": "ibis Styles Toulouse-Blagnac Aéroport",
+"ville": "Blagnac",
+"pays": "FRA",
+"lat": 43.637997,
+"lon": 1.375188,
+"url": "https://all.accor.com/hotel/A5I1/index.en.shtml",
+"mail": "HA5I1@accor.com"
+},
+{
+"n": "ibis Styles Chaves",
+"ville": "Chaves",
+"pays": "PRT",
+"lat": 41.738524,
+"lon": -7.468717,
+"url": "https://all.accor.com/hotel/A6H6/index.en.shtml",
+"mail": "ha6h6@accor.com"
+},
+{
+"n": "ibis Styles Clamart Gare Grand Paris",
+"ville": "Clamart",
+"pays": "FRA",
+"lat": 48.814441,
+"lon": 2.273803,
+"url": "https://all.accor.com/hotel/A6Q1/index.en.shtml"
+},
+{
+"n": "ibis Styles Stuttgart Vaihingen",
+"ville": "Stuttgart",
+"pays": "DEU",
+"lat": 48.726857,
+"lon": 9.116758,
+"url": "https://all.accor.com/hotel/A6Q4/index.en.shtml",
+"mail": "HA6Q4@accor.com"
+},
+{
+"n": "ibis Styles Vichy Centre",
+"ville": "Vichy",
+"pays": "FRA",
+"lat": 46.127915,
+"lon": 3.416837,
+"url": "https://all.accor.com/hotel/A6Q5/index.en.shtml",
+"mail": "HA6Q5@accor.com"
+},
+{
+"n": "ibis Styles Medan Pattimura",
+"ville": "Medan",
+"pays": "IDN",
+"lat": 3.573974,
+"lon": 98.663415,
+"url": "https://all.accor.com/hotel/A6S6/index.en.shtml",
+"mail": "HA6S6@accor.com"
+},
+{
+"n": "ibis Styles Dubai Deira",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.274698,
+"lon": 55.297824,
+"url": "https://all.accor.com/hotel/A7N5/index.en.shtml",
+"mail": "HA7N5@accor.com"
+},
+{
+"n": "ibis Styles Merida Galerías",
+"ville": "Mérida",
+"pays": "MEX",
+"lat": 21.039541,
+"lon": -89.631178,
+"url": "https://all.accor.com/hotel/A7V8/index.en.shtml",
+"mail": "ha7v8-re@accor.com"
+},
+{
+"n": "ibis Styles Taubate",
+"ville": "Taubaté",
+"pays": "BRA",
+"lat": -23.05998,
+"lon": -45.60717,
+"url": "https://all.accor.com/hotel/A7V9/index.en.shtml",
+"mail": "ha7v9-re@accor.com"
+},
+{
+"n": "ibis Styles Adelaide Manor",
+"ville": "Adelaide",
+"pays": "AUS",
+"lat": -34.845853,
+"lon": 138.600876,
+"url": "https://all.accor.com/hotel/A7W0/index.en.shtml"
+},
+{
+"n": "ibis Styles Beijing Capital Airport Hotel",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 40.060541,
+"lon": 116.567184,
+"url": "https://all.accor.com/hotel/A8F0/index.en.shtml"
+},
+{
+"n": "ibis Styles Genève Palexpo Aéroport",
+"ville": "Le Grand-Saconnex",
+"pays": "CHE",
+"lat": 46.234181,
+"lon": 6.117597,
+"url": "https://all.accor.com/hotel/A8F2/index.en.shtml",
+"mail": "hA8F2@accor.com"
+},
+{
+"n": "ibis Styles La Louvière",
+"ville": "La Louvière",
+"pays": "BEL",
+"lat": 50.503389,
+"lon": 4.177481,
+"url": "https://all.accor.com/hotel/A8G3/index.en.shtml",
+"mail": "HA8G3@accor.com"
+},
+{
+"n": "ibis Styles Le Mans Sud Mulsanne",
+"ville": "Mulsanne",
+"pays": "FRA",
+"lat": 47.909711,
+"lon": 0.246783,
+"url": "https://all.accor.com/hotel/A8Q1/index.en.shtml",
+"mail": "HA8Q1@accor.com"
+},
+{
+"n": "ibis Styles Paris Gare Saint-Lazare",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.879695,
+"lon": 2.32094,
+"url": "https://all.accor.com/hotel/A8R1/index.en.shtml",
+"mail": "HA8R1@accor.com"
+},
+{
+"n": "ibis Styles Nantes Centre Gare",
+"ville": "Nantes",
+"pays": "FRA",
+"lat": 47.217668,
+"lon": -1.544413,
+"url": "https://all.accor.com/hotel/A8V4/index.en.shtml",
+"mail": "ha8v4@accor.com"
+},
+{
+"n": "ibis Styles Lima Benavides Miraflores",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.126957,
+"lon": -77.014318,
+"url": "https://all.accor.com/hotel/A9A3/index.en.shtml"
+},
+{
+"n": "ibis Styles Pforzheim",
+"ville": "Pforzheim",
+"pays": "DEU",
+"lat": 48.888009,
+"lon": 8.697793,
+"url": "https://all.accor.com/hotel/A9F7/index.en.shtml",
+"mail": "HA9F7@accor.com"
+},
+{
+"n": "ibis Styles Bangkok Ratchada",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.777282,
+"lon": 100.573818,
+"url": "https://all.accor.com/hotel/A9G9/index.en.shtml",
+"mail": "HA9G9@accor.com"
+},
+{
+"n": "ibis Styles Puteaux Paris La Défense",
+"ville": "Puteaux",
+"pays": "FRA",
+"lat": 48.885817,
+"lon": 2.229804,
+"url": "https://all.accor.com/hotel/A9I7/index.en.shtml",
+"mail": "HA9I7@accor.com"
+},
+{
+"n": "ibis Styles Heraklion Central",
+"ville": "Heraklion",
+"pays": "GRC",
+"lat": 35.340829,
+"lon": 25.135683,
+"url": "https://all.accor.com/hotel/A9P7/index.en.shtml",
+"mail": "HA9P7-RE@accor.com"
+},
+{
+"n": "ibis Styles Lisboa Centro Marquês de Pombal",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.727905,
+"lon": -9.148788,
+"url": "https://all.accor.com/hotel/A9R8/index.en.shtml",
+"mail": "ha9r8@accor.com"
+},
+{
+"n": "ibis Styles Lublin Stare Miasto",
+"ville": "Lublin",
+"pays": "POL",
+"lat": 51.252152,
+"lon": 22.566562,
+"url": "https://all.accor.com/hotel/A9V0/index.en.shtml",
+"mail": "HA9V0@accor.com"
+},
+{
+"n": "ibis Styles Arcachon Gujan-Mestras",
+"ville": "Gujan-Mestras",
+"pays": "FRA",
+"lat": 44.61656,
+"lon": -1.097276,
+"url": "https://all.accor.com/hotel/A9V5/index.en.shtml",
+"mail": "ha9v5@accor.com"
+},
+{
+"n": "ibis Styles Poitiers Nord",
+"ville": "Poitiers",
+"pays": "FRA",
+"lat": 46.614704,
+"lon": 0.348257,
+"url": "https://all.accor.com/hotel/B032/index.en.shtml"
+},
+{
+"n": "ibis Styles Hobart",
+"ville": "Hobart",
+"pays": "AUS",
+"lat": -42.886065,
+"lon": 147.325292,
+"url": "https://all.accor.com/hotel/B040/index.en.shtml",
+"mail": "hb040@accor.com"
+},
+{
+"n": "ibis Styles Paris 16 Boulogne",
+"ville": "Boulogne-Billancourt",
+"pays": "FRA",
+"lat": 48.836473,
+"lon": 2.253632,
+"url": "https://all.accor.com/hotel/B045/index.en.shtml",
+"mail": "HB045@accor.com"
+},
+{
+"n": "ibis Styles Sharjah",
+"ville": "Sharjah",
+"pays": "ARE",
+"lat": 25.342096,
+"lon": 55.387477,
+"url": "https://all.accor.com/hotel/B046/index.en.shtml",
+"mail": "HB046@accor.com"
+},
+{
+"n": "ibis Styles Nairobi Westlands",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.265591,
+"lon": 36.798513,
+"url": "https://all.accor.com/hotel/B065/index.en.shtml",
+"mail": "HB065-RE@accor.com"
+},
+{
+"n": "ibis Styles Bucharest City Center",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.440105,
+"lon": 26.081685,
+"url": "https://all.accor.com/hotel/B089/index.en.shtml",
+"mail": "HB089-RE1@accor.com"
+},
+{
+"n": "ibis Styles Kunming Nanping Waliking Street",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 25.041968,
+"lon": 102.714552,
+"url": "https://all.accor.com/hotel/B0E5/index.en.shtml"
+},
+{
+"n": "ibis Styles Vitória da Conquista",
+"ville": "Vitória da Conquista",
+"pays": "BRA",
+"lat": -14.87092,
+"lon": -40.84212,
+"url": "https://all.accor.com/hotel/B0H6/index.en.shtml",
+"mail": "hb0h6-re@accor.com"
+},
+{
+"n": "ibis Styles Maceió Pajuçara",
+"ville": "Maceió",
+"pays": "BRA",
+"lat": -9.66645,
+"lon": -35.71256,
+"url": "https://all.accor.com/hotel/B0H9/index.en.shtml",
+"mail": "hb0h9-re@accor.com"
+},
+{
+"n": "ibis Styles Boleslawiec",
+"ville": "Bolesławiec",
+"pays": "POL",
+"lat": 51.261321,
+"lon": 15.572183,
+"url": "https://all.accor.com/hotel/B0I1/index.en.shtml",
+"mail": "HB0I1@accor.com"
+},
+{
+"n": "ibis Styles Brasilia Aeroporto",
+"ville": "Brasília",
+"pays": "BRA",
+"lat": -15.87105,
+"lon": -47.92673,
+"url": "https://all.accor.com/hotel/B0I3/index.en.shtml",
+"mail": "hb0i3-sm1@accor.com"
+},
+{
+"n": "ibis Styles Budapest Airport",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.430814,
+"lon": 19.262328,
+"url": "https://all.accor.com/hotel/B0I7/index.en.shtml",
+"mail": "hb0i7@accor.com"
+},
+{
+"n": "ibis Styles Laval Centre Gare",
+"ville": "Laval",
+"pays": "FRA",
+"lat": 48.071164,
+"lon": -0.765531,
+"url": "https://all.accor.com/hotel/B0L9/index.en.shtml",
+"mail": "HB0L9@accor.com"
+},
+{
+"n": "ibis Styles Haarlem City",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.397938,
+"lon": 4.625272,
+"url": "https://all.accor.com/hotel/B0M8/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris Orly Airport",
+"ville": "Paray-Vieille-Poste",
+"pays": "FRA",
+"lat": 48.740997,
+"lon": 2.361089,
+"url": "https://all.accor.com/hotel/B0N0/index.en.shtml",
+"mail": "HB0N0@accor.com"
+},
+{
+"n": "ibis Styles Warszawa City",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.234853,
+"lon": 20.992207,
+"url": "https://all.accor.com/hotel/B0R2/index.en.shtml",
+"mail": "Hb0r2@accor.com"
+},
+{
+"n": "ibis Styles Sorocaba Santa Rosalia",
+"ville": "Sorocaba",
+"pays": "BRA",
+"lat": -23.48564,
+"lon": -47.43865,
+"url": "https://all.accor.com/hotel/B0V0/index.en.shtml",
+"mail": "hb0v0-re@accor.com"
+},
+{
+"n": "ibis Styles Vechta",
+"ville": "Vechta",
+"pays": "DEU",
+"lat": 52.729837,
+"lon": 8.280904,
+"url": "https://all.accor.com/hotel/B0V1/index.en.shtml",
+"mail": "HB0V1@accor.com"
+},
+{
+"n": "ibis Styles Perpignan Canet-en-Roussillon",
+"ville": "Canet-en-Roussillon",
+"pays": "FRA",
+"lat": 42.701393,
+"lon": 3.013482,
+"url": "https://all.accor.com/hotel/B0X6/index.en.shtml",
+"mail": "HB0X6@accor.com"
+},
+{
+"n": "ibis Styles Bezons Paris La Défense",
+"ville": "Bezons",
+"pays": "FRA",
+"lat": 48.924011,
+"lon": 2.217288,
+"url": "https://all.accor.com/hotel/B0X8/index.en.shtml"
+},
+{
+"n": "ibis Styles Hamburg HafenCity",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.540515,
+"lon": 9.997195,
+"url": "https://all.accor.com/hotel/B127/index.en.shtml",
+"mail": "hb127-re@accor.com",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Manila Araneta City",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.62116,
+"lon": 121.05396,
+"url": "https://all.accor.com/hotel/B133/index.en.shtml",
+"mail": "HB133@accor.com"
+},
+{
+"n": "ibis Styles Port Macquarie",
+"ville": "Port Macquarie",
+"pays": "AUS",
+"lat": -31.429359,
+"lon": 152.916916,
+"url": "https://all.accor.com/hotel/B198/index.en.shtml"
+},
+{
+"n": "ibis Styles Wien Messe Prater",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.214345,
+"lon": 16.391111,
+"url": "https://all.accor.com/hotel/B1C2/index.en.shtml",
+"mail": "HB1C2@accor.com"
+},
+{
+"n": "ibis Styles Glasgow Central",
+"ville": "Glasgow",
+"pays": "GBR",
+"lat": 55.860985,
+"lon": -4.264513,
+"url": "https://all.accor.com/hotel/B1C4/index.en.shtml",
+"mail": "HB1C4-bo@accor.com"
+},
+{
+"n": "ibis Styles London Gloucester Road",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.495113,
+"lon": -0.184307,
+"url": "https://all.accor.com/hotel/B1C5/index.en.shtml",
+"mail": "hb1c5@accor.com"
+},
+{
+"n": "ibis Styles Muenchen Airport",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.354,
+"lon": 11.759083,
+"url": "https://all.accor.com/hotel/B1M9/index.en.shtml",
+"mail": "HB1M9@accor.com"
+},
+{
+"n": "ibis Styles Crolles Grenoble A41",
+"ville": "Crolles",
+"pays": "FRA",
+"lat": 45.272093,
+"lon": 5.889534,
+"url": "https://all.accor.com/hotel/B1N0/index.en.shtml",
+"mail": "hb1n0@accor.com"
+},
+{
+"n": "ibis Styles Yangzhou Baixiang Rd Hotel",
+"ville": "Yangzhou",
+"pays": "CHN",
+"lat": 32.37838,
+"lon": 119.387515,
+"url": "https://all.accor.com/hotel/B1N4/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris Nation Cours de Vincennes",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.846876,
+"lon": 2.408013,
+"url": "https://all.accor.com/hotel/B1P0/index.en.shtml",
+"mail": "Hb1p0@accor.com"
+},
+{
+"n": "ibis Styles Foz do Iguaçu",
+"ville": "Foz do Iguaçu",
+"pays": "BRA",
+"lat": -25.51646,
+"lon": -54.58277,
+"url": "https://all.accor.com/hotel/B1Z5/index.en.shtml",
+"mail": "HB1Z5-re@accor.com"
+},
+{
+"n": "ibis Styles Belém Batista Campos",
+"ville": "Belém",
+"pays": "BRA",
+"lat": -1.45657,
+"lon": -48.49399,
+"url": "https://all.accor.com/hotel/B1Z6/index.en.shtml",
+"mail": "hb1z6-re@accor.com"
+},
+{
+"n": "ibis Styles Belém Nazaré",
+"ville": "Belém",
+"pays": "BRA",
+"lat": -1.45207,
+"lon": -48.48781,
+"url": "https://all.accor.com/hotel/B1Z9/index.en.shtml",
+"mail": "hb1z9-re@accor.com"
+},
+{
+"n": "ibis Styles Lima San Isidro",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.095507,
+"lon": -77.023554,
+"url": "https://all.accor.com/hotel/B211/index.en.shtml"
+},
+{
+"n": "ibis Styles Tbilisi Mziuri Park",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.711732,
+"lon": 44.775455,
+"url": "https://all.accor.com/hotel/B278/index.en.shtml",
+"mail": "hb278@accor.com"
+},
+{
+"n": "ibis Styles Magdeburg",
+"ville": "Magdeburg",
+"pays": "DEU",
+"lat": 52.133661,
+"lon": 11.634284,
+"url": "https://all.accor.com/hotel/B280/index.en.shtml"
+},
+{
+"n": "ibis Styles Serpong BSD City",
+"ville": "Tangerang",
+"pays": "IDN",
+"lat": -6.30645,
+"lon": 106.65085,
+"url": "https://all.accor.com/hotel/B281/index.en.shtml"
+},
+{
+"n": "ibis Styles Hamburg-Barmbek",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.586315,
+"lon": 10.046948,
+"url": "https://all.accor.com/hotel/B2A2/index.en.shtml",
+"mail": "HB2A2@accor.com"
+},
+{
+"n": "ibis Styles Marseille Plan de Campagne",
+"ville": "Les Pennes-Mirabeau",
+"pays": "FRA",
+"lat": 43.41724,
+"lon": 5.35066,
+"url": "https://all.accor.com/hotel/B2C6/index.en.shtml",
+"mail": "HB2C6@accor.com"
+},
+{
+"n": "ibis Styles Fréjus Saint-Raphaël",
+"ville": "Fréjus",
+"pays": "FRA",
+"lat": 43.425955,
+"lon": 6.727892,
+"url": "https://all.accor.com/hotel/B2C8/index.en.shtml",
+"mail": "HB2C8@accor.com"
+},
+{
+"n": "ibis Styles Wenzhou international Airport Hotel",
+"ville": "Wenzhou",
+"pays": "CHN",
+"lat": 27.877368,
+"lon": 120.81034,
+"url": "https://all.accor.com/hotel/B2E9/index.en.shtml"
+},
+{
+"n": "ibis Styles Nanjing Jiangning Kylin Gate Hotel",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.051904,
+"lon": 118.921959,
+"url": "https://all.accor.com/hotel/B2F3/index.en.shtml"
+},
+{
+"n": "ibis Styles Douai Gare Gayant Expo",
+"ville": "Douai",
+"pays": "FRA",
+"lat": 50.380396,
+"lon": 3.087761,
+"url": "https://all.accor.com/hotel/B2J3/index.en.shtml",
+"mail": "hb2j3@accor.com"
+},
+{
+"n": "ibis Styles Clermont-Ferrand République",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.786865,
+"lon": 3.103705,
+"url": "https://all.accor.com/hotel/B2L8/index.en.shtml",
+"mail": "hb2l8@accor.com"
+},
+{
+"n": "ibis Styles Brindisi",
+"ville": "Brindisi",
+"pays": "ITA",
+"lat": 40.626652,
+"lon": 17.931922,
+"url": "https://all.accor.com/hotel/B2M2/index.en.shtml",
+"mail": "HB2M2@accor.com"
+},
+{
+"n": "ibis Styles Nanjing South Railway Station North Square Hotel",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 31.973759,
+"lon": 118.793828,
+"url": "https://all.accor.com/hotel/B2N2/index.en.shtml"
+},
+{
+"n": "ibis Styles Bucharest Erbas",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.483944,
+"lon": 26.096972,
+"url": "https://all.accor.com/hotel/B2N5/index.en.shtml"
+},
+{
+"n": "ibis Styles Sallanches Pays du Mont-Blanc",
+"ville": "Sallanches",
+"pays": "FRA",
+"lat": 45.955042,
+"lon": 6.629668,
+"url": "https://all.accor.com/hotel/B2Q5/index.en.shtml",
+"mail": "hb2q5@accor.com"
+},
+{
+"n": "ibis Styles Lyon Bron Eurexpo",
+"ville": "Bron",
+"pays": "FRA",
+"lat": 45.72512,
+"lon": 4.929742,
+"url": "https://all.accor.com/hotel/B2R0/index.en.shtml",
+"mail": "hB2R0@accor.com"
+},
+{
+"n": "ibis Styles Gelsenkirchen",
+"ville": "Gelsenkirchen",
+"pays": "DEU",
+"lat": 51.506744,
+"lon": 7.103804,
+"url": "https://all.accor.com/hotel/B2S6/index.en.shtml",
+"mail": "HB2S6@accor.com"
+},
+{
+"n": "ibis Styles Roma Vintage",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.837802,
+"lon": 12.594951,
+"url": "https://all.accor.com/hotel/B2S9/index.en.shtml"
+},
+{
+"n": "ibis Styles Shanghai Hongqiao Airport Huqingping Highway Hot",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.176726,
+"lon": 121.338428,
+"url": "https://all.accor.com/hotel/B2U0/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris Météor Avenue d'Italie",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.817008,
+"lon": 2.359396,
+"url": "https://all.accor.com/hotel/B2U6/index.en.shtml"
+},
+{
+"n": "ibis Styles Vung Tau",
+"ville": "Vung Tau",
+"pays": "VNM",
+"lat": 10.336303,
+"lon": 107.090681,
+"url": "https://all.accor.com/hotel/B2U9/index.en.shtml",
+"mail": "HB2U9@accor.com"
+},
+{
+"n": "ibis Styles Suzhou Science and Technology Hotel",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.329487,
+"lon": 120.394171,
+"url": "https://all.accor.com/hotel/B2V3/index.en.shtml"
+},
+{
+"n": "ibis Styles Buenos Aires Florida",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.603489,
+"lon": -58.375724,
+"url": "https://all.accor.com/hotel/B2V8/index.en.shtml",
+"mail": "hb2v8-fo@accor.com"
+},
+{
+"n": "ibis Styles Clermont-Ferrand Gare",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.779818,
+"lon": 3.101097,
+"url": "https://all.accor.com/hotel/B2W8/index.en.shtml",
+"mail": "hb2w8@accor.com"
+},
+{
+"n": "ibis Styles Sceaux Paris Sud",
+"ville": "Sceaux",
+"pays": "FRA",
+"lat": 48.778836,
+"lon": 2.293741,
+"url": "https://all.accor.com/hotel/B2X1/index.en.shtml",
+"mail": "hb2x1@accor.com"
+},
+{
+"n": "ibis Styles Tokyo Bay",
+"ville": "Chiba",
+"pays": "JPN",
+"lat": 35.649066,
+"lon": 139.921774,
+"url": "https://all.accor.com/hotel/B2X6/index.en.shtml",
+"mail": "HB2X6-re1@accor.com"
+},
+{
+"n": "ibis Styles RJ Botafogo",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.94874,
+"lon": -43.18356,
+"url": "https://all.accor.com/hotel/B2Z6/index.en.shtml",
+"mail": "hb2z6-re@accor.com"
+},
+{
+"n": "ibis Styles Rondonopolis",
+"ville": "Rondonópolis",
+"pays": "BRA",
+"lat": -16.46902,
+"lon": -54.60952,
+"url": "https://all.accor.com/hotel/B300/index.en.shtml",
+"mail": "hb300-re@accor.com"
+},
+{
+"n": "ibis Styles Parauapebas",
+"ville": "Parauapebas",
+"pays": "BRA",
+"lat": -6.09136,
+"lon": -49.8545,
+"url": "https://all.accor.com/hotel/B304/index.en.shtml",
+"mail": "hb304-re@accor.com"
+},
+{
+"n": "ibis Styles Boa Vista",
+"ville": "Boa Vista",
+"pays": "BRA",
+"lat": 2.84983,
+"lon": -60.70514,
+"url": "https://all.accor.com/hotel/B306/index.en.shtml",
+"mail": "hb306-re@accor.com"
+},
+{
+"n": "ibis Styles Melbourne Airport",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.67526,
+"lon": 144.85044,
+"url": "https://all.accor.com/hotel/B329/index.en.shtml",
+"mail": "hb327@accor.com"
+},
+{
+"n": "Hotel in Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.46719,
+"lon": 19.018181,
+"url": "https://all.accor.com/hotel/B350/index.en.shtml",
+"mail": "hb350@accor.com"
+},
+{
+"n": "ibis Styles Istanbul Bomonti",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.061321,
+"lon": 28.979145,
+"url": "https://all.accor.com/hotel/B357/index.en.shtml",
+"mail": "HB357@accor.com"
+},
+{
+"n": "ibis Styles Pamplona Noain",
+"ville": "Noáin",
+"pays": "ESP",
+"lat": 42.764944,
+"lon": -1.633777,
+"url": "https://all.accor.com/hotel/B367/index.en.shtml",
+"mail": "hb367@accor.com"
+},
+{
+"n": "ibis Styles Lausanne Center Mad House",
+"ville": "Lausanne",
+"pays": "CHE",
+"lat": 46.520402,
+"lon": 6.630105,
+"url": "https://all.accor.com/hotel/B370/index.en.shtml"
+},
+{
+"n": "ibis Styles Goa Vagator",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.59954,
+"lon": 73.7455,
+"url": "https://all.accor.com/hotel/B374/index.en.shtml",
+"mail": "HB374-re@accor.com"
+},
+{
+"n": "ibis Styles Toulouse Centre Canal du Midi",
+"ville": "Toulouse",
+"pays": "FRA",
+"lat": 43.60147,
+"lon": 1.457068,
+"url": "https://all.accor.com/hotel/B3A1/index.en.shtml"
+},
+{
+"n": "ibis Styles Massy Opéra",
+"ville": "Massy",
+"pays": "FRA",
+"lat": 48.732498,
+"lon": 2.289249,
+"url": "https://all.accor.com/hotel/B3A2/index.en.shtml"
+},
+{
+"n": "ibis Styles Lyon Croix Rousse",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.779765,
+"lon": 4.826957,
+"url": "https://all.accor.com/hotel/B3A6/index.en.shtml"
+},
+{
+"n": "ibis Styles Rio Preto Monte Líbano",
+"ville": "São José do Rio Preto",
+"pays": "BRA",
+"lat": -20.81713,
+"lon": -49.44725,
+"url": "https://all.accor.com/hotel/B3D3/index.en.shtml"
+},
+{
+"n": "ibis Styles Ruili Jiegao Hotel",
+"ville": "Ruili",
+"pays": "CHN",
+"lat": 23.983605,
+"lon": 97.88257,
+"url": "https://all.accor.com/hotel/B3D7/index.en.shtml"
+},
+{
+"n": "ibis Styles Fuzhou Wuyi Square Hotel",
+"ville": "Fuzhou",
+"pays": "CHN",
+"lat": 26.075474,
+"lon": 119.307174,
+"url": "https://all.accor.com/hotel/B3E2/index.en.shtml"
+},
+{
+"n": "ibis Styles Nanchang Xiaolan Industrial Park Hotel",
+"ville": "Nanchang",
+"pays": "CHN",
+"lat": 28.584819,
+"lon": 115.90717,
+"url": "https://all.accor.com/hotel/B3E3/index.en.shtml"
+},
+{
+"n": "ibis Styles Shanghai Zhangjiang Hotel",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.199503,
+"lon": 121.618752,
+"url": "https://all.accor.com/hotel/B3F1/index.en.shtml"
+},
+{
+"n": "ibis Styles Bayreuth",
+"ville": "Bayreuth",
+"pays": "DEU",
+"lat": 49.951509,
+"lon": 11.578838,
+"url": "https://all.accor.com/hotel/B3F6/index.en.shtml",
+"mail": "HB3F6@accor.com"
+},
+{
+"n": "ibis Styles Arnhem Centre",
+"ville": "Arnhem",
+"pays": "NLD",
+"lat": 51.983498,
+"lon": 5.902715,
+"url": "https://all.accor.com/hotel/B3G1/index.en.shtml",
+"mail": "HB3G1@accor.com"
+},
+{
+"n": "ibis Styles Sarajevo",
+"ville": "Sarajevo",
+"pays": "BIH",
+"lat": 43.848975,
+"lon": 18.350354,
+"url": "https://all.accor.com/hotel/B3G8/index.en.shtml",
+"mail": "hb3g8-fo1@accor.com"
+},
+{
+"n": "ibis Styles Izmir Bornova",
+"ville": "Izmir",
+"pays": "TUR",
+"lat": 38.451708,
+"lon": 27.193105,
+"url": "https://all.accor.com/hotel/B3H2/index.en.shtml",
+"mail": "hb3h2@accor.com"
+},
+{
+"n": "ibis Styles Nowy Targ",
+"ville": "Nowy Targ",
+"pays": "POL",
+"lat": 49.475364,
+"lon": 20.015335,
+"url": "https://all.accor.com/hotel/B3H5/index.en.shtml",
+"mail": "hb3h5@accor.com"
+},
+{
+"n": "ibis Styles Krakow East",
+"ville": "Kraków",
+"pays": "POL",
+"lat": 50.081944,
+"lon": 20.048549,
+"url": "https://all.accor.com/hotel/B3L6/index.en.shtml",
+"mail": "HB3L6@accor.com"
+},
+{
+"n": "ibis Styles Bad Reichenhall",
+"ville": "Bad Reichenhall",
+"pays": "DEU",
+"lat": 47.725506,
+"lon": 12.879536,
+"url": "https://all.accor.com/hotel/B3X9/index.en.shtml"
+},
+{
+"n": "ibis Styles Klagenfurt am Woerthersee",
+"ville": "Klagenfurt",
+"pays": "AUT",
+"lat": 46.620875,
+"lon": 14.30671,
+"url": "https://all.accor.com/hotel/B3Y1/index.en.shtml",
+"mail": "HB3Y1@accor.com"
+},
+{
+"n": "ibis Styles Parndorf Neusiedler",
+"ville": "Parndorf",
+"pays": "AUT",
+"lat": 47.9805,
+"lon": 16.85223,
+"url": "https://all.accor.com/hotel/B426/index.en.shtml",
+"mail": "hb426@accor.com"
+},
+{
+"n": "ibis Styles Istanbul Merter",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.00878,
+"lon": 28.88558,
+"url": "https://all.accor.com/hotel/B430/index.en.shtml",
+"mail": "hb430-re@accor.com"
+},
+{
+"n": "ibis Styles Suqian Sihong South Hengshan Road Hotel",
+"ville": "Suqian",
+"pays": "CHN",
+"lat": 33.456475,
+"lon": 118.192469,
+"url": "https://all.accor.com/hotel/B438/index.en.shtml"
+},
+{
+"n": "ibis Styles Lyon Meyzieu Arena Stadium",
+"ville": "Meyzieu",
+"pays": "FRA",
+"lat": 45.770976,
+"lon": 4.987417,
+"url": "https://all.accor.com/hotel/B440/index.en.shtml",
+"mail": "hb440@accor.com"
+},
+{
+"n": "ibis Styles Athens Routes",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.959343,
+"lon": 23.734252,
+"url": "https://all.accor.com/hotel/B448/index.en.shtml",
+"mail": "HB448@accor.com"
+},
+{
+"n": "ibis Styles Bucharest Airport",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.561911,
+"lon": 26.069739,
+"url": "https://all.accor.com/hotel/B449/index.en.shtml",
+"mail": "hb449@accor.com"
+},
+{
+"n": "ibis Styles Amsterdam Airport",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.305703,
+"lon": 4.806202,
+"url": "https://all.accor.com/hotel/B480/index.en.shtml",
+"mail": "HB480@accor.com"
+},
+{
+"n": "ibis Styles Ankara",
+"ville": "Ankara",
+"pays": "TUR",
+"lat": 39.91436,
+"lon": 32.8588,
+"url": "https://all.accor.com/hotel/B485/index.en.shtml",
+"mail": "HB485@accor.com"
+},
+{
+"n": "ibis Styles Montargis Arboria",
+"ville": "Pannes",
+"pays": "FRA",
+"lat": 47.995662,
+"lon": 2.672981,
+"url": "https://all.accor.com/hotel/B4A1/index.en.shtml",
+"mail": "HB4A1@accor.com"
+},
+{
+"n": "ibis Styles Istanbul Atasehir",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.986607,
+"lon": 29.111548,
+"url": "https://all.accor.com/hotel/B4D7/index.en.shtml",
+"mail": "ayla.akgul@accor.com"
+},
+{
+"n": "ibis Styles Shanghai caohejing Hotel",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.159971,
+"lon": 121.398355,
+"url": "https://all.accor.com/hotel/B4F0/index.en.shtml"
+},
+{
+"n": "ibis Styles Nagoya",
+"ville": "Nagoya",
+"pays": "JPN",
+"lat": 35.169001,
+"lon": 136.889311,
+"url": "https://all.accor.com/hotel/B4F6/index.en.shtml",
+"mail": "hb4f6-re@accor.com"
+},
+{
+"n": "ibis Styles Montpellier Aeroport Parc Des Expos",
+"ville": "Mauguio",
+"pays": "FRA",
+"lat": 43.580005,
+"lon": 3.94888,
+"url": "https://all.accor.com/hotel/B4T2/index.en.shtml",
+"mail": "HB4T2@accor.com"
+},
+{
+"n": "ibis Styles Madrid City Las Ventas",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.441433,
+"lon": -3.657524,
+"url": "https://all.accor.com/hotel/B4U5/index.en.shtml"
+},
+{
+"n": "ibis Styles Nancy Ouest Laxou",
+"ville": "Laxou",
+"pays": "FRA",
+"lat": 48.696867,
+"lon": 6.131323,
+"url": "https://all.accor.com/hotel/B4Y4/index.en.shtml",
+"mail": "hb4y4@accor.com"
+},
+{
+"n": "ibis Styles Bâle-Mulhouse Aéroport",
+"ville": "Blotzheim",
+"pays": "FRA",
+"lat": 47.606626,
+"lon": 7.500027,
+"url": "https://all.accor.com/hotel/B524/index.en.shtml",
+"mail": "HB524@accor.com"
+},
+{
+"n": "ibis Styles Munich Perlach",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.100771,
+"lon": 11.64646,
+"url": "https://all.accor.com/hotel/B547/index.en.shtml",
+"mail": "HB547@accor.com"
+},
+{
+"n": "ibis Styles Shanghai Qingpu Sports Center Hotel",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.155088,
+"lon": 121.115398,
+"url": "https://all.accor.com/hotel/B568/index.en.shtml"
+},
+{
+"n": "ibis Styles Xi 'an Daxing New District G park Hotel",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.28731,
+"lon": 108.910399,
+"url": "https://all.accor.com/hotel/B569/index.en.shtml"
+},
+{
+"n": "ibis Styles Krakow Centrum",
+"ville": "Kraków",
+"pays": "POL",
+"lat": 50.06655,
+"lon": 19.96827,
+"url": "https://all.accor.com/hotel/B579/index.en.shtml",
+"mail": "hb579@accor.com"
+},
+{
+"n": "ibis Styles Paris Gare de l'Est Magenta",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.875147,
+"lon": 2.358294,
+"url": "https://all.accor.com/hotel/B5D8/index.en.shtml",
+"mail": "HB5D8@accor.com"
+},
+{
+"n": "ibis Styles Roma Aurelia",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.893512,
+"lon": 12.419185,
+"url": "https://all.accor.com/hotel/B5E1/index.en.shtml",
+"mail": "HB5E1@accor.com"
+},
+{
+"n": "ibis Styles Copenhagen Orestad",
+"ville": "Copenhagen",
+"pays": "DNK",
+"lat": 55.6371,
+"lon": 12.5829,
+"url": "https://all.accor.com/hotel/B5E3/index.en.shtml",
+"mail": "hb5e3@accor.com"
+},
+{
+"n": "ibis Styles El Malecón Guayaquil",
+"ville": "Guayaquil",
+"pays": "ECU",
+"lat": -2.18972,
+"lon": -79.87902,
+"url": "https://all.accor.com/hotel/B5E6/index.en.shtml"
+},
+{
+"n": "ibis Styles Arras Centre",
+"ville": "Arras",
+"pays": "FRA",
+"lat": 50.2953,
+"lon": 2.7838,
+"url": "https://all.accor.com/hotel/B5E7/index.en.shtml",
+"mail": "hb5e7@accor.com"
+},
+{
+"n": "ibis Styles Dreux Centre Gare",
+"ville": "Dreux",
+"pays": "FRA",
+"lat": 48.7313,
+"lon": 1.36887,
+"url": "https://all.accor.com/hotel/B5E8/index.en.shtml",
+"mail": "HB5E8@accor.com"
+},
+{
+"n": "ibis Styles Xuzhou Jiawang Hotel",
+"ville": "Xuzhou",
+"pays": "CHN",
+"lat": 34.422511,
+"lon": 117.455146,
+"url": "https://all.accor.com/hotel/B5G8/index.en.shtml"
+},
+{
+"n": "ibis Styles Zurich City Center",
+"ville": "Zürich",
+"pays": "CHE",
+"lat": 47.381224,
+"lon": 8.542469,
+"url": "https://all.accor.com/hotel/B5J7/index.en.shtml",
+"mail": "HB5J7@accor.com"
+},
+{
+"n": "ibis Styles Delft City Centre",
+"ville": "Delft",
+"pays": "NLD",
+"lat": 52.00626,
+"lon": 4.35677,
+"url": "https://all.accor.com/hotel/B5M3/index.en.shtml",
+"mail": "HB5M3@accor.com"
+},
+{
+"n": "ibis Styles SP DOWNTOWN",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.53948,
+"lon": -46.63432,
+"url": "https://all.accor.com/hotel/B5N9/index.en.shtml"
+},
+{
+"n": "ibis Styles Qidong Middle Renmin Road Hotel",
+"ville": "Qidong",
+"pays": "CHN",
+"lat": 31.814568,
+"lon": 121.648697,
+"url": "https://all.accor.com/hotel/B5P8/index.en.shtml"
+},
+{
+"n": "ibis Styles Amiens Centre",
+"ville": "Amiens",
+"pays": "FRA",
+"lat": 49.891422,
+"lon": 2.304996,
+"url": "https://all.accor.com/hotel/B5R0/index.en.shtml",
+"mail": "hB5r0@accor.com"
+},
+{
+"n": "ibis Styles Poços de Caldas",
+"ville": "Poços de Caldas",
+"pays": "BRA",
+"lat": -21.78367,
+"lon": -46.57133,
+"url": "https://all.accor.com/hotel/B5R1/index.en.shtml",
+"mail": "hb5r1-re@accor.com"
+},
+{
+"n": "ibis Styles Suzhou Sports Center Hotel",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.299183,
+"lon": 120.577819,
+"url": "https://all.accor.com/hotel/B5T8/index.en.shtml"
+},
+{
+"n": "ibis Styles taizhou tiantai HOTEL",
+"ville": "Taizhou",
+"pays": "CHN",
+"lat": 29.153427,
+"lon": 121.007742,
+"url": "https://all.accor.com/hotel/B5U1/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris Romainville",
+"ville": "Romainville",
+"pays": "FRA",
+"lat": 48.894556,
+"lon": 2.42908,
+"url": "https://all.accor.com/hotel/B5U8/index.en.shtml",
+"mail": "HB5U8@accor.com"
+},
+{
+"n": "ibis Styles Wenzhou Wenchang Road Heart Workshop Hotel",
+"ville": "Wenzhou",
+"pays": "CHN",
+"lat": 27.97454,
+"lon": 120.726903,
+"url": "https://all.accor.com/hotel/B5W2/index.en.shtml"
+},
+{
+"n": "ibis Styles Wuxi Nanchan Temple Hotel",
+"ville": "Wuxi",
+"pays": "CHN",
+"lat": 31.572078,
+"lon": 120.308383,
+"url": "https://all.accor.com/hotel/B5W3/index.en.shtml"
+},
+{
+"n": "ibis Styles St Margrethen Bodensee",
+"ville": "St. Gallen",
+"pays": "CHE",
+"lat": 47.450678,
+"lon": 9.635828,
+"url": "https://all.accor.com/hotel/B5W6/index.en.shtml",
+"mail": "ibis-styles.stmargrethen@accor.com"
+},
+{
+"n": "ibis Styles Thonon Les Bains",
+"ville": "Thonon-les-Bains",
+"pays": "FRA",
+"lat": 46.362763,
+"lon": 6.466195,
+"url": "https://all.accor.com/hotel/B5X9/index.en.shtml",
+"mail": "hb5x9@accor.com"
+},
+{
+"n": "ibis Styles Morlaix",
+"ville": "Morlaix",
+"pays": "FRA",
+"lat": 48.597195,
+"lon": -3.809301,
+"url": "https://all.accor.com/hotel/B5Y0/index.en.shtml",
+"mail": "hb5y0@accor.com"
+},
+{
+"n": "ibis Styles Limoges Centre",
+"ville": "Limoges",
+"pays": "FRA",
+"lat": 45.823444,
+"lon": 1.260531,
+"url": "https://all.accor.com/hotel/B5Y1/index.en.shtml",
+"mail": "HB5Y1@accor.com"
+},
+{
+"n": "ibis Styles Lanzhou Wulipu",
+"ville": "Lanzhou",
+"pays": "CHN",
+"lat": 36.046792,
+"lon": 103.870666,
+"url": "https://all.accor.com/hotel/B5Y5/index.en.shtml"
+},
+{
+"n": "ibis Styles Paris Gennevilliers",
+"ville": "Gennevilliers",
+"pays": "FRA",
+"lat": 48.933,
+"lon": 2.303949,
+"url": "https://all.accor.com/hotel/B5Z6/index.en.shtml",
+"mail": "HB5Z6@accor.com"
+},
+{
+"n": "ibis Styles Bobigny Centre Préfecture",
+"ville": "Bobigny",
+"pays": "FRA",
+"lat": 48.9064,
+"lon": 2.4567,
+"url": "https://all.accor.com/hotel/B5Z7/index.en.shtml"
+},
+{
+"n": "ibis Styles Ancenis Centre",
+"ville": "Ancenis-Saint-Géréon",
+"pays": "FRA",
+"lat": 47.371225,
+"lon": -1.177511,
+"url": "https://all.accor.com/hotel/B5Z9/index.en.shtml",
+"mail": "hb5z9@accor.com"
+},
+{
+"n": "ibis Styles Curitiba Airport",
+"ville": "São José dos Pinhais",
+"pays": "BRA",
+"lat": -25.53407,
+"lon": -49.19047,
+"url": "https://all.accor.com/hotel/B608/index.en.shtml",
+"mail": "hb608-re@accor.com"
+},
+{
+"n": "ibis Styles Porto Alegre Moinhos de Vento",
+"ville": "Porto Alegre",
+"pays": "BRA",
+"lat": -30.02187,
+"lon": -51.19254,
+"url": "https://all.accor.com/hotel/B609/index.en.shtml",
+"mail": "hb609-re@accor.com"
+},
+{
+"n": "ibis Styles Paris Gare De Lyon Bastille",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.8481,
+"lon": 2.372,
+"url": "https://all.accor.com/hotel/B625/index.en.shtml",
+"mail": "hb625@accor.com"
+},
+{
+"n": "ibis Styles Berlin Treptow",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.458925,
+"lon": 13.513098,
+"url": "https://all.accor.com/hotel/B626/index.en.shtml",
+"mail": "HB626@accor.com"
+},
+{
+"n": "ibis Styles Galati Centrum",
+"ville": "Galați",
+"pays": "ROU",
+"lat": 45.433914,
+"lon": 28.055344,
+"url": "https://all.accor.com/hotel/B636/index.en.shtml",
+"mail": "HB636-FO1@accor.com"
+},
+{
+"n": "ibis Styles Confins Airport",
+"ville": "Lagoa Santa",
+"pays": "BRA",
+"lat": -19.66806,
+"lon": -43.92837,
+"url": "https://all.accor.com/hotel/B681/index.en.shtml",
+"mail": "hb681-re@accor.com"
+},
+{
+"n": "ibis Styles Sepang KLIA",
+"ville": "Sepang",
+"pays": "MYS",
+"lat": 2.76631,
+"lon": 101.69334,
+"url": "https://all.accor.com/hotel/B687/index.en.shtml",
+"mail": "HB687@accor.com"
+},
+{
+"n": "ibis Styles St Pauls Bay Malta",
+"ville": "St. Paul's Bay",
+"pays": "MLT",
+"lat": 35.95064,
+"lon": 14.41561,
+"url": "https://all.accor.com/hotel/B6A0/index.en.shtml"
+},
+{
+"n": "ibis Styles Valenciennes Petite Forêt",
+"ville": "Petite-Forêt",
+"pays": "FRA",
+"lat": 50.377653,
+"lon": 3.4728,
+"url": "https://all.accor.com/hotel/B6A1/index.en.shtml"
+},
+{
+"n": "ibis Styles Namur",
+"ville": "Namur",
+"pays": "BEL",
+"lat": 50.484902,
+"lon": 4.794974,
+"url": "https://all.accor.com/hotel/B6A4/index.en.shtml",
+"mail": "hb6a4@accor.com"
+},
+{
+"n": "ibis Styles Shangai Gubei",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.191456,
+"lon": 121.391353,
+"url": "https://all.accor.com/hotel/B6B6/index.en.shtml"
+},
+{
+"n": "Suzhou Xushuguan Hotel",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.389868,
+"lon": 120.493568,
+"url": "https://all.accor.com/hotel/B6C2/index.en.shtml"
+},
+{
+"n": "ibis Styles Mianyang Station",
+"ville": "Mianyang",
+"pays": "CHN",
+"lat": 31.469799,
+"lon": 104.733234,
+"url": "https://all.accor.com/hotel/B6C9/index.en.shtml"
+},
+{
+"n": "ibis Styles Kaifeng Millennium City Park Hotel",
+"ville": "Kaifeng",
+"pays": "CHN",
+"lat": 34.788424,
+"lon": 114.344087,
+"url": "https://all.accor.com/hotel/B6D4/index.en.shtml"
+},
+{
+"n": "ibis Styles Xi'ning Railway Sta",
+"ville": "Xining",
+"pays": "CHN",
+"lat": 36.601827,
+"lon": 101.803121,
+"url": "https://all.accor.com/hotel/B6D8/index.en.shtml"
+},
+{
+"n": "ibis Styles Liège Guillemins",
+"ville": "Liège",
+"pays": "BEL",
+"lat": 50.626358,
+"lon": 5.566356,
+"url": "https://all.accor.com/hotel/B6D9/index.en.shtml"
+},
+{
+"n": "ibis Styles Le Touquet",
+"ville": "Le Touquet-Paris-Plage",
+"pays": "FRA",
+"lat": 50.510665,
+"lon": 1.613551,
+"url": "https://all.accor.com/hotel/B6E2/index.en.shtml",
+"mail": "HB6E2@accor.com"
+},
+{
+"n": "ibis Styles Dalian Station Hotel",
+"ville": "Dalian",
+"pays": "CHN",
+"lat": 38.916824,
+"lon": 121.627405,
+"url": "https://all.accor.com/hotel/B6E7/index.en.shtml"
+},
+{
+"n": "ibis Styles Chaozhou Development Zone GuXiang Hotel",
+"ville": "Chaozhou",
+"pays": "CHN",
+"lat": 23.684563,
+"lon": 116.593653,
+"url": "https://all.accor.com/hotel/B6F2/index.en.shtml"
+},
+{
+"n": "ibis Styles Nanjing Dongqi Road Hotel",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 31.986713,
+"lon": 118.871467,
+"url": "https://all.accor.com/hotel/B6F3/index.en.shtml"
+},
+{
+"n": "ibis Styles Rouen Centre Rive Gauche",
+"ville": "Rouen",
+"pays": "FRA",
+"lat": 49.4253,
+"lon": 1.06848,
+"url": "https://all.accor.com/hotel/B6G1/index.en.shtml",
+"mail": "hb6g1@accor.com"
+},
+{
+"n": "ibis Styles Le Treport Mers Les Bains",
+"ville": "Mers-les-Bains",
+"pays": "FRA",
+"lat": 50.060283,
+"lon": 1.407682,
+"url": "https://all.accor.com/hotel/B6G5/index.en.shtml",
+"mail": "HB6G5@accor.com"
+},
+{
+"n": "ibis Styles Singapore Albert",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.30355,
+"lon": 103.85115,
+"url": "https://all.accor.com/hotel/B6I1/index.en.shtml"
+},
+{
+"n": "ibis Styles Dresden Neustadt",
+"ville": "Dresden",
+"pays": "DEU",
+"lat": 51.073189,
+"lon": 13.741772,
+"url": "https://all.accor.com/hotel/B6I6/index.en.shtml",
+"mail": "HB6I6@accor.com"
+},
+{
+"n": "ibis Styles Darmstadt",
+"ville": "Darmstadt",
+"pays": "DEU",
+"lat": 49.86308,
+"lon": 8.6263,
+"url": "https://all.accor.com/hotel/B6J0/index.en.shtml",
+"mail": "HB6J0@accor.com"
+},
+{
+"n": "ibis Styles Castelnaudary",
+"ville": "Castelnaudary",
+"pays": "FRA",
+"lat": 43.29352,
+"lon": 1.953089,
+"url": "https://all.accor.com/hotel/B6J1/index.en.shtml",
+"mail": "HB6J1@accor.com"
+},
+{
+"n": "ibis Styles Suzhou Industrial Park Jinji Lake Hotel",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.31817,
+"lon": 120.677715,
+"url": "https://all.accor.com/hotel/B6K4/index.en.shtml"
+},
+{
+"n": "ibis Styles Bangkok Silom",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.727488,
+"lon": 100.531557,
+"url": "https://all.accor.com/hotel/B6N1/index.en.shtml",
+"mail": "hb6n1-re@accor.com"
+},
+{
+"n": "ibis Styles Kunming Hi-tech Zone Hotel",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 25.091959,
+"lon": 102.658679,
+"url": "https://all.accor.com/hotel/B6U7/index.en.shtml"
+},
+{
+"n": "ibis Styles Saint Brieuc Plerin",
+"ville": "Plérin",
+"pays": "FRA",
+"lat": 48.533992,
+"lon": -2.76091,
+"url": "https://all.accor.com/hotel/B6W5/index.en.shtml",
+"mail": "HB6W5@accor.com"
+},
+{
+"n": "ibis Styles Paris Gare de Lyon TGV",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.845977,
+"lon": 2.375546,
+"url": "https://all.accor.com/hotel/B6W6/index.en.shtml",
+"mail": "hb6w6@accor.com"
+},
+{
+"n": "ibis Styles Salon de Provence",
+"ville": "Salon-de-Provence",
+"pays": "FRA",
+"lat": 43.627586,
+"lon": 5.1139,
+"url": "https://all.accor.com/hotel/B6X3/index.en.shtml",
+"mail": "HB6X3@accor.com"
+},
+{
+"n": "ibis Styles Arlon Porte du Luxembourg",
+"ville": "Arlon",
+"pays": "BEL",
+"lat": 49.675,
+"lon": 5.78826,
+"url": "https://all.accor.com/hotel/B6Z2/index.en.shtml",
+"mail": "HB6Z2@accor.com"
+},
+{
+"n": "ibis Styles Batumi",
+"ville": "Batumi",
+"pays": "GEO",
+"lat": 41.624079,
+"lon": 41.596093,
+"url": "https://all.accor.com/hotel/B6Z8/index.en.shtml",
+"mail": "HB6Z8@accor.com"
+},
+{
+"n": "ibis Styles Garanhuns",
+"ville": "Garanhuns",
+"pays": "BRA",
+"lat": -8.88405,
+"lon": -36.47513,
+"url": "https://all.accor.com/hotel/B760/index.en.shtml",
+"mail": "hb760-re@accor.com"
+},
+{
+"n": "ibis Styles Figueres Ronda",
+"ville": "Figueres",
+"pays": "ESP",
+"lat": 42.257094,
+"lon": 2.963417,
+"url": "https://all.accor.com/hotel/B797/index.en.shtml",
+"mail": "HB797@accor.com"
+},
+{
+"n": "ibis Styles Paris Hippodrome de Vincennes",
+"ville": "Joinville-le-Pont",
+"pays": "FRA",
+"lat": 48.818439,
+"lon": 2.46193,
+"url": "https://all.accor.com/hotel/B7A3/index.en.shtml",
+"mail": "HB7A3@accor.com"
+},
+{
+"n": "ibis Styles Sibiu",
+"ville": "Sibiu",
+"pays": "ROU",
+"lat": 45.782734,
+"lon": 24.137774,
+"url": "https://all.accor.com/hotel/B7G3/index.en.shtml"
+},
+{
+"n": "ibis Styles Séville City Santa Justa",
+"ville": "Seville",
+"pays": "ESP",
+"lat": 37.386687,
+"lon": -5.978513,
+"url": "https://all.accor.com/hotel/B7H3/index.en.shtml"
+},
+{
+"n": "ibis Styles Porto Vecchio",
+"ville": "Porto-Vecchio",
+"pays": "FRA",
+"lat": 41.607249,
+"lon": 9.27812,
+"url": "https://all.accor.com/hotel/B7M0/index.en.shtml",
+"mail": "HB7M0@accor.com"
+},
+{
+"n": "ibis Styles Ambassador Incheon Airport",
+"ville": "Incheon",
+"pays": "KOR",
+"lat": 37.481188,
+"lon": 126.42015,
+"url": "https://all.accor.com/hotel/B7P1/index.en.shtml",
+"mail": "HB7P1@accor.com"
+},
+{
+"n": "ibis Styles Rennes Cesson",
+"ville": "Cesson-Sévigné",
+"pays": "FRA",
+"lat": 48.132507,
+"lon": -1.634431,
+"url": "https://all.accor.com/hotel/B7P3/index.en.shtml",
+"mail": "hb7p3@accor.com"
+},
+{
+"n": "ibis Styles Bredene",
+"ville": "Bredene",
+"pays": "BEL",
+"lat": 51.25097,
+"lon": 2.97303,
+"url": "https://all.accor.com/hotel/B7Q2/index.en.shtml",
+"mail": "HB7Q2@accor.com"
+},
+{
+"n": "ibis Styles Dijon Sud Domaine de Beauregard",
+"ville": "Longvic",
+"pays": "FRA",
+"lat": 47.271263,
+"lon": 5.043089,
+"url": "https://all.accor.com/hotel/B7R6/index.en.shtml",
+"mail": "HB7R6@accor.com"
+},
+{
+"n": "ibis Styles Friedrichshafen",
+"ville": "Friedrichshafen",
+"pays": "DEU",
+"lat": 47.665808,
+"lon": 9.446078,
+"url": "https://all.accor.com/hotel/B7U6/index.en.shtml",
+"mail": "HB7U6@accor.com"
+},
+{
+"n": "ibis Styles Mayotte Aeroport",
+"ville": "Pamandzi",
+"pays": "MYT",
+"lat": -12.8,
+"lon": 45.28,
+"url": "https://all.accor.com/hotel/B804/index.en.shtml",
+"mail": "HB804-GM@accor.com"
+},
+{
+"n": "ibis Styles Albertville",
+"ville": "Albertville",
+"pays": "FRA",
+"lat": 45.664123,
+"lon": 6.389506,
+"url": "https://all.accor.com/hotel/B808/index.en.shtml",
+"mail": "hb808@accor.com"
+},
+{
+"n": "ibis Styles Pont du Gard Route d'Avignon",
+"ville": "Estézargues",
+"pays": "FRA",
+"lat": 43.950907,
+"lon": 4.6379,
+"url": "https://all.accor.com/hotel/B814/index.en.shtml",
+"mail": "HB814@accor.com"
+},
+{
+"n": "ibis Styles La Roche-sur-Yon",
+"ville": "Mouilleron-le-Captif",
+"pays": "FRA",
+"lat": 46.710116,
+"lon": -1.430465,
+"url": "https://all.accor.com/hotel/B815/index.en.shtml",
+"mail": "HB815@accor.com"
+},
+{
+"n": "ibis Styles Fougères",
+"ville": "Beaucé",
+"pays": "FRA",
+"lat": 48.34407,
+"lon": -1.1727,
+"url": "https://all.accor.com/hotel/B816/index.en.shtml",
+"mail": "HB816@accor.com"
+},
+{
+"n": "ibis Styles DG Changan LightRail",
+"ville": "Dongguan",
+"pays": "CHN",
+"lat": 22.784224,
+"lon": 113.761838,
+"url": "https://all.accor.com/hotel/B848/index.en.shtml"
+},
+{
+"n": "ibis Styles Maragogi",
+"ville": "Maragogi",
+"pays": "BRA",
+"lat": -9.02115,
+"lon": -35.22482,
+"url": "https://all.accor.com/hotel/B858/index.en.shtml",
+"mail": "hb858-gm@accor.com"
+},
+{
+"n": "ibis Styles Araxá",
+"ville": "Araxá",
+"pays": "BRA",
+"lat": -19.616033,
+"lon": -46.939448,
+"url": "https://all.accor.com/hotel/B874/index.en.shtml",
+"mail": "hb874-re@accor.com"
+},
+{
+"n": "ibis Styles Saint Nazaire Centre Gare",
+"ville": "Saint-Nazaire",
+"pays": "FRA",
+"lat": 47.285557,
+"lon": -2.210304,
+"url": "https://all.accor.com/hotel/B899/index.en.shtml",
+"mail": "HB899@accor.com"
+},
+{
+"n": "ibis Styles La Rochelle Centre Gare",
+"ville": "La Rochelle",
+"pays": "FRA",
+"lat": 46.157096,
+"lon": -1.140724,
+"url": "https://all.accor.com/hotel/B8C7/index.en.shtml",
+"mail": "HB8C7@accor.com"
+},
+{
+"n": "ibis Styles Contres Cheverny",
+"ville": "Le Controis-en-Sologne",
+"pays": "FRA",
+"lat": 47.432244,
+"lon": 1.436701,
+"url": "https://all.accor.com/hotel/B8E1/index.en.shtml",
+"mail": "HB8E1@accor.com"
+},
+{
+"n": "ibis Styles Barretos",
+"ville": "Barretos",
+"pays": "BRA",
+"lat": -20.568114,
+"lon": -48.5765,
+"url": "https://all.accor.com/hotel/B8E6/index.en.shtml"
+},
+{
+"n": "Hôtel ibis Styles Golden Sands Roomer",
+"ville": "Varna",
+"pays": "BGR",
+"lat": 43.284592,
+"lon": 28.041139,
+"url": "https://all.accor.com/hotel/B8E7/index.en.shtml",
+"mail": "hb8e7-gm@accor.com"
+},
+{
+"n": "ibis Styles Bielefeld",
+"ville": "Bielefeld",
+"pays": "DEU",
+"lat": 52.020034,
+"lon": 8.534867,
+"url": "https://all.accor.com/hotel/B8G6/index.en.shtml",
+"mail": "HB8G6@accor.com"
+},
+{
+"n": "ibis Styles Paris Opéra Lafayette",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.872695,
+"lon": 2.344927,
+"url": "https://all.accor.com/hotel/B8G7/index.en.shtml"
+},
+{
+"n": "ibis Styles Singen",
+"ville": "Singen",
+"pays": "DEU",
+"lat": 47.755962,
+"lon": 8.839848,
+"url": "https://all.accor.com/hotel/B8L6/index.en.shtml"
+},
+{
+"n": "ibis Styles Qinghuangdao Hotel",
+"ville": "Qinhuangdao",
+"pays": "CHN",
+"lat": 39.817692,
+"lon": 119.485915,
+"url": "https://all.accor.com/hotel/B8P2/index.en.shtml"
+},
+{
+"n": "ibis Styles Bournemouth",
+"ville": "Bournemouth",
+"pays": "GBR",
+"lat": 50.7208,
+"lon": -1.86342,
+"url": "https://all.accor.com/hotel/B8Q3/index.en.shtml",
+"mail": "hb8q3-fo@accor.com"
+},
+{
+"n": "ibis Styles Lille Neuville en Ferrain",
+"ville": "Neuville-en-Ferrain",
+"pays": "FRA",
+"lat": 50.76229,
+"lon": 3.16628,
+"url": "https://all.accor.com/hotel/B8Q6/index.en.shtml",
+"mail": "HB8Q6@accor.com"
+},
+{
+"n": "ibis Styles Lens Centre Gare",
+"ville": "Lens",
+"pays": "FRA",
+"lat": 50.427212,
+"lon": 2.828776,
+"url": "https://all.accor.com/hotel/B8R0/index.en.shtml",
+"mail": "ibisstyleslens@accor.com"
+},
+{
+"n": "ibis Styles Kaunas Centre",
+"ville": "Kaunas",
+"pays": "LTU",
+"lat": 54.889596,
+"lon": 23.926461,
+"url": "https://all.accor.com/hotel/B8U3/index.en.shtml",
+"mail": "HB8U3-FO@accor.com"
+},
+{
+"n": "ibis Styles KINSHASA",
+"ville": "Kinshasa",
+"pays": "COD",
+"lat": -4.30261,
+"lon": 15.31357,
+"url": "https://all.accor.com/hotel/B8U4/index.en.shtml",
+"mail": "HB8U4@accor.com"
+},
+{
+"n": "ibis Styles Montauban",
+"ville": "Montauban",
+"pays": "FRA",
+"lat": 44.00526,
+"lon": 1.383153,
+"url": "https://all.accor.com/hotel/B8Y9/index.en.shtml",
+"mail": "HB8Y9@accor.com"
+},
+{
+"n": "ibis Styles Petrolina",
+"ville": "Petrolina",
+"pays": "BRA",
+"lat": -9.40342,
+"lon": -40.49631,
+"url": "https://all.accor.com/hotel/B8Z1/index.en.shtml"
+},
+{
+"n": "ibis Styles Semarang Simpang Lima",
+"ville": "Semarang",
+"pays": "IDN",
+"lat": -6.99187,
+"lon": 110.42268,
+"url": "https://all.accor.com/hotel/B911/index.en.shtml",
+"mail": "HB911@accor.com"
+},
+{
+"n": "ibis Styles Chisinau",
+"ville": "Chișinău",
+"pays": "MDA",
+"lat": 46.95269,
+"lon": 28.89921,
+"url": "https://all.accor.com/hotel/B941/index.en.shtml",
+"mail": "HB941@accor.com"
+},
+{
+"n": "ibis Styles Sydney Central",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.878188,
+"lon": 151.21088,
+"url": "https://all.accor.com/hotel/B981/index.en.shtml",
+"mail": "HB981@accor.com"
+},
+{
+"n": "ibis Styles Paignton",
+"ville": "Paignton",
+"pays": "GBR",
+"lat": 50.43663,
+"lon": -3.560484,
+"url": "https://all.accor.com/hotel/B9G3/index.en.shtml",
+"mail": "HB9G3@accor.com"
+},
+{
+"n": "ibis Styles Tokyo Ginza",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.668489,
+"lon": 139.763018,
+"url": "https://all.accor.com/hotel/B9H6/index.en.shtml",
+"mail": "HB9H6-RE1@accor.com"
+},
+{
+"n": "ibis Styles Versailles Saint Quentin en Yvelines",
+"ville": "Saint-Cyr-l'École",
+"pays": "FRA",
+"lat": 48.796275,
+"lon": 2.058208,
+"url": "https://all.accor.com/hotel/B9H9/index.en.shtml",
+"mail": "hB9H9@accor.com"
+},
+{
+"n": "ibis Styles Burton Upon Trent - Hôtel & Suites",
+"ville": "Burton upon Trent",
+"pays": "GBR",
+"lat": 52.795705,
+"lon": -1.668622,
+"url": "https://all.accor.com/hotel/B9J6/index.en.shtml",
+"mail": "hb9j6@accor.com"
+},
+{
+"n": "ibis Styles Belem Hangar",
+"ville": "Belém",
+"pays": "BRA",
+"lat": -1.42437,
+"lon": -48.45809,
+"url": "https://all.accor.com/hotel/B9K6/index.en.shtml",
+"mail": "hb9k6-re@accor.com"
+},
+{
+"n": "ibis Styles Old Tbilisi",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.691244,
+"lon": 44.806551,
+"url": "https://all.accor.com/hotel/B9K7/index.en.shtml",
+"mail": "HB9K7@accor.com"
+},
+{
+"n": "ibis Styles Belem do Pará",
+"ville": "Belém",
+"pays": "BRA",
+"lat": -1.45721,
+"lon": -48.49148,
+"url": "https://all.accor.com/hotel/B9K8/index.en.shtml",
+"mail": "hb9k8-re@accor.com"
+},
+{
+"n": "ibis Styles Bordeaux Beglès Arena",
+"ville": "Bègles",
+"pays": "FRA",
+"lat": 44.82014,
+"lon": -0.54023,
+"url": "https://all.accor.com/hotel/B9L1/index.en.shtml",
+"mail": "HB9L1@accor.com"
+},
+{
+"n": "ibis Styles Paris Batignolles",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.88988,
+"lon": 2.321159,
+"url": "https://all.accor.com/hotel/B9M1/index.en.shtml",
+"mail": "HB9M1@accor.com"
+},
+{
+"n": "ibis Styles Les Houches Chamonix",
+"ville": "Les Houches",
+"pays": "FRA",
+"lat": 45.889202,
+"lon": 6.791922,
+"url": "https://all.accor.com/hotel/B9P8/index.en.shtml",
+"mail": "HB9P8@accor.com"
+},
+{
+"n": "ibis Styles Lisboa Aeroporto",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.789232,
+"lon": -9.125983,
+"url": "https://all.accor.com/hotel/B9Q0/index.en.shtml",
+"mail": "hb9q0@accor.com"
+},
+{
+"n": "ibis Styles Paris Villejuif",
+"ville": "Villejuif",
+"pays": "FRA",
+"lat": 48.788654,
+"lon": 2.369136,
+"url": "https://all.accor.com/hotel/B9Q7/index.en.shtml",
+"mail": "HB9Q7@accor.com"
+},
+{
+"n": "ibis Styles Relax Roznov pod Radhostem",
+"ville": "Rožnov pod Radhoštěm",
+"pays": "CZE",
+"lat": 49.469101,
+"lon": 18.156025,
+"url": "https://all.accor.com/hotel/B9R8/index.en.shtml",
+"mail": "HB9R8@accor.com"
+},
+{
+"n": "ibis Styles Rotterdam Ahoy",
+"ville": "Rotterdam",
+"pays": "NLD",
+"lat": 51.884001,
+"lon": 4.49153,
+"url": "https://all.accor.com/hotel/B9R9/index.en.shtml",
+"mail": "HB9R9@accor.com"
+},
+{
+"n": "ibis Styles Charleroi Airport Aero 44",
+"ville": "Charleroi",
+"pays": "BEL",
+"lat": 50.47328,
+"lon": 4.45783,
+"url": "https://all.accor.com/hotel/B9S6/index.en.shtml",
+"mail": "HB9S6@accor.com"
+},
+{
+"n": "ibis Styles Graz Messe",
+"ville": "Graz",
+"pays": "AUT",
+"lat": 47.062732,
+"lon": 15.458313,
+"url": "https://all.accor.com/hotel/B9U3/index.en.shtml",
+"mail": "HB9U3@accor.com"
+},
+{
+"n": "ibis Styles Taizhou Jiangyan",
+"ville": "Taizhou",
+"pays": "CHN",
+"lat": 32.491743,
+"lon": 120.150581,
+"url": "https://all.accor.com/hotel/C022/index.en.shtml"
+},
+{
+"n": "ibis Styles CS Railway Station",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.197828,
+"lon": 113.004736,
+"url": "https://all.accor.com/hotel/C023/index.en.shtml"
+},
+{
+"n": "ibis Styles Bourg La Reine",
+"ville": "Bourg-la-Reine",
+"pays": "FRA",
+"lat": 48.780727,
+"lon": 2.315765,
+"url": "https://all.accor.com/hotel/C034/index.en.shtml",
+"mail": "HC034@accor.com"
+},
+{
+"n": "ibis Styles Pitesti Arges",
+"ville": "Pitești",
+"pays": "ROU",
+"lat": 44.85677,
+"lon": 24.87406,
+"url": "https://all.accor.com/hotel/C069/index.en.shtml",
+"mail": "hc069-re@accor.com"
+},
+{
+"n": "ibis Styles Saint-Quentin",
+"ville": "Saint-Quentin",
+"pays": "FRA",
+"lat": 49.854419,
+"lon": 3.265786,
+"url": "https://all.accor.com/hotel/C079/index.en.shtml",
+"mail": "HC079@accor.com"
+},
+{
+"n": "ibis Styles Miramas - Provence",
+"ville": "Miramas",
+"pays": "FRA",
+"lat": 43.588841,
+"lon": 4.993047,
+"url": "https://all.accor.com/hotel/C0D8/index.en.shtml",
+"mail": "HC0D8@accor.com"
+},
+{
+"n": "ibis Styles Ljubljana Centre",
+"ville": "Ljubljana",
+"pays": "SVN",
+"lat": 46.055536,
+"lon": 14.507477,
+"url": "https://all.accor.com/hotel/C0E6/index.en.shtml",
+"mail": "hc0e6@accor.com"
+},
+{
+"n": "ibis Styles Strasbourg Nord Palais des Congrès",
+"ville": "Schiltigheim",
+"pays": "FRA",
+"lat": 48.605297,
+"lon": 7.759337,
+"url": "https://all.accor.com/hotel/C0F8/index.en.shtml",
+"mail": "HC0F8@accor.com"
+},
+{
+"n": "ibis Styles Strasbourg Centre République",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.591193,
+"lon": 7.753319,
+"url": "https://all.accor.com/hotel/C0H9/index.en.shtml",
+"mail": "hc0h9@accor.com"
+},
+{
+"n": "ibis Styles Nantong Rugao Port",
+"ville": "Nantong",
+"pays": "CHN",
+"lat": 32.1021,
+"lon": 120.582758,
+"url": "https://all.accor.com/hotel/C0J4/index.en.shtml"
+},
+{
+"n": "ibis Styles Haian Bus Station Hotel",
+"ville": "Nantong",
+"pays": "CHN",
+"lat": 32.541176,
+"lon": 120.480418,
+"url": "https://all.accor.com/hotel/C0J6/index.en.shtml"
+},
+{
+"n": "ibis Styles Zhuhai Nanping Huafa",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.227548,
+"lon": 113.501777,
+"url": "https://all.accor.com/hotel/C0L5/index.en.shtml"
+},
+{
+"n": "ibis Styles Hangzhou Qiutao",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.275212,
+"lon": 120.196439,
+"url": "https://all.accor.com/hotel/C0L7/index.en.shtml"
+},
+{
+"n": "ibis Styles Taizhou East Jichuan",
+"ville": "Taizhou",
+"pays": "CHN",
+"lat": 32.473548,
+"lon": 119.966357,
+"url": "https://all.accor.com/hotel/C0L8/index.en.shtml"
+},
+{
+"n": "ibis Styles Saint Germain en Laye",
+"ville": "Saint-Germain-en-Laye",
+"pays": "FRA",
+"lat": 48.899679,
+"lon": 2.084039,
+"url": "https://all.accor.com/hotel/C0P7/index.en.shtml",
+"mail": "Hc0p7@accor.com"
+},
+{
+"n": "ibis Styles Ljubljana The Fuzzy Log",
+"ville": "Ljubljana",
+"pays": "SVN",
+"lat": 46.055536,
+"lon": 14.507477,
+"url": "https://all.accor.com/hotel/C0Q0/index.en.shtml",
+"mail": "HC0Q0@accor.com"
+},
+{
+"n": "ibis Styles Presidente Prudente Portal D'Oeste",
+"ville": "Presidente Prudente",
+"pays": "BRA",
+"lat": -22.132454,
+"lon": -51.390286,
+"url": "https://all.accor.com/hotel/C0S2/index.en.shtml",
+"mail": "HC0S2-re@accor.com"
+},
+{
+"n": "ibis Styles Paris Montmartre Batignolles",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.884982,
+"lon": 2.329325,
+"url": "https://all.accor.com/hotel/C0T4/index.en.shtml",
+"mail": "HC0T4@accor.com"
+},
+{
+"n": "ibis Styles Madrid aéroport de Valdebebas",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.48658,
+"lon": -3.60555,
+"url": "https://all.accor.com/hotel/C0U5/index.en.shtml"
+},
+{
+"n": "ibis Styles Campinas Alphaville",
+"ville": "Campinas",
+"pays": "BRA",
+"lat": -22.82185,
+"lon": -47.03593,
+"url": "https://all.accor.com/hotel/C0V8/index.en.shtml",
+"mail": "hc0v8-re@accor.com"
+},
+{
+"n": "ibis Styles Lianyungang Ganyu",
+"ville": "Lianyungang",
+"pays": "CHN",
+"lat": 34.8407,
+"lon": 119.154319,
+"url": "https://all.accor.com/hotel/C0X2/index.en.shtml"
+},
+{
+"n": "ibis Styles Shengzhou",
+"ville": "Shaoxing",
+"pays": "CHN",
+"lat": 29.579326,
+"lon": 120.833901,
+"url": "https://all.accor.com/hotel/C0Y2/index.en.shtml"
+},
+{
+"n": "ibis Styles Debrecen Airport",
+"ville": "Debrecen",
+"pays": "HUN",
+"lat": 47.494453,
+"lon": 21.610738,
+"url": "https://all.accor.com/hotel/C118/index.en.shtml",
+"mail": "HC118@accor.com"
+},
+{
+"n": "ibis Styles Warszawa Airport",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.155603,
+"lon": 21.000877,
+"url": "https://all.accor.com/hotel/C131/index.en.shtml",
+"mail": "HC131@accor.com"
+},
+{
+"n": "ibis Styles Tokyo Ginza East",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.67389,
+"lon": 139.77331,
+"url": "https://all.accor.com/hotel/C185/index.en.shtml",
+"mail": "HC185@accor.com"
+},
+{
+"n": "ibis Styles Kurtkoy",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.91884,
+"lon": 29.30203,
+"url": "https://all.accor.com/hotel/C196/index.en.shtml",
+"mail": "HC196@accor.com"
+},
+{
+"n": "ibis Styles Manaus",
+"ville": "Manaus",
+"pays": "BRA",
+"lat": -3.1289,
+"lon": -60.024589,
+"url": "https://all.accor.com/hotel/C1D3/index.en.shtml",
+"mail": "hc1d3-re@accor.com"
+},
+{
+"n": "ibis Styles Zumaia Zestoa",
+"ville": "Zestoa",
+"pays": "ESP",
+"lat": 43.269111,
+"lon": -2.271056,
+"url": "https://all.accor.com/hotel/C1E4/index.en.shtml",
+"mail": "HC1E4@accor.com"
+},
+{
+"n": "ibis Styles Taiyuan Liuxiang",
+"ville": "Taiyuan",
+"pays": "CHN",
+"lat": 37.866307,
+"lon": 112.56174,
+"url": "https://all.accor.com/hotel/C1J9/index.en.shtml"
+},
+{
+"n": "ibis Styles Hangzhou Fuyang",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.048327,
+"lon": 119.930464,
+"url": "https://all.accor.com/hotel/C1K1/index.en.shtml"
+},
+{
+"n": "ibis Styles Tallinn",
+"ville": "Tallinn",
+"pays": "EST",
+"lat": 59.434033,
+"lon": 24.733332,
+"url": "https://all.accor.com/hotel/C1M7/index.en.shtml",
+"mail": "HC1M7@accor.com"
+},
+{
+"n": "ibis Styles Yinchuan Ningda",
+"ville": "Yinchuan",
+"pays": "CHN",
+"lat": 38.490098,
+"lon": 106.135441,
+"url": "https://all.accor.com/hotel/C1M9/index.en.shtml"
+},
+{
+"n": "ibis Styles Bordeaux Centre Gare",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.828773,
+"lon": -0.55553,
+"url": "https://all.accor.com/hotel/C1R6/index.en.shtml",
+"mail": "HC1R6@accor.com"
+},
+{
+"n": "ibis Styles Cayenne Centre Amazonia",
+"ville": "Cayenne",
+"pays": "GUF",
+"lat": 4.938534,
+"lon": -52.332376,
+"url": "https://all.accor.com/hotel/C1T3/index.en.shtml",
+"mail": "HC1T3@accor.com"
+},
+{
+"n": "ibis Styles Benidorm",
+"ville": "Benidorm",
+"pays": "ESP",
+"lat": 38.5296,
+"lon": -0.1632,
+"url": "https://all.accor.com/hotel/C1U4/index.en.shtml",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Dijon Nord Valmy",
+"ville": "Dijon",
+"pays": "FRA",
+"lat": 47.36107,
+"lon": 5.0499,
+"url": "https://all.accor.com/hotel/C1U5/index.en.shtml",
+"mail": "HC1U5@accor.com"
+},
+{
+"n": "ibis Styles Dole Sud Choisey",
+"ville": "Choisey",
+"pays": "FRA",
+"lat": 47.06336,
+"lon": 5.450843,
+"url": "https://all.accor.com/hotel/C1V1/index.en.shtml",
+"mail": "hc1v1@accor.com",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Paris Saint Denis Pleyel",
+"ville": "Saint-Denis",
+"pays": "FRA",
+"lat": 48.928892,
+"lon": 2.340267,
+"url": "https://all.accor.com/hotel/C1V8/index.en.shtml",
+"mail": "HC1V8@accor.com"
+},
+{
+"n": "ibis Styles Goiânia Station Mall",
+"ville": "Goiânia",
+"pays": "BRA",
+"lat": -16.661061,
+"lon": -49.261851,
+"url": "https://all.accor.com/hotel/C1X6/index.en.shtml",
+"mail": "hc1X6-re@accor.com"
+},
+{
+"n": "ibis Styles Cabriès Aix-en-Provence TGV",
+"ville": "Cabriès",
+"pays": "FRA",
+"lat": 43.45369,
+"lon": 5.350297,
+"url": "https://all.accor.com/hotel/C238/index.en.shtml",
+"mail": "hc238@accor.com"
+},
+{
+"n": "ibis Styles Gueret",
+"ville": "Guéret",
+"pays": "FRA",
+"lat": 46.180555,
+"lon": 1.876389,
+"url": "https://all.accor.com/hotel/C254/index.en.shtml",
+"mail": "HC254@accor.com"
+},
+{
+"n": "ibis Styles Metz Centre",
+"ville": "Metz",
+"pays": "FRA",
+"lat": 49.114963,
+"lon": 6.181944,
+"url": "https://all.accor.com/hotel/C276/index.en.shtml",
+"mail": "HC276@accor.com"
+},
+{
+"n": "ibis Styles Prévessin Genève Aéroport",
+"ville": "Prévessin-Moëns",
+"pays": "FRA",
+"lat": 46.248745,
+"lon": 6.08874,
+"url": "https://all.accor.com/hotel/C2F5/index.en.shtml",
+"mail": "HC2F5@accor.com"
+},
+{
+"n": "ibis Styles Ambassador Jeonju City Centre",
+"ville": "Jeonju",
+"pays": "KOR",
+"lat": 35.82086,
+"lon": 127.1443,
+"url": "https://all.accor.com/hotel/C2G2/index.en.shtml",
+"mail": "HC2G2@accor.com"
+},
+{
+"n": "ibis Styles Chartres Sud Barjouville",
+"ville": "Barjouville",
+"pays": "FRA",
+"lat": 48.415015,
+"lon": 1.464507,
+"url": "https://all.accor.com/hotel/C2G9/index.en.shtml",
+"mail": "HC2G9@accor.com"
+},
+{
+"n": "ibis Styles Subic",
+"ville": "Clark",
+"pays": "PHL",
+"lat": 14.823549,
+"lon": 120.280276,
+"url": "https://all.accor.com/hotel/C2H4/index.en.shtml",
+"mail": "HC2H4@accor.com"
+},
+{
+"n": "ibis Styles Phuket Bangtao",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.99334,
+"lon": 98.29357,
+"url": "https://all.accor.com/hotel/C2H9/index.en.shtml",
+"mail": "HC2H9@accor.com"
+},
+{
+"n": "ibis Styles Venus",
+"ville": "Constanța",
+"pays": "ROU",
+"lat": 43.8466,
+"lon": 28.5973,
+"url": "https://all.accor.com/hotel/C2I0/index.en.shtml",
+"mail": "HC2I0@accor.com"
+},
+{
+"n": "ibis Styles Saint Jean de Luz Donibane",
+"ville": "Saint-Jean-de-Luz",
+"pays": "FRA",
+"lat": 43.3981,
+"lon": -1.63982,
+"url": "https://all.accor.com/hotel/C2I9/index.en.shtml",
+"mail": "hc2i9@accor.com"
+},
+{
+"n": "ibis Styles Mysuru",
+"ville": "Mysuru",
+"pays": "IND",
+"lat": 12.356917,
+"lon": 76.628417,
+"url": "https://all.accor.com/hotel/C2L5/index.en.shtml"
+},
+{
+"n": "ibis Styles Aalen",
+"ville": "Aalen",
+"pays": "DEU",
+"lat": 48.835904,
+"lon": 10.091003,
+"url": "https://all.accor.com/hotel/C2M4/index.en.shtml",
+"mail": "HC2M4@accor.com"
+},
+{
+"n": "ibis Styles Paris Porte de Pantin Philharmonie",
+"ville": "Pantin",
+"pays": "FRA",
+"lat": 48.890229,
+"lon": 2.39929,
+"url": "https://all.accor.com/hotel/C2M6/index.en.shtml",
+"mail": "HC2M6@accor.com"
+},
+{
+"n": "ibis Styles Lille Villeneuve d'Ascq",
+"ville": "Villeneuve-d'Ascq",
+"pays": "FRA",
+"lat": 50.642261,
+"lon": 3.145086,
+"url": "https://all.accor.com/hotel/C2M8/index.en.shtml",
+"mail": "HC2M8@accor.com"
+},
+{
+"n": "ibis Styles Katowice Airport",
+"ville": "Pyrzowice",
+"pays": "POL",
+"lat": 50.459862,
+"lon": 19.086809,
+"url": "https://all.accor.com/hotel/C2N1/index.en.shtml",
+"mail": "HC2N1@accor.com"
+},
+{
+"n": "ibis Styles Biarritz Plage",
+"ville": "Biarritz",
+"pays": "FRA",
+"lat": 43.471808,
+"lon": -1.566613,
+"url": "https://all.accor.com/hotel/C2Q0/index.en.shtml",
+"mail": "hc2q0@accor.com"
+},
+{
+"n": "ibis Styles Heilbronn Neckarsulm",
+"ville": "Neckarsulm",
+"pays": "DEU",
+"lat": 49.192759,
+"lon": 9.226994,
+"url": "https://all.accor.com/hotel/C2V3/index.en.shtml",
+"mail": "hc2v3@accor.com"
+},
+{
+"n": "ibis Styles Fortaleza Giga Mall",
+"ville": "Fortaleza",
+"pays": "BRA",
+"lat": -3.83315,
+"lon": -38.493,
+"url": "https://all.accor.com/hotel/C2Z2/index.en.shtml",
+"mail": "hc2Z2-re@accor.com"
+},
+{
+"n": "ibis Styles Boracay",
+"ville": "Boracay",
+"pays": "PHL",
+"lat": 11.961791,
+"lon": 121.927523,
+"url": "https://all.accor.com/hotel/C3A0/index.en.shtml",
+"mail": "HC3A0@accor.com"
+},
+{
+"n": "ibis Styles Brussels Centre Rogier",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.856373,
+"lon": 4.358358,
+"url": "https://all.accor.com/hotel/C3B7/index.en.shtml",
+"mail": "HC3B7@accor.com"
+},
+{
+"n": "ibis Styles Marseille Palais des Congrès Vélodrome",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.280708,
+"lon": 5.399636,
+"url": "https://all.accor.com/hotel/C3C7/index.en.shtml",
+"mail": "HC3C7@accor.com"
+},
+{
+"n": "ibis Styles Valence",
+"ville": "Valence",
+"pays": "FRA",
+"lat": 44.906395,
+"lon": 4.883377,
+"url": "https://all.accor.com/hotel/C3J5/index.en.shtml",
+"mail": "HC3J5@accor.com"
+},
+{
+"n": "ibis Styles Kuala Lumpur Bukit Bintang",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.14617,
+"lon": 101.7078,
+"url": "https://all.accor.com/hotel/C3K9/index.en.shtml",
+"mail": "HC3K9-RE@accor.com"
+},
+{
+"n": "ibis Styles Melbourne Southbank",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.82427,
+"lon": 144.96241,
+"url": "https://all.accor.com/hotel/C3N3/index.en.shtml"
+},
+{
+"n": "ibis Styles Angoulême Centre",
+"ville": "Angoulême",
+"pays": "FRA",
+"lat": 45.654818,
+"lon": 0.161911,
+"url": "https://all.accor.com/hotel/C3P0/index.en.shtml",
+"mail": "HC3P0@accor.com"
+},
+{
+"n": "ibis Styles Narbonne Est",
+"ville": "Narbonne",
+"pays": "FRA",
+"lat": 43.178757,
+"lon": 3.03302,
+"url": "https://all.accor.com/hotel/C3P4/index.en.shtml",
+"mail": "HC3P4@accor.com"
+},
+{
+"n": "ibis Styles Lyon Gorge de Loup Saphir",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.768199,
+"lon": 4.803557,
+"url": "https://all.accor.com/hotel/C3P7/index.en.shtml",
+"mail": "hc3p7@accor.com"
+},
+{
+"n": "ibis Styles Macaé",
+"ville": "Macaé",
+"pays": "BRA",
+"lat": -22.39813,
+"lon": -41.78905,
+"url": "https://all.accor.com/hotel/C3P8/index.en.shtml",
+"mail": "hc3p8-re@accor.com"
+},
+{
+"n": "ibis Styles Nantes Saint Herblain",
+"ville": "Saint-Herblain",
+"pays": "FRA",
+"lat": 47.234333,
+"lon": -1.653651,
+"url": "https://all.accor.com/hotel/C3U3/index.en.shtml",
+"mail": "HC3U3@accor.com"
+},
+{
+"n": "ibis Styles Colombes Paris Ouest",
+"ville": "Colombes",
+"pays": "FRA",
+"lat": 48.934196,
+"lon": 2.258517,
+"url": "https://all.accor.com/hotel/C3U4/index.en.shtml",
+"mail": "HC3U4@accor.com"
+},
+{
+"n": "ibis Styles Bordeaux Lormont",
+"ville": "Lormont",
+"pays": "FRA",
+"lat": 44.871887,
+"lon": -0.50735,
+"url": "https://all.accor.com/hotel/C3U7/index.en.shtml",
+"mail": "HC3U7@accor.com"
+},
+{
+"n": "ibis Styles La Rochelle Centre les Minimes",
+"ville": "La Rochelle",
+"pays": "FRA",
+"lat": 46.14656,
+"lon": -1.15289,
+"url": "https://all.accor.com/hotel/C3X3/index.en.shtml",
+"mail": "HC3X3@accor.com"
+},
+{
+"n": "ibis Styles Santander",
+"ville": "Santander",
+"pays": "ESP",
+"lat": 43.452606,
+"lon": -3.828167,
+"url": "https://all.accor.com/hotel/C3X5/index.en.shtml",
+"mail": "HC3X5@accor.com"
+},
+{
+"n": "ibis Styles Montpellier Golf Fontcaude",
+"ville": "Juvignac",
+"pays": "FRA",
+"lat": 43.627292,
+"lon": 3.804204,
+"url": "https://all.accor.com/hotel/C3X6/index.en.shtml",
+"mail": "HC3X6@accor.com"
+},
+{
+"n": "ibis Styles Gdańsk AMBEREXPO",
+"ville": "Gdańsk",
+"pays": "POL",
+"lat": 54.387888,
+"lon": 18.634277,
+"url": "https://all.accor.com/hotel/C418/index.en.shtml",
+"mail": "HC418@accor.com"
+},
+{
+"n": "ibis Styles Hasselt City Centre",
+"ville": "Hasselt",
+"pays": "BEL",
+"lat": 50.932784,
+"lon": 5.334341,
+"url": "https://all.accor.com/hotel/C440/index.en.shtml",
+"mail": "HC440@accor.com"
+},
+{
+"n": "ibis Styles Medellin Laureles",
+"ville": "Medellín",
+"pays": "COL",
+"lat": 6.237965,
+"lon": -75.593979,
+"url": "https://all.accor.com/hotel/C450/index.en.shtml",
+"mail": "reservasibis.stylesmedellin@accor.com"
+},
+{
+"n": "ibis Styles Dubai Gold District",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.27289,
+"lon": 55.29801,
+"url": "https://all.accor.com/hotel/C475/index.en.shtml",
+"mail": "HC475@accor.com"
+},
+{
+"n": "ibis Styles Alès Centre Cévennes",
+"ville": "Alès",
+"pays": "FRA",
+"lat": 44.12718,
+"lon": 4.07863,
+"url": "https://all.accor.com/hotel/C4P7/index.en.shtml",
+"mail": "HC4P7@accor.com"
+},
+{
+"n": "ibis Styles Annecy Le Vieux",
+"ville": "Annecy",
+"pays": "FRA",
+"lat": 45.918597,
+"lon": 6.131951,
+"url": "https://all.accor.com/hotel/C4Q9/index.en.shtml",
+"mail": "HC4Q9@accor.com"
+},
+{
+"n": "ibis Styles Aubagne Gemenos",
+"ville": "Gémenos",
+"pays": "FRA",
+"lat": 43.279484,
+"lon": 5.612659,
+"url": "https://all.accor.com/hotel/C4X9/index.en.shtml",
+"mail": "HC4X9@accor.com"
+},
+{
+"n": "ibis Styles Bordeaux Lac Bruges",
+"ville": "Bruges",
+"pays": "FRA",
+"lat": 44.876567,
+"lon": -0.579415,
+"url": "https://all.accor.com/hotel/C513/index.en.shtml",
+"mail": "HC513@accor.com"
+},
+{
+"n": "ibis Styles Rosenheim",
+"ville": "Rosenheim",
+"pays": "DEU",
+"lat": 47.852778,
+"lon": 12.125,
+"url": "https://all.accor.com/hotel/C524/index.en.shtml"
+},
+{
+"n": "ibis Styles Vannes Porte du Golfe",
+"ville": "Vannes",
+"pays": "FRA",
+"lat": 47.666324,
+"lon": -2.769153,
+"url": "https://all.accor.com/hotel/C565/index.en.shtml",
+"mail": "hc565@accor.com"
+},
+{
+"n": "ibis Styles Bonito",
+"ville": "Campo Grande",
+"pays": "BRA",
+"lat": -21.120038,
+"lon": -56.484856,
+"url": "https://all.accor.com/hotel/C5A9/index.en.shtml",
+"mail": "HC5A9-FO@accor.com"
+},
+{
+"n": "ibis Styles Amiens Sud",
+"ville": "Amiens",
+"pays": "FRA",
+"lat": 49.879636,
+"lon": 2.266553,
+"url": "https://all.accor.com/hotel/C5H7/index.en.shtml",
+"mail": "HC5H7@accor.com"
+},
+{
+"n": "ibis Styles Paris Ivry Confluence",
+"ville": "Ivry-sur-Seine",
+"pays": "FRA",
+"lat": 48.813839,
+"lon": 2.405523,
+"url": "https://all.accor.com/hotel/C5H9/index.en.shtml",
+"mail": "HC5H9@accor.com"
+},
+{
+"n": "ibis Styles Aix-en-Provence Université",
+"ville": "Aix-en-Provence",
+"pays": "FRA",
+"lat": 43.52017,
+"lon": 5.447255,
+"url": "https://all.accor.com/hotel/C5I0/index.en.shtml"
+},
+{
+"n": "ibis Styles Lyon Sud Brignais",
+"ville": "Brignais",
+"pays": "FRA",
+"lat": 45.67882,
+"lon": 4.7727,
+"url": "https://all.accor.com/hotel/C5L4/index.en.shtml"
+},
+{
+"n": "ibis Styles Cologne Airport Troisdorf",
+"ville": "Troisdorf",
+"pays": "DEU",
+"lat": 50.807103,
+"lon": 7.131327,
+"url": "https://all.accor.com/hotel/C5N1/index.en.shtml"
+},
+{
+"n": "ibis Styles Berlin Hennigsdorf",
+"ville": "Hennigsdorf",
+"pays": "DEU",
+"lat": 52.63696,
+"lon": 13.19907,
+"url": "https://all.accor.com/hotel/C5S4/index.en.shtml",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Lübeck",
+"ville": "Lübeck",
+"pays": "DEU",
+"lat": 53.851,
+"lon": 10.65955,
+"url": "https://all.accor.com/hotel/C5S6/index.en.shtml",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Larnaca Finikoudes Beach",
+"ville": "Larnaca",
+"pays": "CYP",
+"lat": 34.91324,
+"lon": 33.63683,
+"url": "https://all.accor.com/hotel/C5T7/index.en.shtml",
+"mail": "HC5T7@accor.com"
+},
+{
+"n": "ibis Styles Zagreb Center",
+"ville": "Zagreb",
+"pays": "HRV",
+"lat": 45.803626,
+"lon": 15.958551,
+"url": "https://all.accor.com/hotel/C5W3/index.en.shtml",
+"mail": "HC5W3@accor.com",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Clermont Ferrand Sud La Pardieu",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.760313,
+"lon": 3.142276,
+"url": "https://all.accor.com/hotel/C5Z8/index.en.shtml",
+"mail": "hc5z8@accor.com"
+},
+{
+"n": "ibis Styles Phu Quoc Thom Island",
+"ville": "Phu Quoc",
+"pays": "VNM",
+"lat": 9.951738,
+"lon": 104.015802,
+"url": "https://all.accor.com/hotel/C678/index.en.shtml",
+"mail": "HC678-re@accor.com",
+"e": "chantier"
+},
+{
+"n": "ibis Styles Johor Bahru City Centre",
+"ville": "Johor Bahru",
+"pays": "MYS",
+"lat": 1.464253,
+"lon": 103.761921,
+"url": "https://all.accor.com/hotel/C6L6/index.en.shtml",
+"mail": "HC6L6@accor.com"
+},
+{
+"n": "ibis Styles Troyes Nord Barberey",
+"ville": "La Chapelle-Saint-Luc",
+"pays": "FRA",
+"lat": 48.323415,
+"lon": 4.029971,
+"url": "https://all.accor.com/hotel/C7I1/index.en.shtml",
+"mail": "HC7I1@accor.com"
+},
+{
+"n": "ibis Styles Le Havre Centre Gare",
+"ville": "Le Havre",
+"pays": "FRA",
+"lat": 49.494086,
+"lon": 0.12273,
+"url": "https://all.accor.com/hotel/C7W8/index.en.shtml",
+"mail": "HC7W8@accor.com"
+},
+{
+"n": "ibis Styles Saarbrücken Center",
+"ville": "Saarbrücken",
+"pays": "DEU",
+"lat": 49.23839,
+"lon": 6.9904,
+"url": "https://all.accor.com/hotel/C7Z9/index.en.shtml",
+"mail": "HC7Z9@accor.com"
+}
+]
+}
