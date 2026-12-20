@@ -116,8 +116,8 @@
     bbhotels: { nom: "B&B Hotels", cat: "economique", d: "🇫🇷",
                 proprio: [["🇺🇸", { fr: "Goldman Sachs (division Merchant Banking)", en: "Goldman Sachs (Merchant Banking Division)" }, { fr: "majorité", en: "majority" }],
                           ["🇩🇰", "Arbejdsmarkedets Tillægspension (ATP)", { fr: "minorité", en: "minority" }]] },
-    /* Antonin, 20/12/2026 : « Regis Maybourne (UK) Ltd, Sheikh Hamad bin Khalifa Al Thani ». */
-    maybourne: { nom: "Maybourne", d: "🇬🇧", proprio: [["🇬🇧", "Regis Maybourne (UK) Ltd"], ["🇶🇦", "Sheikh Hamad bin Khalifa Al Thani"]] },
+    /* Antonin, 20/12/2026 : « Regis Maybourne (UK) Ltd, Hamad bin Khalifa Al Thani » ; The Connaught, The Berkeley, The Emory et Saint-Germain : Constellation Hotels Holding Limited, Hamad bin Jassim bin Jaber Al Thani (champ « p » de chaque hôtel). */
+    maybourne: { nom: "Maybourne", d: "🇬🇧", proprio: [["🇬🇧", "Regis Maybourne (UK) Ltd"], ["🇶🇦", "Hamad bin Khalifa Al Thani"]] },
     roccoforte: { nom: "Rocco Forte", chaine: "Rocco Forte Hotels", d: "🇬🇧",
                   proprio: [["🇬🇧🇮🇹", { fr: "famille Forte", en: "Forte family" }, 51],
                             ["🇸🇦", "Public Investment Fund", 49],

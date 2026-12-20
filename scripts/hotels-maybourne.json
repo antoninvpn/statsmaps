@@ -1,5 +1,5 @@
 {
-"source": "maybourne.com/en/hotels (liste et e-mails des pages des hôtels), 20/12/2026, et Wikipédia (historique). Positions : OpenStreetMap ; The Emory approchée (Old Barrack Yard, à côté du Berkeley) ; Saint-Germain = 231 boulevard Saint-Germain (Base adresse nationale). Année : seulement The Emory (2024), construite par Maybourne ; Riviera (ex-Vista Palace) et Beverly Hills (ex-Montage) existaient avant. Projet : The Maybourne Saint-Germain, Paris, 2027.",
+"source": "maybourne.com/en/hotels (liste et e-mails des pages des hôtels), 20/12/2026, et Wikipédia (historique). Positions : OpenStreetMap ; The Emory approchée (Old Barrack Yard, à côté du Berkeley) ; Saint-Germain = 231 boulevard Saint-Germain (Base adresse nationale). Année : seulement The Emory (2024), construite par Maybourne ; Riviera (ex-Vista Palace) et Beverly Hills (ex-Montage) existaient avant. Projet : The Maybourne Saint-Germain, Paris, 2027. Propriétaires différents (Antonin, 20/12/2026) : The Connaught, The Berkeley, The Emory et Saint-Germain appartiennent à Constellation Hotels Holding Limited (Luxembourg) et Hamad bin Jassim bin Jaber Al Thani.",
 "hotels": [
 {
 "n": "Claridge's",
@@ -17,7 +17,17 @@
 "lat": 51.510184,
 "lon": -0.149982,
 "url": "https://www.maybourne.com/en/hotels/the-connaught",
-"mail": "info@the-connaught.co.uk"
+"mail": "info@the-connaught.co.uk",
+"p": [
+[
+"🇱🇺",
+"Constellation Hotels Holding Limited"
+],
+[
+"🇶🇦",
+"Hamad bin Jassim bin Jaber Al Thani"
+]
+]
 },
 {
 "n": "The Berkeley",
@@ -26,7 +36,17 @@
 "lat": 51.501976,
 "lon": -0.155787,
 "url": "https://www.maybourne.com/en/hotels/the-berkeley",
-"mail": "info@the-berkeley.co.uk"
+"mail": "info@the-berkeley.co.uk",
+"p": [
+[
+"🇱🇺",
+"Constellation Hotels Holding Limited"
+],
+[
+"🇶🇦",
+"Hamad bin Jassim bin Jaber Al Thani"
+]
+]
 },
 {
 "n": "The Emory",
@@ -37,7 +57,17 @@
 "url": "https://www.maybourne.com/en/hotels/the-emory",
 "mail": "info@the-emory.co.uk",
 "a": 2024,
-"approx": true
+"approx": true,
+"p": [
+[
+"🇱🇺",
+"Constellation Hotels Holding Limited"
+],
+[
+"🇶🇦",
+"Hamad bin Jassim bin Jaber Al Thani"
+]
+]
 },
 {
 "n": "The Maybourne Riviera",
@@ -65,7 +95,17 @@
 "lon": 2.321835,
 "url": "https://www.maybourne.com/en/about-us/press-releases/the-maybourne-saint-germain",
 "e": "chantier",
-"a": 2027
+"a": 2027,
+"p": [
+[
+"🇱🇺",
+"Constellation Hotels Holding Limited"
+],
+[
+"🇶🇦",
+"Hamad bin Jassim bin Jaber Al Thani"
+]
+]
 }
 ]
 }
