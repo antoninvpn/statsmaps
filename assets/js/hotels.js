@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "independant"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "holidayinnexpress", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
   var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace"];
@@ -111,9 +111,9 @@
     /* Dan Hotels Ltd, elle-même à Federmann Enterprises (Antonin, 18/12/2026). */
     /* Antonin, 20/12/2026 : « 51 % famille Forte et 49 % Public Investment Fund,
        gouvernement saoudien, Mohammed bin Salman ». */
-    /* Antonin, 20/12/2026 : catégorie Essentiel ; « majorité Goldman Sachs (division
+    /* Antonin, 20/12/2026 : catégorie Économique (d'abord Essentiel) ; « majorité Goldman Sachs (division
        Merchant Banking) et minorité ATP ». */
-    bbhotels: { nom: "B&B Hotels", cat: "essentiel", d: "🇫🇷",
+    bbhotels: { nom: "B&B Hotels", cat: "economique", d: "🇫🇷",
                 proprio: [["🇺🇸", { fr: "Goldman Sachs (division Merchant Banking)", en: "Goldman Sachs (Merchant Banking Division)" }, { fr: "majorité", en: "majority" }],
                           ["🇩🇰", "Arbejdsmarkedets Tillægspension (ATP)", { fr: "minorité", en: "minority" }]] },
     roccoforte: { nom: "Rocco Forte", chaine: "Rocco Forte Hotels", d: "🇬🇧",
@@ -125,6 +125,8 @@
     oberoi: { nom: "Oberoi", d: "🇮🇳", virgule: true, proprio: [["🇮🇳", "The Oberoi Group"], ["🇮🇳", "East India Hotels Limited", 32.1]] },
     banyantree: { nom: "Banyan Tree", d: "🇸🇬", proprio: [["🇸🇬", "Banyan Group Limited"]] },
     holidayinn: { nom: "Holiday Inn", cat: "essentiel", d: "🇺🇸", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
+    /* Antonin, 20/12/2026 : nouvelle catégorie Économique. */
+    holidayinnexpress: { nom: "Holiday Inn Express", cat: "economique", d: "🇺🇸", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
     curio: { nom: "Curio Collection", cat: "premium", d: "🇺🇸", proprio: [["🇺🇸", "Hilton Worldwide"]] },
     dan: { nom: "Dan Hotels", d: "🇮🇱", proprio: [["🇮🇱", "Dan Hotels Ltd"], ["🇮🇱", "Federmann Enterprises Ltd"]] },
     independant: { nom: "Indépendant", d: "", proprio: [] },
@@ -181,8 +183,9 @@
      (Antonin, 18/12/2026). Cochée au départ. */
   var voirChantiers = true;
   /* Trois catégories (Antonin, 20/12/2026) : Curio en premium, Holiday Inn en
-     essentiel, toutes les autres chaînes (et les indépendants) en luxe. */
-  var CATEGORIES = ["luxe", "premium", "essentiel"];
+     essentiel, toutes les autres chaînes (et les indépendants) en luxe.
+     Économique (Antonin, 20/12/2026) : Holiday Inn Express et B&B Hotels. */
+  var CATEGORIES = ["luxe", "premium", "essentiel", "economique"];
   function categorie(m) { return (CHAINES[m] && CHAINES[m].cat) || "luxe"; }
   var categoriesCachees = {};
   function montre(h) {
@@ -320,7 +323,7 @@
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
        toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
-    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "shangrila" || marque === "waldorf" || marque === "mandarin" || marque === "dan" || marque === "holidayinn" || marque === "banyantree" || marque === "bbhotels" || marque === "ritzparis" || marque === "ritzlondon" || marque === "summerpalace" ? H - 2 * marge - 6
+    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "shangrila" || marque === "waldorf" || marque === "mandarin" || marque === "dan" || marque === "holidayinn" || marque === "banyantree" || marque === "bbhotels" || marque === "holidayinnexpress" || marque === "ritzparis" || marque === "ritzlondon" || marque === "summerpalace" ? H - 2 * marge - 6
               : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
@@ -889,7 +892,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
