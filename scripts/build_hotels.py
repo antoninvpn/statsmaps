@@ -259,6 +259,8 @@ CONRAD = os.path.join(RACINE, "scripts", "hotels-conrad.json")
 DAN = os.path.join(RACINE, "scripts", "hotels-dan.json")
 # Curio Collection (Hilton) : hilton.com « Curio Hotel Locations ».
 CURIO = os.path.join(RACINE, "scripts", "hotels-curio.json")
+# Holiday Inn (IHG) : plan du site IHG, fiche de chaque hôtel.
+HOLIDAYINN = os.path.join(RACINE, "scripts", "hotels-holiday-inn.json")
 
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
@@ -314,7 +316,7 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -405,7 +407,7 @@ def main():
         with open(fichier, encoding="utf-8") as f:
             for r in json.load(f)["hotels"]:
                 h = {
-                    "id": creneau(r["n"]),
+                    "id": r.get("id") or creneau(r["n"]),  # « id » : deux hôtels du même nom
                     "n": r["n"],
                     "m": marque,
                     "e": r.get("e", OUVERT),
