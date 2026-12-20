@@ -1,0 +1,1964 @@
+{
+"source": "hilton.com « Curio Hotel Locations », 20/12/2026 : 242 adresses sur 13 pages ; positions dans la fiche de chaque hôtel. Écarté : Sunsuites Villas at Sunseeker Resort (même endroit que Sunseeker Resort). « Coming Soon » = en construction (année si Hilton donne une date). Noms sans « , Curio Collection by Hilton ». Pas d'e-mail ni d'années (règle Hilton).",
+"hotels": [
+{
+"n": "Maison Astor Paris",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.87283,
+"lon": 2.31935,
+"url": "https://www.hilton.com/fr/hotels/parahqq-maison-astor-paris/"
+},
+{
+"n": "Niepce Paris Hotel",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.83488,
+"lon": 2.31819,
+"url": "https://www.hilton.com/fr/hotels/parfrqq-niepce-paris-hotel/"
+},
+{
+"n": "Maison Heler Metz",
+"ville": "Metz",
+"pays": "FRA",
+"lat": 49.1045,
+"lon": 6.18191,
+"url": "https://www.hilton.com/fr/hotels/etzmhqq-maison-heler-metz/"
+},
+{
+"n": "Lincoln Plaza London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.49831,
+"lon": -0.0194,
+"url": "https://www.hilton.com/fr/hotels/loncuqq-lincoln-plaza-london/"
+},
+{
+"n": "The Derby London City",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51019,
+"lon": -0.08221,
+"url": "https://www.hilton.com/fr/hotels/lonerqq-the-derby-london-city/"
+},
+{
+"n": "The Gantry London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.54633,
+"lon": -0.00782,
+"url": "https://www.hilton.com/fr/hotels/longaqq-the-gantry-london/"
+},
+{
+"n": "Lost Property St Paul's London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51376,
+"lon": -0.10113,
+"url": "https://www.hilton.com/fr/hotels/lonccqq-lost-property-st-pauls-london/"
+},
+{
+"n": "Hart Shoreditch Hotel London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5249,
+"lon": -0.08146,
+"url": "https://www.hilton.com/fr/hotels/lonsdqq-hart-shoreditch-hotel-london/"
+},
+{
+"n": "The Trafalgar St. James London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.50742,
+"lon": -0.12923,
+"url": "https://www.hilton.com/fr/hotels/lontsqq-the-trafalgar-st-james-london/"
+},
+{
+"n": "100 Queen's Gate Hotel London Kensington",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.49249,
+"lon": -0.17863,
+"url": "https://www.hilton.com/fr/hotels/lonlkqq-100-queens-gate-hotel-london-kensington/"
+},
+{
+"n": "The BoTree London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51576,
+"lon": -0.14894,
+"url": "https://www.hilton.com/fr/hotels/lonbtqq-the-botree-london/"
+},
+{
+"n": "Haven Hotel Rotterdam",
+"ville": "Rotterdam",
+"pays": "NLD",
+"lat": 51.91346,
+"lon": 4.48237,
+"url": "https://www.hilton.com/fr/hotels/rtmccqq-haven-hotel-rotterdam/"
+},
+{
+"n": "Wasserturm Hotel Cologne",
+"ville": "Cologne",
+"pays": "DEU",
+"lat": 50.9316,
+"lon": 6.95132,
+"url": "https://www.hilton.com/fr/hotels/cgnwtqq-wasserturm-hotel-cologne/"
+},
+{
+"n": "The Fellows House Cambridge",
+"ville": "Cambridge",
+"pays": "GBR",
+"lat": 52.21651,
+"lon": 0.1259,
+"url": "https://www.hilton.com/fr/hotels/stncaqq-the-fellows-house-cambridge/"
+},
+{
+"n": "Waldhaus Flims Grand Resort & Spa",
+"ville": "Flims",
+"pays": "CHE",
+"lat": 46.82662,
+"lon": 9.28621,
+"url": "https://www.hilton.com/fr/hotels/zrhwfqq-waldhaus-flims-grand-resort-and-spa/",
+"e": "chantier"
+},
+{
+"n": "Grand Hotel Villa Torretta Milan Sesto",
+"ville": "Sesto San Giovanni",
+"pays": "ITA",
+"lat": 45.53116,
+"lon": 9.21736,
+"url": "https://www.hilton.com/fr/hotels/miltoqq-grand-hotel-villa-torretta-milan-sesto/"
+},
+{
+"n": "Marina Baie des Anges Hotel",
+"ville": "Villeneuve-Loubet",
+"pays": "FRA",
+"lat": 43.63393,
+"lon": 7.13873,
+"url": "https://www.hilton.com/fr/hotels/ncevmqq-marina-baie-des-anges-hotel/"
+},
+{
+"n": "Columbus Hotel Monte-Carlo",
+"ville": "Monaco",
+"pays": "MCO",
+"lat": 43.72738,
+"lon": 7.42,
+"url": "https://www.hilton.com/fr/hotels/ncecoqq-columbus-hotel-monte-carlo/"
+},
+{
+"n": "Grand Hotel des Sablettes Plage",
+"ville": "La Seyne-sur-Mer",
+"pays": "FRA",
+"lat": 43.07877,
+"lon": 5.89161,
+"url": "https://www.hilton.com/fr/hotels/tlnspqq-grand-hotel-des-sablettes-plage/"
+},
+{
+"n": "Hotel Palacio Bellas Artes San Sebastián",
+"ville": "San Sebastián",
+"pays": "ESP",
+"lat": 43.31399,
+"lon": -1.98024,
+"url": "https://www.hilton.com/fr/hotels/easmtqq-hotel-palacio-bellas-artes-san-sebastian/"
+},
+{
+"n": "Grand Hotel Savoia Genova",
+"ville": "Genoa",
+"pays": "ITA",
+"lat": 44.41711,
+"lon": 8.92313,
+"url": "https://www.hilton.com/fr/hotels/goasaqq-grand-hotel-savoia-genova/"
+},
+{
+"n": "Le Hameau des Pesquiers Ecolodge & Spa",
+"ville": "Hyères",
+"pays": "FRA",
+"lat": 43.06799,
+"lon": 6.14846,
+"url": "https://www.hilton.com/fr/hotels/tlnleqq-le-hameau-des-pesquiers-ecolodge/"
+},
+{
+"n": "The Morrison Dublin",
+"ville": "Dublin",
+"pays": "IRL",
+"lat": 53.34664,
+"lon": -6.26598,
+"url": "https://www.hilton.com/fr/hotels/dubtmqq-the-morrison-dublin/"
+},
+{
+"n": "Alexandra Barcelona Hotel",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.39322,
+"lon": 2.16146,
+"url": "https://www.hilton.com/fr/hotels/bcnmaqq-alexandra-barcelona-hotel/"
+},
+{
+"n": "The Caledonian Edinburgh",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.94949,
+"lon": -3.20714,
+"url": "https://www.hilton.com/fr/hotels/ednchqq-the-caledonian-edinburgh/"
+},
+{
+"n": "Anglo American Hotel Florence",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.77519,
+"lon": 11.24085,
+"url": "https://www.hilton.com/fr/hotels/flrorqq-anglo-american-hotel-florence/"
+},
+{
+"n": "Keight Hotel Opatija",
+"ville": "Opatija",
+"pays": "HRV",
+"lat": 45.33335,
+"lon": 14.30187,
+"url": "https://www.hilton.com/fr/hotels/zagopqq-keight-hotel-opatija/"
+},
+{
+"n": "Mangia's Santa Teresa Sardinia",
+"ville": "Santa Teresa Gallura",
+"pays": "ITA",
+"lat": 41.22196,
+"lon": 9.16674,
+"url": "https://www.hilton.com/fr/hotels/olbccqq-mangias-santa-teresa-sardinia/"
+},
+{
+"n": "Hotel Astoria Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.20471,
+"lon": 16.37026,
+"url": "https://www.hilton.com/fr/hotels/vieasqq-hotel-astoria-vienna/"
+},
+{
+"n": "Sulia House Porto Rotondo",
+"ville": "Porto Rotondo",
+"pays": "ITA",
+"lat": 41.00678,
+"lon": 9.53539,
+"url": "https://www.hilton.com/fr/hotels/olbprqq-sulia-house-porto-rotondo/"
+},
+{
+"n": "Hotel Pinar Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.4825,
+"lon": -3.67065,
+"url": "https://www.hilton.com/fr/hotels/madppqq-hotel-pinar-madrid/"
+},
+{
+"n": "Hotel Montera Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.41967,
+"lon": -3.70197,
+"url": "https://www.hilton.com/fr/hotels/mademqq-hotel-montera-madrid/"
+},
+{
+"n": "Cuber House Valencia",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.46393,
+"lon": -0.33353,
+"url": "https://www.hilton.com/fr/hotels/vlcchqq-cuber-house-valencia/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Cala San Miguel Ibiza Resort",
+"ville": "Ibiza",
+"pays": "ESP",
+"lat": 39.08028,
+"lon": 1.44148,
+"url": "https://www.hilton.com/fr/hotels/ibzseqq-cala-san-miguel-ibiza-resort/"
+},
+{
+"n": "Aleph Rome Hotel",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.90533,
+"lon": 12.49001,
+"url": "https://www.hilton.com/fr/hotels/fcoahqq-aleph-rome-hotel/"
+},
+{
+"n": "Hotel Preko Resort Ugljan Island",
+"ville": "Preko",
+"pays": "HRV",
+"lat": 44.0804,
+"lon": 15.18821,
+"url": "https://www.hilton.com/fr/hotels/zaddyqq-hotel-preko-resort-ugljan-island/"
+},
+{
+"n": "Casa Alberola Alicante",
+"ville": "Alicante",
+"pays": "ESP",
+"lat": 38.34224,
+"lon": -0.4866,
+"url": "https://www.hilton.com/fr/hotels/alccaqq-casa-alberola-alicante/"
+},
+{
+"n": "Cenica Porto Hotel",
+"ville": "Porto",
+"pays": "PRT",
+"lat": 41.15369,
+"lon": -8.60808,
+"url": "https://www.hilton.com/fr/hotels/opopoqq-cenica-porto-hotel/"
+},
+{
+"n": "Boeira Garden Hotel Porto Gaia",
+"ville": "Porto",
+"pays": "PRT",
+"lat": 41.12798,
+"lon": -8.61257,
+"url": "https://www.hilton.com/fr/hotels/opobgqq-boeira-garden-hotel-porto-gaia/"
+},
+{
+"n": "Baia di Chia Resort Sardinia",
+"ville": "Domus de Maria",
+"pays": "ITA",
+"lat": 38.89564,
+"lon": 8.87039,
+"url": "https://www.hilton.com/fr/hotels/olbbrqq-baia-di-chia-resort-sardinia/"
+},
+{
+"n": "Palacio de Godoy Caceres",
+"ville": "Cáceres",
+"pays": "ESP",
+"lat": 39.47603,
+"lon": -6.36969,
+"url": "https://www.hilton.com/fr/hotels/bjzpgqq-palacio-de-godoy-caceres/"
+},
+{
+"n": "Hotel Saski Krakow",
+"ville": "Krakow",
+"pays": "POL",
+"lat": 50.06327,
+"lon": 19.93738,
+"url": "https://www.hilton.com/fr/hotels/krkshqq-hotel-saski-krakow/"
+},
+{
+"n": "De Bonart Naples",
+"ville": "Naples",
+"pays": "ITA",
+"lat": 40.83695,
+"lon": 14.2297,
+"url": "https://www.hilton.com/fr/hotels/napbnqq-de-bonart-naples/"
+},
+{
+"n": "Majestic Palace Sorrento",
+"ville": "Sant’Agnello",
+"pays": "ITA",
+"lat": 40.63176,
+"lon": 14.39331,
+"url": "https://www.hilton.com/fr/hotels/napmpqq-majestic-palace-sorrento/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DUO Hotel Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.70878,
+"lon": -9.1493,
+"url": "https://www.hilton.com/fr/hotels/lisboqq-duo-hotel-lisbon/"
+},
+{
+"n": "The Emerald House Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.70481,
+"lon": -9.16203,
+"url": "https://www.hilton.com/fr/hotels/lisemqq-the-emerald-house-lisbon/"
+},
+{
+"n": "Tresor Le Palais Timisoara",
+"ville": "Timișoara",
+"pays": "ROU",
+"lat": 45.76267,
+"lon": 21.27487,
+"url": "https://www.hilton.com/fr/hotels/tsrplqq-tresor-le-palais-timisoara/"
+},
+{
+"n": "Legacy Hotel Cascais",
+"ville": "Cascais",
+"pays": "PRT",
+"lat": 38.70081,
+"lon": -9.42616,
+"url": "https://www.hilton.com/fr/hotels/lctlhqq-legacy-hotel-cascais/"
+},
+{
+"n": "Higueron Hotel Malaga",
+"ville": "Fuengirola",
+"pays": "ESP",
+"lat": 36.58055,
+"lon": -4.59552,
+"url": "https://www.hilton.com/fr/hotels/agprhqq-higueron-hotel-malaga/"
+},
+{
+"n": "Casa de Sada Algarve Beach Resort",
+"ville": "Armação de Pêra",
+"pays": "PRT",
+"lat": 37.10216,
+"lon": -8.36662,
+"url": "https://www.hilton.com/fr/hotels/faonsqq-casa-de-sada-beach-resort/"
+},
+{
+"n": "Picciolo Etna Golf Resort & Spa",
+"ville": "Castiglione di Sicilia",
+"pays": "ITA",
+"lat": 37.85492,
+"lon": 15.10247,
+"url": "https://www.hilton.com/fr/hotels/ctasiqq-piccolo-etna-golf-resort-and-spa/"
+},
+{
+"n": "Grand Hotel Vilnius",
+"ville": "Vilnius",
+"pays": "LTU",
+"lat": 54.68486,
+"lon": 25.28569,
+"url": "https://www.hilton.com/fr/hotels/vnodeqq-grand-hotel-vilnius/"
+},
+{
+"n": "The Basilian Minsk",
+"ville": "Minsk",
+"pays": "BLR",
+"lat": 53.9082,
+"lon": 27.55945,
+"url": "https://www.hilton.com/fr/hotels/msqcuqq-the-basilian-minsk/"
+},
+{
+"n": "Dor Bucharest",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.42961,
+"lon": 26.10135,
+"url": "https://www.hilton.com/fr/hotels/buhroqq-dor-bucharest/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Isla Brown Corinthia Resort & Spa",
+"ville": "Agioi Theodoroi",
+"pays": "GRC",
+"lat": 37.93194,
+"lon": 23.1462,
+"url": "https://www.hilton.com/fr/hotels/athibqq-isla-brown-corinthia-resort-and-spa/"
+},
+{
+"n": "Adia Aluma Athens",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.98287,
+"lon": 23.72684,
+"url": "https://www.hilton.com/fr/hotels/athadqq-adia-aluma-athens/"
+},
+{
+"n": "Skald Akureyri",
+"ville": "Akureyri",
+"pays": "ISL",
+"lat": 65.67889,
+"lon": -18.08914,
+"url": "https://www.hilton.com/fr/hotels/aeyyaqq-skald-akureyri/"
+},
+{
+"n": "Reykjavik Konsulat Hotel",
+"ville": "Reykjavík",
+"pays": "ISL",
+"lat": 64.14802,
+"lon": -21.93736,
+"url": "https://www.hilton.com/fr/hotels/rekcuqq-reykjavik-konsulat-hotel/"
+},
+{
+"n": "Iceland Parliament Hotel",
+"ville": "Reykjavík",
+"pays": "ISL",
+"lat": 64.14729,
+"lon": -21.94106,
+"url": "https://www.hilton.com/fr/hotels/rekpsqq-iceland-parliament-hotel/"
+},
+{
+"n": "Semeli Coast Mykonos",
+"ville": "Mykonos",
+"pays": "GRC",
+"lat": 37.47312,
+"lon": 25.42871,
+"url": "https://www.hilton.com/fr/hotels/jmkmbqq-semeli-coast-mykonos/"
+},
+{
+"n": "Les Temps Istanbul Karakoy",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.0237,
+"lon": 28.97372,
+"url": "https://www.hilton.com/fr/hotels/istayqq-les-temps-istanbul-karakoy/"
+},
+{
+"n": "Porta Chiara Hotel Istanbul Karakoy",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.0242,
+"lon": 28.97952,
+"url": "https://www.hilton.com/fr/hotels/istrcqq-porta-chiara-hotel-istanbul-karakoy/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Hagia Sofia Mansions Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.0067,
+"lon": 28.97902,
+"url": "https://www.hilton.com/fr/hotels/isthsqq-hagia-sofia-mansions-istanbul/"
+},
+{
+"n": "Altunizade Suites Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.02566,
+"lon": 29.04389,
+"url": "https://www.hilton.com/fr/hotels/isterqq-altunizade-suites-istanbul/"
+},
+{
+"n": "Aulus Chania Resort All-Inclusive",
+"ville": "Chania",
+"pays": "GRC",
+"lat": 35.58492,
+"lon": 24.07527,
+"url": "https://www.hilton.com/fr/hotels/heribqq-aulus-chania-resort-all-inclusive/"
+},
+{
+"n": "Sea Breeze Santorini Beach Resort",
+"ville": "Santorini",
+"pays": "GRC",
+"lat": 36.33352,
+"lon": 25.44415,
+"url": "https://www.hilton.com/fr/hotels/jtrsbqq-sea-breeze-santorini-beach-resort/"
+},
+{
+"n": "Amira Resort Crete",
+"ville": "Rethymno",
+"pays": "GRC",
+"lat": 35.37477,
+"lon": 24.55345,
+"url": "https://www.hilton.com/fr/hotels/herarqq-amira-resort-crete/"
+},
+{
+"n": "The Royal Senses Resort & Spa Crete",
+"ville": "Panormo",
+"pays": "GRC",
+"lat": 35.417,
+"lon": 24.65976,
+"url": "https://www.hilton.com/fr/hotels/herrsqq-the-royal-senses-resort-and-spa-crete/"
+},
+{
+"n": "The Bo Vue Hotel Bodrum",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.15023,
+"lon": 27.36413,
+"url": "https://www.hilton.com/fr/hotels/bjvqqqq-the-bo-vue-hotel-bodrum/"
+},
+{
+"n": "Domes Aulus Elounda All-Inclusive Resort",
+"ville": "Elounda",
+"pays": "GRC",
+"lat": 35.27774,
+"lon": 25.72331,
+"url": "https://www.hilton.com/fr/hotels/herbsqq-domes-aulus-elounda-resort-all-inclusive/"
+},
+{
+"n": "Numo Ierapetra Beach Resort Crete",
+"ville": "Ierapetra",
+"pays": "GRC",
+"lat": 35.00095,
+"lon": 25.79752,
+"url": "https://www.hilton.com/fr/hotels/herniqq-numo-ierapetra-beach-resort-crete/"
+},
+{
+"n": "Chekhoff Hotel Moscow",
+"ville": "Moscow",
+"pays": "RUS",
+"lat": 55.76892,
+"lon": 37.60549,
+"url": "https://www.hilton.com/fr/hotels/mowchqq-chekhoff-hotel-moscow/"
+},
+{
+"n": "Aulus Lindos Rhodes Resort All-Inclusive",
+"ville": "Lindos",
+"pays": "GRC",
+"lat": 36.06663,
+"lon": 27.99151,
+"url": "https://www.hilton.com/fr/hotels/rholiqq-aulus-lindos-rhodes-resort-all-inclusive/"
+},
+{
+"n": "Elika Cave Suites Cappadocia",
+"ville": "Cappadocia",
+"pays": "TUR",
+"lat": 38.6209,
+"lon": 34.86449,
+"url": "https://www.hilton.com/fr/hotels/navecqq-elika-cave-suites-cappadocia/"
+},
+{
+"n": "Excelsior Hotel & Spa Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.39202,
+"lon": 49.86842,
+"url": "https://www.hilton.com/fr/hotels/gydehqq-excelsior-hotel-and-spa-baku/",
+"e": "chantier",
+"a": 2026
+},
+{
+"n": "The Hotel Galleria Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.55199,
+"lon": 39.16297,
+"url": "https://www.hilton.com/fr/hotels/jedgaqq-the-hotel-galleria-jeddah/"
+},
+{
+"n": "Legend Hotel Lagos Airport",
+"ville": "Lagos",
+"pays": "NGA",
+"lat": 6.57323,
+"lon": 3.32446,
+"url": "https://www.hilton.com/fr/hotels/loslhqq-legend-hotel-lagos-airport/"
+},
+{
+"n": "AlRayyan Hotel Doha",
+"ville": "Al Rayyan",
+"pays": "QAT",
+"lat": 25.325,
+"lon": 51.35132,
+"url": "https://www.hilton.com/fr/hotels/dohmoqq-alrayyan-hotel-doha/"
+},
+{
+"n": "Aleph Doha Residences",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.327,
+"lon": 51.53497,
+"url": "https://www.hilton.com/fr/hotels/doharqq-aleph-doha-residences/"
+},
+{
+"n": "Anor and Saffron Tashkent",
+"ville": "Tashkent",
+"pays": "UZB",
+"lat": 41.27595,
+"lon": 69.26388,
+"url": "https://www.hilton.com/fr/hotels/tasttqq-anor-and-saffron-tashkent/"
+},
+{
+"n": "Royal Rose Hotel Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.49322,
+"lon": 54.37288,
+"url": "https://www.hilton.com/fr/hotels/auhrrqq-royal-rose-abu-dhabi/"
+},
+{
+"n": "Al Seef Heritage Hotel Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.26393,
+"lon": 55.30511,
+"url": "https://www.hilton.com/fr/hotels/dxbasqq-al-seef-heritage-hotel-dubai/"
+},
+{
+"n": "V Hotel Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.18443,
+"lon": 55.25453,
+"url": "https://www.hilton.com/fr/hotels/dxbvhqq-v-hotel-dubai/"
+},
+{
+"n": "Mallside Hotel Dubai Hills",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.09959,
+"lon": 55.24177,
+"url": "https://www.hilton.com/fr/hotels/dxbzxqq-mallside-hotel-dubai-hills/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The WB Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.48946,
+"lon": 54.59792,
+"url": "https://www.hilton.com/fr/hotels/auhwbqq-the-wb-abu-dhabi-hotel/"
+},
+{
+"n": "Vogue Hotel Montreal Downtown",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.49854,
+"lon": -73.5757,
+"url": "https://www.hilton.com/fr/hotels/yulmqqq-vogue-hotel-montreal-downtown/"
+},
+{
+"n": "Pennyweight Hotel Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.36417,
+"lon": -71.06145,
+"url": "https://www.hilton.com/fr/hotels/bosdoqq-pennyweight-hotel-boston/"
+},
+{
+"n": "Strider Hotel Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.35716,
+"lon": -71.14173,
+"url": "https://www.hilton.com/fr/hotels/bosscqq-strider-hotel-boston/",
+"e": "chantier"
+},
+{
+"n": "Hotel Champlain Burlington",
+"ville": "Burlington",
+"pays": "USA",
+"lat": 44.47787,
+"lon": -73.21806,
+"url": "https://www.hilton.com/fr/hotels/bttvtqq-hotel-champlain-burlington/"
+},
+{
+"n": "Hotel Saranac",
+"ville": "Saranac Lake",
+"pays": "USA",
+"lat": 44.32695,
+"lon": -74.13051,
+"url": "https://www.hilton.com/fr/hotels/slksnqq-hotel-saranac/"
+},
+{
+"n": "Madison Beach Hotel",
+"ville": "Madison",
+"pays": "USA",
+"lat": 41.27082,
+"lon": -72.60862,
+"url": "https://www.hilton.com/fr/hotels/mpecuqq-madison-beach-hotel/"
+},
+{
+"n": "Martinique New York on Broadway",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.74832,
+"lon": -73.98794,
+"url": "https://www.hilton.com/fr/hotels/nyccuqq-martinique-new-york-on-broadway/"
+},
+{
+"n": "Skaneateles Fields Resort & Spa",
+"ville": "Skaneateles",
+"pays": "USA",
+"lat": 42.97368,
+"lon": -76.43121,
+"url": "https://www.hilton.com/fr/hotels/syrslqq-skaneateles-fields-resort-and-spa/"
+},
+{
+"n": "The Logan Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.95658,
+"lon": -75.16936,
+"url": "https://www.hilton.com/fr/hotels/phlqqqq-the-logan-philadelphia/"
+},
+{
+"n": "Live Casino & Hotel Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.90977,
+"lon": -75.16483,
+"url": "https://www.hilton.com/fr/hotels/phlbbqq-live-casino-and-hotel-philadelphia/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Revery Toronto Downtown",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.64705,
+"lon": -79.39292,
+"url": "https://www.hilton.com/fr/hotels/yyzdtqq-revery-toronto-downtown/"
+},
+{
+"n": "Live Casino & Hotel Maryland",
+"ville": "Hanover",
+"pays": "USA",
+"lat": 39.15651,
+"lon": -76.72759,
+"url": "https://www.hilton.com/fr/hotels/bwihhqq-live-casino-and-hotel-maryland/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The Morrow Washington DC",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.9063,
+"lon": -77.00239,
+"url": "https://www.hilton.com/fr/hotels/dcanoqq-the-morrow-washington-dc/"
+},
+{
+"n": "Hotel Heron Alexandria Old Town",
+"ville": "Alexandria",
+"pays": "USA",
+"lat": 38.80405,
+"lon": -77.0468,
+"url": "https://www.hilton.com/fr/hotels/dcahhqq-hotel-heron-alexandria-old-town/"
+},
+{
+"n": "Joinery Hotel Pittsburgh",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.43754,
+"lon": -79.99887,
+"url": "https://www.hilton.com/fr/hotels/pitktqq-joinery-hotel-pittsburgh/"
+},
+{
+"n": "Daxton Hotel Birmingham",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 42.5448,
+"lon": -83.21284,
+"url": "https://www.hilton.com/fr/hotels/dtwdxqq-daxton-hotel-birmingham/"
+},
+{
+"n": "The Godfrey Detroit",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.33123,
+"lon": -83.06532,
+"url": "https://www.hilton.com/fr/hotels/dtwktqq-the-godfrey-detroit/"
+},
+{
+"n": "The Virginian Lynchburg",
+"ville": "Lynchburg",
+"pays": "USA",
+"lat": 37.41542,
+"lon": -79.14406,
+"url": "https://www.hilton.com/fr/hotels/lyhcuqq-the-virginian-lynchburg/"
+},
+{
+"n": "Amway Grand Plaza",
+"ville": "Grand Rapids",
+"pays": "USA",
+"lat": 42.9668,
+"lon": -85.67235,
+"url": "https://www.hilton.com/fr/hotels/grrqqqq-amway-grand-plaza/"
+},
+{
+"n": "The Hotel Roanoke & Conference Center",
+"ville": "Roanoke",
+"pays": "USA",
+"lat": 37.27442,
+"lon": -79.93951,
+"url": "https://www.hilton.com/fr/hotels/roacuqq-the-hotel-roanoke-and-conference-center/"
+},
+{
+"n": "Kwetu Nairobi",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.242,
+"lon": 36.79159,
+"url": "https://www.hilton.com/fr/hotels/nboknqq-kwetu-nairobi/"
+},
+{
+"n": "Oberlin Hotel Raleigh",
+"ville": "Raleigh",
+"pays": "USA",
+"lat": 35.79174,
+"lon": -78.65976,
+"url": "https://www.hilton.com/fr/hotels/rduobqq-oberlin-hotel-raleigh/"
+},
+{
+"n": "Sable at Navy Pier Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.89181,
+"lon": -87.60358,
+"url": "https://www.hilton.com/fr/hotels/chipiqq-sable-at-navy-pier-chicago/"
+},
+{
+"n": "LondonHouse Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.88804,
+"lon": -87.62504,
+"url": "https://www.hilton.com/fr/hotels/chilhqq-londonhouse-chicago/"
+},
+{
+"n": "The Cincinnatian Hotel",
+"ville": "Cincinnati",
+"pays": "USA",
+"lat": 39.10254,
+"lon": -84.51385,
+"url": "https://www.hilton.com/fr/hotels/cvgccqq-the-cincinnatian-hotel/"
+},
+{
+"n": "The Beckworth Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.22635,
+"lon": -80.84498,
+"url": "https://www.hilton.com/fr/hotels/clttsqq-the-beckworth-charlotte/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The Campbell House Lexington",
+"ville": "Lexington",
+"pays": "USA",
+"lat": 38.03453,
+"lon": -84.52456,
+"url": "https://www.hilton.com/fr/hotels/lexqqqq-the-campbell-house-lexington/"
+},
+{
+"n": "Koi Resort Saint Kitts",
+"ville": "Basseterre",
+"pays": "KNA",
+"lat": 17.30842,
+"lon": -62.69312,
+"url": "https://www.hilton.com/fr/hotels/skbkrqq-koi-resort-saint-kitts/"
+},
+{
+"n": "The Marquette Hotel",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.97613,
+"lon": -93.27144,
+"url": "https://www.hilton.com/fr/hotels/mspcuqq-the-marquette-hotel/"
+},
+{
+"n": "The Foundry Hotel Asheville",
+"ville": "Asheville",
+"pays": "USA",
+"lat": 35.59343,
+"lon": -82.55004,
+"url": "https://www.hilton.com/fr/hotels/avlcuqq-the-foundry-hotel-asheville/"
+},
+{
+"n": "Hotel Bourre Bonne Louisville",
+"ville": "Louisville",
+"pays": "USA",
+"lat": 38.255,
+"lon": -85.75318,
+"url": "https://www.hilton.com/fr/hotels/sdfstqq-hotel-bourre-bonne-louisville/"
+},
+{
+"n": "Mills House Charleston",
+"ville": "Charleston",
+"pays": "USA",
+"lat": 32.77797,
+"lon": -79.93135,
+"url": "https://www.hilton.com/fr/hotels/chsonqq-mills-house-charleston/"
+},
+{
+"n": "Harbor Club St. Lucia",
+"ville": "Gros Islet",
+"pays": "LCA",
+"lat": 14.07304,
+"lon": -60.94767,
+"url": "https://www.hilton.com/fr/hotels/sluhcqq-harbor-club-st-lucia/"
+},
+{
+"n": "The Partridge Inn Augusta",
+"ville": "Augusta",
+"pays": "USA",
+"lat": 33.47532,
+"lon": -82.01006,
+"url": "https://www.hilton.com/fr/hotels/agscuqq-the-partridge-inn-augusta/"
+},
+{
+"n": "Palacio Provincial San Juan",
+"ville": "San Juan",
+"pays": "PRI",
+"lat": 18.46536,
+"lon": -66.11767,
+"url": "https://www.hilton.com/fr/hotels/sjuppqq-palacio-provincial-san-juan/"
+},
+{
+"n": "The Drayton Hotel Savannah",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.08039,
+"lon": -81.09032,
+"url": "https://www.hilton.com/fr/hotels/savemqq-the-drayton-hotel-savannah/"
+},
+{
+"n": "The Chattanoogan Hotel",
+"ville": "Chattanooga",
+"pays": "USA",
+"lat": 35.04084,
+"lon": -85.31019,
+"url": "https://www.hilton.com/fr/hotels/chabsqq-the-chattanoogan-hotel/"
+},
+{
+"n": "The Hamilton Alpharetta",
+"ville": "Alpharetta",
+"pays": "USA",
+"lat": 34.07594,
+"lon": -84.29531,
+"url": "https://www.hilton.com/fr/hotels/atlctqq-the-hamilton-alpharetta/"
+},
+{
+"n": "Hotel Fraye Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.15158,
+"lon": -86.7963,
+"url": "https://www.hilton.com/fr/hotels/bnamoqq-hotel-fraye-nashville-midtown/"
+},
+{
+"n": "The Starling Atlanta Midtown",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.78702,
+"lon": -84.38139,
+"url": "https://www.hilton.com/fr/hotels/atltwqq-the-starling-atlanta-midtown/"
+},
+{
+"n": "Cloudland at McLemore Resort Lookout Mountain",
+"ville": "Rising Fawn",
+"pays": "USA",
+"lat": 34.73843,
+"lon": -85.44586,
+"url": "https://www.hilton.com/fr/hotels/atlokqq-cloudland-at-mclemore-resort-lookout-mountain/"
+},
+{
+"n": "The Candler Hotel Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.75693,
+"lon": -84.38764,
+"url": "https://www.hilton.com/fr/hotels/atlcdqq-the-candler-hotel-atlanta/"
+},
+{
+"n": "The Harpeth Franklin Downtown",
+"ville": "Franklin",
+"pays": "USA",
+"lat": 35.92672,
+"lon": -86.86732,
+"url": "https://www.hilton.com/fr/hotels/bnasqqq-the-harpeth-franklin-downtown/"
+},
+{
+"n": "Hotel Fort Des Moines",
+"ville": "Des Moines",
+"pays": "USA",
+"lat": 41.58465,
+"lon": -93.62957,
+"url": "https://www.hilton.com/fr/hotels/dsmcuqq-hotel-fort-des-moines/"
+},
+{
+"n": "St. Louis Union Station Hotel",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.62935,
+"lon": -90.20727,
+"url": "https://www.hilton.com/fr/hotels/stlcuqq-st-louis-union-station-hotel/"
+},
+{
+"n": "Zemi Miches Punta Cana All-Inclusive Resort",
+"ville": "Miches",
+"pays": "DOM",
+"lat": 19.00541,
+"lon": -69.00386,
+"url": "https://www.hilton.com/fr/hotels/pujmiqq-zemi-miches-all-inclusive-resort/"
+},
+{
+"n": "106 Jefferson Huntsville",
+"ville": "Huntsville",
+"pays": "USA",
+"lat": 34.73076,
+"lon": -86.58639,
+"url": "https://www.hilton.com/fr/hotels/hsvhuqq-106-jefferson-huntsville/"
+},
+{
+"n": "Hotel Santiago",
+"ville": "Santiago de los Caballeros",
+"pays": "DOM",
+"lat": 19.45847,
+"lon": -70.6837,
+"url": "https://www.hilton.com/fr/hotels/stisaqq-hotel-santiago/"
+},
+{
+"n": "The Peregrine Omaha Downtown",
+"ville": "Omaha",
+"pays": "USA",
+"lat": 41.25837,
+"lon": -95.93951,
+"url": "https://www.hilton.com/fr/hotels/omaneqq-the-peregrine-omaha-downtown/"
+},
+{
+"n": "Redmont Hotel Birmingham",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 33.51872,
+"lon": -86.8063,
+"url": "https://www.hilton.com/fr/hotels/bhmcuqq-redmont-hotel-birmingham/"
+},
+{
+"n": "Valley Hotel Homewood Birmingham",
+"ville": "Homewood",
+"pays": "USA",
+"lat": 33.48153,
+"lon": -86.79155,
+"url": "https://www.hilton.com/fr/hotels/bhmrmqq-valley-hotel-homewood-birmingham/"
+},
+{
+"n": "Evermore Orlando Resort",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.40591,
+"lon": -81.52835,
+"url": "https://www.hilton.com/fr/hotels/orlemqq-evermore-orlando-resort/"
+},
+{
+"n": "The Singer Oceanfront Resort",
+"ville": "Riviera Beach",
+"pays": "USA",
+"lat": 26.7911,
+"lon": -80.0344,
+"url": "https://www.hilton.com/fr/hotels/pbisiqq-the-singer-oceanfront-resort/"
+},
+{
+"n": "Hotel Phillips Kansas City",
+"ville": "Kansas City",
+"pays": "USA",
+"lat": 39.1001,
+"lon": -94.58468,
+"url": "https://www.hilton.com/fr/hotels/mkccuqq-hotel-phillips-kansas-city/"
+},
+{
+"n": "The Ray Hotel Delray Beach",
+"ville": "Delray Beach",
+"pays": "USA",
+"lat": 26.46583,
+"lon": -80.07104,
+"url": "https://www.hilton.com/fr/hotels/pbitrqq-the-ray-hotel-delray-beach/"
+},
+{
+"n": "Waterstone Resort & Marina Boca Raton",
+"ville": "Boca Raton",
+"pays": "USA",
+"lat": 26.33897,
+"lon": -80.07335,
+"url": "https://www.hilton.com/fr/hotels/bctbuqq-waterstone-resort-and-marina-boca-raton/"
+},
+{
+"n": "The Central Station Memphis",
+"ville": "Memphis",
+"pays": "USA",
+"lat": 35.13243,
+"lon": -90.0592,
+"url": "https://www.hilton.com/fr/hotels/memcuqq-the-central-station-memphis/"
+},
+{
+"n": "Hotel Maren Fort Lauderdale Beach",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.11579,
+"lon": -80.10516,
+"url": "https://www.hilton.com/fr/hotels/fllucqq-hotel-maren-fort-lauderdale-beach/"
+},
+{
+"n": "The Sunny Miami Sunny Isles Beach",
+"ville": "Sunny Isles Beach",
+"pays": "USA",
+"lat": 25.93069,
+"lon": -80.1215,
+"url": "https://www.hilton.com/fr/hotels/miaibqq-the-sunny-miami-sunny-isles-beach/"
+},
+{
+"n": "Hotel Cala Tampa",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.94627,
+"lon": -82.45932,
+"url": "https://www.hilton.com/fr/hotels/tparwqq-hotel-cala-tampa/"
+},
+{
+"n": "Gale South Beach",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.79218,
+"lon": -80.12997,
+"url": "https://www.hilton.com/fr/hotels/miagsqq-gale-south-beach/"
+},
+{
+"n": "THesis Hotel Miami Coral Gables",
+"ville": "Coral Gables",
+"pays": "USA",
+"lat": 25.71241,
+"lon": -80.27844,
+"url": "https://www.hilton.com/fr/hotels/mialtqq-thesis-hotel-miami-coral-gables/"
+},
+{
+"n": "The Hiatus Clearwater Beach",
+"ville": "Clearwater Beach",
+"pays": "USA",
+"lat": 27.97147,
+"lon": -82.8292,
+"url": "https://www.hilton.com/fr/hotels/tparkqq-the-hiatus-clearwater-beach/"
+},
+{
+"n": "Sunseeker Resort Florida Gulf Coast",
+"ville": "Punta Gorda",
+"pays": "USA",
+"lat": 26.95813,
+"lon": -82.06738,
+"url": "https://www.hilton.com/fr/hotels/pgdchqq-sunseeker-resort-florida-gulf-coast/"
+},
+{
+"n": "Hotel Alex Johnson Rapid City",
+"ville": "Rapid City",
+"pays": "USA",
+"lat": 44.08039,
+"lon": -103.22748,
+"url": "https://www.hilton.com/fr/hotels/rapssqq-hotel-alex-johnson-rapid-city/"
+},
+{
+"n": "Baker's Cay Resort Key Largo",
+"ville": "Key Largo",
+"pays": "USA",
+"lat": 25.06614,
+"lon": -80.47159,
+"url": "https://www.hilton.com/fr/hotels/kylcuqq-bakers-cay-resort-key-largo/"
+},
+{
+"n": "Faro Blanco Resort Marathon Florida Keys",
+"ville": "Marathon",
+"pays": "USA",
+"lat": 24.70976,
+"lon": -81.10496,
+"url": "https://www.hilton.com/fr/hotels/mthfbqq-faro-blanco-resort-marathon-florida-keys/"
+},
+{
+"n": "Casa Marina Key West",
+"ville": "Key West",
+"pays": "USA",
+"lat": 24.54883,
+"lon": -81.79026,
+"url": "https://www.hilton.com/fr/hotels/eywcmqq-casa-marina-key-west/"
+},
+{
+"n": "The Reach Key West",
+"ville": "Key West",
+"pays": "USA",
+"lat": 24.5475,
+"lon": -81.79395,
+"url": "https://www.hilton.com/fr/hotels/eywqqqq-the-reach-key-west/"
+},
+{
+"n": "Tulsa Club Hotel",
+"ville": "Tulsa",
+"pays": "USA",
+"lat": 36.15243,
+"lon": -95.98788,
+"url": "https://www.hilton.com/fr/hotels/tultcqq-tulsa-club-hotel/"
+},
+{
+"n": "The Rif at Mangrove Beach Corendon Curacao All-Inclusive",
+"ville": "Willemstad",
+"pays": "CUW",
+"lat": 12.10862,
+"lon": -68.9453,
+"url": "https://www.hilton.com/fr/hotels/curmgqq-the-rif-at-mangrove-beach-corendon-curacao-all-inclusive/"
+},
+{
+"n": "Mangrove Beach Corendon Curacao All-Inclusive Resort",
+"ville": "Willemstad",
+"pays": "CUW",
+"lat": 12.10844,
+"lon": -68.94653,
+"url": "https://www.hilton.com/fr/hotels/curryqq-mangrove-beach-corendon-curacao-all-inclusive-resort/"
+},
+{
+"n": "The Higgins Hotel New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.94254,
+"lon": -90.06982,
+"url": "https://www.hilton.com/fr/hotels/msyrvqq-the-higgins-hotel-new-orleans/"
+},
+{
+"n": "Live Casino & Hotel Louisiana",
+"ville": "Bossier City",
+"pays": "USA",
+"lat": 32.5104,
+"lon": -93.727,
+"url": "https://www.hilton.com/fr/hotels/shvlvqq-live-casino-and-hotel-louisiana/"
+},
+{
+"n": "Colcord Hotel Oklahoma City",
+"ville": "Oklahoma City",
+"pays": "USA",
+"lat": 35.46677,
+"lon": -97.51663,
+"url": "https://www.hilton.com/fr/hotels/okcolqq-colcord-hotel-oklahoma-city/"
+},
+{
+"n": "The Art Hotel Denver",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.73583,
+"lon": -104.98778,
+"url": "https://www.hilton.com/fr/hotels/denrtqq-the-art-hotel-denver/"
+},
+{
+"n": "Slohh by Roach Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.95559,
+"lon": 77.73469,
+"url": "https://www.hilton.com/fr/hotels/blrvmqq-slohh-by-roach-bengaluru/"
+},
+{
+"n": "The Mining Exchange Colorado Springs",
+"ville": "Colorado Springs",
+"pays": "USA",
+"lat": 38.83358,
+"lon": -104.82205,
+"url": "https://www.hilton.com/fr/hotels/costzqq-the-mining-exchange-colorado-springs/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The Highland Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.83614,
+"lon": -96.77795,
+"url": "https://www.hilton.com/fr/hotels/dalcuqq-the-highland-dallas/"
+},
+{
+"n": "The Statler Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.78055,
+"lon": -96.79486,
+"url": "https://www.hilton.com/fr/hotels/dfwstqq-the-statler-dallas/"
+},
+{
+"n": "Hotel Alpenrock Breckenridge",
+"ville": "Breckenridge",
+"pays": "USA",
+"lat": 39.47599,
+"lon": -106.04986,
+"url": "https://www.hilton.com/fr/hotels/qkbbrqq-alpenrock-breckenridge/"
+},
+{
+"n": "The Chrysalis Inn & Spa Bellingham",
+"ville": "Bellingham",
+"pays": "USA",
+"lat": 48.726,
+"lon": -122.50541,
+"url": "https://www.hilton.com/fr/hotels/blittqq-the-chrysalis-inn-and-spa-bellingham/"
+},
+{
+"n": "The Charter Hotel Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.61075,
+"lon": -122.34011,
+"url": "https://www.hilton.com/fr/hotels/seacuqq-the-charter-hotel-seattle/"
+},
+{
+"n": "The Woodlands Resort",
+"ville": "The Woodlands",
+"pays": "USA",
+"lat": 30.14501,
+"lon": -95.47297,
+"url": "https://www.hilton.com/fr/hotels/iahwrqq-the-woodlands-resort/"
+},
+{
+"n": "C. Baldwin",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.75797,
+"lon": -95.3711,
+"url": "https://www.hilton.com/fr/hotels/houcuqq-c-baldwin/"
+},
+{
+"n": "Blossom Hotel Houston",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.69963,
+"lon": -95.39947,
+"url": "https://www.hilton.com/fr/hotels/houtnqq-blossom-hotel-houston/"
+},
+{
+"n": "Amare Cancun Adults Only All-Inclusive Resort",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.1447,
+"lon": -86.78231,
+"url": "https://www.hilton.com/fr/hotels/cunaaqq-amare-cancun-adults-only-all-inclusive-resort/"
+},
+{
+"n": "Hoodoo Moab",
+"ville": "Moab",
+"pays": "USA",
+"lat": 38.57439,
+"lon": -109.55439,
+"url": "https://www.hilton.com/fr/hotels/cnycuqq-hoodoo-moab/"
+},
+{
+"n": "The Benson Portland",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.52192,
+"lon": -122.6785,
+"url": "https://www.hilton.com/fr/hotels/pdxbeqq-the-benson-portland/"
+},
+{
+"n": "The Porter Portland",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.51379,
+"lon": -122.67722,
+"url": "https://www.hilton.com/fr/hotels/pdxcuqq-the-porter-portland/"
+},
+{
+"n": "Nacar Hotel Cartagena",
+"ville": "Cartagena",
+"pays": "COL",
+"lat": 10.42783,
+"lon": -75.5484,
+"url": "https://www.hilton.com/fr/hotels/ctgmaqq-nacar-hotel-cartagena/"
+},
+{
+"n": "The Fives Downtown Hotel & Residences",
+"ville": "Playa del Carmen",
+"pays": "MEX",
+"lat": 20.62403,
+"lon": -87.07551,
+"url": "https://www.hilton.com/fr/hotels/cuncuqq-the-fives-downtown-hotel-and-residences/"
+},
+{
+"n": "SAii Lagoon Maldives",
+"ville": "Malé",
+"pays": "MDV",
+"lat": 4.12025,
+"lon": 73.46819,
+"url": "https://www.hilton.com/fr/hotels/mlegsqq-saii-lagoon-maldives/"
+},
+{
+"n": "The Monarch San Antonio",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.42202,
+"lon": -98.48722,
+"url": "https://www.hilton.com/fr/hotels/satmkqq-the-monarch-san-antonio/"
+},
+{
+"n": "Hotel Andaluz Albuquerque",
+"ville": "Albuquerque",
+"pays": "USA",
+"lat": 35.08504,
+"lon": -106.64944,
+"url": "https://www.hilton.com/fr/hotels/abqanqq-hotel-andaluz-albuquerque/"
+},
+{
+"n": "Villa Mercedes Merida",
+"ville": "Mérida",
+"pays": "MEX",
+"lat": 20.98603,
+"lon": -89.62043,
+"url": "https://www.hilton.com/fr/hotels/midvmqq-villa-mercedes-merida/"
+},
+{
+"n": "The Mountain The Sea Hotel Dali",
+"ville": "Dali",
+"pays": "CHN",
+"lat": 25.78795,
+"lon": 100.11574,
+"url": "https://www.hilton.com/fr/hotels/dluttqq-the-mountain-the-sea-dali/"
+},
+{
+"n": "The Reserve Hotel Luoyang",
+"ville": "Luoyang",
+"pays": "CHN",
+"lat": 34.63407,
+"lon": 112.48032,
+"url": "https://www.hilton.com/fr/hotels/lyaqqqq-the-reserve-hotel-luoyang/"
+},
+{
+"n": "Chongqing Lijia Baiyun Lake Hotel",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.69063,
+"lon": 106.48984,
+"url": "https://www.hilton.com/fr/hotels/ckgqqqq-chongqing-lijia-baiyun-lake-hotel/"
+},
+{
+"n": "Cliffrose Springdale",
+"ville": "Springdale",
+"pays": "USA",
+"lat": 37.1972,
+"lon": -112.99166,
+"url": "https://www.hilton.com/fr/hotels/sguchqq-cliffrose-springdale/"
+},
+{
+"n": "Mahogany Bay Resort & Beach Club",
+"ville": "San Pedro Town",
+"pays": "BLZ",
+"lat": 17.89879,
+"lon": -87.98143,
+"url": "https://www.hilton.com/fr/hotels/tzambqq-mahogany-bay-resort-and-beach-club/"
+},
+{
+"n": "York Medellin",
+"ville": "Medellín",
+"pays": "COL",
+"lat": 6.1872,
+"lon": -75.57816,
+"url": "https://www.hilton.com/fr/hotels/mdeykqq-york-medellin/"
+},
+{
+"n": "Salvio Parque 93 Bogota",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.67623,
+"lon": -74.04882,
+"url": "https://www.hilton.com/fr/hotels/bogspqq-salvio-parque-93-bogota/"
+},
+{
+"n": "Indura Beach & Golf Resort",
+"ville": "Tela",
+"pays": "HND",
+"lat": 15.80361,
+"lon": -87.54195,
+"url": "https://www.hilton.com/fr/hotels/teaibqq-indura-beach-and-golf-resort/"
+},
+{
+"n": "Virgin Hotels Las Vegas",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.10879,
+"lon": -115.15376,
+"url": "https://www.hilton.com/fr/hotels/lasvgqq-virgin-hotels-las-vegas/"
+},
+{
+"n": "MS Milenium Monterrey",
+"ville": "San Pedro Garza García",
+"pays": "MEX",
+"lat": 25.65375,
+"lon": -100.33907,
+"url": "https://www.hilton.com/fr/hotels/mtymmqq-ms-milenium-monterrey/"
+},
+{
+"n": "Secan Hotel Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.06242,
+"lon": 120.14202,
+"url": "https://www.hilton.com/fr/hotels/taoqqqq-secan-hotel-qingdao/"
+},
+{
+"n": "Boulders Resort & Spa Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.80301,
+"lon": -111.92657,
+"url": "https://www.hilton.com/fr/hotels/phxrsqq-boulders-resort-and-spa-scottsdale/"
+},
+{
+"n": "The Scottsdale Resort and Spa",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.54846,
+"lon": -111.91624,
+"url": "https://www.hilton.com/fr/hotels/phxssqq-the-scottsdale-resort-and-spa/"
+},
+{
+"n": "Senna House Hotel Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.50191,
+"lon": -111.92006,
+"url": "https://www.hilton.com/fr/hotels/phxttqq-senna-house-hotel-scottsdale/"
+},
+{
+"n": "The Exchange Sacramento",
+"ville": "Sacramento",
+"pays": "USA",
+"lat": 38.58213,
+"lon": -121.50177,
+"url": "https://www.hilton.com/fr/hotels/smfsaqq-the-exchange-sacramento/"
+},
+{
+"n": "Kahavadi Chiang Rai",
+"ville": "Chiang Rai",
+"pays": "THA",
+"lat": 19.92563,
+"lon": 99.8236,
+"url": "https://www.hilton.com/fr/hotels/ceiqqqq-kahavadi-chiang-rai/"
+},
+{
+"n": "Casa Mani Resort Napa Valley",
+"ville": "Napa",
+"pays": "USA",
+"lat": 38.3001,
+"lon": -122.3006,
+"url": "https://www.hilton.com/fr/hotels/napvpqq-casa-mani-resort-napa-valley/"
+},
+{
+"n": "Gran Hotel Costa Rica",
+"ville": "San Jose",
+"pays": "CRI",
+"lat": 9.93346,
+"lon": -84.07762,
+"url": "https://www.hilton.com/fr/hotels/sjocuqq-gran-hotel-costa-rica/"
+},
+{
+"n": "Timbri Hotel San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.78306,
+"lon": -122.40996,
+"url": "https://www.hilton.com/fr/hotels/sfotlqq-timbri-hotel-san-francisco/"
+},
+{
+"n": "Hayes Mansion San Jose",
+"ville": "San Jose",
+"pays": "USA",
+"lat": 37.26266,
+"lon": -121.82075,
+"url": "https://www.hilton.com/fr/hotels/sjchmqq-hayes-mansion-san-jose/"
+},
+{
+"n": "Juniper Hotel Cupertino",
+"ville": "Cupertino",
+"pays": "USA",
+"lat": 37.3217,
+"lon": -122.03151,
+"url": "https://www.hilton.com/fr/hotels/sjcccqq-juniper-hotel-cupertino/"
+},
+{
+"n": "Botanika Osa Peninsula Costa Rica Resort",
+"ville": "Osa Peninsula",
+"pays": "CRI",
+"lat": 8.5349,
+"lon": -83.30034,
+"url": "https://www.hilton.com/fr/hotels/pjmcrqq-botanika-osa-peninsula-costa-rica-resort/"
+},
+{
+"n": "La Quinta Resort & Club",
+"ville": "La Quinta",
+"pays": "USA",
+"lat": 33.6879,
+"lon": -116.31345,
+"url": "https://www.hilton.com/fr/hotels/psplqqq-la-quinta-resort-and-club/"
+},
+{
+"n": "Hinode Hills Niseko Village",
+"ville": "Niseko",
+"pays": "JPN",
+"lat": 42.84466,
+"lon": 140.67518,
+"url": "https://www.hilton.com/fr/hotels/ctshnqq-hinode-hills-niseko-village/"
+},
+{
+"n": "The Ava Hotel Paso Robles",
+"ville": "Paso Robles",
+"pays": "USA",
+"lat": 35.62442,
+"lon": -120.68839,
+"url": "https://www.hilton.com/fr/hotels/sbpprqq-the-ava-hotel-paso-robles/"
+},
+{
+"n": "The Jordan San Gabriel",
+"ville": "San Gabriel",
+"pays": "USA",
+"lat": 34.07992,
+"lon": -118.09995,
+"url": "https://www.hilton.com/fr/hotels/emtsgqq-the-jordan-san-gabriel/",
+"e": "chantier"
+},
+{
+"n": "The Valorian West Hollywood",
+"ville": "West Hollywood",
+"pays": "USA",
+"lat": 34.0946,
+"lon": -118.37421,
+"url": "https://www.hilton.com/fr/hotels/laxmoqq-the-valorian-west-hollywood/"
+},
+{
+"n": "H Hotel Los Angeles",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 33.94608,
+"lon": -118.39273,
+"url": "https://www.hilton.com/fr/hotels/laxcaqq-h-hotel-los-angeles/"
+},
+{
+"n": "Inn at the Pier Pismo Beach",
+"ville": "Pismo Beach",
+"pays": "USA",
+"lat": 35.13949,
+"lon": -120.64185,
+"url": "https://www.hilton.com/fr/hotels/sbpqqqq-inn-at-the-pier-pismo-beach/"
+},
+{
+"n": "Eddy Redondo Beach",
+"ville": "Redondo Beach",
+"pays": "USA",
+"lat": 33.81817,
+"lon": -118.38227,
+"url": "https://www.hilton.com/fr/hotels/laxcvqq-eddy-redondo-beach/",
+"e": "chantier"
+},
+{
+"n": "Zachari Dunes on Mandalay Beach",
+"ville": "Oxnard",
+"pays": "USA",
+"lat": 34.17893,
+"lon": -119.23546,
+"url": "https://www.hilton.com/fr/hotels/sbazdqq-zachari-dunes-on-mandalay-beach/"
+},
+{
+"n": "Hotel La Jolla",
+"ville": "La Jolla",
+"pays": "USA",
+"lat": 32.85115,
+"lon": -117.25343,
+"url": "https://www.hilton.com/fr/hotels/sancuqq-hotel-la-jolla/"
+},
+{
+"n": "Carte Hotel San Diego Downtown",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.71974,
+"lon": -117.16671,
+"url": "https://www.hilton.com/fr/hotels/sancrqq-carte-hotel-san-diego-downtown/"
+},
+{
+"n": "Hotel del Coronado",
+"ville": "Coronado",
+"pays": "USA",
+"lat": 32.68062,
+"lon": -117.1774,
+"url": "https://www.hilton.com/fr/hotels/sanqqqq-hotel-del-coronado/"
+},
+{
+"n": "Xi Zhe Wuxi",
+"ville": "Wuxi",
+"pays": "CHN",
+"lat": 31.57232,
+"lon": 120.2975,
+"url": "https://www.hilton.com/fr/hotels/wuxqqqq-xi-zhe-wuxi/"
+},
+{
+"n": "Umbral",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.43121,
+"lon": -99.13564,
+"url": "https://www.hilton.com/fr/hotels/mexubqq-umbral/"
+},
+{
+"n": "Jean Hotel Polanco",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.433,
+"lon": -99.19844,
+"url": "https://www.hilton.com/fr/hotels/mexlfqq-jean-hotel-polanco/",
+"e": "chantier"
+},
+{
+"n": "Shu Hua Hotel Tianmu Mountain",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.23998,
+"lon": 119.73435,
+"url": "https://www.hilton.com/fr/hotels/hghtmqq-shu-hua-hotel-tianmu-mountain/"
+},
+{
+"n": "Yuqiao Hotel Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.15548,
+"lon": 121.55342,
+"url": "https://www.hilton.com/fr/hotels/shaqqqq-yuqiao-hotel-shanghai/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Casa Costa Ilhabela",
+"ville": "Ilhabela",
+"pays": "BRA",
+"lat": -23.77262,
+"lon": -45.35044,
+"url": "https://www.hilton.com/fr/hotels/saoilqq-casa-costa-ilhabela/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Qoya Hotel Sao Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.57141,
+"lon": -46.64604,
+"url": "https://www.hilton.com/fr/hotels/saocrqq-qoya-hotel-sao-paulo/"
+},
+{
+"n": "KROMO Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.73406,
+"lon": 100.56549,
+"url": "https://www.hilton.com/fr/hotels/bkkqqqq-kromo/"
+},
+{
+"n": "Yuexiu Hotel Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.13557,
+"lon": 113.27226,
+"url": "https://www.hilton.com/fr/hotels/canqqqq-yuexiu-hotel-guangzhou/"
+},
+{
+"n": "Wenzhou JinXiu Hotel",
+"ville": "Wenzhou",
+"pays": "CHN",
+"lat": 28.00045,
+"lon": 120.68478,
+"url": "https://www.hilton.com/fr/hotels/wnzqqqq-wenzhou-jinxiu-hotel/"
+},
+{
+"n": "Kyukaruizawa Kikyo",
+"ville": "Karuizawa",
+"pays": "JPN",
+"lat": 36.35342,
+"lon": 138.63351,
+"url": "https://www.hilton.com/fr/hotels/mmjkzqq-kyukaruizawa-kikyo/"
+},
+{
+"n": "Thousand Cranes Sanya Yazhou Bay Int'l Exchange Centre",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.33489,
+"lon": 109.16049,
+"url": "https://www.hilton.com/fr/hotels/syxcuqq-thousand-cranes-sanya-yazhou-bay-int-l-exchange-centre/"
+},
+{
+"n": "Joyze Hotel Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.42927,
+"lon": 118.12034,
+"url": "https://www.hilton.com/fr/hotels/xmnxcqq-joyze-hotel-xiamen/"
+},
+{
+"n": "Suryaa Hotel Pinhais",
+"ville": "Pinhais",
+"pays": "BRA",
+"lat": -25.39438,
+"lon": -49.16297,
+"url": "https://www.hilton.com/fr/hotels/cwbspqq-suryaa-hotel-pinhais/"
+},
+{
+"n": "Qoya Hotel Curitiba",
+"ville": "Curitiba",
+"pays": "BRA",
+"lat": -25.44267,
+"lon": -49.27923,
+"url": "https://www.hilton.com/fr/hotels/cwbprqq-qoya-hotel-curitiba/"
+},
+{
+"n": "Andamanda Voyage Phuket",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.90159,
+"lon": 98.36051,
+"url": "https://www.hilton.com/fr/hotels/hktaaqq-andamanda-voyage-phuket/",
+"e": "chantier"
+},
+{
+"n": "Humble House Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.03891,
+"lon": 121.56735,
+"url": "https://www.hilton.com/fr/hotels/tsaqqqq-humble-house-taipei/"
+},
+{
+"n": "Punta Sal Suites and Bungalows",
+"ville": "Punta Sal",
+"pays": "PER",
+"lat": -3.95615,
+"lon": -80.95538,
+"url": "https://www.hilton.com/fr/hotels/ptlsbqq-punta-sal-suites-and-bungalows/",
+"e": "chantier"
+},
+{
+"n": "La Festa Phu Quoc",
+"ville": "Phu Quoc",
+"pays": "VNM",
+"lat": 10.02954,
+"lon": 104.00756,
+"url": "https://www.hilton.com/fr/hotels/pqcpqqq-la-festa-phu-quoc/"
+},
+{
+"n": "Royal Palm Galapagos",
+"ville": "Galápagos",
+"pays": "ECU",
+"lat": -0.64783,
+"lon": -90.39328,
+"url": "https://www.hilton.com/fr/hotels/gpsrpqq-royal-palm-galapagos/"
+},
+{
+"n": "SORO Montevideo",
+"ville": "Montevideo",
+"pays": "URY",
+"lat": -34.91733,
+"lon": -56.15014,
+"url": "https://www.hilton.com/fr/hotels/mvdsoqq-soro-montevideo/"
+},
+{
+"n": "Anselmo Buenos Aires",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.62042,
+"lon": -58.37222,
+"url": "https://www.hilton.com/fr/hotels/buebaqq-anselmo-buenos-aires/"
+},
+{
+"n": "Hualta Hotel Mendoza",
+"ville": "Mendoza",
+"pays": "ARG",
+"lat": -32.89177,
+"lon": -68.8381,
+"url": "https://www.hilton.com/fr/hotels/mdzahqq-hualta-mendoza-hotel/"
+},
+{
+"n": "Hale Hokuala Kauai",
+"ville": "Lihue",
+"pays": "USA",
+"lat": 21.962,
+"lon": -159.347,
+"url": "https://www.hilton.com/fr/hotels/lihhkqq-hale-hokuala-kauai/"
+},
+{
+"n": "Next Hotel Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.81342,
+"lon": 144.97035,
+"url": "https://www.hilton.com/fr/hotels/melnxqq-next-hotel-melbourne/"
+},
+{
+"n": "West Hotel Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.86711,
+"lon": 151.20327,
+"url": "https://www.hilton.com/fr/hotels/sydwhqq-west-hotel-sydney/"
+}
+]
+}
