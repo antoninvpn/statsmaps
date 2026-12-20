@@ -1,5 +1,5 @@
 {
-"source": "Plan du site IHG (sitemap.holidayinn.fr-fr.hoteldetail.xml), 20/12/2026 : 1171 fiches lues ; gardées celles nommées « Holiday Inn … » ou « ANA Holiday Inn … » (Holiday Inn Resort compris). Écartés : Holiday Inn Express et Club Vacations (autres marques), les autres marques IHG rangées par erreur dans ce plan (Crowne Plaza, Hotel Indigo, voco, Kimpton…), les fiches qui renvoient vers la page d'accueil (hôtels partis), 7 fiches illisibles et l'hôtel-école ACOMM. Positions et e-mails : données de chaque fiche. Pas d'années.",
+"source": "Plan du site IHG (sitemap.holidayinn.fr-fr.hoteldetail.xml), 20/12/2026 : 1171 fiches lues ; gardées celles nommées « Holiday Inn … » ou « ANA Holiday Inn … » (Holiday Inn Resort compris). Écartés : Holiday Inn Express et Club Vacations (autres marques), les autres marques IHG rangées par erreur dans ce plan (Crowne Plaza, Hotel Indigo, voco, Kimpton…), les fiches qui renvoient vers la page d'accueil (hôtels partis), 7 fiches illisibles et l'hôtel-école ACOMM. Positions et e-mails : données de chaque fiche. Pas d'années. Ajouté à la main : Holiday Inn Paris - Auteuil (dans la liste France d'IHG, mais sa fiche renvoie vers la page Paris ; position = Base adresse nationale, 21 rue Gudin).",
 "hotels": [
 {
 "n": "Holiday Inn & Suites Green Bay Stadium",
@@ -10077,6 +10077,14 @@
 "lon": 46.71851,
 "url": "https://www.ihg.com/holidayinn/hotels/fr/fr/riyadh/ruhra/hoteldetail",
 "mail": "HIRiyadh.AlMalaz@ihg.com"
+},
+{
+"n": "Holiday Inn Paris - Auteuil",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.837997,
+"lon": 2.258509,
+"url": "https://www.ihg.com/holidayinn/hotels/fr/fr/paris/parau/hoteldetail"
 }
 ]
 }
