@@ -1,5 +1,5 @@
 {
-"source": "Site officiel kempinski.com/fr/destinations (liste) + fiche de chaque hôtel (position et e-mail), 18/12/2026. Écartés : hôtels « Partner Hotel » qui ne portent pas le nom Kempinski (Augustine Prague, Hotel Das Tirol, Bristoria Erbil et Yangzhou). Gardé : Frutt Mountain Resort « Managed by Kempinski ». Projets : page « upcoming openings » (Médine, La Mecque, Canela, Lombok), positions approchées, sans année ; les lodges de Tanzanie (offres aux investisseurs) et les résidences à vendre ne sont pas mis. Années : tableau Wikipédia, seulement pour les hôtels ouverts directement sous Kempinski.",
+"source": "Site officiel kempinski.com/fr/destinations (liste) + fiche de chaque hôtel (position et e-mail), 18/12/2026. Écartés : hôtels « Partner Hotel » qui ne portent pas le nom Kempinski (Augustine Prague, Hotel Das Tirol, Bristoria Erbil et Yangzhou). Gardé : Frutt Mountain Resort « Managed by Kempinski ». Projets : page « upcoming openings » (Médine, La Mecque, Canela, Lombok), positions approchées, sans année ; les lodges de Tanzanie (offres aux investisseurs) et les résidences à vendre ne sont pas mis. Années : tableau Wikipédia, seulement pour les hôtels ouverts directement sous Kempinski. Ajouté à la demande d'Antonin (20/12/2026) : The Augustine (Prague, Letenská 12/33, monastère augustin) ferme le 3/1/2027 pour rénovation et rouvre au printemps 2027 sous le nom Kempinski The Augustine → en construction 2027 ; position OSM.",
 "hotels": [
 {
 "n": "Barbaros Reserve Bodrum Residences Managed by Kempinski",
@@ -643,6 +643,16 @@
 "url": "https://www.kempinski.com/en/development/upcoming-openings/the-apurva-kempinski-lombok",
 "e": "chantier",
 "approx": true
+},
+{
+"n": "Kempinski The Augustine",
+"ville": "Prague",
+"pays": "CZE",
+"lat": 50.089119,
+"lon": 14.406718,
+"url": "https://www.kempinski.com/en/augustine-hotel",
+"e": "chantier",
+"a": 2027
 }
 ]
 }
