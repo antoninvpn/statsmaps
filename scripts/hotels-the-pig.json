@@ -1,0 +1,96 @@
+{
+"source": "thepighotel.com/our-pigs (liste, « Coming Soon ») et pages des hôtels (positions), 20/12/2026. Pas d'e-mails publiés. Pas d'années : chaque PIG est un bâtiment historique transformé. Projets : THE PIG-on the farm (Walton Estate, Warwickshire, « summer 2027 ») et Tunbridge Wells (actuel Tunbridge Wells Hotel sur The Pantiles, sans date ; nom provisoire).",
+"hotels": [
+{
+"n": "THE PIG",
+"ville": "Brockenhurst",
+"pays": "GBR",
+"lat": 50.8243596,
+"lon": -1.5535778,
+"url": "https://www.thepighotel.com/the-new-forest/"
+},
+{
+"n": "THE PIG-in the wall",
+"ville": "Southampton",
+"pays": "GBR",
+"lat": 50.8990742,
+"lon": -1.4069048,
+"url": "https://www.thepighotel.com/in-the-wall/"
+},
+{
+"n": "THE PIG-near Bath",
+"ville": "Pensford",
+"pays": "GBR",
+"lat": 51.3551667,
+"lon": -2.5073889,
+"url": "https://www.thepighotel.com/near-bath/"
+},
+{
+"n": "THE PIG-on the beach",
+"ville": "Studland",
+"pays": "GBR",
+"lat": 50.643891,
+"lon": -1.949547,
+"url": "https://www.thepighotel.com/on-the-beach/"
+},
+{
+"n": "THE PIG-at Combe",
+"ville": "Gittisham",
+"pays": "GBR",
+"lat": 50.7739768,
+"lon": -3.216875,
+"url": "https://www.thepighotel.com/at-combe/"
+},
+{
+"n": "THE PIG-at Bridge Place",
+"ville": "Bridge",
+"pays": "GBR",
+"lat": 51.2426454,
+"lon": 1.123628,
+"url": "https://www.thepighotel.com/at-bridge-place/"
+},
+{
+"n": "THE PIG-in the South Downs",
+"ville": "Madehurst",
+"pays": "GBR",
+"lat": 50.8852523,
+"lon": -0.6009927,
+"url": "https://www.thepighotel.com/in-the-south-downs/"
+},
+{
+"n": "THE PIG-at Harlyn Bay",
+"ville": "Harlyn",
+"pays": "GBR",
+"lat": 50.5370084,
+"lon": -5.0042687,
+"url": "https://www.thepighotel.com/at-harlyn-bay/"
+},
+{
+"n": "THE PIG-in the Cotswolds",
+"ville": "Barnsley",
+"pays": "GBR",
+"lat": 51.743451,
+"lon": -1.8899092,
+"url": "https://www.thepighotel.com/in-the-cotswolds/"
+},
+{
+"n": "THE PIG-on the farm",
+"ville": "Wellesbourne",
+"pays": "GBR",
+"lat": 52.1063052,
+"lon": -1.5723512,
+"url": "https://www.thepighotel.com/on-the-farm/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "THE PIG-Tunbridge Wells",
+"ville": "Royal Tunbridge Wells",
+"pays": "GBR",
+"lat": 51.1259689,
+"lon": 0.2573744,
+"url": "https://www.thepighotel.com/tunbridge-wells/",
+"e": "chantier"
+}
+]
+}

@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "holidayinnexpress", "maybourne", "independant"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "holidayinnexpress", "maybourne", "thepig", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
   var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace"];
@@ -117,6 +117,12 @@
                 proprio: [["🇺🇸", { fr: "Goldman Sachs (division Merchant Banking)", en: "Goldman Sachs (Merchant Banking Division)" }, { fr: "majorité", en: "majority" }],
                           ["🇩🇰", "Arbejdsmarkedets Tillægspension (ATP)", { fr: "minorité", en: "minority" }]] },
     /* Antonin, 20/12/2026 : « Regis Maybourne (UK) Ltd, Hamad bin Khalifa Al Thani » ; The Connaught, The Berkeley, The Emory et Saint-Germain : Constellation Hotels Holding Limited, Hamad bin Jassim bin Jaber Al Thani (champ « p » de chaque hôtel). */
+    /* Antonin, 20/12/2026 : « Home Grown Hotels Limited, The Pig Hotel Group Limited,
+       75% ou plus KSL Capital Partners et minorité Robin Hutson ». */
+    thepig: { nom: "The Pig", d: "🇬🇧",
+              proprio: [["🇬🇧", "Home Grown Hotels Limited"], ["🇬🇧", "The Pig Hotel Group Limited"],
+                        ["🇺🇸", "KSL Capital Partners", { fr: "75 % ou plus", en: "75% or more" }, ","],
+                        ["🇬🇧", "Robin Hutson", { fr: "minorité", en: "minority" }]] },
     maybourne: { nom: "Maybourne", d: "🇬🇧", proprio: [["🇬🇧", "Regis Maybourne (UK) Ltd"], ["🇶🇦", "Hamad bin Khalifa Al Thani"]] },
     roccoforte: { nom: "Rocco Forte", chaine: "Rocco Forte Hotels", d: "🇬🇧",
                   proprio: [["🇬🇧🇮🇹", { fr: "famille Forte", en: "Forte family" }, 51],
@@ -136,7 +142,7 @@
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
   function fichierDuLogo(marque) {
-    return base + "data/hotels/logos/" + marque + (marque === "ritz" || marque === "langham" || marque === "dan" || marque === "oberoi" ? ".png" : ".svg");
+    return base + "data/hotels/logos/" + marque + (marque === "ritz" || marque === "langham" || marque === "dan" || marque === "oberoi" || marque === "thepig" ? ".png" : ".svg");
   }
   var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
   var ZOOM_HOTEL = 13;         /* le zoom auquel on arrive sur un hôtel */
@@ -325,7 +331,7 @@
     /* « AMAN » est écrit en largeur : sa tuile est plus large que haute. */
     /* Le « J » de Janu et le lion de Ritz-Carlton (sur deux lignes) prennent
        toute la hauteur ; les noms écrits sur une ligne, un peu moins. */
-    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "shangrila" || marque === "waldorf" || marque === "mandarin" || marque === "dan" || marque === "holidayinn" || marque === "banyantree" || marque === "bbhotels" || marque === "holidayinnexpress" || marque === "ritzparis" || marque === "ritzlondon" || marque === "summerpalace" ? H - 2 * marge - 6
+    var hLogo = marque === "janu" || marque === "ritz" || marque === "taj" || marque === "raffles" || marque === "fourseasons" || marque === "imperial" || marque === "intercontinental" || marque === "luxurycollection" || marque === "sixsenses" || marque === "shangrila" || marque === "waldorf" || marque === "mandarin" || marque === "dan" || marque === "holidayinn" || marque === "banyantree" || marque === "bbhotels" || marque === "holidayinnexpress" || marque === "thepig" || marque === "ritzparis" || marque === "ritzlondon" || marque === "summerpalace" ? H - 2 * marge - 6
               : (H - 2 * marge - 2 * interieur) * 0.62;
     /* « BELMOND » est très large : on le limite en largeur. */
     if (hLogo * rapport > 1.9 * H) hLogo = 1.9 * H / rapport;
@@ -578,7 +584,9 @@
              l'autre, donc « et » plutôt qu'une virgule (Bvlgari : LVMH et Marriott). */
           /* « virgule » : toujours une virgule, même devant une part
              (Oberoi : « The Oberoi Group, 32,1 % East India Hotels Limited »). */
-          var avant = i === 0 ? "" : CHAINES[h.m].virgule ? ", " :
+          /* p[3] === "," : virgule devant ce propriétaire même s'il a une part
+             (The Pig : « …, 75 % ou plus KSL Capital Partners et minorité Robin Hutson »). */
+          var avant = i === 0 ? "" : CHAINES[h.m].virgule || p[3] === "," ? ", " :
             (p[2] || CHAINES[h.m].ensemble ? " " + t("hotels_et") + " " : ", ");
           return avant + echapper(part) + drapeauImage(p[0]) + echapper(nomDuProprio(p[1]));
         }).join("") + ')</span></div>' +
@@ -894,7 +902,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("thepig"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
