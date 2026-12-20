@@ -1,0 +1,194 @@
+{
+"source": "oberoihotels.com/destinations, 20/12/2026 : liste et positions (données de la carte de la page), e-mails publiés pour chaque hôtel. Écartés : les deux bateaux de croisière sur le Nil (Zahra, Philae) et les Mandarin Oriental de la « Mandarin Oriental Alliance » (déjà dans la chaîne Mandarin Oriental). The Oberoi Grand (Kolkata) en restauration = réouverture ; Sukoonvilas (Wadi Safar) « opening soon » = en construction. Pas d'années.",
+"hotels": [
+{
+"n": "The Oberoi Amarvilas",
+"ville": "Agra",
+"pays": "IND",
+"lat": 27.1682415,
+"lon": 78.0490341,
+"url": "https://www.oberoihotels.com/hotels-in-agra-amarvilas-resort/",
+"mail": "generalmanager.amarvilas@oberoihotels.com"
+},
+{
+"n": "The Oberoi Vindhyavilas",
+"ville": "Bandhavgarh",
+"pays": "IND",
+"lat": 24.7923679,
+"lon": 80.9527,
+"url": "https://www.oberoihotels.com/hotels-in-bandhavgarh-vindhyavilas-resort/",
+"mail": "generalmanager.vindhyavilas@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Bengaluru",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.9736261,
+"lon": 77.61839,
+"url": "https://www.oberoihotels.com/hotels-in-bengaluru/",
+"mail": "generalmanager.bengaluru@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Gurgaon",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.50238,
+"lon": 77.08868,
+"url": "https://www.oberoihotels.com/hotels-in-gurgaon/",
+"mail": "generalmanager.gurgaon@oberoihotels.com"
+},
+{
+"n": "The Oberoi Rajvilas",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.8760529,
+"lon": 75.88376,
+"url": "https://www.oberoihotels.com/hotels-in-jaipur-rajvilas-resort/",
+"mail": "generalmanager.rajvilas@oberoihotels.com"
+},
+{
+"n": "Naila Fort, An Oberoi Luxury Residence",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.9304066,
+"lon": 75.97601,
+"url": "https://www.oberoihotels.com/luxury-residences/naila-fort-jaipur",
+"mail": "reservations.nailafort@oberoihotels.com"
+},
+{
+"n": "The Oberoi Rajgarh Palace",
+"ville": "Khajuraho",
+"pays": "IND",
+"lat": 24.73098,
+"lon": 79.9504547,
+"url": "https://www.oberoihotels.com/hotels-in-khajuraho-rajgarh-palace-resort/"
+},
+{
+"n": "The Oberoi Grand",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.56175,
+"lon": 88.35149,
+"url": "https://www.oberoihotels.com/hotels-in-kolkata/",
+"mail": "generalmanager.kolkata@oberoihotels.com",
+"e": "reouverture"
+},
+{
+"n": "The Oberoi, Mumbai",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 18.9270535,
+"lon": 72.82054,
+"url": "https://www.oberoihotels.com/hotels-in-mumbai/",
+"mail": "generalmanager.mumbai@oberoihotels.com"
+},
+{
+"n": "The Oberoi Sukhvilas",
+"ville": "New Chandigarh",
+"pays": "IND",
+"lat": 30.86477,
+"lon": 76.71404,
+"url": "https://www.oberoihotels.com/hotels-in-chandigarh-sukhvilas-resort/",
+"mail": "reservations.tosv@oberoihotels.com"
+},
+{
+"n": "The Oberoi, New Delhi",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.596344,
+"lon": 77.2396,
+"url": "https://www.oberoihotels.com/hotels-in-delhi/",
+"mail": "generalmanager.delhi@oberoihotels.com"
+},
+{
+"n": "The Oberoi Vanyavilas",
+"ville": "Ranthambhore",
+"pays": "IND",
+"lat": 26.0240421,
+"lon": 76.38768,
+"url": "https://www.oberoihotels.com/hotels-in-ranthambhore-vanyavilas-resort/",
+"mail": "generalmanager.vanyavilas@oberoihotels.com"
+},
+{
+"n": "Wildflower Hall, An Oberoi Resort",
+"ville": "Shimla",
+"pays": "IND",
+"lat": 31.1137543,
+"lon": 77.24782,
+"url": "https://www.oberoihotels.com/hotels-in-shimla-wfh/",
+"mail": "generalmanager.wildflowerhall@oberoihotels.com"
+},
+{
+"n": "The Oberoi Cecil",
+"ville": "Shimla",
+"pays": "IND",
+"lat": 31.10327,
+"lon": 77.15499,
+"url": "https://www.oberoihotels.com/hotels-in-shimla-cecil/",
+"mail": "generalmanager.cecil@oberoihotels.com"
+},
+{
+"n": "The Oberoi Udaivilas",
+"ville": "Udaipur",
+"pays": "IND",
+"lat": 24.5776367,
+"lon": 73.6724,
+"url": "https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/",
+"mail": "generalmanager.udaivilas@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Sahl Hasheesh",
+"ville": "Sahl Hasheesh",
+"pays": "EGY",
+"lat": 27.0773,
+"lon": 33.88087,
+"url": "https://www.oberoihotels.com/hotels-in-sahl-hasheesh/",
+"mail": "reservations.TOSH@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Bali",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.687587,
+"lon": 115.155457,
+"url": "https://www.oberoihotels.com/hotels-in-bali/",
+"mail": "reservation.tobi@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Lombok",
+"ville": "Lombok",
+"pays": "IDN",
+"lat": -8.362904,
+"lon": 116.122314,
+"url": "https://www.oberoihotels.com/hotels-in-lombok/",
+"mail": "reservation.toli@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Mauritius",
+"ville": "Pointe aux Piments",
+"pays": "MUS",
+"lat": -20.0828018,
+"lon": 57.5130043,
+"url": "https://www.oberoihotels.com/hotels-in-mauritius/",
+"mail": "reservations.mauritius@oberoihotels.com"
+},
+{
+"n": "The Oberoi, Marrakech",
+"ville": "Marrakech",
+"pays": "MAR",
+"lat": 31.6124973,
+"lon": -7.904321,
+"url": "https://www.oberoihotels.com/hotels-in-morocco-marrakech/",
+"mail": "reservations.marrakech@oberoihotels.com"
+},
+{
+"n": "The Oberoi Sukoonvilas",
+"ville": "Wadi Safar",
+"pays": "SAU",
+"lat": 24.7136574,
+"lon": 46.4997139,
+"url": "https://www.oberoihotels.com/hotels-in-wadisafar-sukoonvilas-resort/",
+"e": "chantier"
+}
+]
+}
