@@ -1,5 +1,5 @@
 {
-"source": "Liste officielle de the-luxury-collection.marriott.com (fichier marriott_properties_LC), 17/12/2026 : position, e-mail, date d'ouverture. L'année n'est gardée que pour les hôtels récents : pour les anciens, Marriott donne la date d'entrée dans la marque, pas l'ouverture de l'hôtel.",
+"source": "Liste officielle de the-luxury-collection.marriott.com (fichier marriott_properties_LC), 17/12/2026 : position, e-mail, date d'ouverture. L'année n'est gardée que pour les hôtels récents : pour les anciens, Marriott donne la date d'entrée dans la marque, pas l'ouverture de l'hôtel. Ajoutés à la main (20/12/2026, pas encore dans le fichier Marriott) : La Résidence Phou Vao (Luang Prabang, ouverte, ex-Belmond/KS Hotels), La Résidence Angkor (Siem Reap, rejoint la marque en octobre 2027) et Port Marseillan (projet, ouverture 2029, position approchée au port).",
 "hotels": [
 {
 "n": "Sheraton Addis, a Luxury Collection Hotel, Addis Ababa",
@@ -1161,6 +1161,35 @@
 "url": "https://www.marriott.com/CUZTL",
 "mail": "conciergeurubamba@tambodelinka.com.pe",
 "a": 2010
+},
+{
+"n": "La Résidence Phou Vao, a Luxury Collection Resort & Spa",
+"ville": "Luang Prabang",
+"pays": "LAO",
+"lat": 19.8772434,
+"lon": 102.1362194,
+"url": "https://www.marriott.com/en-us/hotels/search/?q=La%20R%C3%A9sidence%20Phou%20Vao"
+},
+{
+"n": "La Résidence Angkor, a Luxury Collection Resort",
+"ville": "Siem Reap",
+"pays": "KHM",
+"lat": 13.3575928,
+"lon": 103.8593451,
+"url": "https://www.hospitalitynet.org/news/4131401/marriott-international-signs-landmark-agreement-with-ks-hotels-to-introduce-the-luxury-collection-to-cambodia-and-laos",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Port Marseillan, a Luxury Collection Resort",
+"ville": "Marseillan",
+"pays": "FRA",
+"lat": 43.3536,
+"lon": 3.5355,
+"url": "https://www.tourmag.com/Marriott-International-lancera-son-premier-resort-The-Luxury-Collection-a-Marseillan_a132630.html",
+"e": "chantier",
+"a": 2029,
+"approx": true
 }
 ]
 }
