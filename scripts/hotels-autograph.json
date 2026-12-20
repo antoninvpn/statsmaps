@@ -1,0 +1,3647 @@
+{
+"source": "Liste officielle de autograph-hotels.marriott.com (fichier Marriott marriott_properties_AK), 20/12/2026 : 395 fiches, position, e-mail, dates. Fable Dunedin : position OpenStreetMap (absente du fichier). Écarté : The Christopher Hotel & Residences (projet 2027 sans ville ni position). Noms sans « , Autograph Collection ». Statut P (pas encore ouvert) = en construction avec l'année prévue. E-mails nominatifs ou internes (direction, ventes) retirés. Année seulement si l'hôtel a ouvert directement sous Autograph (date d'ouverture ≈ année de construction).",
+"hotels": [
+{
+"n": "Sankara Nairobi",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.262786,
+"lon": 36.802331,
+"url": "https://www.marriott.com/NBOAK",
+"mail": "connect@sankara.com"
+},
+{
+"n": "Amerruk, Marrakech",
+"ville": "Marrakech",
+"pays": "MAR",
+"lat": 31.414703,
+"lon": -8.0408569,
+"url": "https://www.marriott.com/RAKPP"
+},
+{
+"n": "Enchanted Island Resort",
+"ville": "Victoria",
+"pays": "SYC",
+"lat": -4.622043,
+"lon": 55.503443,
+"url": "https://www.marriott.com/SEZEI",
+"mail": "experience@enchantedislandresort.com"
+},
+{
+"n": "Morea House",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.950166,
+"lon": 18.379037,
+"url": "https://www.marriott.com/CPTCK",
+"mail": "info@moreahouse.com",
+"a": 2025
+},
+{
+"n": "African Pride Melrose Arch",
+"ville": "Johannesburg",
+"pays": "ZAF",
+"lat": -26.13389,
+"lon": 28.067343,
+"url": "https://www.marriott.com/JNBMA",
+"mail": "mhrs.jnbmc.reservations@marriott.com"
+},
+{
+"n": "Le Mersenne Zanzibar",
+"ville": "Pingwe",
+"pays": "TZA",
+"lat": -6.16211,
+"lon": 39.52422,
+"url": "https://www.marriott.com/ZNZAK",
+"mail": "info@lemersenne.com",
+"a": 2022
+},
+{
+"n": "Mereshi Safari Camp Serengeti",
+"ville": "Robanda Village",
+"pays": "TZA",
+"lat": -2.113278,
+"lon": 34.663639,
+"url": "https://www.marriott.com/LKYMP",
+"mail": "info@sarvmanagement.com",
+"a": 2026
+},
+{
+"n": "Mapito Safari Camp, Serengeti",
+"ville": "Serengeti",
+"pays": "TZA",
+"lat": -2.178667,
+"lon": 34.681,
+"url": "https://www.marriott.com/JROSK",
+"mail": "reservations@mapitosafaricamp.com",
+"a": 2025
+},
+{
+"n": "The Shanhaitian Resort Sanya",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.22317,
+"lon": 109.519485,
+"url": "https://www.marriott.com/SYXAK",
+"mail": "AK.SYXAK.Reservation@autographhotels.com",
+"a": 2017
+},
+{
+"n": "The Park Lane Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.28140156,
+"lon": 114.1865038,
+"url": "https://www.marriott.com/HKGAK",
+"mail": "reservations@parklane.com.hk"
+},
+{
+"n": "The QuchanInner Liyang",
+"ville": "Changzhou",
+"pays": "CHN",
+"lat": 31.1909754,
+"lon": 119.5408278,
+"url": "https://www.marriott.com/CZXQL",
+"mail": "Reservation@lyqcl.com"
+},
+{
+"n": "Nanjing, Jiangning",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.0708052,
+"lon": 119.0044611,
+"url": "https://www.marriott.com/NKGAR",
+"mail": "nkgar.guestservice@autograph.com",
+"a": 2021
+},
+{
+"n": "The Sifang Hotel Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.113852076,
+"lon": 118.640174238,
+"url": "https://www.marriott.com/NKGAK"
+},
+{
+"n": "Flow and Co. Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.082731,
+"lon": 120.450499,
+"url": "https://www.marriott.com/TAOAK",
+"mail": "Reservation@flow-autographhotels.com",
+"a": 2024
+},
+{
+"n": "Noormahal, Delhi NCR Karnal",
+"ville": "Karnal",
+"pays": "IND",
+"lat": 29.69814,
+"lon": 77.0304,
+"url": "https://www.marriott.com/IXCNM",
+"mail": "reservation@noormahal.in"
+},
+{
+"n": "Athiva Pulse Navi Mumbai",
+"ville": "Navi Mumbai",
+"pays": "IND",
+"lat": 19.06623,
+"lon": 72.999558,
+"url": "https://www.marriott.com/BOMAK"
+},
+{
+"n": "The Royal Beach Seminyak Resort Bali",
+"ville": "Denpasar",
+"pays": "IDN",
+"lat": -8.692167,
+"lon": 115.159757,
+"url": "https://www.marriott.com/DPSRB",
+"mail": "reservation@theroyalbeachseminyakbali.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Sari Pacific Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.184682318,
+"lon": 106.823535496,
+"url": "https://www.marriott.com/JKTAK"
+},
+{
+"n": "Amarterra Villas Resort Bali Nusa Dua",
+"ville": "Nusa Dua",
+"pays": "IDN",
+"lat": -8.804241446,
+"lon": 115.22955068,
+"url": "https://www.marriott.com/DPSAV",
+"mail": "reservation@amarterravilla.com"
+},
+{
+"n": "Cicada Resort Bali Ubud",
+"ville": "Sebatu",
+"pays": "IDN",
+"lat": -8.38794,
+"lon": 115.29646,
+"url": "https://www.marriott.com/DPSUK",
+"mail": "ak.dpsuk.reservation@marriott.com"
+},
+{
+"n": "The Prince Kyoto Takaragaike",
+"ville": "Kyoto City",
+"pays": "JPN",
+"lat": 35.063307,
+"lon": 135.78134,
+"url": "https://www.marriott.com/UKYAK",
+"mail": "spw-kyt-rsv@seibugroup.jp"
+},
+{
+"n": "TIAD",
+"ville": "Nagoya",
+"pays": "JPN",
+"lat": 35.163843612,
+"lon": 136.909744309,
+"url": "https://www.marriott.com/NGOAK",
+"mail": "info@hotel-tiad.com",
+"a": 2023
+},
+{
+"n": "THE OSAKA STATION HOTEL",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.70081,
+"lon": 135.4944,
+"url": "https://www.marriott.com/OSAAK",
+"mail": "info@osakastation-hotel.jp",
+"a": 2024
+},
+{
+"n": "The Prince Sakura Tower Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.630967,
+"lon": 139.735453,
+"url": "https://www.marriott.com/TYOAK",
+"mail": "spw-skr-gst@seibugroup.jp"
+},
+{
+"n": "Mesm Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.655886,
+"lon": 139.762753,
+"url": "https://www.marriott.com/TYOAM",
+"mail": "info.tokyo@mesm.jp",
+"a": 2020
+},
+{
+"n": "The Millen Penang",
+"ville": "George Town, Penang",
+"pays": "MYS",
+"lat": 5.4272,
+"lon": 100.3213,
+"url": "https://www.marriott.com/PENTM",
+"mail": "hello@themillenhotel.com"
+},
+{
+"n": "Hotel Stripes Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.157138744,
+"lon": 101.700570928,
+"url": "https://www.marriott.com/KULSP",
+"mail": "enquiry@stripeskl.com",
+"a": 2017
+},
+{
+"n": "The Majestic Hotel Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.139278291,
+"lon": 101.692251645,
+"url": "https://www.marriott.com/KULAK",
+"mail": "enquiry@MajesticKL.com"
+},
+{
+"n": "The Halcyon Private Isles Maldives",
+"ville": "Republic of Maldives",
+"pays": "MDV",
+"lat": 0.5851886996,
+"lon": 73.093004596,
+"url": "https://www.marriott.com/MLEHP",
+"mail": "ak.mlehp.reservations@marriott.com"
+},
+{
+"n": "The Soaltee Kathmandu",
+"ville": "Kathmandu",
+"pays": "NPL",
+"lat": 27.698195,
+"lon": 85.291566,
+"url": "https://www.marriott.com/KTMSK",
+"mail": "info@soaltee.com"
+},
+{
+"n": "The Farm at San Benito",
+"ville": "Lipa",
+"pays": "PHL",
+"lat": 13.92766112,
+"lon": 121.2056811,
+"url": "https://www.marriott.com/MNLFS",
+"mail": "reservations.thefarm@autographhotels.com"
+},
+{
+"n": "Maxwell Reserve Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.279003,
+"lon": 103.844073,
+"url": "https://www.marriott.com/SINAM",
+"mail": "reservations@maxwellreserve.com"
+},
+{
+"n": "Hotel Stripes Singapore Chinatown",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.2839,
+"lon": 103.8471,
+"url": "https://www.marriott.com/SINHS",
+"mail": "ak.sinhs.reservations@autographhotels.com"
+},
+{
+"n": "Duxton Reserve Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.278891,
+"lon": 103.843147,
+"url": "https://www.marriott.com/SINAD",
+"mail": "reservations@duxtonreserve.com"
+},
+{
+"n": "Hotel Onoma, Daejeon",
+"ville": "Daejeon",
+"pays": "KOR",
+"lat": 36.37481,
+"lon": 127.38335,
+"url": "https://www.marriott.com/CJJAK",
+"mail": "rsvn@hotel-onoma.com",
+"a": 2021
+},
+{
+"n": "GRAVITY JOSUN Seoul Pangyo",
+"ville": "Seongnam-si",
+"pays": "KOR",
+"lat": 37.393502,
+"lon": 127.110149,
+"url": "https://www.marriott.com/SELAY",
+"mail": "reservation@GRAVITYHOTEL.com",
+"a": 2020
+},
+{
+"n": "RYSE",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.554406,
+"lon": 126.921213,
+"url": "https://www.marriott.com/SELSA",
+"mail": "info@rysehotel.com",
+"a": 2018
+},
+{
+"n": "Madi Paidi Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.726104476,
+"lon": 100.577884336,
+"url": "https://www.marriott.com/BKKBH",
+"mail": "auto.bkkbh.ays@autographhotels.com",
+"a": 2023
+},
+{
+"n": "Hotel Muse Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.740205635,
+"lon": 100.543351365,
+"url": "https://www.marriott.com/BKKHM",
+"mail": "auto.bkkhm.information@marriott.com"
+},
+{
+"n": "Veranda Resort Phuket",
+"ville": "Mueng",
+"pays": "THA",
+"lat": 7.816646,
+"lon": 98.386152,
+"url": "https://www.marriott.com/HKTVK",
+"mail": "ak.hktvk.rsvn@marriott.com",
+"a": 2024
+},
+{
+"n": "Legacy Mekong, Can Tho",
+"ville": "Can Tho",
+"pays": "VNM",
+"lat": 10.03703,
+"lon": 105.80341,
+"url": "https://www.marriott.com/VCALM"
+},
+{
+"n": "Vinpearl Landmark 81",
+"ville": "Ho Chi Minh City",
+"pays": "VNM",
+"lat": 10.794981517,
+"lon": 106.722053746,
+"url": "https://www.marriott.com/SGNAK",
+"mail": "Autograph.Saigon@marriott.com"
+},
+{
+"n": "Midnight Hotel",
+"ville": "Canberra",
+"pays": "AUS",
+"lat": -35.272953,
+"lon": 149.130617,
+"url": "https://www.marriott.com/CBRAK",
+"mail": "reservations@midnighthotel.com.au",
+"a": 2019
+},
+{
+"n": "Pier One Sydney Harbour",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.854064,
+"lon": 151.208179,
+"url": "https://www.marriott.com/SYDAK",
+"mail": "ak.sydak.ays@autographhotels.com"
+},
+{
+"n": "Royalton Antigua",
+"ville": "Antigua",
+"pays": "ATG",
+"lat": 17.121536,
+"lon": -61.882703,
+"url": "https://www.marriott.com/ANURO",
+"mail": "reservationsRAN-ANU@royaltonresorts.com"
+},
+{
+"n": "Royalton CHIC Antigua, All-Inclusive Resort - Adults Only",
+"ville": "Antigua",
+"pays": "ATG",
+"lat": 17.1599911,
+"lon": -61.8463495,
+"url": "https://www.marriott.com/ANURC",
+"mail": "reservationsCAN-ANU@royaltonresorts.com",
+"a": 2024
+},
+{
+"n": "French Leave Resort",
+"ville": "Eleuthera",
+"pays": "BHS",
+"lat": 25.201340413,
+"lon": -76.245733644,
+"url": "https://www.marriott.com/ELHAK",
+"mail": "wfrancis@frenchleaveresort.com"
+},
+{
+"n": "The Royal at Atlantis",
+"ville": "Paradise Island",
+"pays": "BHS",
+"lat": 25.083667,
+"lon": -77.322416,
+"url": "https://www.marriott.com/NASAK",
+"mail": "AtlantisVIP@atlantisparadise.com"
+},
+{
+"n": "The Cove at Atlantis",
+"ville": "Paradise Island",
+"pays": "BHS",
+"lat": 25.083582,
+"lon": -77.322815,
+"url": "https://www.marriott.com/NASCV",
+"mail": "AtlantisVIP@AtlantisParadise.com"
+},
+{
+"n": "The Coral at Atlantis",
+"ville": "Paradise Island",
+"pays": "BHS",
+"lat": 25.083736,
+"lon": -77.323136,
+"url": "https://www.marriott.com/NASCT",
+"mail": "AtlantisVIP@atlantisparadise.com"
+},
+{
+"n": "Royalton Vessence Barbados Adult-Oriented",
+"ville": "Holetown",
+"pays": "BRB",
+"lat": 13.1883,
+"lon": -59.6369,
+"url": "https://www.marriott.com/BGIRC",
+"mail": "reservationsCBR-BGI@royaltonresorts.com",
+"a": 2026
+},
+{
+"n": "Fort George, Belize",
+"ville": "Belize City",
+"pays": "BLZ",
+"lat": 17.50002,
+"lon": -88.18438,
+"url": "https://www.marriott.com/BZEFG",
+"mail": "reservations@fortgeorgebelize.com"
+},
+{
+"n": "Alaia Belize",
+"ville": "San Pedro Ambergris Caye",
+"pays": "BLZ",
+"lat": 17.905709751,
+"lon": -87.975435896,
+"url": "https://www.marriott.com/SPRAK",
+"mail": "reservations@alaiabelize.com",
+"a": 2021
+},
+{
+"n": "Planet Hollywood Costa Rica by Royalton",
+"ville": "Guanacaste",
+"pays": "CRI",
+"lat": 10.643958984,
+"lon": -85.64846862,
+"url": "https://www.marriott.com/LIRPH",
+"mail": "ReservationsPCR-LIR@planethollywoodhotels.com"
+},
+{
+"n": "El Mangroove",
+"ville": "Guanacaste",
+"pays": "CRI",
+"lat": 10.588221,
+"lon": -85.649285,
+"url": "https://www.marriott.com/LIREL",
+"mail": "reservations@elmangroove.net"
+},
+{
+"n": "Santa Lucia Jungle Hacienda, Costa Rica",
+"ville": "Tarcoles",
+"pays": "CRI",
+"lat": 9.757185598,
+"lon": -84.611911862,
+"url": "https://www.marriott.com/SJOSL",
+"mail": "reservations@santaluciahotel.cr",
+"a": 2026
+},
+{
+"n": "The Pyrmont Curaçao, All-Inclusive Resort – Adults Only",
+"ville": "Willemstad",
+"pays": "CUW",
+"lat": 12.1017799,
+"lon": -68.92448,
+"url": "https://www.marriott.com/CURAK",
+"a": 2026
+},
+{
+"n": "Donoma Las Terrenas Resort & Villas",
+"ville": "Las Terrenas",
+"pays": "DOM",
+"lat": 19.322656,
+"lon": -69.5534,
+"url": "https://www.marriott.com/AZSAK",
+"mail": "info@donomaautographcollection.com",
+"a": 2025
+},
+{
+"n": "Royalton Hideaway Punta Cana, All-Inclusive Resort & Casino – Adults Only",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.732561257,
+"lon": -68.468752684,
+"url": "https://www.marriott.com/PUJHI",
+"mail": "reservationspuntacana@royaltonresorts.com"
+},
+{
+"n": "Royalton Punta Cana, All-Inclusive Resort & Casino",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.732559987,
+"lon": -68.468750002,
+"url": "https://www.marriott.com/PUJRO",
+"mail": "reservationspuntacana@royaltonresorts.com"
+},
+{
+"n": "Royalton CHIC Punta Cana, All-Inclusive Resort & Casino - Adults Only",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.798607526,
+"lon": -68.573309415,
+"url": "https://www.marriott.com/PUJRC",
+"mail": "reservationschicpuntacana@royaltonresorts.com"
+},
+{
+"n": "Royalton Bavaro, All-Inclusive Resort & Casino",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.726059047,
+"lon": -68.465430984,
+"url": "https://www.marriott.com/PUJRB",
+"mail": "reservationsRBA-PUJ@royaltonresorts.com"
+},
+{
+"n": "Royalton Splash Punta Cana, All-Inclusive Resort & Casino",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.727859735,
+"lon": -68.4711521,
+"url": "https://www.marriott.com/PUJRS",
+"mail": "reservationspuntacana@royaltonresorts.com"
+},
+{
+"n": "Royalton Grenada",
+"ville": "Saint George",
+"pays": "GRD",
+"lat": 12.010254238,
+"lon": -61.78257159,
+"url": "https://www.marriott.com/GNDRO",
+"mail": "reservationsRGR-GND@royaltonresorts.com",
+"a": 2021
+},
+{
+"n": "Royalton Blue Waters Montego Bay",
+"ville": "Montego Bay",
+"pays": "JAM",
+"lat": 18.48520529,
+"lon": -77.609759173,
+"url": "https://www.marriott.com/MBJRB",
+"mail": "ReservationsMBJ@royaltonresorts.com"
+},
+{
+"n": "Royalton Hideaway Blue Waters - Montego Bay, All-Inclusive Resort - Adults Only",
+"ville": "Montego Bay",
+"pays": "JAM",
+"lat": 18.48428989,
+"lon": -77.609428202,
+"url": "https://www.marriott.com/MBJRW",
+"mail": "reservationsRBW-MBJ@royaltonresorts.com"
+},
+{
+"n": "Royalton Negril",
+"ville": "Negril, Hanover",
+"pays": "JAM",
+"lat": 18.340597381,
+"lon": -78.339032174,
+"url": "https://www.marriott.com/MBJRN",
+"mail": "reservationsRNG-MBJ@royaltonresorts.com"
+},
+{
+"n": "Grand Lido Negril Au-Naturel, All-Inclusive Resort - Adults Only",
+"ville": "Negril, Hanover",
+"pays": "JAM",
+"lat": 18.342137795,
+"lon": -78.343217345,
+"url": "https://www.marriott.com/MBJGN",
+"mail": "reservationsRNG-MBJ@royaltonresorts.com"
+},
+{
+"n": "Royalton Hideaway Negril, All-Inclusive Resort - Adults Only",
+"ville": "Negril, Hanover",
+"pays": "JAM",
+"lat": 18.340719587,
+"lon": -78.339085818,
+"url": "https://www.marriott.com/MBJHN",
+"mail": "reservationsRNG-MBJ@royaltonresorts.com"
+},
+{
+"n": "Hacienda del Mar Los Cabos",
+"ville": "Cabo San Lucas",
+"pays": "MEX",
+"lat": 22.915910051,
+"lon": -109.834870567,
+"url": "https://www.marriott.com/SJDHA",
+"mail": "reservations@haciendadelmar.com.mx"
+},
+{
+"n": "Boca Alameda Hotel, Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.436175,
+"lon": -99.14627,
+"url": "https://www.marriott.com/MEXBA",
+"mail": "reservaciones.MEXBA@aimbridge.com",
+"a": 2026
+},
+{
+"n": "VETTA Distrito Uno",
+"ville": "Chihuahua",
+"pays": "MEX",
+"lat": 28.66189799,
+"lon": -106.126413068,
+"url": "https://www.marriott.com/CUUAK",
+"mail": "fd.cuuak@landstarhotels.com",
+"a": 2024
+},
+{
+"n": "CASA MAYOR Saltillo, Hotel Hacienda",
+"ville": "Saltillo",
+"pays": "MEX",
+"lat": 25.479425492,
+"lon": -100.979316253,
+"url": "https://www.marriott.com/SLWAK",
+"mail": "reservaciones@casamayorsaltillo.com"
+},
+{
+"n": "Cleviá, San Miguel de Allende",
+"ville": "San Miguel de Allende",
+"pays": "MEX",
+"lat": 20.902098344,
+"lon": -100.751744559,
+"url": "https://www.marriott.com/BJXAK",
+"mail": "dirventas@clevia.com.mx",
+"a": 2025
+},
+{
+"n": "Royalton CHIC Cancun, All-Inclusive Resort - Adults Only",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.127413501,
+"lon": -86.751277714,
+"url": "https://www.marriott.com/CUNRC",
+"mail": "reservationsRCA-CUN@royaltonresorts.com"
+},
+{
+"n": "Royalton Splash Riviera Cancun",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 20.942629,
+"lon": -86.838385,
+"url": "https://www.marriott.com/CUNSR",
+"mail": "reservationsRSC-CUN@royaltonresorts.com",
+"a": 2022
+},
+{
+"n": "Planet Hollywood Cancun by Royalton",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.2898408,
+"lon": -86.8203736,
+"url": "https://www.marriott.com/CUNPC",
+"mail": "ReservationsPCA-CUN@planethollywoodhotels.com",
+"a": 2021
+},
+{
+"n": "Planet Hollywood Cancun Adult Scene by Royalton, All-Inclusive Resort - Adults",
+"ville": "Costa Mujeres",
+"pays": "MEX",
+"lat": 21.2900051,
+"lon": -86.8204377,
+"url": "https://www.marriott.com/CUNPA",
+"mail": "ReservationsPCA-CUN@planethollywoodhotels.com",
+"a": 2021
+},
+{
+"n": "Royalton Riviera Cancun, All-Inclusive Resort & Casino",
+"ville": "Puerto Morelos",
+"pays": "MEX",
+"lat": 20.9464982,
+"lon": -86.8411307,
+"url": "https://www.marriott.com/CUNRV",
+"mail": "ReservationsRRC-CUN@royaltonresorts.com"
+},
+{
+"n": "Royalton Hideaway Riviera Cancun, All-Inclusive Resort - Adults Only",
+"ville": "Puerto Morelos",
+"pays": "MEX",
+"lat": 20.942628948,
+"lon": -86.83838509,
+"url": "https://www.marriott.com/CUNHV",
+"mail": "ReservationsRRC-CUN@royaltonresorts.com"
+},
+{
+"n": "Sortis Hotel, Spa & Casino",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.986687,
+"lon": -79.519622,
+"url": "https://www.marriott.com/PTYAK",
+"mail": "reservaciones@sortishotel.com"
+},
+{
+"n": "The Buenaventura Golf & Beach Resort Panama",
+"ville": "Riviera Pacifica",
+"pays": "PAN",
+"lat": 8.339875,
+"lon": -80.17175,
+"url": "https://www.marriott.com/PTYKP",
+"mail": "reservations@buenaventuraresort.com"
+},
+{
+"n": "Alma San Juan, Puerto Rico",
+"ville": "San Juan",
+"pays": "PRI",
+"lat": 18.466569254,
+"lon": -66.112233241,
+"url": "https://www.marriott.com/SJUAO",
+"mail": "reservations@almasanjuan.com"
+},
+{
+"n": "La Concha Resort, Puerto Rico",
+"ville": "San Juan",
+"pays": "PRI",
+"lat": 18.457361,
+"lon": -66.073438,
+"url": "https://www.marriott.com/SJULC",
+"mail": "info@laconcharesort.com"
+},
+{
+"n": "Royalton Hideaway Saint Lucia, All-Inclusive Resort - Adults Only",
+"ville": "Cap Estate, Gros Islet",
+"pays": "LCA",
+"lat": 14.097430382,
+"lon": -60.950526233,
+"url": "https://www.marriott.com/UVFHI",
+"mail": "ReservationsHSL-UVF@royaltonsresorts.com"
+},
+{
+"n": "Royalton Saint Lucia",
+"ville": "Gros Islet",
+"pays": "LCA",
+"lat": 14.096904591,
+"lon": -60.949824314,
+"url": "https://www.marriott.com/UVFRO",
+"mail": "ReservationsRSL-UVF@royaltonresorts.com"
+},
+{
+"n": "The BRIX",
+"ville": "Port of Spain",
+"pays": "TTO",
+"lat": 10.67495,
+"lon": -61.50736,
+"url": "https://www.marriott.com/POSAK",
+"mail": "reservations@thebrixhotel.com"
+},
+{
+"n": "Buoy Haus Beach Resort St. Thomas",
+"ville": "St Thomas",
+"pays": "VIR",
+"lat": 18.319979,
+"lon": -64.918761,
+"url": "https://www.marriott.com/STTAK",
+"mail": "cpeck@frenchmansreef.co"
+},
+{
+"n": "Imperial Riding School",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.197347,
+"lon": 16.386413,
+"url": "https://www.marriott.com/VIEIR",
+"mail": "info@imperialridingschool-vienna.com"
+},
+{
+"n": "Park Chalet, Shahdag",
+"ville": "Gusar",
+"pays": "AZE",
+"lat": 41.321309,
+"lon": 48.14803,
+"url": "https://www.marriott.com/GYDCS",
+"mail": "central.reservation@absheronhotelgroup.com",
+"a": 2014
+},
+{
+"n": "Pik Palace, Shahdag",
+"ville": "Gusar",
+"pays": "AZE",
+"lat": 41.321309,
+"lon": 48.14803,
+"url": "https://www.marriott.com/GYDPS",
+"mail": "central.reservation@absheronhotelgroup.com",
+"a": 2014
+},
+{
+"n": "Sapphire House Antwerp",
+"ville": "Antwerp",
+"pays": "BEL",
+"lat": 51.219785,
+"lon": 4.4071,
+"url": "https://www.marriott.com/ANRAK",
+"mail": "info@sapphirehouseantwerp.com"
+},
+{
+"n": "Cardo Brussels",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.8558213,
+"lon": 4.357745,
+"url": "https://www.marriott.com/BRUAK",
+"mail": "info.brussels@cardohotels.com"
+},
+{
+"n": "The Isolano, Cres",
+"ville": "Cres",
+"pays": "HRV",
+"lat": 44.9578237,
+"lon": 14.4008613,
+"url": "https://www.marriott.com/RJKCK",
+"mail": "reception@theisolano.com",
+"a": 2024
+},
+{
+"n": "The Landmark Nicosia",
+"ville": "Nicosia",
+"pays": "CYP",
+"lat": 35.158896008,
+"lon": 33.37263987,
+"url": "https://www.marriott.com/LCANL",
+"mail": "reservations@thelandmarknicosia.com"
+},
+{
+"n": "Hotel Telegraaf",
+"ville": "Tallinn",
+"pays": "EST",
+"lat": 59.4377,
+"lon": 24.747264,
+"url": "https://www.marriott.com/TLLAK",
+"mail": "info@telegraafhotel.com"
+},
+{
+"n": "Hotel U14",
+"ville": "Helsinki",
+"pays": "FIN",
+"lat": 60.165143,
+"lon": 24.951283,
+"url": "https://www.marriott.com/HELAK",
+"mail": "info@hotelu14.fi",
+"a": 2020
+},
+{
+"n": "L'Hermitage Gantois",
+"ville": "Lille",
+"pays": "FRA",
+"lat": 50.631431,
+"lon": 3.067664,
+"url": "https://www.marriott.com/LILAK",
+"mail": "hotel@gantoislille.com"
+},
+{
+"n": "La Caserne Chanzy Hotel & Spa",
+"ville": "Reims",
+"pays": "FRA",
+"lat": 49.253442,
+"lon": 4.031853,
+"url": "https://www.marriott.com/RHEAK",
+"mail": "contact@lacasernechanzy.com"
+},
+{
+"n": "Hotel de Bourgtheroulde",
+"ville": "Rouen",
+"pays": "FRA",
+"lat": 49.442178,
+"lon": 1.088876,
+"url": "https://www.marriott.com/UROAK",
+"mail": "info@hotelsparouen.com"
+},
+{
+"n": "Maison Rouge Strasbourg Hotel & Spa",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.5821331,
+"lon": 7.7459585,
+"url": "https://www.marriott.com/SXBAK",
+"mail": "info@maison-rouge.com"
+},
+{
+"n": "Paragraph Resort & Spa Shekvetili",
+"ville": "Shekvetili",
+"pays": "GEO",
+"lat": 41.953486,
+"lon": 41.7651,
+"url": "https://www.marriott.com/BUSAK",
+"mail": "info@paragraphhotels.com",
+"a": 2018
+},
+{
+"n": "Paragraph Golf & Spa Tabori",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.679014096,
+"lon": 44.791881456,
+"url": "https://www.marriott.com/TBSAP",
+"mail": "tabori@paragraphhotels.com",
+"a": 2025
+},
+{
+"n": "DAS AFFALTERBACH, Stuttgart",
+"ville": "Affalterbach",
+"pays": "DEU",
+"lat": 48.91677799,
+"lon": 9.328525211,
+"url": "https://www.marriott.com/STRFK",
+"mail": "info@dasaffalterbach.com",
+"a": 2025
+},
+{
+"n": "Bollants SPA im Park",
+"ville": "Bad Sobernheim",
+"pays": "DEU",
+"lat": 49.77773,
+"lon": 7.65795,
+"url": "https://www.marriott.com/HHNBS",
+"mail": "info@bollants.de"
+},
+{
+"n": "Roomers Baden-Baden",
+"ville": "Baden-Baden",
+"pays": "DEU",
+"lat": 48.768733,
+"lon": 8.231144,
+"url": "https://www.marriott.com/FKBAK",
+"mail": "badenbaden@roomers-hotels.com",
+"a": 2016
+},
+{
+"n": "Hotel Luc",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.514553,
+"lon": 13.391,
+"url": "https://www.marriott.com/BERAG",
+"mail": "info@hotel-luc.com"
+},
+{
+"n": "Roomers Berlin Steinplatz",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.507734,
+"lon": 13.326077,
+"url": "https://www.marriott.com/BERAK",
+"mail": "info.berlin@roomers-hotels.com"
+},
+{
+"n": "Gewandhaus Dresden",
+"ville": "Dresden",
+"pays": "DEU",
+"lat": 51.0489,
+"lon": 13.7424,
+"url": "https://www.marriott.com/DRSAK",
+"mail": "info@gewandhaus-hotel.de"
+},
+{
+"n": "Roomers Frankfurt Central",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.104794,
+"lon": 8.666925,
+"url": "https://www.marriott.com/FRAKR",
+"mail": "central@roomers-hotels.com"
+},
+{
+"n": "LUME Boutique Hotel",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.109532181,
+"lon": 8.669914682,
+"url": "https://www.marriott.com/FRANV",
+"mail": "info@lumeboutiquehotel.com"
+},
+{
+"n": "Hotel Atlantic Hamburg",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.557225,
+"lon": 10.005104,
+"url": "https://www.marriott.com/HAMAK",
+"mail": "atlantic-hamburg@brhhh.com"
+},
+{
+"n": "Louis C. Jacob, Hamburg",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.550394,
+"lon": 9.844176,
+"url": "https://www.marriott.com/HAMKL",
+"mail": "jacob@hotel-jacob.de"
+},
+{
+"n": "Falkenstein Grand",
+"ville": "Koenigstein",
+"pays": "DEU",
+"lat": 50.192156,
+"lon": 8.479922,
+"url": "https://www.marriott.com/FRAFV",
+"mail": "reservations.falkenstein-grand@brhhh.com"
+},
+{
+"n": "Villa Rothschild",
+"ville": "Koenigstein",
+"pays": "DEU",
+"lat": 50.183931,
+"lon": 8.473975,
+"url": "https://www.marriott.com/FRAAR",
+"mail": "reservations.falkenstein-grand@brhhh.com"
+},
+{
+"n": "Schloss Lieser",
+"ville": "Lieser",
+"pays": "DEU",
+"lat": 49.917258,
+"lon": 7.019644,
+"url": "https://www.marriott.com/HHNAK",
+"mail": "info@schlosslieser.de"
+},
+{
+"n": "The Dean Munich",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.139761,
+"lon": 11.540931,
+"url": "https://www.marriott.com/MUCAK",
+"mail": "hello.munich@thedeanhotels.com",
+"a": 2017
+},
+{
+"n": "Hotel Elephant Weimar",
+"ville": "Weimar",
+"pays": "DEU",
+"lat": 50.978978,
+"lon": 11.330186,
+"url": "https://www.marriott.com/ERFAK",
+"mail": "info@hotelelephantweimar.de"
+},
+{
+"n": "Academias Hotel",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.97971,
+"lon": 23.73601,
+"url": "https://www.marriott.com/ATHAK",
+"mail": "info@academiashotel.com",
+"a": 2019
+},
+{
+"n": "Domes Noruz Chania",
+"ville": "Chania-Crete",
+"pays": "GRC",
+"lat": 35.511992,
+"lon": 23.976889,
+"url": "https://www.marriott.com/HERDO",
+"mail": "info@ledrahotelsandvillas.com",
+"a": 2016
+},
+{
+"n": "Domes of Corfu",
+"ville": "Corfu",
+"pays": "GRC",
+"lat": 39.592227,
+"lon": 19.810387,
+"url": "https://www.marriott.com/CFUAK",
+"mail": "info@domesofcorfu.com"
+},
+{
+"n": "Domes of Elounda",
+"ville": "Elounda - Crete",
+"pays": "GRC",
+"lat": 35.292311,
+"lon": 25.729623,
+"url": "https://www.marriott.com/HERAK",
+"mail": "info@domesofelounda.com"
+},
+{
+"n": "Orosea, Paros",
+"ville": "Paros",
+"pays": "GRC",
+"lat": 37.1184765,
+"lon": 25.251932,
+"url": "https://www.marriott.com/PASOR",
+"mail": "info@oroseaparos.com",
+"a": 2026
+},
+{
+"n": "Domes Novos Santorini",
+"ville": "Santorini",
+"pays": "GRC",
+"lat": 36.4718545,
+"lon": 25.3781634,
+"url": "https://www.marriott.com/JTRST",
+"mail": "info@domesnovossantorini.com",
+"a": 2024
+},
+{
+"n": "MonAsty, Thessaloniki",
+"ville": "Thessaloniki",
+"pays": "GRC",
+"lat": 40.633913487,
+"lon": 22.943182255,
+"url": "https://www.marriott.com/SKGAK",
+"mail": "info@monastyhotel.com",
+"a": 2022
+},
+{
+"n": "Odera, Tinos",
+"ville": "Tinos",
+"pays": "GRC",
+"lat": 37.552345,
+"lon": 25.121157,
+"url": "https://www.marriott.com/JMKTI",
+"mail": "info@oderatinos.com",
+"a": 2024
+},
+{
+"n": "Domes Aulus Zante",
+"ville": "Zakynthos",
+"pays": "GRC",
+"lat": 37.730134,
+"lon": 20.87502,
+"url": "https://www.marriott.com/ZTHAZ",
+"mail": "reservations@domesauluszante.com"
+},
+{
+"n": "Dorothea Hotel, Budapest",
+"ville": "Budapest",
+"pays": "HUN",
+"lat": 47.497074715,
+"lon": 19.049419269,
+"url": "https://www.marriott.com/BUDKC",
+"mail": "reception.dorothea@autographhotels.com",
+"a": 2023
+},
+{
+"n": "The College Green Hotel Dublin",
+"ville": "Dublin",
+"pays": "IRL",
+"lat": 53.345504,
+"lon": -6.258725,
+"url": "https://www.marriott.com/DUBCG",
+"mail": "reservations@thecollegegreenhotel.com"
+},
+{
+"n": "The Shelbourne",
+"ville": "Dublin",
+"pays": "IRL",
+"lat": 53.338915,
+"lon": -6.256007,
+"url": "https://www.marriott.com/DUBDT",
+"mail": "guestservices@theshelbourne.com"
+},
+{
+"n": "Powerscourt Hotel",
+"ville": "Enniskerry",
+"pays": "IRL",
+"lat": 53.185608,
+"lon": -6.180564,
+"url": "https://www.marriott.com/DUBAK",
+"mail": "info@powerscourthotel.com"
+},
+{
+"n": "Mount Juliet Estate",
+"ville": "Kilkenny",
+"pays": "IRL",
+"lat": 52.525733,
+"lon": -7.193086,
+"url": "https://www.marriott.com/KKYAK",
+"mail": "reservations@mountjuliet.ie"
+},
+{
+"n": "Mangia’s Sicily Resort",
+"ville": "Brucoli",
+"pays": "ITA",
+"lat": 37.287255388,
+"lon": 15.181933168,
+"url": "https://www.marriott.com/CTABK",
+"mail": "fo.brucoli@mangias.com"
+},
+{
+"n": "Sina Villa Medici",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.775847,
+"lon": 11.242089,
+"url": "https://www.marriott.com/FLRAK",
+"mail": "sinavillamedici@sinahotels.com"
+},
+{
+"n": "Grotta Giusti Thermal Spa Resort Tuscany",
+"ville": "Monsummano Terme",
+"pays": "ITA",
+"lat": 43.866807489,
+"lon": 10.831800398,
+"url": "https://www.marriott.com/FLRGG",
+"mail": "info@grottagiustispa.com"
+},
+{
+"n": "Argentario Golf & Wellness Resort",
+"ville": "Porto Ercole",
+"pays": "ITA",
+"lat": 42.420081466,
+"lon": 11.176710239,
+"url": "https://www.marriott.com/ROMPE",
+"mail": "booking@argentarioresort.it"
+},
+{
+"n": "Sina Bernini Bristol",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.9039431,
+"lon": 12.48908917,
+"url": "https://www.marriott.com/ROMAB",
+"mail": "sinaberninibristol@sinahotels.com"
+},
+{
+"n": "The Pantheon Iconic Rome Hotel",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.897989,
+"lon": 12.475978,
+"url": "https://www.marriott.com/ROMPA",
+"mail": "info@thepantheonhotel.com"
+},
+{
+"n": "Cardo Roma",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.843076318,
+"lon": 12.471467721,
+"url": "https://www.marriott.com/ROMCK",
+"mail": "info.roma@cardohotels.com"
+},
+{
+"n": "Ortea Palace Hotel, Sicily",
+"ville": "Siracusa",
+"pays": "ITA",
+"lat": 37.066529,
+"lon": 15.292159,
+"url": "https://www.marriott.com/CTAOP",
+"mail": "reservations.ortea@russottigh.it"
+},
+{
+"n": "Principessa Forte dei Marmi",
+"ville": "Forte dei Marmi",
+"pays": "ITA",
+"lat": 43.952012,
+"lon": 10.174658,
+"url": "https://www.marriott.com/PSAPK",
+"mail": "info.principessa@autographhotels.com"
+},
+{
+"n": "Grand Universe Lucca",
+"ville": "Lucca",
+"pays": "ITA",
+"lat": 43.841681,
+"lon": 10.501878,
+"url": "https://www.marriott.com/PSAAK",
+"mail": "info@granduniverselucca.com"
+},
+{
+"n": "Sina Brufani",
+"ville": "Perugia",
+"pays": "ITA",
+"lat": 43.108556,
+"lon": 12.387194,
+"url": "https://www.marriott.com/PEGBP",
+"mail": "sinabrufani@sinahotels.com"
+},
+{
+"n": "Mangia’s Costa Ragusa Borgo",
+"ville": "Scoglitti",
+"pays": "ITA",
+"lat": 36.86336114,
+"lon": 14.452476079,
+"url": "https://www.marriott.com/CTAKK",
+"a": 2026
+},
+{
+"n": "Mangia’s Sardinia Resort",
+"ville": "Santa Teresa Gallura",
+"pays": "ITA",
+"lat": 41.24645,
+"lon": 9.232517,
+"url": "https://www.marriott.com/OLBMK",
+"mail": "sardinia@mangias.com"
+},
+{
+"n": "The College Hotel Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.3528214,
+"lon": 4.883720619,
+"url": "https://www.marriott.com/AMSCA",
+"mail": "info@thecollegehotel.com"
+},
+{
+"n": "Hotel Nassau Breda",
+"ville": "Breda",
+"pays": "NLD",
+"lat": 51.586882,
+"lon": 4.77452,
+"url": "https://www.marriott.com/GLZAK",
+"mail": "welcome@hotelnassaubreda.nl",
+"a": 2016
+},
+{
+"n": "Stradom House Hotel & Spa",
+"ville": "Krakow",
+"pays": "POL",
+"lat": 50.05278411,
+"lon": 19.940753264,
+"url": "https://www.marriott.com/KRKAK",
+"mail": "info@stradomhouse.com"
+},
+{
+"n": "Hotel Verte, Warsaw",
+"ville": "Warszawa",
+"pays": "POL",
+"lat": 52.246922222,
+"lon": 21.011513889,
+"url": "https://www.marriott.com/WAWAK",
+"mail": "reception@hotelverte.com"
+},
+{
+"n": "The Ivens",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.709664,
+"lon": -9.140262,
+"url": "https://www.marriott.com/LISTI",
+"mail": "book@theivenshotel.com",
+"a": 2021
+},
+{
+"n": "Forte de Gaia",
+"ville": "Vila Nova de Gaia",
+"pays": "PRT",
+"lat": 41.13632,
+"lon": -8.61837,
+"url": "https://www.marriott.com/OPOLG",
+"mail": "info@fortedegaia.com"
+},
+{
+"n": "Domes Lake Algarve",
+"ville": "Vilamoura, Algarve",
+"pays": "PRT",
+"lat": 37.0788351,
+"lon": -8.1264228,
+"url": "https://www.marriott.com/FAOAK",
+"mail": "reservas@domeslakealgarve.com"
+},
+{
+"n": "The Marmorosch Bucharest",
+"ville": "Bucharest",
+"pays": "ROU",
+"lat": 44.434017077,
+"lon": 26.098841812,
+"url": "https://www.marriott.com/BUHAK",
+"mail": "info@marmorosch.com",
+"a": 2021
+},
+{
+"n": "Hotel AC Baqueira Ski Resort",
+"ville": "Baqueira",
+"pays": "ESP",
+"lat": 42.696303894,
+"lon": 0.9356180258,
+"url": "https://www.marriott.com/ILDBA",
+"mail": "Reception.Baqueira@achmhotels.com"
+},
+{
+"n": "Condes Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.3938,
+"lon": 2.1626,
+"url": "https://www.marriott.com/BCNCB",
+"mail": "reception@condesbarcelona.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Cotton House Hotel",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.39141,
+"lon": 2.171322,
+"url": "https://www.marriott.com/BCNAK",
+"mail": "cottonhouse@hotelcottonhouse.com",
+"a": 2015
+},
+{
+"n": "Hotel Ercilla de Bilbao",
+"ville": "Bilbao",
+"pays": "ESP",
+"lat": 43.261338,
+"lon": -2.938415,
+"url": "https://www.marriott.com/BIOAK",
+"mail": "reservas@ercilladebilbao.com"
+},
+{
+"n": "Palacio Tondon",
+"ville": "Brinas",
+"pays": "ESP",
+"lat": 42.60132,
+"lon": -2.83005,
+"url": "https://www.marriott.com/VITBK",
+"mail": "reception.palaciotondon@achmhotels.com"
+},
+{
+"n": "Grand Hotel Las Dunas",
+"ville": "Estepona",
+"pays": "ESP",
+"lat": 36.45294,
+"lon": -5.06857,
+"url": "https://www.marriott.com/AGPLD",
+"mail": "reception.lasdunas@achmhotels.com"
+},
+{
+"n": "Hotel Palacio De Santa Paula",
+"ville": "Granada",
+"pays": "ESP",
+"lat": 37.17928,
+"lon": -3.59945,
+"url": "https://www.marriott.com/GRXPA",
+"mail": "reception.palaciosantapaula@achmhotels.com"
+},
+{
+"n": "Hacienda Son Antem Golf Resort",
+"ville": "Llucmajor",
+"pays": "ESP",
+"lat": 39.47395,
+"lon": 2.82757,
+"url": "https://www.marriott.com/PMIAK",
+"mail": "reception.sonantem@achmhotels.com"
+},
+{
+"n": "Círculo Gran Vía",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.420104669,
+"lon": -3.700678195,
+"url": "https://www.marriott.com/MADKV",
+"mail": "Reception.CirculoGranVia@achmhotels.com",
+"a": 2017
+},
+{
+"n": "Hotel Palacio Del Retiro",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.41779,
+"lon": -3.68899,
+"url": "https://www.marriott.com/MADRE",
+"mail": "front.palaciodelretiro@achmhotels.com"
+},
+{
+"n": "El Autor Hotel Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.41711,
+"lon": -3.696416,
+"url": "https://www.marriott.com/MADZM",
+"mail": "Reception.ElAutor@achmhotels.com",
+"a": 2024
+},
+{
+"n": "Sabatic Formenter",
+"ville": "San Francesc",
+"pays": "ESP",
+"lat": 38.725657,
+"lon": 1.455175,
+"url": "https://www.marriott.com/IBZFK",
+"a": 2026
+},
+{
+"n": "Hotel Palacio del Carmen",
+"ville": "Santiago de Compostela",
+"pays": "ESP",
+"lat": 42.88067,
+"lon": -8.55261,
+"url": "https://www.marriott.com/SCQAK",
+"mail": "reception.palaciodelcarmen@achmhotels.com"
+},
+{
+"n": "Querencia de Sevilla",
+"ville": "Sevilla",
+"pays": "ESP",
+"lat": 37.387871005,
+"lon": -5.994605715,
+"url": "https://www.marriott.com/SVQAS",
+"mail": "front@querenciasevillahotel.com"
+},
+{
+"n": "Sabàtic, Sitges",
+"ville": "Sitges",
+"pays": "ESP",
+"lat": 41.240348,
+"lon": 1.798437,
+"url": "https://www.marriott.com/BCNKS",
+"mail": "recepcion@hotelsabaticsitges.com",
+"a": 2022
+},
+{
+"n": "Eugenia de Montijo",
+"ville": "Toledo",
+"pays": "ESP",
+"lat": 39.855492,
+"lon": -4.026242,
+"url": "https://www.marriott.com/MADFT",
+"mail": "recepcion@fontecruztoledo.com"
+},
+{
+"n": "Palacio Santa Clara",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.468334,
+"lon": -0.373982,
+"url": "https://www.marriott.com/VLCAK",
+"mail": "front.santaclara@achmhotels.com",
+"a": 2020
+},
+{
+"n": "Grand Hotel Centenari, Valencia",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.469577,
+"lon": -0.37561,
+"url": "https://www.marriott.com/VLCAY",
+"mail": "reception.centenari@grandhotelcentenari.com",
+"a": 2025
+},
+{
+"n": "Hagastrand",
+"ville": "Solna",
+"pays": "SWE",
+"lat": 59.36923625,
+"lon": 18.03128785,
+"url": "https://www.marriott.com/STORP",
+"mail": "info@hagastrand.se"
+},
+{
+"n": "The Hotel Lucerne",
+"ville": "Lucerne",
+"pays": "CHE",
+"lat": 47.047643,
+"lon": 8.307625,
+"url": "https://www.marriott.com/EMLAK",
+"mail": "info@the-hotel.ch"
+},
+{
+"n": "Grand Hotel Suisse Majestic",
+"ville": "Montreux",
+"pays": "CHE",
+"lat": 46.43592,
+"lon": 6.90997,
+"url": "https://www.marriott.com/GVAAK",
+"mail": "suisse-majestic@brhhh.com"
+},
+{
+"n": "Neues Schloss Privat Hotel Zurich",
+"ville": "Zurich",
+"pays": "CHE",
+"lat": 47.365632,
+"lon": 8.535924,
+"url": "https://www.marriott.com/ZRHNS",
+"mail": "info@neuesschloss.com"
+},
+{
+"n": "Kameha Grand Zurich",
+"ville": "Zurich",
+"pays": "CHE",
+"lat": 47.422455,
+"lon": 8.558589,
+"url": "https://www.marriott.com/ZRHAK",
+"mail": "frontoffice.zurich@kameha.com",
+"a": 2015
+},
+{
+"n": "Adahan DeCamondo Pera",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.029124,
+"lon": 28.973268,
+"url": "https://www.marriott.com/ISTAD",
+"mail": "pera@decamondo.com"
+},
+{
+"n": "Burdock Hotel Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.0263,
+"lon": 28.97866,
+"url": "https://www.marriott.com/ISTAO",
+"mail": "info@theburdockhotel.com",
+"a": 2022
+},
+{
+"n": "Orient Occident Hotel Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.01406585,
+"lon": 28.973763355,
+"url": "https://www.marriott.com/ISTAG",
+"mail": "info@orientoccidenthotel.com"
+},
+{
+"n": "Fortuna of Cappadocia",
+"ville": "Nevsehir",
+"pays": "TUR",
+"lat": 38.629346,
+"lon": 34.769668,
+"url": "https://www.marriott.com/NAVAK",
+"mail": "info@fortunaofcappadocia.com"
+},
+{
+"n": "Ceylan Splend'or Uludag",
+"ville": "Osmangazi Bursa",
+"pays": "TUR",
+"lat": 40.10792,
+"lon": 29.14254,
+"url": "https://www.marriott.com/YEIUM",
+"mail": "info@ceylansplendor.com",
+"a": 2025
+},
+{
+"n": "Orientbank Hotel Istanbul",
+"ville": "Sirkeci / Fatih / Istanbul",
+"pays": "TUR",
+"lat": 41.015253,
+"lon": 28.972492,
+"url": "https://www.marriott.com/ISTAR",
+"mail": "info@orientbankhotel.com"
+},
+{
+"n": "University Arms Hotel",
+"ville": "Cambridge",
+"pays": "GBR",
+"lat": 52.202067,
+"lon": 0.125069,
+"url": "https://www.marriott.com/CBGAK",
+"mail": "reservations@universityarms.com"
+},
+{
+"n": "The Glasshouse",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.95679,
+"lon": -3.184858,
+"url": "https://www.marriott.com/EDIAK",
+"mail": "reservations@theglasshousehotel.co.uk"
+},
+{
+"n": "Old Town Chambers",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.949883698,
+"lon": -3.190824721,
+"url": "https://www.marriott.com/EDIOC"
+},
+{
+"n": "St. Pancras London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.529804,
+"lon": -0.125757,
+"url": "https://www.marriott.com/LONPK",
+"mail": "guestservices.stpancras@autographhotels.com"
+},
+{
+"n": "St. Ermin's Hotel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.49875,
+"lon": -0.134264,
+"url": "https://www.marriott.com/LONSE",
+"mail": "reservations@sterminshotel.co.uk"
+},
+{
+"n": "Threadneedles",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.514215,
+"lon": -0.084797,
+"url": "https://www.marriott.com/LONAK",
+"mail": "reservations@hotelthreadneedles.co.uk"
+},
+{
+"n": "The Dixon, Tower Bridge",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.502106,
+"lon": -0.0769,
+"url": "https://www.marriott.com/LONDX",
+"mail": "info@thedixon.co.uk"
+},
+{
+"n": "Bankside Hotel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.507981,
+"lon": -0.104633,
+"url": "https://www.marriott.com/LONKB",
+"mail": "reservations@banksidehotel.com",
+"a": 2018
+},
+{
+"n": "Montcalm East",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.527874241,
+"lon": -0.08901057554,
+"url": "https://www.marriott.com/LONAM",
+"mail": "stay@montcalmeast.com"
+},
+{
+"n": "Montcalm Mayfair",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51524236,
+"lon": -0.159334815,
+"url": "https://www.marriott.com/LONMM",
+"mail": "stay.mayfair@montcalmcollection.com",
+"a": 2025
+},
+{
+"n": "Hotel Xenia",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.494806,
+"lon": -0.19,
+"url": "https://www.marriott.com/LONXE",
+"mail": "info@hotelxenia.co.uk"
+},
+{
+"n": "Montcalm Royal London House",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.521648,
+"lon": -0.085671,
+"url": "https://www.marriott.com/LONMK",
+"mail": "stay.rlh@montcalmcollection.com"
+},
+{
+"n": "The Stratford",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.54527,
+"lon": -0.00762,
+"url": "https://www.marriott.com/LONSH",
+"mail": "info@thestratford.com"
+},
+{
+"n": "Stock Exchange Hotel, Manchester",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.481997431,
+"lon": -2.242768531,
+"url": "https://www.marriott.com/MANSE",
+"mail": "reservations@stockexchangehotel.co.uk"
+},
+{
+"n": "Gulf Hotel Convention and SPA",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.216503679,
+"lon": 50.594482024,
+"url": "https://www.marriott.com/BAHMG",
+"mail": "Info@gulfhotelbahrain.com"
+},
+{
+"n": "Publica Isrotel",
+"ville": "Herzliya Pituach",
+"pays": "ISR",
+"lat": 32.16265,
+"lon": 34.808031,
+"url": "https://www.marriott.com/TLVAK",
+"mail": "YaelB@isrotel.co.il",
+"a": 2017
+},
+{
+"n": "Al Samriya, Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.346651,
+"lon": 51.259389,
+"url": "https://www.marriott.com/DOHAS",
+"mail": "Reservations.AutographAlsamriya@marriott.com",
+"a": 2022
+},
+{
+"n": "Agora, Doha",
+"ville": "Lusail",
+"pays": "QAT",
+"lat": 25.406941102,
+"lon": 51.521251408,
+"url": "https://www.marriott.com/DOHLK",
+"a": 2022
+},
+{
+"n": "SHIRVAN Boutique Hotel, Jeddah",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.572757003,
+"lon": 39.148881212,
+"url": "https://www.marriott.com/JEDAK",
+"mail": "resv@shirvanhotels.com"
+},
+{
+"n": "Hotel Boulevard",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.190134,
+"lon": 55.27454,
+"url": "https://www.marriott.com/DXBDD",
+"mail": "reservations.DXBDD@adnhmc.com"
+},
+{
+"n": "The Heritage Hotel",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.191113,
+"lon": 55.277656,
+"url": "https://www.marriott.com/DXBDZ",
+"mail": "reservations.DBXDZ@ADHNMC.COM"
+},
+{
+"n": "Lapita, Dubai Parks and Resorts",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 24.9163,
+"lon": 55.0059,
+"url": "https://www.marriott.com/DXBAK",
+"mail": "ak.dxbak.reservations@autographhotels.com",
+"a": 2017
+},
+{
+"n": "La Ville Hotel & Suites CITY WALK, Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.208306,
+"lon": 55.26065,
+"url": "https://www.marriott.com/DXBLV",
+"mail": "ak.dxblv.hotel@autographhotels.com",
+"a": 2016
+},
+{
+"n": "Al Habtoor Grand Resort",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.0859964,
+"lon": 55.1411965,
+"url": "https://www.marriott.com/DXBHG",
+"mail": "ak.dxbhg.reservations@marriott.com"
+},
+{
+"n": "Hotel Local Dubai, Jumeirah Village Triangle",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.05804287,
+"lon": 55.19432982,
+"url": "https://www.marriott.com/DXBJK",
+"mail": "info@hotellocaldubai.com",
+"a": 2025
+},
+{
+"n": "The Dorian",
+"ville": "Calgary",
+"pays": "CAN",
+"lat": 51.048522,
+"lon": -114.072999,
+"url": "https://www.marriott.com/YYCAK",
+"mail": "au-calgary@concordhotels.com",
+"a": 2022
+},
+{
+"n": "Kananaskis Mountain Lodge",
+"ville": "Kananaskis Village",
+"pays": "CAN",
+"lat": 50.918153,
+"lon": -115.146242,
+"url": "https://www.marriott.com/YYCKK",
+"mail": "reservations@lodgeatkananaskis.com"
+},
+{
+"n": "The Josie Hotel, RED Mountain",
+"ville": "Rossland",
+"pays": "CAN",
+"lat": 49.102701843,
+"lon": -117.818399943,
+"url": "https://www.marriott.com/YZZAK",
+"mail": "reservations@thejosie.com"
+},
+{
+"n": "Civic Hotel",
+"ville": "Surrey",
+"pays": "CAN",
+"lat": 49.190558,
+"lon": -122.848336,
+"url": "https://www.marriott.com/YVRAK",
+"mail": "Hello@CivicHotel.ca",
+"a": 2018
+},
+{
+"n": "the DOUGLAS",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.275758814,
+"lon": -123.113854915,
+"url": "https://www.marriott.com/YVRPS",
+"mail": "thedouglasautographcollectionleadershipteam@marriott.com",
+"a": 2017
+},
+{
+"n": "The Algonquin Resort St. Andrews by-the-Sea",
+"ville": "St. Andrew's",
+"pays": "CAN",
+"lat": 45.080255975,
+"lon": -67.054453271,
+"url": "https://www.marriott.com/YSJAK",
+"mail": "reservations@algonquinresort.com"
+},
+{
+"n": "The Pearle Hotel & Spa",
+"ville": "Burlington",
+"pays": "CAN",
+"lat": 43.32503,
+"lon": -79.79416,
+"url": "https://www.marriott.com/YHMAK",
+"mail": "ays@thepearlehotel.ca",
+"a": 2021
+},
+{
+"n": "Humaniti Hotel Montreal",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.504083798,
+"lon": -73.562818702,
+"url": "https://www.marriott.com/YULAK",
+"mail": "slavergne@humanitihotel.com",
+"a": 2021
+},
+{
+"n": "The Hotel Saskatchewan",
+"ville": "Regina",
+"pays": "CAN",
+"lat": 50.446663,
+"lon": -104.611775,
+"url": "https://www.marriott.com/YQRAK"
+},
+{
+"n": "The Bessborough Hotel",
+"ville": "Saskatoon",
+"pays": "CAN",
+"lat": 52.125644,
+"lon": -106.658872,
+"url": "https://www.marriott.com/YXEKD",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Elyton Hotel",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 33.514569,
+"lon": -86.805825,
+"url": "https://www.marriott.com/BHMAK",
+"mail": "eweldy@elytonhotel.com"
+},
+{
+"n": "Hotel Wildemont",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 33.487746,
+"lon": -86.774201,
+"url": "https://www.marriott.com/BHMAG",
+"mail": "GBMB_Info@pivothotelgroup.com",
+"a": 2015
+},
+{
+"n": "Grand Hotel Golf Resort & Spa",
+"ville": "Fairhope",
+"pays": "USA",
+"lat": 30.484595,
+"lon": -87.932874,
+"url": "https://www.marriott.com/PTLAK",
+"mail": "grand.central@grand1847.com"
+},
+{
+"n": "Trilogy Hotel Huntsville",
+"ville": "Huntsville",
+"pays": "USA",
+"lat": 34.72777,
+"lon": -86.58926,
+"url": "https://www.marriott.com/HSVAK",
+"mail": "frontoffice@trilogyhuntsville.com",
+"a": 2025
+},
+{
+"n": "Trilogy Hotel Montgomery",
+"ville": "Montgomery",
+"pays": "USA",
+"lat": 32.378905544,
+"lon": -86.30871656,
+"url": "https://www.marriott.com/MGMAK",
+"mail": "twatkins@ascent-hospitality.com",
+"a": 2023
+},
+{
+"n": "Hotel Vin, Rogers-Bentonville",
+"ville": "Rogers",
+"pays": "USA",
+"lat": 36.306028,
+"lon": -94.192083,
+"url": "https://www.marriott.com/XNARK",
+"mail": "info@hotelvinrogers.com",
+"a": 2026
+},
+{
+"n": "The Camby",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.508879,
+"lon": -112.029082,
+"url": "https://www.marriott.com/PHXAK",
+"mail": "info@thecamby.com"
+},
+{
+"n": "The REMI., Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.50139,
+"lon": -111.92345,
+"url": "https://www.marriott.com/PHXDA",
+"mail": "info@theremi-scottsdale.com",
+"a": 2025
+},
+{
+"n": "ADERO Scottsdale Resort",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.60542,
+"lon": -111.76308,
+"url": "https://www.marriott.com/PHXAF",
+"mail": "info@aderoscottsdale.com"
+},
+{
+"n": "Hotel Solea",
+"ville": "Carlsbad",
+"pays": "USA",
+"lat": 33.134138,
+"lon": -117.311704,
+"url": "https://www.marriott.com/SANCK"
+},
+{
+"n": "Kali Hotel & Rooftop",
+"ville": "Inglewood",
+"pays": "USA",
+"lat": 33.9515,
+"lon": -118.3378,
+"url": "https://www.marriott.com/LAXIK",
+"a": 2027
+},
+{
+"n": "Hotel Per La",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.0470241,
+"lon": -118.2554664,
+"url": "https://www.marriott.com/LAXDK",
+"mail": "info@hotelperla.com"
+},
+{
+"n": "The Hollywood Grande",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.09906202,
+"lon": -118.331394661,
+"url": "https://www.marriott.com/LAXKN",
+"mail": "boutlaw@tenfivehospitality.com"
+},
+{
+"n": "westdrift Manhattan Beach",
+"ville": "Manhattan Beach",
+"pays": "USA",
+"lat": 33.900773,
+"lon": -118.388529,
+"url": "https://www.marriott.com/LAXAW"
+},
+{
+"n": "Hotel Nia",
+"ville": "Menlo Park",
+"pays": "USA",
+"lat": 37.482128,
+"lon": -122.176439,
+"url": "https://www.marriott.com/SJCMN",
+"mail": "info@hotelnia.com",
+"a": 2018
+},
+{
+"n": "Lido House",
+"ville": "Newport Beach",
+"pays": "USA",
+"lat": 33.616572,
+"lon": -117.93,
+"url": "https://www.marriott.com/NPBAK",
+"a": 2018
+},
+{
+"n": "HOTEL PASEO",
+"ville": "Palm Desert",
+"pays": "USA",
+"lat": 33.718781,
+"lon": -116.379964,
+"url": "https://www.marriott.com/CTDAK",
+"a": 2018
+},
+{
+"n": "Triada Palm Springs",
+"ville": "Palm Springs",
+"pays": "USA",
+"lat": 33.832487,
+"lon": -116.545101,
+"url": "https://www.marriott.com/PSPAK",
+"mail": "triadainfo@triadapalmsprings.com"
+},
+{
+"n": "Vespera Resort on Pismo Beach",
+"ville": "Pismo Beach",
+"pays": "USA",
+"lat": 35.138083,
+"lon": -120.641853,
+"url": "https://www.marriott.com/SBPAK",
+"mail": "reservations@vesperapismobeach.com",
+"a": 2019
+},
+{
+"n": "The Citizen Hotel",
+"ville": "Sacramento",
+"pays": "USA",
+"lat": 38.5801,
+"lon": -121.4939,
+"url": "https://www.marriott.com/SACAK"
+},
+{
+"n": "Pier South Resort",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.581449,
+"lon": -117.131757,
+"url": "https://www.marriott.com/SANAK",
+"a": 2014
+},
+{
+"n": "Hotel Republic San Diego",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.717708,
+"lon": -117.166858,
+"url": "https://www.marriott.com/SANYA",
+"mail": "frontoffice@hotelrepublicsd.com"
+},
+{
+"n": "The Clancy",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.785529,
+"lon": -122.396703,
+"url": "https://www.marriott.com/SFOAW"
+},
+{
+"n": "The Jay",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.79447,
+"lon": -122.400266,
+"url": "https://www.marriott.com/SFOKD"
+},
+{
+"n": "Hotel Adagio",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.7871,
+"lon": -122.4125,
+"url": "https://www.marriott.com/SFOAK"
+},
+{
+"n": "Inn at the Mission San Juan Capistrano",
+"ville": "San Juan Capistrano",
+"pays": "USA",
+"lat": 33.502361,
+"lon": -117.660783,
+"url": "https://www.marriott.com/SNAAK",
+"mail": "dl-snaakinfo@marriott.com",
+"a": 2020
+},
+{
+"n": "HOTEL CERRO",
+"ville": "San Luis Obispo",
+"pays": "USA",
+"lat": 35.279113123,
+"lon": -120.663291912,
+"url": "https://www.marriott.com/SBPGS",
+"mail": "hello@hotelcerro.com"
+},
+{
+"n": "Hotel Paradox",
+"ville": "Santa Cruz",
+"pays": "USA",
+"lat": 36.976931,
+"lon": -122.020525,
+"url": "https://www.marriott.com/SJCAK",
+"mail": "info@hotelparadox.com"
+},
+{
+"n": "Sandbourne Santa Monica",
+"ville": "Santa Monica",
+"pays": "USA",
+"lat": 34.008706,
+"lon": -118.492041,
+"url": "https://www.marriott.com/LAXSK",
+"mail": "guestservices@sandbournesantamonica.com"
+},
+{
+"n": "The Lodge at Sonoma Resort",
+"ville": "Sonoma",
+"pays": "USA",
+"lat": 38.277287,
+"lon": -122.460742,
+"url": "https://www.marriott.com/SFOAS"
+},
+{
+"n": "TETRA Hotel",
+"ville": "Sunnyvale",
+"pays": "USA",
+"lat": 37.41277215,
+"lon": -122.022839003,
+"url": "https://www.marriott.com/SJCVA",
+"mail": "Connect@TetraHotelSV.com"
+},
+{
+"n": "Beaver Creek Lodge",
+"ville": "Beaver Creek",
+"pays": "USA",
+"lat": 39.603944,
+"lon": -106.518306,
+"url": "https://www.marriott.com/EGEAK",
+"mail": "BCLinfo@kesslercollection.com"
+},
+{
+"n": "The Jacquard",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.7196,
+"lon": -104.951944,
+"url": "https://www.marriott.com/DENCR",
+"mail": "info@thejacquard.com",
+"a": 2018
+},
+{
+"n": "The Brown Palace Hotel and Spa",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.744098663,
+"lon": -104.987747192,
+"url": "https://www.marriott.com/DENAK",
+"mail": "admin@brownpalace.com"
+},
+{
+"n": "The Elizabeth Hotel",
+"ville": "Fort Collins",
+"pays": "USA",
+"lat": 40.58755,
+"lon": -105.073861,
+"url": "https://www.marriott.com/FTCAK",
+"mail": "guest.service@theelizabethcolorado.com",
+"a": 2017
+},
+{
+"n": "Viewline Resort Snowmass",
+"ville": "Snowmass Village",
+"pays": "USA",
+"lat": 39.205937,
+"lon": -106.953621,
+"url": "https://www.marriott.com/ASEAK",
+"mail": "autograph.aseak.reservations@marriott.com"
+},
+{
+"n": "The Mayflower Hotel",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.904676,
+"lon": -77.039696,
+"url": "https://www.marriott.com/WASAK",
+"mail": "WASAKFrontOfficeMgrs@marriott.com"
+},
+{
+"n": "The Potomac Hotel",
+"ville": "Washington DC",
+"pays": "USA",
+"lat": 38.883724,
+"lon": -77.030228,
+"url": "https://www.marriott.com/WASWF"
+},
+{
+"n": "The Inn at Celebration",
+"ville": "Celebration",
+"pays": "USA",
+"lat": 28.31716,
+"lon": -81.542172,
+"url": "https://www.marriott.com/MCOCB"
+},
+{
+"n": "Hotel Colonnade Coral Gables",
+"ville": "Coral Gables",
+"pays": "USA",
+"lat": 25.750519,
+"lon": -80.258315,
+"url": "https://www.marriott.com/MIAAO"
+},
+{
+"n": "The Daytona",
+"ville": "Daytona Beach",
+"pays": "USA",
+"lat": 29.193275,
+"lon": -81.073119,
+"url": "https://www.marriott.com/DABAK",
+"mail": "mweihs@thedaytona.com",
+"a": 2019
+},
+{
+"n": "The Seagate Hotel, Golf & Beach Club",
+"ville": "Delray Beach",
+"pays": "USA",
+"lat": 26.461234066,
+"lon": -80.061355548,
+"url": "https://www.marriott.com/PBIDB"
+},
+{
+"n": "Fenway Hotel",
+"ville": "Dunedin",
+"pays": "USA",
+"lat": 28.006156,
+"lon": -82.791231,
+"url": "https://www.marriott.com/TPADU"
+},
+{
+"n": "Luminary Hotel & Co.",
+"ville": "Fort Myers",
+"pays": "USA",
+"lat": 26.645303946,
+"lon": -81.871325641,
+"url": "https://www.marriott.com/RSWAK",
+"mail": "reservations@luminaryhotel.com",
+"a": 2020
+},
+{
+"n": "Waterline Villas & Marina",
+"ville": "Holmes Beach",
+"pays": "USA",
+"lat": 27.506353,
+"lon": -82.714175,
+"url": "https://www.marriott.com/SRQAK",
+"mail": "reservations@waterlineresort.com",
+"a": 2017
+},
+{
+"n": "Playa Largo Resort & Spa",
+"ville": "Key Largo",
+"pays": "USA",
+"lat": 25.073445203,
+"lon": -80.465005,
+"url": "https://www.marriott.com/MTHAK",
+"mail": "info@PlayaLargoResort.com",
+"a": 2016
+},
+{
+"n": "La Concha Key West",
+"ville": "Key West",
+"pays": "USA",
+"lat": 24.556199387,
+"lon": -81.803497846,
+"url": "https://www.marriott.com/EYWAW",
+"mail": "reservations@laconchakeywest.com"
+},
+{
+"n": "The Saint Hotel Key West, Adult Only",
+"ville": "Key West",
+"pays": "USA",
+"lat": 24.556672,
+"lon": -81.804111,
+"url": "https://www.marriott.com/EYWAK",
+"a": 2016
+},
+{
+"n": "Walt Disney World Swan Reserve",
+"ville": "Lake Buena Vista",
+"pays": "USA",
+"lat": 28.36463,
+"lon": -81.56176,
+"url": "https://www.marriott.com/MCOKC",
+"a": 2021
+},
+{
+"n": "Dua Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.761289,
+"lon": -80.1936874,
+"url": "https://www.marriott.com/MIABK",
+"mail": "hello@duamiamihotel.com"
+},
+{
+"n": "Hotel Beaux Arts",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.77125,
+"lon": -80.188819,
+"url": "https://www.marriott.com/MIAAX",
+"mail": "personalconcierge.hotelbeauxarts@mdmusa.com"
+},
+{
+"n": "Cadillac Hotel & Beach Club",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.812206,
+"lon": -80.122966,
+"url": "https://www.marriott.com/MIAKC",
+"mail": "info@cadillachotelmiamibeach.com"
+},
+{
+"n": "UNFRAMED, Miami Beach",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.79225,
+"lon": -80.131444,
+"url": "https://www.marriott.com/MIASP",
+"a": 2026
+},
+{
+"n": "Hotel Effie Sandestin",
+"ville": "Miramar Beach",
+"pays": "USA",
+"lat": 30.391692,
+"lon": -86.324057,
+"url": "https://www.marriott.com/VPSAK",
+"mail": "auto.vpsak.ops@marriott.com"
+},
+{
+"n": "Castle Hotel",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.4401,
+"lon": -81.46915,
+"url": "https://www.marriott.com/MCOCA",
+"mail": "castlehotelfrontoffice@marriott.com"
+},
+{
+"n": "Hotel Beauden",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.538813,
+"lon": -81.378986,
+"url": "https://www.marriott.com/MCOAK"
+},
+{
+"n": "Art Ovation Hotel",
+"ville": "Sarasota",
+"pays": "USA",
+"lat": 27.336553,
+"lon": -82.544847,
+"url": "https://www.marriott.com/SRQSA",
+"mail": "info@artovationhotel.com",
+"a": 2018
+},
+{
+"n": "Grand Bohemian Casa Monica, St. Augustine",
+"ville": "St. Augustine",
+"pays": "USA",
+"lat": 29.891616,
+"lon": -81.313703,
+"url": "https://www.marriott.com/JAXAK",
+"mail": "CMH-INFO@kesslerhospitality.com"
+},
+{
+"n": "The Vinoy Resort & Golf Club",
+"ville": "St. Petersburg",
+"pays": "USA",
+"lat": 27.778315702,
+"lon": -82.630384461,
+"url": "https://www.marriott.com/TPAPK",
+"mail": "vinoy.info@thevinoy.com"
+},
+{
+"n": "Hotel Duval",
+"ville": "Tallahassee",
+"pays": "USA",
+"lat": 30.445968,
+"lon": -84.280668,
+"url": "https://www.marriott.com/TLHAK"
+},
+{
+"n": "The CURRENT Hotel",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.962542,
+"lon": -82.569008,
+"url": "https://www.marriott.com/TPARO",
+"a": 2019
+},
+{
+"n": "Epicurean Hotel",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.930768,
+"lon": -82.483701,
+"url": "https://www.marriott.com/TPAAK",
+"mail": "reservations@mainsailhotels.com",
+"a": 2013
+},
+{
+"n": "The Ben",
+"ville": "West Palm Beach",
+"pays": "USA",
+"lat": 26.714756,
+"lon": -80.051406,
+"url": "https://www.marriott.com/PBIAK",
+"mail": "reservations@thebenwestpalm.com",
+"a": 2020
+},
+{
+"n": "The Belgrove Resort & Spa, West Palm Beach",
+"ville": "West Palm Beach",
+"pays": "USA",
+"lat": 26.7364607,
+"lon": -80.0844276,
+"url": "https://www.marriott.com/PBIWK",
+"mail": "Inquiries@thebelgrove.com",
+"a": 2024
+},
+{
+"n": "The Hotel at Avalon",
+"ville": "Alpharetta",
+"pays": "USA",
+"lat": 34.070797,
+"lon": -84.275142,
+"url": "https://www.marriott.com/ATLRE",
+"mail": "frontoffice@hotelatavalon.com",
+"a": 2018
+},
+{
+"n": "Hotel Colee, Atlanta Buckhead",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.847431,
+"lon": -84.366016,
+"url": "https://www.marriott.com/ATLAH"
+},
+{
+"n": "Epicurean Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.785342,
+"lon": -84.387457,
+"url": "https://www.marriott.com/ATLMK",
+"mail": "aamato@mainsailhotels.com",
+"a": 2021
+},
+{
+"n": "The Tess",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.8383,
+"lon": -84.3744,
+"url": "https://www.marriott.com/ATLNK"
+},
+{
+"n": "Twelve Midtown",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.791817392,
+"lon": -84.397724119,
+"url": "https://www.marriott.com/ATLAS",
+"mail": "tasevents@twelvehotels.com"
+},
+{
+"n": "Glenn Hotel",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.757646853,
+"lon": -84.392517602,
+"url": "https://www.marriott.com/ATLAK"
+},
+{
+"n": "Twelve Downtown",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.765428,
+"lon": -84.387775,
+"url": "https://www.marriott.com/ATLPK",
+"mail": "tcphconcierge@twelvehotels.com"
+},
+{
+"n": "Hotel Orielle",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.081653,
+"lon": -81.092535,
+"url": "https://www.marriott.com/SAVAK",
+"mail": "BRFinfo@kesslercollection.com",
+"a": 2010
+},
+{
+"n": "The Laylow Waikiki",
+"ville": "Honolulu",
+"pays": "USA",
+"lat": 21.279436,
+"lon": -157.826381,
+"url": "https://www.marriott.com/HNLAK",
+"mail": "LaylowReservations@laylowwaikiki.com"
+},
+{
+"n": "Mauna Kea Beach Hotel",
+"ville": "Kohala Coast",
+"pays": "USA",
+"lat": 20.006044,
+"lon": -155.824356,
+"url": "https://www.marriott.com/KOAAK",
+"mail": "maunaconcierge@maunakeabeachhotel.com"
+},
+{
+"n": "Koloa Landing Resort at Poipu",
+"ville": "Koloa",
+"pays": "USA",
+"lat": 21.880639,
+"lon": -159.465822,
+"url": "https://www.marriott.com/LIHAK",
+"mail": "reservations@koloalandingresort.com"
+},
+{
+"n": "Hotel Blackhawk",
+"ville": "Davenport",
+"pays": "USA",
+"lat": 41.522480473,
+"lon": -90.572632179,
+"url": "https://www.marriott.com/MLIAK"
+},
+{
+"n": "The Current Iowa",
+"ville": "Davenport",
+"pays": "USA",
+"lat": 41.521828,
+"lon": -90.575444,
+"url": "https://www.marriott.com/MLIAQ",
+"mail": "FD@TheCurrentIowa.com"
+},
+{
+"n": "Surety Hotel",
+"ville": "Des Moines",
+"pays": "USA",
+"lat": 41.58521,
+"lon": -93.62461,
+"url": "https://www.marriott.com/DSMKD",
+"mail": "info@suretyhotel.com"
+},
+{
+"n": "The Warrior Hotel",
+"ville": "Sioux City",
+"pays": "USA",
+"lat": 42.496442,
+"lon": -96.403864,
+"url": "https://www.marriott.com/SUXAK",
+"mail": "fd@thewarriorhotel.com"
+},
+{
+"n": "Hotel Chicago Downtown",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.888589,
+"lon": -87.62831,
+"url": "https://www.marriott.com/CHIAX",
+"mail": "khiggins@thehotelchicago.com"
+},
+{
+"n": "The Talbott",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.899629949,
+"lon": -87.627458473,
+"url": "https://www.marriott.com/CHIDK",
+"mail": "talbottreservations@evolutionhospitality.com"
+},
+{
+"n": "Hotel EMC2",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.893544,
+"lon": -87.621639,
+"url": "https://www.marriott.com/CHIDX",
+"mail": "info@hotelemc2.com",
+"a": 2017
+},
+{
+"n": "The Blackstone",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.873926,
+"lon": -87.624203,
+"url": "https://www.marriott.com/CHIAB",
+"mail": "Info@theblackstonehotel.com"
+},
+{
+"n": "The LaSalle Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.878991669,
+"lon": -87.632445902,
+"url": "https://www.marriott.com/CHIAD",
+"mail": "info@thelasallechicago.com",
+"a": 2022
+},
+{
+"n": "The Drake Oak Brook",
+"ville": "Oak Brook",
+"pays": "USA",
+"lat": 41.845142,
+"lon": -87.9276,
+"url": "https://www.marriott.com/CHIAO",
+"mail": "obdfrontdesk@firsthospitality.com"
+},
+{
+"n": "Hotel Carmichael",
+"ville": "Carmel",
+"pays": "USA",
+"lat": 39.969125,
+"lon": -86.128839,
+"url": "https://www.marriott.com/INDAK",
+"mail": "info@hotelcarmichael.com",
+"a": 2020
+},
+{
+"n": "The Union Club Hotel at Purdue University",
+"ville": "West Lafayette",
+"pays": "USA",
+"lat": 40.425,
+"lon": -86.91045,
+"url": "https://www.marriott.com/INDWK",
+"mail": "info@purdueunionclubhotel.com"
+},
+{
+"n": "Ambassador Hotel Wichita",
+"ville": "Wichita",
+"pays": "USA",
+"lat": 37.685519,
+"lon": -97.33548,
+"url": "https://www.marriott.com/ICTAK",
+"mail": "wichitaconcierge@ambassadorhc.com"
+},
+{
+"n": "Hotel Distil",
+"ville": "Louisville",
+"pays": "USA",
+"lat": 38.256511,
+"lon": -85.751678,
+"url": "https://www.marriott.com/SDFAK",
+"a": 2019
+},
+{
+"n": "WATERMARK Baton Rouge",
+"ville": "Baton Rouge",
+"pays": "USA",
+"lat": 30.447975,
+"lon": -91.188014,
+"url": "https://www.marriott.com/BTRAK",
+"mail": "info@watermarkbr.com"
+},
+{
+"n": "The Eliza Jane",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.9503,
+"lon": -90.0681,
+"url": "https://www.marriott.com/MSYEJ",
+"mail": "info@theelizajane.com"
+},
+{
+"n": "The Saint Hotel, New Orleans, French Quarter",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.954808354,
+"lon": -90.071173087,
+"url": "https://www.marriott.com/MSYAK"
+},
+{
+"n": "Q&C Hotel and Bar New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.949844,
+"lon": -90.068833,
+"url": "https://www.marriott.com/MSYQC",
+"mail": "info@qandc.com"
+},
+{
+"n": "The Envoy Hotel",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.353437,
+"lon": -71.048368,
+"url": "https://www.marriott.com/BOSAK",
+"mail": "frontdesk@theenvoyhotel.com",
+"a": 2015
+},
+{
+"n": "The Row Hotel at Assembly Row",
+"ville": "Somerville",
+"pays": "USA",
+"lat": 42.393453,
+"lon": -71.079689,
+"url": "https://www.marriott.com/BOSSV",
+"mail": "info@therowhotelboston.com",
+"a": 2018
+},
+{
+"n": "Annapolis Waterfront Hotel",
+"ville": "Annapolis",
+"pays": "USA",
+"lat": 38.975435,
+"lon": -76.485562,
+"url": "https://www.marriott.com/BWIAK",
+"mail": "info@annapoliswaterfront.com"
+},
+{
+"n": "Merriweather Lakehouse",
+"ville": "Columbia",
+"pays": "USA",
+"lat": 39.217313,
+"lon": -76.854473,
+"url": "https://www.marriott.com/BWIAO",
+"mail": "info@merriweatherlakehouse.com"
+},
+{
+"n": "The Press Hotel",
+"ville": "Portland",
+"pays": "USA",
+"lat": 43.658797,
+"lon": -70.256441,
+"url": "https://www.marriott.com/PWMAK",
+"mail": "info@thepresshotel.com"
+},
+{
+"n": "The Vanguard Ann Arbor",
+"ville": "Ann Arbor",
+"pays": "USA",
+"lat": 42.282522,
+"lon": -83.735849,
+"url": "https://www.marriott.com/DTWAA",
+"mail": "jnelson@greenwoodhospitality.com",
+"a": 2025
+},
+{
+"n": "The Henry",
+"ville": "Dearborn",
+"pays": "USA",
+"lat": 42.320384,
+"lon": -83.216963,
+"url": "https://www.marriott.com/DTWAK",
+"mail": "info@behenry.com"
+},
+{
+"n": "Dearborn Inn",
+"ville": "Dearborn",
+"pays": "USA",
+"lat": 42.29686,
+"lon": -83.22758,
+"url": "https://www.marriott.com/DTWDK"
+},
+{
+"n": "Hotel David Whitney",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.335805,
+"lon": -83.050508,
+"url": "https://www.marriott.com/DTWKD"
+},
+{
+"n": "Emery",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.978558,
+"lon": -93.266917,
+"url": "https://www.marriott.com/MSPAK",
+"mail": "hello@hotelemery.com"
+},
+{
+"n": "Elliot Park Hotel",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.972364,
+"lon": -93.266553,
+"url": "https://www.marriott.com/MSPAD",
+"mail": "info@elliotparkhotel.com",
+"a": 2018
+},
+{
+"n": "Ambassador Hotel Kansas City",
+"ville": "Kansas City",
+"pays": "USA",
+"lat": 39.100496,
+"lon": -94.58058,
+"url": "https://www.marriott.com/MCIAA",
+"mail": "tturner@ambassadorhc.com"
+},
+{
+"n": "The Raphael Hotel",
+"ville": "Kansas City",
+"pays": "USA",
+"lat": 39.039872,
+"lon": -94.591269,
+"url": "https://www.marriott.com/MCIAK",
+"mail": "info@raphaelkc.com"
+},
+{
+"n": "Hotel Saint Louis",
+"ville": "St Louis",
+"pays": "USA",
+"lat": 38.628431,
+"lon": -90.191447,
+"url": "https://www.marriott.com/STLAK"
+},
+{
+"n": "Grand Bohemian Lodge Asheville",
+"ville": "Asheville",
+"pays": "USA",
+"lat": 35.566536,
+"lon": -82.544277,
+"url": "https://www.marriott.com/AVLAK",
+"mail": "GBAinfo@kesslercollection.com",
+"a": 2010
+},
+{
+"n": "The Siena Hotel",
+"ville": "Chapel Hill",
+"pays": "USA",
+"lat": 35.930396,
+"lon": -79.034532,
+"url": "https://www.marriott.com/RDUAK",
+"mail": "acarey@sienahotel.com"
+},
+{
+"n": "Grand Bohemian Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.228181,
+"lon": -80.844325,
+"url": "https://www.marriott.com/CLTAK",
+"mail": "GBCHinfo@kesslerhospitality.com",
+"a": 2020
+},
+{
+"n": "The StateView Hotel",
+"ville": "Raleigh",
+"pays": "USA",
+"lat": 35.763081,
+"lon": -78.678014,
+"url": "https://www.marriott.com/RDUAS",
+"a": 2017
+},
+{
+"n": "The Farnam",
+"ville": "Omaha",
+"pays": "USA",
+"lat": 41.257321,
+"lon": -95.93268,
+"url": "https://www.marriott.com/OMAAK",
+"mail": "Info@TheFarnamHotel.com",
+"a": 2021
+},
+{
+"n": "The MC Hotel",
+"ville": "Montclair",
+"pays": "USA",
+"lat": 40.817492,
+"lon": -74.222464,
+"url": "https://www.marriott.com/EWRAK",
+"mail": "info@themchotel.com",
+"a": 2019
+},
+{
+"n": "Envue",
+"ville": "Weehawken",
+"pays": "USA",
+"lat": 40.774406,
+"lon": -74.011422,
+"url": "https://www.marriott.com/LGAAW",
+"mail": "mstorm@envuehotel.com",
+"a": 2019
+},
+{
+"n": "The Reserve at Park MGM",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.104706,
+"lon": -115.17463,
+"url": "https://www.marriott.com/LASRV",
+"mail": "guestservices@parkmgm.com"
+},
+{
+"n": "ARIA Resort & Casino",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.107349,
+"lon": -115.176584,
+"url": "https://www.marriott.com/LASAR",
+"mail": "guestservices@aria.com"
+},
+{
+"n": "The Cosmopolitan of Las Vegas",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.108987,
+"lon": -115.17315,
+"url": "https://www.marriott.com/LASCO",
+"mail": "autograph@cosmopolitanlasvegas.com",
+"a": 2010
+},
+{
+"n": "The Algonquin Hotel Times Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.755589,
+"lon": -73.981863,
+"url": "https://www.marriott.com/NYCAK"
+},
+{
+"n": "The Lexington Hotel",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.755013,
+"lon": -73.973252,
+"url": "https://www.marriott.com/NYCLX"
+},
+{
+"n": "The Opus Westchester",
+"ville": "White Plains",
+"pays": "USA",
+"lat": 41.032597,
+"lon": -73.76661,
+"url": "https://www.marriott.com/NYCAP",
+"mail": "info@theopuswestchester.com"
+},
+{
+"n": "The Lytle Park Hotel",
+"ville": "Cincinnati",
+"pays": "USA",
+"lat": 39.101358,
+"lon": -84.503425,
+"url": "https://www.marriott.com/CVGAK",
+"a": 2020
+},
+{
+"n": "Hotel Cleveland",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.499,
+"lon": -81.694301,
+"url": "https://www.marriott.com/CLEDK",
+"mail": "pbrophy@thehotelcleveland.com"
+},
+{
+"n": "Metropolitan at The 9",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.49972,
+"lon": -81.686125,
+"url": "https://www.marriott.com/CLEAK",
+"mail": "info@metropolitancleveland.com",
+"a": 2014
+},
+{
+"n": "Hotel LeVeque",
+"ville": "Columbus",
+"pays": "USA",
+"lat": 39.962209872,
+"lon": -83.001677429,
+"url": "https://www.marriott.com/CMHAK",
+"mail": "sgrose@firsthospitality.com",
+"a": 2017
+},
+{
+"n": "The National",
+"ville": "Oklahoma City",
+"pays": "USA",
+"lat": 35.468669,
+"lon": -97.5162409,
+"url": "https://www.marriott.com/OKCAD",
+"mail": "info@thenationalokc.com"
+},
+{
+"n": "Ambassador Hotel Oklahoma City",
+"ville": "Oklahoma City",
+"pays": "USA",
+"lat": 35.480221,
+"lon": -97.520674,
+"url": "https://www.marriott.com/OKCAK",
+"mail": "okcconcierge@ambassadorhc.com"
+},
+{
+"n": "Ambassador Hotel Tulsa",
+"ville": "Tulsa",
+"pays": "USA",
+"lat": 36.142571,
+"lon": -95.987902,
+"url": "https://www.marriott.com/TULAK",
+"mail": "tulsaconcierge@ambassadorhc.com"
+},
+{
+"n": "Hi-Lo Hotel",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.520314,
+"lon": -122.675457,
+"url": "https://www.marriott.com/PDXAK",
+"mail": "info@hi-lo-hotel.com"
+},
+{
+"n": "The Notary Hotel, Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.952934,
+"lon": -75.16225,
+"url": "https://www.marriott.com/PHLAK"
+},
+{
+"n": "The Oaklander Hotel",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.445158,
+"lon": -79.954839,
+"url": "https://www.marriott.com/PITAK",
+"mail": "au.pittsburghoaklander@concordhotels.com",
+"a": 2019
+},
+{
+"n": "The Industrialist Hotel, Pittsburgh",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.439873,
+"lon": -80.001338,
+"url": "https://www.marriott.com/PITAD",
+"mail": "info@theindustrialisthotel.com",
+"a": 2021
+},
+{
+"n": "The Atterbury Hotel",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.443814,
+"lon": -80.00262,
+"url": "https://www.marriott.com/PITKD"
+},
+{
+"n": "Hotel Operis",
+"ville": "Charleston",
+"pays": "USA",
+"lat": 32.783119,
+"lon": -79.932295,
+"url": "https://www.marriott.com/CHSAK",
+"mail": "GBC_INFO@pivothotelgroup.com",
+"a": 2015
+},
+{
+"n": "Grand Bohemian Lodge Greenville",
+"ville": "Greenville",
+"pays": "USA",
+"lat": 34.844553,
+"lon": -82.399846,
+"url": "https://www.marriott.com/GSPAK",
+"mail": "Gvl-info@kesslercollection.com",
+"a": 2022
+},
+{
+"n": "The Edwin Hotel",
+"ville": "Chattanooga",
+"pays": "USA",
+"lat": 35.055383,
+"lon": -85.307628,
+"url": "https://www.marriott.com/CHAAK",
+"mail": "contact@theedwinhotel.com",
+"a": 2018
+},
+{
+"n": "The Union Station Nashville Yards",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.157337189,
+"lon": -86.784637451,
+"url": "https://www.marriott.com/BNAAK"
+},
+{
+"n": "The Barfield",
+"ville": "Amarillo",
+"pays": "USA",
+"lat": 35.207414,
+"lon": -101.837381,
+"url": "https://www.marriott.com/AMAAK",
+"mail": "info@thebarfield.com"
+},
+{
+"n": "Hotel Trinity",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.265922,
+"lon": -97.740058,
+"url": "https://www.marriott.com/AUSDK",
+"a": 2026
+},
+{
+"n": "The Otis Hotel Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.282167,
+"lon": -97.74305,
+"url": "https://www.marriott.com/AUSAK",
+"mail": "curators@otishotel.com",
+"a": 2020
+},
+{
+"n": "The Stella Hotel",
+"ville": "Bryan",
+"pays": "USA",
+"lat": 30.60102,
+"lon": -96.38216,
+"url": "https://www.marriott.com/CLLAK",
+"mail": "reservation@thestellahotel.com"
+},
+{
+"n": "The Stoneleigh",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.797497,
+"lon": -96.807373,
+"url": "https://www.marriott.com/DALKL"
+},
+{
+"n": "The Adolphus",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.779882,
+"lon": -96.799835,
+"url": "https://www.marriott.com/DALAK",
+"mail": "hello@adolphus.com"
+},
+{
+"n": "HALL Arts Hotel, Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.78979,
+"lon": -96.8,
+"url": "https://www.marriott.com/DALDK",
+"mail": "frontoffice@hallartshotel.com"
+},
+{
+"n": "Hotel Paso Del Norte",
+"ville": "El Paso",
+"pays": "USA",
+"lat": 31.757953,
+"lon": -106.489386,
+"url": "https://www.marriott.com/ELPAK",
+"mail": "info@hotelpdn.com"
+},
+{
+"n": "Hotel Drover",
+"ville": "Fort Worth",
+"pays": "USA",
+"lat": 32.786828,
+"lon": -97.346349,
+"url": "https://www.marriott.com/DFWAK",
+"mail": "hello@hoteldrover.com",
+"a": 2021
+},
+{
+"n": "The Sinclair",
+"ville": "Fort Worth",
+"pays": "USA",
+"lat": 32.754058,
+"lon": -97.330967,
+"url": "https://www.marriott.com/DALSN",
+"mail": "frontdesk@thesinclairhotel.com"
+},
+{
+"n": "HALL Park Hotel",
+"ville": "Frisco",
+"pays": "USA",
+"lat": 33.105337,
+"lon": -96.828226,
+"url": "https://www.marriott.com/DALOK",
+"mail": "info@hallparkhotel.com",
+"a": 2024
+},
+{
+"n": "Grand Galvez Resort",
+"ville": "Galveston",
+"pays": "USA",
+"lat": 29.29278,
+"lon": -94.78607,
+"url": "https://www.marriott.com/HOUGA"
+},
+{
+"n": "Hotel Vin, Grapevine",
+"ville": "Grapevine",
+"pays": "USA",
+"lat": 32.933019,
+"lon": -97.076814,
+"url": "https://www.marriott.com/DALGA",
+"mail": "info@hotelvin.com",
+"a": 2020
+},
+{
+"n": "Hotel ICON",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.762894,
+"lon": -95.360328,
+"url": "https://www.marriott.com/HOUAK",
+"mail": "reservations@hotelicon.com"
+},
+{
+"n": "The Laura Hotel, Houston Downtown",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.75499,
+"lon": -95.36561,
+"url": "https://www.marriott.com/HOUKD",
+"mail": "reservations@thelaurahotel.com"
+},
+{
+"n": "The Greenleigh, River Oaks",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.7417025,
+"lon": -95.45627289,
+"url": "https://www.marriott.com/HOUKE",
+"mail": "hello@thegreenleigh.com",
+"a": 2027
+},
+{
+"n": "Plaza San Antonio Hotel & Spa",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.418920935,
+"lon": -98.489198575,
+"url": "https://www.marriott.com/SATKD",
+"mail": "SATKD@marriott.com",
+"a": 2024
+},
+{
+"n": "Homestead Midway Utah",
+"ville": "Midway",
+"pays": "USA",
+"lat": 40.5232,
+"lon": -111.4844,
+"url": "https://www.marriott.com/PVUMK",
+"mail": "front.desk@homesteadmidwayutah.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Hotel Park City",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.662532,
+"lon": -111.513489,
+"url": "https://www.marriott.com/SLCAK",
+"mail": "info@hotelparkcity.com"
+},
+{
+"n": "Asher Adams",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.769387,
+"lon": -111.9031,
+"url": "https://www.marriott.com/SLCAU",
+"mail": "nvuijsters@asheradamshotel.com",
+"a": 2024
+},
+{
+"n": "The Advenire",
+"ville": "St George",
+"pays": "USA",
+"lat": 37.109653,
+"lon": -113.58375,
+"url": "https://www.marriott.com/SGUAK",
+"mail": "theadvenire@peghospitalitygroup.com",
+"a": 2019
+},
+{
+"n": "The Alexandrian Old Town Alexandria",
+"ville": "Alexandria",
+"pays": "USA",
+"lat": 38.804647,
+"lon": -77.04445,
+"url": "https://www.marriott.com/WASMO",
+"mail": "frontdesk@thealexandrian.com"
+},
+{
+"n": "The Satire",
+"ville": "Alexandria",
+"pays": "USA",
+"lat": 38.8157438,
+"lon": -77.042963,
+"url": "https://www.marriott.com/WASKA",
+"mail": "inquiries@thesatirehotel.com"
+},
+{
+"n": "Morrison House Old Town Alexandria",
+"ville": "Alexandria",
+"pays": "USA",
+"lat": 38.804269,
+"lon": -77.048386,
+"url": "https://www.marriott.com/WASMH",
+"mail": "frontdesk@thealexandrian.com"
+},
+{
+"n": "The Draftsman, Charlottesville, University",
+"ville": "Charlottesville",
+"pays": "USA",
+"lat": 38.032597,
+"lon": -78.496308,
+"url": "https://www.marriott.com/CHOAK",
+"a": 2018
+},
+{
+"n": "Glass Light Hotel & Gallery",
+"ville": "Norfolk",
+"pays": "USA",
+"lat": 36.848139,
+"lon": -76.291642,
+"url": "https://www.marriott.com/ORFAV",
+"mail": "frontdesk@glasslighthotel.com",
+"a": 2019
+},
+{
+"n": "The Historic Cavalier Hotel and Beach Club",
+"ville": "Virginia Beach",
+"pays": "USA",
+"lat": 36.869368,
+"lon": -75.983578,
+"url": "https://www.marriott.com/ORFAK",
+"mail": "lfriedriszik@heihotels.com"
+},
+{
+"n": "Williamsburg Lodge",
+"ville": "Williamsburg",
+"pays": "USA",
+"lat": 37.268347,
+"lon": -76.700764,
+"url": "https://www.marriott.com/PHFAK",
+"mail": "kkapandelov@cwf.org"
+},
+{
+"n": "The Harborvale",
+"ville": "Burlington",
+"pays": "USA",
+"lat": 44.479131,
+"lon": -73.217784,
+"url": "https://www.marriott.com/BTVAK",
+"mail": "harborvale.guest.services@marriott.com"
+},
+{
+"n": "Davenport Hotel",
+"ville": "Spokane",
+"pays": "USA",
+"lat": 47.657075,
+"lon": -117.424442,
+"url": "https://www.marriott.com/GEGAK",
+"mail": "fdeskdav@thedavenporthotel.com"
+},
+{
+"n": "The Davenport Grand",
+"ville": "Spokane",
+"pays": "USA",
+"lat": 47.659977,
+"lon": -117.416864,
+"url": "https://www.marriott.com/GEGAD",
+"mail": "grandfd@thedavenporthotel.com",
+"a": 2015
+},
+{
+"n": "The Louie, A Davenport Hotel",
+"ville": "Spokane",
+"pays": "USA",
+"lat": 47.657276,
+"lon": -117.423943,
+"url": "https://www.marriott.com/GEGAL",
+"mail": "fdesklusso@thedavenporthotel.com"
+},
+{
+"n": "The Davenport Tower",
+"ville": "Spokane",
+"pays": "USA",
+"lat": 47.656486,
+"lon": -117.423324,
+"url": "https://www.marriott.com/GEGAT",
+"mail": "fdesktower@thedavenporthotel.com"
+},
+{
+"n": "The SOMM Hotel & Spa",
+"ville": "Woodinville",
+"pays": "USA",
+"lat": 47.730863,
+"lon": -122.141661,
+"url": "https://www.marriott.com/SEAWK",
+"mail": "info@thesomm.com",
+"a": 2025
+},
+{
+"n": "Hotel Northland",
+"ville": "Green Bay",
+"pays": "USA",
+"lat": 44.515703,
+"lon": -88.012889,
+"url": "https://www.marriott.com/GRBAK",
+"mail": "Info@hotelnorthlandgreenbay.com"
+},
+{
+"n": "Hotel Metro",
+"ville": "Milwaukee",
+"pays": "USA",
+"lat": 43.039914,
+"lon": -87.906231,
+"url": "https://www.marriott.com/MKEAK",
+"mail": "info@hotelmetro.com"
+},
+{
+"n": "The Trade",
+"ville": "Milwaukee",
+"pays": "USA",
+"lat": 43.046508036,
+"lon": -87.916744975,
+"url": "https://www.marriott.com/MKEDD",
+"mail": "cpalid@thetradehotel.com",
+"a": 2023
+},
+{
+"n": "The Cloudveil",
+"ville": "Jackson",
+"pays": "USA",
+"lat": 43.480818,
+"lon": -110.761073,
+"url": "https://www.marriott.com/JACAK",
+"mail": "info@thecloudveil.com",
+"a": 2021
+},
+{
+"n": "The Artisan D.C. Hotel",
+"ville": "Bogota",
+"pays": "COL",
+"lat": 4.653658,
+"lon": -74.054505,
+"url": "https://www.marriott.com/BOGAK",
+"mail": "reservasartisan@oxohotel.com",
+"a": 2014
+},
+{
+"n": "The Brown, Guatape",
+"ville": "Guatape",
+"pays": "COL",
+"lat": 6.242101063,
+"lon": -75.185635107,
+"url": "https://www.marriott.com/MDELG",
+"mail": "reservas@thebrown.com.co",
+"a": 2022
+},
+{
+"n": "Fable Dunedin",
+"ville": "Dunedin",
+"pays": "NZL",
+"lat": -45.8787813,
+"lon": 170.500829,
+"url": "https://www.marriott.com/DUDAK",
+"mail": "reservations@fabledunedin.com"
+}
+]
+}
