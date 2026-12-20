@@ -1,0 +1,622 @@
+{
+"source": "hyatt.com/grand-hyatt « Explore », liste collée par Antonin le 20/12/2026 (le site bloque les robots) : 76 adresses. Positions : OpenStreetMap, sinon Wikidata (Indian Wells, Mumbai, La Manga) ; approchées : Residences Deer Valley (à côté de l'hôtel), Los Cabos (Oleada, Playa Los Cangrejos, ouvert en décembre 2026), Shenzhou Peninsula (Wanning), Grand Cayman (89 West Bay Road), Miami Beach et Hohhot (projets). « Ouverture prochaine » = en construction (Miami Beach, Puerto Cancun, Hohhot). Résidences hôtelières gardées (réservables comme l'hôtel). Pas d'e-mails (site illisible) ni d'années.",
+"hotels": [
+{
+"n": "Grand Hyatt Scottsdale Resort",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.566893,
+"lon": -111.918258,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/scott-grand-hyatt-scottsdale-resort"
+},
+{
+"n": "Grand Hyatt at SFO",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.612863,
+"lon": -122.393957,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/sfogh-grand-hyatt-at-sfo"
+},
+{
+"n": "Grand Hyatt Indian Wells Resort & Villas",
+"ville": "Indian Wells",
+"pays": "USA",
+"lat": 33.72426,
+"lon": -116.331314,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/champ-grand-hyatt-indian-wells-resort-and-villas"
+},
+{
+"n": "Grand Hyatt San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.789124,
+"lon": -122.40724,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/sfous-grand-hyatt-san-francisco"
+},
+{
+"n": "Manchester Grand Hyatt San Diego",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.70992,
+"lon": -117.167892,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/sanrs-manchester-grand-hyatt-san-diego"
+},
+{
+"n": "Grand Hyatt Denver",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.745765,
+"lon": -104.988829,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/denrd-grand-hyatt-denver"
+},
+{
+"n": "Grand Hyatt Vail Resort and Spa",
+"ville": "Vail",
+"pays": "USA",
+"lat": 39.637115,
+"lon": -106.402696,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/egegh-grand-hyatt-vail-resort-and-spa"
+},
+{
+"n": "Grand Hyatt Washington",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.899341,
+"lon": -77.026488,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/wasgh-grand-hyatt-washington"
+},
+{
+"n": "Grand Hyatt Miami Beach",
+"ville": "Miami Beach",
+"pays": "USA",
+"lat": 25.7953,
+"lon": -80.134,
+"url": "https://www.hyatt.com/grand-hyatt/en-US/miagh-grand-hyatt-miami-beach",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Grand Hyatt Tampa Bay",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.965185,
+"lon": -82.550149,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/tparw-grand-hyatt-tampa-bay"
+},
+{
+"n": "Grand Hyatt Atlanta in Buckhead",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.845221,
+"lon": -84.370416,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/atlgh-grand-hyatt-atlanta-in-buckhead"
+},
+{
+"n": "Grand Hyatt Kauai Resort & Spa",
+"ville": "Koloa",
+"pays": "USA",
+"lat": 21.875719,
+"lon": -159.439238,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/kauai-grand-hyatt-kauai-resort-and-spa"
+},
+{
+"n": "Grand Hyatt Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.158316,
+"lon": -86.784949,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/bnarn-grand-hyatt-nashville"
+},
+{
+"n": "Grand Hyatt DFW",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.897574,
+"lon": -97.044456,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/dfwgh-grand-hyatt-dfw"
+},
+{
+"n": "Grand Hyatt San Antonio",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.421629,
+"lon": -98.48395,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/satgh-grand-hyatt-san-antonio-river-walk"
+},
+{
+"n": "Grand Hyatt Deer Valley",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.620723,
+"lon": -111.441666,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/slcgp-grand-hyatt-deer-valley"
+},
+{
+"n": "The Residences at Grand Hyatt Deer Valley",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.6211,
+"lon": -111.441,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/slcgr-the-residences-at-grand-hyatt-deer-valley",
+"approx": true
+},
+{
+"n": "Grand Hyatt Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.612502,
+"lon": -122.333448,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/seagh-grand-hyatt-seattle"
+},
+{
+"n": "Grand Hyatt Rio de Janeiro",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -23.010128,
+"lon": -43.372544,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/riogh-grand-hyatt-rio-de-janeiro"
+},
+{
+"n": "Grand Hyatt São Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.61655,
+"lon": -46.69795,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/saogh-grand-hyatt-sao-paulo"
+},
+{
+"n": "Grand Hyatt Bogotá",
+"ville": "Bogota",
+"pays": "COL",
+"lat": 4.644112,
+"lon": -74.099754,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/boggh-grand-hyatt-bogota"
+},
+{
+"n": "Grand Hyatt Los Cabos Resort, Golf & Spa",
+"ville": "Cabo San Lucas",
+"pays": "MEX",
+"lat": 22.912,
+"lon": -109.86,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/sjdgh-grand-hyatt-los-cabos-resort-golf-and-spa",
+"approx": true
+},
+{
+"n": "Grand Hyatt Puerto Cancun",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.165261,
+"lon": -86.804599,
+"url": "https://www.hyatt.com/grand-hyatt/en-US/cangh-grand-hyatt-cancun-beach-resort",
+"e": "chantier"
+},
+{
+"n": "Grand Hyatt Incheon",
+"ville": "Incheon",
+"pays": "KOR",
+"lat": 37.440586,
+"lon": 126.457555,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/inche-grand-hyatt-incheon"
+},
+{
+"n": "Grand Hyatt Jeju",
+"ville": "Jeju",
+"pays": "KOR",
+"lat": 33.485368,
+"lon": 126.481498,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/cjugh-grand-hyatt-jeju"
+},
+{
+"n": "Grand Hyatt Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.539586,
+"lon": 126.9975,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/selrs-grand-hyatt-seoul"
+},
+{
+"n": "Grand Hyatt Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.451448,
+"lon": 73.8508,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/goagh-grand-hyatt-goa"
+},
+{
+"n": "Grand Hyatt Gurgaon",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.414591,
+"lon": 77.102112,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/grggh-grand-hyatt-gurgaon"
+},
+{
+"n": "Grand Hyatt Kochi Bolgatty",
+"ville": "Kochi",
+"pays": "IND",
+"lat": 9.987147,
+"lon": 76.264933,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/cokgh-grand-hyatt-kochi-bolgatty"
+},
+{
+"n": "Grand Hyatt Mumbai Hotel & Residences",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.076679,
+"lon": 72.850777,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/mumgh-grand-hyatt-mumbai"
+},
+{
+"n": "Grand Hyatt Bali",
+"ville": "Nusa Dua",
+"pays": "IDN",
+"lat": -8.804142,
+"lon": 115.233021,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/balgh-grand-hyatt-bali"
+},
+{
+"n": "Grand Hyatt Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.193803,
+"lon": 106.822447,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/jakgh-grand-hyatt-jakarta"
+},
+{
+"n": "Grand Hyatt Fukuoka",
+"ville": "Fukuoka",
+"pays": "JPN",
+"lat": 33.589846,
+"lon": 130.410386,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/fukgh-grand-hyatt-fukuoka"
+},
+{
+"n": "Grand Hyatt Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.659857,
+"lon": 139.728336,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/tyogh-grand-hyatt-tokyo"
+},
+{
+"n": "Grand Hyatt Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.153611,
+"lon": 101.712137,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/kuagh-grand-hyatt-kuala-lumpur"
+},
+{
+"n": "Grand Hyatt Manila",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.557,
+"lon": 121.052026,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/mangh-grand-hyatt-manila"
+},
+{
+"n": "Grand Hyatt Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.306345,
+"lon": 103.833283,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/sinrs-grand-hyatt-singapore"
+},
+{
+"n": "Grand Hyatt Erawan Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.743458,
+"lon": 100.54066,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/bangh-grand-hyatt-erawan-bangkok"
+},
+{
+"n": "Grand Hyatt Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.90845,
+"lon": 116.408443,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/beigh-grand-hyatt-beijing"
+},
+{
+"n": "Grand Hyatt Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.192378,
+"lon": 112.965177,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/csxgh-grand-hyatt-changsha"
+},
+{
+"n": "Grand Hyatt Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.656196,
+"lon": 104.074111,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/ctugh-grand-hyatt-chengdu"
+},
+{
+"n": "Grand Hyatt Dalian",
+"ville": "Dalian",
+"pays": "CHN",
+"lat": 38.877619,
+"lon": 121.579528,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/dalgh-grand-hyatt-dalian"
+},
+{
+"n": "Grand Hyatt Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.124808,
+"lon": 113.318046,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/guagh-grand-hyatt-guangzhou"
+},
+{
+"n": "Grand Hyatt Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.257049,
+"lon": 120.156869,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/hangz-grand-hyatt-hangzhou"
+},
+{
+"n": "Grand Hyatt Hefei",
+"ville": "Hefei",
+"pays": "CHN",
+"lat": 31.802014,
+"lon": 117.226223,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/hfegh-grand-hyatt-hefei"
+},
+{
+"n": "Grand Hyatt Hohhot",
+"ville": "Hohhot",
+"pays": "CHN",
+"lat": 40.842,
+"lon": 111.749,
+"url": "https://www.hyatt.com/grand-hyatt/en-US/hetgh-grand-hyatt-hohhot",
+"e": "chantier",
+"approx": true
+},
+{
+"n": "Grand Hyatt Kunming",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 25.038861,
+"lon": 102.719866,
+"url": "https://www.hyatt.com/hotel/fr-FR/china/grand-hyatt-kunming/kmggh"
+},
+{
+"n": "Grand Hyatt Sanya Haitang Bay Resort and Spa",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.34592,
+"lon": 109.735785,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/syxgh-grand-hyatt-sanya-haitang-bay-resort-and-spa"
+},
+{
+"n": "Grand Hyatt Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.237129,
+"lon": 121.501403,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/shagh-grand-hyatt-shanghai"
+},
+{
+"n": "Grand Hyatt Shenyang",
+"ville": "Shenyang",
+"pays": "CHN",
+"lat": 41.775551,
+"lon": 123.427917,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/shegs-grand-hyatt-shenyang"
+},
+{
+"n": "Grand Hyatt Shenzhen",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.539933,
+"lon": 114.106139,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/shegh-grand-hyatt-shenzhen"
+},
+{
+"n": "Grand Hyatt Shenzhou Peninsula",
+"ville": "Wanning",
+"pays": "CHN",
+"lat": 18.735,
+"lon": 110.505,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/shhgh-grand-hyatt-shenzhou-peninsula",
+"approx": true
+},
+{
+"n": "Grand Hyatt Xi'an",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.194065,
+"lon": 108.876011,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/xiygh-grand-hyatt-xian"
+},
+{
+"n": "Hyatt on the Bund, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.247282,
+"lon": 121.48861,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/shang-hyatt-on-the-bund-shanghai"
+},
+{
+"n": "Grand Hyatt Hong Kong",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.281278,
+"lon": 114.172201,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/hkggh-grand-hyatt-hong-kong"
+},
+{
+"n": "Grand Hyatt Macau",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.148719,
+"lon": 113.567943,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/macgh-grand-hyatt-macau"
+},
+{
+"n": "Grand Hyatt Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.035302,
+"lon": 121.562635,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/taigh-grand-hyatt-taipei"
+},
+{
+"n": "Grand Hyatt Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.815129,
+"lon": 144.969878,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/melbo-grand-hyatt-melbourne"
+},
+{
+"n": "Grand Hyatt Baha Mar",
+"ville": "Nassau",
+"pays": "BHS",
+"lat": 25.070613,
+"lon": -77.397486,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/nasgh-grand-hyatt-baha-mar"
+},
+{
+"n": "Grand Hyatt Grand Cayman Resort & Spa",
+"ville": "Grand Cayman",
+"pays": "CYM",
+"lat": 19.31,
+"lon": -81.386,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/gcmgh-grand-hyatt-grand-cayman-resort-and-spa",
+"approx": true
+},
+{
+"n": "Grand Hyatt Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.508197,
+"lon": 13.372484,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/bergh-grand-hyatt-berlin"
+},
+{
+"n": "Grand Hyatt Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.386085,
+"lon": 2.123172,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/bcnub-grand-hyatt-barcelona"
+},
+{
+"n": "Grand Hyatt La Manga Club Golf & Spa",
+"ville": "Cartagena",
+"pays": "ESP",
+"lat": 37.604636,
+"lon": -0.802568,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/rmugh-grand-hyatt-la-manga-club-golf-and-spa"
+},
+{
+"n": "Grand Hyatt Lanzarote Playa Dorada Resort",
+"ville": "Playa Blanca",
+"pays": "ESP",
+"lat": 28.862984,
+"lon": -13.82059,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/drepd-grand-hyatt-lanzarote-playa-dorada-resort"
+},
+{
+"n": "Grand Hyatt Athens",
+"ville": "Athens",
+"pays": "GRC",
+"lat": 37.95742,
+"lon": 23.718395,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/athgh-grand-hyatt-athens"
+},
+{
+"n": "Grand Hyatt Istanbul",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.04103,
+"lon": 28.988304,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/istan-grand-hyatt-istanbul"
+},
+{
+"n": "Grand Hyatt İzmir İstinyePark",
+"ville": "Izmir",
+"pays": "TUR",
+"lat": 38.400511,
+"lon": 27.068489,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/adbri-hyatt-grand-izmir-istinye-park"
+},
+{
+"n": "Grand Hyatt Al Khobar Hotel and Residences",
+"ville": "Al Khobar",
+"pays": "SAU",
+"lat": 26.290666,
+"lon": 50.17808,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/dmmgh-grand-hyatt-al-khobar"
+},
+{
+"n": "Grand Hyatt The Red Sea",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.500923,
+"lon": 36.950869,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/rsigh-grand-hyatt-the-red-sea"
+},
+{
+"n": "Grand Hyatt Amman",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.955835,
+"lon": 35.909688,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/ammgh-grand-hyatt-amman"
+},
+{
+"n": "Grand Hyatt Kuwait",
+"ville": "Kuwait City",
+"pays": "KWT",
+"lat": 29.266999,
+"lon": 47.99557,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/kwigh-grand-hyatt-kuwait"
+},
+{
+"n": "Grand Hyatt Kuwait Residences",
+"ville": "Kuwait City",
+"pays": "KWT",
+"lat": 29.252262,
+"lon": 48.089529,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/kwiga-grand-hyatt-kuwait-residences"
+},
+{
+"n": "Grand Hyatt Muscat",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.60904,
+"lon": 58.444307,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/musca-grand-hyatt-muscat"
+},
+{
+"n": "Grand Hyatt Doha Hotel & Villas",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.375845,
+"lon": 51.527818,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/dohgh-grand-hyatt-doha-hotel-and-villas"
+},
+{
+"n": "Grand Hyatt Abu Dhabi Hotel & Residences",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.45808,
+"lon": 54.320793,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/auhgh-grand-hyatt-abu-dhabi-hotel-and-residences"
+},
+{
+"n": "Grand Hyatt Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.227875,
+"lon": 55.327854,
+"url": "https://www.hyatt.com/grand-hyatt/fr-FR/dxbgh-grand-hyatt-dubai"
+}
+]
+}
