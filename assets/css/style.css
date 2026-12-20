@@ -2026,7 +2026,18 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .choix-chaines__chantiers input { margin: 0; accent-color: var(--accent); }
 .choix-chaines__compte { margin-left: auto; color: var(--texte-doux); font-size: 12px; }
 .choix-chaines__fleche { color: var(--texte-doux); transition: transform .15s; }
-.choix-chaines.est-ouvert .choix-chaines__fleche { transform: rotate(180deg); }
+.choix-chaines.est-ouvert .choix-chaines__fleche:not(.choix-chaines__fleche--cat),
+.choix-chaines.est-ouvert-cat .choix-chaines__fleche--cat { transform: rotate(180deg); }
+/* Trois cases sur une ligne : Catégories, Chaînes, En construction. */
+.choix-chaines__ligne { gap: 4px; }
+.choix-chaines__ligne .choix-chaines__bouton { flex: 1 1 0; min-width: 0; gap: 4px; padding: 6px 7px; font-size: 12.5px; white-space: nowrap; overflow: hidden; }
+.choix-chaines__ligne .choix-chaines__bouton > span:first-child { overflow: hidden; text-overflow: ellipsis; }
+.choix-chaines__ligne .choix-chaines__compte { font-size: 11px; }
+.choix-chaines__ligne .choix-chaines__chantiers { padding: 6px 7px; font-size: 12px; gap: 4px; }
+.choix-chaines__compte:empty { display: none; }
+.choix-chaines__compte:empty + .choix-chaines__fleche { margin-left: auto; }
+.choix-chaines__liste--cat { margin-top: 4px; }
+.choix-chaines__liste li.est-hors-categorie { opacity: .4; }
 .choix-chaines__tout { display: flex; gap: 4px; margin: 6px 2px 2px; }
 .choix-chaines__tout button {
   flex: 1; padding: 4px 6px; border: none; border-radius: 6px; background: none;
@@ -2055,3 +2066,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .choix-chaines__nom { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .choix-chaines__nom .drapeau-img { width: 16px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 5px; }
 .choix-chaines__nb { color: var(--texte-doux); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+/* « Catégories » est le mot le plus long : un peu plus de place. */
+.choix-chaines__ligne .choix-chaines__bouton--cat { flex-grow: 1.2; }
+/* Une catégorie décochée : le mot « Catégories » passe en couleur d'accent. */
+.choix-chaines__bouton--cat.est-filtre > span:first-child { color: var(--accent); font-weight: 600; }
