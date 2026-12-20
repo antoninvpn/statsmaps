@@ -261,6 +261,8 @@ DAN = os.path.join(RACINE, "scripts", "hotels-dan.json")
 CURIO = os.path.join(RACINE, "scripts", "hotels-curio.json")
 # Holiday Inn (IHG) : plan du site IHG, fiche de chaque hôtel.
 HOLIDAYINN = os.path.join(RACINE, "scripts", "hotels-holiday-inn.json")
+# Banyan Tree : banyantree.com/hotels (positions dans la page).
+BANYANTREE = os.path.join(RACINE, "scripts", "hotels-banyan-tree.json")
 
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
@@ -316,13 +318,13 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
 VILLES_FR = {
     "Edinburgh": "Édimbourg", "St Peter Port": "Saint-Pierre-Port",
-    "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif", "Taif": "Taëf", "New Taipei": "Nouveau Taipei", "Dhaalu Atoll": "Atoll Dhaalu", "Tamuda Bay": "Baie de Tamuda", "Shaviyani Atoll": "Atoll Shaviyani", "Dresden": "Dresde", "Havana": "La Havane", "Dead Sea": "Mer Morte", "Masai Mara": "Masaï Mara", "Taormina": "Taormine", "North Ari Atoll": "Atoll Ari Nord", "Rangali Island": "Île Rangali", "Caesarea": "Césarée", "Cappadocia": "Cappadoce", "Genoa": "Gênes", "Naples": "Naples", "Lindos": "Lindos", "Osa Peninsula": "Péninsule d'Osa", "Cologne": "Cologne", "Rethymno": "Réthymnon", "Galápagos": "Galápagos", "San Sebastián": "Saint-Sébastien", "Timișoara": "Timișoara", "Haifa": "Haïfa", "Grand Cayman": "Grand Caïman", "Manchester (Vermont)": "Manchester (Vermont)",
+    "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif", "Taif": "Taëf", "New Taipei": "Nouveau Taipei", "Dhaalu Atoll": "Atoll Dhaalu", "Tamuda Bay": "Baie de Tamuda", "Shaviyani Atoll": "Atoll Shaviyani", "Dresden": "Dresde", "Havana": "La Havane", "Dead Sea": "Mer Morte", "Masai Mara": "Masaï Mara", "Taormina": "Taormine", "North Ari Atoll": "Atoll Ari Nord", "Rangali Island": "Île Rangali", "Caesarea": "Césarée", "Tétouan": "Tétouan", "North Malé Atoll": "Atoll de Malé Nord", "Herceg Novi": "Herceg Novi", "Cappadocia": "Cappadoce", "Genoa": "Gênes", "Naples": "Naples", "Lindos": "Lindos", "Osa Peninsula": "Péninsule d'Osa", "Cologne": "Cologne", "Rethymno": "Réthymnon", "Galápagos": "Galápagos", "San Sebastián": "Saint-Sébastien", "Timișoara": "Timișoara", "Haifa": "Haïfa", "Grand Cayman": "Grand Caïman", "Manchester (Vermont)": "Manchester (Vermont)",
     "Cave Cay": "Cave Cay",
     "Haikou": "Haikou", "Foshan": "Foshan", "Jinan": "Jinan",
     "Flamands": "Flamands", "Noonu Atoll": "Atoll Noonu",

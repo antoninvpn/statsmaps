@@ -1,0 +1,421 @@
+{
+"source": "banyantree.com/hotels, 20/12/2026 : liste de 46 adresses avec positions (données de la page). E-mails : page de chaque hôtel. « Upcoming » = en construction (Balak, Busan, Xianju, Sian Ka'an). Guangzhou Jiulong Lake sans position sur le site : approchée (golf du lac Jiulong, OSM) ; Mount Emei : position OSM. Pas d'années.",
+"hotels": [
+{
+"n": "Banyan Tree AlUla",
+"ville": "AlUla",
+"pays": "SAU",
+"lat": 26.749416703051,
+"lon": 37.849397095574,
+"url": "https://www.banyantree.com/saudi-arabia/alula",
+"mail": "reservations.alula@banyantree.com"
+},
+{
+"n": "Banyan Tree Anji",
+"ville": "Anji",
+"pays": "CHN",
+"lat": 30.640039986548,
+"lon": 119.68603562247,
+"url": "https://www.banyantree.com/china/anji",
+"mail": "anji@banyantree.com"
+},
+{
+"n": "Banyan Tree Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.723954443513,
+"lon": 100.53967826706,
+"url": "https://www.banyantree.com/thailand/bangkok",
+"mail": "bangkok@banyantree.com"
+},
+{
+"n": "Banyan Tree Bintan",
+"ville": "Bintan",
+"pays": "IDN",
+"lat": 1.1885651602302,
+"lon": 104.34175944038,
+"url": "https://www.banyantree.com/indonesia/bintan",
+"mail": "reservations-bintan@banyantree.com"
+},
+{
+"n": "Buahan, A Banyan Tree Escape",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.365352618,
+"lon": 115.23846649,
+"url": "https://www.banyantree.com/escape/indonesia/buahan-a-banyan-tree-escape",
+"mail": "reservations.buahan@banyantree.com"
+},
+{
+"n": "Banyan Tree Cabo Marqués",
+"ville": "Acapulco",
+"pays": "MEX",
+"lat": 16.795487607365,
+"lon": -99.854463209087,
+"url": "https://www.banyantree.com/mexico/cabo-marques",
+"mail": "cabomarques@banyantree.com"
+},
+{
+"n": "Banyan Tree Club & Spa Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.550011999695,
+"lon": 127.00048029272,
+"url": "https://www.banyantree.com/south-korea/club-and-spa-seoul",
+"mail": "clubandspa-seoul@banyantree.com"
+},
+{
+"n": "Banyan Tree Doha at La Cigale Mushaireb",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.286093596282,
+"lon": 51.517516780988,
+"url": "https://www.banyantree.com/qatar/doha",
+"mail": "info-doha@banyantree.com"
+},
+{
+"n": "Banyan Tree Dongguan Songshan Lake",
+"ville": "Dongguan",
+"pays": "CHN",
+"lat": 22.890274,
+"lon": 113.900233,
+"url": "https://www.banyantree.com/china/dongguan",
+"mail": "reservations-dongguan@banyantree.com"
+},
+{
+"n": "Banyan Tree Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.080873596033,
+"lon": 55.120558754529,
+"url": "https://www.banyantree.com/united-arab-emirates/dubai",
+"mail": "reservations-dubai@banyantree.com"
+},
+{
+"n": "Banyan Tree Guangzhou Jiulong Lake",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.4619,
+"lon": 113.423,
+"url": "https://www.banyantree.com/china/guangzhou-jiulong-lake",
+"mail": "guangzhou-jiulonglake@banyantree.com",
+"approx": true
+},
+{
+"n": "Banyan Tree Hangzhou",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.267265836298,
+"lon": 120.08690167041,
+"url": "https://www.banyantree.com/china/hangzhou",
+"mail": "hangzhou@banyantree.com"
+},
+{
+"n": "Banyan Tree Higashiyama Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.998382855312,
+"lon": 135.78325676347,
+"url": "https://www.banyantree.com/japan/kyoto",
+"mail": "Banyantree-Kyoto@banyantree.com"
+},
+{
+"n": "Banyan Tree Huangshan",
+"ville": "Huangshan",
+"pays": "CHN",
+"lat": 30.013906442695,
+"lon": 117.98030149931,
+"url": "https://www.banyantree.com/china/huangshan",
+"mail": "huangshan@banyantree.com"
+},
+{
+"n": "Banyan Tree Jiuzhaigou",
+"ville": "Jiuzhaigou",
+"pays": "CHN",
+"lat": 33.206799739571,
+"lon": 104.2372198422,
+"url": "https://www.banyantree.com/china/jiuzhaigou",
+"mail": "jiuzhaigou@banyantree.com"
+},
+{
+"n": "Banyan Tree Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.150241891181,
+"lon": 101.71461301184,
+"url": "https://www.banyantree.com/malaysia/kuala-lumpur",
+"mail": "kualalumpur@banyantree.com"
+},
+{
+"n": "Pavilion Hotel Kuala Lumpur Managed by Banyan Tree",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.1486134612007,
+"lon": 101.7150009244,
+"url": "https://www.banyantree.com/malaysia/pavilion-hotel",
+"mail": "pavilionhotel-kualalumpur@banyantree.com"
+},
+{
+"n": "Banyan Tree Krabi",
+"ville": "Krabi",
+"pays": "THA",
+"lat": 8.095605694022,
+"lon": 98.748003335876,
+"url": "https://www.banyantree.com/thailand/krabi",
+"mail": "krabi@banyantree.com"
+},
+{
+"n": "Banyan Tree Lang Co",
+"ville": "Lang Co",
+"pays": "VNM",
+"lat": 16.33809377295,
+"lon": 107.9537564508,
+"url": "https://www.banyantree.com/vietnam/lang-co",
+"mail": "Reservations-Langco@banyantree.com"
+},
+{
+"n": "Banyan Tree Lijiang",
+"ville": "Lijiang",
+"pays": "CHN",
+"lat": 26.928646,
+"lon": 100.212489,
+"url": "https://www.banyantree.com/china/lijiang",
+"mail": "lijiang@banyantree.com"
+},
+{
+"n": "Banyan Tree Macau",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.148692804537,
+"lon": 113.55271416095,
+"url": "https://www.banyantree.com/china/macau",
+"mail": "reservation@banyantreemacau.com"
+},
+{
+"n": "Mamula Island by Banyan Tree",
+"ville": "Herceg Novi",
+"pays": "MNE",
+"lat": 42.394889251565,
+"lon": 18.557831336468,
+"url": "https://www.banyantree.com/montenegro/mamula-island-by-banyan-tree",
+"mail": "reservations-mamulaisland@banyantree.com"
+},
+{
+"n": "Mandai Rainforest Resort by Banyan Tree",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.407182,
+"lon": 103.790785,
+"url": "https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree",
+"mail": "reservations-mandairainforest@banyantree.com"
+},
+{
+"n": "Banyan Tree Mayakoba",
+"ville": "Playa del Carmen",
+"pays": "MEX",
+"lat": 20.682789309942,
+"lon": -87.028868555517,
+"url": "https://www.banyantree.com/mexico/mayakoba",
+"mail": "reservations-mayakoba@banyantree.com"
+},
+{
+"n": "Banyan Tree Mount Emei",
+"ville": "Emeishan",
+"pays": "CHN",
+"lat": 29.5609315,
+"lon": 103.4477498,
+"url": "https://www.banyantree.com/china/mount-emei",
+"mail": "reservations-emei@banyantree.com"
+},
+{
+"n": "Banyan Tree Nanjing Garden Expo",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.083204029832,
+"lon": 119.02813514404,
+"url": "https://www.banyantree.com/china/nanjing",
+"mail": "nanjing.gardenexpo@banyantree.com"
+},
+{
+"n": "Banyan Tree Phuket",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 8.0119906773798,
+"lon": 98.295640297228,
+"url": "https://www.banyantree.com/thailand/phuket",
+"mail": "phuket@banyantree.com"
+},
+{
+"n": "Banyan Tree Puebla",
+"ville": "Puebla",
+"pays": "MEX",
+"lat": 19.045552466889,
+"lon": -98.189190201177,
+"url": "https://www.banyantree.com/mexico/puebla",
+"mail": "reservations.puebla@banyantree.com"
+},
+{
+"n": "Banyan Tree Ringha",
+"ville": "Shangri-La",
+"pays": "CHN",
+"lat": 27.763003945307,
+"lon": 99.768122997956,
+"url": "https://www.banyantree.com/china/ringha",
+"mail": "ringha@banyantree.com"
+},
+{
+"n": "Banyan Tree Samui",
+"ville": "Ko Samui",
+"pays": "THA",
+"lat": 9.472996114965,
+"lon": 100.06874885072,
+"url": "https://www.banyantree.com/thailand/samui",
+"mail": "samui@banyantree.com"
+},
+{
+"n": "Banyan Tree Sanya",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.219668995772,
+"lon": 109.49799789204,
+"url": "https://www.banyantree.com/china/sanya",
+"mail": "sanya@banyantree.com"
+},
+{
+"n": "Banyan Tree Shanghai On The Bund",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.249964109123,
+"lon": 121.50708659327,
+"url": "https://www.banyantree.com/china/shanghai-on-the-bund",
+"mail": "shanghaionthebund@banyantree.com"
+},
+{
+"n": "Banyan Tree Suzhou Shishan",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.288494,
+"lon": 120.545914,
+"url": "https://www.banyantree.com/china/suzhou-shishan",
+"mail": "reservations.shishan@groupbanyan.com"
+},
+{
+"n": "Banyan Tree Tamouda Bay",
+"ville": "Tétouan",
+"pays": "MAR",
+"lat": 35.798327452054,
+"lon": -5.3549573136614,
+"url": "https://www.banyantree.com/morocco/tamouda-bay",
+"mail": "reservations-tamoudabay@banyantree.com"
+},
+{
+"n": "Banyan Tree Tianjin Riverside",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.142998177805,
+"lon": 117.19584040739,
+"url": "https://www.banyantree.com/china/tianjin-riverside",
+"mail": "reservations-tianjinriverside@banyantree.com"
+},
+{
+"n": "Banyan Tree Tengchong",
+"ville": "Tengchong",
+"pays": "CHN",
+"lat": 25.080301,
+"lon": 98.574021,
+"url": "https://www.banyantree.com/china/tengchong",
+"mail": "tengchong@banyantree.com"
+},
+{
+"n": "Banyan Tree Vabbinfaru",
+"ville": "North Malé Atoll",
+"pays": "MDV",
+"lat": 4.3096850668911,
+"lon": 73.424146811764,
+"url": "https://www.banyantree.com/maldives/vabbinfaru",
+"mail": "reservations-vabbinfaru@banyantree.com"
+},
+{
+"n": "Banyan Tree Yangcheng Lake",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.457012,
+"lon": 120.789373,
+"url": "https://www.banyantree.com/china/yangcheng-lake",
+"mail": "yangchenglake@banyantree.com"
+},
+{
+"n": "Banyan Tree Yangshuo",
+"ville": "Yangshuo",
+"pays": "CHN",
+"lat": 24.785316202554,
+"lon": 110.55378671775,
+"url": "https://www.banyantree.com/china/yangshuo",
+"mail": "reservations-yangshuo@banyantree.com"
+},
+{
+"n": "Balak, A Banyan Tree Escape",
+"ville": "Lampung",
+"pays": "IDN",
+"lat": -5.7542222,
+"lon": 105.1808333,
+"url": "https://www.banyantree.com/escape/indonesia/balak-a-banyan-tree-escape",
+"e": "chantier"
+},
+{
+"n": "Banyan Tree Busan Haeundae",
+"ville": "Busan",
+"pays": "KOR",
+"lat": 35.206854,
+"lon": 129.224306,
+"url": "https://www.banyantree.com/south-korea/busan",
+"mail": "busan@banyantree.com",
+"e": "chantier"
+},
+{
+"n": "Banyan Tree Veya Valle de Guadalupe",
+"ville": "Valle de Guadalupe",
+"pays": "MEX",
+"lat": 32.0322715,
+"lon": -116.6442479,
+"url": "https://www.banyantree.com/veya/mexico/valle-de-guadalupe",
+"mail": "Reservations-Valleguadalupe@banyantree.com"
+},
+{
+"n": "Banyan Tree Xianju",
+"ville": "Xianju",
+"pays": "CHN",
+"lat": 28.681317,
+"lon": 120.56236,
+"url": "https://www.banyantree.com/china/xianju",
+"e": "chantier"
+},
+{
+"n": "Banyan Tree Zhuhai Phoenix Bay",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.318243,
+"lon": 113.607595,
+"url": "https://www.banyantree.com/china/zhuhai-phoenix-bay",
+"mail": "zhuhai@banyantree.com"
+},
+{
+"n": "Sian Ka'an, A Banyan Tree Escape",
+"ville": "Tulum",
+"pays": "MEX",
+"lat": 20.0600833,
+"lon": -87.4804722,
+"url": "https://www.banyantree.com/escape/mexico/sian-kaan-a-banyan-tree-escape",
+"e": "chantier"
+},
+{
+"n": "Ubuyu, A Banyan Tree Escape",
+"ville": "Ruaha",
+"pays": "TZA",
+"lat": -7.627,
+"lon": 35.0008333333,
+"url": "https://www.banyantree.com/escape/tanzania/ubuyu-a-banyan-tree-escape",
+"mail": "reservations@banyantree.com"
+}
+]
+}
