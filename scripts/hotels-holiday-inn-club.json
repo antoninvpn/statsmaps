@@ -1,0 +1,197 @@
+{
+"source": "holidayinnclub.com (liste des resorts du formulaire de recherche + page de chaque resort pour la position), 20/12/2026 : 25 adresses, moins Grand Residences by Royal Resorts (Puerto Morelos, marque Royal Resorts et non Holiday Inn Club Vacations). Multipropriété, catégorie Essentiel (choix d'Antonin). Pas d'e-mails par resort (seulement des adresses de groupes), pas d'années.",
+"hotels": [
+{
+"n": "Holiday Inn Club Vacations Washington, D.C. at the Banneker",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.90818,
+"lon": -77.0361,
+"url": "https://www.holidayinnclub.com/explore-resorts/banneker-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Cape Canaveral Beach Resort",
+"ville": "Cape Canaveral",
+"pays": "USA",
+"lat": 28.405261,
+"lon": -80.597218,
+"url": "https://www.holidayinnclub.com/explore-resorts/cape-canaveral-resort"
+},
+{
+"n": "Holiday Inn Club Vacations David Walley's Resort",
+"ville": "Genoa",
+"pays": "USA",
+"lat": 38.999231,
+"lon": -119.84351,
+"url": "https://www.holidayinnclub.com/explore-resorts/david-walleys-resort"
+},
+{
+"n": "Holiday Inn Club Vacations at Desert Club Resort",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.118204,
+"lon": -115.163314,
+"url": "https://www.holidayinnclub.com/explore-resorts/desert-club"
+},
+{
+"n": "Holiday Inn Club Vacations Galveston Beach Resort",
+"ville": "Galveston",
+"pays": "USA",
+"lat": 29.228382,
+"lon": -94.89616,
+"url": "https://www.holidayinnclub.com/explore-resorts/galveston-beach-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Galveston Seaside Resort",
+"ville": "Galveston",
+"pays": "USA",
+"lat": 29.162612,
+"lon": -95.013411,
+"url": "https://www.holidayinnclub.com/explore-resorts/galveston-seaside-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Holiday Hills Resort at Branson",
+"ville": "Branson",
+"pays": "USA",
+"lat": 36.639672,
+"lon": -93.186491,
+"url": "https://www.holidayinnclub.com/explore-resorts/holiday-hills-resort"
+},
+{
+"n": "Holiday Inn Club Vacations at Lake Geneva Resort",
+"ville": "Lake Geneva",
+"pays": "USA",
+"lat": 42.610065,
+"lon": -88.405251,
+"url": "https://www.holidayinnclub.com/explore-resorts/lake-geneva"
+},
+{
+"n": "Holiday Inn Club Vacations Mount Ascutney Resort",
+"ville": "Brownsville",
+"pays": "USA",
+"lat": 43.466031,
+"lon": -72.470941,
+"url": "https://www.holidayinnclub.com/explore-resorts/mount-ascutney-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Myrtle Beach Oceanfront",
+"ville": "Myrtle Beach",
+"pays": "USA",
+"lat": 33.658133,
+"lon": -78.919624,
+"url": "https://www.holidayinnclub.com/explore-resorts/myrtle-beach-oceanfront-resort"
+},
+{
+"n": "Holiday Inn Club Vacations New Orleans Resort",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.952541,
+"lon": -90.071071,
+"url": "https://www.holidayinnclub.com/explore-resorts/new-orleans-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Oak n' Spruce Resort in the Berkshires",
+"ville": "South Lee",
+"pays": "USA",
+"lat": 42.274394,
+"lon": -73.271843,
+"url": "https://www.holidayinnclub.com/explore-resorts/oak-n-spruce"
+},
+{
+"n": "Holiday Inn Club Vacations at Orange Lake Resort",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.353916,
+"lon": -81.625942,
+"url": "https://www.holidayinnclub.com/explore-resorts/orange-lake-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Orlando Breeze Resort",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.340714,
+"lon": -81.673454,
+"url": "https://www.holidayinnclub.com/explore-resorts/orlando-breeze"
+},
+{
+"n": "Holiday Inn Club Vacations Panama City Beach Resort",
+"ville": "Panama City Beach",
+"pays": "USA",
+"lat": 30.221266,
+"lon": -85.887922,
+"url": "https://www.holidayinnclub.com/explore-resorts/panama-city-beach"
+},
+{
+"n": "The Royal Cancun by Holiday Inn Club Vacations",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.144121,
+"lon": -86.783094,
+"url": "https://www.holidayinnclub.com/explore-resorts/royal-cancun-resort"
+},
+{
+"n": "The Royal Haciendas by Holiday Inn Club Vacations",
+"ville": "Playa del Carmen",
+"pays": "MEX",
+"lat": 20.65621,
+"lon": -87.042591,
+"url": "https://www.holidayinnclub.com/explore-resorts/royal-haciendas-resort"
+},
+{
+"n": "The Royal Sands by Holiday Inn Club Vacations",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.098276,
+"lon": -86.766888,
+"url": "https://www.holidayinnclub.com/explore-resorts/royal-sands-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Scottsdale Resort",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.647158,
+"lon": -111.915598,
+"url": "https://www.holidayinnclub.com/explore-resorts/scottsdale-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Smoky Mountain Resort",
+"ville": "Gatlinburg",
+"pays": "USA",
+"lat": 35.706317,
+"lon": -83.518114,
+"url": "https://www.holidayinnclub.com/explore-resorts/smoky-mountain-resort"
+},
+{
+"n": "Holiday Inn Club Vacations South Beach Resort",
+"ville": "Myrtle Beach",
+"pays": "USA",
+"lat": 33.661774,
+"lon": -78.921999,
+"url": "https://www.holidayinnclub.com/explore-resorts/south-beach-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Sunset Cove Resort",
+"ville": "Marco Island",
+"pays": "USA",
+"lat": 25.951042,
+"lon": -81.727965,
+"url": "https://www.holidayinnclub.com/explore-resorts/sunset-cove"
+},
+{
+"n": "Holiday Inn Club Vacations Tahoe Ridge Resort",
+"ville": "Stateline",
+"pays": "USA",
+"lat": 39.00696,
+"lon": -119.89736,
+"url": "https://www.holidayinnclub.com/explore-resorts/tahoe-ridge-resort"
+},
+{
+"n": "Holiday Inn Club Vacations Williamsburg Resort",
+"ville": "Williamsburg",
+"pays": "USA",
+"lat": 37.350807,
+"lon": -76.739189,
+"url": "https://www.holidayinnclub.com/explore-resorts/williamsburg-resort"
+}
+]
+}
