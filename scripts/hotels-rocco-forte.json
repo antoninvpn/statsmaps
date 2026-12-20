@@ -1,0 +1,146 @@
+{
+"source": "roccofortehotels.com, 20/12/2026 : liste du menu « Hotel, Resort & Villas » et « Future Openings », e-mails et dates des pages des hôtels. Positions : OpenStreetMap (Hotel de Russie et Balmoral : site officiel) ; Costa Smeralda = ancien hôtel Le Palme (Liscia di Vacca) ; Masseria del Cardinale approchée (Fasano). Années : seulement The Charles (2007) et Verdura (2009), créés par Rocco Forte. Palazzo Castelluccio : annoncé pour 2026, toujours « Future Openings » → en construction sans date. Écartés : Rocco Forte House (appartements Rome/Milan), Private Villas, Residences, et l'Hotel Astoria de Saint-Pétersbourg (plus dans la liste du site).",
+"hotels": [
+{
+"n": "Hotel de Russie",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.9099435,
+"lon": 12.4774581,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-de-russie/",
+"mail": "reservations.derussie@roccofortehotels.com"
+},
+{
+"n": "Hotel de la Ville",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.905707,
+"lon": 12.48421,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-de-la-ville/",
+"mail": "reservations.delaville@roccofortehotels.com"
+},
+{
+"n": "Hotel Savoy",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.771721,
+"lon": 11.254554,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-savoy/",
+"mail": "reservations.savoy@roccofortehotels.com"
+},
+{
+"n": "Villa Igiea",
+"ville": "Palermo",
+"pays": "ITA",
+"lat": 38.145362,
+"lon": 13.370245,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/villa-igiea/",
+"mail": "reservations.villaigiea@roccofortehotels.com"
+},
+{
+"n": "Verdura Resort",
+"ville": "Sciacca",
+"pays": "ITA",
+"lat": 37.474519,
+"lon": 13.196058,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/verdura-resort/",
+"mail": "reservations.verdura@roccofortehotels.com",
+"a": 2009
+},
+{
+"n": "Masseria Torre Maizza",
+"ville": "Savelletri",
+"pays": "ITA",
+"lat": 40.859157,
+"lon": 17.387313,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/masseria-torre-maizza/",
+"mail": "reservations.torremaizza@roccofortehotels.com"
+},
+{
+"n": "The Carlton",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.469205,
+"lon": 9.198466,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/the-carlton-milan/",
+"mail": "reservations.carlton@roccofortehotels.com"
+},
+{
+"n": "Hotel Amigo",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.846174,
+"lon": 4.35117,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/",
+"mail": "enquiries.amigo@roccofortehotels.com"
+},
+{
+"n": "The Balmoral",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.952839,
+"lon": -3.189511,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/the-balmoral-hotel/",
+"mail": "reservations.balmoral@roccofortehotels.com"
+},
+{
+"n": "Brown's Hotel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.509073,
+"lon": -0.142293,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/",
+"mail": "reservations.browns@roccofortehotels.com"
+},
+{
+"n": "The Charles Hotel",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.142894,
+"lon": 11.56246,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/the-charles-hotel/",
+"mail": "reservations.charles@roccofortehotels.com",
+"a": 2007
+},
+{
+"n": "Rocco Forte Costa Smeralda",
+"ville": "Porto Cervo",
+"pays": "ITA",
+"lat": 41.138187,
+"lon": 9.507941,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/costa-smeralda-sardinia/",
+"a": 2027,
+"e": "chantier"
+},
+{
+"n": "Palazzo Sirignano",
+"ville": "Naples",
+"pays": "ITA",
+"lat": 40.834022,
+"lon": 14.232871,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/palazzo-sirignano-naples/",
+"a": 2027,
+"e": "chantier"
+},
+{
+"n": "Palazzo Castelluccio",
+"ville": "Noto",
+"pays": "ITA",
+"lat": 36.893106,
+"lon": 15.067825,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/palazzo-castelluccio-noto/",
+"e": "chantier"
+},
+{
+"n": "Masseria del Cardinale",
+"ville": "Fasano",
+"pays": "ITA",
+"lat": 40.8197,
+"lon": 17.3739,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/masseria-del-cardinale/",
+"a": 2028,
+"e": "chantier",
+"approx": true
+}
+]
+}
