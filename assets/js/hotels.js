@@ -110,7 +110,7 @@
     conrad: { nom: "Conrad", chaine: "Conrad Hotels", d: "🇺🇸", proprio: [["🇺🇸", "Hilton Worldwide"]] },
     /* Dan Hotels Ltd, elle-même à Federmann Enterprises (Antonin, 18/12/2026). */
     /* Antonin, 20/12/2026 : « The Oberoi Group, 32.1% East India Hotels Limited ». */
-    oberoi: { nom: "Oberoi", d: "🇮🇳", proprio: [["🇮🇳", "The Oberoi Group"], ["🇮🇳", "East India Hotels Limited", 32.1]] },
+    oberoi: { nom: "Oberoi", d: "🇮🇳", virgule: true, proprio: [["🇮🇳", "The Oberoi Group"], ["🇮🇳", "East India Hotels Limited", 32.1]] },
     banyantree: { nom: "Banyan Tree", d: "🇸🇬", proprio: [["🇸🇬", "Banyan Group Limited"]] },
     holidayinn: { nom: "Holiday Inn", cat: "essentiel", d: "🇺🇸", proprio: [["🇬🇧", "IHG Hotels & Resorts"]] },
     curio: { nom: "Curio Collection", cat: "premium", d: "🇺🇸", proprio: [["🇺🇸", "Hilton Worldwide"]] },
@@ -559,7 +559,10 @@
             p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ") : nomDuProprio(p[2]) + " ";
           /* « ensemble » : deux propriétaires côte à côte, pas l'un au-dessus de
              l'autre, donc « et » plutôt qu'une virgule (Bvlgari : LVMH et Marriott). */
-          var avant = i === 0 ? "" : (p[2] || CHAINES[h.m].ensemble ? " " + t("hotels_et") + " " : ", ");
+          /* « virgule » : toujours une virgule, même devant une part
+             (Oberoi : « The Oberoi Group, 32,1 % East India Hotels Limited »). */
+          var avant = i === 0 ? "" : CHAINES[h.m].virgule ? ", " :
+            (p[2] || CHAINES[h.m].ensemble ? " " + t("hotels_et") + " " : ", ");
           return avant + echapper(part) + drapeauImage(p[0]) + echapper(nomDuProprio(p[1]));
         }).join("") + ')</span></div>' +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
