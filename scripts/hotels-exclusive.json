@@ -1,0 +1,69 @@
+{
+"source": "exclusive.co.uk/our-collection, 20/12/2026 : 8 hôtels ; positions OpenStreetMap ; pas d'e-mails publiés, pas d'années (maisons historiques), pas de projet annoncé.",
+"hotels": [
+{
+"n": "Ansty Hall",
+"ville": "Ansty",
+"pays": "GBR",
+"lat": 52.449902,
+"lon": -1.411817,
+"url": "https://www.exclusive.co.uk/ansty-hall/"
+},
+{
+"n": "Fanhams Hall",
+"ville": "Ware",
+"pays": "GBR",
+"lat": 51.822415,
+"lon": -0.011111,
+"url": "https://www.exclusive.co.uk/fanhams-hall/"
+},
+{
+"n": "Lainston House",
+"ville": "Winchester",
+"pays": "GBR",
+"lat": 51.082547,
+"lon": -1.369577,
+"url": "https://www.exclusive.co.uk/lainston-house/"
+},
+{
+"n": "Pennyhill Park",
+"ville": "Bagshot",
+"pays": "GBR",
+"lat": 51.356241,
+"lon": -0.709918,
+"url": "https://www.exclusive.co.uk/pennyhill-park/"
+},
+{
+"n": "Royal Berkshire",
+"ville": "Ascot",
+"pays": "GBR",
+"lat": 51.408301,
+"lon": -0.635364,
+"url": "https://www.exclusive.co.uk/royal-berkshire/"
+},
+{
+"n": "South Lodge",
+"ville": "Lower Beeding",
+"pays": "GBR",
+"lat": 51.015173,
+"lon": -0.263876,
+"url": "https://www.exclusive.co.uk/south-lodge/"
+},
+{
+"n": "The Castle Inn",
+"ville": "Castle Combe",
+"pays": "GBR",
+"lat": 51.493691,
+"lon": -2.229032,
+"url": "https://www.exclusive.co.uk/the-castle-inn/"
+},
+{
+"n": "The Manor House",
+"ville": "Castle Combe",
+"pays": "GBR",
+"lat": 51.493794,
+"lon": -2.232049,
+"url": "https://www.exclusive.co.uk/the-manor-house/"
+}
+]
+}
