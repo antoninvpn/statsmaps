@@ -1,0 +1,5182 @@
+{
+"source": "all.accor.com (plan du site des fiches hôtels, 5 972 fiches dont le titre a été lu, 21/12/2026) : 582 ibis budget ; marque, position, e-mail et ville tirés de la fiche de chaque hôtel (communes françaises : geo.api.gouv.fr d'après la position). « Opening 2027 » = en construction. Pas d'années (on ne sait pas si l'hôtel a ouvert directement sous la marque ; beaucoup sont d'anciens Etap Hotel). E-mails nominatifs d'employés retirés.",
+"hotels": [
+{
+"n": "ibis budget Vienne Sud",
+"ville": "Vienne",
+"pays": "FRA",
+"lat": 45.521061,
+"lon": 4.871212,
+"url": "https://all.accor.com/hotel/1434/index.en.shtml",
+"mail": "H1434@accor.com"
+},
+{
+"n": "ibis budget Nice Californie Lenval",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.689186,
+"lon": 7.240512,
+"url": "https://all.accor.com/hotel/2075/index.en.shtml",
+"mail": "h2075@accor.com"
+},
+{
+"n": "ibis budget Strasbourg Sud Illkirch Geispolsheim",
+"ville": "Geispolsheim",
+"pays": "FRA",
+"lat": 48.511261,
+"lon": 7.697348,
+"url": "https://all.accor.com/hotel/2193/index.en.shtml",
+"mail": "h2193@accor.com"
+},
+{
+"n": "ibis budget Santeny",
+"ville": "Santeny",
+"pays": "FRA",
+"lat": 48.719644,
+"lon": 2.564329,
+"url": "https://all.accor.com/hotel/2347/index.en.shtml",
+"mail": "H2347@accor.com"
+},
+{
+"n": "ibis budget Strasbourg la Vigie",
+"ville": "Ostwald",
+"pays": "FRA",
+"lat": 48.534337,
+"lon": 7.691529,
+"url": "https://all.accor.com/hotel/2348/index.en.shtml",
+"mail": "h2348@accor.com"
+},
+{
+"n": "ibis budget Antibes Sophia Antipolis",
+"ville": "Vallauris",
+"pays": "FRA",
+"lat": 43.600483,
+"lon": 7.060586,
+"url": "https://all.accor.com/hotel/2351/index.en.shtml",
+"mail": "H2351@accor.com"
+},
+{
+"n": "ibis budget Vichy",
+"ville": "Bellerive-sur-Allier",
+"pays": "FRA",
+"lat": 46.125197,
+"lon": 3.401312,
+"url": "https://all.accor.com/hotel/2409/index.en.shtml",
+"mail": "h2409@accor.com"
+},
+{
+"n": "ibis budget Marne la Vallée Chelles",
+"ville": "Chelles",
+"pays": "FRA",
+"lat": 48.890561,
+"lon": 2.593597,
+"url": "https://all.accor.com/hotel/2450/index.en.shtml",
+"mail": "H2450@accor.com"
+},
+{
+"n": "ibis budget Le Cannet des Maures",
+"ville": "Le Cannet-des-Maures",
+"pays": "FRA",
+"lat": 43.396512,
+"lon": 6.35337,
+"url": "https://all.accor.com/hotel/2483/index.en.shtml",
+"mail": "H2483@accor.com"
+},
+{
+"n": "ibis budget Epinal",
+"ville": "Épinal",
+"pays": "FRA",
+"lat": 48.185631,
+"lon": 6.473297,
+"url": "https://all.accor.com/hotel/2489/index.en.shtml",
+"mail": "H2489@accor.com"
+},
+{
+"n": "ibis budget Le Puy en Velay Gare",
+"ville": "Le Puy-en-Velay",
+"pays": "FRA",
+"lat": 45.043044,
+"lon": 3.891738,
+"url": "https://all.accor.com/hotel/2495/index.en.shtml",
+"mail": "h2495@accor.com"
+},
+{
+"n": "ibis budget Mâcon Nord",
+"ville": "Mâcon",
+"pays": "FRA",
+"lat": 46.366121,
+"lon": 4.841816,
+"url": "https://all.accor.com/hotel/2496/index.en.shtml",
+"mail": "h2496@accor.com"
+},
+{
+"n": "ibis budget Sucy en Brie",
+"ville": "Sucy-en-Brie",
+"pays": "FRA",
+"lat": 48.774399,
+"lon": 2.498194,
+"url": "https://all.accor.com/hotel/2501/index.en.shtml",
+"mail": "H2501@accor.com"
+},
+{
+"n": "ibis budget Montbéliard",
+"ville": "Montbéliard",
+"pays": "FRA",
+"lat": 47.498699,
+"lon": 6.817138,
+"url": "https://all.accor.com/hotel/2504/index.en.shtml",
+"mail": "H2504@accor.com"
+},
+{
+"n": "ibis budget Clermont Ferrand Sud Aubière",
+"ville": "Aubière",
+"pays": "FRA",
+"lat": 45.756795,
+"lon": 3.141984,
+"url": "https://all.accor.com/hotel/2507/index.en.shtml",
+"mail": "h2507@accor.com"
+},
+{
+"n": "ibis budget l'Isle Adam",
+"ville": "L'Isle-Adam",
+"pays": "FRA",
+"lat": 49.125392,
+"lon": 2.250062,
+"url": "https://all.accor.com/hotel/2511/index.en.shtml",
+"mail": "H2511@accor.com"
+},
+{
+"n": "ibis budget Angers Parc des Expositions",
+"ville": "Verrières-en-Anjou",
+"pays": "FRA",
+"lat": 47.499214,
+"lon": -0.491796,
+"url": "https://all.accor.com/hotel/2512/index.en.shtml",
+"mail": "h2512@accor.com"
+},
+{
+"n": "ibis budget Saint Gratien Enghien les Bains",
+"ville": "Saint-Gratien",
+"pays": "FRA",
+"lat": 48.965549,
+"lon": 2.282455,
+"url": "https://all.accor.com/hotel/2513/index.en.shtml",
+"mail": "H2513@accor.com"
+},
+{
+"n": "ibis budget Marseille Timone",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.295242,
+"lon": 5.400739,
+"url": "https://all.accor.com/hotel/2514/index.en.shtml",
+"mail": "h2514@accor.com"
+},
+{
+"n": "ibis budget Versailles Trappes",
+"ville": "Trappes",
+"pays": "FRA",
+"lat": 48.766309,
+"lon": 1.974342,
+"url": "https://all.accor.com/hotel/2515/index.en.shtml",
+"mail": "H2515@accor.com"
+},
+{
+"n": "ibis budget Beaune",
+"ville": "Beaune",
+"pays": "FRA",
+"lat": 47.00767,
+"lon": 4.84834,
+"url": "https://all.accor.com/hotel/2524/index.en.shtml",
+"mail": "h2524@accor.com"
+},
+{
+"n": "ibis budget Nantes Ouest Atlantis Coueron",
+"ville": "Couëron",
+"pays": "FRA",
+"lat": 47.242925,
+"lon": -1.672089,
+"url": "https://all.accor.com/hotel/2527/index.en.shtml",
+"mail": "H2527@accor.com"
+},
+{
+"n": "ibis budget Toulouse Colomiers",
+"ville": "Colomiers",
+"pays": "FRA",
+"lat": 43.606428,
+"lon": 1.35041,
+"url": "https://all.accor.com/hotel/2531/index.en.shtml",
+"mail": "H2531@accor.com"
+},
+{
+"n": "ibis budget Lyon Caluire Cité Internationale",
+"ville": "Caluire-et-Cuire",
+"pays": "FRA",
+"lat": 45.790821,
+"lon": 4.85942,
+"url": "https://all.accor.com/hotel/2532/index.en.shtml",
+"mail": "H2532@accor.com"
+},
+{
+"n": "ibis budget Marne la Vallée Bry sur Marne",
+"ville": "Bry-sur-Marne",
+"pays": "FRA",
+"lat": 48.833408,
+"lon": 2.531854,
+"url": "https://all.accor.com/hotel/2538/index.en.shtml",
+"mail": "H2538@accor.com"
+},
+{
+"n": "ibis budget Chambéry Sud Challes les Eaux",
+"ville": "Challes-les-Eaux",
+"pays": "FRA",
+"lat": 45.555851,
+"lon": 5.976757,
+"url": "https://all.accor.com/hotel/2541/index.en.shtml",
+"mail": "H2541@accor.com"
+},
+{
+"n": "ibis budget Dunkerque Grande Synthe",
+"ville": "Grande-Synthe",
+"pays": "FRA",
+"lat": 51.007301,
+"lon": 2.310909,
+"url": "https://all.accor.com/hotel/2542/index.en.shtml",
+"mail": "H2542@accor.com"
+},
+{
+"n": "ibis budget Bourges",
+"ville": "Le Subdray",
+"pays": "FRA",
+"lat": 47.04475,
+"lon": 2.331972,
+"url": "https://all.accor.com/hotel/2543/index.en.shtml",
+"mail": "H2543@accor.com"
+},
+{
+"n": "ibis budget Saint-Étienne stadium",
+"ville": "Saint-Étienne",
+"pays": "FRA",
+"lat": 45.455389,
+"lon": 4.401352,
+"url": "https://all.accor.com/hotel/2544/index.en.shtml",
+"mail": "H2544@accor.com"
+},
+{
+"n": "ibis budget Grenoble Voreppe",
+"ville": "Voreppe",
+"pays": "FRA",
+"lat": 45.289275,
+"lon": 5.621803,
+"url": "https://all.accor.com/hotel/2545/index.en.shtml"
+},
+{
+"n": "ibis budget Versailles Coignières",
+"ville": "Coignières",
+"pays": "FRA",
+"lat": 48.754265,
+"lon": 1.933315,
+"url": "https://all.accor.com/hotel/2546/index.en.shtml",
+"mail": "H2546@accor.com"
+},
+{
+"n": "ibis budget Chambéry Centre Ville",
+"ville": "Chambéry",
+"pays": "FRA",
+"lat": 45.575929,
+"lon": 5.910488,
+"url": "https://all.accor.com/hotel/2548/index.en.shtml"
+},
+{
+"n": "ibis budget Aix en Provence Est Le Canet",
+"ville": "Meyreuil",
+"pays": "FRA",
+"lat": 43.491677,
+"lon": 5.526029,
+"url": "https://all.accor.com/hotel/2549/index.en.shtml",
+"mail": "H2549@accor.com"
+},
+{
+"n": "ibis budget Fréjus Saint Raphael Capitou A8",
+"ville": "Fréjus",
+"pays": "FRA",
+"lat": 43.469958,
+"lon": 6.734769,
+"url": "https://all.accor.com/hotel/2550/index.en.shtml",
+"mail": "h2550@accor.com"
+},
+{
+"n": "ibis budget Blois Centre",
+"ville": "Blois",
+"pays": "FRA",
+"lat": 47.587468,
+"lon": 1.328023,
+"url": "https://all.accor.com/hotel/2553/index.en.shtml",
+"mail": "H2553@accor.com"
+},
+{
+"n": "ibis budget Angoulême Centre",
+"ville": "Angoulême",
+"pays": "FRA",
+"lat": 45.650344,
+"lon": 0.161198,
+"url": "https://all.accor.com/hotel/2554/index.en.shtml",
+"mail": "h2554@accor.com"
+},
+{
+"n": "ibis budget Biarritz Anglet",
+"ville": "Anglet",
+"pays": "FRA",
+"lat": 43.476689,
+"lon": -1.526513,
+"url": "https://all.accor.com/hotel/2555/index.en.shtml",
+"mail": "H2555@accor.com"
+},
+{
+"n": "ibis budget Deauville",
+"ville": "Saint-Arnoult",
+"pays": "FRA",
+"lat": 49.345489,
+"lon": 0.085015,
+"url": "https://all.accor.com/hotel/2557/index.en.shtml",
+"mail": "H2557@accor.com"
+},
+{
+"n": "ibis budget Lyon Villefranche sur Saône",
+"ville": "Limas",
+"pays": "FRA",
+"lat": 45.975914,
+"lon": 4.738955,
+"url": "https://all.accor.com/hotel/2558/index.en.shtml",
+"mail": "H2558@accor.com"
+},
+{
+"n": "ibis budget Paris Porte d'Orleans",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.819779,
+"lon": 2.325959,
+"url": "https://all.accor.com/hotel/2559/index.en.shtml",
+"mail": "H2559@accor.com"
+},
+{
+"n": "ibis budget Rambouillet",
+"ville": "Rambouillet",
+"pays": "FRA",
+"lat": 48.623653,
+"lon": 1.829188,
+"url": "https://all.accor.com/hotel/2560/index.en.shtml",
+"mail": "H2560@accor.com"
+},
+{
+"n": "ibis budget Chartres",
+"ville": "Chartres",
+"pays": "FRA",
+"lat": 48.436625,
+"lon": 1.521499,
+"url": "https://all.accor.com/hotel/2564/index.en.shtml",
+"mail": "H2564@accor.com"
+},
+{
+"n": "ibis budget Versailles Château Saint Cyr",
+"ville": "Saint-Cyr-l'École",
+"pays": "FRA",
+"lat": 48.79444,
+"lon": 2.069477,
+"url": "https://all.accor.com/hotel/2567/index.en.shtml",
+"mail": "H2567@accor.com"
+},
+{
+"n": "ibis budget Rouen Sud Zénith",
+"ville": "Saint-Étienne-du-Rouvray",
+"pays": "FRA",
+"lat": 49.392124,
+"lon": 1.059471,
+"url": "https://all.accor.com/hotel/2568/index.en.shtml",
+"mail": "H2568@accor.com"
+},
+{
+"n": "ibis budget Tarbes",
+"ville": "Tarbes",
+"pays": "FRA",
+"lat": 43.219509,
+"lon": 0.078504,
+"url": "https://all.accor.com/hotel/2570/index.en.shtml",
+"mail": "H2570@accor.com"
+},
+{
+"n": "ibis budget Compiègne Centre Ville",
+"ville": "Compiègne",
+"pays": "FRA",
+"lat": 49.4196,
+"lon": 2.82532,
+"url": "https://all.accor.com/hotel/2571/index.en.shtml",
+"mail": "H2571@accor.com"
+},
+{
+"n": "ibis budget Narbonne Sud",
+"ville": "Narbonne",
+"pays": "FRA",
+"lat": 43.153368,
+"lon": 2.978293,
+"url": "https://all.accor.com/hotel/2572/index.en.shtml",
+"mail": "H2572@accor.com"
+},
+{
+"n": "ibis budget Villemomble",
+"ville": "Villemomble",
+"pays": "FRA",
+"lat": 48.880308,
+"lon": 2.500466,
+"url": "https://all.accor.com/hotel/2573/index.en.shtml",
+"mail": "H2573@accor.com"
+},
+{
+"n": "ibis budget Caen Hérouville",
+"ville": "Hérouville-Saint-Clair",
+"pays": "FRA",
+"lat": 49.209156,
+"lon": -0.323859,
+"url": "https://all.accor.com/hotel/2574/index.en.shtml",
+"mail": "h2574@accor.com"
+},
+{
+"n": "ibis budget Marseille Vieux Port",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.292195,
+"lon": 5.373801,
+"url": "https://all.accor.com/hotel/2575/index.en.shtml",
+"mail": "h2575@accor.com"
+},
+{
+"n": "ibis budget Bordeaux Centre Mériadeck",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.836014,
+"lon": -0.583489,
+"url": "https://all.accor.com/hotel/2576/index.en.shtml",
+"mail": "h2576@accor.com"
+},
+{
+"n": "ibis budget Rouen Nord Isneauville",
+"ville": "Isneauville",
+"pays": "FRA",
+"lat": 49.491246,
+"lon": 1.144799,
+"url": "https://all.accor.com/hotel/2578/index.en.shtml",
+"mail": "H2578@accor.com"
+},
+{
+"n": "ibis budget Lille Ronchin",
+"ville": "Ronchin",
+"pays": "FRA",
+"lat": 50.604641,
+"lon": 3.097159,
+"url": "https://all.accor.com/hotel/2581/index.en.shtml",
+"mail": "H2581@accor.com"
+},
+{
+"n": "ibis budget Montpellier Sud Près d'Arènes",
+"ville": "Montpellier",
+"pays": "FRA",
+"lat": 43.589364,
+"lon": 3.891797,
+"url": "https://all.accor.com/hotel/2582/index.en.shtml",
+"mail": "H2582@accor.com"
+},
+{
+"n": "ibis budget Pau Lescar",
+"ville": "Lescar",
+"pays": "FRA",
+"lat": 43.324096,
+"lon": -0.421907,
+"url": "https://all.accor.com/hotel/2583/index.en.shtml",
+"mail": "H2583@accor.com"
+},
+{
+"n": "ibis budget Toulouse Centre Gare",
+"ville": "Toulouse",
+"pays": "FRA",
+"lat": 43.615608,
+"lon": 1.44492,
+"url": "https://all.accor.com/hotel/2584/index.en.shtml"
+},
+{
+"n": "ibis budget Paris Porte de Bagnolet",
+"ville": "Bagnolet",
+"pays": "FRA",
+"lat": 48.866346,
+"lon": 2.417342,
+"url": "https://all.accor.com/hotel/2585/index.en.shtml",
+"mail": "h2585@accor.com"
+},
+{
+"n": "ibis budget Albertville",
+"ville": "Gilly-sur-Isère",
+"pays": "FRA",
+"lat": 45.654899,
+"lon": 6.358105,
+"url": "https://all.accor.com/hotel/2586/index.en.shtml",
+"mail": "H2586@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de Bercy",
+"ville": "Charenton-le-Pont",
+"pays": "FRA",
+"lat": 48.825304,
+"lon": 2.394166,
+"url": "https://all.accor.com/hotel/2587/index.en.shtml",
+"mail": "H2587@accor.com"
+},
+{
+"n": "ibis budget Poitiers Sud",
+"ville": "Poitiers",
+"pays": "FRA",
+"lat": 46.55054,
+"lon": 0.303983,
+"url": "https://all.accor.com/hotel/2588/index.en.shtml",
+"mail": "H2588@accor.com"
+},
+{
+"n": "ibis budget Aubenas",
+"ville": "Aubenas",
+"pays": "FRA",
+"lat": 44.615013,
+"lon": 4.404359,
+"url": "https://all.accor.com/hotel/2589/index.en.shtml",
+"mail": "H2589@accor.com"
+},
+{
+"n": "ibis budget Lyon Saint Genis Laval",
+"ville": "Saint-Genis-Laval",
+"pays": "FRA",
+"lat": 45.676691,
+"lon": 4.787393,
+"url": "https://all.accor.com/hotel/2593/index.en.shtml",
+"mail": "H2593@accor.com"
+},
+{
+"n": "ibis budget Nancy Porte Sud",
+"ville": "Houdemont",
+"pays": "FRA",
+"lat": 48.638756,
+"lon": 6.184279,
+"url": "https://all.accor.com/hotel/2594/index.en.shtml",
+"mail": "h2594@accor.com"
+},
+{
+"n": "ibis budget Poitiers Nord Futuroscope",
+"ville": "Chasseneuil-du-Poitou",
+"pays": "FRA",
+"lat": 46.653091,
+"lon": 0.364073,
+"url": "https://all.accor.com/hotel/2595/index.en.shtml",
+"mail": "H2595@accor.com"
+},
+{
+"n": "ibis budget Issy Les Moulineaux Paris Ouest",
+"ville": "Issy-les-Moulineaux",
+"pays": "FRA",
+"lat": 48.823917,
+"lon": 2.260404,
+"url": "https://all.accor.com/hotel/2596/index.en.shtml",
+"mail": "h2596@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de Montmartre",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.901021,
+"lon": 2.334104,
+"url": "https://all.accor.com/hotel/2597/index.en.shtml",
+"mail": "H2597@accor.com"
+},
+{
+"n": "ibis budget Orléans Nord Saran",
+"ville": "Saran",
+"pays": "FRA",
+"lat": 47.944584,
+"lon": 1.892702,
+"url": "https://all.accor.com/hotel/2599/index.en.shtml",
+"mail": "h2599@accor.com"
+},
+{
+"n": "ibis budget Cannes Mougins",
+"ville": "Mougins",
+"pays": "FRA",
+"lat": 43.586208,
+"lon": 7.007673,
+"url": "https://all.accor.com/hotel/2601/index.en.shtml",
+"mail": "h2601@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de Vanves",
+"ville": "Vanves",
+"pays": "FRA",
+"lat": 48.824234,
+"lon": 2.298812,
+"url": "https://all.accor.com/hotel/2602/index.en.shtml",
+"mail": "H2602@accor.com"
+},
+{
+"n": "ibis budget Avignon Centre",
+"ville": "Avignon",
+"pays": "FRA",
+"lat": 43.943729,
+"lon": 4.798147,
+"url": "https://all.accor.com/hotel/2603/index.en.shtml",
+"mail": "H2603@accor.com"
+},
+{
+"n": "ibis budget Caen Nord Mémorial",
+"ville": "Saint-Contest",
+"pays": "FRA",
+"lat": 49.199637,
+"lon": -0.398114,
+"url": "https://all.accor.com/hotel/2604/index.en.shtml",
+"mail": "h2604@accor.com"
+},
+{
+"n": "ibis budget Dax Saint Paul les Dax",
+"ville": "Saint-Paul-lès-Dax",
+"pays": "FRA",
+"lat": 43.726772,
+"lon": -1.077299,
+"url": "https://all.accor.com/hotel/2605/index.en.shtml",
+"mail": "H2605@accor.com"
+},
+{
+"n": "ibis budget Dommartin les Cuiseaux",
+"ville": "Dommartin-lès-Cuiseaux",
+"pays": "FRA",
+"lat": 46.495365,
+"lon": 5.31208,
+"url": "https://all.accor.com/hotel/2606/index.en.shtml",
+"mail": "h2606@accor.com"
+},
+{
+"n": "ibis budget Caen Mondeville",
+"ville": "Mondeville",
+"pays": "FRA",
+"lat": 49.161965,
+"lon": -0.300558,
+"url": "https://all.accor.com/hotel/2607/index.en.shtml",
+"mail": "h2607@accor.com"
+},
+{
+"n": "ibis budget Rouen Petit Quevilly",
+"ville": "Le Petit-Quevilly",
+"pays": "FRA",
+"lat": 49.425539,
+"lon": 1.055819,
+"url": "https://all.accor.com/hotel/2608/index.en.shtml",
+"mail": "h2608@accor.com"
+},
+{
+"n": "ibis budget Menton",
+"ville": "Menton",
+"pays": "FRA",
+"lat": 43.78442,
+"lon": 7.517504,
+"url": "https://all.accor.com/hotel/2610/index.en.shtml",
+"mail": "h2610@accor.com"
+},
+{
+"n": "ibis budget Tours Nord",
+"ville": "Tours",
+"pays": "FRA",
+"lat": 47.437458,
+"lon": 0.708585,
+"url": "https://all.accor.com/hotel/2611/index.en.shtml",
+"mail": "h2611@accor.com"
+},
+{
+"n": "ibis budget Quimper",
+"ville": "Quimper",
+"pays": "FRA",
+"lat": 47.979433,
+"lon": -4.033239,
+"url": "https://all.accor.com/hotel/2612/index.en.shtml",
+"mail": "h2612@accor.com"
+},
+{
+"n": "ibis budget Dresden Kesselsdorf",
+"ville": "Dresden",
+"pays": "DEU",
+"lat": 51.03693,
+"lon": 13.582303,
+"url": "https://all.accor.com/hotel/2626/index.en.shtml",
+"mail": "h2626@accor.com"
+},
+{
+"n": "ibis budget Berlin Ost",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.525608,
+"lon": 13.529117,
+"url": "https://all.accor.com/hotel/2631/index.en.shtml",
+"mail": "H2631@accor.com"
+},
+{
+"n": "ibis budget Munich Putzbrunn",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.077461,
+"lon": 11.722963,
+"url": "https://all.accor.com/hotel/2637/index.en.shtml",
+"mail": "h2637@accor.com"
+},
+{
+"n": "ibis budget Hamburg Quickborn",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.744366,
+"lon": 9.943866,
+"url": "https://all.accor.com/hotel/2645/index.en.shtml",
+"mail": "H2645@accor.com"
+},
+{
+"n": "ibis budget Augsburg Gersthofen",
+"ville": "Augsburg",
+"pays": "DEU",
+"lat": 48.43416,
+"lon": 10.86673,
+"url": "https://all.accor.com/hotel/2646/index.en.shtml",
+"mail": "H2646@accor.com"
+},
+{
+"n": "ibis budget Campbelltown",
+"ville": "Campbelltown",
+"pays": "AUS",
+"lat": -34.048223,
+"lon": 150.82695,
+"url": "https://all.accor.com/hotel/2673/index.en.shtml",
+"mail": "h2673-gm@accor.com"
+},
+{
+"n": "ibis budget Berlin Hoppegarten",
+"ville": "Hoppegarten",
+"pays": "DEU",
+"lat": 52.505963,
+"lon": 13.631686,
+"url": "https://all.accor.com/hotel/2688/index.en.shtml",
+"mail": "H2688@accor.com"
+},
+{
+"n": "ibis budget Enfield",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.886751,
+"lon": 151.071379,
+"url": "https://all.accor.com/hotel/2691/index.en.shtml",
+"mail": "h2691-gm@accor.com"
+},
+{
+"n": "ibis budget St Peters",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.914254,
+"lon": 151.178036,
+"url": "https://all.accor.com/hotel/2699/index.en.shtml"
+},
+{
+"n": "ibis budget Duisburg City am Innenhafen",
+"ville": "Duisburg",
+"pays": "DEU",
+"lat": 51.437454,
+"lon": 6.777405,
+"url": "https://all.accor.com/hotel/2702/index.en.shtml",
+"mail": "h2702@accor.com"
+},
+{
+"n": "ibis budget Wentworthville",
+"ville": "Wentworthville",
+"pays": "AUS",
+"lat": -33.814957,
+"lon": 150.96495,
+"url": "https://all.accor.com/hotel/2703/index.en.shtml"
+},
+{
+"n": "ibis budget Nuernberg City Messe",
+"ville": "Nuremberg",
+"pays": "DEU",
+"lat": 49.429119,
+"lon": 11.073512,
+"url": "https://all.accor.com/hotel/2704/index.en.shtml",
+"mail": "h2704@accor.com"
+},
+{
+"n": "ibis budget Frankfurt Offenbach Sued",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.085064,
+"lon": 8.745338,
+"url": "https://all.accor.com/hotel/2705/index.en.shtml",
+"mail": "h2705@accor.com"
+},
+{
+"n": "ibis budget Hamburg Altona",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.572798,
+"lon": 9.939803,
+"url": "https://all.accor.com/hotel/2711/index.en.shtml",
+"mail": "H2711@accor.com"
+},
+{
+"n": "ibis budget Saint Maurice",
+"ville": "Saint-Maurice",
+"pays": "FRA",
+"lat": 48.815953,
+"lon": 2.459032,
+"url": "https://all.accor.com/hotel/2712/index.en.shtml",
+"mail": "h2712@accor.com"
+},
+{
+"n": "ibis budget Vitry sur Seine N7",
+"ville": "Vitry-sur-Seine",
+"pays": "FRA",
+"lat": 48.778587,
+"lon": 2.375907,
+"url": "https://all.accor.com/hotel/2713/index.en.shtml",
+"mail": "h2713@accor.com"
+},
+{
+"n": "ibis budget Périgueux Center",
+"ville": "Périgueux",
+"pays": "FRA",
+"lat": 45.184464,
+"lon": 0.715127,
+"url": "https://all.accor.com/hotel/2714/index.en.shtml",
+"mail": "H2714@accor.com"
+},
+{
+"n": "ibis budget Fécamp",
+"ville": "Fécamp",
+"pays": "FRA",
+"lat": 49.752585,
+"lon": 0.394778,
+"url": "https://all.accor.com/hotel/2715/index.en.shtml",
+"mail": "h2715@accor.com"
+},
+{
+"n": "ibis budget Honfleur Centre Ville",
+"ville": "Honfleur",
+"pays": "FRA",
+"lat": 49.4184,
+"lon": 0.238116,
+"url": "https://all.accor.com/hotel/2716/index.en.shtml",
+"mail": "h2716@accor.com"
+},
+{
+"n": "ibis budget Antony Massy",
+"ville": "Antony",
+"pays": "FRA",
+"lat": 48.7359,
+"lon": 2.31538,
+"url": "https://all.accor.com/hotel/2717/index.en.shtml",
+"mail": "h2717@accor.com"
+},
+{
+"n": "ibis budget Cavaillon",
+"ville": "Cavaillon",
+"pays": "FRA",
+"lat": 43.830001,
+"lon": 5.03651,
+"url": "https://all.accor.com/hotel/2718/index.en.shtml",
+"mail": "h2718@accor.com"
+},
+{
+"n": "ibis budget Lorient Hennebont",
+"ville": "Hennebont",
+"pays": "FRA",
+"lat": 47.789906,
+"lon": -3.275986,
+"url": "https://all.accor.com/hotel/2719/index.en.shtml",
+"mail": "h2719@accor.com"
+},
+{
+"n": "ibis budget Fontainebleau Avon hotel",
+"ville": "Avon",
+"pays": "FRA",
+"lat": 48.415936,
+"lon": 2.722152,
+"url": "https://all.accor.com/hotel/2720/index.en.shtml",
+"mail": "h2720@accor.com"
+},
+{
+"n": "ibis budget Béziers Est Mediterranée",
+"ville": "Villeneuve-lès-Béziers",
+"pays": "FRA",
+"lat": 43.335278,
+"lon": 3.278611,
+"url": "https://all.accor.com/hotel/2721/index.en.shtml"
+},
+{
+"n": "ibis budget Hyères Centre Ville",
+"ville": "Hyères",
+"pays": "FRA",
+"lat": 43.120281,
+"lon": 6.140017,
+"url": "https://all.accor.com/hotel/2722/index.en.shtml",
+"mail": "h2722@accor.com"
+},
+{
+"n": "ibis budget Fawkner",
+"ville": "Fawkner",
+"pays": "AUS",
+"lat": -37.692551,
+"lon": 144.958435,
+"url": "https://all.accor.com/hotel/3064/index.en.shtml"
+},
+{
+"n": "ibis budget Nice Palais Nikaia",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.680723,
+"lon": 7.199601,
+"url": "https://all.accor.com/hotel/3076/index.en.shtml",
+"mail": "h3076@accor.com"
+},
+{
+"n": "ibis budget Krefeld Messe Duesseldorf",
+"ville": "Düsseldorf",
+"pays": "DEU",
+"lat": 51.327376,
+"lon": 6.572029,
+"url": "https://all.accor.com/hotel/3083/index.en.shtml",
+"mail": "H3083@accor.com"
+},
+{
+"n": "ibis budget Bordeaux le Lac",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.889392,
+"lon": -0.564905,
+"url": "https://all.accor.com/hotel/3085/index.en.shtml",
+"mail": "h3085@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de Vincennes",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.849468,
+"lon": 2.416118,
+"url": "https://all.accor.com/hotel/3086/index.en.shtml",
+"mail": "h3086@accor.com"
+},
+{
+"n": "ibis budget Munich City South",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.107546,
+"lon": 11.579536,
+"url": "https://all.accor.com/hotel/3087/index.en.shtml",
+"mail": "H3087@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de Pantin",
+"ville": "Pantin",
+"pays": "FRA",
+"lat": 48.896831,
+"lon": 2.403697,
+"url": "https://all.accor.com/hotel/3088/index.en.shtml",
+"mail": "H3088@accor.com"
+},
+{
+"n": "ibis budget Mâcon Sud",
+"ville": "Mâcon",
+"pays": "FRA",
+"lat": 46.281568,
+"lon": 4.804834,
+"url": "https://all.accor.com/hotel/3093/index.en.shtml",
+"mail": "h3093@accor.com"
+},
+{
+"n": "ibis budget Chambourcy Saint Germain",
+"ville": "Chambourcy",
+"pays": "FRA",
+"lat": 48.909445,
+"lon": 2.031471,
+"url": "https://all.accor.com/hotel/3094/index.en.shtml",
+"mail": "h3094@accor.com"
+},
+{
+"n": "ibis budget Chatellerault",
+"ville": "Châtellerault",
+"pays": "FRA",
+"lat": 46.849151,
+"lon": 0.551283,
+"url": "https://all.accor.com/hotel/3098/index.en.shtml",
+"mail": "h3098@accor.com"
+},
+{
+"n": "ibis budget Karlsruhe",
+"ville": "Karlsruhe",
+"pays": "DEU",
+"lat": 48.99543,
+"lon": 8.450306,
+"url": "https://all.accor.com/hotel/3179/index.en.shtml",
+"mail": "H3179@accor.com"
+},
+{
+"n": "ibis budget Senlis",
+"ville": "Senlis",
+"pays": "FRA",
+"lat": 49.208752,
+"lon": 2.605187,
+"url": "https://all.accor.com/hotel/3180/index.en.shtml",
+"mail": "h3180@accor.com"
+},
+{
+"n": "ibis budget Berck Sur Mer",
+"ville": "Berck",
+"pays": "FRA",
+"lat": 50.403362,
+"lon": 1.593493,
+"url": "https://all.accor.com/hotel/3181/index.en.shtml",
+"mail": "h3181@accor.com"
+},
+{
+"n": "ibis budget Saint Malo Centre",
+"ville": "Saint-Malo",
+"pays": "FRA",
+"lat": 48.638277,
+"lon": -2.009403,
+"url": "https://all.accor.com/hotel/3182/index.en.shtml",
+"mail": "h3182@accor.com"
+},
+{
+"n": "ibis budget Strasbourg Centre Gare",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.585057,
+"lon": 7.736638,
+"url": "https://all.accor.com/hotel/3183/index.en.shtml",
+"mail": "h3183@accor.com"
+},
+{
+"n": "ibis budget Zurich City West",
+"ville": "Zürich",
+"pays": "CHE",
+"lat": 47.388973,
+"lon": 8.516186,
+"url": "https://all.accor.com/hotel/3184/index.en.shtml",
+"mail": "h3184@accor.com"
+},
+{
+"n": "ibis budget Fréjus Saint Raphael Centre et Plage",
+"ville": "Fréjus",
+"pays": "FRA",
+"lat": 43.430713,
+"lon": 6.755274,
+"url": "https://all.accor.com/hotel/3185/index.en.shtml",
+"mail": "h3185@accor.com"
+},
+{
+"n": "ibis budget Gennevilliers Asnières",
+"ville": "Gennevilliers",
+"pays": "FRA",
+"lat": 48.917847,
+"lon": 2.307146,
+"url": "https://all.accor.com/hotel/3186/index.en.shtml",
+"mail": "h3186@accor.com"
+},
+{
+"n": "ibis budget Sisteron hotel",
+"ville": "Sisteron",
+"pays": "FRA",
+"lat": 44.226272,
+"lon": 5.913273,
+"url": "https://all.accor.com/hotel/3187/index.en.shtml",
+"mail": "h3187@accor.com"
+},
+{
+"n": "ibis budget London Barking",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.534591,
+"lon": 0.070746,
+"url": "https://all.accor.com/hotel/3188/index.en.shtml",
+"mail": "H3188@accor.com"
+},
+{
+"n": "ibis budget Madrid Alcalá de Henares La Dehesa",
+"ville": "Alcalá de Henares",
+"pays": "ESP",
+"lat": 40.500544,
+"lon": -3.337189,
+"url": "https://all.accor.com/hotel/3199/index.en.shtml",
+"mail": "H3199@accor.com"
+},
+{
+"n": "ibis budget Madrid Alcorcón Móstoles",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.334098,
+"lon": -3.854055,
+"url": "https://all.accor.com/hotel/3201/index.en.shtml",
+"mail": "H3201@accor.com"
+},
+{
+"n": "ibis budget Valencia Aeropuerto",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.49375,
+"lon": -0.469805,
+"url": "https://all.accor.com/hotel/3202/index.en.shtml",
+"mail": "H3202@accor.com"
+},
+{
+"n": "ibis budget Barcelona Sant Andreu de la Barca",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.452658,
+"lon": 1.974814,
+"url": "https://all.accor.com/hotel/3445/index.en.shtml",
+"mail": "h3445@accor.com"
+},
+{
+"n": "ibis budget Boulogne Sur Mer Centre les Ports",
+"ville": "Boulogne-sur-Mer",
+"pays": "FRA",
+"lat": 50.719589,
+"lon": 1.607911,
+"url": "https://all.accor.com/hotel/3486/index.en.shtml",
+"mail": "h3486@accor.com"
+},
+{
+"n": "ibis budget Remiremont",
+"ville": "Remiremont",
+"pays": "FRA",
+"lat": 48.010884,
+"lon": 6.602526,
+"url": "https://all.accor.com/hotel/3487/index.en.shtml",
+"mail": "h3487@accor.com"
+},
+{
+"n": "ibis budget Perpignan Nord",
+"ville": "Rivesaltes",
+"pays": "FRA",
+"lat": 42.781792,
+"lon": 2.900678,
+"url": "https://all.accor.com/hotel/3489/index.en.shtml",
+"mail": "h3489@accor.com"
+},
+{
+"n": "ibis budget Abbeville",
+"ville": "Vauchelles-les-Quesnoy",
+"pays": "FRA",
+"lat": 50.102783,
+"lon": 1.867729,
+"url": "https://all.accor.com/hotel/3490/index.en.shtml",
+"mail": "h3490@accor.com"
+},
+{
+"n": "ibis budget Paris Aubervilliers",
+"ville": "Aubervilliers",
+"pays": "FRA",
+"lat": 48.910374,
+"lon": 2.37993,
+"url": "https://all.accor.com/hotel/3491/index.en.shtml",
+"mail": "H3491@accor.com"
+},
+{
+"n": "ibis budget Le Havre Les Docks",
+"ville": "Le Havre",
+"pays": "FRA",
+"lat": 49.494274,
+"lon": 0.142789,
+"url": "https://all.accor.com/hotel/3492/index.en.shtml",
+"mail": "h3492@accor.com"
+},
+{
+"n": "ibis budget Newcastle",
+"ville": "Newcastle",
+"pays": "AUS",
+"lat": -32.907722,
+"lon": 151.664657,
+"url": "https://all.accor.com/hotel/3493/index.en.shtml",
+"mail": "H3493@accor.com"
+},
+{
+"n": "ibis budget Pau Est",
+"ville": "Pau",
+"pays": "FRA",
+"lat": 43.30755,
+"lon": -0.3281,
+"url": "https://all.accor.com/hotel/3498/index.en.shtml",
+"mail": "h3498@accor.com"
+},
+{
+"n": "ibis budget Besancon Centre Gare",
+"ville": "Besançon",
+"pays": "FRA",
+"lat": 47.246866,
+"lon": 6.023035,
+"url": "https://all.accor.com/hotel/3500/index.en.shtml",
+"mail": "h3500@accor.com"
+},
+{
+"n": "ibis budget Glasgow",
+"ville": "Glasgow",
+"pays": "GBR",
+"lat": 55.855293,
+"lon": -4.274787,
+"url": "https://all.accor.com/hotel/3503/index.en.shtml",
+"mail": "h3503@accor.com"
+},
+{
+"n": "ibis budget Canberra",
+"ville": "Canberra",
+"pays": "AUS",
+"lat": -35.225,
+"lon": 149.166583,
+"url": "https://all.accor.com/hotel/3505/index.en.shtml"
+},
+{
+"n": "ibis budget Caen Porte de Bretagne",
+"ville": "Bretteville-sur-Odon",
+"pays": "FRA",
+"lat": 49.1639,
+"lon": -0.42226,
+"url": "https://all.accor.com/hotel/3508/index.en.shtml",
+"mail": "h3508@accor.com"
+},
+{
+"n": "ibis budget Alicante",
+"ville": "Alicante",
+"pays": "ESP",
+"lat": 38.313455,
+"lon": -0.517796,
+"url": "https://all.accor.com/hotel/3511/index.en.shtml",
+"mail": "H3511@accor.com"
+},
+{
+"n": "ibis budget Brisbane Airport",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.413017,
+"lon": 153.075589,
+"url": "https://all.accor.com/hotel/3512/index.en.shtml"
+},
+{
+"n": "ibis budget Roissy CDG Paris Nord 2",
+"ville": "Roissy-en-France",
+"pays": "FRA",
+"lat": 48.989723,
+"lon": 2.512956,
+"url": "https://all.accor.com/hotel/3515/index.en.shtml",
+"mail": "h3515@accor.com"
+},
+{
+"n": "ibis budget Hannover Hauptbahnhof",
+"ville": "Hanover",
+"pays": "DEU",
+"lat": 52.379326,
+"lon": 9.740023,
+"url": "https://all.accor.com/hotel/3518/index.en.shtml",
+"mail": "h3518@accor.com"
+},
+{
+"n": "ibis budget Lisieux",
+"ville": "Lisieux",
+"pays": "FRA",
+"lat": 49.14537,
+"lon": 0.266408,
+"url": "https://all.accor.com/hotel/3523/index.en.shtml",
+"mail": "h3523@accor.com"
+},
+{
+"n": "ibis budget Le Tréport Mers les Bains",
+"ville": "Mers-les-Bains",
+"pays": "FRA",
+"lat": 50.060562,
+"lon": 1.407763,
+"url": "https://all.accor.com/hotel/3524/index.en.shtml",
+"mail": "h3524@accor.com"
+},
+{
+"n": "ibis budget Marseille East Porte d'Aubagne",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.287062,
+"lon": 5.511478,
+"url": "https://all.accor.com/hotel/3525/index.en.shtml",
+"mail": "h3525@accor.com"
+},
+{
+"n": "ibis budget São Paulo Paraiso",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.57621,
+"lon": -46.64038,
+"url": "https://all.accor.com/hotel/3531/index.en.shtml",
+"mail": "h3531-re@accor.com"
+},
+{
+"n": "ibis budget Lorient Caudan",
+"ville": "Caudan",
+"pays": "FRA",
+"lat": 47.785332,
+"lon": -3.341045,
+"url": "https://all.accor.com/hotel/3567/index.en.shtml",
+"mail": "h3567@accor.com"
+},
+{
+"n": "ibis budget Reims Thillois",
+"ville": "Thillois",
+"pays": "FRA",
+"lat": 49.254669,
+"lon": 3.967942,
+"url": "https://all.accor.com/hotel/3568/index.en.shtml",
+"mail": "h3568@accor.com"
+},
+{
+"n": "ibis budget Arles Palais des Congrès",
+"ville": "Arles",
+"pays": "FRA",
+"lat": 43.670983,
+"lon": 4.619501,
+"url": "https://all.accor.com/hotel/3580/index.en.shtml",
+"mail": "h3580@accor.com"
+},
+{
+"n": "ibis budget Nantes Sainte-Luce - Renovated hotel",
+"ville": "Sainte-Luce-sur-Loire",
+"pays": "FRA",
+"lat": 47.263181,
+"lon": -1.485981,
+"url": "https://all.accor.com/hotel/3581/index.en.shtml",
+"mail": "h3581@accor.com"
+},
+{
+"n": "ibis budget Vannes Ploeren",
+"ville": "Ploeren",
+"pays": "FRA",
+"lat": 47.66151,
+"lon": -2.800921,
+"url": "https://all.accor.com/hotel/3582/index.en.shtml",
+"mail": "h3582@accor.com"
+},
+{
+"n": "ibis budget Courbevoie Paris la Defense 1",
+"ville": "Courbevoie",
+"pays": "FRA",
+"lat": 48.895512,
+"lon": 2.261811,
+"url": "https://all.accor.com/hotel/3583/index.en.shtml",
+"mail": "h3583@accor.com"
+},
+{
+"n": "ibis budget Dandenong",
+"ville": "Dandenong",
+"pays": "AUS",
+"lat": -37.973539,
+"lon": 145.200818,
+"url": "https://all.accor.com/hotel/3584/index.en.shtml"
+},
+{
+"n": "ibis budget Orgeval",
+"ville": "Orgeval",
+"pays": "FRA",
+"lat": 48.925376,
+"lon": 1.994576,
+"url": "https://all.accor.com/hotel/3586/index.en.shtml",
+"mail": "h3586@accor.com"
+},
+{
+"n": "ibis budget Haguenau",
+"ville": "Haguenau",
+"pays": "FRA",
+"lat": 48.828467,
+"lon": 7.756412,
+"url": "https://all.accor.com/hotel/3587/index.en.shtml",
+"mail": "h3587@accor.com"
+},
+{
+"n": "ibis budget Rueil Malmaison",
+"ville": "Rueil-Malmaison",
+"pays": "FRA",
+"lat": 48.890933,
+"lon": 2.178513,
+"url": "https://all.accor.com/hotel/3589/index.en.shtml",
+"mail": "h3589@accor.com"
+},
+{
+"n": "ibis budget Nancy Centre",
+"ville": "Nancy",
+"pays": "FRA",
+"lat": 48.692802,
+"lon": 6.195238,
+"url": "https://all.accor.com/hotel/3684/index.en.shtml",
+"mail": "h3684@accor.com"
+},
+{
+"n": "ibis budget Bayonne",
+"ville": "Bayonne",
+"pays": "FRA",
+"lat": 43.48896,
+"lon": -1.457274,
+"url": "https://all.accor.com/hotel/3685/index.en.shtml",
+"mail": "h3685@accor.com"
+},
+{
+"n": "ibis budget Rennes Chantepie - renovated hotel",
+"ville": "Chantepie",
+"pays": "FRA",
+"lat": 48.084591,
+"lon": -1.624969,
+"url": "https://all.accor.com/hotel/3686/index.en.shtml",
+"mail": "h3686@accor.com"
+},
+{
+"n": "ibis budget Carcassonne La Cité",
+"ville": "Carcassonne",
+"pays": "FRA",
+"lat": 43.20775,
+"lon": 2.378756,
+"url": "https://all.accor.com/hotel/3689/index.en.shtml",
+"mail": "h3689@accor.com"
+},
+{
+"n": "ibis budget Cabourg Dives Sur Mer",
+"ville": "Dives-sur-Mer",
+"pays": "FRA",
+"lat": 49.286377,
+"lon": -0.109469,
+"url": "https://all.accor.com/hotel/3690/index.en.shtml",
+"mail": "h3690@accor.com"
+},
+{
+"n": "ibis budget Sélestat",
+"ville": "Sélestat",
+"pays": "FRA",
+"lat": 48.248863,
+"lon": 7.437127,
+"url": "https://all.accor.com/hotel/3691/index.en.shtml",
+"mail": "h3691@accor.com"
+},
+{
+"n": "ibis budget Bilbao Barakaldo",
+"ville": "Barakaldo",
+"pays": "ESP",
+"lat": 43.285967,
+"lon": -3.005626,
+"url": "https://all.accor.com/hotel/3702/index.en.shtml",
+"mail": "H3702@accor.com"
+},
+{
+"n": "ibis budget Salzburg Airport",
+"ville": "Salzburg",
+"pays": "AUT",
+"lat": 47.793679,
+"lon": 12.985114,
+"url": "https://all.accor.com/hotel/3705/index.en.shtml",
+"mail": "H3705@accor.com"
+},
+{
+"n": "ibis budget Wien Sankt Marx",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.186683,
+"lon": 16.413417,
+"url": "https://all.accor.com/hotel/3706/index.en.shtml",
+"mail": "h3706@accor.com"
+},
+{
+"n": "ibis budget Bilbao Arrigorriaga",
+"ville": "Bilbao",
+"pays": "ESP",
+"lat": 43.202972,
+"lon": -2.890598,
+"url": "https://all.accor.com/hotel/3707/index.en.shtml",
+"mail": "h3707@accor.com"
+},
+{
+"n": "ibis budget Casula Liverpool",
+"ville": "Casula",
+"pays": "AUS",
+"lat": -33.938879,
+"lon": 150.912509,
+"url": "https://all.accor.com/hotel/3721/index.en.shtml"
+},
+{
+"n": "ibis budget Caen Centre Gare",
+"ville": "Caen",
+"pays": "FRA",
+"lat": 49.175595,
+"lon": -0.348535,
+"url": "https://all.accor.com/hotel/4979/index.en.shtml",
+"mail": "h4979@accor.com"
+},
+{
+"n": "ibis budget Cergy Saint Christophe",
+"ville": "Osny",
+"pays": "FRA",
+"lat": 49.055878,
+"lon": 2.037823,
+"url": "https://all.accor.com/hotel/4981/index.en.shtml",
+"mail": "h4981@accor.com"
+},
+{
+"n": "ibis budget Paris La Villette 19ème",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.884269,
+"lon": 2.375807,
+"url": "https://all.accor.com/hotel/4982/index.en.shtml",
+"mail": "h4982@accor.com"
+},
+{
+"n": "ibis budget Tours Centre Gare",
+"ville": "Tours",
+"pays": "FRA",
+"lat": 47.386944,
+"lon": 0.6975,
+"url": "https://all.accor.com/hotel/5023/index.en.shtml",
+"mail": "h5023@accor.com"
+},
+{
+"n": "ibis budget Bollène",
+"ville": "Bollène",
+"pays": "FRA",
+"lat": 44.289997,
+"lon": 4.751989,
+"url": "https://all.accor.com/hotel/5024/index.en.shtml",
+"mail": "h5024@accor.com"
+},
+{
+"n": "ibis budget Aix Les Bains Nord",
+"ville": "Grésy-sur-Aix",
+"pays": "FRA",
+"lat": 45.718144,
+"lon": 5.925612,
+"url": "https://all.accor.com/hotel/5033/index.en.shtml",
+"mail": "h5033@accor.com"
+},
+{
+"n": "ibis budget Alès Saint Christol",
+"ville": "Saint-Christol-lez-Alès",
+"pays": "FRA",
+"lat": 44.083568,
+"lon": 4.07381,
+"url": "https://all.accor.com/hotel/5035/index.en.shtml",
+"mail": "h5035@accor.com"
+},
+{
+"n": "ibis budget Arles Sud Fourchon",
+"ville": "Arles",
+"pays": "FRA",
+"lat": 43.6649,
+"lon": 4.633644,
+"url": "https://all.accor.com/hotel/5036/index.en.shtml",
+"mail": "h5036@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de Montreuil",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.854331,
+"lon": 2.415213,
+"url": "https://all.accor.com/hotel/5037/index.en.shtml",
+"mail": "h5037@accor.com"
+},
+{
+"n": "ibis budget Marne la Vallée Pontault Combault",
+"ville": "Pontault-Combault",
+"pays": "FRA",
+"lat": 48.799175,
+"lon": 2.625743,
+"url": "https://all.accor.com/hotel/5041/index.en.shtml",
+"mail": "H5041@accor.com"
+},
+{
+"n": "ibis budget Brest Sud Plougastel - renovated hotel",
+"ville": "Plougastel-Daoulas",
+"pays": "FRA",
+"lat": 48.384327,
+"lon": -4.351724,
+"url": "https://all.accor.com/hotel/5042/index.en.shtml",
+"mail": "h5042@accor.com"
+},
+{
+"n": "ibis budget Melbourne Airport",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.671162,
+"lon": 144.854697,
+"url": "https://all.accor.com/hotel/5044/index.en.shtml",
+"mail": "h5044@accor.com"
+},
+{
+"n": "ibis budget Brugge Centrum Station",
+"ville": "Bruges",
+"pays": "BEL",
+"lat": 51.19644,
+"lon": 3.21895,
+"url": "https://all.accor.com/hotel/5046/index.en.shtml",
+"mail": "H5046@accor.com"
+},
+{
+"n": "ibis budget Marne la Vallée Val d'Europe",
+"ville": "Montévrain",
+"pays": "FRA",
+"lat": 48.854191,
+"lon": 2.769579,
+"url": "https://all.accor.com/hotel/5047/index.en.shtml",
+"mail": "H5047@accor.com"
+},
+{
+"n": "ibis budget Bern Expo",
+"ville": "Bern",
+"pays": "CHE",
+"lat": 46.959284,
+"lon": 7.463704,
+"url": "https://all.accor.com/hotel/5049/index.en.shtml",
+"mail": "h5049@accor.com"
+},
+{
+"n": "ibis budget Auch",
+"ville": "Auch",
+"pays": "FRA",
+"lat": 43.663867,
+"lon": 0.597044,
+"url": "https://all.accor.com/hotel/5051/index.en.shtml",
+"mail": "h5051@accor.com"
+},
+{
+"n": "ibis budget Montpellier Centre Millénaire",
+"ville": "Montpellier",
+"pays": "FRA",
+"lat": 43.610702,
+"lon": 3.905826,
+"url": "https://all.accor.com/hotel/5057/index.en.shtml",
+"mail": "h5057@accor.com"
+},
+{
+"n": "ibis budget Berlin City Potsdamer Platz",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.504932,
+"lon": 13.384879,
+"url": "https://all.accor.com/hotel/5058/index.en.shtml",
+"mail": "h5058@accor.com"
+},
+{
+"n": "ibis budget Lons le Saunier",
+"ville": "Lons-le-Saunier",
+"pays": "FRA",
+"lat": 46.693855,
+"lon": 5.558162,
+"url": "https://all.accor.com/hotel/5066/index.en.shtml",
+"mail": "h5066@accor.com"
+},
+{
+"n": "ibis budget Bordeaux Centre Gare Saint Jean",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.825897,
+"lon": -0.558058,
+"url": "https://all.accor.com/hotel/5067/index.en.shtml",
+"mail": "h5067@accor.com"
+},
+{
+"n": "ibis budget Orly Rungis",
+"ville": "Rungis",
+"pays": "FRA",
+"lat": 48.756018,
+"lon": 2.348418,
+"url": "https://all.accor.com/hotel/5069/index.en.shtml",
+"mail": "h5069@accor.com"
+},
+{
+"n": "ibis budget Rennes Cesson",
+"ville": "Cesson-Sévigné",
+"pays": "FRA",
+"lat": 48.112818,
+"lon": -1.587825,
+"url": "https://all.accor.com/hotel/5071/index.en.shtml",
+"mail": "h5071@accor.com"
+},
+{
+"n": "ibis budget Lyon Eurexpo Chassieu",
+"ville": "Chassieu",
+"pays": "FRA",
+"lat": 45.725954,
+"lon": 4.968825,
+"url": "https://all.accor.com/hotel/5075/index.en.shtml",
+"mail": "h5075@accor.com"
+},
+{
+"n": "ibis budget Rennes Route de Saint Malo",
+"ville": "Montgermont",
+"pays": "FRA",
+"lat": 48.15641,
+"lon": -1.704748,
+"url": "https://all.accor.com/hotel/5076/index.en.shtml",
+"mail": "H5076@accor.com"
+},
+{
+"n": "ibis budget Clermont Ferrand Nord Riom",
+"ville": "Riom",
+"pays": "FRA",
+"lat": 45.895579,
+"lon": 3.137337,
+"url": "https://all.accor.com/hotel/5078/index.en.shtml",
+"mail": "h5078@accor.com"
+},
+{
+"n": "ibis budget Colmar Centre Ville",
+"ville": "Colmar",
+"pays": "FRA",
+"lat": 48.079728,
+"lon": 7.352375,
+"url": "https://all.accor.com/hotel/5079/index.en.shtml",
+"mail": "h5079@accor.com"
+},
+{
+"n": "ibis budget Concarneau",
+"ville": "Concarneau",
+"pays": "FRA",
+"lat": 47.900345,
+"lon": -3.909267,
+"url": "https://all.accor.com/hotel/5080/index.en.shtml",
+"mail": "h5080@accor.com"
+},
+{
+"n": "ibis budget Issoire",
+"ville": "Issoire",
+"pays": "FRA",
+"lat": 45.550899,
+"lon": 3.270424,
+"url": "https://all.accor.com/hotel/5084/index.en.shtml",
+"mail": "h5084@accor.com"
+},
+{
+"n": "ibis budget Lille Villeneuve d'Ascq",
+"ville": "Villeneuve-d'Ascq",
+"pays": "FRA",
+"lat": 50.643341,
+"lon": 3.143145,
+"url": "https://all.accor.com/hotel/5085/index.en.shtml",
+"mail": "h5085@accor.com"
+},
+{
+"n": "ibis budget Lyon Est Chaponnay",
+"ville": "Chaponnay",
+"pays": "FRA",
+"lat": 45.647753,
+"lon": 4.919815,
+"url": "https://all.accor.com/hotel/5086/index.en.shtml",
+"mail": "h5086@accor.com"
+},
+{
+"n": "ibis budget Lyon Villeurbanne",
+"ville": "Villeurbanne",
+"pays": "FRA",
+"lat": 45.782383,
+"lon": 4.890205,
+"url": "https://all.accor.com/hotel/5087/index.en.shtml",
+"mail": "H5087@accor.com"
+},
+{
+"n": "ibis budget Montélimar",
+"ville": "Montélimar",
+"pays": "FRA",
+"lat": 44.543803,
+"lon": 4.732554,
+"url": "https://all.accor.com/hotel/5089/index.en.shtml",
+"mail": "h5089@accor.com"
+},
+{
+"n": "ibis budget Orly Chevilly Tram 7",
+"ville": "Chevilly-Larue",
+"pays": "FRA",
+"lat": 48.776507,
+"lon": 2.367394,
+"url": "https://all.accor.com/hotel/5090/index.en.shtml"
+},
+{
+"n": "ibis budget Vélizy",
+"ville": "Vélizy-Villacoublay",
+"pays": "FRA",
+"lat": 48.782125,
+"lon": 2.225959,
+"url": "https://all.accor.com/hotel/5093/index.en.shtml",
+"mail": "h5093@accor.com"
+},
+{
+"n": "ibis budget Airport Marseille Provence",
+"ville": "Vitrolles",
+"pays": "FRA",
+"lat": 43.446026,
+"lon": 5.225887,
+"url": "https://all.accor.com/hotel/5095/index.en.shtml"
+},
+{
+"n": "ibis budget Toulon Centre",
+"ville": "Toulon",
+"pays": "FRA",
+"lat": 43.119906,
+"lon": 5.939099,
+"url": "https://all.accor.com/hotel/5096/index.en.shtml",
+"mail": "h5096@accor.com"
+},
+{
+"n": "ibis budget Amsterdam Airport",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.324612,
+"lon": 4.793151,
+"url": "https://all.accor.com/hotel/5097/index.en.shtml",
+"mail": "H5097@accor.com"
+},
+{
+"n": "ibis budget Madrid Calle Alcalá",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.439327,
+"lon": -3.627123,
+"url": "https://all.accor.com/hotel/5100/index.en.shtml",
+"mail": "h5100@accor.com"
+},
+{
+"n": "ibis budget Porto Gaia",
+"ville": "Vila Nova de Gaia",
+"pays": "PRT",
+"lat": 41.144229,
+"lon": -8.640693,
+"url": "https://all.accor.com/hotel/5106/index.en.shtml",
+"mail": "h5106@accor.com"
+},
+{
+"n": "ibis budget Graz City",
+"ville": "Graz",
+"pays": "AUT",
+"lat": 47.07614,
+"lon": 15.43097,
+"url": "https://all.accor.com/hotel/5107/index.en.shtml",
+"mail": "h5107@accor.com"
+},
+{
+"n": "ibis budget Hamburg City Ost",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.57531,
+"lon": 10.074966,
+"url": "https://all.accor.com/hotel/5194/index.en.shtml",
+"mail": "H5194@accor.com"
+},
+{
+"n": "ibis budget Lille Gares Vieux-Lille",
+"ville": "Lille",
+"pays": "FRA",
+"lat": 50.642582,
+"lon": 3.067943,
+"url": "https://all.accor.com/hotel/5208/index.en.shtml",
+"mail": "H5208@accor.com"
+},
+{
+"n": "ibis budget Pontault Combault RN4 Marne la Vallée",
+"ville": "Pontault-Combault",
+"pays": "FRA",
+"lat": 48.77803,
+"lon": 2.589046,
+"url": "https://all.accor.com/hotel/5244/index.en.shtml",
+"mail": "H5244@accor.com"
+},
+{
+"n": "ibis budget Brussels Airport",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.882787,
+"lon": 4.437716,
+"url": "https://all.accor.com/hotel/5247/index.en.shtml",
+"mail": "H5247@accor.com"
+},
+{
+"n": "ibis budget Basel Pratteln",
+"ville": "Basel",
+"pays": "CHE",
+"lat": 47.526654,
+"lon": 7.692835,
+"url": "https://all.accor.com/hotel/5250/index.en.shtml",
+"mail": "h5250@accor.com"
+},
+{
+"n": "ibis budget Hamburg St. Pauli Messe",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.550903,
+"lon": 9.967029,
+"url": "https://all.accor.com/hotel/5251/index.en.shtml",
+"mail": "H5251@accor.com"
+},
+{
+"n": "ibis budget Paris Porte d'Italie West",
+"ville": "Le Kremlin-Bicêtre",
+"pays": "FRA",
+"lat": 48.814522,
+"lon": 2.356021,
+"url": "https://all.accor.com/hotel/5269/index.en.shtml"
+},
+{
+"n": "ibis budget Aubagne les Paluds Agora",
+"ville": "Aubagne",
+"pays": "FRA",
+"lat": 43.28632,
+"lon": 5.601708,
+"url": "https://all.accor.com/hotel/5274/index.en.shtml",
+"mail": "h5274@accor.com"
+},
+{
+"n": "ibis budget La Roche Sur Yon",
+"ville": "Mouilleron-le-Captif",
+"pays": "FRA",
+"lat": 46.710342,
+"lon": -1.430486,
+"url": "https://all.accor.com/hotel/5303/index.en.shtml"
+},
+{
+"n": "ibis budget Marseille Vitrolles",
+"ville": "Vitrolles",
+"pays": "FRA",
+"lat": 43.421406,
+"lon": 5.267465,
+"url": "https://all.accor.com/hotel/5304/index.en.shtml",
+"mail": "h5304@accor.com"
+},
+{
+"n": "ibis budget Granville",
+"ville": "Granville",
+"pays": "FRA",
+"lat": 48.837659,
+"lon": -1.54477,
+"url": "https://all.accor.com/hotel/5317/index.en.shtml",
+"mail": "h5317@accor.com"
+},
+{
+"n": "ibis budget Avignon Nord Le Pontet",
+"ville": "Le Pontet",
+"pays": "FRA",
+"lat": 43.977228,
+"lon": 4.874872,
+"url": "https://all.accor.com/hotel/5319/index.en.shtml",
+"mail": "h5319@accor.com"
+},
+{
+"n": "ibis budget Brive la Gaillarde",
+"ville": "Brive-la-Gaillarde",
+"pays": "FRA",
+"lat": 45.144939,
+"lon": 1.475462,
+"url": "https://all.accor.com/hotel/5320/index.en.shtml",
+"mail": "h5320@accor.com"
+},
+{
+"n": "ibis budget Narbonne Est",
+"ville": "Narbonne",
+"pays": "FRA",
+"lat": 43.178757,
+"lon": 3.03302,
+"url": "https://all.accor.com/hotel/5321/index.en.shtml",
+"mail": "h5321@accor.com"
+},
+{
+"n": "ibis budget São Paulo Paulista",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.55501,
+"lon": -46.66154,
+"url": "https://all.accor.com/hotel/5323/index.en.shtml",
+"mail": "h5323-re@accor.com"
+},
+{
+"n": "ibis budget Stuttgart City Nord",
+"ville": "Stuttgart",
+"pays": "DEU",
+"lat": 48.810745,
+"lon": 9.179282,
+"url": "https://all.accor.com/hotel/5441/index.en.shtml",
+"mail": "h5441@accor.com"
+},
+{
+"n": "ibis budget Gosford",
+"ville": "West Gosford",
+"pays": "AUS",
+"lat": -33.426664,
+"lon": 151.324324,
+"url": "https://all.accor.com/hotel/5442/index.en.shtml"
+},
+{
+"n": "ibis budget Aeropuerto Barcelona Viladecans",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.321243,
+"lon": 2.028173,
+"url": "https://all.accor.com/hotel/5449/index.en.shtml",
+"mail": "H5449@accor.com"
+},
+{
+"n": "ibis budget Cherbourg La Glacerie",
+"ville": "Cherbourg-en-Cotentin",
+"pays": "FRA",
+"lat": 49.600809,
+"lon": -1.59617,
+"url": "https://all.accor.com/hotel/5491/index.en.shtml",
+"mail": "h5491@accor.com"
+},
+{
+"n": "ibis budget Cannes centre ville",
+"ville": "Cannes",
+"pays": "FRA",
+"lat": 43.558075,
+"lon": 7.017552,
+"url": "https://all.accor.com/hotel/5493/index.en.shtml",
+"mail": "h5493@accor.com"
+},
+{
+"n": "ibis budget Pouilly en Auxois",
+"ville": "Créancey",
+"pays": "FRA",
+"lat": 47.247933,
+"lon": 4.567244,
+"url": "https://all.accor.com/hotel/5508/index.en.shtml"
+},
+{
+"n": "ibis budget Berlin Alexanderplatz",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.52515,
+"lon": 13.420395,
+"url": "https://all.accor.com/hotel/5513/index.en.shtml",
+"mail": "H5513@accor.com"
+},
+{
+"n": "ibis budget Charleroi Airport",
+"ville": "Charleroi",
+"pays": "BEL",
+"lat": 50.474255,
+"lon": 4.482537,
+"url": "https://all.accor.com/hotel/5517/index.en.shtml",
+"mail": "h5517@accor.com"
+},
+{
+"n": "ibis budget Curitiba Centro",
+"ville": "Curitiba",
+"pays": "BRA",
+"lat": -25.434149,
+"lon": -49.26083,
+"url": "https://all.accor.com/hotel/5519/index.en.shtml",
+"mail": "h5519-re@accor.com"
+},
+{
+"n": "ibis budget Tambore",
+"ville": "Barueri",
+"pays": "BRA",
+"lat": -23.50552,
+"lon": -46.83538,
+"url": "https://all.accor.com/hotel/5520/index.en.shtml",
+"mail": "h5520-re@accor.com"
+},
+{
+"n": "ibis budget Rio de Janeiro Centro",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.90772,
+"lon": -43.181746,
+"url": "https://all.accor.com/hotel/5521/index.en.shtml",
+"mail": "h5521-re@accor.com"
+},
+{
+"n": "ibis budget SP Centro São João",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.53954,
+"lon": -46.64398,
+"url": "https://all.accor.com/hotel/5524/index.en.shtml",
+"mail": "ibisbudgetspsaojoaoreservas@accor.com"
+},
+{
+"n": "ibis budget São Paulo Jardins",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.57092,
+"lon": -46.66244,
+"url": "https://all.accor.com/hotel/5525/index.en.shtml",
+"mail": "h5525-re@accor.com"
+},
+{
+"n": "ibis budget São Paulo Morumbi",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.62206,
+"lon": -46.69628,
+"url": "https://all.accor.com/hotel/5526/index.en.shtml",
+"mail": "H5526-RE@accor.com"
+},
+{
+"n": "ibis budget Pertuis Portes du Luberon",
+"ville": "Pertuis",
+"pays": "FRA",
+"lat": 43.676043,
+"lon": 5.497949,
+"url": "https://all.accor.com/hotel/5529/index.en.shtml",
+"mail": "h5529@accor.com"
+},
+{
+"n": "ibis budget Orléans Ouest Meung Sur Loire",
+"ville": "Meung-sur-Loire",
+"pays": "FRA",
+"lat": 47.833411,
+"lon": 1.67196,
+"url": "https://all.accor.com/hotel/5592/index.en.shtml",
+"mail": "h5592@accor.com"
+},
+{
+"n": "ibis budget Nevers Varennes Vauzelles",
+"ville": "Varennes-Vauzelles",
+"pays": "FRA",
+"lat": 47.031817,
+"lon": 3.143892,
+"url": "https://all.accor.com/hotel/5593/index.en.shtml",
+"mail": "h5593@accor.com"
+},
+{
+"n": "ibis budget Flers Les Grands Champs",
+"ville": "Flers",
+"pays": "FRA",
+"lat": 48.724872,
+"lon": -0.58394,
+"url": "https://all.accor.com/hotel/5594/index.en.shtml",
+"mail": "h5594@accor.com"
+},
+{
+"n": "ibis budget Rochefort",
+"ville": "Rochefort",
+"pays": "FRA",
+"lat": 45.958805,
+"lon": -0.977683,
+"url": "https://all.accor.com/hotel/5595/index.en.shtml",
+"mail": "h5595@accor.com"
+},
+{
+"n": "ibis budget Agen",
+"ville": "Le Passage",
+"pays": "FRA",
+"lat": 44.163666,
+"lon": 0.601233,
+"url": "https://all.accor.com/hotel/5596/index.en.shtml",
+"mail": "h5596@accor.com"
+},
+{
+"n": "ibis budget Dole",
+"ville": "Choisey",
+"pays": "FRA",
+"lat": 47.062894,
+"lon": 5.452087,
+"url": "https://all.accor.com/hotel/5598/index.en.shtml",
+"mail": "h5598@accor.com"
+},
+{
+"n": "ibis budget Marmande",
+"ville": "Marmande",
+"pays": "FRA",
+"lat": 44.510638,
+"lon": 0.135291,
+"url": "https://all.accor.com/hotel/5599/index.en.shtml",
+"mail": "H5599@accor.com"
+},
+{
+"n": "ibis budget ORLEANS SOUTH CO'MET",
+"ville": "Orléans",
+"pays": "FRA",
+"lat": 47.878491,
+"lon": 1.912265,
+"url": "https://all.accor.com/hotel/5600/index.en.shtml",
+"mail": "h5600@accor.com"
+},
+{
+"n": "ibis budget Le Mans Centre",
+"ville": "Le Mans",
+"pays": "FRA",
+"lat": 48.001941,
+"lon": 0.203265,
+"url": "https://all.accor.com/hotel/5601/index.en.shtml",
+"mail": "h5601@accor.com"
+},
+{
+"n": "ibis budget Albi Centre",
+"ville": "Albi",
+"pays": "FRA",
+"lat": 43.923697,
+"lon": 2.147398,
+"url": "https://all.accor.com/hotel/5602/index.en.shtml",
+"mail": "h5602@accor.com"
+},
+{
+"n": "ibis budget Coutances",
+"ville": "Coutances",
+"pays": "FRA",
+"lat": 49.070042,
+"lon": -1.424425,
+"url": "https://all.accor.com/hotel/5608/index.en.shtml",
+"mail": "h5608@accor.com"
+},
+{
+"n": "ibis budget Perpignan Sud",
+"ville": "Perpignan",
+"pays": "FRA",
+"lat": 42.680854,
+"lon": 2.853538,
+"url": "https://all.accor.com/hotel/5609/index.en.shtml"
+},
+{
+"n": "ibis budget Belem",
+"ville": "Belém",
+"pays": "BRA",
+"lat": -1.447652,
+"lon": -48.46912,
+"url": "https://all.accor.com/hotel/5624/index.en.shtml",
+"mail": "h5624-re@accor.com"
+},
+{
+"n": "ibis budget Belo Horizonte Minascentro",
+"ville": "Belo Horizonte",
+"pays": "BRA",
+"lat": -19.92668,
+"lon": -43.943,
+"url": "https://all.accor.com/hotel/5625/index.en.shtml",
+"mail": "h5625-re@accor.com"
+},
+{
+"n": "ibis budget München Messe Ost",
+"ville": "Aschheim-Dornach",
+"pays": "DEU",
+"lat": 48.146789,
+"lon": 11.684199,
+"url": "https://all.accor.com/hotel/5626/index.en.shtml",
+"mail": "h5626@accor.com"
+},
+{
+"n": "ibis budget Limoges",
+"ville": "Limoges",
+"pays": "FRA",
+"lat": 45.838573,
+"lon": 1.265578,
+"url": "https://all.accor.com/hotel/5634/index.en.shtml",
+"mail": "h5634@accor.com"
+},
+{
+"n": "ibis budget Clermont Ferrand Centre Montferrand",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.79179,
+"lon": 3.118065,
+"url": "https://all.accor.com/hotel/5651/index.en.shtml",
+"mail": "h5651@accor.com"
+},
+{
+"n": "ibis budget Bar le Duc",
+"ville": "Bar-le-Duc",
+"pays": "FRA",
+"lat": 48.75889,
+"lon": 5.18917,
+"url": "https://all.accor.com/hotel/5652/index.en.shtml",
+"mail": "h5652@accor.com"
+},
+{
+"n": "ibis budget Geneve Aeroport",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.220554,
+"lon": 6.113331,
+"url": "https://all.accor.com/hotel/5653/index.en.shtml",
+"mail": "h5653@accor.com"
+},
+{
+"n": "ibis budget Sydney East",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.875221,
+"lon": 151.220192,
+"url": "https://all.accor.com/hotel/5675/index.en.shtml",
+"mail": "h5675-gm@accor.com"
+},
+{
+"n": "ibis budget Perth Airport",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.936582,
+"lon": 115.934723,
+"url": "https://all.accor.com/hotel/5676/index.en.shtml"
+},
+{
+"n": "ibis budget Birmingham Centre",
+"ville": "Birmingham",
+"pays": "GBR",
+"lat": 52.471622,
+"lon": -1.900464,
+"url": "https://all.accor.com/hotel/5678/index.en.shtml",
+"mail": "h5678@accor.com"
+},
+{
+"n": "ibis budget Saint-Brieuc Yffiniac",
+"ville": "Yffiniac",
+"pays": "FRA",
+"lat": 48.480367,
+"lon": -2.664887,
+"url": "https://all.accor.com/hotel/5686/index.en.shtml",
+"mail": "h5686@accor.com"
+},
+{
+"n": "ibis budget Bergerac",
+"ville": "Bergerac",
+"pays": "FRA",
+"lat": 44.835532,
+"lon": 0.450445,
+"url": "https://all.accor.com/hotel/5695/index.en.shtml",
+"mail": "h5695@accor.com"
+},
+{
+"n": "ibis budget Saint Omer Centre",
+"ville": "Saint-Omer",
+"pays": "FRA",
+"lat": 50.744154,
+"lon": 2.254171,
+"url": "https://all.accor.com/hotel/5919/index.en.shtml",
+"mail": "h5919@accor.com"
+},
+{
+"n": "ibis budget Metz Technopole",
+"ville": "Metz",
+"pays": "FRA",
+"lat": 49.109348,
+"lon": 6.22895,
+"url": "https://all.accor.com/hotel/5920/index.en.shtml",
+"mail": "h5920@accor.com"
+},
+{
+"n": "ibis budget Sydney Airport",
+"ville": "Mascot",
+"pays": "AUS",
+"lat": -33.9328,
+"lon": 151.187506,
+"url": "https://all.accor.com/hotel/5957/index.en.shtml",
+"mail": "H5957@accor.com"
+},
+{
+"n": "ibis budget Bayeux",
+"ville": "Nonant",
+"pays": "FRA",
+"lat": 49.254011,
+"lon": -0.646756,
+"url": "https://all.accor.com/hotel/5976/index.en.shtml",
+"mail": "h5976-re@accor.com"
+},
+{
+"n": "ibis budget Dijon Saint Apollinaire",
+"ville": "Saint-Apollinaire",
+"pays": "FRA",
+"lat": 47.329617,
+"lon": 5.077668,
+"url": "https://all.accor.com/hotel/5978/index.en.shtml",
+"mail": "h5978@accor.com"
+},
+{
+"n": "ibis budget Libourne",
+"ville": "Libourne",
+"pays": "FRA",
+"lat": 44.947121,
+"lon": -0.244183,
+"url": "https://all.accor.com/hotel/5979/index.en.shtml",
+"mail": "h5979@accor.com"
+},
+{
+"n": "ibis budget Sète Centre",
+"ville": "Sète",
+"pays": "FRA",
+"lat": 43.406474,
+"lon": 3.703347,
+"url": "https://all.accor.com/hotel/5980/index.en.shtml",
+"mail": "H5980@accor.com"
+},
+{
+"n": "ibis budget Leeds Centre Royal Armouries Museum",
+"ville": "Leeds",
+"pays": "GBR",
+"lat": 53.795105,
+"lon": -1.533227,
+"url": "https://all.accor.com/hotel/6002/index.en.shtml",
+"mail": "h6002-FO@accor.com"
+},
+{
+"n": "ibis budget Manchester Salford Quays",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.469725,
+"lon": -2.282585,
+"url": "https://all.accor.com/hotel/6003/index.en.shtml",
+"mail": "H6003@accor.com"
+},
+{
+"n": "ibis budget Nuits Saint Georges",
+"ville": "Nuits-Saint-Georges",
+"pays": "FRA",
+"lat": 47.133695,
+"lon": 4.967483,
+"url": "https://all.accor.com/hotel/6016/index.en.shtml",
+"mail": "h6016@accor.com"
+},
+{
+"n": "ibis budget Paris Porte d'Italie East",
+"ville": "Le Kremlin-Bicêtre",
+"pays": "FRA",
+"lat": 48.815859,
+"lon": 2.363398,
+"url": "https://all.accor.com/hotel/6031/index.en.shtml",
+"mail": "h6031@accor.com"
+},
+{
+"n": "ibis budget Sheffield Arena",
+"ville": "Sheffield",
+"pays": "GBR",
+"lat": 53.401285,
+"lon": -1.422055,
+"url": "https://all.accor.com/hotel/6176/index.en.shtml",
+"mail": "H6176@accor.com"
+},
+{
+"n": "ibis budget Antwerpen Centraal Station",
+"ville": "Antwerp",
+"pays": "BEL",
+"lat": 51.213314,
+"lon": 4.423673,
+"url": "https://all.accor.com/hotel/6192/index.en.shtml",
+"mail": "H6192@accor.com"
+},
+{
+"n": "ibis budget Southampton Centre",
+"ville": "Southampton",
+"pays": "GBR",
+"lat": 50.905308,
+"lon": -1.413316,
+"url": "https://all.accor.com/hotel/6209/index.en.shtml",
+"mail": "h6209@accor.com"
+},
+{
+"n": "ibis budget Laval",
+"ville": "Bonchamp-lès-Laval",
+"pays": "FRA",
+"lat": 48.07244,
+"lon": -0.725685,
+"url": "https://all.accor.com/hotel/6229/index.en.shtml",
+"mail": "h6229@accor.com"
+},
+{
+"n": "ibis budget Saint Lo",
+"ville": "Saint-Lô",
+"pays": "FRA",
+"lat": 49.09919,
+"lon": -1.083306,
+"url": "https://all.accor.com/hotel/6276/index.en.shtml",
+"mail": "h6276@accor.com"
+},
+{
+"n": "ibis budget Meudon Paris Ouest",
+"ville": "Meudon",
+"pays": "FRA",
+"lat": 48.817215,
+"lon": 2.248914,
+"url": "https://all.accor.com/hotel/6277/index.en.shtml",
+"mail": "h6277@accor.com"
+},
+{
+"n": "ibis budget Flensburg Handewitt",
+"ville": "Handewitt",
+"pays": "DEU",
+"lat": 54.777977,
+"lon": 9.33468,
+"url": "https://all.accor.com/hotel/6299/index.en.shtml",
+"mail": "H6299-fo@accor.com"
+},
+{
+"n": "ibis budget Bordeaux Centre Bastide",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.843258,
+"lon": -0.559084,
+"url": "https://all.accor.com/hotel/6312/index.en.shtml",
+"mail": "h6312@accor.com"
+},
+{
+"n": "ibis budget Aachen Raeren Grenze",
+"ville": "Raeren",
+"pays": "BEL",
+"lat": 50.717442,
+"lon": 6.117824,
+"url": "https://all.accor.com/hotel/6322/index.en.shtml",
+"mail": "H6322@accor.com"
+},
+{
+"n": "ibis budget Málaga Centro",
+"ville": "Málaga",
+"pays": "ESP",
+"lat": 36.718712,
+"lon": -4.427635,
+"url": "https://all.accor.com/hotel/6350/index.en.shtml",
+"mail": "h6350@accor.com"
+},
+{
+"n": "ibis budget Birmingham Airport - NEC",
+"ville": "Birmingham",
+"pays": "GBR",
+"lat": 52.452049,
+"lon": -1.730731,
+"url": "https://all.accor.com/hotel/6365/index.en.shtml",
+"mail": "h6365@accor.com"
+},
+{
+"n": "ibis budget Jakarta Menteng",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.196695,
+"lon": 106.828904,
+"url": "https://all.accor.com/hotel/6366/index.en.shtml"
+},
+{
+"n": "ibis budget Melbourne CBD",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.815872,
+"lon": 144.963898,
+"url": "https://all.accor.com/hotel/6371/index.en.shtml",
+"mail": "H6371@accor.com"
+},
+{
+"n": "ibis budget Aix en Provence les Milles",
+"ville": "Aix-en-Provence",
+"pays": "FRA",
+"lat": 43.494622,
+"lon": 5.368616,
+"url": "https://all.accor.com/hotel/6372/index.en.shtml",
+"mail": "h6372@accor.com"
+},
+{
+"n": "ibis budget Metz Sud Augny",
+"ville": "Augny",
+"pays": "FRA",
+"lat": 49.077458,
+"lon": 6.110955,
+"url": "https://all.accor.com/hotel/6385/index.en.shtml",
+"mail": "h6385@accor.com"
+},
+{
+"n": "ibis budget Thonon Les Bains",
+"ville": "Thonon-les-Bains",
+"pays": "FRA",
+"lat": 46.363056,
+"lon": 6.465645,
+"url": "https://all.accor.com/hotel/6392/index.en.shtml",
+"mail": "h6392@accor.com"
+},
+{
+"n": "ibis budget Saint Gaudens",
+"ville": "Estancarbon",
+"pays": "FRA",
+"lat": 43.114117,
+"lon": 0.759754,
+"url": "https://all.accor.com/hotel/6400/index.en.shtml",
+"mail": "h6400@accor.com"
+},
+{
+"n": "ibis budget Warszawa Centrum",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.226595,
+"lon": 21.041959,
+"url": "https://all.accor.com/hotel/6401/index.en.shtml",
+"mail": "h6401@accor.com"
+},
+{
+"n": "ibis budget Portsmouth",
+"ville": "Portsmouth",
+"pays": "GBR",
+"lat": 50.795574,
+"lon": -1.066253,
+"url": "https://all.accor.com/hotel/6462/index.en.shtml",
+"mail": "h6462@accor.com"
+},
+{
+"n": "ibis budget Toulouse Blagnac Aéroport",
+"ville": "Blagnac",
+"pays": "FRA",
+"lat": 43.625833,
+"lon": 1.382778,
+"url": "https://all.accor.com/hotel/6464/index.en.shtml",
+"mail": "H6464@accor.com"
+},
+{
+"n": "ibis budget London Hounslow",
+"ville": "Hounslow",
+"pays": "GBR",
+"lat": 51.467194,
+"lon": -0.366678,
+"url": "https://all.accor.com/hotel/6465/index.en.shtml"
+},
+{
+"n": "ibis budget Auckland Central",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.84722,
+"lon": 174.76483,
+"url": "https://all.accor.com/hotel/6487/index.en.shtml",
+"mail": "h6487-fo@accor.com"
+},
+{
+"n": "ibis budget Madrid Centro las Ventas",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.4326,
+"lon": -3.65621,
+"url": "https://all.accor.com/hotel/6506/index.en.shtml",
+"mail": "H6506@accor.com"
+},
+{
+"n": "ibis budget Ancenis",
+"ville": "Mésanger",
+"pays": "FRA",
+"lat": 47.416083,
+"lon": -1.190633,
+"url": "https://all.accor.com/hotel/6559/index.en.shtml",
+"mail": "h6559@accor.com"
+},
+{
+"n": "ibis budget Ciboure Saint Jean de Luz",
+"ville": "Ciboure",
+"pays": "FRA",
+"lat": 43.383644,
+"lon": -1.664499,
+"url": "https://all.accor.com/hotel/6560/index.en.shtml",
+"mail": "h6560-re@accor.com"
+},
+{
+"n": "ibis budget Amboise",
+"ville": "Amboise",
+"pays": "FRA",
+"lat": 47.397262,
+"lon": 0.988312,
+"url": "https://all.accor.com/hotel/6561/index.en.shtml",
+"mail": "h6561@accor.com"
+},
+{
+"n": "ibis budget Brest Centre Port",
+"ville": "Brest",
+"pays": "FRA",
+"lat": 48.383808,
+"lon": -4.484197,
+"url": "https://all.accor.com/hotel/6562/index.en.shtml",
+"mail": "H6562@accor.com"
+},
+{
+"n": "ibis budget Pontivy Centre Bretagne",
+"ville": "Pontivy",
+"pays": "FRA",
+"lat": 48.070774,
+"lon": -2.943988,
+"url": "https://all.accor.com/hotel/6563/index.en.shtml",
+"mail": "h6563@accor.com"
+},
+{
+"n": "ibis budget Sydney Olympic Park",
+"ville": "Sydney Olympic Park",
+"pays": "AUS",
+"lat": -33.849487,
+"lon": 151.061691,
+"url": "https://all.accor.com/hotel/6582/index.en.shtml"
+},
+{
+"n": "ibis budget Jakarta Cikini",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.193476,
+"lon": 106.839159,
+"url": "https://all.accor.com/hotel/6594/index.en.shtml"
+},
+{
+"n": "ibis budget Leicester",
+"ville": "Leicester",
+"pays": "GBR",
+"lat": 52.691563,
+"lon": -1.126499,
+"url": "https://all.accor.com/hotel/6595/index.en.shtml",
+"mail": "h6595@accor.com"
+},
+{
+"n": "ibis budget Derby",
+"ville": "Derby",
+"pays": "GBR",
+"lat": 52.863911,
+"lon": -1.567216,
+"url": "https://all.accor.com/hotel/6596/index.en.shtml",
+"mail": "h6596@accor.com"
+},
+{
+"n": "ibis budget Beaconsfield",
+"ville": "Beaconsfield",
+"pays": "GBR",
+"lat": 51.58861,
+"lon": -0.62661,
+"url": "https://all.accor.com/hotel/6598/index.en.shtml",
+"mail": "h6598@accor.com"
+},
+{
+"n": "ibis budget Katowice Centrum",
+"ville": "Katowice",
+"pays": "POL",
+"lat": 50.261253,
+"lon": 19.034219,
+"url": "https://all.accor.com/hotel/6601/index.en.shtml"
+},
+{
+"n": "ibis budget Wroclaw Poludnie",
+"ville": "Wrocław",
+"pays": "POL",
+"lat": 51.06797,
+"lon": 17.007004,
+"url": "https://all.accor.com/hotel/6603/index.en.shtml",
+"mail": "H6603@accor.com"
+},
+{
+"n": "ibis budget Wroclaw Stadion",
+"ville": "Wrocław",
+"pays": "POL",
+"lat": 51.137727,
+"lon": 16.947947,
+"url": "https://all.accor.com/hotel/6606/index.en.shtml",
+"mail": "h6606@accor.com"
+},
+{
+"n": "ibis budget Valencia Alcasser",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.365277,
+"lon": -0.429561,
+"url": "https://all.accor.com/hotel/6614/index.en.shtml"
+},
+{
+"n": "ibis budget Orange Centre",
+"ville": "Orange",
+"pays": "FRA",
+"lat": 44.135567,
+"lon": 4.797023,
+"url": "https://all.accor.com/hotel/6671/index.en.shtml",
+"mail": "h6671@accor.com"
+},
+{
+"n": "ibis budget Lille Wasquehal",
+"ville": "Wasquehal",
+"pays": "FRA",
+"lat": 50.683547,
+"lon": 3.133673,
+"url": "https://all.accor.com/hotel/6673/index.en.shtml",
+"mail": "h6673@accor.com"
+},
+{
+"n": "ibis budget Nantes Nord Saint Herblain",
+"ville": "Saint-Herblain",
+"pays": "FRA",
+"lat": 47.247703,
+"lon": -1.619877,
+"url": "https://all.accor.com/hotel/6674/index.en.shtml",
+"mail": "h6674@accor.com"
+},
+{
+"n": "ibis budget Bordeaux Sud Villenave d'Ornon",
+"ville": "Villenave-d'Ornon",
+"pays": "FRA",
+"lat": 44.777885,
+"lon": -0.571875,
+"url": "https://all.accor.com/hotel/6675/index.en.shtml",
+"mail": "h6675@accor.com"
+},
+{
+"n": "ibis budget Marseille la Valentine",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.300258,
+"lon": 5.474832,
+"url": "https://all.accor.com/hotel/6677/index.en.shtml",
+"mail": "h6677@accor.com"
+},
+{
+"n": "ibis budget Leuven Centrum",
+"ville": "Leuven",
+"pays": "BEL",
+"lat": 50.882913,
+"lon": 4.716707,
+"url": "https://all.accor.com/hotel/6682/index.en.shtml",
+"mail": "H6682@accor.com"
+},
+{
+"n": "ibis budget Redon",
+"ville": "Redon",
+"pays": "FRA",
+"lat": 47.674724,
+"lon": -2.064397,
+"url": "https://all.accor.com/hotel/6755/index.en.shtml",
+"mail": "h6755@accor.com"
+},
+{
+"n": "ibis budget Bourg en Bresse",
+"ville": "Bourg-en-Bresse",
+"pays": "FRA",
+"lat": 46.219002,
+"lon": 5.249158,
+"url": "https://all.accor.com/hotel/6765/index.en.shtml",
+"mail": "h6765@accor.com"
+},
+{
+"n": "ibis budget Luxembourg Sud",
+"ville": "Luxembourg",
+"pays": "LUX",
+"lat": 49.53231,
+"lon": 6.110312,
+"url": "https://all.accor.com/hotel/6768/index.en.shtml",
+"mail": "H6768@accor.com"
+},
+{
+"n": "ibis budget Lugano Paradiso",
+"ville": "Lugano",
+"pays": "CHE",
+"lat": 45.991206,
+"lon": 8.945837,
+"url": "https://all.accor.com/hotel/6781/index.en.shtml",
+"mail": "H6781@accor.com"
+},
+{
+"n": "ibis budget Luzern City",
+"ville": "Lucerne",
+"pays": "CHE",
+"lat": 47.043658,
+"lon": 8.311341,
+"url": "https://all.accor.com/hotel/6782/index.en.shtml",
+"mail": "h6782@accor.com"
+},
+{
+"n": "ibis budget Winterthur",
+"ville": "Winterthur",
+"pays": "CHE",
+"lat": 47.495689,
+"lon": 8.712284,
+"url": "https://all.accor.com/hotel/6783/index.en.shtml",
+"mail": "h6783@accor.com"
+},
+{
+"n": "ibis budget Newport",
+"ville": "Newport",
+"pays": "GBR",
+"lat": 51.602131,
+"lon": -3.005546,
+"url": "https://all.accor.com/hotel/6814/index.en.shtml"
+},
+{
+"n": "ibis budget Girona Costa Brava",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.997981,
+"lon": 2.816963,
+"url": "https://all.accor.com/hotel/6815/index.en.shtml",
+"mail": "H6815@accor.com"
+},
+{
+"n": "ibis budget Oviedo",
+"ville": "Oviedo",
+"pays": "ESP",
+"lat": 43.373892,
+"lon": -5.849426,
+"url": "https://all.accor.com/hotel/6817/index.en.shtml",
+"mail": "h6817@accor.com"
+},
+{
+"n": "ibis budget Verdun",
+"ville": "Verdun",
+"pays": "FRA",
+"lat": 49.147819,
+"lon": 5.409608,
+"url": "https://all.accor.com/hotel/6872/index.en.shtml"
+},
+{
+"n": "ibis budget Chateaudun",
+"ville": "Châteaudun",
+"pays": "FRA",
+"lat": 48.087577,
+"lon": 1.335475,
+"url": "https://all.accor.com/hotel/6877/index.en.shtml",
+"mail": "h6877@accor.com"
+},
+{
+"n": "ibis budget Chatillon Paris Ouest",
+"ville": "Châtillon",
+"pays": "FRA",
+"lat": 48.798624,
+"lon": 2.28023,
+"url": "https://all.accor.com/hotel/6886/index.en.shtml",
+"mail": "h6886@accor.com"
+},
+{
+"n": "ibis budget Besancon Nord Ecole Valentin",
+"ville": "École-Valentin",
+"pays": "FRA",
+"lat": 47.277759,
+"lon": 5.994608,
+"url": "https://all.accor.com/hotel/6888/index.en.shtml",
+"mail": "h6888@accor.com"
+},
+{
+"n": "ibis budget Paris Coeur d'Orly Airport",
+"ville": "Orly",
+"pays": "FRA",
+"lat": 48.731523,
+"lon": 2.372029,
+"url": "https://all.accor.com/hotel/6917/index.en.shtml",
+"mail": "H6917@accor.com"
+},
+{
+"n": "ibis budget Manchester Centre Pollard Street",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.481301,
+"lon": -2.218289,
+"url": "https://all.accor.com/hotel/6943/index.en.shtml",
+"mail": "H6943@accor.com"
+},
+{
+"n": "ibis budget Manaus",
+"ville": "Manaus",
+"pays": "BRA",
+"lat": -3.107064,
+"lon": -60.023917,
+"url": "https://all.accor.com/hotel/7016/index.en.shtml",
+"mail": "h7016-re@accor.com"
+},
+{
+"n": "ibis budget Augsburg City",
+"ville": "Augsburg",
+"pays": "DEU",
+"lat": 48.370278,
+"lon": 10.878611,
+"url": "https://all.accor.com/hotel/7032/index.en.shtml",
+"mail": "h7032@accor.com"
+},
+{
+"n": "ibis budget Madrid Vallecas",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.372276,
+"lon": -3.640763,
+"url": "https://all.accor.com/hotel/7066/index.en.shtml",
+"mail": "H7066@accor.com"
+},
+{
+"n": "ibis budget Nantes Rezé Airport",
+"ville": "Rezé",
+"pays": "FRA",
+"lat": 47.194076,
+"lon": -1.555357,
+"url": "https://all.accor.com/hotel/7070/index.en.shtml",
+"mail": "h7070@accor.com"
+},
+{
+"n": "ibis budget Wien Messe",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.222306,
+"lon": 16.397983,
+"url": "https://all.accor.com/hotel/7098/index.en.shtml",
+"mail": "H7098@accor.com"
+},
+{
+"n": "ibis budget Torun",
+"ville": "Toruń",
+"pays": "POL",
+"lat": 53.0084,
+"lon": 18.596031,
+"url": "https://all.accor.com/hotel/7147/index.en.shtml",
+"mail": "H7147@accor.com"
+},
+{
+"n": "ibis budget Warszawa West Station",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.214645,
+"lon": 20.968169,
+"url": "https://all.accor.com/hotel/7148/index.en.shtml",
+"mail": "h7148@accor.com"
+},
+{
+"n": "ibis budget Grenoble Sud Seyssins",
+"ville": "Seyssins",
+"pays": "FRA",
+"lat": 45.158641,
+"lon": 5.697734,
+"url": "https://all.accor.com/hotel/7164/index.en.shtml",
+"mail": "h7164@accor.com"
+},
+{
+"n": "ibis budget Krakow Stare Miasto",
+"ville": "Kraków",
+"pays": "POL",
+"lat": 50.07075,
+"lon": 19.946163,
+"url": "https://all.accor.com/hotel/7165/index.en.shtml",
+"mail": "h7165@accor.com"
+},
+{
+"n": "ibis budget Belfast City Centre",
+"ville": "Belfast",
+"pays": "GBR",
+"lat": 54.593029,
+"lon": -5.931785,
+"url": "https://all.accor.com/hotel/7186/index.en.shtml",
+"mail": "h7186@accor.com"
+},
+{
+"n": "ibis budget Porto Alegre",
+"ville": "Porto Alegre",
+"pays": "BRA",
+"lat": -30.02393,
+"lon": -51.2221,
+"url": "https://all.accor.com/hotel/7202/index.en.shtml",
+"mail": "h7202-re@accor.com"
+},
+{
+"n": "ibis budget Vitoria",
+"ville": "Vitória",
+"pays": "BRA",
+"lat": -20.296459,
+"lon": -40.300495,
+"url": "https://all.accor.com/hotel/7220/index.en.shtml",
+"mail": "h7220-re@accor.com"
+},
+{
+"n": "ibis budget Carcassonne Airport",
+"ville": "Carcassonne",
+"pays": "FRA",
+"lat": 43.204488,
+"lon": 2.310101,
+"url": "https://all.accor.com/hotel/7221/index.en.shtml",
+"mail": "h7221@accor.com"
+},
+{
+"n": "ibis budget Manosque Cadarache",
+"ville": "Manosque",
+"pays": "FRA",
+"lat": 43.807853,
+"lon": 5.814814,
+"url": "https://all.accor.com/hotel/7225/index.en.shtml",
+"mail": "h7225@accor.com"
+},
+{
+"n": "ibis budget Niort Est La Creche",
+"ville": "La Crèche",
+"pays": "FRA",
+"lat": 46.351104,
+"lon": -0.34549,
+"url": "https://all.accor.com/hotel/7255/index.en.shtml",
+"mail": "h7255@accor.com"
+},
+{
+"n": "ibis budget Istres Trigance",
+"ville": "Istres",
+"pays": "FRA",
+"lat": 43.501868,
+"lon": 4.967621,
+"url": "https://all.accor.com/hotel/7264/index.en.shtml",
+"mail": "h7264@accor.com"
+},
+{
+"n": "ibis budget Nanterre La Defense",
+"ville": "Nanterre",
+"pays": "FRA",
+"lat": 48.886838,
+"lon": 2.203438,
+"url": "https://all.accor.com/hotel/7265/index.en.shtml",
+"mail": "h7265@accor.com"
+},
+{
+"n": "ibis budget Cosne Sur Loire",
+"ville": "Cosne-Cours-sur-Loire",
+"pays": "FRA",
+"lat": 47.382787,
+"lon": 2.918394,
+"url": "https://all.accor.com/hotel/7266/index.en.shtml"
+},
+{
+"n": "ibis budget Angouleme Nord",
+"ville": "Champniers",
+"pays": "FRA",
+"lat": 45.693126,
+"lon": 0.179343,
+"url": "https://all.accor.com/hotel/7268/index.en.shtml",
+"mail": "h7268@accor.com"
+},
+{
+"n": "ibis budget Lyon Est Saint-Quentin-Fallavier",
+"ville": "Saint-Quentin-Fallavier",
+"pays": "FRA",
+"lat": 45.641288,
+"lon": 5.1301,
+"url": "https://all.accor.com/hotel/7269/index.en.shtml",
+"mail": "h7269@accor.com"
+},
+{
+"n": "ibis budget Rodez",
+"ville": "Rodez",
+"pays": "FRA",
+"lat": 44.36091,
+"lon": 2.570811,
+"url": "https://all.accor.com/hotel/7280/index.en.shtml"
+},
+{
+"n": "ibis budget Roye",
+"ville": "Roye",
+"pays": "FRA",
+"lat": 49.707691,
+"lon": 2.772632,
+"url": "https://all.accor.com/hotel/7281/index.en.shtml",
+"mail": "h7281@accor.com"
+},
+{
+"n": "ibis budget Marseille l'Estaque",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.359198,
+"lon": 5.322447,
+"url": "https://all.accor.com/hotel/7282/index.en.shtml",
+"mail": "h7282@accor.com"
+},
+{
+"n": "ibis budget Noyon",
+"ville": "Noyon",
+"pays": "FRA",
+"lat": 49.570347,
+"lon": 2.980637,
+"url": "https://all.accor.com/hotel/7283/index.en.shtml",
+"mail": "h7283@accor.com"
+},
+{
+"n": "ibis budget Geneve Petit Lancy",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.188572,
+"lon": 6.115097,
+"url": "https://all.accor.com/hotel/7291/index.en.shtml",
+"mail": "H7291@accor.com"
+},
+{
+"n": "ibis budget Airport Le Bourget Garonor",
+"ville": "Le Blanc-Mesnil",
+"pays": "FRA",
+"lat": 48.953973,
+"lon": 2.45685,
+"url": "https://all.accor.com/hotel/7403/index.en.shtml",
+"mail": "h7403@accor.com"
+},
+{
+"n": "ibis budget Mantes la Jolie Sully",
+"ville": "Mantes-la-Jolie",
+"pays": "FRA",
+"lat": 48.99667,
+"lon": 1.67667,
+"url": "https://all.accor.com/hotel/7404/index.en.shtml",
+"mail": "h7404@accor.com"
+},
+{
+"n": "ibis budget Castelnaudary",
+"ville": "Castelnaudary",
+"pays": "FRA",
+"lat": 43.291157,
+"lon": 1.951879,
+"url": "https://all.accor.com/hotel/7405/index.en.shtml",
+"mail": "h7405@accor.com"
+},
+{
+"n": "ibis budget Loriol le Pouzin",
+"ville": "Le Pouzin",
+"pays": "FRA",
+"lat": 44.756503,
+"lon": 4.755819,
+"url": "https://all.accor.com/hotel/7408/index.en.shtml"
+},
+{
+"n": "ibis budget Roanne",
+"ville": "Roanne",
+"pays": "FRA",
+"lat": 46.048924,
+"lon": 4.088174,
+"url": "https://all.accor.com/hotel/7409/index.en.shtml",
+"mail": "h7409@accor.com"
+},
+{
+"n": "ibis budget Saint-Quentin Centre Gare",
+"ville": "Saint-Quentin",
+"pays": "FRA",
+"lat": 49.843144,
+"lon": 3.294868,
+"url": "https://all.accor.com/hotel/7410/index.en.shtml",
+"mail": "h7410@accor.com"
+},
+{
+"n": "ibis budget Ambérieu-en-Bugey Château-Gaillard",
+"ville": "Château-Gaillard",
+"pays": "FRA",
+"lat": 45.979762,
+"lon": 5.313891,
+"url": "https://all.accor.com/hotel/7412/index.en.shtml",
+"mail": "h7412@accor.com"
+},
+{
+"n": "ibis budget Lyon Centre - Gare Part-Dieu",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.759611,
+"lon": 4.861476,
+"url": "https://all.accor.com/hotel/7413/index.en.shtml"
+},
+{
+"n": "ibis budget Saint Martin de Crau Porte de Camargue",
+"ville": "Saint-Martin-de-Crau",
+"pays": "FRA",
+"lat": 43.628056,
+"lon": 4.802778,
+"url": "https://all.accor.com/hotel/7416/index.en.shtml",
+"mail": "h7416@accor.com"
+},
+{
+"n": "ibis budget Pontarlier",
+"ville": "Pontarlier",
+"pays": "FRA",
+"lat": 46.909624,
+"lon": 6.335264,
+"url": "https://all.accor.com/hotel/7418/index.en.shtml",
+"mail": "h7418@accor.com"
+},
+{
+"n": "ibis budget Sens",
+"ville": "Sens",
+"pays": "FRA",
+"lat": 48.174714,
+"lon": 3.289144,
+"url": "https://all.accor.com/hotel/7419/index.en.shtml",
+"mail": "H7419@accor.com"
+},
+{
+"n": "ibis budget Saint Maximin la Sainte Baume",
+"ville": "Saint-Maximin-la-Sainte-Baume",
+"pays": "FRA",
+"lat": 43.460541,
+"lon": 5.86207,
+"url": "https://all.accor.com/hotel/7420/index.en.shtml",
+"mail": "h7420@accor.com"
+},
+{
+"n": "ibis budget Nimes Centre Gare",
+"ville": "Nîmes",
+"pays": "FRA",
+"lat": 43.831849,
+"lon": 4.36686,
+"url": "https://all.accor.com/hotel/7467/index.en.shtml",
+"mail": "h7467@accor.com"
+},
+{
+"n": "ibis budget Ulm City",
+"ville": "Ulm",
+"pays": "DEU",
+"lat": 48.401871,
+"lon": 9.986845,
+"url": "https://all.accor.com/hotel/7469/index.en.shtml",
+"mail": "H7469@accor.com"
+},
+{
+"n": "ibis budget Perpignan Centre",
+"ville": "Perpignan",
+"pays": "FRA",
+"lat": 42.701603,
+"lon": 2.890038,
+"url": "https://all.accor.com/hotel/7494/index.en.shtml",
+"mail": "h7494@accor.com"
+},
+{
+"n": "ibis budget Bordeaux Airport",
+"ville": "Mérignac",
+"pays": "FRA",
+"lat": 44.835208,
+"lon": -0.691628,
+"url": "https://all.accor.com/hotel/7508/index.en.shtml",
+"mail": "h7508@accor.com"
+},
+{
+"n": "ibis budget Dresden City",
+"ville": "Dresden",
+"pays": "DEU",
+"lat": 51.050465,
+"lon": 13.735056,
+"url": "https://all.accor.com/hotel/7514/index.en.shtml",
+"mail": "h7514@accor.com"
+},
+{
+"n": "ibis budget Lleida",
+"ville": "Lleida",
+"pays": "ESP",
+"lat": 41.60715,
+"lon": 0.633659,
+"url": "https://all.accor.com/hotel/7588/index.en.shtml"
+},
+{
+"n": "ibis budget Lausanne Bussigny",
+"ville": "Bussigny",
+"pays": "CHE",
+"lat": 46.547954,
+"lon": 6.561585,
+"url": "https://all.accor.com/hotel/7599/index.en.shtml"
+},
+{
+"n": "ibis budget Piracicaba",
+"ville": "Piracicaba",
+"pays": "BRA",
+"lat": -22.703286,
+"lon": -47.647641,
+"url": "https://all.accor.com/hotel/7819/index.en.shtml",
+"mail": "h7819-re@accor.com"
+},
+{
+"n": "ibis budget Koeln Messe",
+"ville": "Cologne",
+"pays": "DEU",
+"lat": 50.943333,
+"lon": 6.985979,
+"url": "https://all.accor.com/hotel/7843/index.en.shtml",
+"mail": "h7843@accor.com"
+},
+{
+"n": "ibis budget Sevilla Aeropuerto",
+"ville": "Seville",
+"pays": "ESP",
+"lat": 37.408321,
+"lon": -5.95098,
+"url": "https://all.accor.com/hotel/7846/index.en.shtml",
+"mail": "H7846@accor.com"
+},
+{
+"n": "ibis budget Antwerpen Port",
+"ville": "Antwerp",
+"pays": "BEL",
+"lat": 51.268066,
+"lon": 4.400653,
+"url": "https://all.accor.com/hotel/7857/index.en.shtml",
+"mail": "H7857@accor.com"
+},
+{
+"n": "ibis budget Brussels South Ruisbroek",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.793539,
+"lon": 4.299195,
+"url": "https://all.accor.com/hotel/7858/index.en.shtml",
+"mail": "H7858@accor.com"
+},
+{
+"n": "ibis budget Campo Grande",
+"ville": "Campo Grande",
+"pays": "BRA",
+"lat": -20.44653,
+"lon": -54.56748,
+"url": "https://all.accor.com/hotel/7859/index.en.shtml",
+"mail": "h7859-re@accor.com"
+},
+{
+"n": "ibis budget Auckland Airport",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.99835,
+"lon": 174.788484,
+"url": "https://all.accor.com/hotel/7865/index.en.shtml",
+"mail": "h7865-re@accor.com"
+},
+{
+"n": "ibis budget Airport Lyon Saint-Exupery",
+"ville": "Colombier-Saugnieu",
+"pays": "FRA",
+"lat": 45.71379,
+"lon": 5.07167,
+"url": "https://all.accor.com/hotel/7927/index.en.shtml"
+},
+{
+"n": "ibis budget Montauban Les Chaumes",
+"ville": "Montauban",
+"pays": "FRA",
+"lat": 44.005557,
+"lon": 1.38402,
+"url": "https://all.accor.com/hotel/7950/index.en.shtml",
+"mail": "h7950@accor.com"
+},
+{
+"n": "ibis budget Berlin Kurfuerstendamm",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.50286,
+"lon": 13.34462,
+"url": "https://all.accor.com/hotel/7968/index.en.shtml",
+"mail": "H7968@accor.com"
+},
+{
+"n": "ibis budget Leipzig City",
+"ville": "Leipzig",
+"pays": "DEU",
+"lat": 51.342767,
+"lon": 12.37641,
+"url": "https://all.accor.com/hotel/8000/index.en.shtml",
+"mail": "H8000@accor.com"
+},
+{
+"n": "ibis budget Aachen City",
+"ville": "Aachen",
+"pays": "DEU",
+"lat": 50.777291,
+"lon": 6.092083,
+"url": "https://all.accor.com/hotel/8027/index.en.shtml",
+"mail": "h8027@accor.com"
+},
+{
+"n": "ibis budget Madrid Getafe",
+"ville": "Getafe",
+"pays": "ESP",
+"lat": 40.276761,
+"lon": -3.695278,
+"url": "https://all.accor.com/hotel/8029/index.en.shtml",
+"mail": "H8029@accor.com"
+},
+{
+"n": "ibis budget London Whitechapel - Brick Lane",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.517576,
+"lon": -0.06486,
+"url": "https://all.accor.com/hotel/8033/index.en.shtml",
+"mail": "H8033@accor.com"
+},
+{
+"n": "ibis budget Maceió Pajuçara",
+"ville": "Maceió",
+"pays": "BRA",
+"lat": -9.6712,
+"lon": -35.71807,
+"url": "https://all.accor.com/hotel/8134/index.en.shtml",
+"mail": "h8134-re@accor.com"
+},
+{
+"n": "ibis budget Basel City",
+"ville": "Basel",
+"pays": "CHE",
+"lat": 47.545044,
+"lon": 7.599613,
+"url": "https://all.accor.com/hotel/8211/index.en.shtml",
+"mail": "h8211@accor.com"
+},
+{
+"n": "ibis budget Bonn Sud Konigswinter",
+"ville": "Königswinter",
+"pays": "DEU",
+"lat": 50.683836,
+"lon": 7.274945,
+"url": "https://all.accor.com/hotel/8285/index.en.shtml",
+"mail": "h8285@accor.com"
+},
+{
+"n": "ibis budget Marne la Vallée",
+"ville": "Saint-Thibault-des-Vignes",
+"pays": "FRA",
+"lat": 48.862081,
+"lon": 2.673873,
+"url": "https://all.accor.com/hotel/8318/index.en.shtml",
+"mail": "H8318@accor.com"
+},
+{
+"n": "ibis budget Osnabrueck City",
+"ville": "Osnabrück",
+"pays": "DEU",
+"lat": 52.273024,
+"lon": 8.05845,
+"url": "https://all.accor.com/hotel/8375/index.en.shtml",
+"mail": "h8375@accor.com"
+},
+{
+"n": "ibis budget Bamberg",
+"ville": "Bamberg",
+"pays": "DEU",
+"lat": 49.902651,
+"lon": 10.896898,
+"url": "https://all.accor.com/hotel/8394/index.en.shtml",
+"mail": "h8394@accor.com"
+},
+{
+"n": "ibis budget Semarang Tendean",
+"ville": "Semarang",
+"pays": "IDN",
+"lat": -6.978143,
+"lon": 110.413735,
+"url": "https://all.accor.com/hotel/8430/index.en.shtml"
+},
+{
+"n": "ibis budget Ajaccio",
+"ville": "Ajaccio",
+"pays": "FRA",
+"lat": 41.945072,
+"lon": 8.75443,
+"url": "https://all.accor.com/hotel/8442/index.en.shtml",
+"mail": "H8442@accor.com"
+},
+{
+"n": "ibis budget Givet",
+"ville": "Givet",
+"pays": "FRA",
+"lat": 50.133337,
+"lon": 4.852556,
+"url": "https://all.accor.com/hotel/8478/index.en.shtml",
+"mail": "h8478@accor.com"
+},
+{
+"n": "ibis budget Valenciennes Petite Forêt",
+"ville": "Petite-Forêt",
+"pays": "FRA",
+"lat": 50.37753,
+"lon": 3.47245,
+"url": "https://all.accor.com/hotel/8479/index.en.shtml",
+"mail": "h8479@accor.com"
+},
+{
+"n": "ibis budget Zurich Airport",
+"ville": "Zürich",
+"pays": "CHE",
+"lat": 47.438518,
+"lon": 8.563367,
+"url": "https://all.accor.com/hotel/8480/index.en.shtml",
+"mail": "h8480@accor.com"
+},
+{
+"n": "ibis budget BH Afonso Pena Savassi",
+"ville": "Belo Horizonte",
+"pays": "BRA",
+"lat": -19.93202,
+"lon": -43.93161,
+"url": "https://all.accor.com/hotel/8527/index.en.shtml",
+"mail": "H8527-RE@accor.com"
+},
+{
+"n": "ibis budget São José do Rio Preto",
+"ville": "São José do Rio Preto",
+"pays": "BRA",
+"lat": -20.824167,
+"lon": -49.405833,
+"url": "https://all.accor.com/hotel/8570/index.en.shtml",
+"mail": "h8570-re@accor.com"
+},
+{
+"n": "ibis budget Sertaozinho",
+"ville": "Sertãozinho",
+"pays": "BRA",
+"lat": -21.133424,
+"lon": -48.018891,
+"url": "https://all.accor.com/hotel/8571/index.en.shtml",
+"mail": "h8571-re@accor.com"
+},
+{
+"n": "ibis budget Cholet Centre",
+"ville": "Cholet",
+"pays": "FRA",
+"lat": 47.0606,
+"lon": -0.87978,
+"url": "https://all.accor.com/hotel/8692/index.en.shtml",
+"mail": "H8692@accor.com"
+},
+{
+"n": "ibis budget Muenchen Airport Erding",
+"ville": "Erding",
+"pays": "DEU",
+"lat": 48.306602,
+"lon": 11.887675,
+"url": "https://all.accor.com/hotel/8697/index.en.shtml",
+"mail": "h8697@accor.com"
+},
+{
+"n": "ibis budget Romorantin",
+"ville": "Romorantin-Lanthenay",
+"pays": "FRA",
+"lat": 47.327639,
+"lon": 1.761997,
+"url": "https://all.accor.com/hotel/8700/index.en.shtml",
+"mail": "h8700@accor.com"
+},
+{
+"n": "ibis budget Edinburgh Park",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.937871,
+"lon": -3.320634,
+"url": "https://all.accor.com/hotel/8710/index.en.shtml",
+"mail": "H8710@accor.com"
+},
+{
+"n": "ibis budget Madrid Calle 30",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.396519,
+"lon": -3.670936,
+"url": "https://all.accor.com/hotel/8718/index.en.shtml",
+"mail": "h8718@accor.com"
+},
+{
+"n": "ibis budget Muenchen City Olympiapark",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.188305,
+"lon": 11.543611,
+"url": "https://all.accor.com/hotel/8726/index.en.shtml",
+"mail": "H8726@accor.com"
+},
+{
+"n": "ibis budget Hamburg City",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.548057,
+"lon": 10.00887,
+"url": "https://all.accor.com/hotel/8741/index.en.shtml",
+"mail": "H8741@accor.com"
+},
+{
+"n": "ibis budget BH Savassi",
+"ville": "Belo Horizonte",
+"pays": "BRA",
+"lat": -19.93992,
+"lon": -43.93894,
+"url": "https://all.accor.com/hotel/8750/index.en.shtml",
+"mail": "h8750-re@accor.com"
+},
+{
+"n": "ibis budget Saint Dié des Vosges",
+"ville": "Saint-Dié-des-Vosges",
+"pays": "FRA",
+"lat": 48.2844,
+"lon": 6.95305,
+"url": "https://all.accor.com/hotel/8756/index.en.shtml",
+"mail": "h8756@accor.com"
+},
+{
+"n": "ibis budget Ludwigsburg",
+"ville": "Ludwigsburg",
+"pays": "DEU",
+"lat": 48.892682,
+"lon": 9.183672,
+"url": "https://all.accor.com/hotel/8845/index.en.shtml",
+"mail": "H8845@accor.com"
+},
+{
+"n": "ibis budget Copiapo",
+"ville": "Copiapó",
+"pays": "CHL",
+"lat": -27.365525,
+"lon": -70.330333,
+"url": "https://all.accor.com/hotel/8929/index.en.shtml",
+"mail": "h8922-re@accor.com"
+},
+{
+"n": "ibis budget Jakarta Airport",
+"ville": "Tangerang",
+"pays": "IDN",
+"lat": -6.115806,
+"lon": 106.682612,
+"url": "https://all.accor.com/hotel/9041/index.en.shtml"
+},
+{
+"n": "ibis budget Braga Centro",
+"ville": "Braga",
+"pays": "PRT",
+"lat": 41.545131,
+"lon": -8.419154,
+"url": "https://all.accor.com/hotel/9042/index.en.shtml",
+"mail": "h9042@accor.com"
+},
+{
+"n": "ibis budget Frankfurt City Ost",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.111251,
+"lon": 8.71007,
+"url": "https://all.accor.com/hotel/9066/index.en.shtml",
+"mail": "H9066@accor.com"
+},
+{
+"n": "ibis budget Valence Sud",
+"ville": "Valence",
+"pays": "FRA",
+"lat": 44.902454,
+"lon": 4.878372,
+"url": "https://all.accor.com/hotel/9134/index.en.shtml",
+"mail": "h9134@accor.com"
+},
+{
+"n": "ibis budget Poitiers Centre Gare",
+"ville": "Poitiers",
+"pays": "FRA",
+"lat": 46.578916,
+"lon": 0.331852,
+"url": "https://all.accor.com/hotel/9136/index.en.shtml",
+"mail": "H9136@accor.com"
+},
+{
+"n": "ibis budget Archamps Porte de Genève",
+"ville": "Archamps",
+"pays": "FRA",
+"lat": 46.139804,
+"lon": 6.130515,
+"url": "https://all.accor.com/hotel/9143/index.en.shtml",
+"mail": "h9143@accor.com"
+},
+{
+"n": "ibis budget Jundiaí Shopping",
+"ville": "Jundiaí",
+"pays": "BRA",
+"lat": -23.202704,
+"lon": -46.892442,
+"url": "https://all.accor.com/hotel/9160/index.en.shtml",
+"mail": "h9160-re@accor.com"
+},
+{
+"n": "ibis budget Brignoles Provence Verte",
+"ville": "Brignoles",
+"pays": "FRA",
+"lat": 43.421128,
+"lon": 6.067287,
+"url": "https://all.accor.com/hotel/9163/index.en.shtml",
+"mail": "h9163@accor.com"
+},
+{
+"n": "ibis budget São Bernardo do Campo",
+"ville": "São Bernardo do Campo",
+"pays": "BRA",
+"lat": -23.6931,
+"lon": -46.55196,
+"url": "https://all.accor.com/hotel/9167/index.en.shtml",
+"mail": "h9167-re@accor.com"
+},
+{
+"n": "ibis budget Montceau Les Mines",
+"ville": "Montceau-les-Mines",
+"pays": "FRA",
+"lat": 46.685355,
+"lon": 4.359676,
+"url": "https://all.accor.com/hotel/9173/index.en.shtml",
+"mail": "h9173@accor.com"
+},
+{
+"n": "ibis budget Konstanz",
+"ville": "Konstanz",
+"pays": "DEU",
+"lat": 47.6739,
+"lon": 9.15815,
+"url": "https://all.accor.com/hotel/9283/index.en.shtml"
+},
+{
+"n": "ibis budget Clermont-Ferrand Le Brézet Airport",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.787446,
+"lon": 3.139511,
+"url": "https://all.accor.com/hotel/9312/index.en.shtml",
+"mail": "h9312@accor.com"
+},
+{
+"n": "ibis budget Fortaleza Praia de Iracema",
+"ville": "Fortaleza",
+"pays": "BRA",
+"lat": -3.72324,
+"lon": -38.51492,
+"url": "https://all.accor.com/hotel/9325/index.en.shtml",
+"mail": "h9325-re@accor.com"
+},
+{
+"n": "ibis budget Copacabana RJ",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.97332,
+"lon": -43.190081,
+"url": "https://all.accor.com/hotel/9327/index.en.shtml",
+"mail": "h9327-re@accor.com"
+},
+{
+"n": "ibis budget Uberlandia",
+"ville": "Uberlândia",
+"pays": "BRA",
+"lat": -18.912213,
+"lon": -48.259654,
+"url": "https://all.accor.com/hotel/9374/index.en.shtml",
+"mail": "h9374-re@accor.com"
+},
+{
+"n": "ibis budget Blumenau",
+"ville": "Blumenau",
+"pays": "BRA",
+"lat": -26.915325,
+"lon": -49.071499,
+"url": "https://all.accor.com/hotel/9382/index.en.shtml"
+},
+{
+"n": "ibis budget Calama",
+"ville": "Calama",
+"pays": "CHL",
+"lat": -22.457119,
+"lon": -68.923556,
+"url": "https://all.accor.com/hotel/9407/index.en.shtml",
+"mail": "h9409-re@accor.com"
+},
+{
+"n": "ibis budget Les Sables d'Olonne",
+"ville": "Les Sables-d'Olonne",
+"pays": "FRA",
+"lat": 46.513426,
+"lon": -1.770601,
+"url": "https://all.accor.com/hotel/9419/index.en.shtml",
+"mail": "h9419@accor.com"
+},
+{
+"n": "ibis budget Sorocaba",
+"ville": "Sorocaba",
+"pays": "BRA",
+"lat": -23.536933,
+"lon": -47.46596,
+"url": "https://all.accor.com/hotel/9450/index.en.shtml",
+"mail": "h9450-re@accor.com"
+},
+{
+"n": "ibis budget Campinas Aquidaban",
+"ville": "Campinas",
+"pays": "BRA",
+"lat": -22.91201,
+"lon": -47.05816,
+"url": "https://all.accor.com/hotel/9452/index.en.shtml",
+"mail": "H9452-re@accor.com"
+},
+{
+"n": "ibis budget Pindamonhangaba",
+"ville": "Taubaté",
+"pays": "BRA",
+"lat": -22.954605,
+"lon": -45.461104,
+"url": "https://all.accor.com/hotel/9453/index.en.shtml",
+"mail": "h9453-re@accor.com"
+},
+{
+"n": "ibis budget Sallanches Pays du Mont-Blanc",
+"ville": "Sallanches",
+"pays": "FRA",
+"lat": 45.952778,
+"lon": 6.629722,
+"url": "https://all.accor.com/hotel/9465/index.en.shtml",
+"mail": "h9465@accor.com"
+},
+{
+"n": "ibis budget Saint Quentin en Yvelines Velodrome",
+"ville": "Montigny-le-Bretonneux",
+"pays": "FRA",
+"lat": 48.789235,
+"lon": 2.035916,
+"url": "https://all.accor.com/hotel/9471/index.en.shtml",
+"mail": "h9471@accor.com"
+},
+{
+"n": "ibis budget Saint Pourcain sur Sioule",
+"ville": "Saint-Pourçain-sur-Sioule",
+"pays": "FRA",
+"lat": 46.312778,
+"lon": 3.315833,
+"url": "https://all.accor.com/hotel/9490/index.en.shtml",
+"mail": "h9490@accor.com"
+},
+{
+"n": "ibis budget Araraquara",
+"ville": "Araraquara",
+"pays": "BRA",
+"lat": -21.77597,
+"lon": -48.16895,
+"url": "https://all.accor.com/hotel/9510/index.en.shtml",
+"mail": "h9510-re@accor.com"
+},
+{
+"n": "ibis budget Surabaya Diponegoro",
+"ville": "Surabaya",
+"pays": "IDN",
+"lat": -7.281733,
+"lon": 112.731528,
+"url": "https://all.accor.com/hotel/9524/index.en.shtml"
+},
+{
+"n": "ibis budget Osasco",
+"ville": "Osasco",
+"pays": "BRA",
+"lat": -23.53803,
+"lon": -46.77681,
+"url": "https://all.accor.com/hotel/9527/index.en.shtml",
+"mail": "h9655-re1@accor.com"
+},
+{
+"n": "ibis budget Rio de Janeiro Shopping Nova America",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.877987,
+"lon": -43.271943,
+"url": "https://all.accor.com/hotel/9558/index.en.shtml",
+"mail": "H9558-re@accor.com"
+},
+{
+"n": "ibis budget Muriaé",
+"ville": "Muriaé",
+"pays": "BRA",
+"lat": -21.145995,
+"lon": -42.38017,
+"url": "https://all.accor.com/hotel/9560/index.en.shtml"
+},
+{
+"n": "ibis budget Barbacena",
+"ville": "Barbacena",
+"pays": "BRA",
+"lat": -21.213989,
+"lon": -43.757633,
+"url": "https://all.accor.com/hotel/9584/index.en.shtml",
+"mail": "h9584-re@accor.com"
+},
+{
+"n": "ibis budget Manhuaçu",
+"ville": "Manhuaçu",
+"pays": "BRA",
+"lat": -20.27504,
+"lon": -42.057985,
+"url": "https://all.accor.com/hotel/9585/index.en.shtml",
+"mail": "h9585-re@accor.com"
+},
+{
+"n": "ibis budget Poitiers Site du Futuroscope",
+"ville": "Chasseneuil-du-Poitou",
+"pays": "FRA",
+"lat": 46.668183,
+"lon": 0.361314,
+"url": "https://all.accor.com/hotel/9594/index.en.shtml",
+"mail": "h9594@accor.com"
+},
+{
+"n": "ibis budget RJ Praia de Botafogo",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.94511,
+"lon": -43.18357,
+"url": "https://all.accor.com/hotel/9600/index.en.shtml",
+"mail": "h9600-re@accor.com"
+},
+{
+"n": "ibis budget Santos Gonzaga",
+"ville": "Santos",
+"pays": "BRA",
+"lat": -23.96707,
+"lon": -46.33577,
+"url": "https://all.accor.com/hotel/9611/index.en.shtml",
+"mail": "H9611-re@accor.com"
+},
+{
+"n": "ibis budget Parauapebas",
+"ville": "Parauapebas",
+"pays": "BRA",
+"lat": -6.089698,
+"lon": -49.870245,
+"url": "https://all.accor.com/hotel/9624/index.en.shtml",
+"mail": "h9624-re@accor.com"
+},
+{
+"n": "ibis budget Lyon Confluence",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.743864,
+"lon": 4.826044,
+"url": "https://all.accor.com/hotel/9660/index.en.shtml",
+"mail": "H9660@accor.com"
+},
+{
+"n": "ibis budget Petropolis",
+"ville": "Petrópolis",
+"pays": "BRA",
+"lat": -22.512534,
+"lon": -43.218797,
+"url": "https://all.accor.com/hotel/9696/index.en.shtml",
+"mail": "h9696-re@accor.com"
+},
+{
+"n": "ibis budget Blankenberge",
+"ville": "Blankenberge",
+"pays": "BEL",
+"lat": 51.313563,
+"lon": 3.131181,
+"url": "https://all.accor.com/hotel/9715/index.en.shtml"
+},
+{
+"n": "ibis budget Curitiba Aeroporto",
+"ville": "São José dos Pinhais",
+"pays": "BRA",
+"lat": -25.534313,
+"lon": -49.190374,
+"url": "https://all.accor.com/hotel/9719/index.en.shtml",
+"mail": "h9719-re@accor.com"
+},
+{
+"n": "ibis budget Farroupilha",
+"ville": "Caxias do Sul",
+"pays": "BRA",
+"lat": -29.221735,
+"lon": -51.336283,
+"url": "https://all.accor.com/hotel/9739/index.en.shtml",
+"mail": "h9739-re@accor.com"
+},
+{
+"n": "ibis budget Goussainville Charles De Gaulle",
+"ville": "Goussainville",
+"pays": "FRA",
+"lat": 49.018542,
+"lon": 2.46031,
+"url": "https://all.accor.com/hotel/9742/index.en.shtml",
+"mail": "h9742@accor.com"
+},
+{
+"n": "ibis budget Albi Terssac",
+"ville": "Terssac",
+"pays": "FRA",
+"lat": 43.916944,
+"lon": 2.083333,
+"url": "https://all.accor.com/hotel/9780/index.en.shtml",
+"mail": "h9780@accor.com"
+},
+{
+"n": "ibis budget Patos de Minas",
+"ville": "Patos de Minas",
+"pays": "BRA",
+"lat": -18.571064,
+"lon": -46.512456,
+"url": "https://all.accor.com/hotel/9786/index.en.shtml",
+"mail": "h9786-re@accor.com"
+},
+{
+"n": "ibis budget Itaperuna",
+"ville": "Itaparica",
+"pays": "BRA",
+"lat": -21.205,
+"lon": -41.88778,
+"url": "https://all.accor.com/hotel/9791/index.en.shtml",
+"mail": "h9791-re@accor.com"
+},
+{
+"n": "ibis budget Divinópolis",
+"ville": "Divinópolis",
+"pays": "BRA",
+"lat": -20.13748,
+"lon": -44.885067,
+"url": "https://all.accor.com/hotel/9792/index.en.shtml",
+"mail": "h9792-re@accor.com"
+},
+{
+"n": "ibis budget Leme SP",
+"ville": "Leme",
+"pays": "BRA",
+"lat": -22.18207,
+"lon": -47.39364,
+"url": "https://all.accor.com/hotel/9837/index.en.shtml",
+"mail": "h9837-re@accor.com"
+},
+{
+"n": "ibis budget Santiago Providencia",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.430804,
+"lon": -70.618969,
+"url": "https://all.accor.com/hotel/9869/index.en.shtml"
+},
+{
+"n": "ibis budget Chalon Sur Saone Nord",
+"ville": "Chalon-sur-Saône",
+"pays": "FRA",
+"lat": 46.794198,
+"lon": 4.837997,
+"url": "https://all.accor.com/hotel/9881/index.en.shtml",
+"mail": "h9881@accor.com"
+},
+{
+"n": "ibis budget Fribourg",
+"ville": "Fribourg",
+"pays": "CHE",
+"lat": 46.824034,
+"lon": 7.150333,
+"url": "https://all.accor.com/hotel/9925/index.en.shtml",
+"mail": "h9925@accor.com"
+},
+{
+"n": "ibis budget Foz do Iguaçu",
+"ville": "Foz do Iguaçu",
+"pays": "BRA",
+"lat": -25.535253,
+"lon": -54.575772,
+"url": "https://all.accor.com/hotel/9956/index.en.shtml",
+"mail": "h9956-re@accor.com"
+},
+{
+"n": "ibis budget Oostende airport",
+"ville": "Ostend",
+"pays": "BEL",
+"lat": 51.195687,
+"lon": 2.842839,
+"url": "https://all.accor.com/hotel/9960/index.en.shtml",
+"mail": "H9960@accor.com"
+},
+{
+"n": "ibis budget Stein Maastricht",
+"ville": "Maastricht",
+"pays": "NLD",
+"lat": 50.974874,
+"lon": 5.78353,
+"url": "https://all.accor.com/hotel/9961/index.en.shtml"
+},
+{
+"n": "ibis budget Knokke",
+"ville": "Knokke-Heist",
+"pays": "BEL",
+"lat": 51.324066,
+"lon": 3.289062,
+"url": "https://all.accor.com/hotel/A009/index.en.shtml",
+"mail": "HA009@accor.com"
+},
+{
+"n": "ibis budget Barranquilla",
+"ville": "Barranquilla",
+"pays": "COL",
+"lat": 11.004662,
+"lon": -74.818626,
+"url": "https://all.accor.com/hotel/A015/index.en.shtml",
+"mail": "reservas.ibisbudgetbarranquilla@accor.com"
+},
+{
+"n": "ibis budget Grigny Centre",
+"ville": "Grigny",
+"pays": "FRA",
+"lat": 48.650841,
+"lon": 2.394661,
+"url": "https://all.accor.com/hotel/A048/index.en.shtml",
+"mail": "hA048@accor.com"
+},
+{
+"n": "ibis budget Bremen city center",
+"ville": "Bremen",
+"pays": "DEU",
+"lat": 53.081288,
+"lon": 8.813603,
+"url": "https://all.accor.com/hotel/A052/index.en.shtml",
+"mail": "ha052@accor.com"
+},
+{
+"n": "ibis budget Mulhouse Centre Gare",
+"ville": "Mulhouse",
+"pays": "FRA",
+"lat": 47.743888,
+"lon": 7.345555,
+"url": "https://all.accor.com/hotel/A063/index.en.shtml",
+"mail": "hA063@accor.com"
+},
+{
+"n": "ibis budget Troyes Est",
+"ville": "Saint-Parres-aux-Tertres",
+"pays": "FRA",
+"lat": 48.29413,
+"lon": 4.136117,
+"url": "https://all.accor.com/hotel/A068/index.en.shtml",
+"mail": "ha068@accor.com"
+},
+{
+"n": "ibis budget Madrid Centro Lavapies",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.40851,
+"lon": -3.700979,
+"url": "https://all.accor.com/hotel/A0F2/index.en.shtml",
+"mail": "ha0f2@accor.com"
+},
+{
+"n": "ibis budget Béziers Est La Giniesse",
+"ville": "Béziers",
+"pays": "FRA",
+"lat": 43.3462,
+"lon": 3.257017,
+"url": "https://all.accor.com/hotel/A0J3/index.en.shtml"
+},
+{
+"n": "ibis budget Recife Jaboatão",
+"ville": "Recife",
+"pays": "BRA",
+"lat": -8.165224,
+"lon": -34.913182,
+"url": "https://all.accor.com/hotel/A0T0/index.en.shtml",
+"mail": "ha0t0-re@accor.com"
+},
+{
+"n": "ibis budget Sarrebourg Buhl",
+"ville": "Buhl-Lorraine",
+"pays": "FRA",
+"lat": 48.733333,
+"lon": 7.080555,
+"url": "https://all.accor.com/hotel/A0Y2/index.en.shtml",
+"mail": "HA0Y2@accor.com"
+},
+{
+"n": "ibis budget Ribeirão Preto Vila do Golf",
+"ville": "Ribeirão Preto",
+"pays": "BRA",
+"lat": -21.22348,
+"lon": -47.83594,
+"url": "https://all.accor.com/hotel/A1C8/index.en.shtml",
+"mail": "ha1c8-re@accor.com"
+},
+{
+"n": "ibis budget Auxerre Centre",
+"ville": "Auxerre",
+"pays": "FRA",
+"lat": 47.798416,
+"lon": 3.577837,
+"url": "https://all.accor.com/hotel/A1R3/index.en.shtml",
+"mail": "HA1R3@accor.com"
+},
+{
+"n": "ibis budget Muenster City",
+"ville": "Münster",
+"pays": "DEU",
+"lat": 51.955982,
+"lon": 7.632006,
+"url": "https://all.accor.com/hotel/A220/index.en.shtml",
+"mail": "HA220@accor.com"
+},
+{
+"n": "ibis budget Brugge Jabbeke",
+"ville": "Jabbeke",
+"pays": "BEL",
+"lat": 51.18467,
+"lon": 3.10433,
+"url": "https://all.accor.com/hotel/A231/index.en.shtml",
+"mail": "HA231@accor.com"
+},
+{
+"n": "ibis budget Gent Centrum Dampoort",
+"ville": "Ghent",
+"pays": "BEL",
+"lat": 51.059536,
+"lon": 3.739121,
+"url": "https://all.accor.com/hotel/A243/index.en.shtml",
+"mail": "HA243@accor.com"
+},
+{
+"n": "ibis budget Dieppe Centre Port",
+"ville": "Dieppe",
+"pays": "FRA",
+"lat": 49.923763,
+"lon": 1.080228,
+"url": "https://all.accor.com/hotel/A285/index.en.shtml",
+"mail": "HA285@accor.com"
+},
+{
+"n": "ibis budget Rennes Route de Lorient",
+"ville": "Rennes",
+"pays": "FRA",
+"lat": 48.10833,
+"lon": -1.726829,
+"url": "https://all.accor.com/hotel/A331/index.en.shtml",
+"mail": "HA331@accor.com"
+},
+{
+"n": "ibis budget Rotterdam The Hague Airport",
+"ville": "Rotterdam",
+"pays": "NLD",
+"lat": 51.947384,
+"lon": 4.435564,
+"url": "https://all.accor.com/hotel/A347/index.en.shtml",
+"mail": "HA347@accor.com"
+},
+{
+"n": "ibis budget Lille Marcq-en-Baroeul",
+"ville": "Marcq-en-Barœul",
+"pays": "FRA",
+"lat": 50.67571,
+"lon": 3.11784,
+"url": "https://all.accor.com/hotel/A3N4/index.en.shtml",
+"mail": "HA3N4@accor.com"
+},
+{
+"n": "ibis budget Amiens Centre Gare",
+"ville": "Amiens",
+"pays": "FRA",
+"lat": 49.891591,
+"lon": 2.313573,
+"url": "https://all.accor.com/hotel/A3P0/index.en.shtml",
+"mail": "ha3p0@accor.com"
+},
+{
+"n": "ibis budget Amsterdam City South",
+"ville": "Amstelveen",
+"pays": "NLD",
+"lat": 52.316683,
+"lon": 4.871878,
+"url": "https://all.accor.com/hotel/A3P2/index.en.shtml",
+"mail": "HA3P2@accor.com"
+},
+{
+"n": "ibis budget Limoges Nord",
+"ville": "Limoges",
+"pays": "FRA",
+"lat": 45.87509,
+"lon": 1.28748,
+"url": "https://all.accor.com/hotel/A475/index.en.shtml",
+"mail": "HA475@accor.com"
+},
+{
+"n": "ibis budget Bobigny Pantin",
+"ville": "Bobigny",
+"pays": "FRA",
+"lat": 48.905969,
+"lon": 2.423001,
+"url": "https://all.accor.com/hotel/A5H4/index.en.shtml",
+"mail": "HA5H4@accor.com"
+},
+{
+"n": "ibis budget Paris Gennevilliers",
+"ville": "Gennevilliers",
+"pays": "FRA",
+"lat": 48.942056,
+"lon": 2.30495,
+"url": "https://all.accor.com/hotel/A5T5/index.en.shtml",
+"mail": "HA5T5@accor.com"
+},
+{
+"n": "ibis budget Balneario Camboriu",
+"ville": "Balneário Camboriú",
+"pays": "BRA",
+"lat": -26.980295,
+"lon": -48.641785,
+"url": "https://all.accor.com/hotel/A7F9/index.en.shtml",
+"mail": "HB726-RE@accor.com"
+},
+{
+"n": "ibis budget Swindon Town Centre",
+"ville": "Swindon",
+"pays": "GBR",
+"lat": 51.562905,
+"lon": -1.787383,
+"url": "https://all.accor.com/hotel/A7X0/index.en.shtml"
+},
+{
+"n": "ibis budget Genève Palexpo Aéroport",
+"ville": "Geneva",
+"pays": "CHE",
+"lat": 46.234181,
+"lon": 6.117597,
+"url": "https://all.accor.com/hotel/A8F3/index.en.shtml",
+"mail": "HA8F3@accor.com"
+},
+{
+"n": "ibis budget Lima Miraflores",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.126493,
+"lon": -77.027958,
+"url": "https://all.accor.com/hotel/A8F5/index.en.shtml",
+"mail": "ha8f5-fo@accor.com"
+},
+{
+"n": "ibis budget Huerta De Murcia",
+"ville": "Murcia",
+"pays": "ESP",
+"lat": 38.00057,
+"lon": -1.148259,
+"url": "https://all.accor.com/hotel/A9N5/index.en.shtml",
+"mail": "ha9n5@accor.com"
+},
+{
+"n": "ibis budget Saint-Genis-Pouilly Genève",
+"ville": "Saint-Genis-Pouilly",
+"pays": "FRA",
+"lat": 46.236271,
+"lon": 6.028208,
+"url": "https://all.accor.com/hotel/A9U8/index.en.shtml",
+"mail": "HA9U8@accor.com"
+},
+{
+"n": "ibis budget Paris Clichy Mairie",
+"ville": "Clichy",
+"pays": "FRA",
+"lat": 48.902581,
+"lon": 2.308291,
+"url": "https://all.accor.com/hotel/B0E4/index.en.shtml",
+"mail": "hb0e4@accor.com"
+},
+{
+"n": "ibis budget Gonesse Le Bourget",
+"ville": "Gonesse",
+"pays": "FRA",
+"lat": 48.968676,
+"lon": 2.46304,
+"url": "https://all.accor.com/hotel/B0X2/index.en.shtml",
+"mail": "hb0x2@accor.com"
+},
+{
+"n": "ibis budget Bilbao City",
+"ville": "Bilbao",
+"pays": "ESP",
+"lat": 43.25835,
+"lon": -2.946867,
+"url": "https://all.accor.com/hotel/B0Z4/index.en.shtml",
+"mail": "hb0z4-fo@accor.com"
+},
+{
+"n": "ibis budget Marne-la-Vallée Noisy-le-Grand",
+"ville": "Noisy-le-Grand",
+"pays": "FRA",
+"lat": 48.838069,
+"lon": 2.550863,
+"url": "https://all.accor.com/hotel/B1B8/index.en.shtml",
+"mail": "hb1b8@accor.com"
+},
+{
+"n": "ibis budget Langres",
+"ville": "Langres",
+"pays": "FRA",
+"lat": 47.858565,
+"lon": 5.330636,
+"url": "https://all.accor.com/hotel/B1B9/index.en.shtml",
+"mail": "HB1B9@accor.com"
+},
+{
+"n": "ibis budget Bordeaux Lormont",
+"ville": "Lormont",
+"pays": "FRA",
+"lat": 44.882093,
+"lon": -0.509879,
+"url": "https://all.accor.com/hotel/B1H6/index.en.shtml",
+"mail": "HB1H6@accor.com"
+},
+{
+"n": "ibis budget Annecy Poisy",
+"ville": "Poisy",
+"pays": "FRA",
+"lat": 45.920474,
+"lon": 6.084099,
+"url": "https://all.accor.com/hotel/B1H7/index.en.shtml"
+},
+{
+"n": "ibis budget Dijon Centre Clemenceau",
+"ville": "Dijon",
+"pays": "FRA",
+"lat": 47.329936,
+"lon": 5.05188,
+"url": "https://all.accor.com/hotel/B1R3/index.en.shtml",
+"mail": "HB1R3@accor.com"
+},
+{
+"n": "ibis budget Medellín Itagüí Metro",
+"ville": "Itagüí",
+"pays": "COL",
+"lat": 6.164662,
+"lon": -75.606574,
+"url": "https://all.accor.com/hotel/B206/index.en.shtml",
+"mail": "hb206-re@accor.com"
+},
+{
+"n": "ibis budget Cahors",
+"ville": "Cahors",
+"pays": "FRA",
+"lat": 44.46695,
+"lon": 1.428634,
+"url": "https://all.accor.com/hotel/B2C9/index.en.shtml",
+"mail": "hb2c9@accor.com"
+},
+{
+"n": "ibis budget Macon Creches",
+"ville": "Chaintré",
+"pays": "FRA",
+"lat": 46.257264,
+"lon": 4.791898,
+"url": "https://all.accor.com/hotel/B2G8/index.en.shtml"
+},
+{
+"n": "ibis budget Montpellier Nord",
+"ville": "Montpellier",
+"pays": "FRA",
+"lat": 43.642326,
+"lon": 3.845073,
+"url": "https://all.accor.com/hotel/B2J6/index.en.shtml",
+"mail": "HB2J6@accor.com"
+},
+{
+"n": "ibis budget Château-Thierry",
+"ville": "Essômes-sur-Marne",
+"pays": "FRA",
+"lat": 49.0353,
+"lon": 3.380245,
+"url": "https://all.accor.com/hotel/B2N8/index.en.shtml",
+"mail": "hb2n8@accor.com"
+},
+{
+"n": "ibis budget Saint-Étienne Centre Gare Chateaucreux",
+"ville": "Saint-Étienne",
+"pays": "FRA",
+"lat": 45.441878,
+"lon": 4.399914,
+"url": "https://all.accor.com/hotel/B2Q6/index.en.shtml"
+},
+{
+"n": "ibis budget Tbilisi Center",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.706798,
+"lon": 44.788761,
+"url": "https://all.accor.com/hotel/B2T3/index.en.shtml",
+"mail": "HB2T3@accor.com"
+},
+{
+"n": "ibis budget Manchester Airport",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.36664,
+"lon": -2.27632,
+"url": "https://all.accor.com/hotel/B2V5/index.en.shtml",
+"mail": "hb2v5@accor.com"
+},
+{
+"n": "ibis budget Capão Bonito",
+"ville": "Capão Bonito",
+"pays": "BRA",
+"lat": -24.008412,
+"lon": -48.345041,
+"url": "https://all.accor.com/hotel/B2W0/index.en.shtml",
+"mail": "hb2w0-re@accor.com"
+},
+{
+"n": "ibis budget Saint-Ouen-l'Aumône",
+"ville": "Saint-Ouen-l'Aumône",
+"pays": "FRA",
+"lat": 49.047311,
+"lon": 2.134298,
+"url": "https://all.accor.com/hotel/B392/index.en.shtml",
+"mail": "hb392@accor.com"
+},
+{
+"n": "ibis budget Le Mans Université",
+"ville": "Le Mans",
+"pays": "FRA",
+"lat": 48.016991,
+"lon": 0.153417,
+"url": "https://all.accor.com/hotel/B3A0/index.en.shtml",
+"mail": "HB3A0@accor.com"
+},
+{
+"n": "ibis budget Chilly Mazarin Les Champarts",
+"ville": "Chilly-Mazarin",
+"pays": "FRA",
+"lat": 48.711294,
+"lon": 2.297552,
+"url": "https://all.accor.com/hotel/B3A4/index.en.shtml"
+},
+{
+"n": "ibis budget Fresnes",
+"ville": "Fresnes",
+"pays": "FRA",
+"lat": 48.759204,
+"lon": 2.321805,
+"url": "https://all.accor.com/hotel/B3A8/index.en.shtml"
+},
+{
+"n": "ibis budget Bourgoin Jallieu Centre",
+"ville": "Bourgoin-Jallieu",
+"pays": "FRA",
+"lat": 45.584705,
+"lon": 5.278108,
+"url": "https://all.accor.com/hotel/B3B5/index.en.shtml"
+},
+{
+"n": "ibis budget Bayreuth",
+"ville": "Bayreuth",
+"pays": "DEU",
+"lat": 49.951509,
+"lon": 11.578838,
+"url": "https://all.accor.com/hotel/B3F5/index.en.shtml",
+"mail": "HB3F5@accor.com"
+},
+{
+"n": "ibis budget Cognac",
+"ville": "Châteaubernard",
+"pays": "FRA",
+"lat": 45.681779,
+"lon": -0.294814,
+"url": "https://all.accor.com/hotel/B428/index.en.shtml",
+"mail": "HB428@accor.com"
+},
+{
+"n": "ibis budget Bogota Marly",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.636443,
+"lon": -74.064129,
+"url": "https://all.accor.com/hotel/B429/index.en.shtml",
+"mail": "reservas.ibisbudgetmarly@accor.com"
+},
+{
+"n": "ibis budget São Caetano",
+"ville": "São Caetano do Sul",
+"pays": "BRA",
+"lat": -23.619779,
+"lon": -46.554072,
+"url": "https://all.accor.com/hotel/B445/index.en.shtml",
+"mail": "hb445-re@accor.com"
+},
+{
+"n": "ibis budget Valencia Centro Puerto",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.45895,
+"lon": -0.33635,
+"url": "https://all.accor.com/hotel/B4B2/index.en.shtml",
+"mail": "HB4B2@accor.com"
+},
+{
+"n": "ibis budget Sheffield Centre St Marys Gate",
+"ville": "Sheffield",
+"pays": "GBR",
+"lat": 53.373743,
+"lon": -1.477384,
+"url": "https://all.accor.com/hotel/B4D2/index.en.shtml",
+"mail": "hb4d2@accor.com"
+},
+{
+"n": "ibis budget Montpellier Airport Parc Des Expos",
+"ville": "Mauguio",
+"pays": "FRA",
+"lat": 43.580005,
+"lon": 3.94888,
+"url": "https://all.accor.com/hotel/B4T1/index.en.shtml",
+"mail": "HB4T1@accor.com"
+},
+{
+"n": "ibis budget Vitoria Gasteiz",
+"ville": "Vitoria-Gasteiz",
+"pays": "ESP",
+"lat": 42.85624,
+"lon": -2.69201,
+"url": "https://all.accor.com/hotel/B4Y9/index.en.shtml",
+"mail": "HB4Y9@accor.com"
+},
+{
+"n": "ibis budget Lyon Est Beynost",
+"ville": "Beynost",
+"pays": "FRA",
+"lat": 45.822661,
+"lon": 4.994724,
+"url": "https://all.accor.com/hotel/B523/index.en.shtml",
+"mail": "HB523@accor.com"
+},
+{
+"n": "ibis budget Osaka Umeda",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.705348,
+"lon": 135.503707,
+"url": "https://all.accor.com/hotel/B5X1/index.en.shtml",
+"mail": "hb5x1-re@accor.com"
+},
+{
+"n": "ibis budget Beauvais Airport",
+"ville": "Tillé",
+"pays": "FRA",
+"lat": 49.463333,
+"lon": 2.118611,
+"url": "https://all.accor.com/hotel/B632/index.en.shtml",
+"mail": "hb632@accor.com"
+},
+{
+"n": "ibis budget Perigueux Boulazac",
+"ville": "Boulazac Isle Manoire",
+"pays": "FRA",
+"lat": 45.182607,
+"lon": 0.763568,
+"url": "https://all.accor.com/hotel/B668/index.en.shtml",
+"mail": "hb668@accor.com"
+},
+{
+"n": "ibis budget Reims Parc Des Expositions",
+"ville": "Reims",
+"pays": "FRA",
+"lat": 49.236,
+"lon": 4.0701,
+"url": "https://all.accor.com/hotel/B678/index.en.shtml",
+"mail": "hb678@accor.com"
+},
+{
+"n": "ibis budget Strasbourg Centre République",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.591522,
+"lon": 7.754599,
+"url": "https://all.accor.com/hotel/B6A3/index.en.shtml",
+"mail": "hb6a3@accor.com"
+},
+{
+"n": "ibis budget Rouen Centre Rive Gauche",
+"ville": "Rouen",
+"pays": "FRA",
+"lat": 49.4253,
+"lon": 1.06848,
+"url": "https://all.accor.com/hotel/B6G2/index.en.shtml",
+"mail": "HB6G2@accor.com"
+},
+{
+"n": "ibis budget Singapore Jasmine",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.311103,
+"lon": 103.876329,
+"url": "https://all.accor.com/hotel/B6H4/index.en.shtml",
+"mail": "HB6H4@accor.com"
+},
+{
+"n": "ibis budget Singapore Dahlia",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.312178,
+"lon": 103.881223,
+"url": "https://all.accor.com/hotel/B6H5/index.en.shtml",
+"mail": "HB6H5@accor.com"
+},
+{
+"n": "ibis budget Singapore Clove",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.310836,
+"lon": 103.880651,
+"url": "https://all.accor.com/hotel/B6H6/index.en.shtml",
+"mail": "HB6H6@accor.com"
+},
+{
+"n": "ibis budget Singapore Olive",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.311439,
+"lon": 103.877566,
+"url": "https://all.accor.com/hotel/B6H7/index.en.shtml",
+"mail": "HB6H7@accor.com"
+},
+{
+"n": "ibis budget Singapore Bugis",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.297053,
+"lon": 103.85564,
+"url": "https://all.accor.com/hotel/B6H8/index.en.shtml"
+},
+{
+"n": "ibis budget Singapore Mount Faber",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.269582,
+"lon": 103.813785,
+"url": "https://all.accor.com/hotel/B6H9/index.en.shtml"
+},
+{
+"n": "ibis budget Singapore Tulip",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.31184,
+"lon": 103.87772,
+"url": "https://all.accor.com/hotel/B6I0/index.en.shtml",
+"mail": "HB6I0@accor.com"
+},
+{
+"n": "ibis budget Singapore West Coast",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.29214,
+"lon": 103.76886,
+"url": "https://all.accor.com/hotel/B6I3/index.en.shtml"
+},
+{
+"n": "ibis budget Nancy Laxou",
+"ville": "Laxou",
+"pays": "FRA",
+"lat": 48.695277,
+"lon": 6.124166,
+"url": "https://all.accor.com/hotel/B6J2/index.en.shtml",
+"mail": "hb6j2@accor.com"
+},
+{
+"n": "ibis budget Singapore Joo Chiat",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.311505,
+"lon": 103.901062,
+"url": "https://all.accor.com/hotel/B6J5/index.en.shtml"
+},
+{
+"n": "ibis budget Singapore Selegie",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.303899,
+"lon": 103.849944,
+"url": "https://all.accor.com/hotel/B6J6/index.en.shtml"
+},
+{
+"n": "ibis budget Singapore Imperial",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.309452,
+"lon": 103.862521,
+"url": "https://all.accor.com/hotel/B6J7/index.en.shtml"
+},
+{
+"n": "ibis budget Singapore Vanda",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.311659,
+"lon": 103.879176,
+"url": "https://all.accor.com/hotel/B6J8/index.en.shtml",
+"mail": "HB6J8@accor.com"
+},
+{
+"n": "ibis budget Singapore Clarke Quay",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.28783,
+"lon": 103.84726,
+"url": "https://all.accor.com/hotel/B6J9/index.en.shtml"
+},
+{
+"n": "ibis budget Madrid Aeropuerto",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.44717,
+"lon": -3.550657,
+"url": "https://all.accor.com/hotel/B700/index.en.shtml",
+"mail": "HB700@accor.com"
+},
+{
+"n": "ibis budget Logroño Center",
+"ville": "Logroño",
+"pays": "ESP",
+"lat": 42.46714,
+"lon": -2.44819,
+"url": "https://all.accor.com/hotel/B709/index.en.shtml",
+"mail": "HB709@accor.com"
+},
+{
+"n": "ibis budget Mont de Marsan",
+"ville": "Mont-de-Marsan",
+"pays": "FRA",
+"lat": 43.90794,
+"lon": -0.47079,
+"url": "https://all.accor.com/hotel/B718/index.en.shtml",
+"mail": "HB718@accor.com"
+},
+{
+"n": "ibis budget Guarulhos Airport",
+"ville": "Guarulhos",
+"pays": "BRA",
+"lat": -23.43903,
+"lon": -46.49673,
+"url": "https://all.accor.com/hotel/B727/index.en.shtml",
+"mail": "hb727-re@accor.com"
+},
+{
+"n": "ibis budget Arlon Porte du Luxembourg",
+"ville": "Arlon",
+"pays": "BEL",
+"lat": 49.67642,
+"lon": 5.78439,
+"url": "https://all.accor.com/hotel/B7B3/index.en.shtml",
+"mail": "HB7B3@accor.com"
+},
+{
+"n": "ibis budget Nangy Annemasse",
+"ville": "Nangy",
+"pays": "FRA",
+"lat": 46.139744,
+"lon": 6.315922,
+"url": "https://all.accor.com/hotel/B7N0/index.en.shtml",
+"mail": "HB7N0@accor.com"
+},
+{
+"n": "ibis budget Saint Nazaire Centre Gare",
+"ville": "Saint-Nazaire",
+"pays": "FRA",
+"lat": 47.285521,
+"lon": -2.210042,
+"url": "https://all.accor.com/hotel/B8A5/index.en.shtml",
+"mail": "HB8A5@accor.com"
+},
+{
+"n": "ibis budget La Rochelle Centre Gare",
+"ville": "La Rochelle",
+"pays": "FRA",
+"lat": 46.157096,
+"lon": -1.140724,
+"url": "https://all.accor.com/hotel/B8C4/index.en.shtml",
+"mail": "HB8C4@accor.com"
+},
+{
+"n": "ibis budget Salvador",
+"ville": "Salvador",
+"pays": "BRA",
+"lat": -12.98283,
+"lon": -38.46467,
+"url": "https://all.accor.com/hotel/B8G4/index.en.shtml",
+"mail": "hb8g4-re@accor.com"
+},
+{
+"n": "ibis budget Singen",
+"ville": "Singen",
+"pays": "DEU",
+"lat": 47.755962,
+"lon": 8.839848,
+"url": "https://all.accor.com/hotel/B8L8/index.en.shtml"
+},
+{
+"n": "ibis budget Madrid Albasanz",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.438887,
+"lon": -3.62319,
+"url": "https://all.accor.com/hotel/B8Q7/index.en.shtml",
+"mail": "hb8q7@accor.com"
+},
+{
+"n": "ibis budget Berlin Airport",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.398948,
+"lon": 13.542721,
+"url": "https://all.accor.com/hotel/B907/index.en.shtml",
+"mail": "HB907@accor.com"
+},
+{
+"n": "ibis budget London Heathrow Central",
+"ville": "Hounslow",
+"pays": "GBR",
+"lat": 51.478954,
+"lon": -0.409147,
+"url": "https://all.accor.com/hotel/B987/index.en.shtml",
+"mail": "HB987@accor.com"
+},
+{
+"n": "ibis budget Millau Viaduc",
+"ville": "Millau",
+"pays": "FRA",
+"lat": 44.11601,
+"lon": 3.065183,
+"url": "https://all.accor.com/hotel/B9F4/index.en.shtml",
+"mail": "ibisbudget.millau@accor.com"
+},
+{
+"n": "ibis budget Paris Porte de la Chapelle-Aréna",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.9016,
+"lon": 2.361506,
+"url": "https://all.accor.com/hotel/B9H3/index.en.shtml"
+},
+{
+"n": "ibis budget Toulouse Labège",
+"ville": "Labège",
+"pays": "FRA",
+"lat": 43.55,
+"lon": 1.50024,
+"url": "https://all.accor.com/hotel/B9I1/index.en.shtml",
+"mail": "HB9i1@accor.com"
+},
+{
+"n": "ibis budget La Teste Arcachon Bay",
+"ville": "La Teste-de-Buch",
+"pays": "FRA",
+"lat": 44.6165,
+"lon": -1.135115,
+"url": "https://all.accor.com/hotel/B9J1/index.en.shtml",
+"mail": "HB9J1@accor.com"
+},
+{
+"n": "ibis budget Nantes Nord Treillières",
+"ville": "Treillières",
+"pays": "FRA",
+"lat": 47.27763,
+"lon": -1.59537,
+"url": "https://all.accor.com/hotel/B9P1/index.en.shtml",
+"mail": "HB9P1@accor.com"
+},
+{
+"n": "ibis budget Forbach Centre",
+"ville": "Forbach",
+"pays": "FRA",
+"lat": 49.186692,
+"lon": 6.905033,
+"url": "https://all.accor.com/hotel/B9Q6/index.en.shtml",
+"mail": "HB9Q6@accor.com"
+},
+{
+"n": "ibis budget Phnom Penh Riverside",
+"ville": "Phnom Penh",
+"pays": "KHM",
+"lat": 11.55171,
+"lon": 104.93826,
+"url": "https://all.accor.com/hotel/B9Q9/index.en.shtml",
+"mail": "HB9Q9@accor.com"
+},
+{
+"n": "ibis budget Singapore Gold",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.314451,
+"lon": 103.877801,
+"url": "https://all.accor.com/hotel/B9T2/index.en.shtml"
+},
+{
+"n": "ibis budget Loudéac Vélodrome",
+"ville": "Loudéac",
+"pays": "FRA",
+"lat": 48.180704,
+"lon": -2.734227,
+"url": "https://all.accor.com/hotel/C098/index.en.shtml",
+"mail": "HC098@accor.com"
+},
+{
+"n": "ibis budget Morlaix",
+"ville": "Morlaix",
+"pays": "FRA",
+"lat": 48.597195,
+"lon": -3.809301,
+"url": "https://all.accor.com/hotel/C0M6/index.en.shtml",
+"mail": "hc0m6@accor.com"
+},
+{
+"n": "ibis budget Lunel Porte de Camargue",
+"ville": "Aimargues",
+"pays": "FRA",
+"lat": 43.701606,
+"lon": 4.192711,
+"url": "https://all.accor.com/hotel/C0T6/index.en.shtml",
+"mail": "HC0T6@accor.com"
+},
+{
+"n": "ibis budget Tours Sud",
+"ville": "Chambray-lès-Tours",
+"pays": "FRA",
+"lat": 47.335727,
+"lon": 0.698803,
+"url": "https://all.accor.com/hotel/C0W0/index.en.shtml",
+"mail": "HC0W0@accor.com"
+},
+{
+"n": "ibis budget Auxerre Nord",
+"ville": "Auxerre",
+"pays": "FRA",
+"lat": 47.814339,
+"lon": 3.562466,
+"url": "https://all.accor.com/hotel/C116/index.en.shtml",
+"mail": "HC116@accor.com"
+},
+{
+"n": "ibis budget La Rochelle Puilboreau",
+"ville": "Puilboreau",
+"pays": "FRA",
+"lat": 46.17643,
+"lon": -1.10829,
+"url": "https://all.accor.com/hotel/C175/index.en.shtml",
+"mail": "HC175@accor.com"
+},
+{
+"n": "ibis budget Barcelona Center",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.397069,
+"lon": 2.195802,
+"url": "https://all.accor.com/hotel/C2N3/index.en.shtml"
+},
+{
+"n": "ibis budget Pontorson Baie du Mont-Saint-Michel",
+"ville": "Saint-Georges-de-Gréhaigne",
+"pays": "FRA",
+"lat": 48.56826,
+"lon": -1.54271,
+"url": "https://all.accor.com/hotel/C3U1/index.en.shtml",
+"mail": "HC3U1@accor.com"
+},
+{
+"n": "ibis budget Guingamp - Coeur de Bretagne",
+"ville": "Ploumagoar",
+"pays": "FRA",
+"lat": 48.550939,
+"lon": -3.147765,
+"url": "https://all.accor.com/hotel/C421/index.en.shtml",
+"mail": "HC421@accor.com"
+},
+{
+"n": "ibis budget La Rochelle Centre les Minimes",
+"ville": "La Rochelle",
+"pays": "FRA",
+"lat": 46.14703,
+"lon": -1.15309,
+"url": "https://all.accor.com/hotel/C4F8/index.en.shtml",
+"mail": "HC4F8@accor.com"
+},
+{
+"n": "ibis budget Valence Nord Plateau des Couleures",
+"ville": "Saint-Marcel-lès-Valence",
+"pays": "FRA",
+"lat": 44.9589,
+"lon": 4.940828,
+"url": "https://all.accor.com/hotel/C4X8/index.en.shtml",
+"mail": "hc4x8@accor.com"
+},
+{
+"n": "ibis budget Weinheim",
+"ville": "Weinheim",
+"pays": "DEU",
+"lat": 49.547972,
+"lon": 8.634667,
+"url": "https://all.accor.com/hotel/C6R3/index.en.shtml",
+"e": "chantier"
+},
+{
+"n": "ibis budget Troyes Nord Barberey",
+"ville": "La Chapelle-Saint-Luc",
+"pays": "FRA",
+"lat": 48.323883,
+"lon": 4.029371,
+"url": "https://all.accor.com/hotel/C7H0/index.en.shtml",
+"mail": "HC7H0@accor.com",
+"e": "chantier"
+},
+{
+"n": "ibis budget Montluçon Centre des Congrès",
+"ville": "Montluçon",
+"pays": "FRA",
+"lat": 46.348432,
+"lon": 2.606461,
+"url": "https://all.accor.com/hotel/C7V1/index.en.shtml",
+"mail": "hc7v1@accor.com"
+}
+]
+}

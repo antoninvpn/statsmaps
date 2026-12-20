@@ -1,5 +1,5 @@
 {
-"source": "all.accor.com (plan du site des fiches hôtels : 5 972 fiches lues une à une, 21/12/2026) : 679 ibis Styles ; position, e-mail et ville tirés de la fiche de chaque hôtel (communes françaises : geo.api.gouv.fr d'après la position). Chine continentale : positions Accor converties de GCJ-02 en WGS84. « Ouverture 2027 / prochaine / hiver 2026 » = en construction ; ouvertures annoncées pour décembre 2026 gardées comme ouvertes. La liste « destinations » d'ibis.accor.com est incomplète (elle ne montre qu'une sélection). Pas d'années (on ne sait pas si l'hôtel a ouvert directement sous la marque).",
+"source": "all.accor.com (plan du site des fiches hôtels : 5 972 fiches lues une à une, 21/12/2026) : 679 ibis Styles ; position, e-mail et ville tirés de la fiche de chaque hôtel (communes françaises : geo.api.gouv.fr d'après la position). Chine continentale : positions Accor converties de GCJ-02 en WGS84. « Ouverture 2027 / prochaine / hiver 2026 » = en construction ; ouvertures annoncées pour décembre 2026 gardées comme ouvertes. La liste « destinations » d'ibis.accor.com est incomplète (elle ne montre qu'une sélection). Pas d'années (on ne sait pas si l'hôtel a ouvert directement sous la marque). E-mails nominatifs d'employés retirés.",
 "hotels": [
 {
 "n": "ibis Styles Lyon Sud Vienne",
@@ -1710,8 +1710,7 @@
 "pays": "MEX",
 "lat": 19.425025,
 "lon": -99.162914,
-"url": "https://all.accor.com/hotel/9010/index.en.shtml",
-"mail": "gabriela.mendezrueda@accor.com"
+"url": "https://all.accor.com/hotel/9010/index.en.shtml"
 },
 {
 "n": "ibis Styles Lyon Villeurbanne Parc de la Tête d'Or",
@@ -4023,8 +4022,7 @@
 "pays": "TUR",
 "lat": 40.986607,
 "lon": 29.111548,
-"url": "https://all.accor.com/hotel/B4D7/index.en.shtml",
-"mail": "ayla.akgul@accor.com"
+"url": "https://all.accor.com/hotel/B4D7/index.en.shtml"
 },
 {
 "n": "ibis Styles Shanghai caohejing Hotel",
