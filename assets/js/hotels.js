@@ -39,7 +39,7 @@
   var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "holidayinnexpress", "maybourne", "thepig", "exclusive", "iconic", "autograph", "sofitel", "holidayinnclub", "grandhyatt", "ibisstyles", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
-  var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace"];
+  var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace", "shebara", "desertrock"];
   function logoDe(h) { return h.l || h.m; }
   function nomDeLaChaine(m) {
     return m === "independant" ? t("hotels_independant") : (CHAINES[m].chaine || CHAINES[m].nom);
@@ -158,7 +158,7 @@
 
   /* Les logos sont des SVG, sauf celui de Ritz-Carlton (une image PNG). */
   function fichierDuLogo(marque) {
-    return base + "data/hotels/logos/" + marque + (marque === "ritz" || marque === "langham" || marque === "dan" || marque === "oberoi" || marque === "thepig" ? ".png" : ".svg");
+    return base + "data/hotels/logos/" + marque + (marque === "ritz" || marque === "langham" || marque === "dan" || marque === "oberoi" || marque === "thepig" || marque === "desertrock" ? ".png" : ".svg");
   }
   var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
   var ZOOM_HOTEL = 13;         /* le zoom auquel on arrive sur un hôtel */
@@ -922,7 +922,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("thepig"), chargerLogo("exclusive"), chargerLogo("iconic"), chargerLogo("autograph"), chargerLogo("sofitel"), chargerLogo("holidayinnclub"), chargerLogo("grandhyatt"), chargerLogo("ibisstyles"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("thepig"), chargerLogo("exclusive"), chargerLogo("iconic"), chargerLogo("autograph"), chargerLogo("sofitel"), chargerLogo("holidayinnclub"), chargerLogo("grandhyatt"), chargerLogo("ibisstyles"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace"), chargerLogo("shebara"), chargerLogo("desertrock")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });

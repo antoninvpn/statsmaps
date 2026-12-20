@@ -1,5 +1,5 @@
 {
-"source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom). Summer Palace Hotel (颐和宾馆, ex-Aman Summer Palace jusqu'au 30/12/2025) : position OSM (颐和安缦), année Trip.com ; ni site, ni e-mail, ni logo trouvés : son « logo » est son nom écrit.",
+"source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom). Summer Palace Hotel (颐和宾馆, ex-Aman Summer Palace jusqu'au 30/12/2025) : position OSM (颐和安缦), année Trip.com ; ni site, ni e-mail, ni logo trouvés : son « logo » est son nom écrit. Shebara Resort (île Sheybarah, ouvert en novembre 2024) et Desert Rock (montagnes du Hejaz, ouvert en décembre 2024) : hôtels de Red Sea Global, gérés par sa filiale Red Sea Global Hospitality ; position Shebara OSM, Desert Rock Trip.com (absent d'OSM) ; e-mail et logos : sites officiels (21/12/2026).",
 "hotels": [
 {
 "n": "Ritz Paris",
@@ -57,6 +57,70 @@
 "fr": "État chinois",
 "en": "Chinese state"
 }
+]
+]
+},
+{
+"n": "Shebara Resort",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.3630346,
+"lon": 36.9085558,
+"url": "https://www.shebara.sa/en/",
+"mail": "reservations@redseaglobalhospitality.com",
+"a": 2024,
+"l": "shebara",
+"p": [
+[
+"🇸🇦",
+"Red Sea Global"
+],
+[
+"🇸🇦",
+"Public Investment Fund"
+],
+[
+"🇸🇦",
+{
+"fr": "gouvernement de l'Arabie saoudite",
+"en": "Government of Saudi Arabia"
+}
+],
+[
+"🇸🇦",
+"Mohammed bin Salman"
+]
+]
+},
+{
+"n": "Desert Rock",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.712938,
+"lon": 37.239313,
+"url": "https://www.desertrock.sa/en/",
+"mail": "reservations@redseaglobalhospitality.com",
+"a": 2024,
+"l": "desertrock",
+"p": [
+[
+"🇸🇦",
+"Red Sea Global"
+],
+[
+"🇸🇦",
+"Public Investment Fund"
+],
+[
+"🇸🇦",
+{
+"fr": "gouvernement de l'Arabie saoudite",
+"en": "Government of Saudi Arabia"
+}
+],
+[
+"🇸🇦",
+"Mohammed bin Salman"
 ]
 ]
 }
