@@ -1,0 +1,71 @@
+{
+"source": "maybourne.com/en/hotels (liste et e-mails des pages des hôtels), 20/12/2026, et Wikipédia (historique). Positions : OpenStreetMap ; The Emory approchée (Old Barrack Yard, à côté du Berkeley) ; Saint-Germain = 231 boulevard Saint-Germain (Base adresse nationale). Année : seulement The Emory (2024), construite par Maybourne ; Riviera (ex-Vista Palace) et Beverly Hills (ex-Montage) existaient avant. Projet : The Maybourne Saint-Germain, Paris, 2027.",
+"hotels": [
+{
+"n": "Claridge's",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.512535,
+"lon": -0.147532,
+"url": "https://www.maybourne.com/en/hotels/claridges",
+"mail": "info@claridges.co.uk"
+},
+{
+"n": "The Connaught",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.510184,
+"lon": -0.149982,
+"url": "https://www.maybourne.com/en/hotels/the-connaught",
+"mail": "info@the-connaught.co.uk"
+},
+{
+"n": "The Berkeley",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.501976,
+"lon": -0.155787,
+"url": "https://www.maybourne.com/en/hotels/the-berkeley",
+"mail": "info@the-berkeley.co.uk"
+},
+{
+"n": "The Emory",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.5021,
+"lon": -0.1563,
+"url": "https://www.maybourne.com/en/hotels/the-emory",
+"mail": "info@the-emory.co.uk",
+"a": 2024,
+"approx": true
+},
+{
+"n": "The Maybourne Riviera",
+"ville": "Roquebrune-Cap-Martin",
+"pays": "FRA",
+"lat": 43.756705,
+"lon": 7.443691,
+"url": "https://www.maybourne.com/en/hotels/the-maybourne-riviera",
+"mail": "info@maybourneriviera.com"
+},
+{
+"n": "The Maybourne Beverly Hills",
+"ville": "Beverly Hills",
+"pays": "USA",
+"lat": 34.067752,
+"lon": -118.398913,
+"url": "https://www.maybourne.com/en/hotels/the-maybourne-beverly-hills",
+"mail": "info@maybournebeverlyhills.com"
+},
+{
+"n": "The Maybourne Saint-Germain",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.859607,
+"lon": 2.321835,
+"url": "https://www.maybourne.com/en/about-us/press-releases/the-maybourne-saint-germain",
+"e": "chantier",
+"a": 2027
+}
+]
+}
