@@ -1,5 +1,5 @@
 {
-"source": "roccofortehotels.com, 20/12/2026 : liste du menu « Hotel, Resort & Villas » et « Future Openings », e-mails et dates des pages des hôtels. Positions : OpenStreetMap (Hotel de Russie et Balmoral : site officiel) ; Costa Smeralda = ancien hôtel Le Palme (Liscia di Vacca) ; Masseria del Cardinale approchée (Fasano). Années : seulement The Charles (2007) et Verdura (2009), créés par Rocco Forte. Palazzo Castelluccio : annoncé pour 2026, toujours « Future Openings » → en construction sans date. Écartés : Rocco Forte House (appartements Rome/Milan), Private Villas, Residences, et l'Hotel Astoria de Saint-Pétersbourg (plus dans la liste du site).",
+"source": "roccofortehotels.com, 20/12/2026 : liste du menu « Hotel, Resort & Villas » et « Future Openings », e-mails et dates des pages des hôtels. Positions : OpenStreetMap (Hotel de Russie et Balmoral : site officiel) ; Costa Smeralda = ancien hôtel Le Palme (Liscia di Vacca) ; Masseria del Cardinale approchée (Fasano). Années : seulement The Charles (2007) et Verdura (2009), créés par Rocco Forte. Palazzo Castelluccio : annoncé pour 2026, toujours « Future Openings » → en construction sans date. Écartés : Rocco Forte House (appartements Rome/Milan), Private Villas, Residences. Hotel Astoria (Saint-Pétersbourg) ajouté à la demande d'Antonin : toujours Rocco Forte (fiche d'avril 2026 sur le site), position OSM, pages du site inaccessibles d'ici donc pas d'e-mail.",
 "hotels": [
 {
 "n": "Hotel de Russie",
@@ -101,6 +101,14 @@
 "url": "https://www.roccofortehotels.com/hotels-and-resorts/the-charles-hotel/",
 "mail": "reservations.charles@roccofortehotels.com",
 "a": 2007
+},
+{
+"n": "Hotel Astoria",
+"ville": "Saint Petersburg",
+"pays": "RUS",
+"lat": 59.933027,
+"lon": 30.309172,
+"url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-astoria/"
 },
 {
 "n": "Rocco Forte Costa Smeralda",
