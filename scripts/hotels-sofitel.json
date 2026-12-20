@@ -1,0 +1,1029 @@
+{
+"source": "sofitel.accor.com (plan du site : 117 pages d'hôtels, fiche JSON-LD de chacun : position, e-mail), 20/12/2026. Écartés : 2 pages qui renvoient vers l'accueil (hôtels retirés) et Sofitel Philippine Plaza Manila (fermé définitivement en 2024). Sofitel Luang Prabang en réouverture (fermé du 4 juin 2026 au 15 février 2027). Chine continentale : positions Accor en GCJ-02, converties en WGS84 (Macao non converti). E-mails nominatifs retirés. Pas d'années (Sofitel existe depuis 1964, la plupart des hôtels sont anciens ou rebaptisés). Old Cataract (Assouan) et Winter Palace (Louxor) ont quitté Sofitel le 1er mai 2026 pour Mandarin Oriental.",
+"hotels": [
+{
+"n": "Sofitel Mauritius L'Impérial Resort & Spa",
+"ville": "Flic en Flac",
+"pays": "MUS",
+"lat": -20.31175,
+"lon": 57.36775,
+"url": "https://sofitel.accor.com/en/hotels/1144.html",
+"mail": "H1144@sofitel.com"
+},
+{
+"n": "Sofitel Paris le Faubourg",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.868528,
+"lon": 2.321506,
+"url": "https://sofitel.accor.com/en/hotels/1295.html",
+"mail": "H1295@sofitel.com"
+},
+{
+"n": "Sofitel Paris Arc de Triomphe",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.87499,
+"lon": 2.301121,
+"url": "https://sofitel.accor.com/en/hotels/1296.html",
+"mail": "H1296@sofitel.com"
+},
+{
+"n": "Sofitel Roma Villa Borghese",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.907516,
+"lon": 12.486524,
+"url": "https://sofitel.accor.com/en/hotels/1312.html",
+"mail": "H1312-re@sofitel.com"
+},
+{
+"n": "Sofitel Luxembourg Europe",
+"ville": "Luxembourg",
+"pays": "LUX",
+"lat": 49.621782,
+"lon": 6.145345,
+"url": "https://sofitel.accor.com/en/hotels/1314.html",
+"mail": "H1314@sofitel.com"
+},
+{
+"n": "Sofitel Lisbon Liberdade",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.71891,
+"lon": -9.14508,
+"url": "https://sofitel.accor.com/en/hotels/1319.html",
+"mail": "sofitel.lisbon@sofitel.com"
+},
+{
+"n": "Sofitel Algiers Hamma Garden",
+"ville": "Algiers",
+"pays": "DZA",
+"lat": 36.750885,
+"lon": 3.072301,
+"url": "https://sofitel.accor.com/en/hotels/1540.html",
+"mail": "h1540@sofitel.com"
+},
+{
+"n": "Sofitel Legend Metropole Hanoi",
+"ville": "Hanoi",
+"pays": "VNM",
+"lat": 21.025616,
+"lon": 105.856115,
+"url": "https://sofitel.accor.com/en/hotels/1555.html",
+"mail": "metropolehanoi.info@sofitel.com"
+},
+{
+"n": "Sofitel Legend Santa Clara Cartagena",
+"ville": "Cartagena",
+"pays": "COL",
+"lat": 10.428294,
+"lon": -75.547714,
+"url": "https://sofitel.accor.com/en/hotels/1871.html",
+"mail": "reservations.santaclara@sofitel.com"
+},
+{
+"n": "Sofitel Melbourne On Collins",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.813504,
+"lon": 144.973355,
+"url": "https://sofitel.accor.com/en/hotels/1902.html",
+"mail": "H1902@sofitel.com"
+},
+{
+"n": "Sofitel Biarritz Le Miramar Thalassa Sea & Spa",
+"ville": "Biarritz",
+"pays": "FRA",
+"lat": 43.487878,
+"lon": -1.554608,
+"url": "https://sofitel.accor.com/en/hotels/2049.html",
+"mail": "h2049-re@sofitel.com"
+},
+{
+"n": "Sofitel Saigon Plaza",
+"ville": "Ho Chi Minh City",
+"pays": "VNM",
+"lat": 10.784133,
+"lon": 106.702577,
+"url": "https://sofitel.accor.com/en/hotels/2077.html",
+"mail": "H2077@Sofitel.com"
+},
+{
+"n": "Sofitel Beirut Le Gabriel",
+"ville": "Beirut",
+"pays": "LBN",
+"lat": 33.887023,
+"lon": 35.517468,
+"url": "https://sofitel.accor.com/en/hotels/2163.html",
+"mail": "hotel@sofitel-legabriel.com"
+},
+{
+"n": "Sofitel New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.755394,
+"lon": -73.98144,
+"url": "https://sofitel.accor.com/en/hotels/2185.html",
+"mail": "Sofitel.NewYork@Sofitel.com"
+},
+{
+"n": "Sofitel Zhengzhou International",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.763001,
+"lon": 113.686574,
+"url": "https://sofitel.accor.com/en/hotels/2197.html",
+"mail": "h2197-re@sofitel.com"
+},
+{
+"n": "Sofitel Philadelphia at Rittenhouse Square",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.95078,
+"lon": -75.168998,
+"url": "https://sofitel.accor.com/en/hotels/2741.html",
+"mail": "sofitelphiladelphia@sofitel.com"
+},
+{
+"n": "Sofitel Legend The Grand Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.371132,
+"lon": 4.89531,
+"url": "https://sofitel.accor.com/en/hotels/2783.html",
+"mail": "contact.thegrand@sofitel.com"
+},
+{
+"n": "Sofitel Paris Baltimore Tour Eiffel",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.866381,
+"lon": 2.289507,
+"url": "https://sofitel.accor.com/en/hotels/2789.html",
+"mail": "H2789@sofitel.com"
+},
+{
+"n": "Sofitel Essaouira Beach and Spa",
+"ville": "Essaouira",
+"pays": "MAR",
+"lat": 31.508509,
+"lon": -9.765902,
+"url": "https://sofitel.accor.com/en/hotels/2967.html",
+"mail": "h2967@accor.com"
+},
+{
+"n": "Sofitel Chicago Magnificent Mile",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.898383,
+"lon": -87.627573,
+"url": "https://sofitel.accor.com/en/hotels/2993.html",
+"mail": "sofitelchicago@sofitel.com"
+},
+{
+"n": "Sofitel Angkor Phokeethra Golf & Spa Resort",
+"ville": "Siem Reap",
+"pays": "KHM",
+"lat": 13.373838,
+"lon": 103.860358,
+"url": "https://sofitel.accor.com/en/hotels/3123.html",
+"mail": "h3123@sofitel.com"
+},
+{
+"n": "Sofitel London St James",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.50732,
+"lon": -0.132397,
+"url": "https://sofitel.accor.com/en/hotels/3144.html",
+"mail": "Sofitel.LondonStJames@sofitel.com"
+},
+{
+"n": "Sofitel Athens Airport",
+"ville": "Spata",
+"pays": "GRC",
+"lat": 37.937049,
+"lon": 23.945746,
+"url": "https://sofitel.accor.com/en/hotels/3167.html",
+"mail": "H3167@sofitel.com"
+},
+{
+"n": "Sofitel Washington DC Lafayette Square",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.900385,
+"lon": -77.033594,
+"url": "https://sofitel.accor.com/en/hotels/3293.html",
+"mail": "H3293@sofitel.com"
+},
+{
+"n": "Sofitel Warsaw Victoria",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.240074,
+"lon": 21.013284,
+"url": "https://sofitel.accor.com/en/hotels/3378.html",
+"mail": "H3378@sofitel.com"
+},
+{
+"n": "Sofitel Grand Sopot",
+"ville": "Sopot",
+"pays": "POL",
+"lat": 54.447411,
+"lon": 18.568118,
+"url": "https://sofitel.accor.com/en/hotels/3419.html",
+"mail": "hotel.grand@sofitel.com"
+},
+{
+"n": "Sofitel Marrakech Palais Imperial & Spa",
+"ville": "Marrakech",
+"pays": "MAR",
+"lat": 31.62175,
+"lon": -8.002805,
+"url": "https://sofitel.accor.com/en/hotels/3569.html",
+"mail": "H3569@sofitel.com"
+},
+{
+"n": "Sofitel Montreal Golden Mile",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.501112,
+"lon": -73.577306,
+"url": "https://sofitel.accor.com/en/hotels/3646.html",
+"mail": "H3646@sofitel.com"
+},
+{
+"n": "Sofitel Sydney Wentworth",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.865166,
+"lon": 151.211548,
+"url": "https://sofitel.accor.com/en/hotels/3665.html",
+"mail": "h3665@sofitel.com"
+},
+{
+"n": "Sofitel Bangkok Sukhumvit",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.73977,
+"lon": 100.55769,
+"url": "https://sofitel.accor.com/en/hotels/5213.html",
+"mail": "H5213@sofitel.com"
+},
+{
+"n": "Sofitel Agadir Thalassa sea & spa",
+"ville": "Agadir",
+"pays": "MAR",
+"lat": 30.3927,
+"lon": -9.597191,
+"url": "https://sofitel.accor.com/en/hotels/5242.html",
+"mail": "h5242@sofitel.com"
+},
+{
+"n": "Sofitel Brussels Europe",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.837704,
+"lon": 4.381243,
+"url": "https://sofitel.accor.com/en/hotels/5282.html",
+"mail": "H5282@sofitel.com"
+},
+{
+"n": "Sofitel Cairo Nile El Gezirah",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.038811,
+"lon": 31.22426,
+"url": "https://sofitel.accor.com/en/hotels/5307.html",
+"mail": "H5307@sofitel.com"
+},
+{
+"n": "Sofitel Munich Bayerpost",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.139495,
+"lon": 11.55678,
+"url": "https://sofitel.accor.com/en/hotels/5413.html",
+"mail": "h5413@sofitel.com"
+},
+{
+"n": "Sofitel Hangzhou Westlake",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.247898,
+"lon": 120.15695,
+"url": "https://sofitel.accor.com/en/hotels/5554.html",
+"mail": "sofitel@sofitelhangzhou.com.cn"
+},
+{
+"n": "Sofitel Luxembourg Le Grand Ducal",
+"ville": "Luxembourg",
+"pays": "LUX",
+"lat": 49.606109,
+"lon": 6.137766,
+"url": "https://sofitel.accor.com/en/hotels/5555.html",
+"mail": "H5555@sofitel.com"
+},
+{
+"n": "Sofitel Queenstown Hotel and Spa",
+"ville": "Queenstown",
+"pays": "NZL",
+"lat": -45.031318,
+"lon": 168.658901,
+"url": "https://sofitel.accor.com/en/hotels/5688.html",
+"mail": "Reservations@Sofitelqueenstown.com"
+},
+{
+"n": "Sofitel Fiji Resort and Spa",
+"ville": "Denarau Island",
+"pays": "FJI",
+"lat": -17.76905,
+"lon": 177.373613,
+"url": "https://sofitel.accor.com/en/hotels/5706.html",
+"mail": "fiji.reservations@sofitel.com"
+},
+{
+"n": "Sofitel Xian on Renmin Square",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.266643,
+"lon": 108.953095,
+"url": "https://sofitel.accor.com/en/hotels/5949.html",
+"mail": "sofitel@renminsquare.com"
+},
+{
+"n": "Sofitel Al Khobar The Corniche",
+"ville": "Al Khobar",
+"pays": "SAU",
+"lat": 26.277506,
+"lon": 50.219948,
+"url": "https://sofitel.accor.com/en/hotels/5988.html",
+"mail": "sofitel.alkhobar@sofitel.com"
+},
+{
+"n": "Sofitel Brisbane Central",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.465352,
+"lon": 153.026299,
+"url": "https://sofitel.accor.com/en/hotels/5992.html",
+"mail": "sofitel.brisbane@sofitel.com"
+},
+{
+"n": "Sofitel Dubai Jumeirah Beach",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.075315,
+"lon": 55.131415,
+"url": "https://sofitel.accor.com/en/hotels/6146.html",
+"mail": "H6146@sofitel.com"
+},
+{
+"n": "Sofitel Legend Peoples Grand Hotel Xian",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.267067,
+"lon": 108.954106,
+"url": "https://sofitel.accor.com/en/hotels/6156.html",
+"mail": "sofitel@renminsquare.com"
+},
+{
+"n": "Sofitel Nanjing Galaxy Suning",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.069549,
+"lon": 118.767258,
+"url": "https://sofitel.accor.com/en/hotels/6179.html",
+"mail": "resoff@sofitelnanjing.com"
+},
+{
+"n": "Sofitel Krabi Phokeethra Golf & Spa Resort",
+"ville": "Krabi",
+"pays": "THA",
+"lat": 8.063054,
+"lon": 98.746089,
+"url": "https://sofitel.accor.com/en/hotels/6184.html",
+"mail": "H6184-RE@sofitel.com"
+},
+{
+"n": "Sofitel London Gatwick",
+"ville": "Crawley",
+"pays": "GBR",
+"lat": 51.161121,
+"lon": -0.176867,
+"url": "https://sofitel.accor.com/en/hotels/6204.html",
+"mail": "h6204-op@accor.com"
+},
+{
+"n": "Sofitel London Heathrow",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.4735,
+"lon": -0.4915,
+"url": "https://sofitel.accor.com/en/hotels/6214.html",
+"mail": "H6214-re@sofitel.com"
+},
+{
+"n": "Sofitel Guangzhou Sunrich",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.141014,
+"lon": 113.310244,
+"url": "https://sofitel.accor.com/en/hotels/6318.html",
+"mail": "H6318@sofitel.com"
+},
+{
+"n": "Sofitel Mumbai BKC",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.0675,
+"lon": 72.868611,
+"url": "https://sofitel.accor.com/en/hotels/6451.html",
+"mail": "h6451@sofitel.com"
+},
+{
+"n": "Sofitel Macau at Ponte 16",
+"ville": "Macau",
+"pays": "CHN",
+"lat": 22.196944,
+"lon": 113.535833,
+"url": "https://sofitel.accor.com/en/hotels/6480.html",
+"mail": "H6480-FO9@sofitel.com"
+},
+{
+"n": "Sofitel La Reserva Cardales",
+"ville": "Campana",
+"pays": "ARG",
+"lat": -34.273545,
+"lon": -58.898638,
+"url": "https://sofitel.accor.com/en/hotels/6519.html",
+"mail": "sofitellareservacardales@sofitel.com"
+},
+{
+"n": "Sofitel Phnom Penh Phokeethra",
+"ville": "Phnom Penh",
+"pays": "KHM",
+"lat": 11.546306,
+"lon": 104.933521,
+"url": "https://sofitel.accor.com/en/hotels/6526.html",
+"mail": "H6526@Sofitel.com"
+},
+{
+"n": "Sofitel Dubai The Palm",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.14025,
+"lon": 55.13242,
+"url": "https://sofitel.accor.com/en/hotels/6541.html",
+"mail": "H6541-RE@sofitel.com"
+},
+{
+"n": "SO Sofitel Mauritius",
+"ville": "Bel Ombre",
+"pays": "MUS",
+"lat": -20.509883,
+"lon": 57.435022,
+"url": "https://sofitel.accor.com/en/hotels/6707.html",
+"mail": "H6707@sofitel.com"
+},
+{
+"n": "Sofitel Bahrain Zallaq Thalassa sea & spa",
+"ville": "Zallaq",
+"pays": "BHR",
+"lat": 26.052892,
+"lon": 50.484961,
+"url": "https://sofitel.accor.com/en/hotels/6722.html",
+"mail": "H6722@sofitel.com"
+},
+{
+"n": "Sofitel Casablanca Tour Blanche",
+"ville": "Casablanca",
+"pays": "MAR",
+"lat": 33.597748,
+"lon": -7.614201,
+"url": "https://sofitel.accor.com/en/hotels/6811.html",
+"mail": "h6811@sofitel.com"
+},
+{
+"n": "Sofitel Rabat Jardin des Roses",
+"ville": "Rabat",
+"pays": "MAR",
+"lat": 33.990235,
+"lon": -6.837755,
+"url": "https://sofitel.accor.com/en/hotels/6813.html",
+"mail": "H6813@sofitel.com"
+},
+{
+"n": "Sofitel Harbin",
+"ville": "Harbin",
+"pays": "CHN",
+"lat": 45.73853,
+"lon": 126.672841,
+"url": "https://sofitel.accor.com/en/hotels/6824.html",
+"mail": "reservations@sofitelharbin.com"
+},
+{
+"n": "Sofitel Barcelona Skipper",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.385864,
+"lon": 2.194498,
+"url": "https://sofitel.accor.com/en/hotels/7341.html",
+"mail": "H7341@sofitel.com"
+},
+{
+"n": "Sofitel Dubai Downtown",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.20018,
+"lon": 55.26918,
+"url": "https://sofitel.accor.com/en/hotels/7492.html",
+"mail": "H7492@SOFITEL.COM"
+},
+{
+"n": "Sofitel Abu Dhabi Corniche",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.498747,
+"lon": 54.367195,
+"url": "https://sofitel.accor.com/en/hotels/7507.html",
+"mail": "H7507@sofitel.com"
+},
+{
+"n": "Sofitel Montevideo Casino Carrasco and Spa",
+"ville": "Montevideo",
+"pays": "URY",
+"lat": -34.890555,
+"lon": -56.055278,
+"url": "https://sofitel.accor.com/en/hotels/7969.html",
+"mail": "reservations.montevideo@sofitel.com"
+},
+{
+"n": "Sofitel Haikou",
+"ville": "Haikou",
+"pays": "CHN",
+"lat": 20.027316,
+"lon": 110.303933,
+"url": "https://sofitel.accor.com/en/hotels/7970.html",
+"mail": "h7970@sofitel.com"
+},
+{
+"n": "Sofitel Lianyungang Suning",
+"ville": "Lianyungang",
+"pays": "CHN",
+"lat": 34.59826,
+"lon": 119.179308,
+"url": "https://sofitel.accor.com/en/hotels/8102.html",
+"mail": "re1@sofitel-lianyungang.com"
+},
+{
+"n": "Sofitel Frankfurt Opera",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.115941,
+"lon": 8.673665,
+"url": "https://sofitel.accor.com/en/hotels/8159.html",
+"mail": "H8159@sofitel.com"
+},
+{
+"n": "Sofitel Sanya Leeman Resort",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.337163,
+"lon": 109.73666,
+"url": "https://sofitel.accor.com/en/hotels/8167.html",
+"mail": "H8167@SOFITEL.COM"
+},
+{
+"n": "Sofitel Malabo Sipopo Le Golf",
+"ville": "Malabo",
+"pays": "GNQ",
+"lat": 3.762222,
+"lon": 8.898889,
+"url": "https://sofitel.accor.com/en/hotels/8212.html"
+},
+{
+"n": "Sofitel Tamuda Bay Beach and Spa",
+"ville": "M'diq",
+"pays": "MAR",
+"lat": 35.695338,
+"lon": -5.328876,
+"url": "https://sofitel.accor.com/en/hotels/8216.html",
+"mail": "H8216@sofitel.com"
+},
+{
+"n": "Sofitel Kunming",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 25.02537,
+"lon": 102.700021,
+"url": "https://sofitel.accor.com/en/hotels/8529.html"
+},
+{
+"n": "Sofitel Auckland Viaduct Harbour",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.844868,
+"lon": 174.757385,
+"url": "https://sofitel.accor.com/en/hotels/8577.html",
+"mail": "H8577@sofitel.com"
+},
+{
+"n": "Sofitel Foshan",
+"ville": "Foshan",
+"pays": "CHN",
+"lat": 22.948979,
+"lon": 113.083981,
+"url": "https://sofitel.accor.com/en/hotels/8719.html"
+},
+{
+"n": "Sofitel Abidjan Hotel Ivoire",
+"ville": "Abidjan",
+"pays": "CIV",
+"lat": 5.326842,
+"lon": -4.005485,
+"url": "https://sofitel.accor.com/en/hotels/8844.html",
+"mail": "sofitel.abidjan@sofitel.com"
+},
+{
+"n": "Sofitel Guiyang Hunter",
+"ville": "Guiyang",
+"pays": "CHN",
+"lat": 26.578924,
+"lon": 106.715523,
+"url": "https://sofitel.accor.com/en/hotels/8873.html"
+},
+{
+"n": "Sofitel Buenos Aires Recoleta",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.5894,
+"lon": -58.38398,
+"url": "https://sofitel.accor.com/en/hotels/8932.html",
+"mail": "reservas@sofitel.com"
+},
+{
+"n": "Sofitel Rio de Janeiro Ipanema",
+"ville": "Rio de Janeiro",
+"pays": "BRA",
+"lat": -22.9863,
+"lon": -43.20726,
+"url": "https://sofitel.accor.com/en/hotels/8941.html",
+"mail": "reservationrioipanema@sofitel.com"
+},
+{
+"n": "Sofitel Riyadh Hotel & Convention Centre",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.706003,
+"lon": 46.654633,
+"url": "https://sofitel.accor.com/en/hotels/9029.html",
+"mail": "h9029-re@sofitel.com"
+},
+{
+"n": "Sofitel Wellington",
+"ville": "Wellington",
+"pays": "NZL",
+"lat": -41.279693,
+"lon": 174.774617,
+"url": "https://sofitel.accor.com/en/hotels/9051.html",
+"mail": "h9051@sofitel.com"
+},
+{
+"n": "Sofitel Bali Nusa Dua Beach Resort",
+"ville": "Nusa Dua",
+"pays": "IDN",
+"lat": -8.791556,
+"lon": 115.230317,
+"url": "https://sofitel.accor.com/en/hotels/9078.html",
+"mail": "SOFITEL.BaliNusaDua.Reservation@sofitel.com"
+},
+{
+"n": "Sofitel Legend Casco Viejo - Panama City",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.9516,
+"lon": -79.53212,
+"url": "https://sofitel.accor.com/en/hotels/9156.html",
+"mail": "info.legendpanama@sofitel.com"
+},
+{
+"n": "Sofitel Singapore Sentosa",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.24517,
+"lon": 103.827905,
+"url": "https://sofitel.accor.com/en/hotels/9474.html",
+"mail": "h9474@sofitel.com"
+},
+{
+"n": "Sofitel Xining",
+"ville": "Xining",
+"pays": "CHN",
+"lat": 36.643381,
+"lon": 101.71761,
+"url": "https://sofitel.accor.com/en/hotels/9567.html",
+"mail": "H9567-GR@SOFITELXINING.COM"
+},
+{
+"n": "Sofitel Mexico City Reforma",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.428535,
+"lon": -99.16593,
+"url": "https://sofitel.accor.com/en/hotels/9615.html",
+"mail": "H9615@sofitel.com"
+},
+{
+"n": "Sofitel Luang Prabang",
+"ville": "Luang Prabang",
+"pays": "LAO",
+"lat": 19.881499,
+"lon": 102.135347,
+"url": "https://sofitel.accor.com/en/hotels/9669.html",
+"mail": "H9669-RE@sofitel.com",
+"e": "reouverture",
+"a": 2027
+},
+{
+"n": "Sofitel Sydney Darling Harbour",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.872908,
+"lon": 151.198704,
+"url": "https://sofitel.accor.com/en/hotels/9729.html",
+"mail": "h9729@sofitel.com"
+},
+{
+"n": "Sofitel Shanghai Hongqiao",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.202298,
+"lon": 121.301593,
+"url": "https://sofitel.accor.com/en/hotels/9933.html",
+"mail": "H9933-RE@sofitel.com"
+},
+{
+"n": "Sofitel Le Scribe Paris Opéra",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.870426,
+"lon": 2.329937,
+"url": "https://sofitel.accor.com/en/hotels/0663.html",
+"mail": "reservations.scribe@sofitel.com"
+},
+{
+"n": "Sofitel Bogota Victoria Regia",
+"ville": "Bogota",
+"pays": "COL",
+"lat": 4.669983,
+"lon": -74.053158,
+"url": "https://sofitel.accor.com/en/hotels/0561.html",
+"mail": "reservas.bogota@sofitel.com"
+},
+{
+"n": "Sofitel Dubai The Obelisk",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.23115,
+"lon": 55.318746,
+"url": "https://sofitel.accor.com/en/hotels/B197.html",
+"mail": "DubaiTheObelisk@Sofitel.com"
+},
+{
+"n": "Sofitel Kia Ora Moorea Beach Resort",
+"ville": "Moorea",
+"pays": "PYF",
+"lat": -17.501289,
+"lon": -149.764378,
+"url": "https://sofitel.accor.com/en/hotels/0566.html",
+"mail": "H0566@sofitel.com"
+},
+{
+"n": "Sofitel Ambassador Seoul Hotel & Serviced Residences",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.514062,
+"lon": 127.106743,
+"url": "https://sofitel.accor.com/en/hotels/B220.html",
+"mail": "sofitel.seoul@sofitel.com"
+},
+{
+"n": "Sofitel Golfe d'Ajaccio Thalassa sea & spa",
+"ville": "Porticcio",
+"pays": "FRA",
+"lat": 41.883589,
+"lon": 8.780501,
+"url": "https://sofitel.accor.com/en/hotels/0587.html",
+"mail": "Reception.Ajaccio@sofitel.com"
+},
+{
+"n": "Sofitel Istanbul Taksim",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.036028,
+"lon": 28.985102,
+"url": "https://sofitel.accor.com/en/hotels/B656.html",
+"mail": "HB656@accor.com"
+},
+{
+"n": "Sofitel Singapore City Centre",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.276794,
+"lon": 103.844815,
+"url": "https://sofitel.accor.com/en/hotels/A152.html",
+"mail": "HA152@SOFITEL.COM"
+},
+{
+"n": "Sofitel Barú Cartagena",
+"ville": "Cartagena",
+"pays": "COL",
+"lat": 10.2557017948,
+"lon": -75.6072289609,
+"url": "https://sofitel.accor.com/en/hotels/B0P5.html",
+"mail": "reservations.baru@sofitel.com"
+},
+{
+"n": "Sofitel Adelaide",
+"ville": "Adelaide",
+"pays": "AUS",
+"lat": -34.9242253,
+"lon": 138.5956574,
+"url": "https://sofitel.accor.com/en/hotels/A014.html",
+"mail": "ha014@sofitel.com"
+},
+{
+"n": "Sofitel Gold Coast Broadbeach",
+"ville": "Broadbeach",
+"pays": "AUS",
+"lat": -28.029367,
+"lon": 153.431579,
+"url": "https://sofitel.accor.com/en/hotels/0454.html",
+"mail": "H0454-FO@sofitel.com"
+},
+{
+"n": "Sofitel Marseille Vieux Port",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.292332,
+"lon": 5.361028,
+"url": "https://sofitel.accor.com/en/hotels/0542.html",
+"mail": "sofitel.marseille@sofitel.com"
+},
+{
+"n": "Sofitel Los Angeles at Beverly Hills",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.076123,
+"lon": -118.377845,
+"url": "https://sofitel.accor.com/en/hotels/0937.html",
+"mail": "sofitel.losangeles@sofitel.com"
+},
+{
+"n": "Sofitel Quiberon Thalassa sea & spa",
+"ville": "Quiberon",
+"pays": "FRA",
+"lat": 47.47407,
+"lon": -3.103509,
+"url": "https://sofitel.accor.com/en/hotels/0557.html",
+"mail": "H0557@sofitel.com"
+},
+{
+"n": "Sofitel Strasbourg Grande Île",
+"ville": "Strasbourg",
+"pays": "FRA",
+"lat": 48.585184,
+"lon": 7.746356,
+"url": "https://sofitel.accor.com/en/hotels/0568.html",
+"mail": "H0568@sofitel.com"
+},
+{
+"n": "Sofitel Kuala Lumpur Damansara",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.14675,
+"lon": 101.661444,
+"url": "https://sofitel.accor.com/en/hotels/A123.html",
+"mail": "HA123@SOFITEL.COM"
+},
+{
+"n": "Sofitel Lyon Bellecour",
+"ville": "Lyon",
+"pays": "FRA",
+"lat": 45.754188,
+"lon": 4.834351,
+"url": "https://sofitel.accor.com/en/hotels/0553.html",
+"mail": "H0553@sofitel.com"
+},
+{
+"n": "Sofitel Cotonou Marina Hotel & Spa",
+"ville": "Cotonou",
+"pays": "BEN",
+"lat": 6.351063,
+"lon": 2.3934,
+"url": "https://sofitel.accor.com/en/hotels/B845.html",
+"mail": "HB845@sofitel.com"
+},
+{
+"n": "Sofitel Shahd Al Madinah",
+"ville": "Medina",
+"pays": "SAU",
+"lat": 24.4720979,
+"lon": 39.611539,
+"url": "https://sofitel.accor.com/en/hotels/B9X5.html",
+"mail": "HB9X5-RE@sofitel.com"
+},
+{
+"n": "Sofitel Agadir Royal Bay Resort",
+"ville": "Agadir",
+"pays": "MAR",
+"lat": 30.3931344,
+"lon": -9.596515,
+"url": "https://sofitel.accor.com/en/hotels/B826.html",
+"mail": "HB826-RE@sofitel.com"
+},
+{
+"n": "Sofitel Beijing Central",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.904896,
+"lon": 116.430525,
+"url": "https://sofitel.accor.com/en/hotels/B628.html",
+"mail": "gsc.beijing@sofitel-beijing-central.com"
+},
+{
+"n": "Sofitel Hangzhou Yingguan",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.207316,
+"lon": 120.245461,
+"url": "https://sofitel.accor.com/en/hotels/B733.html",
+"mail": "HB733@SOFITEL.COM"
+},
+{
+"n": "Sofitel Xiong An",
+"ville": "Xiong'an",
+"pays": "CHN",
+"lat": 39.061089,
+"lon": 115.913716,
+"url": "https://sofitel.accor.com/en/hotels/B8Y3.html",
+"mail": "HB8Y3@SOFITEL.COM"
+},
+{
+"n": "Sofitel Cairo Downtown Nile",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.06577,
+"lon": 31.22775,
+"url": "https://sofitel.accor.com/en/hotels/C3J2.html",
+"mail": "HC3J2@sofitel.com"
+},
+{
+"n": "Sofitel Ras Al Khaimah Al Hamra Beach Resort",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.68961,
+"lon": 55.77489,
+"url": "https://sofitel.accor.com/en/hotels/B9F8.html",
+"mail": "HB9F8-RE@sofitel.com"
+},
+{
+"n": "Sofitel Shanghai North Bund",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.261952,
+"lon": 121.493164,
+"url": "https://sofitel.accor.com/en/hotels/B9G8.html",
+"mail": "northbund.shanghai@sofitel.com"
+},
+{
+"n": "Sofitel Changzhou Hi-Tech District",
+"ville": "Changzhou",
+"pays": "CHN",
+"lat": 31.862199,
+"lon": 119.951214,
+"url": "https://sofitel.accor.com/en/hotels/C3B5.html",
+"mail": "reservation@sofitel-changzhou.com"
+},
+{
+"n": "Sofitel Jabal Omar Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.41939,
+"lon": 39.82133,
+"url": "https://sofitel.accor.com/en/hotels/C5S5.html",
+"mail": "HC5S5-RE@SOFITEL.COM"
+},
+{
+"n": "Sofitel Fiji Vatu Talei Resort",
+"ville": "Denarau Island",
+"pays": "FJI",
+"lat": -17.770291,
+"lon": 177.372477,
+"url": "https://sofitel.accor.com/en/hotels/C7C5.html",
+"mail": "reservations@sofitel-vatutalei.com"
+}
+]
+}
