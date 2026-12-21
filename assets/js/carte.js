@@ -210,6 +210,16 @@
       sombre: PALETTE_SOMBRE,
     },
 
+    /* Le nombre d'avions de combat (Wikipédia, d'après Flight Global). Comme
+       la population, une simple taille : plus il y en a, plus c'est vert.
+       De zéro (Cuba) à quelques milliers (États-Unis).                      */
+    "avions-de-combat": {
+      ecart: "ratio",
+      tranches: [10, 50, 100, 200, 500, 1000],
+      clair: PALETTE_CLAIR,
+      sombre: PALETTE_SOMBRE,
+    },
+
     /* La population n'a ni « bon » ni « mauvais » côté : personne ne dira
        qu'un pays peuplé va mieux qu'un pays peu peuplé. La palette ne sert
        donc ici qu'à mesurer une taille, du plus petit (rouge sombre) au plus
@@ -846,6 +856,16 @@
      Cette fabrication est séparée de l'ouverture de la bulle, parce qu'elle
      sert deux fois : au clic, et à chaque fois qu'on bouge le curseur des
      années — la bulle reste alors en place et son texte seul est réécrit. */
+  /* Le chiffre de demain entre parenthèses, derrière celui d'aujourd'hui :
+     « 331 (430) ». Seule la carte des avions de combat en a un (« futur »
+     dans son fichier) : le nombre une fois les livraisons et les retraits
+     prévus terminés. */
+  function avecFutur(iso, texte) {
+    var futur = donneesBase && donneesBase.futur;
+    if (!futur || typeof futur[iso] !== "number") return texte;
+    return texte.trim() + " (" + valeurLisible(futur[iso], donnees).trim() + ")";
+  }
+
   function contenuInfobulle(iso) {
     var ligne = ligneDuClassement(iso);
     var nom = nomsParIso[iso] || iso;
@@ -873,7 +893,7 @@
       if (ligne.territoire) detail += " · " + t("territoire");
       contenu +=
         '<div class="popup__valeur nombre">' +
-        echapper(valeurLisible(ligne.valeur, donnees)) +
+        echapper(avecFutur(iso, valeurLisible(ligne.valeur, donnees))) +
         "</div>" +
         '<div class="popup__detail">' + echapper(detail) + "</div>";
       /* Un chiffre qui ne vient pas du FMI (le Venezuela, par exemple) : on
@@ -1212,7 +1232,7 @@
 
       var affichage = "—";
       if (reference !== null) affichage = ecartLisible(ecart);
-      else if (!sansChiffre) affichage = valeurLisible(element.valeur, donnees);
+      else if (!sansChiffre) affichage = avecFutur(element.iso, valeurLisible(element.valeur, donnees));
 
       morceaux.push(
         '<li data-iso="' + element.iso + '"' +
@@ -1494,7 +1514,11 @@
       '<div class="legende__unite">' + echapper(unite) + "</div>" +
       '<div class="legende__barre">' + cases + "</div>" +
       '<div class="legende__valeurs nombre"><span></span>' + reperes + "<span></span></div>" +
-      '<div class="legende__nd"><i></i>' + t("non_disponible") + "</div>";
+      '<div class="legende__nd"><i></i>' + t("non_disponible") + "</div>" +
+      (donneesBase && donneesBase.note_futur && !comparaison
+        ? '<div class="legende__unite" style="margin-top:8px">' +
+          echapper(donneesBase.note_futur[langue] || donneesBase.note_futur.fr) + "</div>"
+        : "");
   }
 
   /* --- 8. La comparaison ---------------------------------------------------
@@ -1757,6 +1781,15 @@
     if (!curseur) return;
 
     var annees = donnees.annees;
+
+    /* Une carte d'une seule année (les avions de combat) : pas de curseur à
+       faire glisser, on ne garde que l'année affichée. */
+    var bornes = document.querySelector(".annees__bornes");
+    if (annees.length < 2) {
+      curseur.style.display = "none";
+      if (bornes) bornes.style.display = "none";
+    }
+
     curseur.min = annees[0];
     curseur.max = annees[annees.length - 1];
     curseur.step = 1;

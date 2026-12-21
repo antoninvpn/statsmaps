@@ -100,6 +100,7 @@ CARTES = [
     ("entreprises",             "🏢", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
+    ("avions-de-combat",        "🛩️", None,               None,      True),
 ]
 
 # Une carte peut n'exister QUE DANS CERTAINES LANGUES, le temps d'être
@@ -166,7 +167,8 @@ CATEGORIES = [
     # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord.
     ("voyage", "🧳", ["hotels", "lignes-aeriennes"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
-    ("armee", "🛡️", []),
+    # Armée : ouverte le 22/12/2026 avec les avions de combat (Antonin).
+    ("armee", "🛡️", ["avions-de-combat"]),
 ]
 
 # Le menu du haut ne montre JAMAIS tout le site à la fois : il montre le niveau
@@ -325,8 +327,11 @@ LANGUES.append({
             "intro": "Les dirigeants du monde et ceux de leurs régions, leur visage à l’intérieur de leur territoire.",
         },
         "armee": {
+            "slug": "armee",
             "nom": "Armée",
             "texte": "Effectifs, budgets et matériels militaires.",
+            "h1": "Les armées du monde, en cartes.",
+            "intro": "Le nombre d’avions de combat de chaque pays : chasseurs, avions multirôles et d’attaque en service.",
         },
     },
     "cartes": {
@@ -394,6 +399,15 @@ LANGUES.append({
             "par": "population",
             "nav": "Population", "nav_court": "Population",
             "texte": "Le nombre d’habitants de chaque pays, en millions.",
+        },
+        "avions-de-combat": {
+            "slug": "avions-de-combat",
+            "nom": "Avions de combat",
+            "par": "nombre d’avions de combat",
+            "nav": "Avions de combat", "nav_court": "Avions",
+            "texte": "Le nombre de chasseurs, d’avions multirôles et d’attaque en service dans chaque pays.",
+            # Pas des données du FMI : sa propre description.
+            "description": "Le nombre d’avions de combat par pays : chasseurs, avions multirôles et d’attaque en service dans l’armée de l’air et la marine, d’après Wikipédia et le World Air Forces de Flight Global. Classement mondial.",
         },
         # La carte des métros ne parle pas de pays mais de villes : ni le titre
         # type (« …, par pays »), ni la description type (« 197 pays, de 1980 à
@@ -517,8 +531,11 @@ LANGUES.append({
             "intro": "The world's leaders and those of their regions, their faces inside their territory.",
         },
         "armee": {
+            "slug": "military",
             "nom": "Military",
             "texte": "Troop numbers, budgets and equipment.",
+            "h1": "The world's armed forces, in maps.",
+            "intro": "How many combat aircraft each country has: fighters, multirole and attack aircraft in service.",
         },
     },
     "cartes": {
@@ -585,6 +602,14 @@ LANGUES.append({
             "par": "population",
             "nav": "Population", "nav_court": "Population",
             "texte": "How many people live in each country, in millions.",
+        },
+        "avions-de-combat": {
+            "slug": "combat-aircraft",
+            "nom": "Combat aircraft",
+            "par": "number of combat aircraft",
+            "nav": "Combat aircraft", "nav_court": "Aircraft",
+            "texte": "How many fighters, multirole and attack aircraft each country has in service.",
+            "description": "The number of combat aircraft in each country: fighters, multirole and attack aircraft in service with the air force and navy, from Wikipedia and Flight Global’s World Air Forces. World ranking.",
         },
         "lignes-aeriennes": {
             "slug": "airline-routes",

@@ -86,6 +86,20 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/armee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/armee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/military/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/armee/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/military/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/armee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/military/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/armee/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/pib-nominal/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/pib-nominal/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/gdp/"/>
@@ -293,6 +307,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/dirigeants-regions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/regional-leaders/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/dirigeants-regions/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/avions-de-combat/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/avions-de-combat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/combat-aircraft/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/avions-de-combat/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/combat-aircraft/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/avions-de-combat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/combat-aircraft/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/avions-de-combat/"/>
     <priority>0.8</priority>
   </url>
 </urlset>
