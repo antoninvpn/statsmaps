@@ -1,0 +1,976 @@
+{
+"source": "all.accor.com (plan du site des fiches hôtels, 5 972 fiches dont le titre a été lu, 21/12/2026) : 109 hotelF1, tous en France ; marque, position et e-mail tirés de la fiche de chaque hôtel, commune d'après la position (geo.api.gouv.fr). Pas d'années (beaucoup sont d'anciens Formule 1).",
+"hotels": [
+{
+"n": "hotelF1 Saint Nazaire la Baule",
+"ville": "Trignac",
+"pays": "FRA",
+"lat": 47.292309,
+"lon": -2.21026,
+"url": "https://all.accor.com/hotel/2223/index.fr.shtml",
+"mail": "h2223@accor.com"
+},
+{
+"n": "hotelF1 Beauvais",
+"ville": "Beauvais",
+"pays": "FRA",
+"lat": 49.410301,
+"lon": 2.112363,
+"url": "https://all.accor.com/hotel/2225/index.fr.shtml",
+"mail": "h2225@accor.com"
+},
+{
+"n": "hotelF1 Toulouse Ramonville",
+"ville": "Ramonville-Saint-Agne",
+"pays": "FRA",
+"lat": 43.554138,
+"lon": 1.482707,
+"url": "https://all.accor.com/hotel/2228/index.fr.shtml",
+"mail": "h2228@accor.com"
+},
+{
+"n": "hotelF1 Lyon Saint Priest",
+"ville": "Saint-Priest",
+"pays": "FRA",
+"lat": 45.7056,
+"lon": 4.913495,
+"url": "https://all.accor.com/hotel/2232/index.fr.shtml",
+"mail": "h2232@accor.com"
+},
+{
+"n": "hotelF1 Laval",
+"ville": "Changé",
+"pays": "FRA",
+"lat": 48.089817,
+"lon": -0.748212,
+"url": "https://all.accor.com/hotel/2233/index.fr.shtml",
+"mail": "h2233@accor.com"
+},
+{
+"n": "hotelF1 Nancy Sud",
+"ville": "Houdemont",
+"pays": "FRA",
+"lat": 48.639353,
+"lon": 6.183683,
+"url": "https://all.accor.com/hotel/2243/index.fr.shtml",
+"mail": "h2243@accor.com"
+},
+{
+"n": "hotelF1 Poitiers Nord Futuroscope",
+"ville": "Chasseneuil-du-Poitou",
+"pays": "FRA",
+"lat": 46.650042,
+"lon": 0.364529,
+"url": "https://all.accor.com/hotel/2245/index.fr.shtml",
+"mail": "h2245@accor.com"
+},
+{
+"n": "hotelF1 Bordeaux Nord Lormont",
+"ville": "Lormont",
+"pays": "FRA",
+"lat": 44.881022,
+"lon": -0.514405,
+"url": "https://all.accor.com/hotel/2254/index.fr.shtml",
+"mail": "h2254@accor.com"
+},
+{
+"n": "hotelF1 Lyon Sud Oullins",
+"ville": "Oullins-Pierre-Bénite",
+"pays": "FRA",
+"lat": 45.715305,
+"lon": 4.820193,
+"url": "https://all.accor.com/hotel/2255/index.fr.shtml",
+"mail": "h2255@accor.com"
+},
+{
+"n": "hotelF1 Geneve Ferney Airport",
+"ville": "Ferney-Voltaire",
+"pays": "FRA",
+"lat": 46.247879,
+"lon": 6.094301,
+"url": "https://all.accor.com/hotel/2257/index.fr.shtml",
+"mail": "h2257@accor.com"
+},
+{
+"n": "hotelF1 Les Ulis Courtaboeuf",
+"ville": "Les Ulis",
+"pays": "FRA",
+"lat": 48.679799,
+"lon": 2.198693,
+"url": "https://all.accor.com/hotel/2259/index.fr.shtml",
+"mail": "h2259@accor.com"
+},
+{
+"n": "hotelF1 Nantes East La Beaujoire",
+"ville": "Nantes",
+"pays": "FRA",
+"lat": 47.246494,
+"lon": -1.501916,
+"url": "https://all.accor.com/hotel/2260/index.fr.shtml",
+"mail": "h2260@accor.com"
+},
+{
+"n": "hotelF1 Lille Métropole (Mons Sarts metro)",
+"ville": "Mons-en-Barœul",
+"pays": "FRA",
+"lat": 50.644682,
+"lon": 3.097416,
+"url": "https://all.accor.com/hotel/2262/index.fr.shtml",
+"mail": "h2262@accor.com"
+},
+{
+"n": "hotelF1 Marseille Plan de Campagne N°1",
+"ville": "Les Pennes-Mirabeau",
+"pays": "FRA",
+"lat": 43.418047,
+"lon": 5.36489,
+"url": "https://all.accor.com/hotel/2264/index.fr.shtml",
+"mail": "h2264@accor.com"
+},
+{
+"n": "hotelF1 AVIGNON N",
+"ville": "Sorgues",
+"pays": "FRA",
+"lat": 43.984879,
+"lon": 4.88853,
+"url": "https://all.accor.com/hotel/2265/index.fr.shtml",
+"mail": "h2265@accor.com"
+},
+{
+"n": "hotelF1 Besançon Micropolis",
+"ville": "Besançon",
+"pays": "FRA",
+"lat": 47.217701,
+"lon": 5.981574,
+"url": "https://all.accor.com/hotel/2266/index.fr.shtml",
+"mail": "h2266@accor.com"
+},
+{
+"n": "hotelF1 Merlebach Saarbruck",
+"ville": "Freyming-Merlebach",
+"pays": "FRA",
+"lat": 49.146301,
+"lon": 6.822057,
+"url": "https://all.accor.com/hotel/2269/index.fr.shtml",
+"mail": "h2269@accor.com"
+},
+{
+"n": "hotelF1 Nîmes Ouest",
+"ville": "Nîmes",
+"pays": "FRA",
+"lat": 43.815334,
+"lon": 4.344052,
+"url": "https://all.accor.com/hotel/2270/index.fr.shtml",
+"mail": "h2270@accor.com"
+},
+{
+"n": "hotelF1 La Rochelle Angoulins",
+"ville": "Angoulins",
+"pays": "FRA",
+"lat": 46.109049,
+"lon": -1.1011,
+"url": "https://all.accor.com/hotel/2273/index.fr.shtml",
+"mail": "h2273@accor.com"
+},
+{
+"n": "hotelF1 Rungis Orly",
+"ville": "Rungis",
+"pays": "FRA",
+"lat": 48.755668,
+"lon": 2.349353,
+"url": "https://all.accor.com/hotel/2274/index.fr.shtml",
+"mail": "h2274@accor.com"
+},
+{
+"n": "hotelF1 Toulon Est La Valette",
+"ville": "La Valette-du-Var",
+"pays": "FRA",
+"lat": 43.14006,
+"lon": 6.004908,
+"url": "https://all.accor.com/hotel/2277/index.fr.shtml",
+"mail": "h2277@accor.com"
+},
+{
+"n": "hotelF1 St Witz A1 Paris Nord",
+"ville": "Saint-Witz",
+"pays": "FRA",
+"lat": 49.088863,
+"lon": 2.55394,
+"url": "https://all.accor.com/hotel/2278/index.fr.shtml",
+"mail": "h2278@accor.com"
+},
+{
+"n": "hotelF1 Annecy",
+"ville": "Argonay",
+"pays": "FRA",
+"lat": 45.942365,
+"lon": 6.133112,
+"url": "https://all.accor.com/hotel/2281/index.fr.shtml"
+},
+{
+"n": "hotelF1 Chartres",
+"ville": "Le Coudray",
+"pays": "FRA",
+"lat": 48.428218,
+"lon": 1.512444,
+"url": "https://all.accor.com/hotel/2283/index.fr.shtml",
+"mail": "h2283@accor.com"
+},
+{
+"n": "hotelF1 Chambéry Nord",
+"ville": "Chambéry",
+"pays": "FRA",
+"lat": 45.595068,
+"lon": 5.889227,
+"url": "https://all.accor.com/hotel/2285/index.fr.shtml",
+"mail": "h2285@accor.com"
+},
+{
+"n": "hotelF1 Clermont-Ferrand East",
+"ville": "Clermont-Ferrand",
+"pays": "FRA",
+"lat": 45.785555,
+"lon": 3.140278,
+"url": "https://all.accor.com/hotel/2286/index.fr.shtml",
+"mail": "h2286@accor.com"
+},
+{
+"n": "hotelF1 Paris Saint-Denis Université",
+"ville": "Saint-Denis",
+"pays": "FRA",
+"lat": 48.938346,
+"lon": 2.368521,
+"url": "https://all.accor.com/hotel/2287/index.fr.shtml",
+"mail": "h2287@accor.com"
+},
+{
+"n": "hotelF1 Lille Englos",
+"ville": "Ennetières-en-Weppes",
+"pays": "FRA",
+"lat": 50.635804,
+"lon": 2.966435,
+"url": "https://all.accor.com/hotel/2288/index.fr.shtml",
+"mail": "h2288@accor.com"
+},
+{
+"n": "hotelF1 Epinal Nord",
+"ville": "Chavelot",
+"pays": "FRA",
+"lat": 48.22237,
+"lon": 6.431222,
+"url": "https://all.accor.com/hotel/2289/index.fr.shtml",
+"mail": "h2289@accor.com"
+},
+{
+"n": "hotelF1 Angoulême",
+"ville": "Champniers",
+"pays": "FRA",
+"lat": 45.69425,
+"lon": 0.178227,
+"url": "https://all.accor.com/hotel/2290/index.fr.shtml",
+"mail": "h2290@accor.com"
+},
+{
+"n": "hotelF1 Grenoble University",
+"ville": "Gières",
+"pays": "FRA",
+"lat": 45.186983,
+"lon": 5.778884,
+"url": "https://all.accor.com/hotel/2291/index.fr.shtml",
+"mail": "h2291@accor.com"
+},
+{
+"n": "hotelF1 Saint Malo",
+"ville": "Saint-Malo",
+"pays": "FRA",
+"lat": 48.621051,
+"lon": -1.986624,
+"url": "https://all.accor.com/hotel/2295/index.fr.shtml",
+"mail": "h2295@accor.com"
+},
+{
+"n": "hotelF1 Toulouse Airport",
+"ville": "Blagnac",
+"pays": "FRA",
+"lat": 43.62593,
+"lon": 1.382754,
+"url": "https://all.accor.com/hotel/2296/index.fr.shtml",
+"mail": "h2296@accor.com"
+},
+{
+"n": "hotelF1 Lille Villeneuve d'Ascq",
+"ville": "Villeneuve-d'Ascq",
+"pays": "FRA",
+"lat": 50.642471,
+"lon": 3.143328,
+"url": "https://all.accor.com/hotel/2299/index.fr.shtml",
+"mail": "h2299@accor.com"
+},
+{
+"n": "hotelF1 Antibes Sophia Antipolis",
+"ville": "Vallauris",
+"pays": "FRA",
+"lat": 43.602926,
+"lon": 7.063458,
+"url": "https://all.accor.com/hotel/2303/index.fr.shtml",
+"mail": "h2303@accor.com"
+},
+{
+"n": "hotelF1 Vesoul",
+"ville": "Vesoul",
+"pays": "FRA",
+"lat": 47.630203,
+"lon": 6.139297,
+"url": "https://all.accor.com/hotel/2304/index.fr.shtml",
+"mail": "h2304@accor.com"
+},
+{
+"n": "hotelF1 Lyon Gerland Vénissieux",
+"ville": "Vénissieux",
+"pays": "FRA",
+"lat": 45.722472,
+"lon": 4.872686,
+"url": "https://all.accor.com/hotel/2306/index.fr.shtml",
+"mail": "h2306@accor.com"
+},
+{
+"n": "hotelF1 Avignon Centre Courtine gare TGV",
+"ville": "Avignon",
+"pays": "FRA",
+"lat": 43.929032,
+"lon": 4.788189,
+"url": "https://all.accor.com/hotel/2309/index.fr.shtml",
+"mail": "h2309@accor.com"
+},
+{
+"n": "hotelF1 Amiens Est",
+"ville": "Glisy",
+"pays": "FRA",
+"lat": 49.865635,
+"lon": 2.372536,
+"url": "https://all.accor.com/hotel/2310/index.fr.shtml",
+"mail": "h2310@accor.com"
+},
+{
+"n": "hotelF1 Rennes Sud Est Chantepie",
+"ville": "Chantepie",
+"pays": "FRA",
+"lat": 48.097949,
+"lon": -1.623922,
+"url": "https://all.accor.com/hotel/2312/index.fr.shtml",
+"mail": "h2312@accor.com"
+},
+{
+"n": "hotelF1 Limoges",
+"ville": "Limoges",
+"pays": "FRA",
+"lat": 45.889128,
+"lon": 1.290863,
+"url": "https://all.accor.com/hotel/2316/index.fr.shtml",
+"mail": "h2316@accor.com"
+},
+{
+"n": "hotelF1 Lorient",
+"ville": "Caudan",
+"pays": "FRA",
+"lat": 47.788093,
+"lon": -3.3314,
+"url": "https://all.accor.com/hotel/2318/index.fr.shtml",
+"mail": "h2318@accor.com"
+},
+{
+"n": "hotelF1 Montpellier South",
+"ville": "Lattes",
+"pays": "FRA",
+"lat": 43.586723,
+"lon": 3.896053,
+"url": "https://all.accor.com/hotel/2319/index.fr.shtml",
+"mail": "h2319@accor.com"
+},
+{
+"n": "hotelF1 Metz Centre Devant les Ponts",
+"ville": "Metz",
+"pays": "FRA",
+"lat": 49.129227,
+"lon": 6.161357,
+"url": "https://all.accor.com/hotel/2320/index.fr.shtml",
+"mail": "h2320@accor.com"
+},
+{
+"n": "hotelF1 Orange Centre Echangeur A7 A9",
+"ville": "Orange",
+"pays": "FRA",
+"lat": 44.138821,
+"lon": 4.793517,
+"url": "https://all.accor.com/hotel/2322/index.fr.shtml",
+"mail": "h2322@accor.com"
+},
+{
+"n": "hotelF1 Rouen Zenith Parc Expo",
+"ville": "Saint-Étienne-du-Rouvray",
+"pays": "FRA",
+"lat": 49.400305,
+"lon": 1.064278,
+"url": "https://all.accor.com/hotel/2324/index.fr.shtml",
+"mail": "h2324@accor.com"
+},
+{
+"n": "hotelF1 Mulhouse Bâle Aéroport",
+"ville": "Saint-Louis",
+"pays": "FRA",
+"lat": 47.606947,
+"lon": 7.529356,
+"url": "https://all.accor.com/hotel/2326/index.fr.shtml",
+"mail": "h2326@accor.com"
+},
+{
+"n": "hotelF1 Saverne Monswiller",
+"ville": "Monswiller",
+"pays": "FRA",
+"lat": 48.751492,
+"lon": 7.384615,
+"url": "https://all.accor.com/hotel/2327/index.fr.shtml",
+"mail": "h2327@accor.com"
+},
+{
+"n": "hotelF1 Bayonne",
+"ville": "Bayonne",
+"pays": "FRA",
+"lat": 43.489646,
+"lon": -1.450957,
+"url": "https://all.accor.com/hotel/2329/index.fr.shtml",
+"mail": "h2329-re@accor.com"
+},
+{
+"n": "hotelF1 Le Havre Est - Gonfreville",
+"ville": "Gonfreville-l'Orcher",
+"pays": "FRA",
+"lat": 49.509791,
+"lon": 0.229285,
+"url": "https://all.accor.com/hotel/2331/index.fr.shtml",
+"mail": "h2331@accor.com"
+},
+{
+"n": "hotelF1 Cholet",
+"ville": "Cholet",
+"pays": "FRA",
+"lat": 47.070868,
+"lon": -0.845184,
+"url": "https://all.accor.com/hotel/2336/index.fr.shtml",
+"mail": "h2336@accor.com"
+},
+{
+"n": "hotelF1 Dole Jura",
+"ville": "Dole",
+"pays": "FRA",
+"lat": 47.109501,
+"lon": 5.501414,
+"url": "https://all.accor.com/hotel/2340/index.fr.shtml",
+"mail": "h2340@accor.com"
+},
+{
+"n": "hotelF1 Paris Villemomble",
+"ville": "Villemomble",
+"pays": "FRA",
+"lat": 48.879139,
+"lon": 2.50029,
+"url": "https://all.accor.com/hotel/2354/index.fr.shtml",
+"mail": "h2354@accor.com"
+},
+{
+"n": "hotelF1 Saint Lo",
+"ville": "Saint-Lô",
+"pays": "FRA",
+"lat": 49.102687,
+"lon": -1.071758,
+"url": "https://all.accor.com/hotel/2361/index.fr.shtml",
+"mail": "h2361@accor.com"
+},
+{
+"n": "hotelF1 Mulhouse Centre Ouest",
+"ville": "Mulhouse",
+"pays": "FRA",
+"lat": 47.756126,
+"lon": 7.317062,
+"url": "https://all.accor.com/hotel/2365/index.fr.shtml",
+"mail": "h2365-re@accor.com"
+},
+{
+"n": "hotelF1 Toulouse L'Union",
+"ville": "L'Union",
+"pays": "FRA",
+"lat": 43.643825,
+"lon": 1.47499,
+"url": "https://all.accor.com/hotel/2367/index.fr.shtml",
+"mail": "h2367@accor.com"
+},
+{
+"n": "hotelF1 Marseille Provence",
+"ville": "Les Pennes-Mirabeau",
+"pays": "FRA",
+"lat": 43.414026,
+"lon": 5.365684,
+"url": "https://all.accor.com/hotel/2372/index.fr.shtml",
+"mail": "h2372@accor.com"
+},
+{
+"n": "hotelF1 Fougères",
+"ville": "Fougères",
+"pays": "FRA",
+"lat": 48.354275,
+"lon": -1.186526,
+"url": "https://all.accor.com/hotel/2375/index.fr.shtml",
+"mail": "h2375@accor.com"
+},
+{
+"n": "hotelF1 Evreux Sud",
+"ville": "Évreux",
+"pays": "FRA",
+"lat": 49.001393,
+"lon": 1.154165,
+"url": "https://all.accor.com/hotel/2379/index.fr.shtml",
+"mail": "h2379@accor.com"
+},
+{
+"n": "hotelF1 Metz Actipôle",
+"ville": "Metz",
+"pays": "FRA",
+"lat": 49.115751,
+"lon": 6.250855,
+"url": "https://all.accor.com/hotel/2381/index.fr.shtml",
+"mail": "h2381@accor.com"
+},
+{
+"n": "hotelF1 Geneva Saint-Julien-Genevois",
+"ville": "Viry",
+"pays": "FRA",
+"lat": 46.126332,
+"lon": 6.029515,
+"url": "https://all.accor.com/hotel/2385/index.fr.shtml",
+"mail": "h2385@accor.com"
+},
+{
+"n": "hotelF1 Epinay sur Orge",
+"ville": "Épinay-sur-Orge",
+"pays": "FRA",
+"lat": 48.678424,
+"lon": 2.334879,
+"url": "https://all.accor.com/hotel/2387/index.fr.shtml",
+"mail": "h2387@accor.com"
+},
+{
+"n": "hotelF1 Dijon Nord",
+"ville": "Dijon",
+"pays": "FRA",
+"lat": 47.35142,
+"lon": 5.069258,
+"url": "https://all.accor.com/hotel/2390/index.fr.shtml",
+"mail": "h2390@accor.com"
+},
+{
+"n": "hotelF1 Marseille East La Valentine",
+"ville": "Marseille",
+"pays": "FRA",
+"lat": 43.294903,
+"lon": 5.479747,
+"url": "https://all.accor.com/hotel/2398/index.fr.shtml",
+"mail": "h2398@accor.com"
+},
+{
+"n": "hotelF1 Saint Etienne",
+"ville": "Saint-Étienne",
+"pays": "FRA",
+"lat": 45.460097,
+"lon": 4.396362,
+"url": "https://all.accor.com/hotel/2400/index.fr.shtml",
+"mail": "h2400@accor.com"
+},
+{
+"n": "hotelF1 Villepinte",
+"ville": "Villepinte",
+"pays": "FRA",
+"lat": 48.967125,
+"lon": 2.515964,
+"url": "https://all.accor.com/hotel/2403/index.fr.shtml",
+"mail": "h2403@accor.com"
+},
+{
+"n": "hotelF1 Montpellier Est",
+"ville": "Saint-Aunès",
+"pays": "FRA",
+"lat": 43.649864,
+"lon": 3.976664,
+"url": "https://all.accor.com/hotel/2413/index.fr.shtml",
+"mail": "h2413@accor.com"
+},
+{
+"n": "hotelF1 Bordeaux Ville",
+"ville": "Bordeaux",
+"pays": "FRA",
+"lat": 44.830826,
+"lon": -0.542009,
+"url": "https://all.accor.com/hotel/2419/index.fr.shtml",
+"mail": "h2419@accor.com"
+},
+{
+"n": "hotelF1 Évry A6",
+"ville": "Évry-Courcouronnes",
+"pays": "FRA",
+"lat": 48.615754,
+"lon": 2.425302,
+"url": "https://all.accor.com/hotel/2420/index.fr.shtml",
+"mail": "h2420@accor.com"
+},
+{
+"n": "hotelF1 Annemasse",
+"ville": "Saint-Cergues",
+"pays": "FRA",
+"lat": 46.223751,
+"lon": 6.311459,
+"url": "https://all.accor.com/hotel/2421/index.fr.shtml",
+"mail": "h2421@accor.com"
+},
+{
+"n": "hotelF1 Lyon Solaize",
+"ville": "Solaize",
+"pays": "FRA",
+"lat": 45.637695,
+"lon": 4.823685,
+"url": "https://all.accor.com/hotel/2422/index.fr.shtml",
+"mail": "h2422@accor.com"
+},
+{
+"n": "hotelF1 Compiègne",
+"ville": "Venette",
+"pays": "FRA",
+"lat": 49.409405,
+"lon": 2.778279,
+"url": "https://all.accor.com/hotel/2423/index.fr.shtml",
+"mail": "h2423-re@accor.com"
+},
+{
+"n": "hotelF1 Saint Etienne Est la Grand Croix",
+"ville": "La Grand-Croix",
+"pays": "FRA",
+"lat": 45.504066,
+"lon": 4.565353,
+"url": "https://all.accor.com/hotel/2428/index.fr.shtml",
+"mail": "h2428@accor.com"
+},
+{
+"n": "hotelF1 Béziers Est",
+"ville": "Béziers",
+"pays": "FRA",
+"lat": 43.348137,
+"lon": 3.248721,
+"url": "https://all.accor.com/hotel/2429/index.fr.shtml",
+"mail": "h2429@accor.com"
+},
+{
+"n": "hotelF1 Brétigny sur Orge",
+"ville": "Saint-Michel-sur-Orge",
+"pays": "FRA",
+"lat": 48.626138,
+"lon": 2.299124,
+"url": "https://all.accor.com/hotel/2432/index.fr.shtml",
+"mail": "h2432@accor.com"
+},
+{
+"n": "hotelF1 Le Mans Nord",
+"ville": "Saint-Saturnin",
+"pays": "FRA",
+"lat": 48.05396,
+"lon": 0.165439,
+"url": "https://all.accor.com/hotel/2436/index.fr.shtml",
+"mail": "h2436@accor.com"
+},
+{
+"n": "hotelF1 Chaumont",
+"ville": "Chaumont",
+"pays": "FRA",
+"lat": 48.086071,
+"lon": 5.146122,
+"url": "https://all.accor.com/hotel/2437/index.fr.shtml",
+"mail": "h2437@accor.com"
+},
+{
+"n": "hotelF1 Pontarlier",
+"ville": "Pontarlier",
+"pays": "FRA",
+"lat": 46.912985,
+"lon": 6.334691,
+"url": "https://all.accor.com/hotel/2439/index.fr.shtml",
+"mail": "h2439@accor.com"
+},
+{
+"n": "hotelF1 Thonon Les Bains Est",
+"ville": "Marin",
+"pays": "FRA",
+"lat": 46.382003,
+"lon": 6.508879,
+"url": "https://all.accor.com/hotel/2447/index.fr.shtml",
+"mail": "h2447@accor.com"
+},
+{
+"n": "hotelF1 Vannes",
+"ville": "Vannes",
+"pays": "FRA",
+"lat": 47.670199,
+"lon": -2.768619,
+"url": "https://all.accor.com/hotel/2448/index.fr.shtml",
+"mail": "h2448@accor.com"
+},
+{
+"n": "hotelF1 Calais Coquelles",
+"ville": "Coquelles",
+"pays": "FRA",
+"lat": 50.942016,
+"lon": 1.803517,
+"url": "https://all.accor.com/hotel/2454/index.fr.shtml",
+"mail": "h2454@accor.com"
+},
+{
+"n": "hotelF1 Perpignan Sud",
+"ville": "Perpignan",
+"pays": "FRA",
+"lat": 42.685467,
+"lon": 2.863705,
+"url": "https://all.accor.com/hotel/2457/index.fr.shtml",
+"mail": "h2457@accor.com"
+},
+{
+"n": "hotelF1 Brive Ussac",
+"ville": "Ussac",
+"pays": "FRA",
+"lat": 45.167054,
+"lon": 1.482081,
+"url": "https://all.accor.com/hotel/2460/index.fr.shtml",
+"mail": "h2460@accor.com"
+},
+{
+"n": "hotelF1 Marne la Vallée Collégien",
+"ville": "Collégien",
+"pays": "FRA",
+"lat": 48.82932,
+"lon": 2.680555,
+"url": "https://all.accor.com/hotel/2461/index.fr.shtml",
+"mail": "h2461@accor.com"
+},
+{
+"n": "hotelF1 Avranches Baie du Mont Saint Michel",
+"ville": "Saint-Quentin-sur-le-Homme",
+"pays": "FRA",
+"lat": 48.649849,
+"lon": -1.34841,
+"url": "https://all.accor.com/hotel/2468/index.fr.shtml",
+"mail": "h2468@accor.com"
+},
+{
+"n": "hotelF1 Bordeaux Sud Villenave-d'Ornon",
+"ville": "Villenave-d'Ornon",
+"pays": "FRA",
+"lat": 44.784226,
+"lon": -0.586935,
+"url": "https://all.accor.com/hotel/2472/index.fr.shtml",
+"mail": "h2472@accor.com"
+},
+{
+"n": "hotelF1 Chilly Mazarin les Champarts",
+"ville": "Chilly-Mazarin",
+"pays": "FRA",
+"lat": 48.715261,
+"lon": 2.299898,
+"url": "https://all.accor.com/hotel/2476/index.fr.shtml",
+"mail": "h2476@accor.com"
+},
+{
+"n": "hotelF1 Moret Fontainebleau",
+"ville": "Moret-Loing-et-Orvanne",
+"pays": "FRA",
+"lat": 48.367432,
+"lon": 2.83879,
+"url": "https://all.accor.com/hotel/2487/index.fr.shtml",
+"mail": "h2487@accor.com"
+},
+{
+"n": "hotelF1 Fréjus Roquebrune-sur-Argens",
+"ville": "Roquebrune-sur-Argens",
+"pays": "FRA",
+"lat": 43.463833,
+"lon": 6.635361,
+"url": "https://all.accor.com/hotel/2488/index.fr.shtml",
+"mail": "h2488@accor.com"
+},
+{
+"n": "hotelF1 Brest Sud Plougastel",
+"ville": "Plougastel-Daoulas",
+"pays": "FRA",
+"lat": 48.384354,
+"lon": -4.352198,
+"url": "https://all.accor.com/hotel/2491/index.fr.shtml",
+"mail": "h2491@accor.com"
+},
+{
+"n": "hotelF1 Nice Villeneuve Loubet",
+"ville": "Villeneuve-Loubet",
+"pays": "FRA",
+"lat": 43.628015,
+"lon": 7.129596,
+"url": "https://all.accor.com/hotel/2494/index.fr.shtml",
+"mail": "h2494@accor.com"
+},
+{
+"n": "hotelF1 Crosne Créteil",
+"ville": "Crosne",
+"pays": "FRA",
+"lat": 48.725015,
+"lon": 2.47142,
+"url": "https://all.accor.com/hotel/2498/index.fr.shtml",
+"mail": "h2498@accor.com"
+},
+{
+"n": "hotelF1 Paris Saint Ouen - Marché aux Puces - ALL",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.901018,
+"lon": 2.332756,
+"url": "https://all.accor.com/hotel/2539/index.fr.shtml",
+"mail": "h2539@accor.com"
+},
+{
+"n": "hotelF1 Aix en Provence Sainte Victoire",
+"ville": "Meyreuil",
+"pays": "FRA",
+"lat": 43.491242,
+"lon": 5.525812,
+"url": "https://all.accor.com/hotel/2551/index.fr.shtml",
+"mail": "h2551@accor.com"
+},
+{
+"n": "hotelF1 Paris Saint Denis Stade",
+"ville": "Saint-Denis",
+"pays": "FRA",
+"lat": 48.921209,
+"lon": 2.364056,
+"url": "https://all.accor.com/hotel/3072/index.fr.shtml",
+"mail": "h3072@accor.com"
+},
+{
+"n": "hotelF1 Paris Gennevilliers",
+"ville": "Gennevilliers",
+"pays": "FRA",
+"lat": 48.917987,
+"lon": 2.306979,
+"url": "https://all.accor.com/hotel/3176/index.fr.shtml",
+"mail": "h3176@accor.com"
+},
+{
+"n": "hotelF1 Paris Porte de Montreuil",
+"ville": "Bagnolet",
+"pays": "FRA",
+"lat": 48.855876,
+"lon": 2.4167,
+"url": "https://all.accor.com/hotel/3488/index.fr.shtml",
+"mail": "h3488@accor.com"
+},
+{
+"n": "hotelF1 Roissy CDG",
+"ville": "Roissy-en-France",
+"pays": "FRA",
+"lat": 48.989002,
+"lon": 2.513226,
+"url": "https://all.accor.com/hotel/3506/index.fr.shtml",
+"mail": "h3506-re@accor.com"
+},
+{
+"n": "hotelF1 Paris Porte de Châtillon",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.823267,
+"lon": 2.316293,
+"url": "https://all.accor.com/hotel/5010/index.fr.shtml",
+"mail": "h5010@accor.com"
+},
+{
+"n": "hotelF1 Igny Massy TGV, renovated",
+"ville": "Igny",
+"pays": "FRA",
+"lat": 48.731856,
+"lon": 2.234372,
+"url": "https://all.accor.com/hotel/B3A3/index.fr.shtml"
+},
+{
+"n": "hotelF1 Nemours",
+"ville": "Nemours",
+"pays": "FRA",
+"lat": 48.265639,
+"lon": 2.718261,
+"url": "https://all.accor.com/hotel/B3A5/index.fr.shtml"
+},
+{
+"n": "hotelF1 Bourges Le Subdray",
+"ville": "Le Subdray",
+"pays": "FRA",
+"lat": 47.045414,
+"lon": 2.32946,
+"url": "https://all.accor.com/hotel/B3A7/index.fr.shtml"
+},
+{
+"n": "hotelF1 Lyon Bourgoin-Jallieu",
+"ville": "L'Isle-d'Abeau",
+"pays": "FRA",
+"lat": 45.609833,
+"lon": 5.2163,
+"url": "https://all.accor.com/hotel/B3A9/index.fr.shtml"
+},
+{
+"n": "hotelF1 Strasbourg La Vigie",
+"ville": "Ostwald",
+"pays": "FRA",
+"lat": 48.534539,
+"lon": 7.692232,
+"url": "https://all.accor.com/hotel/B3B2/index.fr.shtml"
+},
+{
+"n": "hotelF1 Reims Tinqueux",
+"ville": "Tinqueux",
+"pays": "FRA",
+"lat": 49.250672,
+"lon": 3.972899,
+"url": "https://all.accor.com/hotel/B3B3/index.fr.shtml"
+},
+{
+"n": "hotelF1 Cergy",
+"ville": "Cergy",
+"pays": "FRA",
+"lat": 49.0372,
+"lon": 2.07567,
+"url": "https://all.accor.com/hotel/B3B4/index.fr.shtml"
+},
+{
+"n": "hotelF1 Maurepas",
+"ville": "Maurepas",
+"pays": "FRA",
+"lat": 48.761343,
+"lon": 1.920174,
+"url": "https://all.accor.com/hotel/B3B7/index.fr.shtml",
+"mail": "hb3b7-re@accor.com"
+},
+{
+"n": "hotelF1 Massieux",
+"ville": "Massieux",
+"pays": "FRA",
+"lat": 45.9036,
+"lon": 4.8176,
+"url": "https://all.accor.com/hotel/B3B8/index.fr.shtml"
+},
+{
+"n": "hotelF1 Longwy",
+"ville": "Longwy",
+"pays": "FRA",
+"lat": 49.516868,
+"lon": 5.751763,
+"url": "https://all.accor.com/hotel/B425/index.fr.shtml"
+}
+]
+}
