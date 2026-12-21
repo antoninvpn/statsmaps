@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-14",
+"maj": "2026-12-21",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -314,15 +314,9 @@
 "g": "h",
 "ne": "1976-06-20",
 "photo": {
-"auteur": "Bibamad",
-"licence": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Romuald_Wadagni_March_2026.jpg",
-"visage": [
-0.496,
-0.218,
-0.158,
-0.127
-]
+"auteur": "Aurore Martignoni / European Union, 2026 / EC - Audiovisual Service",
+"licence": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Romuald_Wadagni_in_June_2026.jpg"
 },
 "q": "Q24951128",
 "titre": {
@@ -1875,7 +1869,7 @@
 "IRN": {
 "couleur": "vert",
 "depuis": "2026-03-08",
-"en": "Mojtaba Khamenei",
+"en": "Mojtaba Khamenei is dead",
 "fr": "Mojtaba Khamenei",
 "g": "h",
 "ne": "1969-09-08",
