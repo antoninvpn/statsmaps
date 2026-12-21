@@ -63,6 +63,12 @@ AEROPORTS_DEPART = {
 # Ce que le site d'ADP range parmi les « compagnies » mais qui n'en est pas une.
 PAS_DES_COMPAGNIES = {"ADP"}  # « Paris Aéroport » lui-même
 
+# Les lignes que le site d'ADP liste encore mais qui n'existent pas :
+# (départ, destination, compagnie) -> pourquoi.
+LIGNES_RETIREES = {
+    ("CDG", "IKA", "IR"): "Antonin, 21/12/2026 : Paris-Téhéran n'existe pas, ADP la liste encore.",
+}
+
 # Les lignes qui n'existent pas encore : pointillés sur la carte.
 # (départ, destination, compagnie ou None, date ou année, source)
 A_VENIR = [
@@ -429,7 +435,7 @@ def construire():
     for d in adp["destinations"]:
         lignes = []
         for c in d["compagnies"]:
-            if c["code"] in PAS_DES_COMPAGNIES:
+            if c["code"] in PAS_DES_COMPAGNIES or ("CDG", d["iata"], c["code"]) in LIGNES_RETIREES:
                 continue
             t = terminaux(c["terminal"])
             if t:
