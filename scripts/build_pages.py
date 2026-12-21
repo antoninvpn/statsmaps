@@ -96,6 +96,7 @@ CARTES = [
     ("population",              "👥", None,               None,      True),
     ("metro",                   "🚇", None,               None,      True),
     ("hotels",                  "🏨", None,               None,      True),
+    ("lignes-aeriennes",        "✈️", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
@@ -116,10 +117,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels"}
+SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes"}
 
 # Les cartes qui ne colorient pas des pays et ont donc leur propre moteur.
 # La carte des métros dessine des lignes sur des villes : ni curseur des
@@ -127,6 +128,7 @@ SANS_LEGENDE = {"metro", "hotels"}
 MOTEURS = {
     "metro": "metro.js",
     "hotels": "hotels.js",
+    "lignes-aeriennes": "lignes-aeriennes.js",
     "entreprises": "bourse.js",
     "dirigeants": "dirigeants.js",
     "dirigeants-regions": "dirigeants.js",
@@ -138,6 +140,7 @@ MOTEURS = {
 PRECHARGES = {
     "metro": "data/metro/monde.json",
     "hotels": "data/hotels/hotels.json",
+    "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
     "entreprises": "data/bourse/entreprises.json",
     "dirigeants": "data/dirigeants.json",
     "dirigeants-regions": "data/regions.json",
@@ -160,7 +163,8 @@ CATEGORIES = [
     ("infrastructure", "🏗️", ["metro"]),
     # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
     # passent depuis Infrastructure.
-    ("voyage", "🧳", ["hotels"]),
+    # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord.
+    ("voyage", "🧳", ["hotels", "lignes-aeriennes"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     ("armee", "🛡️", []),
 ]
@@ -309,9 +313,9 @@ LANGUES.append({
         "voyage": {
             "slug": "voyage",
             "nom": "Voyage",
-            "texte": "Où dormir dans le monde, et comment réserver.",
+            "texte": "Où dormir dans le monde, comment réserver, et où l’on peut aller en avion.",
             "h1": "Le voyage, en cartes.",
-            "intro": "Les hôtels du monde, ouverts et en construction, avec leur site officiel et les sites où les réserver.",
+            "intro": "Les hôtels du monde, ouverts et en construction, avec leur site officiel et les sites où les réserver ; et les lignes aériennes, aéroport par aéroport et compagnie par compagnie.",
         },
         "politique": {
             "slug": "politique",
@@ -403,6 +407,15 @@ LANGUES.append({
             "titre": "Carte des hôtels du monde — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI et Hilton, ouverts et en construction | StatsMaps",
             "description": "La carte des hôtels Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI et Hilton dans le monde, plus le Ritz Paris et le Ritz London, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
         },
+        "lignes-aeriennes": {
+            "slug": "lignes-aeriennes",
+            "nom": "Lignes aériennes",
+            "nav": "Lignes aériennes", "nav_court": "Lignes aériennes",
+            "texte": "Les destinations de chaque aéroport, et les compagnies qui y vont.",
+            "h1": "Carte des lignes aériennes",
+            "titre": "Carte des lignes aériennes — toutes les destinations de Paris-Charles de Gaulle (CDG), et les compagnies qui y vont | StatsMaps",
+            "description": "La carte des lignes aériennes au départ de Paris-Charles de Gaulle (Roissy) : chaque destination, les compagnies qui y vont avec leur logo et leur terminal, et les nouvelles lignes à venir. D’après le site officiel de Paris Aéroport.",
+        },
         "metro": {
             "slug": "metro",
             "nom": "Métros",
@@ -492,9 +505,9 @@ LANGUES.append({
         "voyage": {
             "slug": "travel",
             "nom": "Travel",
-            "texte": "Where to stay around the world, and how to book.",
+            "texte": "Where to stay around the world, how to book, and where you can fly.",
             "h1": "Travel, mapped.",
-            "intro": "The world’s hotels, open and under construction, with their official website and the sites where you can book them.",
+            "intro": "The world’s hotels, open and under construction, with their official website and the sites where you can book them; and airline routes, airport by airport and airline by airline.",
         },
         "politique": {
             "slug": "politics",
@@ -572,6 +585,15 @@ LANGUES.append({
             "par": "population",
             "nav": "Population", "nav_court": "Population",
             "texte": "How many people live in each country, in millions.",
+        },
+        "lignes-aeriennes": {
+            "slug": "airline-routes",
+            "nom": "Airline routes",
+            "nav": "Airline routes", "nav_court": "Airline routes",
+            "texte": "Every airport’s destinations, and the airlines that fly there.",
+            "h1": "Map of airline routes",
+            "titre": "Map of airline routes — every destination from Paris Charles de Gaulle (CDG), and the airlines that fly there | StatsMaps",
+            "description": "A map of airline routes from Paris Charles de Gaulle (Roissy): every destination, the airlines that fly there with their logo and terminal, and new routes coming soon. Based on the official Paris Aéroport website.",
         },
         "hotels": {
             "slug": "hotels",
@@ -907,7 +929,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "lignes-aeriennes"}
 
 
 def chiffres_presents(id_carte):

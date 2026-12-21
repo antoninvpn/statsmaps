@@ -1,0 +1,6889 @@
+{
+ "date": "2026-12-21",
+ "source": "https://www.parisaeroport.fr/fr/passagers/vols/destinations/cdg",
+ "destinations": [
+  {
+   "iata": "JNB",
+   "nom": "JOHANNESBOURG",
+   "ville": "JOHANNESBOURG",
+   "iso2": "ZA",
+   "pays": "AFRIQUE DU SUD",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "CPT",
+   "nom": "LE CAP",
+   "ville": "LE CAP",
+   "iso2": "ZA",
+   "pays": "AFRIQUE DU SUD",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "TIA",
+   "nom": "TIRANA",
+   "ville": "TIRANA",
+   "iso2": "AL",
+   "pays": "ALBANIE",
+   "compagnies": []
+  },
+  {
+   "iata": "ALG",
+   "nom": "ALGER",
+   "ville": "ALGER",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "5O",
+     "nom": "ASL AIRLINES FRANCE SA",
+     "terminal": "Paris-CDG Terminal 3 / Paris-ORY Orly 4"
+    },
+    {
+     "code": "SF",
+     "nom": "TASSILI AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "AAE",
+   "nom": "ANNABA",
+   "ville": "ANNABA",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "5O",
+     "nom": "ASL AIRLINES FRANCE SA",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BLJ",
+   "nom": "BATNA",
+   "ville": "BATNA",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "BJA",
+   "nom": "BEJAIA",
+   "ville": "BEJAIA",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "5O",
+     "nom": "ASL AIRLINES FRANCE SA",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BSK",
+   "nom": "BISKRA",
+   "ville": "BISKRA",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "CFK",
+   "nom": "CHLEF",
+   "ville": "CHLEF",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "CZL",
+   "nom": "CONSTANTINE",
+   "ville": "CONSTANTINE",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "DJG",
+   "nom": "DJANET",
+   "ville": "DJANET",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": []
+  },
+  {
+   "iata": "ELU",
+   "nom": "EL OUED",
+   "ville": "EL OUED",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "ORN",
+   "nom": "ORAN",
+   "ville": "ORAN",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 2 / Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "QSF",
+   "nom": "SETIF",
+   "ville": "SETIF",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TLM",
+   "nom": "TLEMCEN",
+   "ville": "TLEMCEN",
+   "iso2": "DZ",
+   "pays": "ALGERIE",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BER",
+   "nom": "BERLIN BRANDEBOURG",
+   "ville": "BERLIN BRANDEBOURG",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BWE",
+   "nom": "BRUNSWICK",
+   "ville": "BRUNSWICK",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "DRS",
+   "nom": "DRESDE",
+   "ville": "DRESDE",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "SR",
+     "nom": "SUNDAIR GMBH",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "DUS",
+   "nom": "DUSSELDORF",
+   "ville": "DUSSELDORF",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "ERF",
+   "nom": "ERFURT",
+   "ville": "ERFURT",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "FRA",
+   "nom": "FRANCFORT MAIN",
+   "ville": "FRANCFORT MAIN",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "DE",
+     "nom": "CONDOR FLUGDIENST",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "LH",
+     "nom": "LUFTHANSA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "VL",
+     "nom": "LUFTHANSA CITY",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "WB",
+     "nom": "RWANDAIR",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "UL",
+     "nom": "SRILANKAN",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "FDH",
+   "nom": "FRIEDRICHSHAFEN",
+   "ville": "FRIEDRICHSHAFEN",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "HAM",
+   "nom": "HAMBOURG",
+   "ville": "HAMBOURG",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "HAJ",
+   "nom": "HANOVRE",
+   "ville": "HANOVRE",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "MUC",
+   "nom": "MUNICH",
+   "ville": "MUNICH",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "LH",
+     "nom": "LUFTHANSA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "VL",
+     "nom": "LUFTHANSA CITY",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TUI",
+     "nom": "TUIFLY_GMBH",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "X3",
+     "nom": "TUIFLY_GMBH",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "NUE",
+   "nom": "NUREMBERG",
+   "ville": "NUREMBERG",
+   "iso2": "DE",
+   "pays": "ALLEMAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "LAD",
+   "nom": "LUANDA",
+   "ville": "LUANDA",
+   "iso2": "AO",
+   "pays": "ANGOLA",
+   "compagnies": []
+  },
+  {
+   "iata": "NBJ",
+   "nom": "LUANDA",
+   "ville": "LUANDA",
+   "iso2": "AO",
+   "pays": "ANGOLA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "SXM",
+   "nom": "ST MARTIN",
+   "ville": "ST MARTIN",
+   "iso2": "AN",
+   "pays": "ANTILLES PAYS-BAS",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "ULH",
+   "nom": "ALULA",
+   "ville": "ALULA",
+   "iso2": "SA",
+   "pays": "ARABIE SAOUDITE",
+   "compagnies": []
+  },
+  {
+   "iata": "JED",
+   "nom": "DJEDDAH",
+   "ville": "DJEDDAH",
+   "iso2": "SA",
+   "pays": "ARABIE SAOUDITE",
+   "compagnies": [
+    {
+     "code": "SV",
+     "nom": "SAUDIA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "MED",
+   "nom": "MEDINE",
+   "ville": "MEDINE",
+   "iso2": "SA",
+   "pays": "ARABIE SAOUDITE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "RSI",
+   "nom": "RED SEA INTERNAT",
+   "ville": "RED SEA INTERNAT",
+   "iso2": "SA",
+   "pays": "ARABIE SAOUDITE",
+   "compagnies": [
+    {
+     "code": "B4",
+     "nom": "BEOND",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "RUH",
+   "nom": "RIYAD",
+   "ville": "RIYAD",
+   "iso2": "SA",
+   "pays": "ARABIE SAOUDITE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SV",
+     "nom": "SAUDIA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "SRA",
+     "nom": "SAUDIA ROYAL AVIATION",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "EZE",
+   "nom": "BUENOS AIRES",
+   "ville": "BUENOS AIRES",
+   "iso2": "AR",
+   "pays": "ARGENTINE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "ADP",
+     "nom": "PARIS AÉROPORT",
+     "terminal": "Paris-CDG Terminal 2A"
+    }
+   ]
+  },
+  {
+   "iata": "EVN",
+   "nom": "EREVAN",
+   "ville": "EREVAN",
+   "iso2": "AM",
+   "pays": "ARMENIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "3F",
+     "nom": "FLYONE ARMENIA",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "PER",
+   "nom": "PERTH",
+   "ville": "PERTH",
+   "iso2": "AU",
+   "pays": "AUSTRALIE",
+   "compagnies": [
+    {
+     "code": "QF",
+     "nom": "QANTAS",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "SYD",
+   "nom": "SYDNEY",
+   "ville": "SYDNEY",
+   "iso2": "AU",
+   "pays": "AUSTRALIE",
+   "compagnies": [
+    {
+     "code": "QF",
+     "nom": "QANTAS",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "INN",
+   "nom": "INNSBRUCK",
+   "ville": "INNSBRUCK",
+   "iso2": "AT",
+   "pays": "AUTRICHE",
+   "compagnies": [
+    {
+     "code": "CAT",
+     "nom": "COPENHAGEN AIRTAXI",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "LNZ",
+   "nom": "LINZ",
+   "ville": "LINZ",
+   "iso2": "AT",
+   "pays": "AUTRICHE",
+   "compagnies": []
+  },
+  {
+   "iata": "VIE",
+   "nom": "VIENNE",
+   "ville": "VIENNE",
+   "iso2": "AT",
+   "pays": "AUTRICHE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "OS",
+     "nom": "AUSTRIAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "GYD",
+   "nom": "BAKOU",
+   "ville": "BAKOU",
+   "iso2": "AZ",
+   "pays": "AZERBAIDJAN",
+   "compagnies": [
+    {
+     "code": "J2",
+     "nom": "AZAL AZERBAIDJAN",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "ZSA",
+   "nom": "SAN SALVADOR",
+   "ville": "SAN SALVADOR",
+   "iso2": "BS",
+   "pays": "BAHAMAS",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "BAH",
+   "nom": "BAHREIN",
+   "ville": "BAHREIN",
+   "iso2": "BH",
+   "pays": "BAHREIN",
+   "compagnies": [
+    {
+     "code": "GF",
+     "nom": "GULF AIR",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BRU",
+   "nom": "BRUXELLES",
+   "ville": "BRUXELLES",
+   "iso2": "BE",
+   "pays": "BELGIQUE",
+   "compagnies": [
+    {
+     "code": "SN",
+     "nom": "BRUSSELS AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "Q4",
+     "nom": "EUROAIRLINES S.L",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "XY",
+     "nom": "NASJET",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "WB",
+     "nom": "RWANDAIR",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "COO",
+   "nom": "COTONOU",
+   "ville": "COTONOU",
+   "iso2": "BJ",
+   "pays": "BENIN",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "QS",
+     "nom": "SMARTWINGS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "FOR",
+   "nom": "FORTALEZA",
+   "ville": "FORTALEZA",
+   "iso2": "BR",
+   "pays": "BRESIL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "GIG",
+   "nom": "RIO DE JANEIRO",
+   "ville": "RIO DE JANEIRO",
+   "iso2": "BR",
+   "pays": "BRESIL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "G3",
+     "nom": "GOL LINHAS AEREAS INTELIGENTES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "SSA",
+   "nom": "SALVADOR",
+   "ville": "SALVADOR",
+   "iso2": "BR",
+   "pays": "BRESIL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "GRU",
+   "nom": "SAO PAULO",
+   "ville": "SAO PAULO",
+   "iso2": "BR",
+   "pays": "BRESIL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "LA",
+     "nom": "LATAM",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "SOF",
+   "nom": "SOFIA",
+   "ville": "SOFIA",
+   "iso2": "BG",
+   "pays": "BULGARIE",
+   "compagnies": [
+    {
+     "code": "FB",
+     "nom": "BULGARIA AIR",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "OUA",
+   "nom": "OUAGADOUGOU",
+   "ville": "OUAGADOUGOU",
+   "iso2": "BF",
+   "pays": "BURKINA FASO",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "DLA",
+   "nom": "DOUALA",
+   "ville": "DOUALA",
+   "iso2": "CM",
+   "pays": "CAMEROUN",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "NSI",
+   "nom": "YAOUNDE NSIMALEN",
+   "ville": "YAOUNDE",
+   "iso2": "CM",
+   "pays": "CAMEROUN",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "YYC",
+   "nom": "CALGARY",
+   "ville": "CALGARY",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "WS",
+     "nom": "WESTJET",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "YHZ",
+   "nom": "HALIFAX",
+   "ville": "HALIFAX",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "WS",
+     "nom": "WESTJET",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "YUL",
+   "nom": "MONTREAL TRUDEAU",
+   "ville": "MONTREAL",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "AC",
+     "nom": "AIR CANADA",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "TS",
+     "nom": "AIR TRANSAT",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "YOW",
+   "nom": "OTTAWA",
+   "ville": "OTTAWA",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "YQB",
+   "nom": "QUEBEC",
+   "ville": "QUEBEC",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "TS",
+     "nom": "AIR TRANSAT",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "YYT",
+   "nom": "ST JOHNS",
+   "ville": "ST JOHNS",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "WS",
+     "nom": "WESTJET",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "YYZ",
+   "nom": "TORONTO",
+   "ville": "TORONTO",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "AC",
+     "nom": "AIR CANADA",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "TS",
+     "nom": "AIR TRANSAT",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "YVR",
+   "nom": "VANCOUVER",
+   "ville": "VANCOUVER",
+   "iso2": "CA",
+   "pays": "CANADA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "BVC",
+   "nom": "BOA VISTA",
+   "ville": "BOA VISTA",
+   "iso2": "CV",
+   "pays": "CAP-VERT",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 2 / Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "SID",
+   "nom": "ILE DE SAL",
+   "ville": "ILE DE SAL",
+   "iso2": "CV",
+   "pays": "CAP-VERT",
+   "compagnies": [
+    {
+     "code": "VR",
+     "nom": "CABO VERDE AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "KRP",
+     "nom": "CARPATAIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "RAI",
+   "nom": "PRAIA",
+   "ville": "PRAIA",
+   "iso2": "CV",
+   "pays": "CAP-VERT",
+   "compagnies": [
+    {
+     "code": "VR",
+     "nom": "CABO VERDE AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "VXE",
+   "nom": "SAO VICENTE",
+   "ville": "SAO VICENTE",
+   "iso2": "CV",
+   "pays": "CAP-VERT",
+   "compagnies": [
+    {
+     "code": "VR",
+     "nom": "CABO VERDE AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "SCL",
+   "nom": "SANTIAGO D.CHILI #PARAM#",
+   "ville": "SANTIAGO D.CHILI #PARAM#",
+   "iso2": "CL",
+   "pays": "CHILI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "PEK",
+   "nom": "BEIJING PÉKIN",
+   "ville": "PEKIN/BEIJING",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "CA",
+     "nom": "AIR CHINA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "TFU",
+   "nom": "CHENGDU TIANFU",
+   "ville": "CHENGDU TIANFU",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "CA",
+     "nom": "AIR CHINA",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "CKG",
+   "nom": "CHONGQING",
+   "ville": "CHONGQING",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "HU",
+     "nom": "HAINAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "CAN",
+   "nom": "GUANGZHOU CANTON",
+   "ville": "GUANGZHOU CANTON",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "CZ",
+     "nom": "CHINA SOUTHERN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "KWE",
+   "nom": "GUIYANG",
+   "ville": "GUIYANG",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "HU",
+     "nom": "HAINAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "TNA",
+   "nom": "JINAN",
+   "ville": "JINAN",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "HU",
+     "nom": "HAINAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "KMG",
+   "nom": "KUNMING",
+   "ville": "KUNMING",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": []
+  },
+  {
+   "iata": "NKG",
+   "nom": "NANKING NANJING",
+   "ville": "NANKING NANJING",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "MU",
+     "nom": "CHINA EASTERN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "TAO",
+   "nom": "QINGDAO-LIUTING",
+   "ville": "QINGDAO-LIUTING",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": []
+  },
+  {
+   "iata": "PVG",
+   "nom": "SHANGHAI PU DONG",
+   "ville": "SHANGHAI",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "CA",
+     "nom": "AIR CHINA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "MU",
+     "nom": "CHINA EASTERN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "SZX",
+   "nom": "SHENZHEN",
+   "ville": "SHENZHEN",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "HU",
+     "nom": "HAINAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "XIY",
+   "nom": "XI AN XIANYANG",
+   "ville": "XI AN",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "HU",
+     "nom": "HAINAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "XMN",
+   "nom": "XIAMEN",
+   "ville": "XIAMEN",
+   "iso2": "CN",
+   "pays": "CHINE",
+   "compagnies": [
+    {
+     "code": "MF",
+     "nom": "XIAMEN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "LCA",
+   "nom": "LARNACA",
+   "ville": "LARNACA",
+   "iso2": "CY",
+   "pays": "CHYPRE",
+   "compagnies": [
+    {
+     "code": "CY",
+     "nom": "CYPRUS AIRWAYS",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "PFO",
+   "nom": "PAPHOS",
+   "ville": "PAPHOS",
+   "iso2": "CY",
+   "pays": "CHYPRE",
+   "compagnies": []
+  },
+  {
+   "iata": "BOG",
+   "nom": "BOGOTA",
+   "ville": "BOGOTA",
+   "iso2": "CO",
+   "pays": "COLOMBIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "AV",
+     "nom": "AVIANCA",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "BZV",
+   "nom": "BRAZZAVILLE",
+   "ville": "BRAZZAVILLE",
+   "iso2": "CG",
+   "pays": "CONGO",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "PNR",
+   "nom": "POINTE NOIRE",
+   "ville": "POINTE NOIRE",
+   "iso2": "CG",
+   "pays": "CONGO",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "FIH",
+   "nom": "KINSHASA",
+   "ville": "KINSHASA",
+   "iso2": "CD",
+   "pays": "CONGO (REP. DEM.)",
+   "compagnies": [
+    {
+     "code": "4H",
+     "nom": "AIR CONGO",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "ICN",
+   "nom": "SEOUL INCHEON",
+   "ville": "SEOUL",
+   "iso2": "KR",
+   "pays": "COREE DU SUD",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "OZ",
+     "nom": "ASIANA AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "KE",
+     "nom": "KOREAN AIR",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "TW",
+     "nom": "TRINITY AIRWAYS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "SJO",
+   "nom": "SAN JOSE",
+   "ville": "SAN JOSE",
+   "iso2": "CR",
+   "pays": "COSTA RICA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "ABJ",
+   "nom": "ABIDJAN",
+   "ville": "ABIDJAN",
+   "iso2": "CI",
+   "pays": "COTE D'IVOIRE",
+   "compagnies": [
+    {
+     "code": "HF",
+     "nom": "AIR COTE D'IVOIRE",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "DBV",
+   "nom": "DUBROVNIK",
+   "ville": "DUBROVNIK",
+   "iso2": "HR",
+   "pays": "CROATIE",
+   "compagnies": []
+  },
+  {
+   "iata": "SPU",
+   "nom": "SPLIT",
+   "ville": "SPLIT",
+   "iso2": "HR",
+   "pays": "CROATIE",
+   "compagnies": []
+  },
+  {
+   "iata": "ZAG",
+   "nom": "ZAGREB",
+   "ville": "ZAGREB",
+   "iso2": "HR",
+   "pays": "CROATIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "OU",
+     "nom": "CROATIA",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "BLL",
+   "nom": "BILLUND",
+   "ville": "BILLUND",
+   "iso2": "DK",
+   "pays": "DANEMARK",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "CPH",
+   "nom": "COPENHAGUE",
+   "ville": "COPENHAGUE",
+   "iso2": "DK",
+   "pays": "DANEMARK",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR INTERNATIONAL",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "SK",
+     "nom": "SCANDINAVIAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "JIB",
+   "nom": "DJIBOUTI",
+   "ville": "DJIBOUTI",
+   "iso2": "DJ",
+   "pays": "DJIBOUTI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "PUJ",
+   "nom": "PUNTA CANA",
+   "ville": "PUNTA CANA",
+   "iso2": "DO",
+   "pays": "DOMINICAINE (REPUBLIQUE)",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "Q4",
+     "nom": "EUROAIRLINES S.L",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "AZS",
+   "nom": "SAMANA",
+   "ville": "SAMANA",
+   "iso2": "DO",
+   "pays": "DOMINICAINE (REPUBLIQUE)",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "ATZ",
+   "nom": "ASSIUT",
+   "ville": "ASSIUT",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": []
+  },
+  {
+   "iata": "ASW",
+   "nom": "ASSOUAN",
+   "ville": "ASSOUAN",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": [
+    {
+     "code": "MI",
+     "nom": "FREEBIRD AIRLINES EUROPE",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "HRG",
+   "nom": "HURGHADA",
+   "ville": "HURGHADA",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": [
+    {
+     "code": "SM",
+     "nom": "AIR CAIRO",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "XR",
+     "nom": "CORENDON AIRLINES EUROPE",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "CAI",
+   "nom": "LE CAIRE #PARAM#",
+   "ville": "LE CAIRE #PARAM#",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "MS",
+     "nom": "EGYPT AIR",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LXR",
+   "nom": "LOUXOR",
+   "ville": "LOUXOR",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": [
+    {
+     "code": "SM",
+     "nom": "AIR CAIRO",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "NMA",
+     "nom": "NESMA AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "NE",
+     "nom": "NESMA AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "QS",
+     "nom": "SMARTWINGS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "SSH",
+   "nom": "SHARM EL SHEIKH",
+   "ville": "SHARM EL SHEIKH",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "F4",
+     "nom": "FLY4 AIRLINES GREEN",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "HFY",
+     "nom": "HI FLY",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "HFM",
+     "nom": "HI FLY MALTA",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "SE",
+     "nom": "XL AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "SPX",
+   "nom": "SPHINX INTL",
+   "ville": "SPHINX INTL",
+   "iso2": "EG",
+   "pays": "EGYPTE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "AUH",
+   "nom": "ABU DHABI",
+   "ville": "ABU DHABI",
+   "iso2": "AE",
+   "pays": "EMIRATS ARABES UNIS",
+   "compagnies": [
+    {
+     "code": "EY",
+     "nom": "ETIHAD AIRWAYS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "DWC",
+   "nom": "AL MAKTOUM",
+   "ville": "AL MAKTOUM",
+   "iso2": "AE",
+   "pays": "EMIRATS ARABES UNIS",
+   "compagnies": []
+  },
+  {
+   "iata": "DXB",
+   "nom": "DUBAI",
+   "ville": "DUBAI",
+   "iso2": "AE",
+   "pays": "EMIRATS ARABES UNIS",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "EK",
+     "nom": "EMIRATES",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "ALC",
+   "nom": "ALICANTE",
+   "ville": "ALICANTE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LEU",
+   "nom": "ANDORRE LA SEU D",
+   "ville": "ANDORRE LA SEU D",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "CE",
+     "nom": "CHALAIR AVIATION",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "OVD",
+   "nom": "ASTURIAS",
+   "ville": "ASTURIAS",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "BCN",
+   "nom": "BARCELONE",
+   "ville": "BARCELONE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-CDG Terminal 3 / Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "BIO",
+   "nom": "BILBAO",
+   "ville": "BILBAO",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "FUE",
+   "nom": "FUERTEVENTURA",
+   "ville": "FUERTEVENTURA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LPA",
+   "nom": "GRAN CANARIA",
+   "ville": "GRAN CANARIA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "IBZ",
+   "nom": "IBIZA",
+   "ville": "IBIZA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "ACE",
+   "nom": "LANZAROTE",
+   "ville": "LANZAROTE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "RJL",
+   "nom": "LOGRONO",
+   "ville": "LOGRONO",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "YW",
+     "nom": "AIR NOSTRUM",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "MAD",
+   "nom": "MADRID",
+   "ville": "MADRID",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "UX",
+     "nom": "AIR EUROPA LINEAS",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "IB",
+     "nom": "IBERIA",
+     "terminal": "Paris-CDG Terminal 2B / Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "AGP",
+   "nom": "MALAGA",
+   "ville": "MALAGA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "E4",
+     "nom": "ENTER AIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "MAH",
+   "nom": "MINORQUE",
+   "ville": "MINORQUE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "RMU",
+   "nom": "MURCIA/CORVERA",
+   "ville": "MURCIA/CORVERA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "HAT",
+     "nom": "AIR HORIZONT",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "PMI",
+   "nom": "PALMA",
+   "ville": "PALMA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "REU",
+   "nom": "REUS",
+   "ville": "REUS",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "SLM",
+   "nom": "SALAMANQUE",
+   "ville": "SALAMANQUE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "SDR",
+   "nom": "SANTANDER",
+   "ville": "SANTANDER",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "A5",
+     "nom": "HOP!",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "ZAZ",
+   "nom": "SARAGOSSE",
+   "ville": "SARAGOSSE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "SVQ",
+   "nom": "SEVILLE",
+   "ville": "SEVILLE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "SCQ",
+   "nom": "ST J.DE COMPOSTELLE",
+   "ville": "ST J.DE COMPOSTELLE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "PVG",
+     "nom": "PRIVILEGE STYLE S.A.",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "P6",
+     "nom": "PRIVILEGE STYLE S.A.",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "TFS",
+   "nom": "TENERIFE SUR REI",
+   "ville": "TENERIFE",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "VLC",
+   "nom": "VALENCIA",
+   "ville": "VALENCIA",
+   "iso2": "ES",
+   "pays": "ESPAGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "TLL",
+   "nom": "TALLINN",
+   "ville": "TALLINN",
+   "iso2": "EE",
+   "pays": "ESTONIE",
+   "compagnies": [
+    {
+     "code": "BT",
+     "nom": "AIR BALTIC",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "ATL",
+   "nom": "ATLANTA",
+   "ville": "ATLANTA",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "AUS",
+   "nom": "AUSTIN",
+   "ville": "AUSTIN",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": []
+  },
+  {
+   "iata": "BOS",
+   "nom": "BOSTON",
+   "ville": "BOSTON",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "B6",
+     "nom": "JETBLUE",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "CLT",
+   "nom": "CHARLOTTE",
+   "ville": "CHARLOTTE",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AA",
+     "nom": "AMERICAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "ORD",
+   "nom": "CHICAGO O'HARE",
+   "ville": "CHICAGO",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "AA",
+     "nom": "AMERICAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "UA",
+     "nom": "UNITED AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "CVG",
+   "nom": "CINCINNATI",
+   "ville": "CINCINNATI",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "DFW",
+   "nom": "DALLAS-FORT WORTH",
+   "ville": "DALLAS-FORT WORTH",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "AA",
+     "nom": "AMERICAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "DEN",
+   "nom": "DENVER",
+   "ville": "DENVER",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "UA",
+     "nom": "UNITED AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "DTW",
+   "nom": "DETROIT WAYNE",
+   "ville": "DETROIT",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "IAH",
+   "nom": "HOUSTON",
+   "ville": "HOUSTON",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "LAS",
+   "nom": "LAS VEGAS",
+   "ville": "LAS VEGAS",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "LAX",
+   "nom": "LOS ANGELES",
+   "ville": "LOS ANGELES",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "TN",
+     "nom": "AIR TAHITI NUI",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "MIA",
+   "nom": "MIAMI",
+   "ville": "MIAMI",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "MSP",
+   "nom": "MINNEAPOLIS",
+   "ville": "MINNEAPOLIS",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "BNA",
+   "nom": "NASHVILLE",
+   "ville": "NASHVILLE",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": []
+  },
+  {
+   "iata": "JFK",
+   "nom": "NEW YORK JFK",
+   "ville": "NEW YORK",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "AA",
+     "nom": "AMERICAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "B6",
+     "nom": "JETBLUE",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "EWR",
+   "nom": "NEW YORK NEWARK",
+   "ville": "NEW YORK",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "LXE",
+     "nom": "AMELIA EXECUTIVE GMBH",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "B0",
+     "nom": "LA COMPAGNIE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "UA",
+     "nom": "UNITED AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "MSY",
+   "nom": "NOUVELLE ORLÉANS",
+   "ville": "NOUVELLE ORLÉANS",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "MCO",
+   "nom": "ORLANDO",
+   "ville": "ORLANDO",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "PHL",
+   "nom": "PHILADELPHIE",
+   "ville": "PHILADELPHIE",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AA",
+     "nom": "AMERICAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "PHX",
+   "nom": "PHOENIX",
+   "ville": "PHOENIX",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "RDU",
+   "nom": "RALEIGH DURHAM",
+   "ville": "RALEIGH DURHAM",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "SLC",
+   "nom": "SALT LAKE CITY",
+   "ville": "SALT LAKE CITY",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "SAN",
+   "nom": "SAN DIEGO",
+   "ville": "SAN DIEGO",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": []
+  },
+  {
+   "iata": "SFO",
+   "nom": "SAN FRANCISCO",
+   "ville": "SAN FRANCISCO",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "UA",
+     "nom": "UNITED AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "SEA",
+   "nom": "SEATTLE",
+   "ville": "SEATTLE",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "IAD",
+   "nom": "WASHINGTON DULLES",
+   "ville": "WASHINGTON",
+   "iso2": "US",
+   "pays": "ETATS-UNIS USA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "UA",
+     "nom": "UNITED AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "ADD",
+   "nom": "ADDIS ABEBA",
+   "ville": "ADDIS ABEBA",
+   "iso2": "ET",
+   "pays": "ETHIOPIE",
+   "compagnies": [
+    {
+     "code": "ET",
+     "nom": "ETHIOPIAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "FAE",
+   "nom": "VAGAR",
+   "ville": "VAGAR",
+   "iso2": "FO",
+   "pays": "FEROE (ILES)",
+   "compagnies": []
+  },
+  {
+   "iata": "HEL",
+   "nom": "HELSINKI",
+   "ville": "HELSINKI",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "AY",
+     "nom": "FINNAIR",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "IVL",
+   "nom": "IVALO",
+   "ville": "IVALO",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "KAJ",
+   "nom": "KAJAANI",
+   "ville": "KAJAANI",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "KEM",
+   "nom": "KEMI TORNIO",
+   "ville": "KEMI TORNIO",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "TK",
+     "nom": "TURKISH AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "KTT",
+   "nom": "KITTILA",
+   "ville": "KITTILA",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "KAO",
+   "nom": "KUUSAMO",
+   "ville": "KUUSAMO",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": []
+  },
+  {
+   "iata": "OUL",
+   "nom": "OULU",
+   "ville": "OULU",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": []
+  },
+  {
+   "iata": "RVN",
+   "nom": "ROVANIEMI",
+   "ville": "ROVANIEMI",
+   "iso2": "FI",
+   "pays": "FINLANDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "AY",
+     "nom": "FINNAIR",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "AJA",
+   "nom": "AJACCIO",
+   "ville": "AJACCIO",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BYF",
+   "nom": "ALBERT-BRAY",
+   "ville": "ALBERT-BRAY",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": []
+  },
+  {
+   "iata": "AUR",
+   "nom": "AURILLAC",
+   "ville": "AURILLAC",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "CE",
+     "nom": "CHALAIR AVIATION",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "BIA",
+   "nom": "BASTIA",
+   "ville": "BASTIA",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "EGC",
+   "nom": "BERGERAC",
+   "ville": "BERGERAC",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": []
+  },
+  {
+   "iata": "BIQ",
+   "nom": "BIARRITZ",
+   "ville": "BIARRITZ",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BOD",
+   "nom": "BORDEAUX",
+   "ville": "BORDEAUX",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "BES",
+   "nom": "BREST",
+   "ville": "BREST",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "BVE",
+   "nom": "BRIVE",
+   "ville": "BRIVE",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "CE",
+     "nom": "CHALAIR AVIATION",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "CFR",
+   "nom": "CAEN",
+   "ville": "CAEN",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": []
+  },
+  {
+   "iata": "CLY",
+   "nom": "CALVI",
+   "ville": "CALVI",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "DCM",
+   "nom": "CASTRES MAZAMET",
+   "ville": "CASTRES MAZAMET",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "CE",
+     "nom": "CHALAIR AVIATION",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "XCR",
+   "nom": "CHALONS VATRY",
+   "ville": "CHALONS VATRY",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": []
+  },
+  {
+   "iata": "CFE",
+   "nom": "CLERMONT FERRAND",
+   "ville": "CLERMONT FERRAND",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "FSC",
+   "nom": "FIGARI",
+   "ville": "FIGARI",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "QIE",
+   "nom": "ISTRES",
+   "ville": "ISTRES",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": []
+  },
+  {
+   "iata": "LRH",
+   "nom": "LA ROCHELLE",
+   "ville": "LA ROCHELLE",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": []
+  },
+  {
+   "iata": "LPY",
+   "nom": "LE PUY-EN-VELAY",
+   "ville": "LE PUY-EN-VELAY",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "T7",
+     "nom": "TWIN JET",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LIL",
+   "nom": "LILLE",
+   "ville": "LILLE",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "LIG",
+   "nom": "LIMOGES",
+   "ville": "LIMOGES",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LDE",
+   "nom": "LOURDES-TARBES",
+   "ville": "LOURDES-TARBES",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LYS",
+   "nom": "LYON",
+   "ville": "LYON",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "MRS",
+   "nom": "MARSEILLE",
+   "ville": "MARSEILLE",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-CDG Terminal 1 / Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "ETZ",
+   "nom": "METZ-NANCY",
+   "ville": "METZ-NANCY",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "MPL",
+   "nom": "MONTPELLIER",
+   "ville": "MONTPELLIER",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "NTE",
+   "nom": "NANTES",
+   "ville": "NANTES",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "NCE",
+   "nom": "NICE",
+   "ville": "NICE",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 1"
+    },
+    {
+     "code": "4D",
+     "nom": "FLYYO SRL",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "B0",
+     "nom": "LA COMPAGNIE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "PUF",
+   "nom": "PAU",
+   "ville": "PAU",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "8R",
+     "nom": "AMELIA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "PGF",
+   "nom": "PERPIGNAN",
+   "ville": "PERPIGNAN",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "RNS",
+   "nom": "RENNES",
+   "ville": "RENNES",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "RDZ",
+   "nom": "RODEZ",
+   "ville": "RODEZ",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "TLN",
+   "nom": "TOULON-HYÈRES",
+   "ville": "TOULON-HYÈRES",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TLS",
+   "nom": "TOULOUSE",
+   "ville": "TOULOUSE",
+   "iso2": "FR",
+   "pays": "FRANCE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "PTP",
+   "nom": "POINTE À PITRE",
+   "ville": "POINTE À PITRE",
+   "iso2": "GP",
+   "pays": "FRANCE GUADELOUPE",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "CAY",
+   "nom": "CAYENNE",
+   "ville": "CAYENNE",
+   "iso2": "GF",
+   "pays": "FRANCE GUYANE",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "FDF",
+   "nom": "FORT DE FRANCE",
+   "ville": "FORT DE FRANCE",
+   "iso2": "MQ",
+   "pays": "FRANCE MARTINIQUE",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "DZA",
+   "nom": "DZAOUDZI",
+   "ville": "DZAOUDZI",
+   "iso2": "YT",
+   "pays": "FRANCE MAYOTTE",
+   "compagnies": [
+    {
+     "code": "UU",
+     "nom": "AIR AUSTRAL",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "NOU",
+   "nom": "NOUMEA",
+   "ville": "NOUMEA",
+   "iso2": "NC",
+   "pays": "FRANCE NVLLE-CALEDONIE",
+   "compagnies": [
+    {
+     "code": "SB",
+     "nom": "AIRCALIN",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "PPT",
+   "nom": "PAPEETE",
+   "ville": "PAPEETE",
+   "iso2": "PF",
+   "pays": "FRANCE POLYNESIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "TN",
+     "nom": "AIR TAHITI NUI",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "RUN",
+   "nom": "ST DENIS REUNION",
+   "ville": "ST DENIS REUNION",
+   "iso2": "RE",
+   "pays": "FRANCE REUNION",
+   "compagnies": [
+    {
+     "code": "UU",
+     "nom": "AIR AUSTRAL",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "PUE",
+     "nom": "PLUSULTRA LINEAS AEREAS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "LBV",
+   "nom": "LIBREVILLE",
+   "ville": "LIBREVILLE",
+   "iso2": "GA",
+   "pays": "GABON",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "TBS",
+   "nom": "TBILISSI",
+   "ville": "TBILISSI",
+   "iso2": "GE",
+   "pays": "GEORGIE",
+   "compagnies": [
+    {
+     "code": "A9",
+     "nom": "GEORGIAN AIRWAYS",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "ATH",
+   "nom": "ATHENES",
+   "ville": "ATHENES",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": [
+    {
+     "code": "A3",
+     "nom": "AEGEAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "GQ",
+     "nom": "SKY EXPRESS",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "HER",
+   "nom": "HERAKLION",
+   "ville": "HERAKLION",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "KLX",
+   "nom": "KALAMATA",
+   "ville": "KALAMATA",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "EFL",
+   "nom": "KEFALLINIA",
+   "ville": "KEFALLINIA",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "KGS",
+   "nom": "KOS",
+   "ville": "KOS",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "CHQ",
+   "nom": "LA CANÉE",
+   "ville": "LA CANÉE",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "JMK",
+   "nom": "MYKONOS",
+   "ville": "MYKONOS",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "GPA",
+   "nom": "PATRAS",
+   "ville": "PATRAS",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "JTR",
+   "nom": "SANTORIN-THIRA",
+   "ville": "SANTORIN-THIRA",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "SKG",
+   "nom": "THESSALONIQUE",
+   "ville": "THESSALONIQUE",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": [
+    {
+     "code": "A3",
+     "nom": "AEGEAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "ZTH",
+   "nom": "ZAKYNTHOS",
+   "ville": "ZAKYNTHOS",
+   "iso2": "GR",
+   "pays": "GRECE",
+   "compagnies": []
+  },
+  {
+   "iata": "JAV",
+   "nom": "ILULISSAT",
+   "ville": "ILULISSAT",
+   "iso2": "GL",
+   "pays": "GROENLAND",
+   "compagnies": []
+  },
+  {
+   "iata": "SFJ",
+   "nom": "KANGERLUSSUAQ",
+   "ville": "KANGERLUSSUAQ",
+   "iso2": "GL",
+   "pays": "GROENLAND",
+   "compagnies": []
+  },
+  {
+   "iata": "GOH",
+   "nom": "NUUK MITTARFIK",
+   "ville": "NUUK MITTARFIK",
+   "iso2": "GL",
+   "pays": "GROENLAND",
+   "compagnies": [
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "CKY",
+   "nom": "CONAKRY",
+   "ville": "CONAKRY",
+   "iso2": "GN",
+   "pays": "GUINEE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "SSG",
+   "nom": "MALABO",
+   "ville": "MALABO",
+   "iso2": "GQ",
+   "pays": "GUINEE EQUATORIALE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "PAP",
+   "nom": "PORT AU PRINCE",
+   "ville": "PORT AU PRINCE",
+   "iso2": "HT",
+   "pays": "HAITI",
+   "compagnies": []
+  },
+  {
+   "iata": "HKG",
+   "nom": "HONG KONG",
+   "ville": "HONG KONG",
+   "iso2": "HK",
+   "pays": "HONG KONG",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "CX",
+     "nom": "CATHAY PACIFIC",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BUD",
+   "nom": "BUDAPEST",
+   "ville": "BUDAPEST",
+   "iso2": "HU",
+   "pays": "HONGRIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "DNU",
+     "nom": "DOT",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "E4",
+     "nom": "ENTER AIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "KLJ",
+     "nom": "JSC KLASJET",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "Paris-ORY Orly 2"
+    }
+   ]
+  },
+  {
+   "iata": "BLR",
+   "nom": "BANGALORE",
+   "ville": "BANGALORE",
+   "iso2": "IN",
+   "pays": "INDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "DEL",
+   "nom": "DELHI",
+   "ville": "DELHI",
+   "iso2": "IN",
+   "pays": "INDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "AI",
+     "nom": "AIR INDIA",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BOM",
+   "nom": "MUMBAI BOMBAY",
+   "ville": "MUMBAI BOMBAY",
+   "iso2": "IN",
+   "pays": "INDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "AI",
+     "nom": "AIR INDIA",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "IKA",
+   "nom": "TEHERAN IKA",
+   "ville": "TEHERAN",
+   "iso2": "IR",
+   "pays": "IRAN",
+   "compagnies": [
+    {
+     "code": "IR",
+     "nom": "IRAN AIR",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "ORK",
+   "nom": "CORK",
+   "ville": "CORK",
+   "iso2": "IE",
+   "pays": "IRLANDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "DUB",
+   "nom": "DUBLIN",
+   "ville": "DUBLIN",
+   "iso2": "IE",
+   "pays": "IRLANDE",
+   "compagnies": [
+    {
+     "code": "EI",
+     "nom": "AER LINGUS",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "5O",
+     "nom": "ASL AIRLINES FRANCE SA",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "SNN",
+   "nom": "SHANNON",
+   "ville": "SHANNON",
+   "iso2": "IE",
+   "pays": "IRLANDE",
+   "compagnies": [
+    {
+     "code": "EI",
+     "nom": "AER LINGUS",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "ARL",
+     "nom": "AIRLEC",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "LXE",
+     "nom": "AMELIA EXECUTIVE GMBH",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "KEF",
+   "nom": "REYKJAVIK",
+   "ville": "REYKJAVIK",
+   "iso2": "IS",
+   "pays": "ISLANDE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "OG",
+     "nom": "FLYPLAY",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "FI",
+     "nom": "ICELANDAIR",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "ETM",
+   "nom": "RAMON",
+   "ville": "RAMON",
+   "iso2": "IL",
+   "pays": "ISRAEL",
+   "compagnies": [
+    {
+     "code": "IZ",
+     "nom": "ARKIA ISRAELI",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "QS",
+     "nom": "SMARTWINGS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TLV",
+   "nom": "TEL AVIV",
+   "ville": "TEL AVIV",
+   "iso2": "IL",
+   "pays": "ISRAEL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "IZ",
+     "nom": "ARKIA ISRAELI",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "LY",
+     "nom": "EL AL ISRAEL AIRLINES",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "6H",
+     "nom": "ISRAIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 2 / Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "AHO",
+   "nom": "ALGHERO",
+   "ville": "ALGHERO",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": []
+  },
+  {
+   "iata": "AOI",
+   "nom": "ANCONE",
+   "ville": "ANCONE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "BRI",
+   "nom": "BARI",
+   "ville": "BARI",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "C3",
+     "nom": "TRADE AIR D.O.O.",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BLQ",
+   "nom": "BOLOGNE",
+   "ville": "BOLOGNE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "NO",
+     "nom": "NEOS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BZO",
+   "nom": "BOLZANO",
+   "ville": "BOLZANO",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "BQ",
+     "nom": "SKYALPS",
+     "terminal": "Paris-CDG Terminal 2G / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BDS",
+   "nom": "BRINDISI",
+   "ville": "BRINDISI",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": []
+  },
+  {
+   "iata": "CAG",
+   "nom": "CAGLIARI",
+   "ville": "CAGLIARI",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "CTA",
+   "nom": "CATANE",
+   "ville": "CATANE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "CIY",
+   "nom": "COMISO",
+   "ville": "COMISO",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": []
+  },
+  {
+   "iata": "FLR",
+   "nom": "FLORENCE",
+   "ville": "FLORENCE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "GOA",
+   "nom": "GÊNES",
+   "ville": "GÊNES",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "SUF",
+   "nom": "LAMEZIA TERME",
+   "ville": "LAMEZIA TERME",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "BGY",
+   "nom": "MILAN BERGAME ORIO",
+   "ville": "MILAN",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": []
+  },
+  {
+   "iata": "LIN",
+   "nom": "MILAN-LINATE",
+   "ville": "MILAN",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 1"
+    },
+    {
+     "code": "AZ",
+     "nom": "ITA AIRWAYS",
+     "terminal": "Paris-CDG Terminal 2B / Paris-ORY Orly 2"
+    }
+   ]
+  },
+  {
+   "iata": "MXP",
+   "nom": "MILAN-MALPENSA",
+   "ville": "MILAN",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "NAP",
+   "nom": "NAPLES",
+   "ville": "NAPLES",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "OLB",
+   "nom": "OLBIA",
+   "ville": "OLBIA",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "FRO",
+     "nom": "FROST AIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "PMO",
+   "nom": "PALERME",
+   "ville": "PALERME",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "PMF",
+   "nom": "PARME",
+   "ville": "PARME",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": []
+  },
+  {
+   "iata": "PSA",
+   "nom": "PISE",
+   "ville": "PISE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "FCO",
+   "nom": "ROME FIUMICINO",
+   "ville": "ROME",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "AZ",
+     "nom": "ITA AIRWAYS",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "W4",
+     "nom": "WIZZ AIR HUNGARY LTD",
+     "terminal": "Paris-ORY Orly 2"
+    }
+   ]
+  },
+  {
+   "iata": "QSR",
+   "nom": "SALERNO",
+   "ville": "SALERNO",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": []
+  },
+  {
+   "iata": "TRN",
+   "nom": "TURIN",
+   "ville": "TURIN",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "VCE",
+   "nom": "VENISE",
+   "ville": "VENISE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D / Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "VRN",
+   "nom": "VERONE",
+   "ville": "VERONE",
+   "iso2": "IT",
+   "pays": "ITALIE",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "KIX",
+   "nom": "OSAKA KANSAI",
+   "ville": "OSAKA",
+   "iso2": "JP",
+   "pays": "JAPON",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "HND",
+   "nom": "TOKYO HANEDA",
+   "ville": "TOKYO",
+   "iso2": "JP",
+   "pays": "JAPON",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "NH",
+     "nom": "ANA",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "JL",
+     "nom": "JAPAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "AMM",
+   "nom": "AMMAN Q.ALIA",
+   "ville": "AMMAN Q.ALIA",
+   "iso2": "JO",
+   "pays": "JORDANIE",
+   "compagnies": [
+    {
+     "code": "RJ",
+     "nom": "ROYAL JORDANIAN",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "AQJ",
+   "nom": "AQABA",
+   "ville": "AQABA",
+   "iso2": "JO",
+   "pays": "JORDANIE",
+   "compagnies": [
+    {
+     "code": "EAF",
+     "nom": "ELECTRA AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "2F",
+     "nom": "ETF AIRWAYS D.O.O",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "2E",
+     "nom": "ETF AIRWAYS D.O.O",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "NBO",
+   "nom": "NAIROBI",
+   "ville": "NAIROBI",
+   "iso2": "KE",
+   "pays": "KENYA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "KQ",
+     "nom": "KENYA AIRWAYS",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "KWI",
+   "nom": "KOWEIT",
+   "ville": "KOWEIT",
+   "iso2": "KW",
+   "pays": "KOWEIT",
+   "compagnies": [
+    {
+     "code": "J9",
+     "nom": "JAZEERA AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "KU",
+     "nom": "KUWAIT AIRWAYS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "RIX",
+   "nom": "RIGA",
+   "ville": "RIGA",
+   "iso2": "LV",
+   "pays": "LETTONIE",
+   "compagnies": [
+    {
+     "code": "BT",
+     "nom": "AIR BALTIC",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "BEY",
+   "nom": "BEYROUTH",
+   "ville": "BEYROUTH",
+   "iso2": "LB",
+   "pays": "LIBAN",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "ME",
+     "nom": "MEA MIDDLE EAST AIRLINES",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BEN",
+   "nom": "BENGHAZI",
+   "ville": "BENGHAZI",
+   "iso2": "LY",
+   "pays": "LIBYE",
+   "compagnies": [
+    {
+     "code": "MNS",
+     "nom": "MEDSKY AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "BM",
+     "nom": "MEDSKY AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "MJI",
+   "nom": "MITIGA",
+   "ville": "MITIGA",
+   "iso2": "LY",
+   "pays": "LIBYE",
+   "compagnies": [
+    {
+     "code": "MNS",
+     "nom": "MEDSKY AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "BM",
+     "nom": "MEDSKY AIRWAYS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "KUN",
+   "nom": "KAUNAS",
+   "ville": "KAUNAS",
+   "iso2": "LT",
+   "pays": "LITUANIE",
+   "compagnies": [
+    {
+     "code": "HOT",
+     "nom": "VALLETTA AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "VNO",
+   "nom": "VILNIUS",
+   "ville": "VILNIUS",
+   "iso2": "LT",
+   "pays": "LITUANIE",
+   "compagnies": [
+    {
+     "code": "BT",
+     "nom": "AIR BALTIC",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "LUX",
+   "nom": "LUXEMBOURG",
+   "ville": "LUXEMBOURG",
+   "iso2": "LU",
+   "pays": "LUXEMBOURG",
+   "compagnies": [
+    {
+     "code": "LG",
+     "nom": "LUXAIR",
+     "terminal": "Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "SKP",
+   "nom": "SKOPJE",
+   "ville": "SKOPJE",
+   "iso2": "MK",
+   "pays": "MACEDOINE",
+   "compagnies": [
+    {
+     "code": "MI",
+     "nom": "FREEBIRD AIRLINES EUROPE",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "TNR",
+   "nom": "ANTANANARIVO",
+   "ville": "ANTANANARIVO",
+   "iso2": "MG",
+   "pays": "MADAGASCAR",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "KUL",
+   "nom": "KUALA LUMPUR",
+   "ville": "KUALA LUMPUR",
+   "iso2": "MY",
+   "pays": "MALAISIE",
+   "compagnies": [
+    {
+     "code": "MH",
+     "nom": "MALAYSIA AIRLINES",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "MLE",
+   "nom": "MALE",
+   "ville": "MALE",
+   "iso2": "MV",
+   "pays": "MALDIVES",
+   "compagnies": [
+    {
+     "code": "CAJ",
+     "nom": "AIR CARAIBES ATLANTIQUE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "B4",
+     "nom": "BEOND",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "BKO",
+   "nom": "BAMAKO",
+   "ville": "BAMAKO",
+   "iso2": "ML",
+   "pays": "MALI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "MLA",
+   "nom": "MALTE",
+   "ville": "MALTE",
+   "iso2": "MT",
+   "pays": "MALTE",
+   "compagnies": [
+    {
+     "code": "KM",
+     "nom": "KM MALTA AIRLINES",
+     "terminal": "Paris-CDG Terminal 2B / Paris-ORY Orly 2"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "AGA",
+   "nom": "AGADIR",
+   "ville": "AGADIR",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "CMN",
+   "nom": "CASABLANCA",
+   "ville": "CASABLANCA",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-CDG Terminal 2B / Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "VIL",
+   "nom": "DAKHLA",
+   "ville": "DAKHLA",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "ERH",
+   "nom": "ERRACHIDIA",
+   "ville": "ERRACHIDIA",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "ESU",
+   "nom": "ESSAOUIRA",
+   "ville": "ESSAOUIRA",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "FEZ",
+   "nom": "FÈS",
+   "ville": "FÈS",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "RAK",
+   "nom": "MARRAKECH",
+   "ville": "MARRAKECH",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-CDG Terminal 2B / Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "NDR",
+   "nom": "NADOR",
+   "ville": "NADOR",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": []
+  },
+  {
+   "iata": "OZZ",
+   "nom": "OUARZAZATE",
+   "ville": "OUARZAZATE",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "OUD",
+   "nom": "OUJDA",
+   "ville": "OUJDA",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "5O",
+     "nom": "ASL AIRLINES FRANCE SA",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "RBA",
+   "nom": "RABAT",
+   "ville": "RABAT",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-CDG Terminal 2B / Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TNG",
+   "nom": "TANGER",
+   "ville": "TANGER",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TTU",
+   "nom": "TETOUAN",
+   "ville": "TETOUAN",
+   "iso2": "MA",
+   "pays": "MAROC",
+   "compagnies": [
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "MRU",
+   "nom": "ILE MAURICE",
+   "ville": "ILE MAURICE",
+   "iso2": "MU",
+   "pays": "MAURICE (ILE)",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "MK",
+     "nom": "AIR MAURITIUS",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "SS",
+     "nom": "CORSAIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "ATR",
+   "nom": "ATAR",
+   "ville": "ATAR",
+   "iso2": "MR",
+   "pays": "MAURITANIE",
+   "compagnies": [
+    {
+     "code": "5O",
+     "nom": "ASL AIRLINES FRANCE SA",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "NKC",
+   "nom": "NOUAKCHOTT",
+   "ville": "NOUAKCHOTT",
+   "iso2": "MR",
+   "pays": "MAURITANIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "CUN",
+   "nom": "CANCUN",
+   "ville": "CANCUN",
+   "iso2": "MX",
+   "pays": "MEXIQUE",
+   "compagnies": [
+    {
+     "code": "TX",
+     "nom": "AIR CARAIBES",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "GDL",
+   "nom": "GUADALAJARA",
+   "ville": "GUADALAJARA",
+   "iso2": "MX",
+   "pays": "MEXIQUE",
+   "compagnies": [
+    {
+     "code": "AM",
+     "nom": "AEROMEXICO",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "MEX",
+   "nom": "MEXICO",
+   "ville": "MEXICO",
+   "iso2": "MX",
+   "pays": "MEXIQUE",
+   "compagnies": [
+    {
+     "code": "AM",
+     "nom": "AEROMEXICO",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "MTY",
+   "nom": "MONTERREY",
+   "ville": "MONTERREY",
+   "iso2": "MX",
+   "pays": "MEXIQUE",
+   "compagnies": [
+    {
+     "code": "AM",
+     "nom": "AEROMEXICO",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "RMO",
+   "nom": "CHISINAU",
+   "ville": "CHISINAU",
+   "iso2": "MD",
+   "pays": "MOLDAVIE (REPUBLIQUE DE)",
+   "compagnies": [
+    {
+     "code": "F6",
+     "nom": "FLY2SKY",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "5F",
+     "nom": "FLYONE",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "PAP",
+     "nom": "POLARIS AVIATION GROUP",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "Z9",
+     "nom": "POLARIS AVIATION GROUP",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "4V",
+     "nom": "SKY UP NISTRU",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "TGD",
+   "nom": "PODGORICA",
+   "ville": "PODGORICA",
+   "iso2": "ME",
+   "pays": "MONTENEGRO",
+   "compagnies": [
+    {
+     "code": "4O",
+     "nom": "AIR MONTENEGRO",
+     "terminal": "Paris-CDG Terminal 2B"
+    }
+   ]
+  },
+  {
+   "iata": "TIV",
+   "nom": "TIVAT",
+   "ville": "TIVAT",
+   "iso2": "ME",
+   "pays": "MONTENEGRO",
+   "compagnies": []
+  },
+  {
+   "iata": "NIM",
+   "nom": "NIAMEY",
+   "ville": "NIAMEY",
+   "iso2": "NE",
+   "pays": "NIGER",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "ABV",
+   "nom": "ABUJA",
+   "ville": "ABUJA",
+   "iso2": "NG",
+   "pays": "NIGERIA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "LOS",
+   "nom": "LAGOS",
+   "ville": "LAGOS",
+   "iso2": "NG",
+   "pays": "NIGERIA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "BGO",
+   "nom": "BERGEN",
+   "ville": "BERGEN",
+   "iso2": "NO",
+   "pays": "NORVEGE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "EVE",
+   "nom": "EVENES",
+   "ville": "EVENES",
+   "iso2": "NO",
+   "pays": "NORVEGE",
+   "compagnies": []
+  },
+  {
+   "iata": "OSL",
+   "nom": "OSLO",
+   "ville": "OSLO",
+   "iso2": "NO",
+   "pays": "NORVEGE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "DY",
+     "nom": "NORWEGIAN",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "SK",
+     "nom": "SCANDINAVIAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TRF",
+   "nom": "OSLO SANDEFJORD",
+   "ville": "OSLO GARDERMOEN",
+   "iso2": "NO",
+   "pays": "NORVEGE",
+   "compagnies": []
+  },
+  {
+   "iata": "TOS",
+   "nom": "TROMSO",
+   "ville": "TROMSO",
+   "iso2": "NO",
+   "pays": "NORVEGE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "DY",
+     "nom": "NORWEGIAN",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "MCT",
+   "nom": "MASCATE",
+   "ville": "MASCATE",
+   "iso2": "OM",
+   "pays": "OMAN",
+   "compagnies": [
+    {
+     "code": "WY",
+     "nom": "OMAN AIR",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "TAS",
+   "nom": "TACHKENT",
+   "ville": "TACHKENT",
+   "iso2": "UZ",
+   "pays": "OUZBEKISTAN",
+   "compagnies": [
+    {
+     "code": "HY",
+     "nom": "UZBEKISTAN AIRWAYS",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "UGC",
+   "nom": "URGENCH",
+   "ville": "URGENCH",
+   "iso2": "UZ",
+   "pays": "OUZBEKISTAN",
+   "compagnies": []
+  },
+  {
+   "iata": "ISB",
+   "nom": "ISLAMABAD",
+   "ville": "ISLAMABAD",
+   "iso2": "PK",
+   "pays": "PAKISTAN",
+   "compagnies": [
+    {
+     "code": "PK",
+     "nom": "PAKISTAN INTL AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "LHE",
+   "nom": "LAHORE",
+   "ville": "LAHORE",
+   "iso2": "PK",
+   "pays": "PAKISTAN",
+   "compagnies": [
+    {
+     "code": "PK",
+     "nom": "PAKISTAN INTL AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "PTY",
+   "nom": "PANAMA CITY",
+   "ville": "PANAMA CITY",
+   "iso2": "PA",
+   "pays": "PANAMA",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "AMS",
+   "nom": "AMSTERDAM",
+   "ville": "AMSTERDAM",
+   "iso2": "NL",
+   "pays": "PAYS-BAS",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "CI",
+     "nom": "CHINA AIRLINES",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "6E",
+     "nom": "INDIGO AIRLINES",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "KL",
+     "nom": "KLM",
+     "terminal": "Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "RTM",
+   "nom": "ROTTERDAM",
+   "ville": "ROTTERDAM",
+   "iso2": "NL",
+   "pays": "PAYS-BAS",
+   "compagnies": []
+  },
+  {
+   "iata": "LIM",
+   "nom": "LIMA",
+   "ville": "LIMA",
+   "iso2": "PE",
+   "pays": "PEROU",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "MNL",
+   "nom": "MANILLE",
+   "ville": "MANILLE",
+   "iso2": "PH",
+   "pays": "PHILIPPINES",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "KRK",
+   "nom": "CRACOVIE",
+   "ville": "CRACOVIE",
+   "iso2": "PL",
+   "pays": "POLOGNE",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "LO",
+     "nom": "LOT POLISH AIRLINES",
+     "terminal": "Paris-ORY Orly 2"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "KTW",
+   "nom": "KATOWICE",
+   "ville": "KATOWICE",
+   "iso2": "PL",
+   "pays": "POLOGNE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "LCJ",
+   "nom": "LODZ",
+   "ville": "LODZ",
+   "iso2": "PL",
+   "pays": "POLOGNE",
+   "compagnies": []
+  },
+  {
+   "iata": "WAW",
+   "nom": "VARSOVIE",
+   "ville": "VARSOVIE",
+   "iso2": "PL",
+   "pays": "POLOGNE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "LO",
+     "nom": "LOT POLISH AIRLINES",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "Paris-ORY Orly 2"
+    }
+   ]
+  },
+  {
+   "iata": "BYJ",
+   "nom": "BEJA",
+   "ville": "BEJA",
+   "iso2": "PT",
+   "pays": "PORTUGAL",
+   "compagnies": [
+    {
+     "code": "HFL",
+     "nom": "LEAF LEASE & FLY LTD",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "FAO",
+   "nom": "FARO",
+   "ville": "FARO",
+   "iso2": "PT",
+   "pays": "PORTUGAL",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "FNC",
+   "nom": "FUNCHAL",
+   "ville": "FUNCHAL",
+   "iso2": "PT",
+   "pays": "PORTUGAL",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "LIS",
+   "nom": "LISBONNE",
+   "ville": "LISBONNE",
+   "iso2": "PT",
+   "pays": "PORTUGAL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "TP",
+     "nom": "TAP AIR PORTUGAL",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "PDL",
+   "nom": "PONTA DELGADA",
+   "ville": "PONTA DELGADA",
+   "iso2": "PT",
+   "pays": "PORTUGAL",
+   "compagnies": [
+    {
+     "code": "S4",
+     "nom": "SATA INTL",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "OPO",
+   "nom": "PORTO",
+   "ville": "PORTO",
+   "iso2": "PT",
+   "pays": "PORTUGAL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TP",
+     "nom": "TAP AIR PORTUGAL",
+     "terminal": "Paris-ORY Orly 1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "DOH",
+   "nom": "DOHA",
+   "ville": "DOHA",
+   "iso2": "QA",
+   "pays": "QATAR",
+   "compagnies": [
+    {
+     "code": "QR",
+     "nom": "QATAR AIRWAYS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "GHV",
+   "nom": "BRASOV GHIMBAV",
+   "ville": "BRASOV GHIMBAV",
+   "iso2": "RO",
+   "pays": "ROUMANIE",
+   "compagnies": []
+  },
+  {
+   "iata": "BBU",
+   "nom": "BUCAREST BANEASA",
+   "ville": "BUCAREST",
+   "iso2": "RO",
+   "pays": "ROUMANIE",
+   "compagnies": [
+    {
+     "code": "KK",
+     "nom": "LEAV AVIATION",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "C3",
+     "nom": "TRADE AIR D.O.O.",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "OTP",
+   "nom": "BUCAREST OTOPENI",
+   "ville": "BUCAREST",
+   "iso2": "RO",
+   "pays": "ROUMANIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "A2",
+     "nom": "ANIMAWINGS",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "H4",
+     "nom": "HISKY",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "RO",
+     "nom": "TAROM",
+     "terminal": "Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "ABZ",
+   "nom": "ABERDEEN DYCE",
+   "ville": "ABERDEEN DYCE",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "BFS",
+   "nom": "BELFAST",
+   "ville": "BELFAST",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "BHX",
+   "nom": "BIRMINGHAM",
+   "ville": "BIRMINGHAM",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "BOH",
+   "nom": "BOURNEMOUTH",
+   "ville": "BOURNEMOUTH",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": []
+  },
+  {
+   "iata": "BRS",
+   "nom": "BRISTOL",
+   "ville": "BRISTOL",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "CWL",
+   "nom": "CARDIFF",
+   "ville": "CARDIFF",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "EMA",
+   "nom": "EAST MIDLANDS",
+   "ville": "NOTTINGHAM",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": []
+  },
+  {
+   "iata": "EDI",
+   "nom": "EDIMBOURG",
+   "ville": "EDIMBOURG",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "GLA",
+   "nom": "GLASGOW",
+   "ville": "GLASGOW",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "GCI",
+   "nom": "GUERNESEY",
+   "ville": "GUERNESEY",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "GR",
+     "nom": "AURIGNY GUERNSEY'S AIRLINE",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "JER",
+   "nom": "JERSEY",
+   "ville": "JERSEY",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "SI",
+     "nom": "BLUE ISLANDS",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "LM",
+     "nom": "LOGANAIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "LOG",
+     "nom": "LOGANAIR LTD",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "LBA",
+   "nom": "LEEDS",
+   "ville": "LEEDS",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "LPL",
+   "nom": "LIVERPOOL",
+   "ville": "LIVERPOOL",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "LGW",
+   "nom": "LONDRES GATWICK",
+   "ville": "LONDRES",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "CND",
+     "nom": "CORENDON DUTCH AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "SEN",
+   "nom": "LONDRES SOUTHEND",
+   "ville": "LONDRES SOUTHEND",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "LHR",
+   "nom": "LONDRES-HEATHROW",
+   "ville": "LONDRES",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "BA",
+     "nom": "BRITISH AIRWAYS",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "LTN",
+   "nom": "LONDRES-LUTON",
+   "ville": "LONDRES",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "W9",
+     "nom": "WIZZ AIR UK LTD",
+     "terminal": "Paris-ORY Orly 2"
+    }
+   ]
+  },
+  {
+   "iata": "STN",
+   "nom": "LONDRES-STANSTED",
+   "ville": "LONDRES",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "MAN",
+   "nom": "MANCHESTER",
+   "ville": "MANCHESTER",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "ARN",
+     "nom": "AERONEXUS CORPORATE",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "DL",
+     "nom": "DELTA AIR LINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "NCL",
+   "nom": "NEWCASTLE",
+   "ville": "NEWCASTLE",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "SOU",
+   "nom": "SOUTHAMPTON",
+   "ville": "SOUTHAMPTON",
+   "iso2": "GB",
+   "pays": "ROYAUME-UNI",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "KGL",
+   "nom": "KIGALI",
+   "ville": "KIGALI",
+   "iso2": "RW",
+   "pays": "RWANDA",
+   "compagnies": [
+    {
+     "code": "WB",
+     "nom": "RWANDAIR",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "CSK",
+   "nom": "CAP SKIRRING",
+   "ville": "CAP SKIRRING",
+   "iso2": "SN",
+   "pays": "SENEGAL",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "DSS",
+   "nom": "DAKAR",
+   "ville": "DAKAR",
+   "iso2": "SN",
+   "pays": "SENEGAL",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "HC",
+     "nom": "AIR SÉNÉGAL",
+     "terminal": "Paris-CDG Terminal 2A / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BEG",
+   "nom": "BELGRADE",
+   "ville": "BELGRADE",
+   "iso2": "RS",
+   "pays": "SERBIE",
+   "compagnies": [
+    {
+     "code": "JU",
+     "nom": "AIR SERBIA",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-CDG Terminal 2D"
+    }
+   ]
+  },
+  {
+   "iata": "SIN",
+   "nom": "SINGAPOUR",
+   "ville": "SINGAPOUR",
+   "iso2": "SG",
+   "pays": "SINGAPOUR",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SQ",
+     "nom": "SINGAPORE AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "BTS",
+   "nom": "BRATISLAVA",
+   "ville": "BRATISLAVA",
+   "iso2": "SK",
+   "pays": "SLOVAQUIE",
+   "compagnies": []
+  },
+  {
+   "iata": "LJU",
+   "nom": "LJUBLJANA",
+   "ville": "LJUBLJANA",
+   "iso2": "SI",
+   "pays": "SLOVENIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "2L",
+     "nom": "HELVETIC AIRWAYS AG",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "LYR",
+   "nom": "LONGYEARBYEN",
+   "ville": "LONGYEARBYEN",
+   "iso2": "SJ",
+   "pays": "SPITZBERG ET JAN MAYEN (ILES)",
+   "compagnies": []
+  },
+  {
+   "iata": "CMB",
+   "nom": "COLOMBO",
+   "ville": "COLOMBO",
+   "iso2": "LK",
+   "pays": "SRI LANKA",
+   "compagnies": [
+    {
+     "code": "BF",
+     "nom": "FRENCH BEE",
+     "terminal": "Paris-ORY Orly 4"
+    },
+    {
+     "code": "UL",
+     "nom": "SRILANKAN",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "GOT",
+   "nom": "GOTEBORG",
+   "ville": "GOTEBORG",
+   "iso2": "SE",
+   "pays": "SUEDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "LLA",
+   "nom": "LULEA",
+   "ville": "LULEA",
+   "iso2": "SE",
+   "pays": "SUEDE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "SFT",
+   "nom": "SKELLEFTEA AIRPO",
+   "ville": "SKELLEFTEA AIRPO",
+   "iso2": "SE",
+   "pays": "SUEDE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "ARN",
+   "nom": "STOCKHOLM ARLANDA",
+   "ville": "STOCKHOLM",
+   "iso2": "SE",
+   "pays": "SUEDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR INTERNATIONAL",
+     "terminal": "Paris-CDG Terminal 2D"
+    },
+    {
+     "code": "SK",
+     "nom": "SCANDINAVIAN AIRLINES",
+     "terminal": "Paris-CDG Terminal 2B"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "VST",
+   "nom": "VASTERAS",
+   "ville": "VASTERAS",
+   "iso2": "SE",
+   "pays": "SUEDE",
+   "compagnies": []
+  },
+  {
+   "iata": "BSL",
+   "nom": "BALE-MULHOUSE",
+   "ville": "BALE-MULHOUSE",
+   "iso2": "CH",
+   "pays": "SUISSE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    }
+   ]
+  },
+  {
+   "iata": "GVA",
+   "nom": "GENÈVE",
+   "ville": "GENÈVE",
+   "iso2": "CH",
+   "pays": "SUISSE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "Paris-ORY Orly 1"
+    }
+   ]
+  },
+  {
+   "iata": "ZRH",
+   "nom": "ZURICH",
+   "ville": "ZURICH",
+   "iso2": "CH",
+   "pays": "SUISSE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "LX",
+     "nom": "SWISS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "TPE",
+   "nom": "TAIPEI",
+   "ville": "TAIPEI",
+   "iso2": "TW",
+   "pays": "TAIWAN",
+   "compagnies": [
+    {
+     "code": "BR",
+     "nom": "EVA AIRWAYS",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "JRO",
+   "nom": "KILIMANDJARO",
+   "ville": "KILIMANDJARO",
+   "iso2": "TZ",
+   "pays": "TANZANIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E / Paris-CDG Terminal 2F"
+    }
+   ]
+  },
+  {
+   "iata": "ZNZ",
+   "nom": "ZANZIBAR",
+   "ville": "ZANZIBAR",
+   "iso2": "TZ",
+   "pays": "TANZANIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "NDJ",
+   "nom": "NDJAMENA",
+   "ville": "NDJAMENA",
+   "iso2": "TD",
+   "pays": "TCHAD",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "PRG",
+   "nom": "PRAGUE",
+   "ville": "PRAGUE",
+   "iso2": "CZ",
+   "pays": "TCHEQUE (REPUBLIQUE)",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F / Paris-CDG Terminal 2G"
+    },
+    {
+     "code": "QS",
+     "nom": "SMARTWINGS",
+     "terminal": "Paris-CDG Terminal 2D / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "BKK",
+   "nom": "BANGKOK",
+   "ville": "BANGKOK",
+   "iso2": "TH",
+   "pays": "THAILANDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "SB",
+     "nom": "AIRCALIN",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TG",
+     "nom": "THAI AIRWAYS INTERNATIONAL",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "HKT",
+   "nom": "PHUKET",
+   "ville": "PHUKET",
+   "iso2": "TH",
+   "pays": "THAILANDE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "LFW",
+   "nom": "LOMÉ",
+   "ville": "LOMÉ",
+   "iso2": "TG",
+   "pays": "TOGO",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    }
+   ]
+  },
+  {
+   "iata": "DJE",
+   "nom": "DJERBA",
+   "ville": "DJERBA",
+   "iso2": "TN",
+   "pays": "TUNISIE",
+   "compagnies": [
+    {
+     "code": "BJ",
+     "nom": "NOUVEL AIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "TU",
+     "nom": "TUNIS AIR",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "NBE",
+   "nom": "ENFIDHA",
+   "ville": "ENFIDHA",
+   "iso2": "TN",
+   "pays": "TUNISIE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "MIR",
+   "nom": "MONASTIR",
+   "ville": "MONASTIR",
+   "iso2": "TN",
+   "pays": "TUNISIE",
+   "compagnies": [
+    {
+     "code": "BJ",
+     "nom": "NOUVEL AIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "TU",
+     "nom": "TUNIS AIR",
+     "terminal": "Paris-CDG Terminal 3 / Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "SFA",
+   "nom": "SFAX",
+   "ville": "SFAX",
+   "iso2": "TN",
+   "pays": "TUNISIE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TOE",
+   "nom": "TOZEUR",
+   "ville": "TOZEUR",
+   "iso2": "TN",
+   "pays": "TUNISIE",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    }
+   ]
+  },
+  {
+   "iata": "TUN",
+   "nom": "TUNIS",
+   "ville": "TUNIS",
+   "iso2": "TN",
+   "pays": "TUNISIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "BJ",
+     "nom": "NOUVEL AIR",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 3"
+    },
+    {
+     "code": "TU",
+     "nom": "TUNIS AIR",
+     "terminal": "Paris-CDG Terminal 3 / Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "ESB",
+   "nom": "ANKARA ESENBOGA",
+   "ville": "ANKARA",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "VF",
+     "nom": "AJET AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "AYT",
+   "nom": "ANTALYA",
+   "ville": "ANTALYA",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "4M",
+     "nom": "MAVI GOK HAVACILIK A.S.",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "XQ",
+     "nom": "SUNEXPRESS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "BJV",
+   "nom": "BODRUM MILAS",
+   "ville": "BODRUM/IMSIK",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": []
+  },
+  {
+   "iata": "GZT",
+   "nom": "GAZIANTEP",
+   "ville": "GAZIANTEP",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "XQ",
+     "nom": "SUNEXPRESS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "IST",
+   "nom": "ISTANBUL",
+   "ville": "ISTANBUL",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2F"
+    },
+    {
+     "code": "STW",
+     "nom": "SOUTHWIND AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "2S",
+     "nom": "SOUTHWIND AIRLINES",
+     "terminal": "Paris-CDG Terminal 3"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA",
+     "terminal": "Paris-ORY Orly 2 / Paris-ORY Orly 3"
+    },
+    {
+     "code": "TK",
+     "nom": "TURKISH AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    }
+   ]
+  },
+  {
+   "iata": "SAW",
+   "nom": "ISTANBUL SABIHA",
+   "ville": "ISTANBUL AIRPORT",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "VF",
+     "nom": "AJET AIRLINES",
+     "terminal": "Paris-CDG Terminal 1"
+    },
+    {
+     "code": "PC",
+     "nom": "PEGASUS",
+     "terminal": "Paris-ORY Orly 4"
+    }
+   ]
+  },
+  {
+   "iata": "ADB",
+   "nom": "IZMIR ADNAN MEND",
+   "ville": "IZMIR",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "XQ",
+     "nom": "SUNEXPRESS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "ASR",
+   "nom": "KAYSERI",
+   "ville": "KAYSERI",
+   "iso2": "TR",
+   "pays": "TURQUIE",
+   "compagnies": [
+    {
+     "code": "XQ",
+     "nom": "SUNEXPRESS",
+     "terminal": "Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "HAN",
+   "nom": "HANOI",
+   "ville": "HANOI",
+   "iso2": "VN",
+   "pays": "VIETNAM",
+   "compagnies": [
+    {
+     "code": "VJC",
+     "nom": "VIETJET",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "VN",
+     "nom": "VIETNAM AIRLINES",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  },
+  {
+   "iata": "SGN",
+   "nom": "HO CHI MINH",
+   "ville": "HO CHI MINH",
+   "iso2": "VN",
+   "pays": "VIETNAM",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "VJC",
+     "nom": "VIETJET",
+     "terminal": "Paris-CDG Terminal 2E"
+    },
+    {
+     "code": "VN",
+     "nom": "VIETNAM AIRLINES",
+     "terminal": "Paris-CDG Terminal 2C / Paris-CDG Terminal 3"
+    }
+   ]
+  }
+ ]
+}

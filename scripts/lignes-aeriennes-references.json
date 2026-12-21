@@ -1,0 +1,5388 @@
+{
+ "aeroports": {
+  "AAE": {
+   "aEn": "Annaba Rabah Bitat Airport",
+   "aFr": "aéroport d'Annaba - Rabah-Bitat",
+   "lat": 36.8222,
+   "lon": 7.8094,
+   "oa": "Annaba Rabah Bitat Airport",
+   "vEn": "Annaba",
+   "vFr": "Annaba",
+   "vOa": "Annaba",
+   "wd": "Q979270"
+  },
+  "ABJ": {
+   "aEn": "Port Bouet Airport",
+   "aFr": "aéroport international Félix-Houphouët-Boigny",
+   "lat": 5.2614,
+   "lon": -3.9258,
+   "oa": "Félix-Houphouët-Boigny International Airport",
+   "vEn": "Abidjan",
+   "vFr": "Abidjan",
+   "vOa": "Abidjan",
+   "wd": "Q1165280"
+  },
+  "ABV": {
+   "aEn": "Nnamdi Azikiwe International Airport",
+   "aFr": "aéroport international Nnamdi Azikiwe",
+   "lat": 9.0068,
+   "lon": 7.2632,
+   "oa": "Nnamdi Azikiwe International Airport",
+   "vEn": "Abuja",
+   "vFr": "Abuja",
+   "vOa": "Abuja",
+   "wd": "Q525030"
+  },
+  "ABZ": {
+   "aEn": "Aberdeen Airport",
+   "aFr": "aéroport d'Aberdeen",
+   "lat": 57.2019,
+   "lon": -2.1978,
+   "oa": "Aberdeen International Airport",
+   "vEn": "Aberdeen",
+   "vFr": "Aberdeen",
+   "vOa": "Aberdeen",
+   "wd": "Q8981"
+  },
+  "ACE": {
+   "aEn": "César Manrique Lanzarote Airport",
+   "aFr": "aéroport de Lanzarote",
+   "lat": 28.9456,
+   "lon": -13.6053,
+   "oa": "César Manrique-Lanzarote Airport",
+   "vEn": "San Bartolomé",
+   "vFr": "San Bartolomé",
+   "vOa": "San Bartolomé",
+   "wd": "Q1430865"
+  },
+  "ADB": {
+   "aEn": "İzmir Adnan Menderes Airport",
+   "aFr": "aéroport Adnan-Menderes",
+   "lat": 38.2892,
+   "lon": 27.155,
+   "oa": "Adnan Menderes International Airport",
+   "vEn": "İzmir",
+   "vFr": "Izmir",
+   "vOa": "Gaziemir",
+   "wd": "Q504382"
+  },
+  "ADD": {
+   "aEn": "Addis Ababa Bole International Airport",
+   "aFr": "aéroport international de Bole",
+   "lat": 8.9778,
+   "lon": 38.7994,
+   "oa": "Addis Ababa Bole International Airport",
+   "vEn": "Addis Ababa",
+   "vFr": "Addis-Abeba",
+   "vOa": "Addis Ababa",
+   "wd": "Q44923"
+  },
+  "AGA": {
+   "aEn": "Agadir–Al Massira Airport",
+   "aFr": "aéroport Agadir - Al Massira",
+   "lat": 30.3225,
+   "lon": -9.4114,
+   "oa": "Al Massira Airport",
+   "vEn": "Agadir",
+   "vFr": "Agadir",
+   "vOa": "Agadir (Temsia)",
+   "wd": "Q1416280"
+  },
+  "AGP": {
+   "aEn": "Málaga–Costa del Sol Airport",
+   "aFr": "aéroport de Málaga-Costa del Sol",
+   "lat": 36.675,
+   "lon": -4.4992,
+   "oa": "Málaga-Costa del Sol Airport",
+   "vEn": "Málaga",
+   "vFr": "Malaga",
+   "vOa": "Málaga",
+   "wd": "Q690894"
+  },
+  "AHO": {
+   "aEn": "Alghero Fertilia airport",
+   "aFr": "aéroport d'Alghero-Fertilia",
+   "lat": 40.6311,
+   "lon": 8.2886,
+   "oa": "Alghero-Fertilia Airport",
+   "vEn": "Alghero",
+   "vFr": "Alghero",
+   "vOa": "Alghero",
+   "wd": "Q1321390"
+  },
+  "AJA": {
+   "aEn": "Ajaccio Napoleon Bonaparte Airport",
+   "aFr": "aéroport d'Ajaccio Napoléon-Bonaparte",
+   "lat": 41.9239,
+   "lon": 8.8025,
+   "oa": "Ajaccio Napoléon Bonaparte airport",
+   "vEn": "Ajaccio",
+   "vFr": "Ajaccio",
+   "vOa": "Ajaccio",
+   "wd": "Q583453"
+  },
+  "ALC": {
+   "aEn": "Alicante Airport",
+   "aFr": "aéroport d'Alicante",
+   "lat": 38.2822,
+   "lon": -0.5581,
+   "oa": "Alicante-Elche Miguel Hernández Airport",
+   "vEn": "Alicante",
+   "vFr": "Alicante",
+   "vOa": "Alicante",
+   "wd": "Q849314"
+  },
+  "ALG": {
+   "aEn": "Algiers Houari Boumediene Airport",
+   "aFr": "aéroport Houari-Boumédiène",
+   "lat": 36.6944,
+   "lon": 3.2169,
+   "oa": "Houari Boumediene Airport",
+   "vEn": "Algiers",
+   "vFr": "Alger",
+   "vOa": "Algiers",
+   "wd": "Q623452"
+  },
+  "AMM": {
+   "aEn": "Queen Alia International Airport",
+   "aFr": "aéroport international Reine Alia",
+   "lat": 31.7225,
+   "lon": 35.9933,
+   "oa": "Queen Alia International Airport",
+   "vEn": "Amman",
+   "vFr": "Amman",
+   "vOa": "Amman",
+   "wd": "Q721494"
+  },
+  "AMS": {
+   "aEn": "Amsterdam Schiphol Airport",
+   "aFr": "aéroport d'Amsterdam-Schiphol",
+   "lat": 52.3081,
+   "lon": 4.7642,
+   "oa": "Amsterdam Airport Schiphol",
+   "vEn": "Amsterdam",
+   "vFr": "Amsterdam",
+   "vOa": "Amsterdam",
+   "wd": "Q9694"
+  },
+  "AOI": {
+   "aEn": "Ancona/Falconara Airport",
+   "aFr": "aéroport d'Ancône-Falconara",
+   "lat": 43.6167,
+   "lon": 13.3603,
+   "oa": "Marche Airport",
+   "vEn": "Ancona",
+   "vFr": "Ancône",
+   "vOa": "Falconara Marittima (AN)",
+   "wd": "Q1155932"
+  },
+  "AQJ": {
+   "aEn": "King Hussein International Airport",
+   "aFr": "aéroport international du roi Hussein",
+   "lat": 29.6116,
+   "lon": 35.0181,
+   "oa": "King Hussein International Airport",
+   "vEn": "Aqaba",
+   "vFr": "Aqaba",
+   "vOa": "Aqaba",
+   "wd": "Q1430839"
+  },
+  "ARN": {
+   "aEn": "Stockholm Arlanda Airport",
+   "aFr": "aéroport de Stockholm-Arlanda",
+   "lat": 59.6519,
+   "lon": 17.9186,
+   "oa": "Stockholm-Arlanda Airport",
+   "vEn": "Stockholm",
+   "vFr": "Stockholm",
+   "vOa": "Stockholm",
+   "wd": "Q223499"
+  },
+  "ASR": {
+   "aEn": "Erkilet International Airport",
+   "aFr": "aéroport international d'Erkilet",
+   "lat": 38.7703,
+   "lon": 35.4953,
+   "oa": "Kayseri Erkilet International Airport",
+   "vEn": "Kayseri",
+   "vFr": "Kayseri",
+   "vOa": "Kayseri",
+   "wd": "Q1431698"
+  },
+  "ASW": {
+   "aEn": "Aswan International Airport",
+   "aFr": "aéroport international d'Assouan",
+   "lat": 23.9642,
+   "lon": 32.8197,
+   "oa": "Aswan International Airport",
+   "vEn": "Aswan",
+   "vFr": "Assouan",
+   "vOa": "Aswan",
+   "wd": "Q752537"
+  },
+  "ATH": {
+   "aEn": "Athens International Airport \"Eleftherios Venizelos\"",
+   "aFr": "aéroport international d'Athènes Elefthérios-Venizélos",
+   "lat": 37.9364,
+   "lon": 23.9444,
+   "oa": "Athens Eleftherios Venizelos International Airport",
+   "vEn": "Athens",
+   "vFr": "Athènes",
+   "vOa": "Spata-Artemida",
+   "wd": "Q211734"
+  },
+  "ATL": {
+   "aEn": "Hartsfield–Jackson Atlanta International Airport",
+   "aFr": "aéroport international Hartsfield-Jackson d'Atlanta",
+   "lat": 33.6367,
+   "lon": -84.4281,
+   "oa": "Hartsfield Jackson Atlanta International Airport",
+   "vEn": "Atlanta",
+   "vFr": "Atlanta",
+   "vOa": "Atlanta",
+   "wd": "Q214861"
+  },
+  "ATR": {
+   "aEn": "Atar International Airport",
+   "aFr": "aéroport international d'Atar",
+   "lat": 20.5067,
+   "lon": -13.0431,
+   "oa": "Atar International Airport",
+   "vEn": "Atar",
+   "vFr": "Atar",
+   "vOa": "Atar",
+   "wd": "Q2670961"
+  },
+  "ATZ": {
+   "aEn": "Assiut Airport",
+   "aFr": "aéroport d'Assiout",
+   "lat": 27.0464,
+   "lon": 31.0119,
+   "oa": "Asyut International Airport",
+   "vEn": "Asyut",
+   "vFr": "Assiout",
+   "vOa": "Asyut",
+   "wd": "Q2107478"
+  },
+  "AUH": {
+   "aEn": "Zayed International Airport",
+   "aFr": "aéroport international Zayed",
+   "lat": 24.4331,
+   "lon": 54.6511,
+   "oa": "Zayed International Airport",
+   "vEn": "Abu Dhabi",
+   "vFr": "Abou Dabi",
+   "vOa": "Abu Dhabi",
+   "wd": "Q643562"
+  },
+  "AUR": {
+   "aEn": "Aurillac Airport",
+   "aFr": "aéroport d'Aurillac",
+   "lat": 44.8975,
+   "lon": 2.4167,
+   "oa": "Aurillac airport",
+   "vEn": "Aurillac",
+   "vFr": "Aurillac",
+   "vOa": "Aurillac",
+   "wd": "Q1430905"
+  },
+  "AUS": {
+   "aEn": "Austin-Bergstrom International Airport",
+   "aFr": "aéroport international Austin-Bergstrom",
+   "lat": 30.1944,
+   "lon": -97.67,
+   "oa": "Austin Bergstrom International Airport",
+   "vEn": "Greater Austin",
+   "vFr": "Austin",
+   "vOa": "Austin",
+   "wd": "Q1430913"
+  },
+  "AYT": {
+   "aEn": "Antalya Airport",
+   "aFr": "aéroport d'Antalya",
+   "lat": 36.9003,
+   "lon": 30.7928,
+   "oa": "Antalya International Airport",
+   "vEn": "Antalya",
+   "vFr": "Antalya",
+   "vOa": "Antalya",
+   "wd": "Q827480"
+  },
+  "AZS": {
+   "aEn": "Samaná El Catey International Airport",
+   "aFr": "aéroport international El Catey",
+   "lat": 19.27,
+   "lon": -69.7375,
+   "oa": "Samaná El Catey International Airport",
+   "vEn": "Samaná",
+   "vFr": "Santa Bárbara de Samaná",
+   "vOa": "Samana",
+   "wd": "Q1262548"
+  },
+  "BAH": {
+   "aEn": "Bahrain International Airport",
+   "aFr": "aéroport international de Bahreïn",
+   "lat": 26.2708,
+   "lon": 50.6336,
+   "oa": "Bahrain International Airport",
+   "vEn": "Bahrain",
+   "vFr": "Bahreïn",
+   "vOa": "Manama",
+   "wd": "Q637639"
+  },
+  "BBU": {
+   "aEn": "Bucharest Băneasa Aurel Vlaicu International Airport",
+   "aFr": "aéroport international Aurel-Vlaicu",
+   "lat": 44.5036,
+   "lon": 26.1036,
+   "oa": "Bucharest Băneasa Aurel Vlaicu International Airport",
+   "vEn": "Bucharest",
+   "vFr": "Bucarest",
+   "vOa": "Bucharest",
+   "wd": "Q843229"
+  },
+  "BCN": {
+   "aEn": "Josep Tarradellas Airport Barcelona-El Prat",
+   "aFr": "aéroport international de Barcelone-El Prat",
+   "lat": 41.2969,
+   "lon": 2.0783,
+   "oa": "Josep Tarradellas Barcelona-El Prat Airport",
+   "vEn": "Barcelona",
+   "vFr": "Barcelone",
+   "vOa": "Barcelona",
+   "wd": "Q56973"
+  },
+  "BDS": {
+   "aEn": "Brindisi – Salento Airport",
+   "aFr": "aéroport de Brindisi-Casale",
+   "lat": 40.6575,
+   "lon": 17.9469,
+   "oa": "Brindisi Airport",
+   "vEn": "Brindisi",
+   "vFr": "Brindisi",
+   "vOa": "Brindisi",
+   "wd": "Q849715"
+  },
+  "BEG": {
+   "aEn": "Belgrade Nikola Tesla Airport",
+   "aFr": "aéroport Nikola-Tesla de Belgrade",
+   "lat": 44.8194,
+   "lon": 20.3069,
+   "oa": "Belgrade Nikola Tesla Airport",
+   "vEn": "Belgrade",
+   "vFr": "Belgrade",
+   "vOa": "Belgrade",
+   "wd": "Q127955"
+  },
+  "BEN": {
+   "aEn": "Benina International Airport",
+   "aFr": "aéroport international de Benina",
+   "lat": 32.0975,
+   "lon": 20.2708,
+   "oa": "Benina International Airport",
+   "vEn": "Benina",
+   "vFr": "Benina",
+   "vOa": "Benina",
+   "wd": "Q44553"
+  },
+  "BER": {
+   "aEn": "Berlin Brandenburg Airport",
+   "aFr": "aéroport de Berlin-Brandebourg",
+   "lat": 52.3622,
+   "lon": 13.5007,
+   "oa": "Berlin Brandenburg Airport",
+   "vEn": "Berlin",
+   "vFr": "Berlin",
+   "vOa": "Berlin",
+   "wd": "Q160556"
+  },
+  "BES": {
+   "aEn": "Brest Bretagne Airport",
+   "aFr": "aéroport Brest Bretagne",
+   "lat": 48.4472,
+   "lon": -4.4217,
+   "oa": "Brest Bretagne airport",
+   "vEn": "Brest",
+   "vFr": "Brest",
+   "vOa": "Brest",
+   "wd": "Q1191525"
+  },
+  "BEY": {
+   "aEn": "Beirut–Rafic Hariri International Airport",
+   "aFr": "aéroport international de Beyrouth - Rafic Hariri",
+   "lat": 33.8211,
+   "lon": 35.4883,
+   "oa": "Beirut Rafic Hariri International Airport",
+   "vEn": "Beirut",
+   "vFr": "Beyrouth",
+   "vOa": "Beirut",
+   "wd": "Q668329"
+  },
+  "BFS": {
+   "aEn": "Belfast International Airport",
+   "aFr": "aéroport international de Belfast",
+   "lat": 54.6575,
+   "lon": -6.2158,
+   "oa": "Belfast International Airport",
+   "vEn": "Belfast",
+   "vFr": "Belfast",
+   "vOa": "Belfast",
+   "wd": "Q8979"
+  },
+  "BGO": {
+   "aEn": "Bergen Airport",
+   "aFr": "aéroport Flesland de Bergen",
+   "lat": 60.2936,
+   "lon": 5.2181,
+   "oa": "Bergen Airport, Flesland",
+   "vEn": "Bergen",
+   "vFr": "Bergen",
+   "vOa": "Bergen",
+   "wd": "Q619980"
+  },
+  "BGY": {
+   "aEn": "Bergamo-Il Caravaggio",
+   "aFr": "aéroport international de Bergame-Orio al Serio",
+   "lat": 45.6655,
+   "lon": 9.6995,
+   "oa": "Il Caravaggio International Airport",
+   "vEn": "Bergamo",
+   "vFr": "Bergame",
+   "vOa": "Orio al Serio (BG)",
+   "wd": "Q517873"
+  },
+  "BHX": {
+   "aEn": "Birmingham Airport",
+   "aFr": "aéroport international de Birmingham",
+   "lat": 52.4539,
+   "lon": -1.7481,
+   "oa": "Birmingham Airport",
+   "vEn": "Birmingham",
+   "vFr": "Birmingham",
+   "vOa": "Birmingham, West Midlands",
+   "wd": "Q8719"
+  },
+  "BIA": {
+   "aEn": "Bastia – Poretta Airport",
+   "aFr": "aéroport de Bastia Poretta",
+   "lat": 42.55,
+   "lon": 9.4847,
+   "oa": "Bastia-Poretta International airport",
+   "vEn": "Bastia",
+   "vFr": "Bastia",
+   "vOa": "Bastia",
+   "wd": "Q1430951"
+  },
+  "BIO": {
+   "aEn": "Bilbao Airport",
+   "aFr": "aéroport international de Bilbao",
+   "lat": 43.3011,
+   "lon": -2.9106,
+   "oa": "Bilbao Airport",
+   "vEn": "Bilbao",
+   "vFr": "Bilbao",
+   "vOa": "Bilbao",
+   "wd": "Q598197"
+  },
+  "BIQ": {
+   "aEn": "Biarritz – Anglet – Bayonne Airport",
+   "aFr": "aéroport de Biarritz-Pays basque",
+   "lat": 43.4683,
+   "lon": -1.5233,
+   "oa": "Biarritz Pays Basque airport",
+   "vEn": "Biarritz",
+   "vFr": "Biarritz",
+   "vOa": "Biarritz",
+   "wd": "Q620101"
+  },
+  "BJA": {
+   "aEn": "Bejaia Soummam – Abane Ramdane Airport",
+   "aFr": "aéroport de Béjaïa - Soummam - Abane Ramdane",
+   "lat": 36.712,
+   "lon": 5.0695,
+   "oa": "Soummam–Abane Ramdane Airport",
+   "vEn": "Béjaïa",
+   "vFr": "Béjaïa",
+   "vOa": "Béjaïa",
+   "wd": "Q2875809"
+  },
+  "BJV": {
+   "aEn": "Milas-Bodrum Airport",
+   "aFr": "aéroport de Bodrum-Milas",
+   "lat": 37.2506,
+   "lon": 27.6642,
+   "oa": "Milas Bodrum International Airport",
+   "vEn": "Bitez",
+   "vFr": "Bitez",
+   "vOa": "Bodrum",
+   "wd": "Q766860"
+  },
+  "BKK": {
+   "aEn": "Suvarnabhumi Airport",
+   "aFr": "aéroport de Bangkok-Suvarnabhumi",
+   "lat": 13.6811,
+   "lon": 100.7472,
+   "oa": "Suvarnabhumi Airport",
+   "vEn": "Bangkok",
+   "vFr": "Bangkok",
+   "vOa": "Bangkok",
+   "wd": "Q194316"
+  },
+  "BKO": {
+   "aEn": "Bamako-Sénou International Airport",
+   "aFr": "aéroport international de Bamako-Sénou",
+   "lat": 12.5378,
+   "lon": -7.9431,
+   "oa": "Modibo Keita International Airport",
+   "vEn": "Bamako",
+   "vFr": "Bamako",
+   "vOa": "Bamako",
+   "wd": "Q721258"
+  },
+  "BLJ": {
+   "aEn": "Mostépha Ben Boulaid Airport",
+   "aFr": "aéroport de Batna - Mostepha Ben Boulaid",
+   "lat": 35.7518,
+   "lon": 6.3092,
+   "oa": "Batna Mostefa Ben Boulaid Airport",
+   "vEn": "Batna",
+   "vFr": "Batna",
+   "vOa": "Batna",
+   "wd": "Q2265566"
+  },
+  "BLL": {
+   "aEn": "Billund Airport",
+   "aFr": "aéroport de Billund",
+   "lat": 55.7403,
+   "lon": 9.1519,
+   "oa": "Billund Airport",
+   "vEn": "Billund",
+   "vFr": "Billund",
+   "vOa": "Billund",
+   "wd": "Q598121"
+  },
+  "BLQ": {
+   "aEn": "Bologna Guglielmo Marconi Airport",
+   "aFr": "aéroport de Bologne",
+   "lat": 44.5354,
+   "lon": 11.2887,
+   "oa": "Bologna Guglielmo Marconi Airport",
+   "vEn": "Bologna",
+   "vFr": "Bologne",
+   "vOa": "Bologna",
+   "wd": "Q389241"
+  },
+  "BLR": {
+   "aEn": "Kempegowda International Airport",
+   "aFr": "aéroport international Kempegowda",
+   "lat": 13.1989,
+   "lon": 77.7056,
+   "oa": "Kempegowda International Airport Bengaluru",
+   "vEn": "Bengaluru",
+   "vFr": "Bengaluru",
+   "vOa": "Bengaluru",
+   "wd": "Q503364"
+  },
+  "BNA": {
+   "aEn": "Nashville International Airport",
+   "aFr": "aéroport international de Nashville",
+   "lat": 36.1267,
+   "lon": -86.6819,
+   "oa": "Nashville International Airport",
+   "vEn": "Nashville",
+   "vFr": "Nashville",
+   "vOa": "Nashville",
+   "wd": "Q1432146"
+  },
+  "BOD": {
+   "aEn": "Bordeaux–Mérignac Airport",
+   "aFr": "aéroport de Bordeaux-Mérignac",
+   "lat": 44.8283,
+   "lon": -0.7156,
+   "oa": "Bordeaux–Mérignac Airport",
+   "vEn": "Bordeaux",
+   "vFr": "Bordeaux",
+   "vOa": "Bordeaux",
+   "wd": "Q612731"
+  },
+  "BOG": {
+   "aEn": "El Dorado International Airport",
+   "aFr": "aéroport international El Dorado",
+   "lat": 4.7014,
+   "lon": -74.1469,
+   "oa": "El Dorado International Airport",
+   "vEn": "Bogotá",
+   "vFr": "Bogota",
+   "vOa": "Bogota",
+   "wd": "Q201785"
+  },
+  "BOH": {
+   "aEn": "Bournemouth Airport",
+   "aFr": "aéroport de Bournemouth",
+   "lat": 50.78,
+   "lon": -1.8425,
+   "oa": "Bournemouth Airport",
+   "vEn": "Bournemouth",
+   "vFr": "Bournemouth",
+   "vOa": "Bournemouth",
+   "wd": "Q580409"
+  },
+  "BOM": {
+   "aEn": "Chhatrapati Shivaji Maharaj International Airport",
+   "aFr": "aéroport international Chhatrapati-Shivaji",
+   "lat": 19.0886,
+   "lon": 72.8681,
+   "oa": "Chhatrapati Shivaji Maharaj International Airport",
+   "vEn": "Mumbai",
+   "vFr": "Bombay",
+   "vOa": "Mumbai",
+   "wd": "Q504368"
+  },
+  "BOS": {
+   "aEn": "Logan International Airport",
+   "aFr": "aéroport international Logan",
+   "lat": 42.3631,
+   "lon": -71.0064,
+   "oa": "Boston Logan International Airport",
+   "vEn": "Boston",
+   "vFr": "Boston",
+   "vOa": "Boston",
+   "wd": "Q671475"
+  },
+  "BRI": {
+   "aEn": "Bari Karol Wojtyła Airport",
+   "aFr": "aéroport de Bari",
+   "lat": 41.1389,
+   "lon": 16.7606,
+   "oa": "Bari Karol Wojtyła International Airport",
+   "vEn": "Bari",
+   "vFr": "Bari",
+   "vOa": "Bari",
+   "wd": "Q779805"
+  },
+  "BRS": {
+   "aEn": "Bristol Airport",
+   "aFr": "aéroport international de Bristol",
+   "lat": 51.3828,
+   "lon": -2.7192,
+   "oa": "Bristol Airport",
+   "vEn": "Bristol",
+   "vFr": "Bristol",
+   "vOa": "Bristol",
+   "wd": "Q8725"
+  },
+  "BRU": {
+   "aEn": "Brussels Airport",
+   "aFr": "aéroport de Bruxelles",
+   "lat": 50.9014,
+   "lon": 4.4844,
+   "oa": "Brussels Airport",
+   "vEn": "Brussels",
+   "vFr": "Bruxelles",
+   "vOa": "Zaventem",
+   "wd": "Q28934"
+  },
+  "BSK": {
+   "aEn": "Biskra Mohamed Khider Airport",
+   "aFr": "aéroport de Biskra - Mohamed Khider",
+   "lat": 34.7934,
+   "lon": 5.7383,
+   "oa": "Biskra - Mohamed Khider Airport",
+   "vEn": "Biskra",
+   "vFr": "Biskra",
+   "vOa": "Biskra",
+   "wd": "Q598215"
+  },
+  "BSL": {
+   "aEn": "EuroAirport Basel-Mulhouse-Freiburg",
+   "aFr": "aéroport de Bâle-Mulhouse-Fribourg",
+   "lat": 47.5997,
+   "lon": 7.5316,
+   "oa": "EuroAirport Basel–Mulhouse–Freiburg",
+   "vEn": "Basel",
+   "vFr": "Bâle",
+   "vOa": "Bâle / Mulhouse",
+   "wd": "Q156971"
+  },
+  "BTS": {
+   "aEn": "M. R. Štefánik Airport",
+   "aFr": "aéroport M. R. Štefánik",
+   "lat": 48.17,
+   "lon": 17.2128,
+   "oa": "M. R. Štefánik Airport",
+   "vEn": "Bratislava",
+   "vFr": "Bratislava",
+   "vOa": "Bratislava",
+   "wd": "Q828379"
+  },
+  "BUD": {
+   "aEn": "Budapest Ferenc Liszt International Airport",
+   "aFr": "aéroport international de Budapest-Ferenc Liszt",
+   "lat": 47.4394,
+   "lon": 19.2619,
+   "oa": "Budapest Liszt Ferenc International Airport",
+   "vEn": "Budapest",
+   "vFr": "Budapest",
+   "vOa": "Budapest",
+   "wd": "Q500945"
+  },
+  "BVC": {
+   "aEn": "Aristides Pereira International Airport",
+   "aFr": "aéroport de Rabil",
+   "lat": 16.1372,
+   "lon": -22.8886,
+   "oa": "Aristides Pereira International Airport",
+   "vEn": "Boa Vista",
+   "vFr": "Boa Vista",
+   "vOa": "Rabil",
+   "wd": "Q1430965"
+  },
+  "BVE": {
+   "aEn": "Brive – Souillac Airport",
+   "aFr": "aéroport de Brive-Vallée de la Dordogne",
+   "lat": 45.0397,
+   "lon": 1.4856,
+   "oa": "Brive Souillac airport",
+   "vEn": "Brive-la-Gaillarde",
+   "vFr": "Brive-la-Gaillarde",
+   "vOa": "Brive",
+   "wd": "Q247165"
+  },
+  "BWE": {
+   "aEn": "Braunschweig-Wolfsburg Airport",
+   "aFr": "aérodrome de Brunswick",
+   "lat": 52.3194,
+   "lon": 10.5589,
+   "oa": "Braunschweig-Wolfsburg Airport",
+   "vEn": "Brunswick",
+   "vFr": "Brunswick",
+   "vOa": "Braunschweig",
+   "wd": "Q545641"
+  },
+  "BYF": {
+   "aEn": "Albert – Picardie Airport",
+   "aFr": "aéroport international Amiens-Henry-Potez",
+   "lat": 49.97,
+   "lon": 2.6925,
+   "oa": "Albert Bray airport",
+   "vEn": "Albert",
+   "vFr": "Albert",
+   "vOa": "Albert",
+   "wd": "Q2739693"
+  },
+  "BYJ": {
+   "aEn": "Beja Airport",
+   "aFr": "aéroport de Beja",
+   "lat": 38.0789,
+   "lon": -7.9325,
+   "oa": "Beja Airport / Airbase",
+   "vEn": "Beja",
+   "vFr": "Beja",
+   "vOa": "Beja",
+   "wd": "Q1655080"
+  },
+  "BZO": {
+   "aEn": "Bolzano airport",
+   "aFr": "aéroport de Bolzano",
+   "lat": 46.4603,
+   "lon": 11.3264,
+   "oa": "Bolzano Airport",
+   "vEn": "Bolzano",
+   "vFr": "Bolzano",
+   "vOa": "Bolzano (BZ)",
+   "wd": "Q947740"
+  },
+  "BZV": {
+   "aEn": "Maya-Maya Airport",
+   "aFr": "aéroport international Maya-Maya",
+   "lat": -4.2517,
+   "lon": 15.253,
+   "oa": "Maya-Maya International Airport",
+   "vEn": "Brazzaville",
+   "vFr": "Brazzaville",
+   "vOa": "Brazzaville",
+   "wd": "Q644963"
+  },
+  "CAG": {
+   "aEn": "Cagliari Elmas Airport",
+   "aFr": "aéroport de Cagliari-Elmas",
+   "lat": 39.2515,
+   "lon": 9.0543,
+   "oa": "Cagliari Elmas Airport",
+   "vEn": "Cagliari",
+   "vFr": "Cagliari",
+   "vOa": "Cagliari",
+   "wd": "Q139983"
+  },
+  "CAI": {
+   "aEn": "Cairo International Airport",
+   "aFr": "aéroport international du Caire",
+   "lat": 30.1219,
+   "lon": 31.4056,
+   "oa": "Cairo International Airport",
+   "vEn": "Cairo",
+   "vFr": "Le Caire",
+   "vOa": "Cairo",
+   "wd": "Q461793"
+  },
+  "CAN": {
+   "aEn": "Guangzhou Baiyun International Airport",
+   "aFr": "aéroport international de Canton Baiyun",
+   "lat": 23.3925,
+   "lon": 113.2989,
+   "oa": "Guangzhou Baiyun International Airport",
+   "vEn": "Guangzhou",
+   "vFr": "Canton",
+   "vOa": "Guangzhou (Huadu)",
+   "wd": "Q44868"
+  },
+  "CAY": {
+   "aEn": "Cayenne – Félix Eboué Airport",
+   "aFr": "aéroport international Félix-Éboué",
+   "lat": 4.8197,
+   "lon": -52.3619,
+   "oa": "Cayenne – Félix Eboué Airport",
+   "vEn": "Cayenne Battery",
+   "vFr": "Cayenne",
+   "vOa": "Matoury",
+   "wd": "Q794542"
+  },
+  "CFE": {
+   "aEn": "Clermont-Ferrand Auvergne Airport",
+   "aFr": "aéroport de Clermont-Ferrand Auvergne",
+   "lat": 45.7858,
+   "lon": 3.1625,
+   "oa": "Clermont-Ferrand Auvergne airport",
+   "vEn": "Clermont-Ferrand",
+   "vFr": "Clermont-Ferrand",
+   "vOa": "Clermont-Ferrand",
+   "wd": "Q1431123"
+  },
+  "CFK": {
+   "aEn": "Chlef International Airport",
+   "aFr": "aéroport de Chlef",
+   "lat": 36.2148,
+   "lon": 1.3356,
+   "oa": "Chlef Aboubakr Belkaid International Airport",
+   "vEn": "Chlef",
+   "vFr": "Chlef",
+   "vOa": "Chlef",
+   "wd": "Q2228220"
+  },
+  "CFR": {
+   "aEn": "Caen – Carpiquet Airport",
+   "aFr": "aéroport de Caen - Carpiquet",
+   "lat": 49.1733,
+   "lon": -0.45,
+   "oa": "Caen Carpiquet airport",
+   "vEn": "Caen",
+   "vFr": "Caen",
+   "vOa": "Caen",
+   "wd": "Q1431038"
+  },
+  "CHQ": {
+   "aEn": "Chania International Airport",
+   "aFr": "aéroport international de La Canée",
+   "lat": 35.5317,
+   "lon": 24.1497,
+   "oa": "Chania International Airport",
+   "vEn": "Chania",
+   "vFr": "La Canée",
+   "vOa": "Souda",
+   "wd": "Q1232348"
+  },
+  "CIY": {
+   "aEn": "Comiso Airport",
+   "aFr": "aéroport de Comiso",
+   "lat": 36.9917,
+   "lon": 14.6069,
+   "oa": "Comiso Airport",
+   "vEn": "Comiso",
+   "vFr": "Comiso",
+   "vOa": "Comiso",
+   "wd": "Q1431127"
+  },
+  "CKG": {
+   "aEn": "Chongqing Jiangbei International Airport",
+   "aFr": "aéroport international de Chongqing",
+   "lat": 29.7192,
+   "lon": 106.6417,
+   "oa": "Chongqing Jiangbei International Airport",
+   "vEn": "Chongqing",
+   "vFr": "Chongqing",
+   "vOa": "Chongqing",
+   "wd": "Q788417"
+  },
+  "CKY": {
+   "aEn": "Ahmed Sékou Touré International Airport",
+   "aFr": "aéroport international Ahmed-Sékou-Touré",
+   "lat": 9.5769,
+   "lon": -13.6119,
+   "oa": "Ahmed Sékou Touré International Airport",
+   "vEn": "Conakry",
+   "vFr": "Conakry",
+   "vOa": "Conakry",
+   "wd": "Q644978"
+  },
+  "CLT": {
+   "aEn": "Charlotte Douglas International Airport",
+   "aFr": "aéroport international Charlotte-Douglas",
+   "lat": 35.2139,
+   "lon": -80.9431,
+   "oa": "Charlotte Douglas International Airport",
+   "vEn": "Charlotte metropolitan area",
+   "vFr": "Metrolina",
+   "vOa": "Charlotte",
+   "wd": "Q597649"
+  },
+  "CLY": {
+   "aEn": "Calvi – Sainte-Catherine Airport",
+   "aFr": "aéroport de Calvi-Sainte-Catherine",
+   "lat": 42.525,
+   "lon": 8.79,
+   "oa": "Calvi Sainte Catherine Airport",
+   "vEn": "Calvi",
+   "vFr": "Calvi",
+   "vOa": "Calvi",
+   "wd": "Q1431045"
+  },
+  "CMB": {
+   "aEn": "Bandaranaike International Airport",
+   "aFr": "aéroport international Bandaranaike",
+   "lat": 7.1811,
+   "lon": 79.8836,
+   "oa": "Bandaranaike International Colombo Airport",
+   "vEn": "Colombo",
+   "vFr": "Colombo",
+   "vOa": "Colombo",
+   "wd": "Q60900"
+  },
+  "CMN": {
+   "aEn": "Mohammed V International Airport",
+   "aFr": "aéroport Mohammed V",
+   "lat": 33.3642,
+   "lon": -7.5817,
+   "oa": "Mohammed V International Airport",
+   "vEn": "Casablanca",
+   "vFr": "Casablanca",
+   "vOa": "Casablanca",
+   "wd": "Q955433"
+  },
+  "COO": {
+   "aEn": "Cadjehoun Airport",
+   "aFr": "aéroport international de Cotonou",
+   "lat": 6.3558,
+   "lon": 2.385,
+   "oa": "Cotonou Cadjehoun International Airport",
+   "vEn": "Cotonou",
+   "vFr": "Cotonou",
+   "vOa": "Cotonou",
+   "wd": "Q856939"
+  },
+  "CPH": {
+   "aEn": "Copenhagen Airport",
+   "aFr": "aéroport de Copenhague",
+   "lat": 55.6181,
+   "lon": 12.6561,
+   "oa": "Copenhagen Kastrup Airport",
+   "vEn": "Copenhagen",
+   "vFr": "Copenhague",
+   "vOa": "Copenhagen",
+   "wd": "Q206277"
+  },
+  "CPT": {
+   "aEn": "Cape Town International Airport",
+   "aFr": "aéroport international du Cap",
+   "lat": -33.9694,
+   "lon": 18.5972,
+   "oa": "Cape Town International Airport",
+   "vEn": "Cape Town",
+   "vFr": "Le Cap",
+   "vOa": "Cape Town",
+   "wd": "Q854130"
+  },
+  "CSK": {
+   "aEn": "Cap Skirring Airport",
+   "aFr": "aéroport de Cap Skirring",
+   "lat": 12.3889,
+   "lon": -16.7416,
+   "oa": "Cap Skirring Airport",
+   "vEn": "1992 Cap Skirring air crash",
+   "vFr": "accident aérien de Cap Skirring",
+   "vOa": "Cap Skirring",
+   "wd": "Q2455361"
+  },
+  "CTA": {
+   "aEn": "Catania-Fontanarossa Airport",
+   "aFr": "aéroport de Catane-Fontanarossa",
+   "lat": 37.4667,
+   "lon": 15.0639,
+   "oa": "Catania-Fontanarossa Airport",
+   "vEn": "Catania",
+   "vFr": "Catane",
+   "vOa": "Catania",
+   "wd": "Q540273"
+  },
+  "CUN": {
+   "aEn": "Cancún International Airport",
+   "aFr": "aéroport international de Cancún",
+   "lat": 21.0367,
+   "lon": -86.8769,
+   "oa": "Cancún International Airport",
+   "vEn": "Cancún",
+   "vFr": "Cancún",
+   "vOa": "Cancún",
+   "wd": "Q641967"
+  },
+  "CVG": {
+   "aEn": "Cincinnati/Northern Kentucky International Airport",
+   "aFr": "aéroport international de Cincinnati-Northern Kentucky",
+   "lat": 39.0489,
+   "lon": -84.6678,
+   "oa": "Cincinnati Northern Kentucky International Airport",
+   "vEn": "Cincinnati",
+   "vFr": "Cincinnati",
+   "vOa": "Cincinnati / Covington",
+   "wd": "Q151121"
+  },
+  "CWL": {
+   "aEn": "Cardiff Airport",
+   "aFr": "aéroport international de Cardiff",
+   "lat": 51.3967,
+   "lon": -3.3433,
+   "oa": "Cardiff International Airport",
+   "vEn": "Wales",
+   "vFr": "pays de Galles",
+   "vOa": "Cardiff",
+   "wd": "Q8994"
+  },
+  "CZL": {
+   "aEn": "Mohamed Boudiaf International Airport",
+   "aFr": "aéroport de Constantine - Mohamed Boudiaf",
+   "lat": 36.2824,
+   "lon": 6.6171,
+   "oa": "Mohamed Boudiaf International Airport",
+   "vEn": "Constantine",
+   "vFr": "Constantine",
+   "vOa": "Constantine",
+   "wd": "Q2510194"
+  },
+  "DAM": {
+   "aEn": "Damascus International Airport",
+   "aFr": "aéroport international de Damas",
+   "lat": 33.4115,
+   "lon": 36.5156,
+   "oa": "Damascus International Airport",
+   "vEn": "Damascus",
+   "vFr": "Damas",
+   "vOa": "Damascus",
+   "wd": "Q570873"
+  },
+  "DBV": {
+   "aEn": "Dubrovnik Ruđer Bošković Airport",
+   "aFr": "aéroport Čilipi de Dubrovnik",
+   "lat": 42.5614,
+   "lon": 18.2683,
+   "oa": "Dubrovnik Ruđer Bošković Airport",
+   "vEn": "Dubrovnik",
+   "vFr": "Dubrovnik",
+   "vOa": "Dubrovnik",
+   "wd": "Q1147000"
+  },
+  "DCM": {
+   "aEn": "Castres–Mazamet Airport",
+   "aFr": "aéroport de Castres-Mazamet",
+   "lat": 43.555,
+   "lon": 2.2906,
+   "oa": "Castres Mazamet Airport",
+   "vEn": "Castres",
+   "vFr": "Castres",
+   "vOa": "Castres",
+   "wd": "Q1338842"
+  },
+  "DEL": {
+   "aEn": "Indira Gandhi International Airport",
+   "aFr": "aéroport international Indira-Gandhi",
+   "lat": 28.5574,
+   "lon": 77.0833,
+   "oa": "Indira Gandhi International Airport",
+   "vEn": "New Delhi",
+   "vFr": "New Delhi",
+   "vOa": "New Delhi",
+   "wd": "Q821275"
+  },
+  "DEN": {
+   "aEn": "Denver International Airport",
+   "aFr": "aéroport international de Denver",
+   "lat": 39.8617,
+   "lon": -104.6731,
+   "oa": "Denver International Airport",
+   "vEn": "Denver",
+   "vFr": "Denver",
+   "vOa": "Denver",
+   "wd": "Q330015"
+  },
+  "DFW": {
+   "aEn": "Dallas/Fort Worth International Airport",
+   "aFr": "aéroport international de Dallas-Fort Worth",
+   "lat": 32.8969,
+   "lon": -97.0381,
+   "oa": "Dallas Fort Worth International Airport",
+   "vEn": "Dallas-Fort Worth metroplex",
+   "vFr": "Dallas/Fort Worth Metroplex",
+   "vOa": "Dallas-Fort Worth",
+   "wd": "Q459096"
+  },
+  "DJE": {
+   "aEn": "Djerba–Zarzis International Airport",
+   "aFr": "aéroport international de Djerba-Zarzis",
+   "lat": 33.875,
+   "lon": 10.7753,
+   "oa": "Djerba Zarzis International Airport",
+   "vEn": "Djerba",
+   "vFr": "Djerba",
+   "vOa": "Mellita",
+   "wd": "Q1425537"
+  },
+  "DJG": {
+   "aEn": "Djanet Inedbirene Airport",
+   "aFr": "aéroport de Djanet - Tiska",
+   "lat": 24.2929,
+   "lon": 9.4521,
+   "oa": "Tiska Djanet Airport",
+   "vEn": "Djanet",
+   "vFr": "Djanet",
+   "vOa": "Djanet",
+   "wd": "Q2365220"
+  },
+  "DLA": {
+   "aEn": "Douala International Airport",
+   "aFr": "aéroport international de Douala",
+   "lat": 4.0058,
+   "lon": 9.7194,
+   "oa": "Douala International Airport",
+   "vEn": "Douala",
+   "vFr": "Douala",
+   "vOa": "Douala",
+   "wd": "Q898928"
+  },
+  "DOH": {
+   "aEn": "Hamad International Airport",
+   "aFr": "aéroport international Hamad",
+   "lat": 25.2731,
+   "lon": 51.6081,
+   "oa": "Hamad International Airport",
+   "vEn": "Doha",
+   "vFr": "Doha",
+   "vOa": "Doha",
+   "wd": "Q1198791"
+  },
+  "DRS": {
+   "aEn": "Dresden Airport",
+   "aFr": "aéroport de Dresde",
+   "lat": 51.1343,
+   "lon": 13.768,
+   "oa": "Dresden Airport",
+   "vEn": "Dresden",
+   "vFr": "Dresde",
+   "vOa": "Dresden",
+   "wd": "Q657005"
+  },
+  "DSS": {
+   "aEn": "Blaise Diagne International Airport",
+   "aFr": "aéroport international Blaise-Diagne",
+   "lat": 14.6708,
+   "lon": -17.0689,
+   "oa": "Blaise Diagne International Airport",
+   "vEn": "Dakar",
+   "vFr": "Dakar",
+   "vOa": "Dakar",
+   "wd": "Q597308"
+  },
+  "DTW": {
+   "aEn": "Detroit Metropolitan Wayne County Airport",
+   "aFr": "aéroport métropolitain de Détroit",
+   "lat": 42.2125,
+   "lon": -83.3533,
+   "oa": "Detroit Metropolitan Wayne County Airport",
+   "vEn": "Windsor",
+   "vFr": "Windsor",
+   "vOa": "Detroit",
+   "wd": "Q652505"
+  },
+  "DUB": {
+   "aEn": "Dublin Airport",
+   "aFr": "aéroport international de Dublin",
+   "lat": 53.4214,
+   "lon": -6.27,
+   "oa": "Dublin Airport",
+   "vEn": "Dublin",
+   "vFr": "Dublin",
+   "vOa": "Dublin",
+   "wd": "Q178021"
+  },
+  "DUS": {
+   "aEn": "Düsseldorf Airport",
+   "aFr": "aéroport international de Düsseldorf",
+   "lat": 51.2809,
+   "lon": 6.7573,
+   "oa": "Düsseldorf Airport",
+   "vEn": "Düsseldorf",
+   "vFr": "Düsseldorf",
+   "vOa": "Düsseldorf",
+   "wd": "Q58226"
+  },
+  "DWC": {
+   "aEn": "Dubai World Central – DWC",
+   "aFr": "aéroport international Al Maktoum",
+   "lat": 24.8861,
+   "lon": 55.1722,
+   "oa": "Al Maktoum International Airport",
+   "vEn": "Dubai",
+   "vFr": "Dubaï",
+   "vOa": "Dubai(Jebel Ali)",
+   "wd": "Q1065223"
+  },
+  "DXB": {
+   "aEn": "Dubai International Airport",
+   "aFr": "aéroport international de Dubaï",
+   "lat": 25.2528,
+   "lon": 55.3644,
+   "oa": "Dubai International Airport",
+   "vEn": "Dubai",
+   "vFr": "Dubaï",
+   "vOa": "Dubai",
+   "wd": "Q193439"
+  },
+  "DZA": {
+   "aEn": "Dzaoudzi Pamandzi International Airport",
+   "aFr": "aéroport de Dzaoudzi-Pamandzi",
+   "lat": -12.8067,
+   "lon": 45.2806,
+   "oa": "Dzaoudzi Pamandzi International Airport",
+   "vEn": "Dzaoudzi",
+   "vFr": "Dzaoudzi",
+   "vOa": "Dzaoudzi",
+   "wd": "Q642313"
+  },
+  "EDI": {
+   "aEn": "Edinburgh Airport",
+   "aFr": "aéroport d'Édimbourg",
+   "lat": 55.95,
+   "lon": -3.3725,
+   "oa": "Edinburgh Airport",
+   "vEn": "Edinburgh",
+   "vFr": "Édimbourg",
+   "vOa": "Ingliston, Edinburgh",
+   "wd": "Q8716"
+  },
+  "EFL": {
+   "aEn": "Kefalonia International Airport",
+   "aFr": "aéroport international de Céphalonie « Ánna Pollátou »",
+   "lat": 38.12,
+   "lon": 20.5003,
+   "oa": "Kefalonia International Airport \"Anna Pollatou\"",
+   "vEn": "Cephalonia",
+   "vFr": "Céphalonie",
+   "vOa": "Kefallinia Island",
+   "wd": "Q1364927"
+  },
+  "EGC": {
+   "aEn": "Bergerac Dordogne Périgord Airport",
+   "aFr": "aéroport de Bergerac-Dordogne-Périgord",
+   "lat": 44.8244,
+   "lon": 0.5206,
+   "oa": "Bergerac Dordogne-Périgord airport",
+   "vEn": "Bergerac",
+   "vFr": "Bergerac",
+   "vOa": "Bergerac",
+   "wd": "Q619977"
+  },
+  "ELU": {
+   "aEn": "Guemar Airport",
+   "aFr": "aéroport d'El Oued - Guemar",
+   "lat": 33.5129,
+   "lon": 6.7826,
+   "oa": "Guemar Airport - مطار قمار بالوادي",
+   "vEn": "El Oued",
+   "vFr": "El Oued",
+   "vOa": "Guemar",
+   "wd": "Q2875773"
+  },
+  "EMA": {
+   "aEn": "East Midlands Airport",
+   "aFr": "aéroport des Midlands de l'Est",
+   "lat": 52.8306,
+   "lon": -1.3278,
+   "oa": "East Midlands Airport",
+   "vEn": "Nottingham",
+   "vFr": "Nottingham",
+   "vOa": "Nottingham, Leicestershire",
+   "wd": "Q8977"
+  },
+  "ERF": {
+   "aEn": "Erfurt-Weimar Airport",
+   "aFr": "aéroport d'Erfurt-Weimar",
+   "lat": 50.9798,
+   "lon": 10.9581,
+   "oa": "Erfurt-Weimar Airport",
+   "vEn": "Erfurt",
+   "vFr": "Erfurt",
+   "vOa": "Erfurt",
+   "wd": "Q703794"
+  },
+  "ERH": {
+   "aEn": "Errachidia Moulay Ali Cherif Airport",
+   "aFr": "Aéroport Errachidia Moulay Ali Chérif",
+   "lat": 31.9482,
+   "lon": -4.4007,
+   "oa": "Moulay Ali Cherif Airport",
+   "vEn": "Errachidia",
+   "vFr": "Errachidia",
+   "vOa": "Errachidia",
+   "wd": "Q1432091"
+  },
+  "ESB": {
+   "aEn": "Ankara Esenboğa Airport",
+   "aFr": "aéroport international Esenboğa",
+   "lat": 40.1281,
+   "lon": 32.995,
+   "oa": "Esenboğa International Airport",
+   "vEn": "Ankara",
+   "vFr": "Ankara",
+   "vOa": "Ankara",
+   "wd": "Q430490"
+  },
+  "ESU": {
+   "aEn": "Mogador Airport",
+   "aFr": "aéroport Essaouira - Mogador",
+   "lat": 31.3975,
+   "lon": -9.6817,
+   "oa": "Essaouira-Mogador Airport",
+   "vEn": "Essaouira",
+   "vFr": "Essaouira",
+   "vOa": "Essaouira",
+   "wd": "Q1432053"
+  },
+  "ETM": {
+   "aEn": "Ramon Airport",
+   "aFr": "aéroport international Ramon",
+   "lat": 29.7272,
+   "lon": 34.9983,
+   "oa": "Ramon International Airport",
+   "vEn": "Eilat",
+   "vFr": "Eilat",
+   "vOa": "Eilat",
+   "wd": "Q2896949"
+  },
+  "ETZ": {
+   "aEn": "Metz-Nancy-Lorraine Airport",
+   "aFr": "aéroport de Metz-Nancy-Lorraine",
+   "lat": 48.9783,
+   "lon": 6.2467,
+   "oa": "Metz-Nancy-Lorraine Airport",
+   "vEn": "Metz",
+   "vFr": "Metz",
+   "vOa": "Goin",
+   "wd": "Q1432038"
+  },
+  "EVE": {
+   "aEn": "Harstad/Narvik Airport",
+   "aFr": "aéroport de Narvik/Harstad",
+   "lat": 68.4889,
+   "lon": 16.6783,
+   "oa": "Harstad/Narvik Airport",
+   "vEn": "Harstad",
+   "vFr": "Harstad",
+   "vOa": "Evenes",
+   "wd": "Q1431455"
+  },
+  "EVN": {
+   "aEn": "Zvartnots International Airport",
+   "aFr": "aéroport international Zvartnots",
+   "lat": 40.1472,
+   "lon": 44.3958,
+   "oa": "Zvartnots International Airport",
+   "vEn": "Yerevan",
+   "vFr": "Erevan",
+   "vOa": "Yerevan",
+   "wd": "Q1124922"
+  },
+  "EWR": {
+   "aEn": "Newark Liberty International Airport",
+   "aFr": "aéroport international Liberty de Newark",
+   "lat": 40.6925,
+   "lon": -74.1686,
+   "oa": "Newark Liberty International Airport",
+   "vEn": "New York City",
+   "vFr": "New York",
+   "vOa": "Newark",
+   "wd": "Q466786"
+  },
+  "EZE": {
+   "aEn": "Ministro Pistarini International Airport",
+   "aFr": "aéroport international Ezeiza",
+   "lat": -34.8222,
+   "lon": -58.5358,
+   "oa": "Ezeiza International Airport - Ministro Pistarini",
+   "vEn": "Buenos Aires",
+   "vFr": "Buenos Aires",
+   "vOa": "Buenos Aires (Ezeiza)",
+   "wd": "Q384788"
+  },
+  "FAE": {
+   "aEn": "Vágar Airport",
+   "aFr": "aéroport de Vágar",
+   "lat": 62.0636,
+   "lon": -7.2772,
+   "oa": "Vágar Airport",
+   "vEn": "Vágar",
+   "vFr": "Vágar",
+   "vOa": "Vágar",
+   "wd": "Q371471"
+  },
+  "FAO": {
+   "aEn": "Faro Airport",
+   "aFr": "aéroport de Faro",
+   "lat": 37.0144,
+   "lon": -7.9658,
+   "oa": "Faro - Gago Coutinho International Airport",
+   "vEn": "Faro",
+   "vFr": "Faro",
+   "vOa": "Faro",
+   "wd": "Q667001"
+  },
+  "FCO": {
+   "aEn": "Roma Fiumicino Airport",
+   "aFr": "aéroport Léonard-de-Vinci de Rome-Fiumicino",
+   "lat": 41.7956,
+   "lon": 12.2499,
+   "oa": "Rome–Fiumicino Leonardo da Vinci International Airport",
+   "vEn": "Rome",
+   "vFr": "Rome",
+   "vOa": "Rome",
+   "wd": "Q19101"
+  },
+  "FDF": {
+   "aEn": "Martinique Aimé Césaire International Airport",
+   "aFr": "aéroport international de Martinique Aimé-Césaire",
+   "lat": 14.5922,
+   "lon": -60.9964,
+   "oa": "Martinique Aimé Césaire International Airport",
+   "vEn": "Fort-de-France",
+   "vFr": "Fort-de-France",
+   "vOa": "Fort-de-France",
+   "wd": "Q651330"
+  },
+  "FDH": {
+   "aEn": "Friedrichshafen Airport",
+   "aFr": "aéroport de Friedrichshafen",
+   "lat": 47.6713,
+   "lon": 9.5115,
+   "oa": "Bodensee Airport Friedrichshafen",
+   "vEn": "Friedrichshafen",
+   "vFr": "Friedrichshafen",
+   "vOa": "Friedrichshafen",
+   "wd": "Q682232"
+  },
+  "FEZ": {
+   "aEn": "Fes-Saïss Airport",
+   "aFr": "aéroport Fès - Saïss",
+   "lat": 33.9272,
+   "lon": -4.9778,
+   "oa": "Fes Saïss International Airport",
+   "vEn": "Fez",
+   "vFr": "Fès",
+   "vOa": "Saïss",
+   "wd": "Q1431302"
+  },
+  "FIH": {
+   "aEn": "N'Djili International Airport",
+   "aFr": "Aéroport International de Ndjili",
+   "lat": -4.3872,
+   "lon": 15.4422,
+   "oa": "Ndjili International Airport",
+   "vEn": "Kinshasa",
+   "vFr": "Kinshasa",
+   "vOa": "Kinshasa",
+   "wd": "Q645492"
+  },
+  "FLR": {
+   "aEn": "Florence Peretola Airport",
+   "aFr": "aéroport de Florence-Peretola",
+   "lat": 43.8086,
+   "lon": 11.2028,
+   "oa": "Florence Airport, Peretola",
+   "vEn": "Florence",
+   "vFr": "Florence",
+   "vOa": "Firenze (FI)",
+   "wd": "Q707731"
+  },
+  "FNC": {
+   "aEn": "Madeira Cristiano-Ronaldo Airport",
+   "aFr": "aéroport de Funchal",
+   "lat": 32.6942,
+   "lon": -16.7781,
+   "oa": "Cristiano Ronaldo International Airport",
+   "vEn": "Madeira",
+   "vFr": "Madère",
+   "vOa": "Funchal",
+   "wd": "Q639161"
+  },
+  "FOR": {
+   "aEn": "Pinto Martins – Fortaleza International Airport",
+   "aFr": "aéroport international de Fortaleza",
+   "lat": -3.7758,
+   "lon": -38.5322,
+   "oa": "Pinto Martins International Airport",
+   "vEn": "Fortaleza",
+   "vFr": "Fortaleza",
+   "vOa": "Fortaleza",
+   "wd": "Q2074717"
+  },
+  "FRA": {
+   "aEn": "Frankfurt Airport",
+   "aFr": "aéroport de Francfort-sur-le-Main",
+   "lat": 50.0333,
+   "lon": 8.5705,
+   "oa": "Frankfurt Main Airport",
+   "vEn": "Frankfurt",
+   "vFr": "Francfort-sur-le-Main",
+   "vOa": "Frankfurt am Main",
+   "wd": "Q46033"
+  },
+  "FSC": {
+   "aEn": "Figari Sud-Corse Airport",
+   "aFr": "aéroport de Figari Sud Corse",
+   "lat": 41.5022,
+   "lon": 9.0967,
+   "oa": "Figari Sud-Corse Airport",
+   "vEn": "Porto-Vecchio",
+   "vFr": "Porto-Vecchio",
+   "vOa": "Figari",
+   "wd": "Q1431300"
+  },
+  "FUE": {
+   "aEn": "Fuerteventura Airport",
+   "aFr": "aéroport de Fuerteventura",
+   "lat": 28.4528,
+   "lon": -13.8639,
+   "oa": "Fuerteventura Airport",
+   "vEn": "Fuerteventura",
+   "vFr": "Fuerteventura",
+   "vOa": "El Matorral",
+   "wd": "Q1431349"
+  },
+  "GCI": {
+   "aEn": "Guernsey Airport",
+   "aFr": "aéroport de Guernesey",
+   "lat": 49.435,
+   "lon": -2.6019,
+   "oa": "Guernsey Airport",
+   "vEn": "Guernsey",
+   "vFr": "Guernesey",
+   "vOa": "Saint Peter Port",
+   "wd": "Q8995"
+  },
+  "GDL": {
+   "aEn": "Guadalajara International Airport",
+   "aFr": "aéroport international de Guadalajara",
+   "lat": 20.5218,
+   "lon": -103.3111,
+   "oa": "Guadalajara International Airport",
+   "vEn": "Guadalajara",
+   "vFr": "Guadalajara",
+   "vOa": "Guadalajara",
+   "wd": "Q932025"
+  },
+  "GHV": {
+   "aEn": "Brașov Airport",
+   "aFr": "aéroport de Brașov",
+   "lat": 45.7071,
+   "lon": 25.5243,
+   "oa": "Brașov-Ghimbav International Airport",
+   "vEn": "Brașov",
+   "vFr": "Brașov",
+   "vOa": "Brașov (Ghimbav)",
+   "wd": "Q3813650"
+  },
+  "GIG": {
+   "aEn": "Rio de Janeiro/Galeão – Antonio Carlos Jobim International Airport",
+   "aFr": "aéroport international de Rio de Janeiro/Galeão",
+   "lat": -22.81,
+   "lon": -43.2506,
+   "oa": "Rio de Janeiro Galeão – Tom Jobim International Airport",
+   "vEn": "Rio de Janeiro",
+   "vFr": "Rio de Janeiro",
+   "vOa": "Rio De Janeiro",
+   "wd": "Q733998"
+  },
+  "GLA": {
+   "aEn": "Glasgow Airport",
+   "aFr": "aéroport international de Glasgow",
+   "lat": 55.8719,
+   "lon": -4.4331,
+   "oa": "Glasgow Airport",
+   "vEn": "Glasgow",
+   "vFr": "Glasgow",
+   "vOa": "Glasgow",
+   "wd": "Q8721"
+  },
+  "GOA": {
+   "aEn": "Genoa Cristoforo Colombo Airport",
+   "aFr": "aéroport de Gênes-Christophe Colomb",
+   "lat": 44.4135,
+   "lon": 8.8376,
+   "oa": "Genoa Cristoforo Colombo Airport",
+   "vEn": "Genoa",
+   "vFr": "Gênes",
+   "vOa": "Genova (GE)",
+   "wd": "Q1431383"
+  },
+  "GOH": {
+   "aEn": "Nuuk Airport",
+   "aFr": "aéroport de Nuuk",
+   "lat": 64.1917,
+   "lon": -51.6778,
+   "oa": "Nuuk International Airport",
+   "vEn": "Nuuk",
+   "vFr": "Nuuk",
+   "vOa": "Nuuk",
+   "wd": "Q1139968"
+  },
+  "GOT": {
+   "aEn": "Gothenburg-Landvetter Airport",
+   "aFr": "aéroport de Göteborg-Landvetter",
+   "lat": 57.66,
+   "lon": 12.2911,
+   "oa": "Göteborg Landvetter Airport",
+   "vEn": "Gothenburg",
+   "vFr": "Göteborg",
+   "vOa": "Göteborg",
+   "wd": "Q1137115"
+  },
+  "GPA": {
+   "aEn": "Araxos Airport",
+   "aFr": "aéroport d'Áraxos",
+   "lat": 38.1511,
+   "lon": 21.4256,
+   "oa": "Patras Araxos Agamemnon Airport",
+   "vEn": "Patras",
+   "vFr": "Patras",
+   "vOa": "Patras",
+   "wd": "Q996497"
+  },
+  "GRU": {
+   "aEn": "São Paulo-Guarulhos International Airport",
+   "aFr": "aéroport international de São Paulo-Guarulhos",
+   "lat": -23.4356,
+   "lon": -46.4731,
+   "oa": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+   "vEn": "São Paulo",
+   "vFr": "São Paulo",
+   "vOa": "São Paulo",
+   "wd": "Q385406"
+  },
+  "GVA": {
+   "aEn": "Geneva International Airport",
+   "aFr": "aéroport international de Genève",
+   "lat": 46.2383,
+   "lon": 6.1094,
+   "oa": "Geneva International Airport",
+   "vEn": "Geneva",
+   "vFr": "Genève",
+   "vOa": "Geneva",
+   "wd": "Q289972"
+  },
+  "GYD": {
+   "aEn": "Heydar Aliyev International Airport",
+   "aFr": "aéroport international Heydar Aliyev de Bakou",
+   "lat": 40.4675,
+   "lon": 50.0467,
+   "oa": "Heydar Aliyev International Airport",
+   "vEn": "Baku",
+   "vFr": "Bakou",
+   "vOa": "Baku",
+   "wd": "Q386864"
+  },
+  "GZT": {
+   "aEn": "Oğuzeli Airport",
+   "aFr": "aéroport international de Gaziantep",
+   "lat": 36.9478,
+   "lon": 37.4789,
+   "oa": "Gaziantep Oğuzeli International Airport",
+   "vEn": "Gaziantep",
+   "vFr": "Gaziantep",
+   "vOa": "Gaziantep",
+   "wd": "Q1431357"
+  },
+  "HAJ": {
+   "aEn": "Hannover Airport",
+   "aFr": "aéroport international de Hanovre Langenhagen",
+   "lat": 52.4602,
+   "lon": 9.6835,
+   "oa": "Hannover Airport",
+   "vEn": "Hanover",
+   "vFr": "Hanovre",
+   "vOa": "Hannover",
+   "wd": "Q170169"
+  },
+  "HAM": {
+   "aEn": "Hamburg Airport",
+   "aFr": "aéroport de Hambourg",
+   "lat": 53.6304,
+   "lon": 9.9882,
+   "oa": "Hamburg Helmut Schmidt Airport",
+   "vEn": "Hamburg",
+   "vFr": "Hambourg",
+   "vOa": "Hamburg",
+   "wd": "Q27706"
+  },
+  "HAN": {
+   "aEn": "Noi Bai International Airport",
+   "aFr": "aéroport international de Nội Bài",
+   "lat": 21.2211,
+   "lon": 105.8072,
+   "oa": "Noi Bai International Airport",
+   "vEn": "Hanoi",
+   "vFr": "Hanoï",
+   "vOa": "Hanoi (Soc Son)",
+   "wd": "Q844098"
+  },
+  "HEL": {
+   "aEn": "Helsinki Airport",
+   "aFr": "aéroport d'Helsinki-Vantaa",
+   "lat": 60.3172,
+   "lon": 24.9633,
+   "oa": "Helsinki Vantaa Airport",
+   "vEn": "Helsinki",
+   "vFr": "Helsinki",
+   "vOa": "Helsinki (Vantaa)",
+   "wd": "Q215327"
+  },
+  "HER": {
+   "aEn": "Heraklion International Airport \"Nikos Kazantzakis\"",
+   "aFr": "aéroport international d'Héraklion Níkos-Kazantzákis",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "oa": "Heraklion International Nikos Kazantzakis Airport",
+   "vEn": "Heraklion",
+   "vFr": "Héraklion",
+   "vOa": "Heraklion",
+   "wd": "Q1142384"
+  },
+  "HKG": {
+   "aEn": "Hong Kong International Airport",
+   "aFr": "aéroport international de Hong Kong",
+   "lat": 22.3089,
+   "lon": 113.9144,
+   "oa": "Hong Kong International Airport",
+   "vEn": "Hong Kong",
+   "vFr": "Hong Kong",
+   "vOa": "Hong Kong",
+   "wd": "Q17704"
+  },
+  "HKT": {
+   "aEn": "Phuket International Airport",
+   "aFr": "aéroport international de Phuket",
+   "lat": 8.1133,
+   "lon": 98.3169,
+   "oa": "Phuket International Airport",
+   "vEn": "Phuket",
+   "vFr": "Phuket",
+   "vOa": "Phuket",
+   "wd": "Q240694"
+  },
+  "HND": {
+   "aEn": "Tokyo International Airport",
+   "aFr": "aéroport international de Tokyo-Haneda",
+   "lat": 35.5533,
+   "lon": 139.7811,
+   "oa": "Tokyo Haneda International Airport",
+   "vEn": "Tokyo",
+   "vFr": "Tokyo",
+   "vOa": "Tokyo",
+   "wd": "Q204853"
+  },
+  "HRG": {
+   "aEn": "Hurghada International Airport",
+   "aFr": "aéroport international de Hurghada",
+   "lat": 27.1781,
+   "lon": 33.7992,
+   "oa": "Hurghada International Airport",
+   "vEn": "Hurghada",
+   "vFr": "Hurghada",
+   "vOa": "Hurghada",
+   "wd": "Q385191"
+  },
+  "IAD": {
+   "aEn": "Washington Dulles International Airport",
+   "aFr": "aéroport international de Washington-Dulles",
+   "lat": 38.9444,
+   "lon": -77.4558,
+   "oa": "Washington Dulles International Airport",
+   "vEn": "Washington, D.C.",
+   "vFr": "Washington",
+   "vOa": "Dulles",
+   "wd": "Q466835"
+  },
+  "IAH": {
+   "aEn": "George Bush Intercontinental Airport",
+   "aFr": "aéroport intercontinental George-Bush de Houston",
+   "lat": 29.9844,
+   "lon": -95.3414,
+   "oa": "George Bush Intercontinental Airport",
+   "vEn": "Houston",
+   "vFr": "Houston",
+   "vOa": "Houston",
+   "wd": "Q744748"
+  },
+  "IBZ": {
+   "aEn": "Ibiza Airport",
+   "aFr": "aéroport d'Ibiza",
+   "lat": 38.8729,
+   "lon": 1.3731,
+   "oa": "Ibiza Airport",
+   "vEn": "Ibiza",
+   "vFr": "Ibiza",
+   "vOa": "Ibiza (Eivissa)",
+   "wd": "Q1431549"
+  },
+  "ICN": {
+   "aEn": "Incheon International Airport",
+   "aFr": "aéroport international d'Incheon",
+   "lat": 37.4625,
+   "lon": 126.4392,
+   "oa": "Incheon International Airport",
+   "vEn": "Incheon",
+   "vFr": "Incheon",
+   "vOa": "Seoul",
+   "wd": "Q20932"
+  },
+  "IKA": {
+   "aEn": "Tehran Imam Khomeini International Airport",
+   "aFr": "aéroport international Imam-Khomeini",
+   "lat": 35.4161,
+   "lon": 51.1522,
+   "oa": "Imam Khomeini International Airport",
+   "vEn": "Tehran",
+   "vFr": "Téhéran",
+   "vOa": "Tehran",
+   "wd": "Q734729"
+  },
+  "INN": {
+   "aEn": "Innsbruck Airport",
+   "aFr": "aéroport d'Innsbruck",
+   "lat": 47.2603,
+   "lon": 11.3439,
+   "oa": "Innsbruck Airport",
+   "vEn": "Innsbruck",
+   "vFr": "Innsbruck",
+   "vOa": "Innsbruck",
+   "wd": "Q694434"
+  },
+  "ISB": {
+   "aEn": "Islamabad International Airport",
+   "aFr": "aéroport international d'Islamabad",
+   "lat": 33.5536,
+   "lon": 72.8347,
+   "oa": "Islamabad International Airport",
+   "vEn": "Islamabad",
+   "vFr": "Islamabad",
+   "vOa": "Attock",
+   "wd": "Q1190316"
+  },
+  "IST": {
+   "aEn": "Istanbul Airport",
+   "aFr": "aéroport d'Istanbul",
+   "lat": 41.2608,
+   "lon": 28.7422,
+   "oa": "İstanbul Airport",
+   "vEn": "Istanbul",
+   "vFr": "Istanbul",
+   "vOa": "Istanbul",
+   "wd": "Q3661908"
+  },
+  "IVL": {
+   "aEn": "Ivalo Airport",
+   "aFr": "aéroport d'Ivalo",
+   "lat": 68.6108,
+   "lon": 27.4139,
+   "oa": "Ivalo Airport",
+   "vEn": "Ivalo",
+   "vFr": "Ivalo",
+   "vOa": "Ivalo",
+   "wd": "Q850269"
+  },
+  "JAV": {
+   "aEn": "Ilulissat Airport",
+   "aFr": "aéroport d'Ilulissat",
+   "lat": 69.2433,
+   "lon": -51.0572,
+   "oa": "Ilulissat Airport",
+   "vEn": "Ilulissat",
+   "vFr": "Ilulissat",
+   "vOa": "Ilulissat",
+   "wd": "Q3085806"
+  },
+  "JED": {
+   "aEn": "King Abdulaziz International Airport",
+   "aFr": "aéroport international Roi-Abdelaziz",
+   "lat": 21.6617,
+   "lon": 39.173,
+   "oa": "King Abdulaziz International Airport",
+   "vEn": "Jeddah",
+   "vFr": "Djeddah",
+   "vOa": "Jeddah",
+   "wd": "Q153592"
+  },
+  "JER": {
+   "aEn": "Jersey Airport",
+   "aFr": "aéroport de Jersey",
+   "lat": 49.2081,
+   "lon": -2.1953,
+   "oa": "Jersey Airport",
+   "vEn": "Jersey",
+   "vFr": "Jersey",
+   "vOa": "St. Peter",
+   "wd": "Q8991"
+  },
+  "JFK": {
+   "aEn": "John F. Kennedy International Airport",
+   "aFr": "aéroport international John-F.-Kennedy de New York",
+   "lat": 40.64,
+   "lon": -73.78,
+   "oa": "John F. Kennedy International Airport",
+   "vEn": "New York City",
+   "vFr": "New York",
+   "vOa": "New York",
+   "wd": "Q8685"
+  },
+  "JIB": {
+   "aEn": "Djibouti-Ambouli International Airport",
+   "aFr": "aéroport international Ambouli",
+   "lat": 11.5473,
+   "lon": 43.1593,
+   "oa": "Djibouti-Ambouli Airport",
+   "vEn": "Djibouti",
+   "vFr": "Djibouti",
+   "vOa": "Djibouti City",
+   "wd": "Q620706"
+  },
+  "JMK": {
+   "aEn": "Mykonos National Airport \"Manto Mavrogeni\"",
+   "aFr": "aéroport de l'île de Myconos",
+   "lat": 37.4351,
+   "lon": 25.3481,
+   "oa": "Mykonos Island National Airport",
+   "vEn": "Mykonos",
+   "vFr": "Mykonos",
+   "vOa": "Mykonos",
+   "wd": "Q1432110"
+  },
+  "JNB": {
+   "aEn": "OR Tambo International Airport",
+   "aFr": "aéroport international OR Tambo",
+   "lat": -26.1392,
+   "lon": 28.2461,
+   "oa": "O.R. Tambo International Airport",
+   "vEn": "Johannesburg",
+   "vFr": "Johannesbourg",
+   "vOa": "Johannesburg",
+   "wd": "Q821750"
+  },
+  "JRO": {
+   "aEn": "Kilimanjaro International Airport",
+   "aFr": "aéroport international du Kilimandjaro",
+   "lat": -3.4294,
+   "lon": 37.0744,
+   "oa": "Kilimanjaro International Airport",
+   "vEn": "Arusha",
+   "vFr": "Arusha",
+   "vOa": "Arusha",
+   "wd": "Q1365099"
+  },
+  "JTR": {
+   "aEn": "Santorini (Thira) National Airport",
+   "aFr": "aéroport de Santorin",
+   "lat": 36.3992,
+   "lon": 25.4793,
+   "oa": "Santorini International Airport",
+   "vEn": "Santorini",
+   "vFr": "Santorin",
+   "vOa": "Santorini Island",
+   "wd": "Q1432775"
+  },
+  "KAJ": {
+   "aEn": "Kajaani Airport",
+   "aFr": "aéroport de Kajaani",
+   "lat": 64.2842,
+   "lon": 27.6875,
+   "oa": "Kajaani Airport",
+   "vEn": "Kajaani",
+   "vFr": "Kajaani",
+   "vOa": "Kajaani",
+   "wd": "Q739238"
+  },
+  "KAO": {
+   "aEn": "Kuusamo Airport",
+   "aFr": "aéroport de Kuusamo",
+   "lat": 65.9903,
+   "lon": 29.2319,
+   "oa": "Kuusamo Airport",
+   "vEn": "Kuusamo",
+   "vFr": "Kuusamo",
+   "vOa": "Kuusamo",
+   "wd": "Q530071"
+  },
+  "KEF": {
+   "aEn": "Keflavík Airport",
+   "aFr": "aéroport international de Keflavík",
+   "lat": 63.985,
+   "lon": -22.6056,
+   "oa": "Keflavik International Airport",
+   "vEn": "Keflavík",
+   "vFr": "Keflavík",
+   "vOa": "Reykjavík",
+   "wd": "Q139921"
+  },
+  "KEM": {
+   "aEn": "Kemi-Tornio Airport",
+   "aFr": "aéroport de Kemi-Tornio",
+   "lat": 65.7792,
+   "lon": 24.5847,
+   "oa": "Kemi-Tornio Airport",
+   "vEn": "Kemi",
+   "vFr": "Kemi",
+   "vOa": "Kemi / Tornio",
+   "wd": "Q1413172"
+  },
+  "KGL": {
+   "aEn": "Kigali International Airport",
+   "aFr": "aéroport international de Kigali",
+   "lat": -1.9684,
+   "lon": 30.1384,
+   "oa": "Kigali International Airport",
+   "vEn": "Kigali",
+   "vFr": "Kigali",
+   "vOa": "Kigali",
+   "wd": "Q1322696"
+  },
+  "KGS": {
+   "aEn": "Kos International Airport \"Hippocrates\"",
+   "aFr": "aéroport international de l'île de Cos",
+   "lat": 36.7933,
+   "lon": 27.0917,
+   "oa": "Kos International Airport \"Ippokratis\"",
+   "vEn": "Kos",
+   "vFr": "Kos",
+   "vOa": "Kos Island",
+   "wd": "Q1420601"
+  },
+  "KIX": {
+   "aEn": "Kansai International Airport",
+   "aFr": "aéroport international du Kansai",
+   "lat": 34.4306,
+   "lon": 135.2303,
+   "oa": "Kansai International Airport",
+   "vEn": "Keihanshin",
+   "vFr": "Keihanshin",
+   "vOa": "Osaka",
+   "wd": "Q193682"
+  },
+  "KLX": {
+   "aEn": "Kalamata International Airport \"Captain Vasilis Konstantakopoulos\"",
+   "aFr": "aéroport de Kalamata",
+   "lat": 37.0684,
+   "lon": 22.0256,
+   "oa": "Kalamata Airport",
+   "vEn": "Kalamata",
+   "vFr": "Kalamáta",
+   "vOa": "Kalamata",
+   "wd": "Q924954"
+  },
+  "KMG": {
+   "aEn": "Kunming Changshui International Airport",
+   "aFr": "aéroport international de Kunming Changshui",
+   "lat": 25.1019,
+   "lon": 102.9292,
+   "oa": "Kunming Changshui International Airport",
+   "vEn": "Kunming",
+   "vFr": "Kunming",
+   "vOa": "Kunming",
+   "wd": "Q1371636"
+  },
+  "KRK": {
+   "aEn": "John Paul II International Airport Kraków-Balice",
+   "aFr": "aéroport de Cracovie-Jean-Paul-II",
+   "lat": 50.0778,
+   "lon": 19.7847,
+   "oa": "Kraków John Paul II International Airport",
+   "vEn": "Kraków",
+   "vFr": "Cracovie",
+   "vOa": "Balice",
+   "wd": "Q581545"
+  },
+  "KTT": {
+   "aEn": "Kittilä Airport",
+   "aFr": "aéroport de Kittilä",
+   "lat": 67.6986,
+   "lon": 24.8481,
+   "oa": "Kittilä International Airport",
+   "vEn": "Kittilä",
+   "vFr": "Kittilä",
+   "vOa": "Kittilä",
+   "wd": "Q1347310"
+  },
+  "KTW": {
+   "aEn": "Katowice International Airport",
+   "aFr": "aéroport de Katowice-Pyrzowice",
+   "lat": 50.4742,
+   "lon": 19.08,
+   "oa": "Katowice Wojciech Korfanty International Airport",
+   "vEn": "Katowice",
+   "vFr": "Katowice",
+   "vOa": "Katowice",
+   "wd": "Q1162558"
+  },
+  "KUL": {
+   "aEn": "Kuala Lumpur International Airport",
+   "aFr": "aéroport international de Kuala Lumpur",
+   "lat": 2.7456,
+   "lon": 101.7097,
+   "oa": "Kuala Lumpur International Airport",
+   "vEn": "Kuala Lumpur",
+   "vFr": "Kuala Lumpur",
+   "vOa": "Sepang",
+   "wd": "Q500253"
+  },
+  "KUN": {
+   "aEn": "Kaunas Airport",
+   "aFr": "aéroport de Kaunas",
+   "lat": 54.9639,
+   "lon": 24.0847,
+   "oa": "Kaunas International Airport",
+   "vEn": "Kaunas",
+   "vFr": "Kaunas",
+   "vOa": "Kaunas",
+   "wd": "Q847695"
+  },
+  "KWE": {
+   "aEn": "Guiyang Longdongbao International Airport",
+   "aFr": "aéroport international de Guiyang Longdongbao",
+   "lat": 26.5386,
+   "lon": 106.8008,
+   "oa": "Guiyang Longdongbao International Airport",
+   "vEn": "Guiyang",
+   "vFr": "Guiyang",
+   "vOa": "Guiyang (Nanming)",
+   "wd": "Q3243613"
+  },
+  "KWI": {
+   "aEn": "Kuwait International Airport",
+   "aFr": "aéroport international de Koweït",
+   "lat": 29.2268,
+   "lon": 47.98,
+   "oa": "Kuwait International Airport",
+   "vEn": "Kuwait",
+   "vFr": "Koweït",
+   "vOa": "Kuwait City",
+   "wd": "Q527157"
+  },
+  "LAD": {
+   "aEn": "Quatro de Fevereiro Airport",
+   "aFr": "aéroport Quatro de Fevereiro",
+   "lat": -8.8581,
+   "lon": 13.2312,
+   "oa": "Quatro de Fevereiro International Airport",
+   "vEn": "Luanda",
+   "vFr": "Luanda",
+   "vOa": "Luanda",
+   "wd": "Q598002"
+  },
+  "LAS": {
+   "aEn": "Harry Reid International Airport",
+   "aFr": "aéroport international Harry Reid",
+   "lat": 36.0853,
+   "lon": -115.1506,
+   "oa": "Harry Reid International Airport",
+   "vEn": "Las Vegas",
+   "vFr": "Las Vegas",
+   "vOa": "Las Vegas",
+   "wd": "Q853886"
+  },
+  "LAX": {
+   "aEn": "Los Angeles International Airport",
+   "aFr": "aéroport international de Los Angeles",
+   "lat": 33.9425,
+   "lon": -118.4081,
+   "oa": "Los Angeles International Airport",
+   "vEn": "Los Angeles",
+   "vFr": "Los Angeles",
+   "vOa": "Los Angeles",
+   "wd": "Q8731"
+  },
+  "LBA": {
+   "aEn": "Leeds Bradford Airport",
+   "aFr": "aéroport international de Leeds-Bradford",
+   "lat": 53.8658,
+   "lon": -1.6606,
+   "oa": "Leeds Bradford Airport",
+   "vEn": "Leeds",
+   "vFr": "Leeds",
+   "vOa": "Leeds, West Yorkshire",
+   "wd": "Q8699"
+  },
+  "LBV": {
+   "aEn": "Libreville International Airport",
+   "aFr": "aéroport international Léon-Mba",
+   "lat": 0.4586,
+   "lon": 9.4122,
+   "oa": "Libreville Leon M'ba International Airport",
+   "vEn": "Libreville",
+   "vFr": "Libreville",
+   "vOa": "Libreville",
+   "wd": "Q420847"
+  },
+  "LCA": {
+   "aEn": "Larnaca International Airport",
+   "aFr": "aéroport international de Larnaca",
+   "lat": 34.8789,
+   "lon": 33.6303,
+   "oa": "Larnaca International Airport",
+   "vEn": "Larnaca",
+   "vFr": "Larnaca",
+   "vOa": "Larnaca",
+   "wd": "Q654636"
+  },
+  "LCJ": {
+   "aEn": "Łódź Władysław Reymont Airport",
+   "aFr": "aéroport Władysław Reymont de Łódź",
+   "lat": 51.7219,
+   "lon": 19.3981,
+   "oa": "Łódź Władysław Reymont Airport",
+   "vEn": "Łódź",
+   "vFr": "Łódź",
+   "vOa": "Łódź",
+   "wd": "Q764554"
+  },
+  "LDE": {
+   "aEn": "Tarbes-Lourdes-Pyrénées Airport",
+   "aFr": "aéroport de Tarbes-Lourdes-Pyrénées",
+   "lat": 43.185,
+   "lon": -0.0019,
+   "oa": "Tarbes-Lourdes-Pyrénées Airport",
+   "vEn": "Tarbes",
+   "vFr": "Tarbes",
+   "vOa": "Tarbes/Lourdes/Pyrénées",
+   "wd": "Q1431952"
+  },
+  "LEU": {
+   "aEn": "La Seu d'Urgell Airport",
+   "aFr": "aéroport Andorre–La Seu d'Urgell",
+   "lat": 42.3386,
+   "lon": 1.4092,
+   "oa": "Pirineus - la Seu d'Urgel Airport",
+   "vEn": "Andorra",
+   "vFr": "Andorre",
+   "vOa": "La Seu d'Urgell Pyrenees and Andorra",
+   "wd": "Q3773364"
+  },
+  "LFW": {
+   "aEn": "Lomé-Tokoin Airport",
+   "aFr": "aéroport international de Lomé-Tokoin",
+   "lat": 6.1658,
+   "lon": 1.2542,
+   "oa": "Lomé–Tokoin International Airport",
+   "vEn": "Lomé",
+   "vFr": "Lomé",
+   "vOa": "Lomé",
+   "wd": "Q1431925"
+  },
+  "LGW": {
+   "aEn": "London Gatwick Airport",
+   "aFr": "aéroport de Londres Gatwick",
+   "lat": 51.1472,
+   "lon": -0.1903,
+   "oa": "London Gatwick Airport",
+   "vEn": "London",
+   "vFr": "Londres",
+   "vOa": "London",
+   "wd": "Q8703"
+  },
+  "LHE": {
+   "aEn": "Allama Iqbal International Airport",
+   "aFr": "aéroport international Allama Iqbal",
+   "lat": 31.5214,
+   "lon": 74.4025,
+   "oa": "Allama Iqbal International Airport",
+   "vEn": "Lahore",
+   "vFr": "Lahore",
+   "vOa": "Lahore",
+   "wd": "Q60879"
+  },
+  "LHR": {
+   "aEn": "London Heathrow Airport",
+   "aFr": "aéroport de Londres Heathrow",
+   "lat": 51.4775,
+   "lon": -0.4614,
+   "oa": "London Heathrow Airport",
+   "vEn": "London",
+   "vFr": "Londres",
+   "vOa": "London",
+   "wd": "Q8691"
+  },
+  "LIG": {
+   "aEn": "Limoges – Bellegarde Airport",
+   "aFr": "aéroport de Limoges-Bellegarde",
+   "lat": 45.8608,
+   "lon": 1.1803,
+   "oa": "Limoges Airport",
+   "vEn": "Limoges",
+   "vFr": "Limoges",
+   "vOa": "Limoges/Bellegarde",
+   "wd": "Q764655"
+  },
+  "LIL": {
+   "aEn": "Lille Airport",
+   "aFr": "aéroport de Lille-Lesquin",
+   "lat": 50.5633,
+   "lon": 3.0869,
+   "oa": "Lille Airport",
+   "vEn": "Lille",
+   "vFr": "Lille",
+   "vOa": "Lesquin",
+   "wd": "Q1431888"
+  },
+  "LIM": {
+   "aEn": "Jorge Chávez International Airport",
+   "aFr": "aéroport international Jorge Chávez",
+   "lat": -12.0219,
+   "lon": -77.1144,
+   "oa": "Jorge Chávez International Airport",
+   "vEn": "Lima",
+   "vFr": "Lima",
+   "vOa": "Lima",
+   "wd": "Q1142219"
+  },
+  "LIN": {
+   "aEn": "Linate Airport",
+   "aFr": "aéroport de Milan Linate",
+   "lat": 45.4609,
+   "lon": 9.28,
+   "oa": "Milano Linate Airport",
+   "vEn": "Milan",
+   "vFr": "Milan",
+   "vOa": "Segrate (MI)",
+   "wd": "Q828386"
+  },
+  "LIS": {
+   "aEn": "Humberto Delgado Airport",
+   "aFr": "aéroport de Lisbonne-Humberto Delgado",
+   "lat": 38.7742,
+   "lon": -9.1342,
+   "oa": "Lisbon Humberto Delgado Airport",
+   "vEn": "Lisbon",
+   "vFr": "Lisbonne",
+   "vOa": "Lisbon",
+   "wd": "Q403671"
+  },
+  "LJU": {
+   "aEn": "Ljubljana Jože Pučnik Airport",
+   "aFr": "aéroport Jože Pučnik de Ljubljana",
+   "lat": 46.2244,
+   "lon": 14.4561,
+   "oa": "Ljubljana Jože Pučnik Airport",
+   "vEn": "Ljubljana",
+   "vFr": "Ljubljana",
+   "vOa": "Zgornji Brnik",
+   "wd": "Q1109558"
+  },
+  "LLA": {
+   "aEn": "Luleå/Kallax Airport",
+   "aFr": "aéroport de Luleå",
+   "lat": 65.5436,
+   "lon": 22.1219,
+   "oa": "Luleå Airport",
+   "vEn": "Luleå",
+   "vFr": "Luleå",
+   "vOa": "Luleå",
+   "wd": "Q1431971"
+  },
+  "LNZ": {
+   "aEn": "Linz Airport",
+   "aFr": "aéroport de Linz",
+   "lat": 48.2353,
+   "lon": 14.1881,
+   "oa": "Linz-Hörsching Airport",
+   "vEn": "Linz",
+   "vFr": "Linz",
+   "vOa": "Linz",
+   "wd": "Q700852"
+  },
+  "LOS": {
+   "aEn": "Murtala Muhammed International Airport",
+   "aFr": "aéroport international Murtala-Muhammed",
+   "lat": 6.5772,
+   "lon": 3.3211,
+   "oa": "Murtala Muhammed International Airport",
+   "vEn": "Lagos",
+   "vFr": "Lagos",
+   "vOa": "Lagos",
+   "wd": "Q1043631"
+  },
+  "LPA": {
+   "aEn": "Gran Canaria Airport",
+   "aFr": "aéroport de Gran Canaria",
+   "lat": 27.9319,
+   "lon": -15.3867,
+   "oa": "Gran Canaria Airport",
+   "vEn": "Las Palmas",
+   "vFr": "Las Palmas de Grande Canarie",
+   "vOa": "Gran Canaria Island",
+   "wd": "Q1130612"
+  },
+  "LPL": {
+   "aEn": "Liverpool John Lennon Airport",
+   "aFr": "aéroport de Liverpool John Lennon",
+   "lat": 53.3336,
+   "lon": -2.8497,
+   "oa": "Liverpool John Lennon Airport",
+   "vEn": "Liverpool",
+   "vFr": "Liverpool",
+   "vOa": "Liverpool",
+   "wd": "Q8727"
+  },
+  "LPY": {
+   "aEn": "Le Puy – Loudes Airport",
+   "aFr": "aéroport du Puy - Loudes",
+   "lat": 45.0797,
+   "lon": 3.7633,
+   "oa": "Le Puy-Loudes Airfield",
+   "vEn": "Le Puy-en-Velay",
+   "vFr": "Le Puy-en-Velay",
+   "vOa": "Chaspuzac, Haute-Loire",
+   "wd": "Q2876024"
+  },
+  "LRH": {
+   "aEn": "La Rochelle – Île de Ré Airport",
+   "aFr": "aéroport de La Rochelle - île de Ré",
+   "lat": 46.1792,
+   "lon": -1.1953,
+   "oa": "La Rochelle Île de Ré Airport",
+   "vEn": "La Rochelle",
+   "vFr": "La Rochelle",
+   "vOa": "La Rochelle",
+   "wd": "Q1431840"
+  },
+  "LTN": {
+   "aEn": "London Luton Airport",
+   "aFr": "aéroport de Londres Luton",
+   "lat": 51.8747,
+   "lon": -0.3683,
+   "oa": "London Luton Airport",
+   "vEn": "London",
+   "vFr": "Londres",
+   "vOa": "Luton, Luton",
+   "wd": "Q8712"
+  },
+  "LUX": {
+   "aEn": "Luxembourg Airport",
+   "aFr": "aéroport de Luxembourg-Findel",
+   "lat": 49.6233,
+   "lon": 6.2044,
+   "oa": "Luxembourg-Findel International Airport",
+   "vEn": "Luxembourg",
+   "vFr": "Luxembourg",
+   "vOa": "Luxembourg",
+   "wd": "Q872186"
+  },
+  "LXR": {
+   "aEn": "Luxor International Airport",
+   "aFr": "aéroport international de Louxor",
+   "lat": 25.6708,
+   "lon": 32.7064,
+   "oa": "Luxor International Airport",
+   "vEn": "Luxor",
+   "vFr": "Louxor",
+   "vOa": "Luxor",
+   "wd": "Q1347322"
+  },
+  "LYR": {
+   "aEn": "Svalbard Airport",
+   "aFr": "aéroport de Longyearbyen",
+   "lat": 78.2461,
+   "lon": 15.4656,
+   "oa": "Svalbard Airport, Longyear",
+   "vEn": "Longyearbyen",
+   "vFr": "Longyearbyen",
+   "vOa": "Longyearbyen",
+   "wd": "Q59633"
+  },
+  "LYS": {
+   "aEn": "Lyon–Saint-Exupéry Airport",
+   "aFr": "aéroport Lyon-Saint-Exupéry",
+   "lat": 45.7256,
+   "lon": 5.0811,
+   "oa": "Lyon Saint-Exupéry Airport",
+   "vEn": "Lyon",
+   "vFr": "Lyon",
+   "vOa": "Colombier-Saugnieu, Rhône",
+   "wd": "Q1547"
+  },
+  "MAD": {
+   "aEn": "Madrid–Barajas Airport",
+   "aFr": "aéroport de Madrid-Barajas",
+   "lat": 40.4722,
+   "lon": -3.5608,
+   "oa": "Adolfo Suárez Madrid–Barajas Airport",
+   "vEn": "Madrid",
+   "vFr": "Madrid",
+   "vOa": "Madrid",
+   "wd": "Q166276"
+  },
+  "MAH": {
+   "aEn": "Menorca Airport",
+   "aFr": "aéroport de Minorque",
+   "lat": 39.8625,
+   "lon": 4.2186,
+   "oa": "Menorca Airport",
+   "vEn": "Maó",
+   "vFr": "Maó",
+   "vOa": "Mahón (Maó)",
+   "wd": "Q651372"
+  },
+  "MAN": {
+   "aEn": "Manchester Airport",
+   "aFr": "aéroport de Manchester",
+   "lat": 53.3539,
+   "lon": -2.275,
+   "oa": "Manchester Airport",
+   "vEn": "Manchester",
+   "vFr": "Manchester",
+   "vOa": "Manchester, Greater Manchester",
+   "wd": "Q8694"
+  },
+  "MCO": {
+   "aEn": "Orlando International Airport",
+   "aFr": "aéroport international d'Orlando",
+   "lat": 28.4294,
+   "lon": -81.3089,
+   "oa": "Orlando International Airport",
+   "vEn": "Orlando",
+   "vFr": "Orlando",
+   "vOa": "Orlando",
+   "wd": "Q929859"
+  },
+  "MCT": {
+   "aEn": "Muscat International Airport",
+   "aFr": "aéroport international de Mascate",
+   "lat": 23.601,
+   "lon": 58.2869,
+   "oa": "Muscat International Airport",
+   "vEn": "Muscat",
+   "vFr": "Mascate",
+   "vOa": "Muscat/Seeb",
+   "wd": "Q1133357"
+  },
+  "MED": {
+   "aEn": "Prince Mohammad Bin Abdulaziz International Airport",
+   "aFr": "aéroport international Prince Mohammad Bin Abdulaziz",
+   "lat": 24.5517,
+   "lon": 39.7142,
+   "oa": "Prince Mohammad Bin Abdulaziz Airport",
+   "vEn": "Medina",
+   "vFr": "Médine",
+   "vOa": "Medina",
+   "wd": "Q1205940"
+  },
+  "MEX": {
+   "aEn": "Aeropuerto Internacional Benito Juárez",
+   "aFr": "aéroport international de Mexico",
+   "lat": 19.4361,
+   "lon": -99.0719,
+   "oa": "Mexico City Benito Juárez International Airport",
+   "vEn": "Mexico City",
+   "vFr": "Mexico",
+   "vOa": "Mexico City",
+   "wd": "Q860559"
+  },
+  "MIA": {
+   "aEn": "Miami International Airport",
+   "aFr": "aéroport international de Miami",
+   "lat": 25.7933,
+   "lon": -80.2906,
+   "oa": "Miami International Airport",
+   "vEn": "Miami",
+   "vFr": "Miami",
+   "vOa": "Miami",
+   "wd": "Q127530"
+  },
+  "MIR": {
+   "aEn": "Monastir Habib Bourguiba International Airport",
+   "aFr": "aéroport international de Monastir Habib-Bourguiba",
+   "lat": 35.7581,
+   "lon": 10.7547,
+   "oa": "Monastir Habib Bourguiba International Airport",
+   "vEn": "Monastir",
+   "vFr": "Monastir",
+   "vOa": "Monastir",
+   "wd": "Q666704"
+  },
+  "MJI": {
+   "aEn": "Mitiga International Airport",
+   "aFr": "aéroport de Mitiga",
+   "lat": 32.897,
+   "lon": 13.2784,
+   "oa": "Mitiga International Airport",
+   "vOa": "Tripoli",
+   "wd": "Q45000"
+  },
+  "MLA": {
+   "aEn": "Malta International Airport",
+   "aFr": "aéroport international de Malte",
+   "lat": 35.8575,
+   "lon": 14.4775,
+   "oa": "Malta International Airport",
+   "vEn": "Malta",
+   "vFr": "Malte",
+   "vOa": "Valletta",
+   "wd": "Q672289"
+  },
+  "MLE": {
+   "aEn": "Velana International Airport",
+   "aFr": "aéroport international de Malé",
+   "lat": 4.1918,
+   "lon": 73.5291,
+   "oa": "Velana International Airport",
+   "vEn": "Malé",
+   "vFr": "Malé",
+   "vOa": "Malé",
+   "wd": "Q29104"
+  },
+  "MNL": {
+   "aEn": "Ninoy Aquino International Airport",
+   "aFr": "aéroport international Ninoy-Aquino",
+   "lat": 14.5086,
+   "lon": 121.0194,
+   "oa": "Ninoy Aquino International Airport",
+   "vEn": "Metro Manila",
+   "vFr": "Grand Manille",
+   "vOa": "Manila (Pasay)",
+   "wd": "Q86446"
+  },
+  "MPL": {
+   "aEn": "Montpellier – Méditerranée Airport",
+   "aFr": "aéroport de Montpellier-Méditerranée",
+   "lat": 43.5789,
+   "lon": 3.9593,
+   "oa": "Montpellier-Méditerranée Airport",
+   "vEn": "Montpellier",
+   "vFr": "Montpellier",
+   "vOa": "Montpellier/Méditerranée",
+   "wd": "Q575865"
+  },
+  "MRS": {
+   "aEn": "Marseille Provence Airport",
+   "aFr": "aéroport Marseille-Provence",
+   "lat": 43.4367,
+   "lon": 5.215,
+   "oa": "Marseille Provence Airport",
+   "vEn": "Marseille",
+   "vFr": "Marseille",
+   "vOa": "Marignane, Bouches-du-Rhône",
+   "wd": "Q651190"
+  },
+  "MRU": {
+   "aEn": "Sir Seewoosagur Ramgoolam International Airport",
+   "aFr": "aéroport international Sir Seewoosagur Ramgoolam",
+   "lat": -20.43,
+   "lon": 57.683,
+   "oa": "Sir Seewoosagur Ramgoolam International Airport",
+   "vEn": "Plaine Magnien",
+   "vFr": "Plaine Magnien",
+   "vOa": "Plaine Magnien",
+   "wd": "Q36460"
+  },
+  "MSP": {
+   "aEn": "Minneapolis–Saint Paul International Airport",
+   "aFr": "aéroport international de Minneapolis-Saint-Paul",
+   "lat": 44.8819,
+   "lon": -93.2217,
+   "oa": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
+   "vEn": "Saint Paul",
+   "vFr": "Saint Paul",
+   "vOa": "Minneapolis",
+   "wd": "Q875749"
+  },
+  "MSY": {
+   "aEn": "Louis Armstrong New Orleans International Airport",
+   "aFr": "aéroport international Louis Armstrong de La Nouvelle-Orléans",
+   "lat": 29.9933,
+   "lon": -90.2581,
+   "oa": "Louis Armstrong New Orleans International Airport",
+   "vEn": "New Orleans",
+   "vFr": "La Nouvelle-Orléans",
+   "vOa": "New Orleans",
+   "wd": "Q1461076"
+  },
+  "MTY": {
+   "aEn": "Monterrey-Gen. Mariano Escobedo",
+   "aFr": "aéroport international de Monterrey",
+   "lat": 25.7783,
+   "lon": -100.1064,
+   "oa": "Monterrey International Airport",
+   "vEn": "Monterrey",
+   "vFr": "Monterrey",
+   "vOa": "Monterrey",
+   "wd": "Q767660"
+  },
+  "MUC": {
+   "aEn": "Munich Airport",
+   "aFr": "aéroport international Franz-Josef-Strauss de Munich",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "oa": "Munich Airport",
+   "vEn": "Munich",
+   "vFr": "Munich",
+   "vOa": "Munich",
+   "wd": "Q131402"
+  },
+  "MXP": {
+   "aEn": "Milan–Malpensa \"Silvio Berlusconi\" Airport",
+   "aFr": "aéroport de Milan Malpensa",
+   "lat": 45.63,
+   "lon": 8.7231,
+   "oa": "Milan Malpensa International Airport",
+   "vEn": "Lombardy",
+   "vFr": "Lombardie",
+   "vOa": "Ferno (VA)",
+   "wd": "Q60910"
+  },
+  "NAP": {
+   "aEn": "Naples International Airport",
+   "aFr": "aéroport de Naples-Capodichino",
+   "lat": 40.8844,
+   "lon": 14.2908,
+   "oa": "Naples International Airport",
+   "vEn": "Naples",
+   "vFr": "Naples",
+   "vOa": "Napoli",
+   "wd": "Q849383"
+  },
+  "NBE": {
+   "aEn": "Enfidha–Hammamet International Airport",
+   "aFr": "aéroport international d'Enfidha-Hammamet",
+   "lat": 36.0758,
+   "lon": 10.4386,
+   "oa": "Enfidha - Hammamet International Airport",
+   "vEn": "Enfidha",
+   "vFr": "Enfida",
+   "vOa": "Enfidha",
+   "wd": "Q1431260"
+  },
+  "NBJ": {
+   "aEn": "Dr. Antonio Agostinho Neto International Airport",
+   "aFr": "aéroport Internacional Dr. António Agostinho Neto",
+   "lat": -9.0505,
+   "lon": 13.5,
+   "oa": "Dr. Antonio Agostinho Neto International Airport",
+   "vEn": "Luanda",
+   "vFr": "Luanda",
+   "vOa": "Luanda (Ícolo e Bengo)",
+   "wd": "Q541858"
+  },
+  "NBO": {
+   "aEn": "Jomo Kenyatta International Airport",
+   "aFr": "aéroport international Jomo-Kenyatta",
+   "lat": -1.3192,
+   "lon": 36.9275,
+   "oa": "Jomo Kenyatta International Airport",
+   "vEn": "Nairobi",
+   "vFr": "Nairobi",
+   "vOa": "Nairobi",
+   "wd": "Q206349"
+  },
+  "NCE": {
+   "aEn": "Nice Côte d'Azur Airport",
+   "aFr": "aéroport de Nice-Côte d'Azur",
+   "lat": 43.6653,
+   "lon": 7.215,
+   "oa": "Nice-Côte d'Azur Airport",
+   "vEn": "Nice",
+   "vFr": "Nice",
+   "vOa": "Nice, Alpes-Maritimes",
+   "wd": "Q821557"
+  },
+  "NCL": {
+   "aEn": "Newcastle International Airport",
+   "aFr": "aéroport international de Newcastle",
+   "lat": 55.0375,
+   "lon": -1.6917,
+   "oa": "Newcastle International Airport",
+   "vEn": "Tyne and Wear",
+   "vFr": "Tyne and Wear",
+   "vOa": "Newcastle upon Tyne, Tyne and Wear",
+   "wd": "Q8975"
+  },
+  "NDJ": {
+   "aEn": "N'Djamena International Airport",
+   "aFr": "aéroport international de N'Djaména",
+   "lat": 12.125,
+   "lon": 15.0247,
+   "oa": "N'Djamena International Airport",
+   "vEn": "N'Djamena",
+   "vFr": "N'Djaména",
+   "vOa": "N'Djamena",
+   "wd": "Q979272"
+  },
+  "NDR": {
+   "aEn": "Nador International Airport",
+   "aFr": "aéroport de Nador - Al Aroui",
+   "lat": 34.9888,
+   "lon": -3.0282,
+   "oa": "Nador Al Aaroui International Airport",
+   "vEn": "Nador",
+   "vFr": "Nador",
+   "vOa": "Al Aaroui",
+   "wd": "Q1432126"
+  },
+  "NIM": {
+   "aEn": "Diori Hamani International Airport",
+   "aFr": "aéroport international Diori-Hamani",
+   "lat": 13.4817,
+   "lon": 2.1703,
+   "oa": "Diori Hamani International Airport",
+   "vEn": "Niamey",
+   "vFr": "Niamey",
+   "vOa": "Niamey",
+   "wd": "Q905933"
+  },
+  "NKC": {
+   "aEn": "Nouakchott–Oumtounsy International Airport",
+   "aFr": "aéroport international de Nouakchott-Oumtounsy",
+   "lat": 18.31,
+   "lon": -15.9697,
+   "oa": "Nouakchott–Oumtounsy International Airport",
+   "vEn": "Nouakchott",
+   "vFr": "Nouakchott",
+   "vOa": "Nouakchott",
+   "wd": "Q25337089"
+  },
+  "NKG": {
+   "aEn": "Nanjing Lukou International Airport",
+   "aFr": "aéroport international de Nankin Lukou",
+   "lat": 31.7422,
+   "lon": 118.8619,
+   "oa": "Nanjing Lukou International Airport",
+   "vEn": "Nanjing",
+   "vFr": "Nankin",
+   "vOa": "Nanjing",
+   "wd": "Q559107"
+  },
+  "NOC": {
+   "aEn": "Ireland West Airport Knock",
+   "aFr": "aéroport de Knock",
+   "lat": 53.9103,
+   "lon": -8.8185,
+   "oa": "Ireland West Airport Knock",
+   "vEn": "clock",
+   "vFr": "horloge",
+   "vOa": "Charlestown",
+   "wd": "Q848921"
+  },
+  "NOU": {
+   "aEn": "La Tontouta International Airport",
+   "aFr": "aéroport international de Nouméa-La Tontouta",
+   "lat": -22.0164,
+   "lon": 166.2161,
+   "oa": "La Tontouta International Airport",
+   "vEn": "Nouméa",
+   "vFr": "Nouméa",
+   "vOa": "Nouméa (La Tontouta)",
+   "wd": "Q892783"
+  },
+  "NSI": {
+   "aEn": "Yaoundé Nsimalen International Airport",
+   "aFr": "aéroport international de Yaoundé-Nsimalen",
+   "lat": 3.7225,
+   "lon": 11.5533,
+   "oa": "Yaoundé Nsimalen International Airport",
+   "vEn": "Yaoundé",
+   "vFr": "Yaoundé",
+   "vOa": "Yaoundé",
+   "wd": "Q221351"
+  },
+  "NTE": {
+   "aEn": "Nantes Atlantique Airport",
+   "aFr": "aéroport de Nantes Atlantique",
+   "lat": 47.1569,
+   "lon": -1.6078,
+   "oa": "Nantes Atlantique Airport",
+   "vEn": "Nantes",
+   "vFr": "Nantes",
+   "vOa": "Nantes",
+   "wd": "Q1432144"
+  },
+  "NUE": {
+   "aEn": "Nuremberg Airport",
+   "aFr": "aéroport de Nuremberg",
+   "lat": 49.4987,
+   "lon": 11.078,
+   "oa": "Nuremberg Airport",
+   "vEn": "Nuremberg",
+   "vFr": "Nuremberg",
+   "vOa": "Nuremberg",
+   "wd": "Q265994"
+  },
+  "OLB": {
+   "aEn": "Olbia Costa Smeralda Airport",
+   "aFr": "aéroport d'Olbia",
+   "lat": 40.8987,
+   "lon": 9.5176,
+   "oa": "Olbia Costa Smeralda Airport",
+   "vEn": "Olbia",
+   "vFr": "Olbia",
+   "vOa": "Olbia (SS)",
+   "wd": "Q1432236"
+  },
+  "OPO": {
+   "aEn": "Francisco de Sá Carneiro Airport",
+   "aFr": "aéroport de Porto",
+   "lat": 41.2356,
+   "lon": -8.6781,
+   "oa": "Francisco de Sá Carneiro Airport",
+   "vEn": "Porto",
+   "vFr": "Porto",
+   "vOa": "Porto",
+   "wd": "Q943743"
+  },
+  "ORD": {
+   "aEn": "O'Hare International Airport",
+   "aFr": "aéroport international O'Hare de Chicago",
+   "lat": 41.9786,
+   "lon": -87.9047,
+   "oa": "Chicago O'Hare International Airport",
+   "vEn": "Chicago",
+   "vFr": "Chicago",
+   "vOa": "Chicago",
+   "wd": "Q213717"
+  },
+  "ORK": {
+   "aEn": "Cork Airport",
+   "aFr": "aéroport international de Cork",
+   "lat": 51.8414,
+   "lon": -8.4911,
+   "oa": "Cork International Airport",
+   "vEn": "Cork",
+   "vFr": "Cork",
+   "vOa": "Cork",
+   "wd": "Q1345361"
+  },
+  "ORN": {
+   "aEn": "Oran Ahmed Ben Bella Airport",
+   "aFr": "aéroport d'Oran - Ahmed Ben Bella",
+   "lat": 35.6272,
+   "lon": -0.6114,
+   "oa": "Oran Es-Sénia (Ahmed Ben Bella) International Airport",
+   "vEn": "Oran",
+   "vFr": "Oran",
+   "vOa": "Es-Sénia",
+   "wd": "Q637028"
+  },
+  "OSL": {
+   "aEn": "Oslo Airport",
+   "aFr": "aéroport international d'Oslo-Gardermoen",
+   "lat": 60.2028,
+   "lon": 11.0839,
+   "oa": "Oslo Airport",
+   "vEn": "Oslo",
+   "vFr": "Østlandet",
+   "vOa": "Oslo (Gardermoen)",
+   "wd": "Q210559"
+  },
+  "OTP": {
+   "aEn": "Henri Coandă International Airport",
+   "aFr": "aéroport international Henri-Coandă",
+   "lat": 44.5707,
+   "lon": 26.0822,
+   "oa": "Bucharest Henri Coandă International Airport",
+   "vEn": "Bucharest",
+   "vFr": "Bucarest",
+   "vOa": "Otopeni",
+   "wd": "Q257631"
+  },
+  "OUA": {
+   "aEn": "Ouagadougou Airport",
+   "aFr": "aéroport international de Ouagadougou",
+   "lat": 12.3531,
+   "lon": -1.5122,
+   "oa": "Ouagadougou Thomas Sankara International Airport",
+   "vEn": "Ouagadougou",
+   "vFr": "Ouagadougou",
+   "vOa": "Ouagadougou",
+   "wd": "Q773547"
+  },
+  "OUD": {
+   "aEn": "Angads Airport",
+   "aFr": "aéroport Oujda - Angad",
+   "lat": 34.7872,
+   "lon": -1.9239,
+   "oa": "Oujda Angads Airport",
+   "vEn": "Oujda",
+   "vFr": "Oujda",
+   "vOa": "Ahl Angad",
+   "wd": "Q1382309"
+  },
+  "OUL": {
+   "aEn": "Oulu Airport",
+   "aFr": "aéroport d'Oulu",
+   "lat": 64.9292,
+   "lon": 25.3556,
+   "oa": "Oulu Airport",
+   "vEn": "Oulu",
+   "vFr": "Oulu",
+   "vOa": "Oulu / Oulunsalo",
+   "wd": "Q1131604"
+  },
+  "OVD": {
+   "aEn": "Asturias Airport",
+   "aFr": "aéroport des Asturies",
+   "lat": 43.5636,
+   "lon": -6.0347,
+   "oa": "Asturias Airport",
+   "vEn": "Oviedo",
+   "vFr": "Oviedo",
+   "vOa": "Ranón",
+   "wd": "Q1430901"
+  },
+  "OZZ": {
+   "aEn": "Ouarzazate Airport",
+   "aFr": "aéroport de Ouarzazate",
+   "lat": 30.9392,
+   "lon": -6.9094,
+   "oa": "Ouarzazate International Airport",
+   "vEn": "Ouarzazate",
+   "vFr": "Ouarzazate",
+   "vOa": "Ouarzazate",
+   "wd": "Q1432275"
+  },
+  "PAP": {
+   "aEn": "Toussaint Louverture International Airport",
+   "aFr": "aéroport International Toussaint-Louverture",
+   "lat": 18.58,
+   "lon": -72.2925,
+   "oa": "Toussaint Louverture International Airport",
+   "vEn": "Port-au-Prince",
+   "vFr": "Port-au-Prince",
+   "vOa": "Port-au-Prince",
+   "wd": "Q794560"
+  },
+  "PDL": {
+   "aEn": "João Paulo II Airport",
+   "aFr": "aéroport João Paulo II",
+   "lat": 37.7419,
+   "lon": -25.6978,
+   "oa": "João Paulo II Airport",
+   "vEn": "Ponta Delgada",
+   "vFr": "Ponta Delgada",
+   "vOa": "Ponta Delgada",
+   "wd": "Q1432424"
+  },
+  "PEK": {
+   "aEn": "Beijing Capital International Airport",
+   "aFr": "aéroport international de Pékin-Capitale",
+   "lat": 40.08,
+   "lon": 116.5844,
+   "oa": "Beijing Capital International Airport",
+   "vEn": "Beijing",
+   "vFr": "Pékin",
+   "vOa": "Beijing",
+   "wd": "Q32190"
+  },
+  "PER": {
+   "aEn": "Perth Airport",
+   "aFr": "aéroport de Perth",
+   "lat": -31.94,
+   "lon": 115.965,
+   "oa": "Perth International Airport",
+   "vEn": "Perth",
+   "vFr": "Perth",
+   "vOa": "Perth",
+   "wd": "Q45935"
+  },
+  "PFO": {
+   "aEn": "Paphos International Airport",
+   "aFr": "aéroport international de Paphos",
+   "lat": 34.7183,
+   "lon": 32.485,
+   "oa": "Paphos International Airport",
+   "vEn": "Paphos",
+   "vFr": "Paphos",
+   "vOa": "Paphos",
+   "wd": "Q1050707"
+  },
+  "PGF": {
+   "aEn": "Perpignan–Rivesaltes Airport",
+   "aFr": "aéroport de Perpignan-Rivesaltes",
+   "lat": 42.7406,
+   "lon": 2.8706,
+   "oa": "Perpignan-Rivesaltes (Llabanère) Airport",
+   "vEn": "Perpignan",
+   "vFr": "Perpignan",
+   "vOa": "Perpignan/Rivesaltes",
+   "wd": "Q1432351"
+  },
+  "PHL": {
+   "aEn": "Philadelphia International Airport",
+   "aFr": "aéroport international de Philadelphie",
+   "lat": 39.8719,
+   "lon": -75.2411,
+   "oa": "Philadelphia International Airport",
+   "vEn": "Philadelphia",
+   "vFr": "Philadelphie",
+   "vOa": "Philadelphia",
+   "wd": "Q512128"
+  },
+  "PHX": {
+   "aEn": "Phoenix Sky Harbor International Airport",
+   "aFr": "aéroport international Sky Harbor de Phoenix",
+   "lat": 33.4342,
+   "lon": -112.0117,
+   "oa": "Phoenix Sky Harbor International Airport",
+   "vEn": "Phoenix",
+   "vFr": "Phoenix",
+   "vOa": "Phoenix",
+   "wd": "Q912916"
+  },
+  "PMF": {
+   "aEn": "Parma Airport",
+   "aFr": "aéroport de Parme",
+   "lat": 44.8222,
+   "lon": 10.2953,
+   "oa": "Parma Airport",
+   "vEn": "Parma",
+   "vFr": "Parme",
+   "vOa": "Parma (PR)",
+   "wd": "Q1432326"
+  },
+  "PMI": {
+   "aEn": "Palma de Mallorca Airport",
+   "aFr": "aéroport de Palma de Majorque",
+   "lat": 39.5517,
+   "lon": 2.7388,
+   "oa": "Palma de Mallorca Airport",
+   "vEn": "Palma de Mallorca",
+   "vFr": "Palma",
+   "vOa": "Palma de Mallorca",
+   "wd": "Q656993"
+  },
+  "PMO": {
+   "aEn": "Falcone–Borsellino Airport",
+   "aFr": "aéroport de Palerme",
+   "lat": 38.1819,
+   "lon": 13.0994,
+   "oa": "Falcone–Borsellino Airport",
+   "vEn": "Palermo",
+   "vFr": "Palerme",
+   "vOa": "Palermo",
+   "wd": "Q630645"
+  },
+  "PNR": {
+   "aEn": "Agostinho-Neto Airport",
+   "aFr": "aéroport international Agostinho-Neto",
+   "lat": -4.8133,
+   "lon": 11.8858,
+   "oa": "Antonio Agostinho-Neto International Airport",
+   "vEn": "Pointe-Noire",
+   "vFr": "Pointe-Noire",
+   "vOa": "Pointe Noire",
+   "wd": "Q1432398"
+  },
+  "PPT": {
+   "aEn": "Tahiti-Faa'a Airbase",
+   "aFr": "Détachement air 190 Tahiti-Faa'a",
+   "lat": -17.5532,
+   "lon": -149.607,
+   "oa": "Fa'a'ā International Airport",
+   "vEn": "Papeete",
+   "vFr": "Papeete",
+   "vOa": "Papeete",
+   "wd": "Q2886489"
+  },
+  "PRG": {
+   "aEn": "Václav Havel Airport Prague",
+   "aFr": "aéroport de Prague-Václav-Havel",
+   "lat": 50.1008,
+   "lon": 14.26,
+   "oa": "Václav Havel Airport Prague",
+   "vEn": "Prague",
+   "vFr": "Prague",
+   "vOa": "Prague",
+   "wd": "Q99172"
+  },
+  "PSA": {
+   "aEn": "Pisa International Airport 'Galileo Galilei'",
+   "aFr": "aéroport international Galileo Galilei de Pise",
+   "lat": 43.6839,
+   "lon": 10.3925,
+   "oa": "Pisa International Airport",
+   "vEn": "Pisa",
+   "vFr": "Pise",
+   "vOa": "Pisa (PI)",
+   "wd": "Q709169"
+  },
+  "PTP": {
+   "aEn": "Pointe-à-Pitre International Airport",
+   "aFr": "aéroport Guadeloupe - Maryse Condé",
+   "lat": 16.2642,
+   "lon": -61.5258,
+   "oa": "Maryse Condé International Airport",
+   "vEn": "Pointe-à-Pitre",
+   "vFr": "Pointe-à-Pitre",
+   "vOa": "Pointe-à-Pitre",
+   "wd": "Q1156872"
+  },
+  "PTY": {
+   "aEn": "Tocumen International Airport",
+   "aFr": "aéroport international de Tocumen",
+   "lat": 9.0714,
+   "lon": -79.3836,
+   "oa": "Tocumen International Airport",
+   "vEn": "Panama City",
+   "vFr": "Panama",
+   "vOa": "Tocumen",
+   "wd": "Q1420178"
+  },
+  "PUF": {
+   "aEn": "Pau Pyrénées Airport",
+   "aFr": "aéroport de Pau-Pyrénées",
+   "lat": 43.38,
+   "lon": -0.4186,
+   "oa": "Pau Pyrénées Airport",
+   "vEn": "Pau",
+   "vFr": "Pau",
+   "vOa": "Pau/Pyrénées (Uzein)",
+   "wd": "Q1432335"
+  },
+  "PUJ": {
+   "aEn": "Punta Cana International Airport",
+   "aFr": "aéroport international de Punta Cana",
+   "lat": 18.5667,
+   "lon": -68.3519,
+   "oa": "Punta Cana International Airport",
+   "vEn": "Punta Cana",
+   "vFr": "Punta Cana",
+   "vOa": "Punta Cana",
+   "wd": "Q1352042"
+  },
+  "PVG": {
+   "aEn": "Shanghai Pudong International Airport",
+   "aFr": "aéroport international de Shanghai-Pudong",
+   "lat": 31.1433,
+   "lon": 121.8053,
+   "oa": "Shanghai Pudong International Airport",
+   "vEn": "Shanghai",
+   "vFr": "Shanghaï",
+   "vOa": "Shanghai (Pudong)",
+   "wd": "Q36420"
+  },
+  "QIE": {
+   "aEn": "Istres Air Base",
+   "aFr": "base aérienne 125 Istres-Le Tubé",
+   "lat": 43.5244,
+   "lon": 4.9417,
+   "vEn": "Istres",
+   "vFr": "Istres",
+   "wd": "Q2886471"
+  },
+  "QSF": {
+   "aEn": "Ain Arnat Airport",
+   "aFr": "aéroport de Sétif - 08 Mai 1945",
+   "lat": 36.178,
+   "lon": 5.3303,
+   "oa": "Ain Arnat Airport",
+   "vEn": "Sétif",
+   "vFr": "Sétif",
+   "vOa": "Sétif",
+   "wd": "Q2875946"
+  },
+  "QSR": {
+   "aEn": "Salerno Costa d'Amalfi Airport",
+   "aFr": "aérodrome Salerno Costa d'Amalfi",
+   "lat": 40.62,
+   "lon": 14.9125,
+   "oa": "Salerno Costa d'Amalfi Airport",
+   "vEn": "Salerno",
+   "vFr": "Salerne",
+   "vOa": "Salerno",
+   "wd": "Q1432673"
+  },
+  "RAI": {
+   "aEn": "Praia International Airport",
+   "aFr": "aéroport international de Praia",
+   "lat": 14.9411,
+   "lon": -23.4847,
+   "oa": "Nelson Mandela International Airport",
+   "vEn": "Praia",
+   "vFr": "Praia",
+   "vOa": "Praia",
+   "wd": "Q1191196"
+  },
+  "RAK": {
+   "aEn": "Marrakesh Menara Airport",
+   "aFr": "aéroport de Marrakech-Ménara",
+   "lat": 31.6086,
+   "lon": -8.0408,
+   "oa": "Marrakesh Menara Airport",
+   "vEn": "Marrakech",
+   "vFr": "Marrakech",
+   "vOa": "Marrakesh",
+   "wd": "Q429304"
+  },
+  "RBA": {
+   "aEn": "Rabat-Salé Airport",
+   "aFr": "aéroport de Rabat-Salé",
+   "lat": 34.0514,
+   "lon": -6.7517,
+   "oa": "Rabat-Salé Airport",
+   "vEn": "Rabat",
+   "vFr": "Rabat",
+   "vOa": "Rabat",
+   "wd": "Q1432573"
+  },
+  "RDU": {
+   "aEn": "Raleigh–Durham International Airport",
+   "aFr": "aéroport international de Raleigh-Durham",
+   "lat": 35.8778,
+   "lon": -78.7875,
+   "oa": "Raleigh-Durham International Airport",
+   "vEn": "Raleigh",
+   "vFr": "Raleigh",
+   "vOa": "Raleigh/Durham",
+   "wd": "Q1192962"
+  },
+  "RDZ": {
+   "aEn": "Rodez-Aveyron Airport",
+   "aFr": "aéroport de Rodez-Aveyron",
+   "lat": 44.4078,
+   "lon": 2.4828,
+   "oa": "Rodez–Aveyron Airport",
+   "vEn": "Rodez",
+   "vFr": "Rodez",
+   "vOa": "Rodez/Marcillac",
+   "wd": "Q1432617"
+  },
+  "REU": {
+   "aEn": "Reus Airport",
+   "aFr": "aéroport de Reus",
+   "lat": 41.1475,
+   "lon": 1.1672,
+   "oa": "Reus Airport",
+   "vEn": "Reus",
+   "vFr": "Reus",
+   "vOa": "Reus",
+   "wd": "Q1332979"
+  },
+  "RIX": {
+   "aEn": "Riga International Airport",
+   "aFr": "aéroport international de Riga",
+   "lat": 56.9208,
+   "lon": 23.9708,
+   "oa": "Riga International Airport",
+   "vEn": "Riga",
+   "vFr": "Riga",
+   "vOa": "Riga",
+   "wd": "Q505421"
+  },
+  "RJL": {
+   "aEn": "Logroño-Agoncillo Airport",
+   "aFr": "aérodrome de Logrogne",
+   "lat": 42.4603,
+   "lon": -2.3203,
+   "oa": "Logroño-Agoncillo Airport",
+   "vEn": "Logroño",
+   "vFr": "Logroño",
+   "vOa": "Logroño",
+   "wd": "Q686526"
+  },
+  "RMO": {
+   "aEn": "Chișinău International Airport",
+   "aFr": "aéroport international de Chișinău",
+   "lat": 46.9278,
+   "lon": 28.9308,
+   "oa": "Chişinău International Airport",
+   "vEn": "Chișinău",
+   "vFr": "Chișinău",
+   "vOa": "Chişinău",
+   "wd": "Q844951"
+  },
+  "RMU": {
+   "aEn": "Región de Murcia International Airport",
+   "aFr": "aéroport international de la région de Murcie",
+   "lat": 37.8036,
+   "lon": -1.1241,
+   "oa": "Region of Murcia International Airport",
+   "vEn": "Region of Murcia",
+   "vFr": "région de Murcie",
+   "vOa": "Corvera",
+   "wd": "Q3015351"
+  },
+  "RNS": {
+   "aEn": "Rennes – Saint-Jacques Airport",
+   "aFr": "aéroport de Rennes-Bretagne",
+   "lat": 48.0683,
+   "lon": -1.7261,
+   "oa": "Rennes-Saint-Jacques Airport",
+   "vEn": "Rennes",
+   "vFr": "Rennes",
+   "vOa": "Saint-Jacques-de-la-Lande, Ille-et-Vilaine",
+   "wd": "Q1432593"
+  },
+  "RSI": {
+   "aEn": "Red Sea International Airport",
+   "aFr": "aéroport international de la mer Rouge",
+   "lat": 25.6303,
+   "lon": 37.0783,
+   "oa": "Red Sea International Airport",
+   "vOa": "Hanak",
+   "wd": "Q96675015"
+  },
+  "RTM": {
+   "aEn": "Rotterdam The Hague Airport",
+   "aFr": "aéroport de Rotterdam La Haye",
+   "lat": 51.95,
+   "lon": 4.4333,
+   "oa": "Rotterdam The Hague Airport",
+   "vEn": "Rotterdam",
+   "vFr": "Rotterdam",
+   "vOa": "Rotterdam",
+   "wd": "Q656807"
+  },
+  "RUH": {
+   "aEn": "King Khalid International Airport",
+   "aFr": "aéroport international du roi Khaled",
+   "lat": 24.9576,
+   "lon": 46.6988,
+   "oa": "King Khalid International Airport",
+   "vEn": "Riyadh",
+   "vFr": "Riyad",
+   "vOa": "Riyadh",
+   "wd": "Q47157"
+  },
+  "RUN": {
+   "aEn": "Roland Garros Airport",
+   "aFr": "aéroport de La Réunion-Roland-Garros",
+   "lat": -20.89,
+   "lon": 55.5164,
+   "oa": "Roland Garros Airport",
+   "vEn": "Saint-Denis",
+   "vFr": "Saint-Denis",
+   "vOa": "Sainte-Marie",
+   "wd": "Q17430"
+  },
+  "RVN": {
+   "aEn": "Rovaniemi Airport",
+   "aFr": "aéroport de Rovaniemi",
+   "lat": 66.5617,
+   "lon": 25.8308,
+   "oa": "Rovaniemi Airport",
+   "vEn": "Rovaniemi",
+   "vFr": "Rovaniemi",
+   "vOa": "Rovaniemi",
+   "wd": "Q1323139"
+  },
+  "SAN": {
+   "aEn": "San Diego International Airport",
+   "aFr": "aéroport international de San Diego",
+   "lat": 32.7317,
+   "lon": -117.1995,
+   "oa": "San Diego International Airport",
+   "vEn": "San Diego",
+   "vFr": "San Diego",
+   "vOa": "San Diego",
+   "wd": "Q1333923"
+  },
+  "SAW": {
+   "aEn": "Istanbul Sabiha Gökçen International Airport",
+   "aFr": "aéroport international Sabiha-Gökçen",
+   "lat": 40.8983,
+   "lon": 29.3092,
+   "oa": "Istanbul Sabiha Gökçen International Airport",
+   "vEn": "Istanbul",
+   "vFr": "Istanbul",
+   "vOa": "Pendik, Istanbul",
+   "wd": "Q723622"
+  },
+  "SCL": {
+   "aEn": "Arturo Merino Benítez International Airport",
+   "aFr": "aéroport international Arturo-Merino-Benítez",
+   "lat": -33.3928,
+   "lon": -70.7856,
+   "oa": "Comodoro Arturo Merino Benítez International Airport",
+   "vEn": "Santiago",
+   "vFr": "Santiago",
+   "vOa": "Santiago",
+   "wd": "Q127671"
+  },
+  "SCQ": {
+   "aEn": "Santiago–Rosalía de Castro Airport",
+   "aFr": "aéroport de Saint-Jacques-Rosalía de Castro",
+   "lat": 42.8963,
+   "lon": -8.4151,
+   "oa": "Santiago-Rosalía de Castro Airport",
+   "vEn": "Galicia",
+   "vFr": "Galice",
+   "vOa": "Santiago de Compostela",
+   "wd": "Q1432777"
+  },
+  "SDR": {
+   "aEn": "Santander Airport",
+   "aFr": "aéroport de Santander",
+   "lat": 43.4269,
+   "lon": -3.82,
+   "oa": "Seve Ballesteros-Santander Airport",
+   "vEn": "Santander",
+   "vFr": "Santander",
+   "vOa": "Santander",
+   "wd": "Q1432772"
+  },
+  "SEA": {
+   "aEn": "Seattle–Tacoma International Airport",
+   "aFr": "aéroport international de Seattle-Tacoma",
+   "lat": 47.4489,
+   "lon": -122.3094,
+   "oa": "Seattle–Tacoma International Airport",
+   "vEn": "Seattle",
+   "vFr": "Seattle",
+   "vOa": "Seattle",
+   "wd": "Q14295"
+  },
+  "SEN": {
+   "aEn": "London Southend Airport",
+   "aFr": "aéroport de Londres Southend",
+   "lat": 51.5703,
+   "lon": 0.6933,
+   "oa": "London Southend Airport",
+   "vEn": "London",
+   "vFr": "Londres",
+   "vOa": "Southend-on-Sea, Essex",
+   "wd": "Q1415441"
+  },
+  "SFA": {
+   "aEn": "Sfax–Thyna International Airport",
+   "aFr": "aéroport international de Sfax-Thyna",
+   "lat": 34.7178,
+   "lon": 10.6908,
+   "oa": "Sfax Thyna International Airport",
+   "vEn": "Sfax",
+   "vFr": "Sfax",
+   "vOa": "Sfax",
+   "wd": "Q2876084"
+  },
+  "SFJ": {
+   "aEn": "Kangerlussuaq Airport",
+   "aFr": "aéroport de Kangerlussuaq",
+   "lat": 67.0169,
+   "lon": -50.6894,
+   "oa": "Kangerlussuaq International Airport",
+   "vEn": "Kangerlussuaq",
+   "vFr": "Kangerlussuaq",
+   "vOa": "Kangerlussuaq",
+   "wd": "Q631430"
+  },
+  "SFO": {
+   "aEn": "San Francisco International Airport",
+   "aFr": "aéroport international de San Francisco",
+   "lat": 37.6189,
+   "lon": -122.375,
+   "oa": "San Francisco International Airport",
+   "vEn": "San Francisco",
+   "vFr": "San Francisco",
+   "vOa": "San Francisco",
+   "wd": "Q8688"
+  },
+  "SFT": {
+   "aEn": "Skellefteå Airport",
+   "aFr": "aéroport de Skellefteå",
+   "lat": 64.6247,
+   "lon": 21.0769,
+   "oa": "Skellefteå Airport",
+   "vEn": "Skellefteå",
+   "vFr": "Skellefteå",
+   "vOa": "Skellefteå",
+   "wd": "Q1432884"
+  },
+  "SGN": {
+   "aEn": "Tan Son Nhat International Airport",
+   "aFr": "aéroport international de Tân Sơn Nhất",
+   "lat": 10.8188,
+   "lon": 106.652,
+   "oa": "Tan Son Nhat International Airport",
+   "vEn": "Ho Chi Minh City",
+   "vFr": "Hô Chi Minh-Ville",
+   "vOa": "Ho Chi Minh City",
+   "wd": "Q478595"
+  },
+  "SID": {
+   "aEn": "Amílcar Cabral International Airport",
+   "aFr": "aéroport international Amílcar-Cabral",
+   "lat": 16.7376,
+   "lon": -22.95,
+   "oa": "Amílcar Cabral International Airport",
+   "vEn": "Sal",
+   "vFr": "Sal",
+   "vOa": "Espargos",
+   "wd": "Q482315"
+  },
+  "SIN": {
+   "aEn": "Singapore Changi Airport",
+   "aFr": "aéroport Changi de Singapour",
+   "lat": 1.3592,
+   "lon": 103.9894,
+   "oa": "Singapore Changi Airport",
+   "vEn": "Singapore",
+   "vFr": "Singapour",
+   "vOa": "Singapore",
+   "wd": "Q32159"
+  },
+  "SJO": {
+   "aEn": "Juan Santamaría International Airport",
+   "aFr": "aéroport international Juan Santamaría de San José",
+   "lat": 9.9939,
+   "lon": -84.2089,
+   "oa": "Juan Santamaría International Airport",
+   "vEn": "San José",
+   "vFr": "San José",
+   "vOa": "San José (Alajuela)",
+   "wd": "Q555940"
+  },
+  "SKG": {
+   "aEn": "Thessaloniki Airport \"Makedonia\"",
+   "aFr": "aéroport de Thessalonique-Makédonia",
+   "lat": 40.5197,
+   "lon": 22.9709,
+   "oa": "Thessaloniki Macedonia International Airport",
+   "vEn": "Thessaloniki",
+   "vFr": "Thessalonique",
+   "vOa": "Thessaloniki",
+   "wd": "Q127958"
+  },
+  "SKP": {
+   "aEn": "Skopje International Airport",
+   "aFr": "aéroport international de Skopje",
+   "lat": 41.9611,
+   "lon": 21.6269,
+   "oa": "Skopje International Airport",
+   "vEn": "Skopje",
+   "vFr": "Skopje",
+   "vOa": "Ilinden",
+   "wd": "Q1142389"
+  },
+  "SLC": {
+   "aEn": "Salt Lake City International Airport",
+   "aFr": "aéroport international de Salt Lake City",
+   "lat": 40.7883,
+   "lon": -111.9778,
+   "oa": "Salt Lake City International Airport",
+   "vEn": "Salt Lake City",
+   "vFr": "Salt Lake City",
+   "vOa": "Salt Lake City",
+   "wd": "Q526488"
+  },
+  "SLM": {
+   "aEn": "Salamanca Airport",
+   "aFr": "aéroport de Salamanque",
+   "lat": 40.9519,
+   "lon": -5.5019,
+   "oa": "Salamanca Airport",
+   "vEn": "Salamanca",
+   "vFr": "Salamanque",
+   "vOa": "Salamanca",
+   "wd": "Q701561"
+  },
+  "SNN": {
+   "aEn": "Shannon Airport",
+   "aFr": "aéroport de Shannon",
+   "lat": 52.7019,
+   "lon": -8.9247,
+   "oa": "Shannon Airport",
+   "vEn": "Limerick",
+   "vFr": "Limerick",
+   "vOa": "Shannon",
+   "wd": "Q584102"
+  },
+  "SOF": {
+   "aEn": "Sofia Airport",
+   "aFr": "aéroport de Sofia",
+   "lat": 42.695,
+   "lon": 23.4083,
+   "oa": "Sofia Airport",
+   "vEn": "Sofia",
+   "vFr": "Sofia",
+   "vOa": "Sofia",
+   "wd": "Q127951"
+  },
+  "SOU": {
+   "aEn": "Southampton Airport",
+   "aFr": "aéroport de Southampton",
+   "lat": 50.9503,
+   "lon": -1.3567,
+   "oa": "Southampton Airport",
+   "vEn": "Southampton",
+   "vFr": "Southampton",
+   "vOa": "Southampton",
+   "wd": "Q8988"
+  },
+  "SPU": {
+   "aEn": "Saint Jerome Airport",
+   "aFr": "aéroport de Split",
+   "lat": 43.5389,
+   "lon": 16.2981,
+   "oa": "Split Saint Jerome Airport",
+   "vEn": "Split",
+   "vFr": "Split",
+   "vOa": "Split",
+   "wd": "Q1125392"
+  },
+  "SPX": {
+   "aEn": "Sphinx International Airport",
+   "aFr": "aéroport international du Sphinx",
+   "lat": 30.1097,
+   "lon": 30.8944,
+   "oa": "Sphinx International Airport",
+   "vEn": "Sheikh Zayed City",
+   "vFr": "Sheikh Zayed City",
+   "vOa": "Al Jiza",
+   "wd": "Q28716932"
+  },
+  "SSA": {
+   "aEn": "Deputado Luís Eduardo Magalhães International Airport",
+   "aFr": "aéroport international de Salvador",
+   "lat": -12.9086,
+   "lon": -38.3225,
+   "oa": "Deputado Luiz Eduardo Magalhães International Airport",
+   "vEn": "Salvador",
+   "vFr": "Salvador",
+   "vOa": "Salvador",
+   "wd": "Q926029"
+  },
+  "SSG": {
+   "aEn": "Malabo International Airport",
+   "aFr": "aéroport de Malabo",
+   "lat": 3.755,
+   "lon": 8.7086,
+   "oa": "Malabo International Airport",
+   "vEn": "Malabo",
+   "vFr": "Malabo",
+   "vOa": "Malabo",
+   "wd": "Q655320"
+  },
+  "SSH": {
+   "aEn": "Sharm el-Sheikh International Airport",
+   "aFr": "aéroport international de Charm el-Cheikh",
+   "lat": 27.9772,
+   "lon": 34.3947,
+   "oa": "Sharm El Sheikh International Airport",
+   "vEn": "Sharm el-Sheikh",
+   "vFr": "Charm el-Cheikh",
+   "vOa": "Sharm El Sheikh",
+   "wd": "Q326268"
+  },
+  "STN": {
+   "aEn": "London Stansted Airport",
+   "aFr": "aéroport de Londres Stansted",
+   "lat": 51.885,
+   "lon": 0.235,
+   "oa": "London Stansted Airport",
+   "vEn": "London",
+   "vFr": "Londres",
+   "vOa": "London, Essex",
+   "wd": "Q8709"
+  },
+  "SUF": {
+   "aEn": "Lamezia Terme International Airport",
+   "aFr": "aéroport de Lamezia Terme",
+   "lat": 38.9053,
+   "lon": 16.2422,
+   "oa": "Lamezia Terme Sant'Eufemia International Airport",
+   "vEn": "Lamezia Terme",
+   "vFr": "Lamezia Terme",
+   "vOa": "Lamezia Terme (CZ)",
+   "wd": "Q1431860"
+  },
+  "SVG": {
+   "aEn": "Stavanger Airport",
+   "aFr": "aéroport de Stavanger",
+   "lat": 58.8767,
+   "lon": 5.6378,
+   "oa": "Stavanger Airport, Sola",
+   "vEn": "Stavanger",
+   "vFr": "Stavanger",
+   "vOa": "Stavanger",
+   "wd": "Q1355258"
+  },
+  "SVQ": {
+   "aEn": "San Pablo Airport",
+   "aFr": "aéroport de Séville",
+   "lat": 37.4181,
+   "lon": -5.8989,
+   "oa": "Seville Airport",
+   "vEn": "Seville",
+   "vFr": "Séville",
+   "vOa": "Seville",
+   "wd": "Q1344758"
+  },
+  "SXM": {
+   "aEn": "Princess Juliana International Airport",
+   "aFr": "aéroport international Princesse-Juliana",
+   "lat": 18.0408,
+   "lon": -63.1094,
+   "oa": "Princess Juliana International Airport",
+   "vEn": "Philipsburg",
+   "vFr": "Philipsburg",
+   "vOa": "Sint Maarten",
+   "wd": "Q723325"
+  },
+  "SYD": {
+   "aEn": "Sydney Airport",
+   "aFr": "aéroport de Sydney",
+   "lat": -33.9483,
+   "lon": 151.1761,
+   "oa": "Sydney Kingsford Smith International Airport",
+   "vEn": "Sydney",
+   "vFr": "Sydney",
+   "vOa": "Sydney (Mascot)",
+   "wd": "Q17581"
+  },
+  "SZG": {
+   "aEn": "Salzburg Airport",
+   "aFr": "aéroport Wolfgang-Amadeus-Mozart de Salzbourg",
+   "lat": 47.7944,
+   "lon": 13.0033,
+   "oa": "Salzburg Airport",
+   "vEn": "Salzburg",
+   "vFr": "Salzbourg",
+   "vOa": "Salzburg",
+   "wd": "Q251538"
+  },
+  "SZX": {
+   "aEn": "Shenzhen Bao'an International Airport",
+   "aFr": "aéroport international de Shenzhen Bao'an",
+   "lat": 22.6394,
+   "lon": 113.8108,
+   "oa": "Shenzhen Bao'an International Airport",
+   "vEn": "Shenzhen",
+   "vFr": "Shenzhen",
+   "vOa": "Shenzhen",
+   "wd": "Q842297"
+  },
+  "TAO": {
+   "aEn": "Qingdao Jiaodong International Airport",
+   "aFr": "aéroport international de Qingdao-Jiaodong",
+   "lat": 36.3483,
+   "lon": 120.059,
+   "oa": "Qingdao Jiaodong International Airport",
+   "vEn": "Qingdao",
+   "vFr": "Qingdao",
+   "vOa": "Qingdao (Jiaozhou)",
+   "wd": "Q15672491"
+  },
+  "TAS": {
+   "aEn": "Tashkent International Airport",
+   "aFr": "aéroport international de Tachkent",
+   "lat": 41.2579,
+   "lon": 69.2812,
+   "oa": "Tashkent International Airport",
+   "vEn": "Tashkent",
+   "vFr": "Tachkent",
+   "vOa": "Tashkent",
+   "wd": "Q860952"
+  },
+  "TBS": {
+   "aEn": "Tbilisi International Airport",
+   "aFr": "aéroport international Chota-Roustavéli de Tbilissi",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "oa": "Tbilisi International Airport",
+   "vEn": "Tbilisi",
+   "vFr": "Tbilissi",
+   "vOa": "Tbilisi",
+   "wd": "Q778213"
+  },
+  "TFS": {
+   "aEn": "Tenerife South Airport",
+   "aFr": "aéroport de Ténérife Sud",
+   "lat": 28.0444,
+   "lon": -16.5725,
+   "oa": "Tenerife Sur Airport",
+   "vEn": "Tenerife",
+   "vFr": "Ténérife",
+   "vOa": "Tenerife",
+   "wd": "Q821984"
+  },
+  "TFU": {
+   "aEn": "Chengdu Tianfu International Airport",
+   "aFr": "aéroport international de Chengdu-Tianfu",
+   "lat": 30.319,
+   "lon": 104.445,
+   "oa": "Chengdu Tianfu International Airport",
+   "vEn": "Chengdu",
+   "vFr": "Chengdu",
+   "vOa": "Chengdu (Jianyang)",
+   "wd": "Q11074678"
+  },
+  "TGD": {
+   "aEn": "Podgorica Airport",
+   "aFr": "aéroport de Podgorica",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "oa": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "vEn": "Podgorica",
+   "vFr": "Podgorica",
+   "vOa": "Podgorica",
+   "wd": "Q844825"
+  },
+  "TIA": {
+   "aEn": "Tirana International Airport Nënë Tereza",
+   "aFr": "aéroport international de Tirana",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "oa": "Tirana International Airport Mother Teresa",
+   "vEn": "Tirana",
+   "vFr": "Tirana",
+   "vOa": "Rinas",
+   "wd": "Q217226"
+  },
+  "TIV": {
+   "aEn": "Tivat Airport",
+   "aFr": "aéroport de Tivat",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "oa": "Tivat Airport",
+   "vEn": "Tivat",
+   "vFr": "Tivat",
+   "vOa": "Tivat",
+   "wd": "Q659349"
+  },
+  "TLL": {
+   "aEn": "Tallinn Airport",
+   "aFr": "aéroport international de Tallinn",
+   "lat": 59.4164,
+   "lon": 24.7992,
+   "oa": "Lennart Meri Tallinn Airport",
+   "vEn": "Tallinn",
+   "vFr": "Tallinn",
+   "vOa": "Tallinn",
+   "wd": "Q630524"
+  },
+  "TLM": {
+   "aEn": "Zenata – Messali El Hadj Airport",
+   "aFr": "aéroport de Tlemcen - Zenata - Messali El Hadj",
+   "lat": 35.0134,
+   "lon": -1.4575,
+   "oa": "Zenata – Messali El Hadj Airport",
+   "vEn": "Tlemcen",
+   "vFr": "Tlemcen",
+   "vOa": "Zenata",
+   "wd": "Q2875969"
+  },
+  "TLN": {
+   "aEn": "Toulon-Hyères Airport",
+   "aFr": "aéroport de Toulon-Hyères",
+   "lat": 43.0972,
+   "lon": 6.1461,
+   "oa": "Toulon-Hyères Airport",
+   "vEn": "Toulon",
+   "vFr": "Toulon",
+   "vOa": "Hyères, Var",
+   "wd": "Q543189"
+  },
+  "TLS": {
+   "aEn": "Toulouse-Blagnac",
+   "aFr": "aéroport de Toulouse-Blagnac",
+   "lat": 43.635,
+   "lon": 1.3678,
+   "oa": "Toulouse-Blagnac Airport",
+   "vEn": "Toulouse",
+   "vFr": "Toulouse",
+   "vOa": "Toulouse/Blagnac",
+   "wd": "Q372615"
+  },
+  "TLV": {
+   "aEn": "Ben Gurion Airport",
+   "aFr": "aéroport international David-Ben-Gourion",
+   "lat": 32.0094,
+   "lon": 34.8828,
+   "oa": "Ben Gurion International Airport",
+   "vEn": "Tel Aviv",
+   "vFr": "Tel Aviv",
+   "vOa": "Tel Aviv",
+   "wd": "Q181479"
+  },
+  "TNA": {
+   "aEn": "Jinan Yaoqiang International Airport",
+   "aFr": "aéroport international de Jinan Yaoqiang",
+   "lat": 36.8572,
+   "lon": 117.2161,
+   "oa": "Jinan Yaoqiang International Airport",
+   "vEn": "Jinan",
+   "vFr": "Jinan",
+   "vOa": "Jinan (Licheng)",
+   "wd": "Q1378003"
+  },
+  "TNG": {
+   "aEn": "Tangier Ibn Battouta Airport",
+   "aFr": "aéroport Tanger - Ibn Battouta",
+   "lat": 35.7269,
+   "lon": -5.9169,
+   "oa": "Tangier Ibn Battuta Airport",
+   "vEn": "Tangier",
+   "vFr": "Tanger",
+   "vOa": "Tangier",
+   "wd": "Q1433022"
+  },
+  "TNR": {
+   "aEn": "Ivato Airport",
+   "aFr": "aéroport international d'Ivato",
+   "lat": -18.7964,
+   "lon": 47.4761,
+   "oa": "Ivato International Airport",
+   "vEn": "Antananarivo",
+   "vFr": "Antananarivo",
+   "vOa": "Antananarivo",
+   "wd": "Q670038"
+  },
+  "TOE": {
+   "aEn": "Tozeur–Nefta International Airport",
+   "aFr": "aéroport international de Tozeur-Nefta",
+   "lat": 33.9397,
+   "lon": 8.1106,
+   "oa": "Tozeur Nefta International Airport",
+   "vEn": "Nafta",
+   "vFr": "Nefta",
+   "vOa": "Tozeur",
+   "wd": "Q656500"
+  },
+  "TOS": {
+   "aEn": "Tromsø Airport",
+   "aFr": "aéroport de Tromsø",
+   "lat": 69.6814,
+   "lon": 18.9178,
+   "oa": "Tromsø Airport",
+   "vEn": "Tromsø Municipality",
+   "vFr": "Tromsø",
+   "vOa": "Tromsø",
+   "wd": "Q2413018"
+  },
+  "TPE": {
+   "aEn": "Taoyuan International Airport",
+   "aFr": "aéroport international Taïwan-Taoyuan",
+   "lat": 25.0764,
+   "lon": 121.2239,
+   "oa": "Taiwan Taoyuan International Airport",
+   "vOa": "Taoyuan",
+   "wd": "Q44856"
+  },
+  "TRF": {
+   "aEn": "Sandefjord Airport",
+   "aFr": "aéroport de Sandefjord",
+   "lat": 59.1867,
+   "lon": 10.2586,
+   "oa": "Sandefjord Airport, Torp",
+   "vEn": "Sandefjord",
+   "vFr": "Sandefjord",
+   "vOa": "Sandefjord(Torp)",
+   "wd": "Q957105"
+  },
+  "TRN": {
+   "aEn": "Turin Airport",
+   "aFr": "aéroport de Turin-Caselle",
+   "lat": 45.2018,
+   "lon": 7.6496,
+   "oa": "Turin Airport",
+   "vEn": "Turin",
+   "vFr": "Turin",
+   "vOa": "Caselle Torinese (TO)",
+   "wd": "Q528184"
+  },
+  "TTU": {
+   "aEn": "Tetouan Saniat R'mel Airport",
+   "aFr": "Aéroport de Tétouan Saniat R'mel",
+   "lat": 35.5944,
+   "lon": -5.32,
+   "oa": "Sania Ramel Airport",
+   "vEn": "Tétouan",
+   "vFr": "Tétouan",
+   "vOa": "Tétouan",
+   "wd": "Q1433058"
+  },
+  "TUN": {
+   "aEn": "Tunis–Carthage International Airport",
+   "aFr": "aéroport international de Tunis-Carthage",
+   "lat": 36.8511,
+   "lon": 10.2272,
+   "oa": "Tunis Carthage International Airport",
+   "vEn": "Tunis",
+   "vFr": "Tunis",
+   "vOa": "Tunis",
+   "wd": "Q1141214"
+  },
+  "UGC": {
+   "aEn": "Urgench International Airport",
+   "aFr": "aéroport d'Ourguentch",
+   "lat": 41.5842,
+   "lon": 60.6417,
+   "oa": "Urgench International Airport",
+   "vEn": "Urgench",
+   "vFr": "Ourguentch",
+   "vOa": "Urgench",
+   "wd": "Q975965"
+  },
+  "ULH": {
+   "aEn": "AlUla International Airport",
+   "aFr": "aérodrome d'al Ula",
+   "lat": 26.4833,
+   "lon": 38.1169,
+   "oa": "Al-Ula International Airport",
+   "vEn": "Al-Ula",
+   "vFr": "Al-'Ula",
+   "vOa": "Al-Ula",
+   "wd": "Q4120431"
+  },
+  "VCE": {
+   "aEn": "Venice Marco Polo Airport",
+   "aFr": "aéroport de Venise - Marco-Polo",
+   "lat": 45.5053,
+   "lon": 12.3519,
+   "oa": "Venice Marco Polo Airport",
+   "vEn": "Venice",
+   "vFr": "Venise",
+   "vOa": "Venezia (VE)",
+   "wd": "Q849347"
+  },
+  "VIE": {
+   "aEn": "Wien-Schwechat Airport",
+   "aFr": "aéroport de Vienne-Schwechat",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "oa": "Vienna International Airport",
+   "vEn": "Vienna",
+   "vFr": "Vienne",
+   "vOa": "Vienna",
+   "wd": "Q32999"
+  },
+  "VIL": {
+   "aEn": "Dakhla Airport",
+   "aFr": "aéroport de Dakhla",
+   "lat": 23.7181,
+   "lon": -15.9319,
+   "oa": "Dakhla Airport",
+   "vEn": "Dakhla",
+   "vFr": "Dakhla",
+   "vOa": "Dakhla",
+   "wd": "Q1431176"
+  },
+  "VLC": {
+   "aEn": "Valencia Airport",
+   "aFr": "aéroport de Valence",
+   "lat": 39.4894,
+   "lon": -0.4817,
+   "oa": "Valencia Airport",
+   "vEn": "Valencia",
+   "vFr": "Valence",
+   "vOa": "Valencia",
+   "wd": "Q20455825"
+  },
+  "VNO": {
+   "aEn": "Vilnius Airport",
+   "aFr": "aéroport international de Vilnius",
+   "lat": 54.6369,
+   "lon": 25.2878,
+   "oa": "Vilnius International Airport",
+   "vEn": "Vilnius",
+   "vFr": "Vilnius",
+   "vOa": "Vilnius",
+   "wd": "Q847711"
+  },
+  "VRN": {
+   "aEn": "Verona Villafranca Airport",
+   "aFr": "aéroport de Vérone",
+   "lat": 45.3964,
+   "lon": 10.8881,
+   "oa": "Verona Villafranca Valerio Catullo Airport",
+   "vEn": "Verona",
+   "vFr": "Vérone",
+   "vOa": "Caselle (VR)",
+   "wd": "Q1433197"
+  },
+  "VST": {
+   "aEn": "Stockholm Västerås Airport",
+   "aFr": "aéroport de Stockholm-Västerås",
+   "lat": 59.5894,
+   "lon": 16.6336,
+   "oa": "Stockholm Västerås Airport",
+   "vEn": "Stockholm",
+   "vFr": "Stockholm",
+   "vOa": "Stockholm / Västerås",
+   "wd": "Q29864"
+  },
+  "VXE": {
+   "aEn": "Cesária Évora Airport",
+   "aFr": "aéroport international Cesária-Évora",
+   "lat": 16.8336,
+   "lon": -25.0547,
+   "oa": "Cesaria Evora International Airport",
+   "vEn": "Mindelo",
+   "vFr": "Mindelo",
+   "vOa": "São Pedro",
+   "wd": "Q674514"
+  },
+  "WAW": {
+   "aEn": "Warsaw Chopin Airport",
+   "aFr": "aéroport de Varsovie-Chopin",
+   "lat": 52.1658,
+   "lon": 20.9672,
+   "oa": "Warsaw Chopin Airport",
+   "vEn": "Warsaw",
+   "vFr": "Varsovie",
+   "vOa": "Warsaw",
+   "wd": "Q465071"
+  },
+  "XCR": {
+   "aEn": "Vatry Air Base",
+   "lat": 48.7769,
+   "lon": 4.1956,
+   "oa": "Chalons Vatry airport",
+   "vEn": "Paris",
+   "vFr": "Paris",
+   "vOa": "Chalons en Champagne",
+   "wd": "Q10860405"
+  },
+  "XIY": {
+   "aEn": "Xi'an Xianyang International Airport",
+   "aFr": "aéroport international de Xi'an Xianyang",
+   "lat": 34.4469,
+   "lon": 108.7514,
+   "oa": "Xi'an Xianyang International Airport",
+   "vEn": "Xi'an",
+   "vFr": "Xi'an",
+   "vOa": "Xi'an",
+   "wd": "Q141677"
+  },
+  "XMN": {
+   "aEn": "Xiamen Gaoqi International Airport",
+   "aFr": "aéroport international de Xiàmén Gāoqí",
+   "lat": 24.5442,
+   "lon": 118.1278,
+   "oa": "Xiamen Gaoqi International Airport",
+   "vEn": "Xiamen",
+   "vFr": "Xiamen",
+   "vOa": "Xiamen",
+   "wd": "Q177216"
+  },
+  "YHZ": {
+   "aEn": "Halifax Stanfield International Airport",
+   "aFr": "aéroport international Stanfield d'Halifax",
+   "lat": 44.8797,
+   "lon": -63.5103,
+   "oa": "Halifax / Stanfield International Airport",
+   "vEn": "Halifax",
+   "vFr": "Halifax",
+   "vOa": "Halifax",
+   "wd": "Q1345785"
+  },
+  "YOW": {
+   "aEn": "Ottawa Macdonald-Cartier International Airport",
+   "aFr": "aéroport international Macdonald-Cartier d'Ottawa",
+   "lat": 45.3225,
+   "lon": -75.6672,
+   "oa": "Ottawa Macdonald-Cartier International Airport",
+   "vEn": "Ottawa",
+   "vFr": "Ottawa",
+   "vOa": "Ottawa",
+   "wd": "Q1319833"
+  },
+  "YQB": {
+   "aEn": "Québec City Jean Lesage International Airport",
+   "aFr": "aéroport international Jean-Lesage de Québec",
+   "lat": 46.8,
+   "lon": -71.3833,
+   "oa": "Quebec Jean Lesage International Airport",
+   "vEn": "Quebec City",
+   "vFr": "Québec",
+   "vOa": "Quebec",
+   "wd": "Q794549"
+  },
+  "YUL": {
+   "aEn": "Montréal–Trudeau International Airport",
+   "aFr": "aéroport international Montréal-Trudeau",
+   "lat": 45.4706,
+   "lon": -73.7408,
+   "oa": "Montreal / Pierre Elliott Trudeau International Airport",
+   "vEn": "Montreal",
+   "vFr": "Montréal",
+   "vOa": "Montréal",
+   "wd": "Q736627"
+  },
+  "YVR": {
+   "aEn": "Vancouver International Airport",
+   "aFr": "aéroport international de Vancouver",
+   "lat": 49.1947,
+   "lon": -123.184,
+   "oa": "Vancouver International Airport",
+   "vEn": "Vancouver",
+   "vFr": "Vancouver",
+   "vOa": "Vancouver",
+   "wd": "Q321224"
+  },
+  "YYC": {
+   "aEn": "Calgary International Airport",
+   "aFr": "aéroport international de Calgary",
+   "lat": 51.1139,
+   "lon": -114.0203,
+   "oa": "Calgary International Airport",
+   "vEn": "Calgary",
+   "vFr": "Calgary",
+   "vOa": "Calgary",
+   "wd": "Q1160343"
+  },
+  "YYT": {
+   "aEn": "St. John's International Airport",
+   "aFr": "aéroport international de St. John's",
+   "lat": 47.6186,
+   "lon": -52.7525,
+   "oa": "St. John's International Airport",
+   "vEn": "St. John's",
+   "vFr": "Saint-Jean de Terre-Neuve",
+   "vOa": "St. John's",
+   "wd": "Q1516699"
+  },
+  "YYZ": {
+   "aEn": "Toronto Pearson International Airport",
+   "aFr": "aéroport international Pearson de Toronto",
+   "lat": 43.6767,
+   "lon": -79.6306,
+   "oa": "Toronto Pearson International Airport",
+   "vEn": "Toronto",
+   "vFr": "Toronto",
+   "vOa": "Toronto",
+   "wd": "Q242066"
+  },
+  "ZAG": {
+   "aEn": "Zagreb Airport",
+   "aFr": "aéroport de Zagreb",
+   "lat": 45.7431,
+   "lon": 16.0689,
+   "oa": "Zagreb Franjo Tuđman International Airport",
+   "vEn": "Zagreb",
+   "vFr": "Zagreb",
+   "vOa": "Velika Gorica",
+   "wd": "Q128016"
+  },
+  "ZAZ": {
+   "aEn": "Zaragoza Airport",
+   "aFr": "aéroport de Saragosse",
+   "lat": 41.6661,
+   "lon": -1.0417,
+   "oa": "Zaragoza Airport",
+   "vEn": "Zaragoza",
+   "vFr": "Saragosse",
+   "vOa": "Zaragoza",
+   "wd": "Q704823"
+  },
+  "ZNZ": {
+   "aEn": "Abeid Amani Karume International Airport",
+   "aFr": "aéroport international de Zanzibar",
+   "lat": -6.2176,
+   "lon": 39.2213,
+   "oa": "Abeid Amani Karume International Airport",
+   "vEn": "Zanzibar City",
+   "vFr": "Zanzibar",
+   "vOa": "Zanzibar",
+   "wd": "Q1393401"
+  },
+  "ZRH": {
+   "aEn": "Zurich Airport",
+   "aFr": "aéroport international de Zurich",
+   "lat": 47.4581,
+   "lon": 8.5481,
+   "oa": "Zürich Airport",
+   "vEn": "Zurich",
+   "vFr": "Zurich",
+   "vOa": "Zurich",
+   "wd": "Q15114"
+  },
+  "ZSA": {
+   "aEn": "San Salvador Airport",
+   "aFr": "aéroport de San Salvador",
+   "lat": 24.0633,
+   "lon": -74.5239,
+   "oa": "San Salvador International Airport",
+   "vEn": "San Salvador Island",
+   "vFr": "San Salvador",
+   "vOa": "San Salvador",
+   "wd": "Q7415281"
+  },
+  "ZTH": {
+   "aEn": "Zakynthos International Airport",
+   "aFr": "aéroport international de Zante",
+   "lat": 37.7508,
+   "lon": 20.8842,
+   "oa": "Zakynthos International Airport \"Dionysios Solomos\"",
+   "vEn": "Zakynthos",
+   "vFr": "Zante",
+   "vOa": "Zakynthos",
+   "wd": "Q733326"
+  }
+ },
+ "compagnies": {
+  "2L": {
+   "fichier": "2L.svg",
+   "logo": "Helvetic Logo 2019 red.svg",
+   "nom": "Helvetic Airways",
+   "pays": "CH",
+   "wd": "Q152490"
+  },
+  "2S": {
+   "nom": "Southwind Airlines",
+   "pays": "TR",
+   "wd": "Q113739147"
+  },
+  "4H": {
+   "nom": "Air Congo",
+   "pays": "CD",
+   "wd": "Q131292226"
+  },
+  "5F": {
+   "fichier": "5F.svg",
+   "logo": "Flyone-logo-1.1.svg",
+   "nom": "FlyOne",
+   "pays": "MD",
+   "wd": "Q26880381"
+  },
+  "5O": {
+   "fichier": "5O.svg",
+   "logo": "ASL Airlines France logo.svg",
+   "nom": "ASL Airlines France",
+   "pays": "FR",
+   "wd": "Q1376268"
+  },
+  "6E": {
+   "fichier": "6E.svg",
+   "logo": "IndiGo Airlines logo.svg",
+   "nom": "IndiGo",
+   "pays": "IN",
+   "wd": "Q1057110"
+  },
+  "6H": {
+   "fichier": "6H.svg",
+   "logo": "Israir Airlines Logo.svg",
+   "nom": "Israir Airlines",
+   "pays": "IL",
+   "wd": "Q558002"
+  },
+  "A3": {
+   "fichier": "A3.svg",
+   "logo": "Aegean Airlines logo light-on-dark.svg",
+   "nom": "Aegean Airlines",
+   "pays": "GR",
+   "wd": "Q380580"
+  },
+  "A5": {
+   "fichier": "A5.svg",
+   "logo": "Air France Hop Logo.svg",
+   "nom": "Air France Hop",
+   "pays": "FR",
+   "wd": "Q3951786"
+  },
+  "A9": {
+   "nom": "Georgian Airways",
+   "pays": "GE",
+   "wd": "Q909076"
+  },
+  "AA": {
+   "fichier": "AA.svg",
+   "logo": "AA Symbol.svg",
+   "nom": "American Airlines",
+   "pays": "US",
+   "wd": "Q32396"
+  },
+  "AC": {
+   "fichier": "AC.svg",
+   "logo": "Air Canada 2017.svg",
+   "nom": "Air Canada",
+   "pays": "CA",
+   "wd": "Q185339"
+  },
+  "AF": {
+   "fichier": "AF.svg",
+   "logo": "Air France Logo.svg",
+   "nom": "Air France",
+   "pays": "FR",
+   "wd": "Q131005"
+  },
+  "AH": {
+   "fichier": "AH.svg",
+   "logo": "Logo Air Algérie.svg",
+   "nom": "Air Algérie",
+   "pays": "DZ",
+   "wd": "Q406764"
+  },
+  "AI": {
+   "fichier": "AI.svg",
+   "logo": "Air India 2023.svg",
+   "nom": "Air India",
+   "pays": "IN",
+   "wd": "Q69906"
+  },
+  "AM": {
+   "fichier": "AM.svg",
+   "logo": "Aeroméxico wordmark.svg",
+   "nom": "Aeroméxico",
+   "pays": "MX",
+   "wd": "Q381563"
+  },
+  "AS": {
+   "fichier": "AS.svg",
+   "logo": "Alaska Airlines logo.svg",
+   "nom": "Alaska Airlines",
+   "pays": "US",
+   "wd": "Q822614"
+  },
+  "AT": {
+   "fichier": "AT.svg",
+   "logo": "Logo Royal Air Maroc.svg",
+   "nom": "Royal Air Maroc",
+   "pays": "MA",
+   "wd": "Q866103"
+  },
+  "AV": {
+   "fichier": "AV.svg",
+   "logo": "Avianca 2023 wordmark.svg",
+   "nom": "Avianca",
+   "pays": "CO",
+   "wd": "Q308911"
+  },
+  "AY": {
+   "fichier": "AY.svg",
+   "logo": "Finnair Logo.svg",
+   "nom": "Finnair",
+   "pays": "FI",
+   "wd": "Q201821"
+  },
+  "AZ": {
+   "fichier": "AZ.svg",
+   "logo": "ITA Airways logo light-on-dark.svg",
+   "nom": "ITA Airways",
+   "pays": "IT",
+   "wd": "Q108251249"
+  },
+  "B0": {
+   "nom": "La Compagnie",
+   "pays": "FR",
+   "wd": "Q18121467"
+  },
+  "B6": {
+   "fichier": "B6.svg",
+   "logo": "JetBlue Airways Logo.svg",
+   "nom": "JetBlue Airways",
+   "pays": "US",
+   "wd": "Q161086"
+  },
+  "BA": {
+   "fichier": "BA.png",
+   "logo": "Logo wordmark British Airways.png",
+   "nom": "British Airways",
+   "pays": "GB",
+   "wd": "Q8766"
+  },
+  "BF": {
+   "fichier": "BF.svg",
+   "logo": "French Bee Logo.svg",
+   "nom": "French Bee",
+   "pays": "FR",
+   "wd": "Q23979091"
+  },
+  "BR": {
+   "fichier": "BR.svg",
+   "logo": "Logo EVA Air.svg",
+   "nom": "EVA Air",
+   "pays": "TW",
+   "wd": "Q715113"
+  },
+  "C3": {
+   "fichier": "C3.png",
+   "logo": "Tradeaircroatialogo.png",
+   "nom": "Trade Air",
+   "pays": "HR",
+   "wd": "Q1527139"
+  },
+  "CA": {
+   "fichier": "CA.svg",
+   "logo": "Air China wordmark.svg",
+   "nom": "Air China",
+   "pays": "CN",
+   "wd": "Q51747"
+  },
+  "CAT": {
+   "fichier": "CAT.png",
+   "logo": "Copenhagen AirTaxi logo.png",
+   "nom": "Copenhagen Air Taxi",
+   "pays": "DK",
+   "wd": "Q1777879"
+  },
+  "CE": {
+   "nom": "Chalair Aviation",
+   "pays": "FR",
+   "wd": "Q2406313"
+  },
+  "CI": {
+   "nom": "China Airlines",
+   "pays": "TW",
+   "wd": "Q51756"
+  },
+  "CND": {
+   "fichier": "CND.svg",
+   "logo": "Logo Corendon-Dutch (2017).svg",
+   "nom": "Corendon Dutch Airlines",
+   "wd": "Q1150325"
+  },
+  "CX": {
+   "fichier": "CX.svg",
+   "logo": "Cathay Pacific Ltd. logo.svg",
+   "nom": "Cathay Pacific",
+   "pays": "CN",
+   "wd": "Q32141"
+  },
+  "CY": {
+   "fichier": "CY.svg",
+   "logo": "Cyprus Airways (logo, 2017).svg",
+   "nom": "Cyprus Airways",
+   "pays": "CY",
+   "wd": "Q28719599"
+  },
+  "CZ": {
+   "nom": "China Southern Airlines",
+   "pays": "CN",
+   "wd": "Q291090"
+  },
+  "D8": {
+   "fichier": "D8.svg",
+   "logo": "Norwegian Logo 2024.svg",
+   "nom": "Norwegian Air Sweden",
+   "pays": "SE",
+   "wd": "Q60456802"
+  },
+  "DE": {
+   "fichier": "DE.svg",
+   "logo": "Condor logo 2022.svg",
+   "nom": "Condor Flugdienst",
+   "pays": "DE",
+   "wd": "Q312517"
+  },
+  "DL": {
+   "fichier": "DL.svg",
+   "logo": "Delta logo.svg",
+   "nom": "Delta Air Lines",
+   "pays": "US",
+   "wd": "Q188920"
+  },
+  "DNU": {
+   "nom": "DOT LT",
+   "pays": "LT",
+   "wd": "Q2034533"
+  },
+  "DY": {
+   "fichier": "DY.svg",
+   "logo": "Norwegian Logo 2024.svg",
+   "nom": "Norwegian Air Shuttle",
+   "pays": "NO",
+   "wd": "Q215392"
+  },
+  "E4": {
+   "fichier": "E4.svg",
+   "logo": "Enter Air logo.svg",
+   "nom": "Enter Air",
+   "pays": "PL",
+   "wd": "Q1344593"
+  },
+  "EAF": {
+   "nom": "Electra Airways",
+   "pays": "BG",
+   "wd": "Q48740986"
+  },
+  "EI": {
+   "fichier": "EI.svg",
+   "logo": "Aer Lingus 2022 logo.svg",
+   "nom": "Aer Lingus",
+   "pays": "IE",
+   "wd": "Q83716"
+  },
+  "EK": {
+   "fichier": "EK.svg",
+   "logo": "Emirates banner logo.svg",
+   "nom": "Emirates",
+   "pays": "AE",
+   "wd": "Q180432"
+  },
+  "ET": {
+   "fichier": "ET.svg",
+   "logo": "Ethiopian Airlines Logo.svg",
+   "nom": "Ethiopian Airlines",
+   "pays": "ET",
+   "wd": "Q245233"
+  },
+  "EW": {
+   "fichier": "EW.svg",
+   "logo": "Eurowings Logo 2026.svg",
+   "nom": "Eurowings",
+   "pays": "DE",
+   "wd": "Q168836"
+  },
+  "EY": {
+   "fichier": "EY.svg",
+   "logo": "Etihad-airways-logo.svg",
+   "nom": "Etihad Airways",
+   "pays": "AE",
+   "wd": "Q212304"
+  },
+  "F4": {
+   "nom": "Fly4 Airlines",
+   "pays": "IE",
+   "wd": "Q138033609"
+  },
+  "F6": {
+   "nom": "Fly2Sky",
+   "pays": "BG",
+   "wd": "Q55636863"
+  },
+  "FI": {
+   "fichier": "FI.svg",
+   "logo": "Icelandairlogo.svg",
+   "nom": "Icelandair",
+   "pays": "IS",
+   "wd": "Q216645"
+  },
+  "FRO": {
+   "nom": "Frost Air",
+   "wd": "Q140726936"
+  },
+  "G3": {
+   "fichier": "G3.svg",
+   "logo": "Gol Linhas Aéreas Inteligentes logo (2015, without the slogan).svg",
+   "nom": "Gol Transportes Aéreos",
+   "pays": "BR",
+   "wd": "Q691637"
+  },
+  "GF": {
+   "fichier": "GF.svg",
+   "logo": "Gulf Air 2018 wordmark.svg",
+   "nom": "Gulf Air",
+   "pays": "BH",
+   "wd": "Q473231"
+  },
+  "GR": {
+   "fichier": "GR.svg",
+   "logo": "Aurigny logo.svg",
+   "nom": "Aurigny Air Services",
+   "pays": "GB",
+   "wd": "Q776145"
+  },
+  "H4": {
+   "fichier": "H4.png",
+   "logo": "HiSky Logo.png",
+   "nom": "HiSky Europe",
+   "pays": "RO",
+   "wd": "Q124171164"
+  },
+  "HAT": {
+   "nom": "Air Horizont",
+   "pays": "MT",
+   "wd": "Q19834198"
+  },
+  "HC": {
+   "fichier": "HC.png",
+   "logo": "Air Senegal Logo.png",
+   "nom": "Air Senegal",
+   "pays": "SN",
+   "wd": "Q56754455"
+  },
+  "HF": {
+   "fichier": "HF.png",
+   "logo": "Air Côte d'Ivoire logo.png",
+   "nom": "Air Côte d'Ivoire",
+   "pays": "CI",
+   "wd": "Q392864"
+  },
+  "HFM": {
+   "fichier": "HFM.svg",
+   "logo": "Hi Fly logo.svg",
+   "nom": "Hi Fly Malta",
+   "pays": "MT",
+   "wd": "Q14628877"
+  },
+  "HFY": {
+   "fichier": "HFY.svg",
+   "logo": "Hi Fly logo.svg",
+   "nom": "Hi Fly",
+   "pays": "PT",
+   "wd": "Q281710"
+  },
+  "HU": {
+   "nom": "Hainan Airlines",
+   "pays": "CN",
+   "wd": "Q292428"
+  },
+  "HY": {
+   "nom": "Uzbekistan Airways",
+   "pays": "UZ",
+   "wd": "Q610003"
+  },
+  "IB": {
+   "fichier": "IB.svg",
+   "logo": "Logotipo de Iberia.svg",
+   "nom": "Iberia",
+   "pays": "ES",
+   "wd": "Q187972"
+  },
+  "IZ": {
+   "fichier": "IZ.svg",
+   "logo": "Arkia Israeli logo.svg",
+   "nom": "Arkia",
+   "pays": "IL",
+   "wd": "Q553915"
+  },
+  "J9": {
+   "fichier": "J9.svg",
+   "logo": "Jazeera Airways logo.svg",
+   "nom": "Jazeera Airways",
+   "pays": "KW",
+   "wd": "Q1064048"
+  },
+  "JL": {
+   "fichier": "JL.svg",
+   "logo": "Japan Airlines Wordmark (2011).svg",
+   "nom": "Japan Airlines",
+   "pays": "JP",
+   "wd": "Q213140"
+  },
+  "JU": {
+   "fichier": "JU.svg",
+   "logo": "Air Serbia logo.svg",
+   "nom": "Air Serbia",
+   "pays": "RS",
+   "wd": "Q460373"
+  },
+  "KE": {
+   "fichier": "KE.svg",
+   "logo": "Korean Air 2025.svg",
+   "nom": "Korean Air",
+   "pays": "KR",
+   "wd": "Q213147"
+  },
+  "KK": {
+   "nom": "Leav Aviation",
+   "pays": "DE",
+   "wd": "Q112106752"
+  },
+  "KL": {
+   "fichier": "KL.svg",
+   "logo": "KLM logo.svg",
+   "nom": "KLM",
+   "wd": "Q181912"
+  },
+  "KLJ": {
+   "fichier": "KLJ.png",
+   "logo": "Klasjlogo.png",
+   "nom": "KlasJet, UAB",
+   "pays": "LT",
+   "wd": "Q50822504"
+  },
+  "KM": {
+   "nom": "KM Malta Airlines",
+   "pays": "MT",
+   "wd": "Q123144232"
+  },
+  "KQ": {
+   "fichier": "KQ.svg",
+   "logo": "Kenya Airways logo.svg",
+   "nom": "Kenya Airways",
+   "pays": "KE",
+   "wd": "Q638900"
+  },
+  "KRP": {
+   "nom": "Carpatair",
+   "pays": "RO",
+   "wd": "Q840402"
+  },
+  "KU": {
+   "fichier": "KU.svg",
+   "logo": "Kuwait Airways wordmark.svg",
+   "nom": "Kuwait Airways",
+   "pays": "KW",
+   "wd": "Q860389"
+  },
+  "LA": {
+   "fichier": "LA.svg",
+   "logo": "Latam-logo -v (Indigo).svg",
+   "nom": "LATAM Airlines",
+   "pays": "CL",
+   "wd": "Q649178"
+  },
+  "LG": {
+   "fichier": "LG.svg",
+   "logo": "Luxair Logo 2007.svg",
+   "nom": "Luxair",
+   "pays": "LU",
+   "wd": "Q726813"
+  },
+  "LH": {
+   "fichier": "LH.svg",
+   "logo": "Lufthansa Logo 2018.svg",
+   "nom": "Lufthansa",
+   "pays": "DE",
+   "wd": "Q9325"
+  },
+  "LM": {
+   "nom": "Loganair",
+   "pays": "GB",
+   "wd": "Q934983"
+  },
+  "LO": {
+   "fichier": "LO.svg",
+   "logo": "LOT Polish Airlines wordmark.svg",
+   "nom": "LOT Polish Airlines",
+   "pays": "PL",
+   "wd": "Q204268"
+  },
+  "LOG": {
+   "nom": "Loganair",
+   "pays": "GB",
+   "wd": "Q934983"
+  },
+  "LS": {
+   "fichier": "LS.svg",
+   "logo": "Jet2Logo.svg",
+   "nom": "Jet2.com",
+   "pays": "GB",
+   "wd": "Q1140807"
+  },
+  "LX": {
+   "fichier": "LX.svg",
+   "logo": "Swiss International Air Lines Logo 2011.svg",
+   "nom": "Swiss International Air Lines",
+   "pays": "CH",
+   "wd": "Q156776"
+  },
+  "LY": {
+   "fichier": "LY.svg",
+   "logo": "El Al logo.svg",
+   "nom": "EL AL Israel Airlines Ltd.",
+   "pays": "IL",
+   "wd": "Q208489"
+  },
+  "ME": {
+   "fichier": "ME.png",
+   "logo": "Logo Middle East Airlines (Lebanon).jpg",
+   "nom": "Middle East Airlines - Air Liban",
+   "pays": "LB",
+   "wd": "Q859510"
+  },
+  "MF": {
+   "nom": "Xiamen Airlines",
+   "pays": "CN",
+   "wd": "Q147208"
+  },
+  "MH": {
+   "nom": "Malaysia Airlines",
+   "pays": "MY",
+   "wd": "Q308952"
+  },
+  "MI": {
+   "fichier": "MI.png",
+   "logo": "Freebird Airlines Europe logo.png",
+   "nom": "Freebird Airlines Europe",
+   "pays": "MT",
+   "wd": "Q62250188"
+  },
+  "MK": {
+   "nom": "Air Mauritius",
+   "pays": "MU",
+   "wd": "Q407556"
+  },
+  "MU": {
+   "nom": "China Eastern Airlines",
+   "pays": "CN",
+   "wd": "Q291796"
+  },
+  "NO": {
+   "nom": "Neos",
+   "pays": "IT",
+   "wd": "Q73986"
+  },
+  "OS": {
+   "fichier": "OS.svg",
+   "logo": "Austrian Airlines Logo 2018.svg",
+   "nom": "Austrian Airlines",
+   "pays": "AT",
+   "wd": "Q781770"
+  },
+  "OU": {
+   "fichier": "OU.svg",
+   "logo": "Croatia Airlines 2024 logo.svg",
+   "nom": "Croatia Airlines",
+   "pays": "HR",
+   "wd": "Q308974"
+  },
+  "OZ": {
+   "fichier": "OZ.svg",
+   "logo": "Asiana Airlines.svg",
+   "nom": "Asiana Airlines",
+   "pays": "KR",
+   "wd": "Q211165"
+  },
+  "P6": {
+   "nom": "Privilege Style",
+   "pays": "ES",
+   "wd": "Q7246305"
+  },
+  "PC": {
+   "fichier": "PC.svg",
+   "logo": "Pegasus Airlines logo.svg",
+   "nom": "Pegasus Airlines",
+   "pays": "TR",
+   "wd": "Q1100424"
+  },
+  "PK": {
+   "fichier": "PK.png",
+   "logo": "PakistanPIA2014Logo.jpg",
+   "nom": "Pakistan International Airlines",
+   "pays": "PK",
+   "wd": "Q204887"
+  },
+  "PUE": {
+   "fichier": "PUE.svg",
+   "logo": "Plus Ultra Líneas Aéreas Logo.svg",
+   "nom": "Plus Ultra Líneas Aéreas",
+   "pays": "ES",
+   "wd": "Q18026968"
+  },
+  "PVG": {
+   "nom": "Privilege Style",
+   "pays": "ES",
+   "wd": "Q7246305"
+  },
+  "QF": {
+   "fichier": "QF.svg",
+   "logo": "Qantas wordmark 2016.svg",
+   "nom": "Qantas Airways",
+   "pays": "AU",
+   "wd": "Q32491"
+  },
+  "QR": {
+   "fichier": "QR.svg",
+   "logo": "Qatar Airways logo.svg",
+   "nom": "Qatar Airways",
+   "pays": "QA",
+   "wd": "Q208033"
+  },
+  "QS": {
+   "fichier": "QS.svg",
+   "logo": "Smartwings logo.svg",
+   "nom": "Smartwings",
+   "pays": "CZ",
+   "wd": "Q1853488"
+  },
+  "RJ": {
+   "fichier": "RJ.png",
+   "logo": "Royal Jordanian logo.jpg",
+   "nom": "Royal Jordanian",
+   "pays": "JO",
+   "wd": "Q824225"
+  },
+  "RO": {
+   "fichier": "RO.svg",
+   "logo": "TAROM Logo tail (blue).svg",
+   "nom": "TAROM",
+   "pays": "RO",
+   "wd": "Q240656"
+  },
+  "SB": {
+   "fichier": "SB.svg",
+   "logo": "Aircalin wordmark.svg",
+   "nom": "Aircalin",
+   "pays": "FR",
+   "wd": "Q408408"
+  },
+  "SF": {
+   "nom": "Tassili Airlines",
+   "pays": "DZ",
+   "wd": "Q546493"
+  },
+  "SI": {
+   "nom": "Blue Islands",
+   "pays": "GG",
+   "wd": "Q885738"
+  },
+  "SK": {
+   "fichier": "SK.svg",
+   "logo": "Scandinavian Airlines logo.svg",
+   "nom": "Scandinavian Airlines",
+   "pays": "NO",
+   "wd": "Q187854"
+  },
+  "SM": {
+   "fichier": "SM.svg",
+   "logo": "Air Cairo logo.svg",
+   "nom": "Air Cairo",
+   "pays": "EG",
+   "wd": "Q1147012"
+  },
+  "SN": {
+   "fichier": "SN.svg",
+   "logo": "Brussels airlines logo 2021.svg",
+   "nom": "Brussels Airlines",
+   "pays": "BE",
+   "wd": "Q153571"
+  },
+  "SQ": {
+   "fichier": "SQ.svg",
+   "logo": "Singapore Airlines wordmark.svg",
+   "nom": "Singapore Airlines",
+   "pays": "SG",
+   "wd": "Q32245"
+  },
+  "SR": {
+   "fichier": "SR.svg",
+   "logo": "Logo-SundAir.svg",
+   "nom": "Sundair",
+   "pays": "DE",
+   "wd": "Q27886697"
+  },
+  "SS": {
+   "nom": "Corsair International",
+   "pays": "FR",
+   "wd": "Q385366"
+  },
+  "STW": {
+   "nom": "Southwind Airlines",
+   "pays": "TR",
+   "wd": "Q113739147"
+  },
+  "SV": {
+   "nom": "Saudia",
+   "pays": "SA",
+   "wd": "Q541179"
+  },
+  "T7": {
+   "fichier": "T7.png",
+   "logo": "Logotwinjet.jpg",
+   "nom": "Twin Jet",
+   "pays": "FR",
+   "wd": "Q916101"
+  },
+  "TG": {
+   "nom": "Thai Airways",
+   "pays": "TH",
+   "wd": "Q188710"
+  },
+  "TK": {
+   "fichier": "TK.svg",
+   "logo": "Turkish Airlines logo 2019 compact.svg",
+   "nom": "Turkish Airlines",
+   "pays": "TR",
+   "wd": "Q4548"
+  },
+  "TN": {
+   "nom": "Air Tahiti Nui",
+   "pays": "FR",
+   "wd": "Q339237"
+  },
+  "TO": {
+   "fichier": "TO.svg",
+   "logo": "Transavia logo.svg",
+   "nom": "Transavia France",
+   "pays": "FR",
+   "wd": "Q1188990"
+  },
+  "TP": {
+   "fichier": "TP.svg",
+   "logo": "TAP-Portugal-Logo.svg",
+   "nom": "TAP Air Portugal",
+   "pays": "PT",
+   "wd": "Q208232"
+  },
+  "TS": {
+   "fichier": "TS.svg",
+   "logo": "Air Transat logo.svg",
+   "nom": "Air Transat",
+   "pays": "CA",
+   "wd": "Q407869"
+  },
+  "TW": {
+   "fichier": "TW.svg",
+   "logo": "Trinity Airways.svg",
+   "nom": "Trinity Airways",
+   "pays": "KR",
+   "wd": "Q494775"
+  },
+  "TX": {
+   "fichier": "TX.svg",
+   "logo": "Air Caraibes 2019 logo.svg",
+   "nom": "Air Caraïbes",
+   "pays": "FR",
+   "wd": "Q406992"
+  },
+  "U2": {
+   "fichier": "U2.svg",
+   "logo": "EasyJet logo.svg",
+   "nom": "easyJet",
+   "pays": "GB",
+   "wd": "Q191551"
+  },
+  "UA": {
+   "fichier": "UA.svg",
+   "logo": "United Airlines wordmark.svg",
+   "nom": "United Airlines",
+   "pays": "US",
+   "wd": "Q174769"
+  },
+  "UL": {
+   "nom": "SriLankan Airlines",
+   "pays": "LK",
+   "wd": "Q853293"
+  },
+  "UU": {
+   "nom": "Air Austral",
+   "pays": "FR",
+   "wd": "Q406847"
+  },
+  "UX": {
+   "fichier": "UX.svg",
+   "logo": "Air Europa Logo (2015).svg",
+   "nom": "Air Europa",
+   "pays": "ES",
+   "wd": "Q332980"
+  },
+  "V7": {
+   "fichier": "V7.svg",
+   "logo": "Volotea.svg",
+   "nom": "Volotea",
+   "pays": "ES",
+   "wd": "Q2296193"
+  },
+  "VF": {
+   "fichier": "VF.svg",
+   "logo": "AnadoluJet logo.svg",
+   "nom": "AJet",
+   "pays": "TR",
+   "wd": "Q483676"
+  },
+  "VJC": {
+   "fichier": "VJC.svg",
+   "logo": "VietJet Air logo.svg",
+   "nom": "VietJet Air",
+   "pays": "VN",
+   "wd": "Q853878"
+  },
+  "VL": {
+   "fichier": "VL.svg",
+   "logo": "LHX-Logo.svg",
+   "nom": "Lufthansa City Airlines",
+   "pays": "DE",
+   "wd": "Q117191656"
+  },
+  "VN": {
+   "fichier": "VN.svg",
+   "logo": "Vietnam Airlines 2015 wordmark.svg",
+   "nom": "Vietnam Airlines",
+   "pays": "VN",
+   "wd": "Q174386"
+  },
+  "VR": {
+   "fichier": "VR.svg",
+   "logo": "Cabo Verde Airlines logo.svg",
+   "nom": "Cabo Verde Airlines",
+   "pays": "CV",
+   "wd": "Q669686"
+  },
+  "VY": {
+   "fichier": "VY.svg",
+   "logo": "Logo Vueling.svg",
+   "nom": "Vueling",
+   "pays": "ES",
+   "wd": "Q646741"
+  },
+  "W4": {
+   "fichier": "W4.svg",
+   "logo": "Wizz Air logo 2015.svg",
+   "nom": "Wizz Air Malta",
+   "pays": "MT",
+   "wd": "Q113637091"
+  },
+  "W6": {
+   "fichier": "W6.svg",
+   "logo": "Wizz Air logo 2015.svg",
+   "nom": "Wizz Air",
+   "pays": "HU",
+   "wd": "Q335147"
+  },
+  "W9": {
+   "fichier": "W9.svg",
+   "logo": "Wizz Air logo 2015.svg",
+   "nom": "Wizz Air UK",
+   "pays": "GB",
+   "wd": "Q55525155"
+  },
+  "WB": {
+   "fichier": "WB.png",
+   "logo": "RwandAir Logotype.png",
+   "nom": "RwandAir",
+   "pays": "RW",
+   "wd": "Q392542"
+  },
+  "WS": {
+   "fichier": "WS.svg",
+   "logo": "WestJetLogo2018.svg",
+   "nom": "WestJet",
+   "pays": "CA",
+   "wd": "Q1059770"
+  },
+  "WY": {
+   "fichier": "WY.png",
+   "logo": "Oman Air logo.png",
+   "nom": "Oman Air",
+   "pays": "OM",
+   "wd": "Q860379"
+  },
+  "XK": {
+   "fichier": "XK.svg",
+   "logo": "Air Corsica Logo.svg",
+   "nom": "Air Corsica",
+   "pays": "FR",
+   "wd": "Q407054"
+  },
+  "XQ": {
+   "fichier": "XQ.svg",
+   "logo": "SunExpress Logo.svg",
+   "nom": "SunExpress",
+   "pays": "TR",
+   "wd": "Q1137136"
+  },
+  "XR": {
+   "fichier": "XR.svg",
+   "logo": "Corendon Airlines Logo 2017.svg",
+   "nom": "Corendon Airlines Europe",
+   "pays": "MT",
+   "wd": "Q55371187"
+  },
+  "YW": {
+   "fichier": "YW.svg",
+   "logo": "Air Nostrum logo.svg",
+   "nom": "Air Nostrum",
+   "pays": "ES",
+   "wd": "Q407694"
+  }
+ }
+}

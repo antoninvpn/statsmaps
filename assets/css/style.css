@@ -2123,3 +2123,51 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 /* Une catégorie décochée : le mot « Catégories » passe en couleur d'accent. */
 .choix-chaines__bouton--cat.est-filtre > span:first-child,
 .choix-chaines__bouton--lab.est-filtre > span:first-child { color: var(--accent); font-weight: 600; }
+
+/* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) -------- */
+
+/* Le logo d'une compagnie, sur une pastille blanche, en une seule couleur
+   (comme les logos des hôtels) : le noir de la carte des hôtels. */
+.logo-compagnie {
+  flex: 0 0 auto;
+  width: 44px; height: 22px;
+  object-fit: contain;
+  padding: 3px 4px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--bordure);
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.logo-compagnie__img {
+  display: block; max-width: 100%; max-height: 100%; object-fit: contain;
+  filter: grayscale(1) brightness(0.25) contrast(1.6);
+}
+.logo-compagnie__img.est-en-couleur { filter: none; }
+.logo-compagnie--petit { width: 34px; height: 16px; padding: 2px 3px; }
+.logo-compagnie.est-sans-logo {
+  font-size: 10px; font-weight: 700; color: #16191d; filter: none;
+}
+.choix-chaines__liste .logo-compagnie { margin-right: 6px; }
+
+.classement .ligne-vol { padding-left: 18px; gap: 10px; }
+[dir="rtl"] .classement .ligne-vol { padding-left: 15px; padding-right: 18px; }
+.classement .ligne-vol .nom { display: flex; flex-direction: column; color: var(--texte); min-width: 0; }
+.classement .ligne-vol .nom small { color: var(--texte-doux); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ligne-vol__logos { display: flex; gap: 3px; align-items: center; margin-left: auto; flex: 0 0 auto; }
+.ligne-vol__plus { font-size: 11px; color: var(--texte-doux); }
+.ligne-vol__avenir { font-size: 11px; color: #c96a22; font-weight: 600; }
+[data-theme="dark"] .ligne-vol__avenir { color: #e8934a; }
+
+.bulle-vol { font-size: 13px; line-height: 1.35; min-width: 230px; }
+.bulle-vol__ville { font-size: 16px; font-weight: 700; padding-inline-end: 14px; }
+.bulle-vol__lieu { color: var(--texte-doux); margin: 2px 0; }
+.bulle-vol__aeroport { color: var(--texte-doux); font-size: 12px; }
+.bulle-vol__code { font-weight: 700; color: var(--texte); }
+.bulle-vol__titre { margin: 10px 0 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--texte-doux); }
+.bulle-vol__titre.est-avenir { color: #c96a22; }
+.bulle-vol__compagnies { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow-y: auto; }
+.bulle-vol__compagnies li { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+.bulle-vol__nom { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.bulle-vol__nom small { color: var(--texte-doux); font-size: 11px; }
+.bulle-vol__terminal { font-size: 11px; color: var(--texte-doux); white-space: nowrap; }
