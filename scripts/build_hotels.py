@@ -469,6 +469,17 @@ def main():
                         h[k] = r[k]
                 hotels.append(h)
 
+    # Les labels (The Leading Hotels of the World…) : scripts/labels.json donne,
+    # pour chaque label, la liste des identifiants d'hôtels qui l'ont.
+    with open(os.path.join(RACINE, "scripts", "labels.json"), encoding="utf-8") as f:
+        labels = json.load(f)
+    parid = {h["id"]: h for h in hotels}
+    for label, d in labels.items():
+        for i in d["ids"]:
+            if i not in parid:
+                raise SystemExit("label %s : hôtel inconnu %s" % (label, i))
+            parid[i].setdefault("lab", []).append(label)
+
     ids = [h["id"] for h in hotels]
     doublons = sorted(set(i for i in ids if ids.count(i) > 1))
     if doublons:

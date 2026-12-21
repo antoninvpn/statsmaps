@@ -231,8 +231,17 @@
   var CATEGORIES = ["luxe", "premium", "essentiel", "economique"];
   function categorie(m) { return (CHAINES[m] && CHAINES[m].cat) || "luxe"; }
   var categoriesCachees = {};
+  /* La case « Labels » (Antonin, 21/12/2026) : rien de coché = tous les
+     hôtels ; un label coché = seulement les hôtels qui l'ont. Plus tard :
+     clés Michelin, étoiles, diamants… */
+  var LABELS = ["lhw"];
+  var labelsCoches = {};
+  function aUnLabelCoche(h) {
+    var coches = LABELS.filter(function (l) { return labelsCoches[l]; });
+    return !coches.length || (h.lab || []).some(function (l) { return labelsCoches[l]; });
+  }
   function montre(h) {
-    return !chainesCachees[h.m] && !categoriesCachees[categorie(h.m)] && (voirChantiers || h.e !== "chantier");
+    return !chainesCachees[h.m] && !categoriesCachees[categorie(h.m)] && aUnLabelCoche(h) && (voirChantiers || h.e !== "chantier");
   }
   var bulle = null;
   var geoFrontieres = null;
@@ -629,6 +638,9 @@
             (p[2] || CHAINES[h.m].ensemble ? " " + t("hotels_et") + " " : ", ");
           return avant + echapper(part) + drapeauImage(p[0]) + echapper(nomDuProprio(p[1])) + (p[4] === ")" ? ")" : "");
         }).join("") + ')</span></div>' +
+      /* Les labels de l'hôtel (The Leading Hotels of the World…). */
+      (h.lab ? '<div class="bulle-hotel__chaine">' + echapper(t("hotels_label")) + " " +
+        h.lab.map(function (l) { return echapper(t("hotels_label_" + l)); }).join(", ") + '</div>' : "") +
       '<div class="bulle-hotel__etat' + (h.e === "chantier" ? " est-chantier" : "") + '">' +
         echapper(etatDe(h)) +
         (h.approx ? ' · ' + echapper(t("hotels_approx")) : "") + '</div>' +
@@ -693,10 +705,11 @@
      qu'on veut voir sur la carte et dans la liste (Antonin, 17/12/2026). */
   var chainesOuvert = false;
   var categoriesOuvert = false;
+  var labelsOuvert = false;
   var filtreChaine = "";
   function fabriquerOnglets() {
     var o = panneau.onglets;
-    o.className = "choix-chaines" + (chainesOuvert ? " est-ouvert" : "") + (categoriesOuvert ? " est-ouvert-cat" : "");
+    o.className = "choix-chaines" + (chainesOuvert ? " est-ouvert" : "") + (categoriesOuvert ? " est-ouvert-cat" : "") + (labelsOuvert ? " est-ouvert-lab" : "");
     o.innerHTML = "";
 
     /* La case « Catégories », à gauche de « Chaînes ». */
@@ -709,7 +722,7 @@
       '<span class="choix-chaines__compte"></span><span class="choix-chaines__fleche choix-chaines__fleche--cat" aria-hidden="true">▾</span>';
     boutonCat.addEventListener("click", function () {
       categoriesOuvert = !categoriesOuvert;
-      if (categoriesOuvert) chainesOuvert = false;
+      if (categoriesOuvert) { chainesOuvert = false; labelsOuvert = false; }
       fabriquerOnglets();
     });
     var visibles = MARQUES.filter(function (m) { return !chainesCachees[m]; }).length;
@@ -723,7 +736,7 @@
         : visibles + "/" + MARQUES.length) + '</span><span class="choix-chaines__fleche" aria-hidden="true">▾</span>';
     bouton.addEventListener("click", function () {
       chainesOuvert = !chainesOuvert;
-      if (chainesOuvert) categoriesOuvert = false;
+      if (chainesOuvert) { categoriesOuvert = false; labelsOuvert = false; }
       filtreChaine = "";
       fabriquerOnglets();
     });
@@ -737,6 +750,21 @@
     ligne.className = "choix-chaines__ligne";
     ligne.appendChild(boutonCat);
     ligne.appendChild(bouton);
+
+    /* La case « Labels », à droite de « Chaînes ». */
+    var nbLab = LABELS.filter(function (l) { return labelsCoches[l]; }).length;
+    var boutonLab = document.createElement("button");
+    boutonLab.type = "button";
+    boutonLab.className = "choix-chaines__bouton choix-chaines__bouton--lab" + (nbLab ? " est-filtre" : "");
+    boutonLab.setAttribute("aria-expanded", labelsOuvert ? "true" : "false");
+    boutonLab.innerHTML = '<span>' + echapper(t("hotels_labels")) + '</span>' +
+      '<span class="choix-chaines__compte"></span><span class="choix-chaines__fleche choix-chaines__fleche--lab" aria-hidden="true">▾</span>';
+    boutonLab.addEventListener("click", function () {
+      labelsOuvert = !labelsOuvert;
+      if (labelsOuvert) { chainesOuvert = false; categoriesOuvert = false; }
+      fabriquerOnglets();
+    });
+    ligne.appendChild(boutonLab);
     var chantiers = document.createElement("label");
     chantiers.className = "choix-chaines__chantiers";
     chantiers.innerHTML = '<input type="checkbox"' + (voirChantiers ? " checked" : "") + '>' +
@@ -764,6 +792,23 @@
         ulCat.appendChild(li);
       });
       o.appendChild(ulCat);
+    }
+    if (labelsOuvert) {
+      var ulLab = document.createElement("ul");
+      ulLab.className = "choix-chaines__liste choix-chaines__liste--cat";
+      LABELS.forEach(function (l) {
+        var nb = donnees.hotels.filter(function (h) { return (h.lab || []).indexOf(l) >= 0; }).length;
+        var li = document.createElement("li");
+        li.innerHTML = '<label><input type="checkbox"' + (labelsCoches[l] ? " checked" : "") + '>' +
+          '<span class="choix-chaines__nom">' + echapper(t("hotels_label_" + l)) + '</span>' +
+          '<span class="choix-chaines__nb">' + nb + '</span></label>';
+        li.querySelector("input").addEventListener("change", function (e) {
+          labelsCoches[l] = e.target.checked;
+          changer();
+        });
+        ulLab.appendChild(li);
+      });
+      o.appendChild(ulLab);
     }
     if (!chainesOuvert) return;
     var tout = document.createElement("div");

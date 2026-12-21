@@ -1,0 +1,28 @@
+{
+ "lhw": {
+  "source": "fr.lhw.com/find-a-hotel (liste FindAllHotelsV2, 477 hôtels, 21/12/2026) : membres déjà sur la carte, retrouvés par la position et le nom. Il Sereno Lago di Como (toujours listé par LHW) n'est pas marqué : c'est l'adresse de Jumeirah Lake Como.",
+  "ids": [
+   "l-hermitage",
+   "hotel-amigo",
+   "the-ritz-london",
+   "brown-s-hotel",
+   "ritz-paris",
+   "le-grand-hotel-dinard",
+   "le-majestic",
+   "le-royal-deauville",
+   "fouquet-s-paris",
+   "fouquet-s-courchevel",
+   "the-charles-hotel",
+   "imperial-hotel-tokyo",
+   "imperial-hotel-kyoto",
+   "nihi-rote-hospitality-academy",
+   "nihi-sumba",
+   "verdura-resort",
+   "the-capitol-kempinski-hotel-singapore",
+   "dan-tel-aviv-hotel",
+   "king-david-hotel",
+   "hotel-adlon-kempinski-berlin",
+   "ciragan-palace-kempinski-istanbul"
+  ]
+ }
+}

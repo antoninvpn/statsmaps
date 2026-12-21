@@ -2072,10 +2072,14 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .choix-chaines__chantiers input { margin: 0; accent-color: var(--accent); }
 .choix-chaines__compte { margin-left: auto; color: var(--texte-doux); font-size: 12px; }
 .choix-chaines__fleche { color: var(--texte-doux); transition: transform .15s; }
-.choix-chaines.est-ouvert .choix-chaines__fleche:not(.choix-chaines__fleche--cat),
+.choix-chaines.est-ouvert .choix-chaines__fleche:not(.choix-chaines__fleche--cat):not(.choix-chaines__fleche--lab),
+.choix-chaines.est-ouvert-lab .choix-chaines__fleche--lab,
 .choix-chaines.est-ouvert-cat .choix-chaines__fleche--cat { transform: rotate(180deg); }
 /* Trois cases sur une ligne : Catégories, Chaînes, En construction. */
-.choix-chaines__ligne { gap: 4px; }
+.choix-chaines__ligne { gap: 4px; flex-wrap: wrap; }
+/* Quatre cases (Catégories, Chaînes, Labels, En construction) : « En construction »
+   passe sur une deuxième ligne pour que les trois menus restent lisibles. */
+.choix-chaines__ligne .choix-chaines__chantiers { flex: 1 0 100%; box-sizing: border-box; }
 .choix-chaines__ligne .choix-chaines__bouton { flex: 1 1 0; min-width: 0; gap: 4px; padding: 6px 7px; font-size: 12.5px; white-space: nowrap; overflow: hidden; }
 .choix-chaines__ligne .choix-chaines__bouton > span:first-child { overflow: hidden; text-overflow: ellipsis; }
 .choix-chaines__ligne .choix-chaines__compte { font-size: 11px; }
@@ -2115,4 +2119,5 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 /* « Catégories » est le mot le plus long : un peu plus de place. */
 .choix-chaines__ligne .choix-chaines__bouton--cat { flex-grow: 1.2; }
 /* Une catégorie décochée : le mot « Catégories » passe en couleur d'accent. */
-.choix-chaines__bouton--cat.est-filtre > span:first-child { color: var(--accent); font-weight: 600; }
+.choix-chaines__bouton--cat.est-filtre > span:first-child,
+.choix-chaines__bouton--lab.est-filtre > span:first-child { color: var(--accent); font-weight: 600; }
