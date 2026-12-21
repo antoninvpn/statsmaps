@@ -307,6 +307,8 @@ JUMEIRAH = os.path.join(RACINE, "scripts", "hotels-jumeirah.json")
 HOTELF1 = os.path.join(RACINE, "scripts", "hotels-hotelf1.json")
 # NIHI : nihi.com (21/12/2026).
 NIHI = os.path.join(RACINE, "scripts", "hotels-nihi.json")
+# HILTON : hilton.com, fichier hotel-summary-extract.json (21/12/2026).
+HILTON = os.path.join(RACINE, "scripts", "hotels-hilton.json")
 
 # HÔTELS INDÉPENDANTS (hors chaîne, ajoutés le 17/12/2026) : le Ritz Paris et le
 # Ritz London (sans lien avec Ritz-Carlton), et le Summer Palace Hotel de Pékin
@@ -362,7 +364,7 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("oberoi", OBEROI), ("roccoforte", ROCCOFORTE), ("bbhotels", BBHOTELS), ("holidayinnexpress", HOLIDAYINNEXPRESS), ("maybourne", MAYBOURNE), ("thepig", THEPIG), ("exclusive", EXCLUSIVE), ("iconic", ICONIC), ("autograph", AUTOGRAPH), ("sofitel", SOFITEL), ("holidayinnclub", HOLIDAYINNCLUB), ("grandhyatt", GRANDHYATT), ("ibisstyles", IBISSTYLES), ("ibisbudget", IBISBUDGET), ("ibis", IBIS), ("lemeridien", LEMERIDIEN), ("westin", WESTIN), ("hastings", HASTINGS), ("wandareign", WANDAREIGN), ("jumeirah", JUMEIRAH), ("hotelf1", HOTELF1), ("nihi", NIHI), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("oberoi", OBEROI), ("roccoforte", ROCCOFORTE), ("bbhotels", BBHOTELS), ("holidayinnexpress", HOLIDAYINNEXPRESS), ("maybourne", MAYBOURNE), ("thepig", THEPIG), ("exclusive", EXCLUSIVE), ("iconic", ICONIC), ("autograph", AUTOGRAPH), ("sofitel", SOFITEL), ("holidayinnclub", HOLIDAYINNCLUB), ("grandhyatt", GRANDHYATT), ("ibisstyles", IBISSTYLES), ("ibisbudget", IBISBUDGET), ("ibis", IBIS), ("lemeridien", LEMERIDIEN), ("westin", WESTIN), ("hastings", HASTINGS), ("wandareign", WANDAREIGN), ("jumeirah", JUMEIRAH), ("hotelf1", HOTELF1), ("nihi", NIHI), ("hilton", HILTON), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
