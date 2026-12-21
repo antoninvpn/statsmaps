@@ -1,0 +1,38 @@
+{
+"source": "wandahotels.com, page de la marque 万达瑞华 (21/12/2026) : 4 hôtels (Chengdu, Sanya, Wuhan, et 宜兴西岸凰川酒店 rangé par Wanda sous Wanda Reign). Le site ne donne ni e-mail ni position. Positions : Wikidata/OSM pour Chengdu et Wuhan ; Trip.com (coordonnées chinoises GCJ-02, converties en WGS84) pour Sanya et Yixing. Nom anglais de Yixing et année 2023 : Trip.com. Wanda Reign on the Bund (Shanghai) n'est plus listé par Wanda.",
+"hotels": [
+{
+"n": "Wanda Reign Chengdu",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.649809,
+"lon": 104.067136,
+"url": "https://www.wandahotels.com/website/hotels/hotelDetail.html?id=7358685115255361536"
+},
+{
+"n": "Wanda Reign Resort & Villas Sanya Haitang Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.33647,
+"lon": 109.732386,
+"url": "https://www.wandahotels.com/website/hotels/hotelDetail.html?id=7360906150218305536"
+},
+{
+"n": "Wanda Reign Wuhan",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.554877,
+"lon": 114.341926,
+"url": "https://www.wandahotels.com/website/hotels/hotelDetail.html?id=7358696471157280768"
+},
+{
+"n": "Phoenix River Yixing",
+"ville": "Yixing",
+"pays": "CHN",
+"lat": 31.171058,
+"lon": 119.87729,
+"url": "https://www.wandahotels.com/website/hotels/hotelDetail.html?id=7369656581761273856",
+"a": 2023
+}
+]
+}
