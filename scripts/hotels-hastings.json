@@ -1,0 +1,60 @@
+{
+"source": "hastingshotels.com/our-hotels (21/12/2026) : 6 hôtels en Irlande du Nord ; e-mails de réservation des sites de chaque hôtel ; positions OpenStreetMap. Année seulement pour Grand Central (ouvert par Hastings le 20/06/2018, Wikipédia) ; les autres ont été achetés ou ouverts avant, dates non vérifiées.",
+"hotels": [
+{
+"n": "Ballygally Castle",
+"ville": "Ballygally",
+"pays": "GBR",
+"lat": 54.8993096,
+"lon": -5.8616453,
+"url": "https://www.ballygallycastlehotel.com/",
+"mail": "res@bgc.hastingshotels.com"
+},
+{
+"n": "Culloden Estate and Spa",
+"ville": "Holywood",
+"pays": "GBR",
+"lat": 54.6522243,
+"lon": -5.8024097,
+"url": "https://www.cullodenestateandspa.com/",
+"mail": "res@cull.hastingshotels.com"
+},
+{
+"n": "Europa Hotel",
+"ville": "Belfast",
+"pays": "GBR",
+"lat": 54.5948104,
+"lon": -5.9351279,
+"url": "https://www.europahotelbelfast.com/",
+"mail": "res@eur.hastingshotels.com"
+},
+{
+"n": "Everglades Hotel",
+"ville": "Derry",
+"pays": "GBR",
+"lat": 54.9818664,
+"lon": -7.3370563,
+"url": "https://www.evergladeshotelderry.com/",
+"mail": "res@egh.hastingshotels.com"
+},
+{
+"n": "Grand Central Hotel",
+"ville": "Belfast",
+"pays": "GBR",
+"lat": 54.595172,
+"lon": -5.9319002,
+"url": "https://www.grandcentralhotelbelfast.com/",
+"mail": "res@gch.hastingshotels.com",
+"a": 2018
+},
+{
+"n": "Stormont Hotel",
+"ville": "Belfast",
+"pays": "GBR",
+"lat": 54.5941403,
+"lon": -5.8389071,
+"url": "https://www.stormonthotelbelfast.com/",
+"mail": "res@stor.hastingshotels.com"
+}
+]
+}
