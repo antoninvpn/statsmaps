@@ -15,8 +15,8 @@
 "n": "Regent Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.9146076,
-"lon": 116.4127365,
+"lat": 39.914608,
+"lon": 116.412736,
 "url": "https://www.ihg.com/regent/hotels/fr/fr/beijing/pekjb/hoteldetail",
 "mail": "reservation@regent-beijing.com",
 "a": 2006
@@ -34,8 +34,8 @@
 "n": "Regent Chongqing",
 "ville": "Chongqing",
 "pays": "CHN",
-"lat": 29.5740074,
-"lon": 106.5668725,
+"lat": 29.574007,
+"lon": 106.566873,
 "url": "https://www.ihg.com/regent/hotels/fr/fr/chongqing/ckgrh/hoteldetail",
 "mail": "regent.chongqing@ihg.com",
 "a": 2017
@@ -74,8 +74,8 @@
 "n": "Regent Shanghai on the Bund",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.2457297,
-"lon": 121.4872012,
+"lat": 31.24573,
+"lon": 121.487201,
 "url": "https://www.ihg.com/regent/hotels/fr/fr/shanghai/shabn/hoteldetail",
 "mail": "regent.shanghaionthebund@ihg.com"
 },
@@ -83,8 +83,8 @@
 "n": "Regent Shanghai Pudong",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.2360672,
-"lon": 121.5057895,
+"lat": 31.236142,
+"lon": 121.505906,
 "url": "https://www.ihg.com/regent/hotels/fr/fr/shanghai/shasd/hoteldetail",
 "mail": "info@regentpudong.com"
 },

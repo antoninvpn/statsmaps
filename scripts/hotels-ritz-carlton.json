@@ -397,8 +397,8 @@
 "n": "The Ritz-Carlton, Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.909341,
-"lon": 116.4747,
+"lat": 39.909207,
+"lon": 116.474722,
 "url": "https://www.ritzcarlton.com/en/hotels/bjsrz-the-ritz-carlton-beijing/overview/"
 },
 {
@@ -413,16 +413,16 @@
 "n": "The Ritz-Carlton, Chengdu",
 "ville": "Chengdu",
 "pays": "CHN",
-"lat": 30.666326,
-"lon": 104.06742,
+"lat": 30.666402,
+"lon": 104.067513,
 "url": "https://www.ritzcarlton.com/en/hotels/cturz-the-ritz-carlton-chengdu/overview/"
 },
 {
 "n": "The Ritz-Carlton, Guangzhou",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.119103,
-"lon": 113.321665,
+"lat": 23.119042,
+"lon": 113.321821,
 "url": "https://www.ritzcarlton.com/en/hotels/canrz-the-ritz-carlton-guangzhou/overview/"
 },
 {
@@ -437,8 +437,8 @@
 "n": "The Ritz-Carlton, Harbin",
 "ville": "Harbin",
 "pays": "CHN",
-"lat": 45.75691,
-"lon": 126.583344,
+"lat": 45.756592,
+"lon": 126.583202,
 "url": "https://www.ritzcarlton.com/en/hotels/hrbrz-the-ritz-carlton-harbin/overview/"
 },
 {
@@ -469,24 +469,24 @@
 "n": "The Ritz-Carlton Sanya, Yalong Bay",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.226121,
-"lon": 109.622108,
+"lat": 18.225198,
+"lon": 109.622216,
 "url": "https://www.ritzcarlton.com/en/hotels/syxrz-the-ritz-carlton-sanya-yalong-bay/overview/"
 },
 {
 "n": "The Portman Ritz-Carlton, Shanghai",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.229018,
-"lon": 121.447066,
+"lat": 31.229067,
+"lon": 121.44706,
 "url": "https://www.ritzcarlton.com/en/hotels/sharz-the-portman-ritz-carlton-shanghai/overview/"
 },
 {
 "n": "The Ritz-Carlton Shanghai, Pudong",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.238487,
-"lon": 121.496797,
+"lat": 31.238557,
+"lon": 121.496807,
 "url": "https://www.ritzcarlton.com/en/hotels/shasz-the-ritz-carlton-shanghai-pudong/overview/"
 },
 {
@@ -501,16 +501,16 @@
 "n": "The Ritz-Carlton, Tianjin",
 "ville": "Tianjin",
 "pays": "CHN",
-"lat": 39.120104,
-"lon": 117.208693,
+"lat": 39.120175,
+"lon": 117.208585,
 "url": "https://www.ritzcarlton.com/en/hotels/tsnrz-the-ritz-carlton-tianjin/overview/"
 },
 {
 "n": "The Ritz-Carlton, Xi'an",
 "ville": "Xi'an",
 "pays": "CHN",
-"lat": 34.225301,
-"lon": 108.893309,
+"lat": 34.225184,
+"lon": 108.893225,
 "url": "https://www.ritzcarlton.com/en/hotels/xiyrz-the-ritz-carlton-xian/overview/"
 },
 {
@@ -669,8 +669,8 @@
 "n": "The Ritz-Carlton, Suzhou",
 "ville": "Suzhou",
 "pays": "CHN",
-"lat": 31.313232,
-"lon": 120.593725,
+"lat": 31.313595,
+"lon": 120.593249,
 "url": "https://www.ritzcarlton.com/en/hotels/wuxsz-the-ritz-carlton-suzhou/overview/"
 },
 {

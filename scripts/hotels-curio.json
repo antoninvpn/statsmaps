@@ -1475,24 +1475,24 @@
 "n": "The Mountain The Sea Hotel Dali",
 "ville": "Dali",
 "pays": "CHN",
-"lat": 25.78795,
-"lon": 100.11574,
+"lat": 25.790911,
+"lon": 100.114447,
 "url": "https://www.hilton.com/fr/hotels/dluttqq-the-mountain-the-sea-dali/"
 },
 {
 "n": "The Reserve Hotel Luoyang",
 "ville": "Luoyang",
 "pays": "CHN",
-"lat": 34.63407,
-"lon": 112.48032,
+"lat": 34.635151,
+"lon": 112.474149,
 "url": "https://www.hilton.com/fr/hotels/lyaqqqq-the-reserve-hotel-luoyang/"
 },
 {
 "n": "Chongqing Lijia Baiyun Lake Hotel",
 "ville": "Chongqing",
 "pays": "CHN",
-"lat": 29.69063,
-"lon": 106.48984,
+"lat": 29.693276,
+"lon": 106.485953,
 "url": "https://www.hilton.com/fr/hotels/ckgqqqq-chongqing-lijia-baiyun-lake-hotel/"
 },
 {
@@ -1555,8 +1555,8 @@
 "n": "Secan Hotel Qingdao",
 "ville": "Qingdao",
 "pays": "CHN",
-"lat": 36.06242,
-"lon": 120.14202,
+"lat": 36.062179,
+"lon": 120.136742,
 "url": "https://www.hilton.com/fr/hotels/taoqqqq-secan-hotel-qingdao/"
 },
 {
@@ -1749,8 +1749,8 @@
 "n": "Xi Zhe Wuxi",
 "ville": "Wuxi",
 "pays": "CHN",
-"lat": 31.57232,
-"lon": 120.2975,
+"lat": 31.574225,
+"lon": 120.292903,
 "url": "https://www.hilton.com/fr/hotels/wuxqqqq-xi-zhe-wuxi/"
 },
 {
@@ -1774,16 +1774,16 @@
 "n": "Shu Hua Hotel Tianmu Mountain",
 "ville": "Hangzhou",
 "pays": "CHN",
-"lat": 30.23998,
-"lon": 119.73435,
+"lat": 30.242448,
+"lon": 119.729454,
 "url": "https://www.hilton.com/fr/hotels/hghtmqq-shu-hua-hotel-tianmu-mountain/"
 },
 {
 "n": "Yuqiao Hotel Shanghai",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.15548,
-"lon": 121.55342,
+"lat": 31.157676,
+"lon": 121.549166,
 "url": "https://www.hilton.com/fr/hotels/shaqqqq-yuqiao-hotel-shanghai/",
 "e": "chantier",
 "a": 2027
@@ -1818,16 +1818,16 @@
 "n": "Yuexiu Hotel Guangzhou",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.13557,
-"lon": 113.27226,
+"lat": 23.138156,
+"lon": 113.266916,
 "url": "https://www.hilton.com/fr/hotels/canqqqq-yuexiu-hotel-guangzhou/"
 },
 {
 "n": "Wenzhou JinXiu Hotel",
 "ville": "Wenzhou",
 "pays": "CHN",
-"lat": 28.00045,
-"lon": 120.68478,
+"lat": 28.003759,
+"lon": 120.680748,
 "url": "https://www.hilton.com/fr/hotels/wnzqqqq-wenzhou-jinxiu-hotel/"
 },
 {
@@ -1842,16 +1842,16 @@
 "n": "Thousand Cranes Sanya Yazhou Bay Int'l Exchange Centre",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.33489,
-"lon": 109.16049,
+"lat": 18.336471,
+"lon": 109.156392,
 "url": "https://www.hilton.com/fr/hotels/syxcuqq-thousand-cranes-sanya-yazhou-bay-int-l-exchange-centre/"
 },
 {
 "n": "Joyze Hotel Xiamen",
 "ville": "Xiamen",
 "pays": "CHN",
-"lat": 24.42927,
-"lon": 118.12034,
+"lat": 24.43215,
+"lon": 118.116266,
 "url": "https://www.hilton.com/fr/hotels/xmnxcqq-joyze-hotel-xiamen/"
 },
 {

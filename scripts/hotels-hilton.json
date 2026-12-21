@@ -548,8 +548,8 @@
 "n": "Hilton Beijing Capital Airport",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 40.054047,
-"lon": 116.620144,
+"lat": 40.048035,
+"lon": 116.613525,
 "url": "https://www.hilton.com/fr/hotels/bjscahi-hilton-beijing-capital-airport/"
 },
 {
@@ -910,16 +910,16 @@
 "n": "Hilton Changsha Riverside",
 "ville": "Changsha",
 "pays": "CHN",
-"lat": 28.236427,
-"lon": 112.959326,
+"lat": 28.230207,
+"lon": 112.953124,
 "url": "https://www.hilton.com/fr/hotels/csxcchi-hilton-changsha-riverside/"
 },
 {
 "n": "Hilton Changshu",
 "ville": "Changshu",
 "pays": "CHN",
-"lat": 31.647153,
-"lon": 120.764795,
+"lat": 31.641818,
+"lon": 120.757544,
 "url": "https://www.hilton.com/fr/hotels/wuxcshi-hilton-changshu/"
 },
 {
@@ -1062,8 +1062,8 @@
 "n": "Hilton Chongqing",
 "ville": "Chongqing",
 "pays": "CHN",
-"lat": 29.564424,
-"lon": 106.552225,
+"lat": 29.557854,
+"lon": 106.545861,
 "url": "https://www.hilton.com/fr/hotels/ckghihi-hilton-chongqing/"
 },
 {
@@ -1680,32 +1680,32 @@
 "n": "Hilton Guangzhou Baiyun",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.18453,
-"lon": 113.269611,
+"lat": 23.178117,
+"lon": 113.26288,
 "url": "https://www.hilton.com/fr/hotels/canguhi-hilton-guangzhou-baiyun/"
 },
 {
 "n": "Hilton Guangzhou Baiyun Airport",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.373131,
-"lon": 113.321338,
+"lat": 23.36539,
+"lon": 113.314499,
 "url": "https://www.hilton.com/fr/hotels/canyphi-hilton-guangzhou-baiyun-airport/"
 },
 {
 "n": "Hilton Guangzhou Science City",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.180753,
-"lon": 113.452098,
+"lat": 23.175015,
+"lon": 113.445323,
 "url": "https://www.hilton.com/fr/hotels/cannihi-hilton-guangzhou-science-city/"
 },
 {
 "n": "Hilton Guangzhou Tianhe",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.154439,
-"lon": 113.321196,
+"lat": 23.148845,
+"lon": 113.315283,
 "url": "https://www.hilton.com/fr/hotels/cangthi-hilton-guangzhou-tianhe/"
 },
 {
@@ -1744,8 +1744,8 @@
 "n": "Hilton Haikou",
 "ville": "Haikou",
 "pays": "CHN",
-"lat": 20.031918,
-"lon": 110.308377,
+"lat": 20.025954,
+"lon": 110.301854,
 "url": "https://www.hilton.com/fr/hotels/hakhahi-hilton-haikou/"
 },
 {
@@ -1776,8 +1776,8 @@
 "n": "Hilton Harbin Exhibition Center",
 "ville": "Harbin",
 "pays": "CHN",
-"lat": 45.755147,
-"lon": 126.702953,
+"lat": 45.748766,
+"lon": 126.696956,
 "url": "https://www.hilton.com/fr/hotels/hrbrbhi-hilton-harbin/"
 },
 {
@@ -2048,16 +2048,16 @@
 "n": "Hilton Jiashan",
 "ville": "Jiaxing",
 "pays": "CHN",
-"lat": 30.812069,
-"lon": 120.93038,
+"lat": 30.805794,
+"lon": 120.923392,
 "url": "https://www.hilton.com/fr/hotels/hghgyhi-hilton-jiashan/"
 },
 {
 "n": "Hilton Jiaxing",
 "ville": "Jiaxing",
 "pays": "CHN",
-"lat": 30.746398,
-"lon": 120.796826,
+"lat": 30.74044,
+"lon": 120.790012,
 "url": "https://www.hilton.com/fr/hotels/hghjchi-hilton-jiaxing/"
 },
 {
@@ -3976,8 +3976,8 @@
 "n": "Hilton Shanghai Fengxian",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 30.90418,
-"lon": 121.57877,
+"lat": 30.898501,
+"lon": 121.571953,
 "url": "https://www.hilton.com/fr/hotels/shaschi-hilton-shanghai-fengxian/"
 },
 {
@@ -4024,8 +4024,8 @@
 "n": "Hilton Shaoxing Hotel and Residences",
 "ville": "Shaoxing",
 "pays": "CHN",
-"lat": 30.053151,
-"lon": 120.585505,
+"lat": 30.046612,
+"lon": 120.579693,
 "url": "https://www.hilton.com/fr/hotels/hghsxhi-hilton-shaoxing-hotel-and-residences/"
 },
 {
@@ -4240,8 +4240,8 @@
 "n": "Hilton Suzhou New District",
 "ville": "Suzhou",
 "pays": "CHN",
-"lat": 31.375321,
-"lon": 120.466666,
+"lat": 31.368219,
+"lon": 120.460382,
 "url": "https://www.hilton.com/fr/hotels/szvndhi-hilton-suzhou-new-district/"
 },
 {
@@ -4640,8 +4640,8 @@
 "n": "Hilton Wenan",
 "ville": "Langfang",
 "pays": "CHN",
-"lat": 38.993493,
-"lon": 116.496987,
+"lat": 38.987721,
+"lon": 116.489812,
 "url": "https://www.hilton.com/fr/hotels/naylfhi-hilton-wenan/"
 },
 {

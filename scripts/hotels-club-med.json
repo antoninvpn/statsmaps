@@ -407,8 +407,8 @@
 "n": "Club Med Changbaishan",
 "ville": "Changbaishan",
 "pays": "CHN",
-"lat": 41.96718,
-"lon": 127.51839,
+"lat": 41.964878,
+"lon": 127.512512,
 "url": "https://www.clubmed.fr/r/changbaishan/w"
 },
 {
@@ -423,8 +423,8 @@
 "n": "Club Med Yabuli",
 "ville": "Yabuli",
 "pays": "CHN",
-"lat": 44.7864,
-"lon": 128.4818,
+"lat": 44.784256,
+"lon": 128.475315,
 "url": "https://www.clubmed.fr/r/yabuli/w"
 },
 {
@@ -455,16 +455,16 @@
 "n": "Club Med Guilin",
 "ville": "Guilin",
 "pays": "CHN",
-"lat": 25.044995,
-"lon": 110.334078,
+"lat": 25.048728,
+"lon": 110.329235,
 "url": "https://www.clubmed.fr/r/guilin/y"
 },
 {
 "n": "Club Med Lijiang",
 "ville": "Lijiang",
 "pays": "CHN",
-"lat": 26.982279,
-"lon": 100.218946,
+"lat": 26.98579,
+"lon": 100.217802,
 "url": "https://www.clubmed.fr/r/lijiang/y"
 },
 {
@@ -479,8 +479,8 @@
 "n": "Club Med Beidahu",
 "ville": "Beidahu",
 "pays": "CHN",
-"lat": 43.42109,
-"lon": 126.628713,
+"lat": 43.41873,
+"lon": 126.623125,
 "url": "https://www.clubmed.fr/r/beidahu/y"
 },
 {

@@ -159,7 +159,7 @@
 "ville": "Changsha",
 "pays": "CHN",
 "lat": 28.195936,
-"lon": 112.974553,
+"lon": 112.974554,
 "url": "https://www.hyatt.com/park-hyatt/en-US/csxph-park-hyatt-changsha"
 },
 {
@@ -183,15 +183,15 @@
 "n": "Park Hyatt Ningbo Resort and Spa",
 "ville": "Ningbo",
 "pays": "CHN",
-"lat": 29.770015,
-"lon": 121.63847,
+"lat": 29.769963,
+"lon": 121.637928,
 "url": "https://www.hyatt.com/park-hyatt/en-US/ninph-park-hyatt-ningbo-resort-and-spa"
 },
 {
 "n": "Park Hyatt Sanya Sunny Bay Resort",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.190681,
+"lat": 18.190682,
 "lon": 109.60613,
 "url": "https://www.hyatt.com/park-hyatt/en-US/sanph-park-hyatt-sanya"
 },
@@ -215,8 +215,8 @@
 "n": "Park Hyatt Suzhou",
 "ville": "Suzhou",
 "pays": "CHN",
-"lat": 31.315524,
-"lon": 120.71496,
+"lat": 31.315499,
+"lon": 120.714842,
 "url": "https://www.hyatt.com/park-hyatt/en-US/suzph-park-hyatt-suzhou"
 },
 {

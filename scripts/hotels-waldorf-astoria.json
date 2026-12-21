@@ -223,16 +223,16 @@
 "n": "Waldorf Astoria Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.916124,
-"lon": 116.414047,
+"lat": 39.914568,
+"lon": 116.407783,
 "url": "https://www.hilton.com/fr/hotels/bjswawa-waldorf-astoria-beijing/"
 },
 {
 "n": "Waldorf Astoria Chengdu",
 "ville": "Chengdu",
 "pays": "CHN",
-"lat": 30.587229,
-"lon": 104.066362,
+"lat": 30.589678,
+"lon": 104.063857,
 "url": "https://www.hilton.com/fr/hotels/ctuwawa-waldorf-astoria-chengdu/"
 },
 {
@@ -287,16 +287,16 @@
 "n": "Waldorf Astoria Shanghai on the Bund",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.233567,
-"lon": 121.49003,
+"lat": 31.235502,
+"lon": 121.485395,
 "url": "https://www.hilton.com/fr/hotels/shawawa-waldorf-astoria-shanghai-on-the-bund/"
 },
 {
 "n": "Waldorf Astoria Shanghai Qiantan",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.15895,
-"lon": 121.47378,
+"lat": 31.160928,
+"lon": 121.469263,
 "url": "https://www.hilton.com/fr/hotels/shaqtwa-waldorf-astoria-shanghai-qiantan/"
 },
 {
@@ -327,8 +327,8 @@
 "n": "Waldorf Astoria Xiamen",
 "ville": "Xiamen",
 "pays": "CHN",
-"lat": 24.481788,
-"lon": 118.120262,
+"lat": 24.484444,
+"lon": 118.115309,
 "url": "https://www.hilton.com/fr/hotels/xmnwawa-waldorf-astoria-xiamen/"
 },
 {

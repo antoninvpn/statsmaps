@@ -493,8 +493,8 @@
 "n": "Fairmont Peace Hotel",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.239114,
-"lon": 121.489455,
+"lat": 31.24109,
+"lon": 121.484534,
 "url": "https://www.fairmont.com/fr/hotels/shanghai/fairmont-peace-hotel.html",
 "mail": "peacehotel@fairmont.com"
 },
@@ -584,8 +584,8 @@
 "n": "Fairmont Sanya Haitang Bay",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.324088,
-"lon": 109.728506,
+"lat": 18.323911,
+"lon": 109.729865,
 "url": "https://www.fairmont.com/fr/hotels/sanya/fairmont-sanya-haitang-bay.html",
 "mail": "hb851@fairmont.com"
 },
@@ -756,8 +756,8 @@
 "n": "Fairmont Wuhan",
 "ville": "Wuhan",
 "pays": "CHN",
-"lat": 30.598859,
-"lon": 114.250471,
+"lat": 30.60132,
+"lon": 114.245053,
 "url": "https://www.fairmont.com/fr/hotels/wuhan/fairmont-wuhan.html",
 "mail": "wuhan@fairmont.com"
 },
@@ -765,8 +765,8 @@
 "n": "Fairmont Xiamen",
 "ville": "Xiamen",
 "pays": "CHN",
-"lat": 24.509549,
-"lon": 118.185522,
+"lat": 24.512738,
+"lon": 118.179554,
 "url": "https://www.fairmont.com/fr/hotels/xiamen/fairmont-xiamen.html",
 "mail": "HB953@fairmont.com"
 },
@@ -830,8 +830,8 @@
 "n": "Fairmont Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.905488,
-"lon": 116.45205,
+"lat": 39.904138,
+"lon": 116.445878,
 "url": "https://www.fairmont.com/fr/hotels/beijing/fairmont-beijing.html",
 "mail": "beijing@fairmont.com",
 "e": "reouverture"
@@ -840,8 +840,8 @@
 "n": "Fairmont Chengdu",
 "ville": "Chengdu",
 "pays": "CHN",
-"lat": 30.553303,
-"lon": 104.069401,
+"lat": 30.55576,
+"lon": 104.066892,
 "url": "https://www.fairmont.com/fr/hotels/chengdu/fairmont-chengdu.html",
 "mail": "chengdu@fairmont.com"
 },
@@ -849,8 +849,8 @@
 "n": "Fairmont Yangcheng Lake",
 "ville": "Kunshan",
 "pays": "CHN",
-"lat": 31.387146,
-"lon": 120.837469,
+"lat": 31.389227,
+"lon": 120.833224,
 "url": "https://www.fairmont.com/fr/hotels/kunshan/fairmont-yangcheng-lake.html",
 "mail": "yangchenglake@fairmont.com"
 }

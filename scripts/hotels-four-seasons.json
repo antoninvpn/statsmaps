@@ -914,8 +914,8 @@
 "n": "Four Seasons Hotel Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.950395,
-"lon": 116.466447,
+"lat": 39.948826,
+"lon": 116.460548,
 "url": "https://www.fourseasons.com/beijing/"
 },
 {
@@ -948,8 +948,8 @@
 "n": "Four Seasons Hotel Dalian",
 "ville": "Dalian",
 "pays": "CHN",
-"lat": 38.92613,
-"lon": 121.66489,
+"lat": 38.924883,
+"lon": 121.659766,
 "url": "https://www.fourseasons.com/dalian/"
 },
 {
@@ -965,24 +965,24 @@
 "n": "Four Seasons Hotel Guangzhou",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.117623,
-"lon": 113.323529,
+"lat": 23.120429,
+"lon": 113.31797,
 "url": "https://www.fourseasons.com/guangzhou/"
 },
 {
 "n": "Four Seasons Hotel Hangzhou at Hangzhou Centre",
 "ville": "Hangzhou",
 "pays": "CHN",
-"lat": 30.273287,
-"lon": 120.16615,
+"lat": 30.275341,
+"lon": 120.161358,
 "url": "https://www.fourseasons.com/hangzhoucentre/"
 },
 {
 "n": "Four Seasons Hotel Hangzhou at West Lake",
 "ville": "Hangzhou",
 "pays": "CHN",
-"lat": 30.251194,
-"lon": 120.127713,
+"lat": 30.253772,
+"lon": 120.123627,
 "url": "https://www.fourseasons.com/hangzhou/"
 },
 {
@@ -1134,8 +1134,8 @@
 "n": "Four Seasons Hotel Suzhou",
 "ville": "Suzhou",
 "pays": "CHN",
-"lat": 31.303316,
-"lon": 120.701365,
+"lat": 31.305378,
+"lon": 120.697279,
 "url": "https://www.fourseasons.com/suzhou/"
 },
 {
@@ -1150,8 +1150,8 @@
 "n": "Four Seasons Hotel Tianjin",
 "ville": "Tianjin",
 "pays": "CHN",
-"lat": 39.119938,
-"lon": 117.198773,
+"lat": 39.118856,
+"lon": 117.191225,
 "url": "https://www.fourseasons.com/tianjin/"
 },
 {
@@ -1392,8 +1392,8 @@
 "n": "Four Seasons Hotel Shanghai",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.23127,
-"lon": 121.470015,
+"lat": 31.233202,
+"lon": 121.46548,
 "url": "https://www.fourseasons.com/newopenings/",
 "e": "chantier",
 "approx": true,
