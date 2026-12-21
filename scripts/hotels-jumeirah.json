@@ -1,0 +1,233 @@
+{
+"source": "jumeirah.com/en/stay (21/12/2026) : les 23 hôtels de la liste + Jumeirah Burj Al Arab (fermé pour travaux, « A New Chapter, 2027 » → réouverture). Pas mis : Madinat Jumeirah (ensemble Al Qasr/Mina Al Salam/Dar Al Masyaf/Al Naseem), Jumeirah Residences Marsa Al Arab, Jumeirah Living WTC et Living Guangzhou (absents de la liste), Maltese Falcon (yacht). Positions : fiche JSON-LD de chaque hôtel, OSM ou Wikidata quand plus précis ; Chine (Guangzhou, Nanjing) convertie GCJ-02 → WGS84 ; Lake Como = ancien Il Sereno (Via Torrazza 10, Torno, OSM) ; The Red Sea : île Shura, position approximative. Année seulement pour les hôtels ouverts sous Jumeirah (Wikidata, OSM). E-mails de réservation ou d'info des pages des hôtels.",
+"hotels": [
+{
+"n": "Jumeirah Saadiyat Island",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.559769,
+"lon": 54.451672,
+"url": "https://www.jumeirah.com/en/stay/abu-dhabi/jumeirah-saadiyat-island",
+"mail": "jsiquestions@jumeirah.com"
+},
+{
+"n": "Jumeirah Gulf of Bahrain",
+"ville": "Sakhir",
+"pays": "BHR",
+"lat": 25.926569,
+"lon": 50.491919,
+"url": "https://www.jumeirah.com/en/stay/bahrain/jumeirah-gulf-of-bahrain",
+"mail": "jgbroomreservations@jumeirah.com"
+},
+{
+"n": "Jumeirah Bali",
+"ville": "Bali",
+"pays": "IDN",
+"lat": -8.79773,
+"lon": 115.1199,
+"url": "https://www.jumeirah.com/en/stay/bali/jumeirah-bali",
+"mail": "jbareservations@jumeirah.com"
+},
+{
+"n": "Jumeirah Al Naseem",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.136614,
+"lon": 55.187034,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-naseem",
+"mail": "mjinfo@jumeirah.com",
+"a": 2016
+},
+{
+"n": "Jumeirah Al Qasr",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.13184,
+"lon": 55.18448,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-qasr",
+"mail": "mjinfo@jumeirah.com",
+"a": 2004
+},
+{
+"n": "Jumeirah Beach Hotel",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.14158,
+"lon": 55.19065,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel",
+"mail": "jbhinfo@jumeirah.com",
+"a": 1997
+},
+{
+"n": "Jumeirah Burj Al Arab",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.141389,
+"lon": 55.185278,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-burj-al-arab-a-jumeirah-icon",
+"a": 1999,
+"e": "reouverture"
+},
+{
+"n": "Jumeirah Dar Al Masyaf",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.13103,
+"lon": 55.18389,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-dar-al-masyaf",
+"mail": "mjinfo@jumeirah.com",
+"a": 2004
+},
+{
+"n": "Jumeirah Emirates Towers",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.21755,
+"lon": 55.28363,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-emirates-towers",
+"mail": "jetinfo@jumeirah.com",
+"a": 2000
+},
+{
+"n": "Jumeirah Living Marina Gate",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.086864,
+"lon": 55.147483,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-living-marina-gate",
+"mail": "jlmginfo@jumeirah.com"
+},
+{
+"n": "Jumeirah Marsa Al Arab",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.14453,
+"lon": 55.18957,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab",
+"mail": "maareservations@jumeirah.com",
+"a": 2023
+},
+{
+"n": "Jumeirah Mina Al Salam",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.134556,
+"lon": 55.185503,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-mina-al-salam",
+"mail": "mjinfo@jumeirah.com",
+"a": 2003
+},
+{
+"n": "Jumeirah Zabeel Saray",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.09858,
+"lon": 55.1235,
+"url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-zabeel-saray",
+"mail": "jzsinfo@jumeirah.com",
+"a": 2011
+},
+{
+"n": "Jumeirah Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.131693,
+"lon": 113.259029,
+"url": "https://www.jumeirah.com/en/stay/guangzhou/jumeirah-guangzhou",
+"mail": "jhgreservations@jumeirah.com"
+},
+{
+"n": "Jumeirah Capri Palace",
+"ville": "Anacapri",
+"pays": "ITA",
+"lat": 40.55589,
+"lon": 14.22213,
+"url": "https://www.jumeirah.com/en/stay/italy/jumeirah-capri-palace",
+"mail": "cpjreservations@jumeirah.com"
+},
+{
+"n": "Jumeirah Lake Como",
+"ville": "Torno",
+"pays": "ITA",
+"lat": 45.85908,
+"lon": 9.11771,
+"url": "https://www.jumeirah.com/en/stay/italy/jumeirah-lake-como",
+"mail": "jlcinfo@jumeirah.com"
+},
+{
+"n": "Jumeirah Carlton Tower",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.49868,
+"lon": -0.15858,
+"url": "https://www.jumeirah.com/en/stay/london/jumeirah-carlton-tower",
+"mail": "ctjreservations@jumeirah.com"
+},
+{
+"n": "The Lowndes London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.49926,
+"lon": -0.15759,
+"url": "https://www.jumeirah.com/en/stay/london/the-lowndes-london",
+"mail": "jlhinfo@jumeirah.com"
+},
+{
+"n": "Jumeirah Olhahali Island",
+"ville": "North Malé Atoll",
+"pays": "MDV",
+"lat": 4.416632,
+"lon": 73.500012,
+"url": "https://www.jumeirah.com/en/stay/maldives/jumeirah-olhahali-island",
+"mail": "reservations.jmh@jumeirah.com"
+},
+{
+"n": "Jumeirah Mallorca",
+"ville": "Port de Sóller",
+"pays": "ESP",
+"lat": 39.80256,
+"lon": 2.69546,
+"url": "https://www.jumeirah.com/en/stay/mallorca/jumeirah-mallorca",
+"mail": "jps.info@jumeirah.com",
+"a": 2012
+},
+{
+"n": "Jumeirah Nanjing",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 31.993266,
+"lon": 118.704151,
+"url": "https://www.jumeirah.com/en/stay/nanjing/jumeirah-nanjing",
+"mail": "contact@jumeirah.com"
+},
+{
+"n": "Jumeirah Muscat Bay",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.552756,
+"lon": 58.641613,
+"url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay",
+"mail": "jmuinfo@jumeirah.com"
+},
+{
+"n": "Jumeirah Jabal Omar Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.419105,
+"lon": 39.822109,
+"url": "https://www.jumeirah.com/en/stay/saudi-arabia/jumeirah-jabal-omar-makkah",
+"mail": "jjhreservations@jumeirah.com"
+},
+{
+"n": "Jumeirah The Red Sea",
+"ville": "Red Sea",
+"pays": "SAU",
+"lat": 25.505,
+"lon": 36.95,
+"url": "https://www.jumeirah.com/en/stay/saudi-arabia/jumeirah-the-red-sea",
+"mail": "jrsinfo@jumeirah.com",
+"e": "chantier",
+"approx": true
+}
+]
+}

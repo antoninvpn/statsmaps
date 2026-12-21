@@ -36,7 +36,7 @@
      le pays de son siège, puis son propriétaire entre parenthèses (choix
      d'Antonin, 17/12/2026). Aman et Janu : siège à Baar (Suisse), propriété
      de Vladislav Doronin. Belmond : siège à Londres, propriété de LVMH. */
-  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "holidayinnexpress", "maybourne", "thepig", "exclusive", "iconic", "autograph", "sofitel", "holidayinnclub", "grandhyatt", "ibisstyles", "ibisbudget", "ibis", "lemeridien", "westin", "hastings", "wandareign", "independant"];
+  var MARQUES = ["aman", "janu", "belmond", "ritz", "taj", "raffles", "clubmed", "fourseasons", "dorchester", "imperial", "intercontinental", "luxurycollection", "sixsenses", "rosewood", "shangrila", "waldorf", "mandarin", "corinthia", "oetker", "chevalblanc", "langham", "peninsula", "bvlgari", "fairmont", "airelles", "redcarnation", "regent", "parkhyatt", "stregis", "barriere", "jwmarriott", "kempinski", "kimpton", "w", "conrad", "dan", "curio", "holidayinn", "banyantree", "oberoi", "roccoforte", "bbhotels", "holidayinnexpress", "maybourne", "thepig", "exclusive", "iconic", "autograph", "sofitel", "holidayinnclub", "grandhyatt", "ibisstyles", "ibisbudget", "ibis", "lemeridien", "westin", "hastings", "wandareign", "jumeirah", "independant"];
   /* Les hôtels indépendants (hors chaîne) ont chacun leur logo (h.l) et leurs
      propriétaires (h.p) ; dans la case « Chaînes », ils sont tous ensemble. */
   var LOGOS_INDEPENDANTS = ["ritzparis", "ritzlondon", "summerpalace", "shebara", "desertrock"];
@@ -125,6 +125,7 @@
     iconic: { nom: "Iconic Hotels", d: "🇬🇧",
               proprio: [["🇬🇧", "London & Regional Properties"], ["🇬🇧", "Ian Livingstone"],
                         ["🇬🇧", "Richard Livingstone", null, "et"]] },
+    jumeirah: { nom: "Jumeirah", d: "🇦🇪", proprio: [["🇦🇪", "Dubai Holding Hospitality"], ["🇦🇪", "Dubai Holding"], ["🇦🇪", "Mohammed bin Rashid Al Maktoum"]] },
     wandareign: { nom: "Wanda Reign", d: "🇨🇳", proprio: [["🇨🇳", "Wanda Hotels & Resorts"], ["🇨🇳", "Wanda Group"]] },
     /* Antonin, 21/12/2026 : « famille Hastings (Howard Hastings, Julie Hastings, Aileen Martin, Allyson McKimm) ». */
     hastings: { nom: "Hastings Hotels", d: "🇬🇧",
@@ -835,7 +836,7 @@
   /* Dans la case « Chaînes », les chaînes sont rangées par pays (celui du
      premier drapeau), dans l'ordre voulu par Antonin (18/12/2026), puis par
      nom ; les indépendants en dernier. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇮🇳", "🇨🇳", "🇯🇵", "🇸🇬"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇯🇵", "🇸🇬"];
   function ordreDesChaines() {
     function rang(m) {
       if (m === "independant") return 999;
@@ -938,7 +939,7 @@
     Promise.all([charger("data/hotels/hotels.json"), charger("data/pays.json"),
                  telechargerFond(),
                  charger("data/frontieres.json").catch(function () { return null; }),
-                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("thepig"), chargerLogo("exclusive"), chargerLogo("iconic"), chargerLogo("autograph"), chargerLogo("sofitel"), chargerLogo("holidayinnclub"), chargerLogo("grandhyatt"), chargerLogo("ibisstyles"), chargerLogo("ibisbudget"), chargerLogo("ibis"), chargerLogo("lemeridien"), chargerLogo("westin"), chargerLogo("hastings"), chargerLogo("wandareign"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace"), chargerLogo("shebara"), chargerLogo("desertrock")])
+                 chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("thepig"), chargerLogo("exclusive"), chargerLogo("iconic"), chargerLogo("autograph"), chargerLogo("sofitel"), chargerLogo("holidayinnclub"), chargerLogo("grandhyatt"), chargerLogo("ibisstyles"), chargerLogo("ibisbudget"), chargerLogo("ibis"), chargerLogo("lemeridien"), chargerLogo("westin"), chargerLogo("hastings"), chargerLogo("wandareign"), chargerLogo("jumeirah"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace"), chargerLogo("shebara"), chargerLogo("desertrock")])
       .then(function (r) {
         donnees = r[0];
         donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
