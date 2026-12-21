@@ -839,7 +839,11 @@
   function ordreDesChaines() {
     function rang(m) {
       if (m === "independant") return 999;
-      var i = ORDRE_PAYS.indexOf((CHAINES[m].d || "").slice(0, 4));
+      var d = CHAINES[m].d || "";
+      var i = ORDRE_PAYS.indexOf(d.slice(0, 4));
+      /* Antonin, 21/12/2026 : les chaînes juste chinoises (Wanda) avant
+         celles de Hong Kong (🇨🇳🇭🇰). */
+      if (d === "🇨🇳") return i - 0.5;
       return i < 0 ? 900 : i;
     }
     return MARQUES.slice().sort(function (a, b) {
