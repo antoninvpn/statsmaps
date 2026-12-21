@@ -1927,6 +1927,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--wandareign { height: 22px; padding: 1px 3px; }
 .ligne-hotel__logo--jumeirah { height: 22px; padding: 8px 2px; }
 .ligne-hotel__logo--hotelf1 { height: 22px; padding: 7px 2px; }
+.ligne-hotel__logo--nihi { height: 22px; padding: 2px 3px; }
 .ligne-hotel__logo--ritzparis, .ligne-hotel__logo--ritzlondon, .ligne-hotel__logo--summerpalace { height: 22px; padding: 1px 0; }
 .ligne-hotel__logo--shebara, .ligne-hotel__logo--desertrock { height: 22px; padding: 9px 3px; }
 .ligne-hotel__logo--dorchester { flex-basis: 70px; width: 70px; padding: 0 2px; }
@@ -2002,6 +2003,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--wandareign { height: 36px; padding: 2px 3px; }
 .bulle-hotel__logo--jumeirah { height: 36px; padding: 13px 3px; }
 .bulle-hotel__logo--hotelf1 { height: 36px; padding: 12px 3px; }
+.bulle-hotel__logo--nihi { height: 36px; padding: 4px 3px; }
 .bulle-hotel__logo--ritzparis, .bulle-hotel__logo--ritzlondon, .bulle-hotel__logo--summerpalace { height: 36px; padding: 3px; }
 .bulle-hotel__logo--shebara, .bulle-hotel__logo--desertrock { height: 36px; padding: 15px 3px; }
 .bulle-hotel__logo--dorchester { width: 130px; flex-basis: 130px; padding: 8px 6px; }

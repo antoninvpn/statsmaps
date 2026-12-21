@@ -1,0 +1,24 @@
+{
+"source": "nihi.com (21/12/2026) : 2 hôtels ; positions des liens Google Maps du site ; e-mail de réservation commun. NIHI Sumba = l'ancien Nihiwatu (ouvert 1988, devenu NIHI ensuite) : pas d'année ; NIHI Rote ouvert en 2026.",
+"hotels": [
+{
+"n": "NIHI Sumba",
+"ville": "Sumba",
+"pays": "IDN",
+"lat": -9.7776308,
+"lon": 119.3762222,
+"url": "https://nihi.com/sumba/",
+"mail": "reservations@nihi.com"
+},
+{
+"n": "NIHI Rote & Hospitality Academy",
+"ville": "Rote",
+"pays": "IDN",
+"lat": -10.9374604,
+"lon": 122.8433056,
+"url": "https://nihi.com/rote/",
+"mail": "reservations@nihi.com",
+"a": 2026
+}
+]
+}
