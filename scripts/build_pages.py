@@ -1142,13 +1142,14 @@ def page_carte(langue, id_carte):
     # par PIB : » ; « Map of countries by GDP: »), comme le veut Antonin.
     # Le titre de l'onglet, lui, n'en a pas.
     h1 += langue["deux_points_fin"]
-    # Le titre partagé sur les réseaux sociaux n'a pas besoin du « | StatsMaps »
-    # final : le nom du site y est déjà affiché à part.
-    og_titre = titre.split(" | StatsMaps")[0]
-    # L'onglet, lui, ne garde que le titre de la carte et le nom du site :
+    # L'onglet ne garde que le titre de la carte et le nom du site :
     # « Carte des métros du monde | StatsMaps », sans la suite après le tiret
     # (demande d'Antonin, 16 décembre 2026).
-    titre = og_titre.split(" — ")[0] + " | StatsMaps"
+    titre = titre.split(" | StatsMaps")[0].split(" — ")[0] + " | StatsMaps"
+    # L'aperçu quand on partage le lien porte EXACTEMENT le titre de l'onglet,
+    # comme sur les pages de rubrique (Antonin, 22/12/2026 : « l'onglet, le haut
+    # du panneau et l'aperçu du lien, les mêmes à chaque fois »).
+    og_titre = titre
     description = carte.get("description") or \
         langue["modele_description"].format(texte=carte["texte"])
 
