@@ -1,0 +1,2405 @@
+{
+"source": "Liste officielle de Marriott (fichier marriott_properties_WI, 21/12/2026) : 253 fiches, position, e-mail, dates. Chine continentale : 24 hôtels à la position OpenStreetMap (le fichier Marriott mélange coordonnées chinoises GCJ-02 et WGS84), 6 absents d'OSM convertis de GCJ-02 en WGS84 ; Taïwan (Taoyuan, Yilan) rangé en TWN. Date d'ouverture après le 21/12/2026 = en construction avec l'année. Année seulement si l'hôtel a ouvert directement sous Westin (date d'ouverture ≈ année de construction ; 24/11/2005, date de reprise Starwood, ignorée). Gardés car rangés par Marriott sous Westin : Walt Disney World Swan, Rosh Olaya (Riyad). E-mails nominatifs ou internes (direction, ventes) retirés.",
+"hotels": [
+{
+"n": "The Westin Cairo Golf Resort & Spa, Katameya Dunes",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.003261,
+"lon": 31.52115,
+"url": "https://www.marriott.com/CAIWI",
+"mail": "Reservations.04091@westin.com",
+"a": 2016
+},
+{
+"n": "The Westin Turtle Bay Resort & Spa, Mauritius",
+"ville": "Turtle Bay",
+"pays": "MUS",
+"lat": -20.090465,
+"lon": 57.510473,
+"url": "https://www.marriott.com/MRUTB",
+"mail": "reservations@westinresortmauritius.com",
+"a": 2008
+},
+{
+"n": "The Westin Cape Town",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.915336,
+"lon": 18.425725,
+"url": "https://www.marriott.com/CPTWI",
+"mail": "wh.cptwi.info@marriott.com",
+"a": 2003
+},
+{
+"n": "The Westin Dhaka",
+"ville": "Dhaka",
+"pays": "BGD",
+"lat": 23.793189,
+"lon": 90.414612,
+"url": "https://www.marriott.com/DACWI",
+"mail": "reservations.dhaka@westin.com",
+"a": 2007
+},
+{
+"n": "The Westin Hefei",
+"ville": "Hefei",
+"pays": "CHN",
+"lat": 31.86078,
+"lon": 117.296316,
+"url": "https://www.marriott.com/HFEWI",
+"mail": "reservation.hefeibaohe@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Beijing Financial Street",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.916081,
+"lon": 116.353116,
+"url": "https://www.marriott.com/BJSFW",
+"mail": "reservation.beijing@westin.com",
+"a": 2006
+},
+{
+"n": "The Westin Chongqing Liberation Square",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.559847,
+"lon": 106.576379,
+"url": "https://www.marriott.com/CKGWI",
+"mail": "wh.ckgwi.reservation@westin.com",
+"a": 2014
+},
+{
+"n": "The Westin Fuzhou Minjiang",
+"ville": "Fuzhou",
+"pays": "CHN",
+"lat": 26.054376,
+"lon": 119.337677,
+"url": "https://www.marriott.com/FOCFI",
+"mail": "reservation.fuzhou@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Xiamen Xiang'an",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.557916,
+"lon": 118.200167,
+"url": "https://www.marriott.com/XMNXW",
+"mail": "cy.xmncx.gsm@marriott.com",
+"a": 2026
+},
+{
+"n": "The Westin Pazhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.098632,
+"lon": 113.358173,
+"url": "https://www.marriott.com/CANWI",
+"mail": "ServiceExpress.Pazhou@westin.com",
+"a": 2011
+},
+{
+"n": "The Westin Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.145831,
+"lon": 113.320798,
+"url": "https://www.marriott.com/CANGW",
+"mail": "GZ.Reservations@westin.com",
+"a": 2007
+},
+{
+"n": "The Westin Shenzhen Nanshan",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.540309,
+"lon": 113.971312,
+"url": "https://www.marriott.com/SZXWI",
+"mail": "reservation.shenzhen1@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Zhongshan Guzhen",
+"ville": "Zhongshan",
+"pays": "CHN",
+"lat": 22.603023,
+"lon": 113.198052,
+"url": "https://www.marriott.com/ZISWZ",
+"mail": "wh.ziswz.reservation@westinhotels.com"
+},
+{
+"n": "The Westin Haikou",
+"ville": "Haikou",
+"pays": "CHN",
+"lat": 20.049097,
+"lon": 110.317641,
+"url": "https://www.marriott.com/HAKWI",
+"mail": "westin.haikou@westin.com",
+"a": 2021
+},
+{
+"n": "The Westin Blue Bay Resort & Spa",
+"ville": "Lingshui",
+"pays": "CHN",
+"lat": 18.416532,
+"lon": 109.949585,
+"url": "https://www.marriott.com/SYXWI",
+"mail": "westin.bluebay@westin.com",
+"a": 2014
+},
+{
+"n": "The Westin Sanya Haitang Bay Resort",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.369948,
+"lon": 109.746754,
+"url": "https://www.marriott.com/SYXBW",
+"mail": "wh.syxbw.gsm@westin.com",
+"a": 2013
+},
+{
+"n": "The Westin Shimei Bay Resort",
+"ville": "Wanning",
+"pays": "CHN",
+"lat": 18.66833,
+"lon": 110.277753,
+"url": "https://www.marriott.com/SYXWS",
+"mail": "westin.shimeibay@westin.com",
+"a": 2016
+},
+{
+"n": "The Westin Wuhan Hanyang",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.561579,
+"lon": 114.200479,
+"url": "https://www.marriott.com/WUHWW",
+"mail": "wuhww.gsm@westin.com"
+},
+{
+"n": "The Westin Wuhan Wuchang",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.566928,
+"lon": 114.302664,
+"url": "https://www.marriott.com/WUHWI",
+"mail": "wuhanwuchang.westin@westin.com",
+"a": 2011
+},
+{
+"n": "The Westin Yichang",
+"ville": "Yichang",
+"pays": "CHN",
+"lat": 30.639661,
+"lon": 111.347604,
+"url": "https://www.marriott.com/YIHWI",
+"mail": "TheWestinYichang.Reservation@Marriott.com",
+"a": 2025
+},
+{
+"n": "The Westin Changsha",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.161781,
+"lon": 112.989629,
+"url": "https://www.marriott.com/CSXSW",
+"mail": "mhrs.csxsw.reservation@marriott.com"
+},
+{
+"n": "The Westin Nanjing Xuanwu Lake",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.074269,
+"lon": 118.777947,
+"url": "https://www.marriott.com/NKGWI",
+"mail": "nj.reservation@westinhotels.com",
+"a": 2011
+},
+{
+"n": "The Westin Nanjing Resort & Spa",
+"ville": "Nanjing",
+"pays": "CHN",
+"lat": 32.073352,
+"lon": 119.001187,
+"url": "https://www.marriott.com/NKGWN",
+"mail": "wh.nkgwn.serviceexpress@westin.com",
+"a": 2021
+},
+{
+"n": "The Westin Changbaishan Resort",
+"ville": "Changbaishan",
+"pays": "CHN",
+"lat": 42.098877,
+"lon": 127.503393,
+"url": "https://www.marriott.com/TNHWI",
+"mail": "westin.changbaishan@westin.com",
+"a": 2012
+},
+{
+"n": "The Westin Shenyang",
+"ville": "Shenyang",
+"pays": "CHN",
+"lat": 41.754402,
+"lon": 123.429855,
+"url": "https://www.marriott.com/SHEWI",
+"mail": "reservation.shewi@westin.com"
+},
+{
+"n": "The Westin Bund Center, Shanghai",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.234348,
+"lon": 121.482456,
+"url": "https://www.marriott.com/SHAWI",
+"mail": "rsvns-shanghai@westin.com",
+"a": 2002
+},
+{
+"n": "The Westin Qingdao West Coast",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 35.822499,
+"lon": 120.008615,
+"url": "https://www.marriott.com/TAOWQ",
+"mail": "WH.TAOWQ.GSM@westinhotels.com",
+"a": 2019
+},
+{
+"n": "The Westin Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.063365,
+"lon": 120.374743,
+"url": "https://www.marriott.com/TAOWI",
+"mail": "westin.qingdao@westin.com",
+"a": 2014
+},
+{
+"n": "The Westin Yantai",
+"ville": "Yantai",
+"pays": "CHN",
+"lat": 37.605631,
+"lon": 121.133622,
+"url": "https://www.marriott.com/YNTWI",
+"mail": "wh.yntwi.gsm@westin.com"
+},
+{
+"n": "The Westin Xi'an",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.216266,
+"lon": 108.957703,
+"url": "https://www.marriott.com/XIYWI",
+"mail": "westin.xian@westin.com",
+"a": 2012
+},
+{
+"n": "The Westin Tianjin",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.116305,
+"lon": 117.197858,
+"url": "https://www.marriott.com/TSNTW",
+"mail": "westin.tianjin@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Tashee Resort, Taoyuan",
+"ville": "Taoyuan",
+"pays": "TWN",
+"lat": 24.88178,
+"lon": 121.32667,
+"url": "https://www.marriott.com/TPETW",
+"mail": "westin.tashee@westin.com",
+"a": 2015
+},
+{
+"n": "The Westin Yilan Resort",
+"ville": "Yilan",
+"pays": "TWN",
+"lat": 24.755103,
+"lon": 121.714643,
+"url": "https://www.marriott.com/TPEYR",
+"mail": "westin@westinyilan.com",
+"a": 2017
+},
+{
+"n": "The Westin Ningbo",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.871096,
+"lon": 121.55295,
+"url": "https://www.marriott.com/NGBWI",
+"mail": "westin.ningbo@westinhotels.com",
+"a": 2012
+},
+{
+"n": "The Westin Wenzhou",
+"ville": "Wenzhou",
+"pays": "CHN",
+"lat": 28.001204,
+"lon": 120.660506,
+"url": "https://www.marriott.com/WNZWI",
+"mail": "reservation.wenzhou@Westin.com"
+},
+{
+"n": "The Westin Zhujiajian Resort, Zhoushan",
+"ville": "Zhoushan",
+"pays": "CHN",
+"lat": 29.878552,
+"lon": 122.407416,
+"url": "https://www.marriott.com/HSNWI",
+"mail": "westin.zhujiajian@westin.com",
+"a": 2014
+},
+{
+"n": "The Westin Bora Bora Resort & Spa",
+"ville": "Bora Bora",
+"pays": "PYF",
+"lat": -16.497144,
+"lon": -151.701828,
+"url": "https://www.marriott.com/BOBWI",
+"mail": "reservations2@westin.com"
+},
+{
+"n": "The Westin Bengaluru Airport",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.197867,
+"lon": 77.654729,
+"url": "https://www.marriott.com/BLRWA",
+"a": 2026
+},
+{
+"n": "The Westin Chennai Velachery",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 12.990512,
+"lon": 80.220002,
+"url": "https://www.marriott.com/MAAVW",
+"mail": "reservation.chennai1@westin.com",
+"a": 2013
+},
+{
+"n": "The Westin Goa",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.589027,
+"lon": 73.743379,
+"url": "https://www.marriott.com/GOIWI",
+"mail": "reservations.goa@westin.com",
+"a": 2021
+},
+{
+"n": "The Westin Gurgaon, New Delhi",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.477056,
+"lon": 77.070628,
+"url": "https://www.marriott.com/DELWI",
+"mail": "westin.gurgaon@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Hyderabad Mindspace",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.442267,
+"lon": 78.381846,
+"url": "https://www.marriott.com/HYDWI",
+"mail": "reservations.hyderabad@westin.com",
+"a": 2009
+},
+{
+"n": "The Westin Hyderabad Hitec City",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.437683,
+"lon": 78.382263,
+"url": "https://www.marriott.com/HYDWH",
+"a": 2023
+},
+{
+"n": "The Westin Jaipur Kant Kalwar Resort and Spa",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 27.170265,
+"lon": 75.952737,
+"url": "https://www.marriott.com/JAIWK",
+"mail": "reservations.jaipur@westin.com",
+"a": 2025
+},
+{
+"n": "The Westin Kolkata Rajarhat",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.592057,
+"lon": 88.474419,
+"url": "https://www.marriott.com/CCUWI",
+"mail": "Reservations.Kolkata1@westin.com",
+"a": 2017
+},
+{
+"n": "The Westin Mumbai Garden City",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.172425,
+"lon": 72.860443,
+"url": "https://www.marriott.com/BOMWI",
+"mail": "Reservations.Mumbaigardencity@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Mumbai Powai Lake",
+"ville": "Mumbai",
+"pays": "IND",
+"lat": 19.134456,
+"lon": 72.901289,
+"url": "https://www.marriott.com/BOMWW",
+"mail": "wstn.bomww.reservations@westin.com"
+},
+{
+"n": "The Westin Pune Koregaon Park",
+"ville": "Pune",
+"pays": "IND",
+"lat": 18.539513,
+"lon": 73.905973,
+"url": "https://www.marriott.com/PNQWI",
+"mail": "Reservation.Westinpune@westinhotels.com",
+"a": 2009
+},
+{
+"n": "The Westin Pushkar Resort & Spa",
+"ville": "Pushkar",
+"pays": "IND",
+"lat": 26.454034,
+"lon": 74.504299,
+"url": "https://www.marriott.com/JAIPU",
+"mail": "wh.jaipu.Reservations@marriott.com",
+"a": 2016
+},
+{
+"n": "The Westin Sohna Resort & Spa",
+"ville": "Sohna",
+"pays": "IND",
+"lat": 28.238521,
+"lon": 77.148314,
+"url": "https://www.marriott.com/DELSW",
+"mail": "westin.sohna@westin.com",
+"a": 2007
+},
+{
+"n": "The Westin Resort & Spa, Himalayas",
+"ville": "Tehri Garhwal",
+"pays": "IND",
+"lat": 30.161071,
+"lon": 78.298897,
+"url": "https://www.marriott.com/DEDWI",
+"mail": "wi.dedwi.reservations@westin.com",
+"a": 2023
+},
+{
+"n": "The Westin Nirup Island Resort & Spa",
+"ville": "Batam",
+"pays": "IDN",
+"lat": 1.1264,
+"lon": 103.8272,
+"url": "https://www.marriott.com/BTHNI",
+"mail": "bthni.reservations@westin.com",
+"a": 2025
+},
+{
+"n": "The Westin Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.224436,
+"lon": 106.833715,
+"url": "https://www.marriott.com/JKTWI",
+"mail": "reservations.jakarta@westin.com",
+"a": 2016
+},
+{
+"n": "The Westin Resort Nusa Dua, Bali",
+"ville": "Nusa Dua",
+"pays": "IDN",
+"lat": -8.795935,
+"lon": 115.23051,
+"url": "https://www.marriott.com/DPSWI",
+"mail": "reservation.00035@westin.com"
+},
+{
+"n": "The Westin Surabaya",
+"ville": "Surabaya",
+"pays": "IDN",
+"lat": -7.28917,
+"lon": 112.675985,
+"url": "https://www.marriott.com/SUBWI",
+"mail": "wi.subwi.reservation@westin.com"
+},
+{
+"n": "The Westin Resort & Spa Ubud, Bali",
+"ville": "Ubud",
+"pays": "IDN",
+"lat": -8.546546,
+"lon": 115.252301,
+"url": "https://www.marriott.com/DPSWR",
+"mail": "resv.dpswr@westin.com",
+"a": 2019
+},
+{
+"n": "The Westin Miyako Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 35.008839,
+"lon": 135.787969,
+"url": "https://www.marriott.com/UKYWI",
+"mail": "reservation.kyoto@miyakohotels.ne.jp"
+},
+{
+"n": "The Westin Osaka",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.704617,
+"lon": 135.489698,
+"url": "https://www.marriott.com/OSAWI",
+"mail": "information@westinosaka.com"
+},
+{
+"n": "The Westin Rusutsu Resort",
+"ville": "Rusutsu",
+"pays": "JPN",
+"lat": 42.747761,
+"lon": 140.905377,
+"url": "https://www.marriott.com/CTSWI",
+"mail": "Westin.Rusutsu@westin.com"
+},
+{
+"n": "The Westin Sendai",
+"ville": "Sendai",
+"pays": "JPN",
+"lat": 38.256532,
+"lon": 140.876162,
+"url": "https://www.marriott.com/SDJWI",
+"mail": "info@westin-sendai.com",
+"a": 2010
+},
+{
+"n": "The Westin Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.641516,
+"lon": 139.715356,
+"url": "https://www.marriott.com/TYOWI",
+"mail": "tyowi.Concierge@westin.com",
+"a": 1994
+},
+{
+"n": "The Westin Yokohama",
+"ville": "Yokohama",
+"pays": "JPN",
+"lat": 35.457417,
+"lon": 139.627528,
+"url": "https://www.marriott.com/TYOWY",
+"mail": "wh.tyowy.ays@marriott.com",
+"a": 2022
+},
+{
+"n": "The Westin Desaru Coast Resort",
+"ville": "Bandar Penawar",
+"pays": "MYS",
+"lat": 1.542026,
+"lon": 104.264715,
+"url": "https://www.marriott.com/JHBWI",
+"mail": "sales.desaru@westin.com",
+"a": 2019
+},
+{
+"n": "The Westin Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.147849,
+"lon": 101.714536,
+"url": "https://www.marriott.com/KULWI",
+"mail": "Westin.Kualalumpur@westin.com",
+"a": 2003
+},
+{
+"n": "The Westin Langkawi Resort & Spa",
+"ville": "Langkawi",
+"pays": "MYS",
+"lat": 6.300108,
+"lon": 99.855397,
+"url": "https://www.marriott.com/LGKWI",
+"mail": "westin.langkawi@westin.com",
+"a": 1995
+},
+{
+"n": "The Westin Maldives Miriandhoo Resort",
+"ville": "Baa Atoll",
+"pays": "MDV",
+"lat": 5.0638,
+"lon": 73.029739,
+"url": "https://www.marriott.com/MLEWI",
+"mail": "mlewi.reservation@westinhotels.com",
+"a": 2018
+},
+{
+"n": "The Westin Manila",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.58052,
+"lon": 121.058713,
+"url": "https://www.marriott.com/MNLWP",
+"mail": "westinmanila@westin.com"
+},
+{
+"n": "The Westin Singapore",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.278295,
+"lon": 103.850662,
+"url": "https://www.marriott.com/SINWI",
+"a": 2013
+},
+{
+"n": "The Westin Josun Busan",
+"ville": "Busan",
+"pays": "KOR",
+"lat": 35.156074,
+"lon": 129.154029,
+"url": "https://www.marriott.com/PUSWI",
+"mail": "reservation@westinjosun.com"
+},
+{
+"n": "The Westin Josun Seoul",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.564548,
+"lon": 126.97998,
+"url": "https://www.marriott.com/SELWI",
+"mail": "email@westinchosun.co.kr"
+},
+{
+"n": "The Westin Seoul Parnas",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.512845,
+"lon": 127.057251,
+"url": "https://www.marriott.com/SELWG",
+"mail": "westinseoul@parnas.co.kr"
+},
+{
+"n": "The Westin Grande Sukhumvit, Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.738161,
+"lon": 100.559479,
+"url": "https://www.marriott.com/BKKWI",
+"mail": "bangkok@westin.com"
+},
+{
+"n": "The Westin Siray Bay Resort & Spa, Phuket",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.873202,
+"lon": 98.42838,
+"url": "https://www.marriott.com/HKTWI",
+"mail": "wh.hktwi.reservations@marriott.com",
+"a": 2010
+},
+{
+"n": "The Westin Resort & Spa Cam Ranh",
+"ville": "Cam Lam",
+"pays": "VNM",
+"lat": 12.032869,
+"lon": 109.212667,
+"url": "https://www.marriott.com/CXRWI",
+"mail": "cxrwi.reservations@westin.com"
+},
+{
+"n": "The Westin Perth",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.955678,
+"lon": 115.864021,
+"url": "https://www.marriott.com/PERWI",
+"mail": "westin.perth@westin.com",
+"a": 2018
+},
+{
+"n": "The Westin Brisbane",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.471464,
+"lon": 153.028425,
+"url": "https://www.marriott.com/BNEWI",
+"mail": "westin.brisbane@westin.com",
+"a": 2018
+},
+{
+"n": "The Westin Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.815556,
+"lon": 144.96725,
+"url": "https://www.marriott.com/MELWI",
+"mail": "westin.melbourne@westin.com",
+"a": 2000
+},
+{
+"n": "The Westin Resort Guam",
+"ville": "Tumon",
+"pays": "GUM",
+"lat": 13.518181,
+"lon": 144.806641,
+"url": "https://www.marriott.com/GUMWI",
+"mail": "westin@westinguam.com"
+},
+{
+"n": "The Westin Grand Cayman Seven Mile Beach Resort & Spa",
+"ville": "Grand Cayman",
+"pays": "CYM",
+"lat": 19.339254,
+"lon": -81.381065,
+"url": "https://www.marriott.com/GCMMI",
+"mail": "info@westin-cayman.com",
+"a": 1995
+},
+{
+"n": "The Westin Reserva Conchal, an All-Inclusive Golf Resort & Spa",
+"ville": "Guanacaste",
+"pays": "CRI",
+"lat": 10.400027,
+"lon": -85.802836,
+"url": "https://www.marriott.com/LIRWI",
+"mail": "TheWestinPlayaConchalResortAndSpa@westin.com"
+},
+{
+"n": "The Westin Puntacana Resort",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.540693,
+"lon": -68.354455,
+"url": "https://www.marriott.com/PUJWI",
+"mail": "reservations@puntacana.com",
+"a": 2013
+},
+{
+"n": "The Westin Camino Real, Guatemala",
+"ville": "Guatemala City",
+"pays": "GTM",
+"lat": 14.598148,
+"lon": -90.515982,
+"url": "https://www.marriott.com/GUAWI",
+"mail": "reservaciones@caminoreal.com.gt"
+},
+{
+"n": "The Westin Santa Fe, Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.366094,
+"lon": -99.258857,
+"url": "https://www.marriott.com/MEXWS",
+"mail": "santafe.reservaciones@westin.com",
+"a": 2010
+},
+{
+"n": "The Westin Guadalajara",
+"ville": "Guadalajara",
+"pays": "MEX",
+"lat": 20.653286,
+"lon": -103.389341,
+"url": "https://www.marriott.com/GDLWI",
+"mail": "Reservaciones.gdl@westin.com",
+"a": 2011
+},
+{
+"n": "The Westin Playa Vallarta, an All-Inclusive Resort",
+"ville": "Puerto Vallarta",
+"pays": "MEX",
+"lat": 20.658476,
+"lon": -105.249356,
+"url": "https://www.marriott.com/PVRWA",
+"mail": "reservations.01090@westin.com"
+},
+{
+"n": "The Westin Monterrey Valle",
+"ville": "San Pedro Garza García",
+"pays": "MEX",
+"lat": 25.658994,
+"lon": -100.356031,
+"url": "https://www.marriott.com/MTYWI",
+"mail": "recepcion.mtywi@fibrainn.mx"
+},
+{
+"n": "The Westin Cancun Resort & Spa",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.04,
+"lon": -86.782222,
+"url": "https://www.marriott.com/CUNWA"
+},
+{
+"n": "The Westin Cozumel",
+"ville": "San Miguel de Cozumel",
+"pays": "MEX",
+"lat": 20.547698,
+"lon": -86.928159,
+"url": "https://www.marriott.com/CZMWI",
+"mail": "reservas01@westincozumel.com",
+"a": 2017
+},
+{
+"n": "The Westin Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 9.01064,
+"lon": -79.475162,
+"url": "https://www.marriott.com/PTYWI",
+"mail": "contact@westinpanama.com",
+"a": 2013
+},
+{
+"n": "The Westin Playa Bonita Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.898958,
+"lon": -79.576139,
+"url": "https://www.marriott.com/PTYBW",
+"mail": "service.express@westinplayabonita.com",
+"a": 2011
+},
+{
+"n": "The Westin St. Thomas Beach Resort & Spa",
+"ville": "St Thomas",
+"pays": "VIR",
+"lat": 18.32075,
+"lon": -64.92206,
+"url": "https://www.marriott.com/STTWI",
+"mail": "reservations@frenchmansreef.co"
+},
+{
+"n": "The Westin Zagreb",
+"ville": "Zagreb",
+"pays": "HRV",
+"lat": 45.806666,
+"lon": 15.966457,
+"url": "https://www.marriott.com/ZAGWI",
+"mail": "Westin.zagreb@westinzagreb.com"
+},
+{
+"n": "The Westin Grand Berlin",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.51661,
+"lon": 13.38879,
+"url": "https://www.marriott.com/BERWI",
+"mail": "info@westin-berlin.com"
+},
+{
+"n": "The Westin Grand Frankfurt",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.1156,
+"lon": 8.6876,
+"url": "https://www.marriott.com/FRAWI",
+"mail": "fo.westinfrankfurt@arabella.com"
+},
+{
+"n": "The Westin Hamburg Elbphilharmonie",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.541378,
+"lon": 9.984298,
+"url": "https://www.marriott.com/HAMWI",
+"mail": "info.westinhamburg@arabella.com"
+},
+{
+"n": "The Westin Leipzig",
+"ville": "Leipzig",
+"pays": "DEU",
+"lat": 51.344974,
+"lon": 12.375875,
+"url": "https://www.marriott.com/LEJWI",
+"mail": "info@westin-leipzig.com"
+},
+{
+"n": "The Westin Grand Munich",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.15218,
+"lon": 11.617784,
+"url": "https://www.marriott.com/MUCWI",
+"mail": "info.westinmunich@arabella.com"
+},
+{
+"n": "The Westin Resort, Costa Navarino",
+"ville": "Costa Navarino",
+"pays": "GRC",
+"lat": 36.996042,
+"lon": 21.650797,
+"url": "https://www.marriott.com/KLXWI",
+"mail": "info.navarino@costanavarino.com",
+"a": 2010
+},
+{
+"n": "The Westin Palace, Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.478617,
+"lon": 9.199253,
+"url": "https://www.marriott.com/MILWI",
+"mail": "westin.palacemilan@marriott.com"
+},
+{
+"n": "The Westin Excelsior, Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.907634,
+"lon": 12.489758,
+"url": "https://www.marriott.com/ROMWI",
+"mail": "excelsiorrome@westin.com"
+},
+{
+"n": "The Westin Dragonara Resort, Malta",
+"ville": "St. Julian's",
+"pays": "MLT",
+"lat": 35.925652,
+"lon": 14.492072,
+"url": "https://www.marriott.com/MLAWI",
+"mail": "westin.dragonara@westin.com",
+"a": 1998
+},
+{
+"n": "The Westin Warsaw",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.235381,
+"lon": 20.996915,
+"url": "https://www.marriott.com/WAWWI",
+"mail": "reservation.waw@westin.com",
+"a": 2003
+},
+{
+"n": "The Westin Salgados Beach Resort, Algarve",
+"ville": "Albufeira",
+"pays": "PRT",
+"lat": 37.089149,
+"lon": -8.322548,
+"url": "https://www.marriott.com/FAOAA",
+"mail": "reception@westinsalgadosalgarve.com"
+},
+{
+"n": "The Westin Madrid Cuzco",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.45899,
+"lon": -3.69072,
+"url": "https://www.marriott.com/MADCZ",
+"mail": "Reception.cuzco@westinmadridcuzco.com"
+},
+{
+"n": "The Westin La Quinta Golf Resort & Spa, Benahavis, Marbella",
+"ville": "Marbella",
+"pays": "ESP",
+"lat": 36.513043,
+"lon": -4.99438,
+"url": "https://www.marriott.com/AGPWI",
+"mail": "frontdesk@westinlaquinta.com"
+},
+{
+"n": "The Westin Valencia",
+"ville": "Valencia",
+"pays": "ESP",
+"lat": 39.47287,
+"lon": -0.36132,
+"url": "https://www.marriott.com/VLCWI",
+"mail": "reservations@westinvalencia.com"
+},
+{
+"n": "The Westin Istanbul Nisantasi",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.051652,
+"lon": 28.987825,
+"url": "https://www.marriott.com/ISTNW",
+"mail": "info@westinnisantasi.com",
+"a": 2022
+},
+{
+"n": "The Westin London City",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51097,
+"lon": -0.095245,
+"url": "https://www.marriott.com/LONWI",
+"mail": "reservations@westinlondon.com",
+"a": 2021
+},
+{
+"n": "The Westin City Centre Bahrain",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.23233,
+"lon": 50.55261,
+"url": "https://www.marriott.com/BAHWI",
+"mail": "Reservations.Bahrain@marriott.com",
+"a": 2014
+},
+{
+"n": "The Westin Saraya Aqaba Resort & Spa",
+"ville": "Aqaba",
+"pays": "JOR",
+"lat": 29.536034,
+"lon": 34.995639,
+"url": "https://www.marriott.com/AQJWI",
+"mail": "info.TheWestinSarayaAqaba@westin.com",
+"a": 2024
+},
+{
+"n": "The Westin Doha Hotel & Spa",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.27604,
+"lon": 51.51313,
+"url": "https://www.marriott.com/DOHWI",
+"mail": "reservations.doha@westin.com",
+"a": 2016
+},
+{
+"n": "Rosh Olaya",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.700361,
+"lon": 46.679959,
+"url": "https://www.marriott.com/RUHOW"
+},
+{
+"n": "The Westin Dubai Mina Seyahi Beach Resort & Marina",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.093013,
+"lon": 55.148838,
+"url": "https://www.marriott.com/DXBMB",
+"mail": "03034.serviceexpress@westin.com",
+"a": 2008
+},
+{
+"n": "The Westin Calgary",
+"ville": "Calgary",
+"pays": "CAN",
+"lat": 51.0496,
+"lon": -114.0689,
+"url": "https://www.marriott.com/YYCWI",
+"mail": "calga.express@westin.com"
+},
+{
+"n": "The Westin Calgary Airport",
+"ville": "Calgary",
+"pays": "CAN",
+"lat": 51.137467,
+"lon": -114.034572,
+"url": "https://www.marriott.com/YYCWA",
+"mail": "serviceexpress@westincalgaryairport.com",
+"a": 2019
+},
+{
+"n": "The Westin Edmonton",
+"ville": "Edmonton",
+"pays": "CAN",
+"lat": 53.5422,
+"lon": -113.4903,
+"url": "https://www.marriott.com/YEGWI",
+"mail": "YEGWIGSMs@marriott.com"
+},
+{
+"n": "The Westin Wall Centre, Vancouver Airport",
+"ville": "Richmond",
+"pays": "CAN",
+"lat": 49.190748,
+"lon": -123.133628,
+"url": "https://www.marriott.com/YVRWC",
+"mail": "westinres@wallcentre.com",
+"a": 2010
+},
+{
+"n": "The Westin Bayshore, Vancouver",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.29299,
+"lon": -123.129255,
+"url": "https://www.marriott.com/YVRWI",
+"mail": "bayshore@westin.com"
+},
+{
+"n": "The Westin Bear Mountain Golf Resort & Spa, Victoria",
+"ville": "Victoria",
+"pays": "CAN",
+"lat": 48.477056,
+"lon": -123.53129,
+"url": "https://www.marriott.com/YYJWI",
+"mail": "reception@westinbearmountain.com"
+},
+{
+"n": "The Westin Resort & Spa, Whistler",
+"ville": "Whistler",
+"pays": "CAN",
+"lat": 50.112285,
+"lon": -122.956431,
+"url": "https://www.marriott.com/YSEWI",
+"mail": "reservations@westinwhistler.com",
+"a": 2000
+},
+{
+"n": "The Westin Nova Scotian",
+"ville": "Halifax",
+"pays": "CAN",
+"lat": 44.6398,
+"lon": -63.569,
+"url": "https://www.marriott.com/YHZWI",
+"mail": "service.express@thewestinnovascotian.com"
+},
+{
+"n": "The Westin Trillium House, Blue Mountain",
+"ville": "Blue Mountains",
+"pays": "CAN",
+"lat": 44.501832,
+"lon": -80.310074,
+"url": "https://www.marriott.com/YYZTH",
+"mail": "info@westinbluemountain.com",
+"a": 2005
+},
+{
+"n": "The Westin Ottawa",
+"ville": "Ottawa",
+"pays": "CAN",
+"lat": 45.4245,
+"lon": -75.6922,
+"url": "https://www.marriott.com/YOWWI",
+"mail": "ottawa@westin.com"
+},
+{
+"n": "The Westin Harbour Castle, Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.641,
+"lon": -79.3769,
+"url": "https://www.marriott.com/YYZWI",
+"mail": "harca@westin.com"
+},
+{
+"n": "The Westin Toronto Airport",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.68703,
+"lon": -79.598302,
+"url": "https://www.marriott.com/YYZBW",
+"mail": "yyzbw.fo@eastonsgroup.com"
+},
+{
+"n": "Le Westin Tremblant",
+"ville": "Mont-Tremblant",
+"pays": "CAN",
+"lat": 46.212437,
+"lon": -74.58658,
+"url": "https://www.marriott.com/YMYWI",
+"mail": "info@tremblantwestin.com",
+"a": 2000
+},
+{
+"n": "Le Westin Montreal",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.503231,
+"lon": -73.560344,
+"url": "https://www.marriott.com/YULLE",
+"mail": "info@westinmontreal.com",
+"a": 2009
+},
+{
+"n": "The Westin Birmingham",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 33.525959,
+"lon": -86.808343,
+"url": "https://www.marriott.com/BHMWI",
+"mail": "BHMWI-FrontOffice@marroitt.com",
+"a": 2013
+},
+{
+"n": "The Westin Huntsville",
+"ville": "Huntsville",
+"pays": "USA",
+"lat": 34.718713,
+"lon": -86.671979,
+"url": "https://www.marriott.com/HSVWI",
+"mail": "renew@westinhuntsville.com",
+"a": 2008
+},
+{
+"n": "The Westin Phoenix Downtown",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.451762,
+"lon": -112.073655,
+"url": "https://www.marriott.com/PHXIW",
+"mail": "westinphoenixdowntown@westin.com",
+"a": 2011
+},
+{
+"n": "The Westin Kierland Resort & Spa",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.623036,
+"lon": -111.933947,
+"url": "https://www.marriott.com/PHXWS",
+"mail": "info@kierlandresort.com",
+"a": 2002
+},
+{
+"n": "The Westin Tempe",
+"ville": "Tempe",
+"pays": "USA",
+"lat": 33.42319,
+"lon": -111.939266,
+"url": "https://www.marriott.com/PHXWT",
+"a": 2021
+},
+{
+"n": "The Westin La Paloma Resort & Spa",
+"ville": "Tucson",
+"pays": "USA",
+"lat": 32.312452,
+"lon": -110.912955,
+"url": "https://www.marriott.com/TUSWI",
+"mail": "01001@westinlapaloma.com"
+},
+{
+"n": "The Westin Anaheim Resort",
+"ville": "Anaheim",
+"pays": "USA",
+"lat": 33.802117,
+"lon": -117.922581,
+"url": "https://www.marriott.com/SNAWA",
+"mail": "reservations@westinanaheim.com",
+"a": 2021
+},
+{
+"n": "The Westin Carlsbad Resort & Spa",
+"ville": "Carlsbad",
+"pays": "USA",
+"lat": 33.131248,
+"lon": -117.309509,
+"url": "https://www.marriott.com/SANWC",
+"mail": "info@westincarlsbad.com",
+"a": 2018
+},
+{
+"n": "The Westin South Coast Plaza, Costa Mesa",
+"ville": "Costa Mesa",
+"pays": "USA",
+"lat": 33.6912,
+"lon": -117.884173,
+"url": "https://www.marriott.com/SNAWI",
+"mail": "SNAWIGuestRelations@marriott.com"
+},
+{
+"n": "The Westin Long Beach",
+"ville": "Long Beach",
+"pays": "USA",
+"lat": 33.767075,
+"lon": -118.188895,
+"url": "https://www.marriott.com/LGBWI",
+"mail": "westinlongbeach@westinlb.com",
+"a": 1989
+},
+{
+"n": "The Westin Bonaventure Hotel & Suites, Los Angeles",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.0529,
+"lon": -118.2565,
+"url": "https://www.marriott.com/LAXBW",
+"mail": "labon@westinbonaventure.com"
+},
+{
+"n": "The Westin Los Angeles Airport",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 33.945237,
+"lon": -118.374051,
+"url": "https://www.marriott.com/LAXWI",
+"mail": "WestinLAX.Promotions@westin.com"
+},
+{
+"n": "The Westin Monache Resort, Mammoth",
+"ville": "Mammoth Lakes",
+"pays": "USA",
+"lat": 37.649161,
+"lon": -118.986901,
+"url": "https://www.marriott.com/MMHWI",
+"mail": "mail@westinmammoth.com",
+"a": 2007
+},
+{
+"n": "The Westin San Francisco Airport",
+"ville": "Millbrae",
+"pays": "USA",
+"lat": 37.604796,
+"lon": -122.37661,
+"url": "https://www.marriott.com/SFOWI",
+"mail": "sfo.info@westinsfoairport.com"
+},
+{
+"n": "The Westin Verasa Napa",
+"ville": "Napa",
+"pays": "USA",
+"lat": 38.304342,
+"lon": -122.283711,
+"url": "https://www.marriott.com/SFONW",
+"mail": "info@westinnapa.com",
+"a": 2008
+},
+{
+"n": "The Westin Palo Alto",
+"ville": "Palo Alto",
+"pays": "USA",
+"lat": 37.440045,
+"lon": -122.162921,
+"url": "https://www.marriott.com/SJCWP",
+"mail": "frontofficewestinpaloalto@pahotel.com",
+"a": 2000
+},
+{
+"n": "The Westin Pasadena",
+"ville": "Pasadena",
+"pays": "USA",
+"lat": 34.149337,
+"lon": -118.141634,
+"url": "https://www.marriott.com/LAXPW",
+"mail": "pasadena@westinpasadena.com"
+},
+{
+"n": "The Westin Rancho Mirage Golf Resort & Spa",
+"ville": "Rancho Mirage",
+"pays": "USA",
+"lat": 33.80152,
+"lon": -116.416991,
+"url": "https://www.marriott.com/PSPWI",
+"mail": "timothy.lusher@westinranchomirage.com"
+},
+{
+"n": "The Westin Sacramento Hotel & Marina",
+"ville": "Sacramento",
+"pays": "USA",
+"lat": 38.534109,
+"lon": -121.517705,
+"url": "https://www.marriott.com/SACWS",
+"mail": "danielle.price@hhmhotels.com"
+},
+{
+"n": "The Westin San Diego Bayview",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.7157,
+"lon": -117.166499,
+"url": "https://www.marriott.com/SANWS"
+},
+{
+"n": "The Westin San Diego Gaslamp Quarter",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.71478,
+"lon": -117.1632,
+"url": "https://www.marriott.com/SANWI",
+"mail": "westingaslamp@marriott.com"
+},
+{
+"n": "The Westin St. Francis San Francisco on Union Square",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.7878,
+"lon": -122.408826,
+"url": "https://www.marriott.com/SFOUW",
+"mail": "Stfra@westin.com",
+"a": 1904
+},
+{
+"n": "The Westin San Jose",
+"ville": "San Jose",
+"pays": "USA",
+"lat": 37.330906,
+"lon": -121.887672,
+"url": "https://www.marriott.com/SJCWI",
+"mail": "reservations@westinsanjose.com"
+},
+{
+"n": "The Westin Riverfront Resort & Spa, Avon, Vail Valley",
+"ville": "Avon",
+"pays": "USA",
+"lat": 39.633456,
+"lon": -106.524467,
+"url": "https://www.marriott.com/EGEAV",
+"mail": "information@westinriverfront.com",
+"a": 2008
+},
+{
+"n": "The Westin Denver International Airport",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.847611,
+"lon": -104.674127,
+"url": "https://www.marriott.com/DENAW",
+"mail": "westindenverairport@westin.com",
+"a": 2015
+},
+{
+"n": "The Westin Denver Downtown",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.749088,
+"lon": -104.99565,
+"url": "https://www.marriott.com/DENWI",
+"mail": "westindenverdowntown@westin.com"
+},
+{
+"n": "The Westin Westminster",
+"ville": "Westminster",
+"pays": "USA",
+"lat": 39.88947,
+"lon": -105.067294,
+"url": "https://www.marriott.com/DENWW",
+"a": 2000
+},
+{
+"n": "The Westin Washington, D.C. City Center",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.905699,
+"lon": -77.032998,
+"url": "https://www.marriott.com/WASCW",
+"mail": "gm1851@columbiasussex.com"
+},
+{
+"n": "The Westin DC Downtown",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.901743,
+"lon": -77.023891,
+"url": "https://www.marriott.com/WASWC"
+},
+{
+"n": "The Westin Georgetown, Washington D.C.",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.905056,
+"lon": -77.050767,
+"url": "https://www.marriott.com/WASTW",
+"mail": "StayWellGeorgetown@westin.com"
+},
+{
+"n": "The Westin Wilmington",
+"ville": "Wilmington",
+"pays": "USA",
+"lat": 39.73248,
+"lon": -75.563568,
+"url": "https://www.marriott.com/ILGWI",
+"mail": "westin@westinwilmington.com",
+"a": 2014
+},
+{
+"n": "The Westin Cape Coral Resort at Marina Village",
+"ville": "Cape Coral",
+"pays": "USA",
+"lat": 26.53932,
+"lon": -81.9978,
+"url": "https://www.marriott.com/RSWWI",
+"mail": "CapeCoral.Reservations@Westin.com"
+},
+{
+"n": "The Westin Cocoa Beach Resort & Spa",
+"ville": "Cocoa Beach",
+"pays": "USA",
+"lat": 28.333611,
+"lon": -80.608611,
+"url": "https://www.marriott.com/MLBCW",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "The Westin Fort Lauderdale Beach Resort",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.126246,
+"lon": -80.103703,
+"url": "https://www.marriott.com/FLLLW",
+"mail": "reservations@westinftlauderdalebeach.com"
+},
+{
+"n": "The Westin Fort Lauderdale",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.203813,
+"lon": -80.137776,
+"url": "https://www.marriott.com/FLLWI",
+"mail": "guestservices@westinfortlauderdale.com",
+"a": 1985
+},
+{
+"n": "Walt Disney World Swan",
+"ville": "Lake Buena Vista",
+"pays": "USA",
+"lat": 28.364888,
+"lon": -81.559927,
+"url": "https://www.marriott.com/MCODW",
+"mail": "info@swandolphin.com"
+},
+{
+"n": "The Westin Lake Mary, Orlando North",
+"ville": "Lake Mary",
+"pays": "USA",
+"lat": 28.788049,
+"lon": -81.358714,
+"url": "https://www.marriott.com/MCOWL",
+"mail": "sales@westinlakemary.com",
+"a": 2009
+},
+{
+"n": "The Westin Sarasota",
+"ville": "Sarasota",
+"pays": "USA",
+"lat": 27.336879,
+"lon": -82.547445,
+"url": "https://www.marriott.com/SRQWI",
+"a": 2017
+},
+{
+"n": "Westin Tampa Downtown Waterside",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.937466,
+"lon": -82.453541,
+"url": "https://www.marriott.com/TPAWH",
+"mail": "ExecutiveTeam@westintampawaterside.com"
+},
+{
+"n": "The Westin Tampa Bay",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.968593,
+"lon": -82.565732,
+"url": "https://www.marriott.com/TPAWI",
+"a": 2009
+},
+{
+"n": "The Westin Atlanta Perimeter North",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.915278,
+"lon": -84.352912,
+"url": "https://www.marriott.com/ATLPN",
+"mail": "info@westinatlnorth.com",
+"a": 1987
+},
+{
+"n": "The Westin Buckhead Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.848763,
+"lon": -84.364849,
+"url": "https://www.marriott.com/ATLWB",
+"mail": "frontoffice@westinbuckheadatlanta.com"
+},
+{
+"n": "The Westin Peachtree Plaza, Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.759673,
+"lon": -84.38831,
+"url": "https://www.marriott.com/ATLPL",
+"mail": "westinpeachgm@westinhotels.com",
+"a": 1976
+},
+{
+"n": "The Westin Atlanta Airport",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.625665,
+"lon": -84.458171,
+"url": "https://www.marriott.com/ATLWI",
+"mail": "ressupport@westinatlantaairport.com"
+},
+{
+"n": "The Westin Atlanta Gwinnett",
+"ville": "Duluth",
+"pays": "USA",
+"lat": 33.990563,
+"lon": -84.093052,
+"url": "https://www.marriott.com/ATLWU",
+"mail": "Westin.AtlantaGwinnett@concordhotels.com",
+"a": 2024
+},
+{
+"n": "The Westin Jekyll Island Beach Resort",
+"ville": "Jekyll Island",
+"pays": "USA",
+"lat": 31.046366,
+"lon": -81.411041,
+"url": "https://www.marriott.com/BQKWI",
+"mail": "guestservices@westinjekyllisland.com",
+"a": 2015
+},
+{
+"n": "The Westin Savannah Harbor Golf Resort & Spa",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.083212,
+"lon": -81.086427,
+"url": "https://www.marriott.com/SAVWI",
+"a": 1999
+},
+{
+"n": "Moana Surfrider, A Westin Resort & Spa, Waikiki Beach",
+"ville": "Honolulu",
+"pays": "USA",
+"lat": 21.276454,
+"lon": -157.826642,
+"url": "https://www.marriott.com/HNLWI",
+"mail": "res374.moanasurfrider@marriott.com"
+},
+{
+"n": "The Westin Hapuna Beach Resort",
+"ville": "Kohala Coast",
+"pays": "USA",
+"lat": 19.994437,
+"lon": -155.824429,
+"url": "https://www.marriott.com/KOAWI",
+"mail": "hams-hapuna@westinhapunabeach.com"
+},
+{
+"n": "The Westin Maui Resort & Spa, Ka'anapali",
+"ville": "Maui",
+"pays": "USA",
+"lat": 20.919752,
+"lon": -156.697197,
+"url": "https://www.marriott.com/HNMWI",
+"mail": "concierge@westinmauiconcierge.com"
+},
+{
+"n": "The Westin Chicago River North",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.887941,
+"lon": -87.629683,
+"url": "https://www.marriott.com/CHINO",
+"mail": "WCRN.Info@westin.com"
+},
+{
+"n": "The Westin Michigan Avenue Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.899479,
+"lon": -87.624132,
+"url": "https://www.marriott.com/CHIWI",
+"mail": "CHIWIFrontOffice@marriott.com"
+},
+{
+"n": "The Westin Chicago Northwest",
+"ville": "Itasca",
+"pays": "USA",
+"lat": 41.987,
+"lon": -88.021295,
+"url": "https://www.marriott.com/CHIWN"
+},
+{
+"n": "The Westin Chicago Lombard",
+"ville": "Lombard",
+"pays": "USA",
+"lat": 41.841983,
+"lon": -88.002854,
+"url": "https://www.marriott.com/CHILY",
+"a": 2007
+},
+{
+"n": "The Westin O'Hare",
+"ville": "Rosemont",
+"pays": "USA",
+"lat": 41.988819,
+"lon": -87.86036,
+"url": "https://www.marriott.com/CHIWA",
+"mail": "chiwa.frontoffice@marriott.com"
+},
+{
+"n": "The Westin Chicago North Shore",
+"ville": "Wheeling",
+"pays": "USA",
+"lat": 42.148923,
+"lon": -87.912599,
+"url": "https://www.marriott.com/CHIOW",
+"mail": "westinchicago.serviceexpress@westinnorthshore.com",
+"a": 2006
+},
+{
+"n": "The Westin Indianapolis",
+"ville": "Indianapolis",
+"pays": "USA",
+"lat": 39.766606,
+"lon": -86.163132,
+"url": "https://www.marriott.com/INDWI",
+"mail": "india@westinindianapolis.com"
+},
+{
+"n": "The Westin New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.9518,
+"lon": -90.06485,
+"url": "https://www.marriott.com/MSYWI",
+"mail": "reservations@westinneworleans.com"
+},
+{
+"n": "The Westin Copley Place, Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.348427,
+"lon": -71.077457,
+"url": "https://www.marriott.com/BOSWI",
+"a": 1983
+},
+{
+"n": "The Westin Boston Seaport District",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.346665,
+"lon": -71.042812,
+"url": "https://www.marriott.com/BOSOW",
+"mail": "FrontDesk@WestinBostonSeaport.com",
+"a": 2006
+},
+{
+"n": "The Westin Waltham Boston",
+"ville": "Waltham",
+"pays": "USA",
+"lat": 42.396114,
+"lon": -71.259666,
+"url": "https://www.marriott.com/BOSWW",
+"mail": "GMWestinWaltham@westin.com"
+},
+{
+"n": "The Westin Annapolis",
+"ville": "Annapolis",
+"pays": "USA",
+"lat": 38.976675,
+"lon": -76.504417,
+"url": "https://www.marriott.com/BWIWA",
+"mail": "gm@westinannapolis.com",
+"a": 2007
+},
+{
+"n": "The Westin Baltimore Washington Airport - BWI",
+"ville": "Linthicum Heights",
+"pays": "USA",
+"lat": 39.206686,
+"lon": -76.692799,
+"url": "https://www.marriott.com/BWIBW",
+"mail": "reservations@westinbwi.com",
+"a": 2007
+},
+{
+"n": "The Westin Washington National Harbor",
+"ville": "National Harbor",
+"pays": "USA",
+"lat": 38.783963,
+"lon": -77.017035,
+"url": "https://www.marriott.com/WASHW",
+"mail": "ServiceExpress@westinnationalharbor.com",
+"a": 2008
+},
+{
+"n": "The Westin Portland Harborview",
+"ville": "Portland",
+"pays": "USA",
+"lat": 43.654822,
+"lon": -70.264304,
+"url": "https://www.marriott.com/PWMWI",
+"mail": "frontdesk@westinportlandharborview.com"
+},
+{
+"n": "The Westin Detroit Metropolitan Airport",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.20868,
+"lon": -83.353443,
+"url": "https://www.marriott.com/DTWMA",
+"a": 2002
+},
+{
+"n": "The Westin Book Cadillac Detroit",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.331814,
+"lon": -83.050899,
+"url": "https://www.marriott.com/DTWCW",
+"mail": "westin.bookcadillac@westin.com"
+},
+{
+"n": "The Westin Southfield Detroit",
+"ville": "Southfield",
+"pays": "USA",
+"lat": 42.475988,
+"lon": -83.244925,
+"url": "https://www.marriott.com/DTWWI",
+"mail": "guest@westinsouthfield.com"
+},
+{
+"n": "The Westin Edina Galleria",
+"ville": "Edina",
+"pays": "USA",
+"lat": 44.877656,
+"lon": -93.322056,
+"url": "https://www.marriott.com/MSPWI",
+"a": 2008
+},
+{
+"n": "The Westin Minneapolis",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.977607,
+"lon": -93.270175,
+"url": "https://www.marriott.com/MSPMI",
+"mail": "guest@westinmpls.com"
+},
+{
+"n": "The Westin Kansas City at Crown Center",
+"ville": "Kansas City",
+"pays": "USA",
+"lat": 39.084052,
+"lon": -94.583843,
+"url": "https://www.marriott.com/MCIWI",
+"mail": "crown@marriott.com"
+},
+{
+"n": "The Westin St. Louis",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.623289,
+"lon": -90.194807,
+"url": "https://www.marriott.com/STLWI",
+"mail": "westinstl@westinstlouishotel.com",
+"a": 2001
+},
+{
+"n": "The Westin Jackson",
+"ville": "Jackson",
+"pays": "USA",
+"lat": 32.296259,
+"lon": -90.18416,
+"url": "https://www.marriott.com/JANWI",
+"mail": "frontoffice@westinjackson.com",
+"a": 2017
+},
+{
+"n": "The Westin Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.222302,
+"lon": -80.847441,
+"url": "https://www.marriott.com/CLTCW",
+"a": 2003
+},
+{
+"n": "The Westin Raleigh-Durham Airport",
+"ville": "Raleigh",
+"pays": "USA",
+"lat": 35.905058,
+"lon": -78.781635,
+"url": "https://www.marriott.com/RDUWR",
+"mail": "westin.gm@cmchotels.com"
+},
+{
+"n": "The Westin Jersey City Newport",
+"ville": "Jersey City",
+"pays": "USA",
+"lat": 40.724853,
+"lon": -74.036298,
+"url": "https://www.marriott.com/EWRWJ",
+"mail": "westinjerseycity@starwoodhotels.com",
+"a": 2009
+},
+{
+"n": "The Westin Governor Morris, Morristown",
+"ville": "Morristown",
+"pays": "USA",
+"lat": 40.796356,
+"lon": -74.459253,
+"url": "https://www.marriott.com/EWRWM",
+"mail": "nick.vashishta@westin.com"
+},
+{
+"n": "The Westin Mount Laurel",
+"ville": "Mount Laurel",
+"pays": "USA",
+"lat": 39.93335,
+"lon": -74.959077,
+"url": "https://www.marriott.com/PHLMW",
+"mail": "info@westinmtlaurel.com",
+"a": 2008
+},
+{
+"n": "The Westin Princeton at Forrestal Village",
+"ville": "Princeton",
+"pays": "USA",
+"lat": 40.355442,
+"lon": -74.612554,
+"url": "https://www.marriott.com/TTNWI",
+"mail": "info@princetonwestin.com"
+},
+{
+"n": "The Westin Lake Las Vegas Resort & Spa",
+"ville": "Henderson",
+"pays": "USA",
+"lat": 36.113934,
+"lon": -114.923134,
+"url": "https://www.marriott.com/LASWI",
+"mail": "wllvmail@westinlakelasvegas.com"
+},
+{
+"n": "The Westin Las Vegas Hotel & Spa",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.114655,
+"lon": -115.16555,
+"url": "https://www.marriott.com/LASVW",
+"mail": "fdmanager@westinvegas.com"
+},
+{
+"n": "The Westin Buffalo",
+"ville": "Buffalo",
+"pays": "USA",
+"lat": 42.891016,
+"lon": -78.876698,
+"url": "https://www.marriott.com/BUFWI",
+"mail": "westinbuffaloinfo@westinbuffalo.com",
+"a": 2016
+},
+{
+"n": "The Westin Flushing LaGuardia Airport",
+"ville": "Flushing",
+"pays": "USA",
+"lat": 40.76405,
+"lon": -73.82939,
+"url": "https://www.marriott.com/NYCWU",
+"mail": "westinflushing@marriott.com",
+"a": 2025
+},
+{
+"n": "The Westin New York at Times Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.757475,
+"lon": -73.989401,
+"url": "https://www.marriott.com/NYCSW",
+"mail": "wh.nycsw.info@marriott.com",
+"a": 2002
+},
+{
+"n": "The Westin New York Grand Central",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.750513,
+"lon": -73.973966,
+"url": "https://www.marriott.com/NYCZW",
+"mail": "reservations@westingrandcentral.com"
+},
+{
+"n": "The Westin Cincinnati",
+"ville": "Cincinnati",
+"pays": "USA",
+"lat": 39.100978,
+"lon": -84.512617,
+"url": "https://www.marriott.com/CVGWI",
+"mail": "info@westincincinnati.com"
+},
+{
+"n": "The Westin Cleveland Downtown",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.503724,
+"lon": -81.691375,
+"url": "https://www.marriott.com/CLEWI",
+"mail": "frontdesk@westincleveland.com"
+},
+{
+"n": "The Westin Great Southern Columbus",
+"ville": "Columbus",
+"pays": "USA",
+"lat": 39.95593,
+"lon": -82.999163,
+"url": "https://www.marriott.com/CMHWI",
+"mail": "info@westincolumbus.com"
+},
+{
+"n": "The Westin Philadelphia",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.951896,
+"lon": -75.168393,
+"url": "https://www.marriott.com/PHLWI",
+"mail": "info@westinphila.com"
+},
+{
+"n": "The Westin Pittsburgh",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.444415,
+"lon": -79.99537,
+"url": "https://www.marriott.com/PITWI",
+"mail": "PITWIRevenueManagement@marriott.com"
+},
+{
+"n": "The Westin Poinsett, Greenville",
+"ville": "Greenville",
+"pays": "USA",
+"lat": 34.849389,
+"lon": -82.399771,
+"url": "https://www.marriott.com/GSPWI",
+"mail": "service.express@westingreenville.com"
+},
+{
+"n": "The Westin Hilton Head Island Resort & Spa",
+"ville": "Hilton Head Island",
+"pays": "USA",
+"lat": 32.209922,
+"lon": -80.683461,
+"url": "https://www.marriott.com/HHHWI",
+"mail": "westinhhi@westin.com"
+},
+{
+"n": "The Westin Chattanooga",
+"ville": "Chattanooga",
+"pays": "USA",
+"lat": 35.047222,
+"lon": -85.313087,
+"url": "https://www.marriott.com/CHAWI",
+"a": 2017
+},
+{
+"n": "The Westin Memphis Beale Street",
+"ville": "Memphis",
+"pays": "USA",
+"lat": 35.138894,
+"lon": -90.052706,
+"url": "https://www.marriott.com/MEMWI",
+"mail": "info@westinmemphis.com",
+"a": 2007
+},
+{
+"n": "The Westin Nashville",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.155328,
+"lon": -86.780453,
+"url": "https://www.marriott.com/BNAWI",
+"mail": "frontoffice@westinnashville.com",
+"a": 2016
+},
+{
+"n": "The Westin Austin at The Domain",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.39903,
+"lon": -97.725234,
+"url": "https://www.marriott.com/AUSDW",
+"mail": "sales@westinaustinatthedomain.com",
+"a": 2010
+},
+{
+"n": "The Westin Austin Downtown",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.266629,
+"lon": -97.740287,
+"url": "https://www.marriott.com/AUSWI",
+"mail": "sales@westinaustindowntown.com",
+"a": 2015
+},
+{
+"n": "The Westin Dallas Park Central",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.922884,
+"lon": -96.771935,
+"url": "https://www.marriott.com/DALWI",
+"mail": "westinexperience@westindallasparkcentral.com"
+},
+{
+"n": "The Westin Dallas Downtown",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.780708,
+"lon": -96.801932,
+"url": "https://www.marriott.com/DALDW",
+"mail": "frontoffice@westindallasdowntown.com"
+},
+{
+"n": "The Westin Galleria Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.929558,
+"lon": -96.820734,
+"url": "https://www.marriott.com/DALGW",
+"mail": "wgd.customerservice@westin.com",
+"a": 1983
+},
+{
+"n": "The Westin Dallas Stonebriar Golf Resort & Spa",
+"ville": "Frisco",
+"pays": "USA",
+"lat": 33.087554,
+"lon": -96.839364,
+"url": "https://www.marriott.com/DALSB",
+"mail": "ryan.bunker@stonebriarhotels.com",
+"a": 2000
+},
+{
+"n": "The Westin Oaks Houston at the Galleria",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.740655,
+"lon": -95.461085,
+"url": "https://www.marriott.com/HOUOW",
+"mail": "Galle@Westin.com"
+},
+{
+"n": "The Westin Houston Downtown",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.756975,
+"lon": -95.357721,
+"url": "https://www.marriott.com/HOUWI"
+},
+{
+"n": "The Westin Galleria Houston",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.738037,
+"lon": -95.462367,
+"url": "https://www.marriott.com/HOUGW",
+"mail": "Galle@Westin.com"
+},
+{
+"n": "The Westin Houston, Memorial City",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.782512,
+"lon": -95.544677,
+"url": "https://www.marriott.com/HOUMY",
+"mail": "westinmemorialcityhotel@westin.com",
+"a": 2011
+},
+{
+"n": "The Westin Houston Medical Center/Museum District",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.7097,
+"lon": -95.401378,
+"url": "https://www.marriott.com/HOUWA",
+"mail": "reservations@thewestinhouston.com",
+"a": 2020
+},
+{
+"n": "The Westin Dallas Fort Worth Airport",
+"ville": "Irving",
+"pays": "USA",
+"lat": 32.916499,
+"lon": -97.008257,
+"url": "https://www.marriott.com/DFWWA",
+"mail": "mod@westindfwairport.com"
+},
+{
+"n": "The Westin Irving Convention Center at Las Colinas",
+"ville": "Irving",
+"pays": "USA",
+"lat": 32.876569,
+"lon": -96.943869,
+"url": "https://www.marriott.com/DALIW",
+"a": 2019
+},
+{
+"n": "The Westin San Antonio North",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.53552,
+"lon": -98.56398,
+"url": "https://www.marriott.com/SATWN",
+"mail": "danita.harthbates@westinsanantonionorth.com"
+},
+{
+"n": "The Westin Riverwalk, San Antonio",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.423362,
+"lon": -98.490672,
+"url": "https://www.marriott.com/SATVW",
+"a": 1999
+},
+{
+"n": "The Westin Dallas Southlake",
+"ville": "Southlake",
+"pays": "USA",
+"lat": 32.952566,
+"lon": -97.131653,
+"url": "https://www.marriott.com/DALWS",
+"mail": "malaref@westin-southlake.com",
+"a": 2021
+},
+{
+"n": "The Westin at The Woodlands®",
+"ville": "The Woodlands",
+"pays": "USA",
+"lat": 30.160331,
+"lon": -95.456775,
+"url": "https://www.marriott.com/IAHWI",
+"mail": "sales@westinwoodlands.com",
+"a": 2016
+},
+{
+"n": "The Westin Alexandria Old Town",
+"ville": "Alexandria",
+"pays": "USA",
+"lat": 38.8032,
+"lon": -77.065699,
+"url": "https://www.marriott.com/WASXW",
+"mail": "corey.branham@westinalexandria.com",
+"a": 2007
+},
+{
+"n": "The Westin Arlington",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 38.880201,
+"lon": -77.114198,
+"url": "https://www.marriott.com/WASAG",
+"mail": "concierge@westin-arlington.com",
+"a": 2006
+},
+{
+"n": "The Westin Crystal City Reagan National Airport",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 38.857376,
+"lon": -77.052291,
+"url": "https://www.marriott.com/WASWI",
+"mail": "waswi-frontoffice@westincrystalcity.com",
+"a": 1983
+},
+{
+"n": "The Westin Tysons Corner",
+"ville": "Falls Church",
+"pays": "USA",
+"lat": 38.9062,
+"lon": -77.215599,
+"url": "https://www.marriott.com/WASNS",
+"mail": "tysonscorner@westintysonscorner.com"
+},
+{
+"n": "The Westin Washington Dulles Airport",
+"ville": "Herndon",
+"pays": "USA",
+"lat": 38.955128,
+"lon": -77.427874,
+"url": "https://www.marriott.com/IADWI",
+"mail": "fly@westinwashingtondulles.com",
+"a": 2009
+},
+{
+"n": "The Westin Reston Heights",
+"ville": "Reston",
+"pays": "USA",
+"lat": 38.949351,
+"lon": -77.353743,
+"url": "https://www.marriott.com/WASOW",
+"mail": "info@westinreston.com",
+"a": 2008
+},
+{
+"n": "The Westin Richmond",
+"ville": "Richmond",
+"pays": "USA",
+"lat": 37.604151,
+"lon": -77.517106,
+"url": "https://www.marriott.com/RICWI",
+"mail": "westin.gm@musselmanhotels.com",
+"a": 2008
+},
+{
+"n": "The Westin Virginia Beach Town Center",
+"ville": "Virginia Beach",
+"pays": "USA",
+"lat": 36.841821,
+"lon": -76.135215,
+"url": "https://www.marriott.com/ORFWI",
+"mail": "info@westinvabeach.com",
+"a": 2007
+},
+{
+"n": "The Westin Bellevue",
+"ville": "Bellevue",
+"pays": "USA",
+"lat": 47.6156,
+"lon": -122.201599,
+"url": "https://www.marriott.com/BVUBW",
+"mail": "westin.bellevue@westin.com",
+"a": 2005
+},
+{
+"n": "The Westin Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.613192,
+"lon": -122.337741,
+"url": "https://www.marriott.com/SEAWI",
+"mail": "seattle.info@westin.com"
+},
+{
+"n": "The Westin Milwaukee",
+"ville": "Milwaukee",
+"pays": "USA",
+"lat": 43.037269,
+"lon": -87.902617,
+"url": "https://www.marriott.com/MKEIW",
+"a": 2017
+},
+{
+"n": "The Westin Porto de Galinhas, an All-Inclusive Resort",
+"ville": "Ipojuca",
+"pays": "BRA",
+"lat": -8.477439,
+"lon": -34.999395,
+"url": "https://www.marriott.com/RECPG",
+"mail": "reservas@westinportodegalinhas.com.br"
+},
+{
+"n": "The Westin Sao Paulo",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.584645,
+"lon": -46.671601,
+"url": "https://www.marriott.com/SAOWI",
+"a": 2025
+},
+{
+"n": "The Westin Lima Hotel & Convention Center",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.091486,
+"lon": -77.024889,
+"url": "https://www.marriott.com/LIMWI",
+"mail": "conciergewestin@westinlima.com",
+"a": 2011
+}
+]
+}
