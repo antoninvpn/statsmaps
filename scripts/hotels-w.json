@@ -1,12 +1,12 @@
 {
-"source": "Liste officielle de whotels.com/our-hotels (70 hôtels) + fichier Marriott marriott_properties_WH (position, e-mail, dates), 18/12/2026. Écartées : W Residences Algarve et The Sky Residences at W Aspen (résidences privées). W Taipei classé à Taïwan (TWN). E-mails nominatifs ou internes retirés. Année seulement si l'hôtel a ouvert directement sous W (date d'ouverture ≈ année de construction). Aucun projet dans les données officielles.",
+"source": "Liste officielle de whotels.com/our-hotels (70 hôtels) + fichier Marriott marriott_properties_WH (position, e-mail, dates), 18/12/2026. Écartées : W Residences Algarve et The Sky Residences at W Aspen (résidences privées). W Taipei classé à Taïwan (TWN). E-mails nominatifs ou internes retirés. Année seulement si l'hôtel a ouvert directement sous W (date d'ouverture ≈ année de construction). Aucun projet dans les données officielles. Positions de Chine continentale converties de GCJ-02 en WGS84 le 21/12/2026 (7 hôtels).",
 "hotels": [
 {
 "n": "W Guangzhou",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.121462,
-"lon": 113.328488,
+"lat": 23.12405,
+"lon": 113.323058,
 "url": "https://www.marriott.com/CANWG",
 "mail": "whotels.guangzhou@whotels.com",
 "a": 2013
@@ -25,8 +25,8 @@
 "n": "W Changsha",
 "ville": "Changsha",
 "pays": "CHN",
-"lat": 28.169698,
-"lon": 113.042548,
+"lat": 28.172929,
+"lon": 113.036762,
 "url": "https://www.marriott.com/CSXWH",
 "mail": "Reservation.Changsha@whotels.com",
 "a": 2021
@@ -35,8 +35,8 @@
 "n": "W Suzhou",
 "ville": "Suzhou",
 "pays": "CHN",
-"lat": 31.315696,
-"lon": 120.67569,
+"lat": 31.317778,
+"lon": 120.671418,
 "url": "https://www.marriott.com/SZVWH",
 "mail": "whotels.suzhou@whotels.com",
 "a": 2017
@@ -55,8 +55,8 @@
 "n": "W Chengdu",
 "ville": "Chengdu",
 "pays": "CHN",
-"lat": 30.58325,
-"lon": 104.0552,
+"lat": 30.585719,
+"lon": 104.052718,
 "url": "https://www.marriott.com/CTUWH",
 "mail": "w.ctuwh.welcomedesk@whotels.com",
 "a": 2020
@@ -65,8 +65,8 @@
 "n": "W Shanghai - The Bund",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.248833,
-"lon": 121.496737,
+"lat": 31.250834,
+"lon": 121.492292,
 "url": "https://www.marriott.com/SHAWH",
 "mail": "whotels.shanghai@whotels.com",
 "a": 2017
@@ -85,8 +85,8 @@
 "n": "W Xi'an",
 "ville": "Xi'an",
 "pays": "CHN",
-"lat": 34.197043,
-"lon": 108.989394,
+"lat": 34.198535,
+"lon": 108.984571,
 "url": "https://www.marriott.com/XIYWH",
 "mail": "WXianChinaReservation@marriott.com",
 "a": 2018
@@ -95,8 +95,8 @@
 "n": "W Xiamen",
 "ville": "Xiamen",
 "pays": "CHN",
-"lat": 24.485487,
-"lon": 118.170743,
+"lat": 24.488221,
+"lon": 118.165898,
 "url": "https://www.marriott.com/XMNWH",
 "mail": "w.xmnwh.reservation@whotels.com"
 },

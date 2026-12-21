@@ -1,5 +1,5 @@
 {
-"source": "Liste officielle de the-luxury-collection.marriott.com (fichier marriott_properties_LC), 17/12/2026 : position, e-mail, date d'ouverture. L'année n'est gardée que pour les hôtels récents : pour les anciens, Marriott donne la date d'entrée dans la marque, pas l'ouverture de l'hôtel. Ajoutés à la main (20/12/2026, pas encore dans le fichier Marriott) : La Résidence Phou Vao (Luang Prabang, ouverte, ex-Belmond/KS Hotels), La Résidence Angkor (Siem Reap, rejoint la marque en octobre 2027) et Port Marseillan (projet, ouverture 2029, position approchée au port).",
+"source": "Liste officielle de the-luxury-collection.marriott.com (fichier marriott_properties_LC), 17/12/2026 : position, e-mail, date d'ouverture. L'année n'est gardée que pour les hôtels récents : pour les anciens, Marriott donne la date d'entrée dans la marque, pas l'ouverture de l'hôtel. Ajoutés à la main (20/12/2026, pas encore dans le fichier Marriott) : La Résidence Phou Vao (Luang Prabang, ouverte, ex-Belmond/KS Hotels), La Résidence Angkor (Siem Reap, rejoint la marque en octobre 2027) et Port Marseillan (projet, ouverture 2029, position approchée au port). Positions de Chine continentale converties de GCJ-02 en WGS84 le 21/12/2026 (5 hôtels ; THE AMNIS Kaohsiung remis à sa position et rangé en Taïwan).",
 "hotels": [
 {
 "n": "Sheraton Addis, a Luxury Collection Hotel, Addis Ababa",
@@ -25,8 +25,8 @@
 "n": "Na Lotus Hotel, a Luxury Collection Hotel, Nanning",
 "ville": "Nanning",
 "pays": "CHN",
-"lat": 22.808491,
-"lon": 108.399743,
+"lat": 22.811155,
+"lon": 108.395646,
 "url": "https://www.marriott.com/NNGLC",
 "mail": "reservation.nnglc@luxurycollection.com",
 "a": 2019
@@ -35,8 +35,8 @@
 "n": "Meixi Lake Hotel, a Luxury Collection Hotel, Changsha",
 "ville": "Changsha",
 "pays": "CHN",
-"lat": 28.195456,
-"lon": 112.90429,
+"lat": 28.198994,
+"lon": 112.898888,
 "url": "https://www.marriott.com/CSXLC",
 "mail": "lcchangsha.reservation@luxurycollection.com",
 "a": 2016
@@ -45,8 +45,8 @@
 "n": "The Castle Hotel, a Luxury Collection Hotel, Dalian",
 "ville": "Dalian",
 "pays": "CHN",
-"lat": 38.877305225,
-"lon": 121.590341596,
+"lat": 38.876554,
+"lon": 121.585403,
 "url": "https://www.marriott.com/DLCLC",
 "mail": "gsm.castle@luxurycollection.com",
 "a": 2014
@@ -65,8 +65,8 @@
 "n": "The Hongta Hotel, a Luxury Collection Hotel, Shanghai",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.223699,
-"lon": 121.528321,
+"lat": 31.225803,
+"lon": 121.523989,
 "url": "https://www.marriott.com/SHAHL",
 "mail": "reservation.shanghai@theluxurycollectionhotels.com",
 "a": 2001
@@ -74,7 +74,7 @@
 {
 "n": "THE AMNIS, a Luxury Collection Hotel, Kaohsiung",
 "ville": "Kaohsiung",
-"pays": "CHN",
+"pays": "TWN",
 "lat": 22.61070038,
 "lon": 120.305627,
 "url": "https://www.marriott.com/KHHLC",
@@ -84,8 +84,8 @@
 "n": "The Azure Qiantang, a Luxury Collection Hotel, Hangzhou",
 "ville": "Hangzhou",
 "pays": "CHN",
-"lat": 30.2244951,
-"lon": 120.1966556,
+"lat": 30.226904,
+"lon": 120.192087,
 "url": "https://www.marriott.com/HGHLC",
 "mail": "reservation@azureluxurycollection.com",
 "a": 2014

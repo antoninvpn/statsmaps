@@ -1,5 +1,5 @@
 {
-"source": "ritzcarlton.com, carte « Hotels & Resorts » (hotelMap.json), 17/12/2026",
+"source": "ritzcarlton.com, carte « Hotels & Resorts » (hotelMap.json), 17/12/2026 Positions de Chine continentale converties de GCJ-02 en WGS84 le 21/12/2026 (15 hôtels) ; position OpenStreetMap pour The Ritz-Carlton, Nanjing.",
 "hotels": [
 {
 "n": "The Ritz-Carlton, Los Angeles",
@@ -397,48 +397,48 @@
 "n": "The Ritz-Carlton, Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.910619,
-"lon": 116.480779,
+"lat": 39.909341,
+"lon": 116.4747,
 "url": "https://www.ritzcarlton.com/en/hotels/bjsrz-the-ritz-carlton-beijing/overview/"
 },
 {
 "n": "The Ritz-Carlton Beijing, Financial Street",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.9153673,
-"lon": 116.3624485,
+"lat": 39.913995,
+"lon": 116.356241,
 "url": "https://www.ritzcarlton.com/en/hotels/bjsfs-the-ritz-carlton-beijing-financial-street/overview/"
 },
 {
 "n": "The Ritz-Carlton, Chengdu",
 "ville": "Chengdu",
 "pays": "CHN",
-"lat": 30.663913,
-"lon": 104.069935,
+"lat": 30.666326,
+"lon": 104.06742,
 "url": "https://www.ritzcarlton.com/en/hotels/cturz-the-ritz-carlton-chengdu/overview/"
 },
 {
 "n": "The Ritz-Carlton, Guangzhou",
 "ville": "Guangzhou",
 "pays": "CHN",
-"lat": 23.11651,
-"lon": 113.3270924,
+"lat": 23.119103,
+"lon": 113.321665,
 "url": "https://www.ritzcarlton.com/en/hotels/canrz-the-ritz-carlton-guangzhou/overview/"
 },
 {
 "n": "The Ritz-Carlton, Haikou",
 "ville": "Haikou",
 "pays": "CHN",
-"lat": 19.91386,
-"lon": 110.311111,
+"lat": 19.915847,
+"lon": 110.30679,
 "url": "https://www.ritzcarlton.com/en/hotels/hakrz-the-ritz-carlton-haikou/overview/"
 },
 {
 "n": "The Ritz-Carlton, Harbin",
 "ville": "Harbin",
 "pays": "CHN",
-"lat": 45.758823,
-"lon": 126.589257,
+"lat": 45.75691,
+"lon": 126.583344,
 "url": "https://www.ritzcarlton.com/en/hotels/hrbrz-the-ritz-carlton-harbin/overview/"
 },
 {
@@ -461,32 +461,32 @@
 "n": "The Ritz-Carlton, Nanjing",
 "ville": "Nanjing",
 "pays": "CHN",
-"lat": 32.042683,
-"lon": 118.78415,
+"lat": 32.046979,
+"lon": 118.779861,
 "url": "https://www.ritzcarlton.com/en/hotels/nkgrz-the-ritz-carlton-nanjing/overview/"
 },
 {
 "n": "The Ritz-Carlton Sanya, Yalong Bay",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.224293,
-"lon": 109.626075,
+"lat": 18.226121,
+"lon": 109.622108,
 "url": "https://www.ritzcarlton.com/en/hotels/syxrz-the-ritz-carlton-sanya-yalong-bay/overview/"
 },
 {
 "n": "The Portman Ritz-Carlton, Shanghai",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.227128,
-"lon": 121.451653,
+"lat": 31.229018,
+"lon": 121.447066,
 "url": "https://www.ritzcarlton.com/en/hotels/sharz-the-portman-ritz-carlton-shanghai/overview/"
 },
 {
 "n": "The Ritz-Carlton Shanghai, Pudong",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.236467,
-"lon": 121.501224,
+"lat": 31.238487,
+"lon": 121.496797,
 "url": "https://www.ritzcarlton.com/en/hotels/shasz-the-ritz-carlton-shanghai-pudong/overview/"
 },
 {
@@ -501,16 +501,16 @@
 "n": "The Ritz-Carlton, Tianjin",
 "ville": "Tianjin",
 "pays": "CHN",
-"lat": 39.121113,
-"lon": 117.214977,
+"lat": 39.120104,
+"lon": 117.208693,
 "url": "https://www.ritzcarlton.com/en/hotels/tsnrz-the-ritz-carlton-tianjin/overview/"
 },
 {
 "n": "The Ritz-Carlton, Xi'an",
 "ville": "Xi'an",
 "pays": "CHN",
-"lat": 34.223663,
-"lon": 108.89789,
+"lat": 34.225301,
+"lon": 108.893309,
 "url": "https://www.ritzcarlton.com/en/hotels/xiyrz-the-ritz-carlton-xian/overview/"
 },
 {
@@ -653,8 +653,8 @@
 "n": "Rissai Valley, a Ritz-Carlton Reserve",
 "ville": "Jiuzhaigou",
 "pays": "CHN",
-"lat": 33.291758,
-"lon": 103.813581,
+"lat": 33.293683,
+"lon": 103.811271,
 "url": "https://www.ritzcarlton.com/en/hotels/jzhrz-rissai-valley-a-ritz-carlton-reserve/overview/"
 },
 {
@@ -669,16 +669,16 @@
 "n": "The Ritz-Carlton, Suzhou",
 "ville": "Suzhou",
 "pays": "CHN",
-"lat": 31.3110486,
-"lon": 120.5978958,
+"lat": 31.313232,
+"lon": 120.593725,
 "url": "https://www.ritzcarlton.com/en/hotels/wuxsz-the-ritz-carlton-suzhou/overview/"
 },
 {
 "n": "The Ritz-Carlton, Wuhan",
 "ville": "Wuhan",
 "pays": "CHN",
-"lat": 30.584507,
-"lon": 114.278323,
+"lat": 30.586958,
+"lon": 114.272906,
 "url": "https://www.ritzcarlton.com/en/hotels/wuhrz-the-ritz-carlton-wuhan/overview/"
 },
 {

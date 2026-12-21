@@ -1,0 +1,1206 @@
+{
+"source": "Liste officielle de Marriott (fichier marriott_properties_MD, 21/12/2026) : 128 fiches, position, e-mail, dates. Chine continentale : positions Marriott converties de GCJ-02 en WGS84 (vérifié avec OpenStreetMap) ; Taïwan rangé en TWN (le fichier le met en CN). Date d'ouverture après le 21/12/2026 = en construction avec l'année. Année seulement si l'hôtel a ouvert directement sous Le Méridien (date d'ouverture ≈ année de construction ; la date « 24/11/2005 », reprise de Starwood pour beaucoup d'hôtels, est ignorée). Gardés car rangés par Marriott sous Le Méridien : ART Riverfront Hotel Tbilisi, Vasia Resort and SPA (Crète), The Summit Hotel (Cincinnati). E-mails nominatifs ou internes (direction, ventes, marketing) retirés.",
+"hotels": [
+{
+"n": "Le Méridien Oran Hotel & Convention Centre",
+"ville": "Oran",
+"pays": "DZA",
+"lat": 35.726857,
+"lon": -0.592296,
+"url": "https://www.marriott.com/ORNMD",
+"mail": "reservation.oran@lemeridien.com"
+},
+{
+"n": "Le Méridien Pyramids Hotel & Spa",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 29.989211,
+"lon": 31.130168,
+"url": "https://www.marriott.com/CAIMD",
+"mail": "customerservice.01807@lemeridien.com",
+"a": 1992
+},
+{
+"n": "Le Méridien Cairo Airport",
+"ville": "Cairo",
+"pays": "EGY",
+"lat": 30.113772,
+"lon": 31.39539,
+"url": "https://www.marriott.com/CAIAM",
+"mail": "Reservations.caiam@marriott.com",
+"a": 2013
+},
+{
+"n": "Le Méridien Ile Maurice",
+"ville": "Pointe aux Piments",
+"pays": "MUS",
+"lat": -20.070645,
+"lon": 57.51626,
+"url": "https://www.marriott.com/MRUMD",
+"mail": "reservations@meridienmauritius.com"
+},
+{
+"n": "Le Méridien Casablanca",
+"ville": "Casablanca",
+"pays": "MAR",
+"lat": 33.604664,
+"lon": -7.538214,
+"url": "https://www.marriott.com/CMNMD",
+"a": 2025
+},
+{
+"n": "Le Méridien N'Fis",
+"ville": "Marrakech",
+"pays": "MAR",
+"lat": 31.619424,
+"lon": -8.008121,
+"url": "https://www.marriott.com/RAKMD",
+"mail": "reservations.01817@lemeridienhotels.com"
+},
+{
+"n": "Le Méridien Zanzibar",
+"ville": "Zanzibar",
+"pays": "TZA",
+"lat": -6.223262,
+"lon": 39.52946,
+"url": "https://www.marriott.com/ZNZBI",
+"mail": "Lemeridienzanzibar@alephhospitality.com",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Le Méridien Dhaka",
+"ville": "Dhaka",
+"pays": "BGD",
+"lat": 23.836406,
+"lon": 90.417813,
+"url": "https://www.marriott.com/DACMD",
+"mail": "lemeridien.dhaka@lemeridien.com",
+"a": 2015
+},
+{
+"n": "Le Méridien Paro, Riverfront",
+"ville": "Paro",
+"pays": "BTN",
+"lat": 27.468292,
+"lon": 89.436264,
+"url": "https://www.marriott.com/PBHPR",
+"mail": "lemeridien.paroriverfront@lemeridien.com",
+"a": 2015
+},
+{
+"n": "Le Méridien Thimphu",
+"ville": "Thimphu",
+"pays": "BTN",
+"lat": 27.470267,
+"lon": 89.637374,
+"url": "https://www.marriott.com/PBHMD",
+"mail": "lemeridien.thimphu@lemeridien.com",
+"a": 2014
+},
+{
+"n": "Le Méridien Chongqing, Nan'an",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.527167,
+"lon": 106.56684,
+"url": "https://www.marriott.com/CKGMD",
+"mail": "reservations.chongqing@lemeridien.com",
+"a": 2009
+},
+{
+"n": "Le Méridien Xiamen",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.503271,
+"lon": 118.088994,
+"url": "https://www.marriott.com/XMNMD",
+"mail": "Reservation.Xiamen@lemeridien.com",
+"a": 2010
+},
+{
+"n": "Le Méridien Xiaojing Bay",
+"ville": "Huizhou",
+"pays": "CHN",
+"lat": 22.791913,
+"lon": 114.686091,
+"url": "https://www.marriott.com/HUZLM",
+"mail": "lemeridien.huizhou@lemeridien.com",
+"a": 2016
+},
+{
+"n": "Le Méridien Shenzhen, Bao'an",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.56105,
+"lon": 113.866312,
+"url": "https://www.marriott.com/SZXMD",
+"mail": "GSM.SZXMD@lemeridien.com",
+"a": 2024
+},
+{
+"n": "Le Méridien Zhongshan",
+"ville": "Zhongshan",
+"pays": "CHN",
+"lat": 22.585601,
+"lon": 113.387513,
+"url": "https://www.marriott.com/ZISMD",
+"mail": "reservation.zismd@lemeridien.com",
+"a": 2018
+},
+{
+"n": "Le Méridien Shimei Bay Beach Resort & Spa",
+"ville": "Wanning",
+"pays": "CHN",
+"lat": 18.671873,
+"lon": 110.280829,
+"url": "https://www.marriott.com/SYXMD",
+"mail": "gsm.shimeibay@lemeridienhotels.com",
+"a": 2008
+},
+{
+"n": "Le Méridien Zhengzhou",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.748571,
+"lon": 113.719509,
+"url": "https://www.marriott.com/CGOMD",
+"mail": "lemeridien.zhengzhou@lemeridien.com",
+"a": 2013
+},
+{
+"n": "Le Méridien Hong Kong, Cyberport",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.261994,
+"lon": 114.129432,
+"url": "https://www.marriott.com/HKGMD",
+"mail": "resolutions.lmc@lemeridien.com",
+"a": 2004
+},
+{
+"n": "Le Méridien Yichang Sanxia",
+"ville": "Yichang",
+"pays": "CHN",
+"lat": 30.764644,
+"lon": 111.27101,
+"url": "https://www.marriott.com/YIHSM",
+"mail": "reservations@lemeridien-yichang.com",
+"a": 2026
+},
+{
+"n": "Le Méridien Changzhou",
+"ville": "Changzhou",
+"pays": "CHN",
+"lat": 31.819821,
+"lon": 120.005788,
+"url": "https://www.marriott.com/CZXCM"
+},
+{
+"n": "Le Méridien Nantong",
+"ville": "Nantong",
+"pays": "CHN",
+"lat": 32.039752,
+"lon": 120.831451,
+"url": "https://www.marriott.com/NTGMD",
+"mail": "rsvn.nt@lemeridien-nt.com",
+"a": 2024
+},
+{
+"n": "Le Méridien Suzhou, Suzhou Bay",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.122883,
+"lon": 120.588783,
+"url": "https://www.marriott.com/SZVMD",
+"mail": "Reservation.Lmsuzhou@Lemeridien.com",
+"a": 2017
+},
+{
+"n": "Le Méridien Yixing",
+"ville": "Yixing",
+"pays": "CHN",
+"lat": 31.368154,
+"lon": 119.843827,
+"url": "https://www.marriott.com/CZXMD",
+"mail": "lemeridien.yixing@lemeridien.com",
+"a": 2013
+},
+{
+"n": "Le Méridien Shenyang, Heping",
+"ville": "Shenyang",
+"pays": "CHN",
+"lat": 41.791444,
+"lon": 123.400956,
+"url": "https://www.marriott.com/SHEMD",
+"mail": "Reservation.3797@Lemeridien.com",
+"a": 2017
+},
+{
+"n": "Le Méridien Emei Mountain Resort",
+"ville": "Emeishan",
+"pays": "CHN",
+"lat": 29.571652,
+"lon": 103.4551,
+"url": "https://www.marriott.com/CTUMD",
+"mail": "lmleshanguestservice@marriott.com",
+"a": 2019
+},
+{
+"n": "Le Méridien Shanghai Sheshan",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.099824,
+"lon": 121.199839,
+"url": "https://www.marriott.com/SHAMS",
+"mail": "reservations.yuluxesh@shimaohotels.com"
+},
+{
+"n": "Le Méridien Shanghai, Minhang",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.158844,
+"lon": 121.351316,
+"url": "https://www.marriott.com/SHALM",
+"mail": "lm.shalm.reservations@lemeridienhotels.com",
+"a": 2016
+},
+{
+"n": "Le Méridien Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.087317,
+"lon": 120.373068,
+"url": "https://www.marriott.com/TAOMD",
+"mail": "reservation.qingdao@lemeridien.com",
+"a": 2009
+},
+{
+"n": "Le Méridien Qingdao West Coast",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 35.884791,
+"lon": 120.061472,
+"url": "https://www.marriott.com/TAODM",
+"mail": "lemeridien.qingdaowestcoast@lemeridien.com",
+"a": 2016
+},
+{
+"n": "Le Méridien Xi'an, Chanba",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.340681,
+"lon": 109.010623,
+"url": "https://www.marriott.com/XIYMD",
+"mail": "lemeridien.xianchanba@lemeridien.com",
+"a": 2017
+},
+{
+"n": "Le Méridien Hualien Resort",
+"ville": "Hualien",
+"pays": "TWN",
+"lat": 23.97866,
+"lon": 121.6092,
+"url": "https://www.marriott.com/HUNMD",
+"mail": "reservation@lemeridien-hualien-resort.com",
+"a": 2023
+},
+{
+"n": "Le Méridien Taipei Banqiao",
+"ville": "New Taipei",
+"pays": "TWN",
+"lat": 25.01433,
+"lon": 121.47074,
+"url": "https://www.marriott.com/TPEMB",
+"mail": "LM.TPEMB.RESERVATION@lemeridien.com",
+"a": 2026
+},
+{
+"n": "Le Méridien Taichung",
+"ville": "Taichung",
+"pays": "TWN",
+"lat": 24.136704,
+"lon": 120.683357,
+"url": "https://www.marriott.com/RMQMD",
+"mail": "info@lemeridientaichung.com.tw"
+},
+{
+"n": "Le Méridien Taipei",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.038215,
+"lon": 121.568189,
+"url": "https://www.marriott.com/TPEDM",
+"mail": "lemeridien@lemeridien-taipei.com",
+"a": 2010
+},
+{
+"n": "Le Méridien Hangzhou, Binjiang",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.189363,
+"lon": 120.142581,
+"url": "https://www.marriott.com/HGHMD",
+"mail": "lm.hghmd.reservation@marriott.com",
+"a": 2018
+},
+{
+"n": "Le Méridien Shaoxing Yuecheng",
+"ville": "Shaoxing",
+"pays": "CHN",
+"lat": 30.010176,
+"lon": 120.681356,
+"url": "https://www.marriott.com/HGHSM",
+"mail": "res.hghsm@lemeriden-sx.com",
+"a": 2025
+},
+{
+"n": "Le Méridien Ahmedabad",
+"ville": "Ahmedabad",
+"pays": "IND",
+"lat": 23.028023,
+"lon": 72.512161,
+"url": "https://www.marriott.com/AMDLM",
+"mail": "lm.amdlm.reservation@marriott.com"
+},
+{
+"n": "Le Méridien Amritsar",
+"ville": "Amritsar",
+"pays": "IND",
+"lat": 31.705319,
+"lon": 74.82282,
+"url": "https://www.marriott.com/ATQMD",
+"a": 2023
+},
+{
+"n": "Le Royal Méridien Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 13.0068,
+"lon": 80.2055,
+"url": "https://www.marriott.com/MAAMD",
+"mail": "reservations@leroyalmeridienchennai.com"
+},
+{
+"n": "Le Méridien Dehradun Resort & Spa",
+"ville": "Dehradun",
+"pays": "IND",
+"lat": 30.388419,
+"lon": 78.024286,
+"url": "https://www.marriott.com/DEDMD",
+"mail": "lm.dedmd.reservation@lemeridien.com",
+"a": 2026
+},
+{
+"n": "Le Méridien Goa, Calangute",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.532179,
+"lon": 73.76512,
+"url": "https://www.marriott.com/GOIMD",
+"mail": "reservations.goa@lemeridien.com",
+"a": 2017
+},
+{
+"n": "Le Méridien Gurgaon, Delhi NCR",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.480312,
+"lon": 77.107771,
+"url": "https://www.marriott.com/DELDM",
+"mail": "Lemeridien.gurgaon@lemeridien.com"
+},
+{
+"n": "Le Méridien Hyderabad",
+"ville": "Hyderabad",
+"pays": "IND",
+"lat": 17.450064,
+"lon": 78.363486,
+"url": "https://www.marriott.com/HYDMD",
+"mail": "lm.hydmd.reservations@lemeridien.com",
+"a": 2019
+},
+{
+"n": "Le Méridien Jaipur Resort & Spa",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 27.032116,
+"lon": 75.888548,
+"url": "https://www.marriott.com/JAIMD",
+"mail": "reservations.jaipur@lemeridien.com"
+},
+{
+"n": "Le Méridien Kochi",
+"ville": "Kochi",
+"pays": "IND",
+"lat": 9.933748,
+"lon": 76.316453,
+"url": "https://www.marriott.com/COKMD",
+"mail": "reservations.cochin@lemeridien.com"
+},
+{
+"n": "Le Méridien Mahabaleshwar Resort & Spa",
+"ville": "Mahabaleshwar",
+"pays": "IND",
+"lat": 17.91775,
+"lon": 73.67315,
+"url": "https://www.marriott.com/PNQDM",
+"mail": "reservation.mahabaleshwar@lemeridien.com",
+"a": 2015
+},
+{
+"n": "Le Méridien Nagpur",
+"ville": "Nagpur",
+"pays": "IND",
+"lat": 21.043021,
+"lon": 79.055381,
+"url": "https://www.marriott.com/NAGMD",
+"mail": "reservations.nagpur@lemeridien.com"
+},
+{
+"n": "Le Méridien Navi Mumbai",
+"ville": "Navi Mumbai",
+"pays": "IND",
+"lat": 19.06352,
+"lon": 73.027551,
+"url": "https://www.marriott.com/BOMNM",
+"mail": "LM.BOMNM.Reservations@marriott.com"
+},
+{
+"n": "Le Méridien Coimbatore",
+"ville": "Coimbatore",
+"pays": "IND",
+"lat": 11.059817,
+"lon": 77.07479,
+"url": "https://www.marriott.com/CJBMD",
+"mail": "Reservation.Coimbatore@lemeridiencoimbatore.com",
+"a": 2011
+},
+{
+"n": "Le Méridien New Delhi",
+"ville": "New Delhi",
+"pays": "IND",
+"lat": 28.618846,
+"lon": 77.217922,
+"url": "https://www.marriott.com/DELMD",
+"mail": "info@lemeridien-newdelhi.com"
+},
+{
+"n": "Le Méridien Surat",
+"ville": "Surat",
+"pays": "IND",
+"lat": 21.13625,
+"lon": 72.75138,
+"url": "https://www.marriott.com/STVMD",
+"mail": "lm.stvmd.reservations@marriott.com"
+},
+{
+"n": "Le Méridien Jakarta",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.213322,
+"lon": 106.818588,
+"url": "https://www.marriott.com/JKTMD",
+"mail": "jktmd.reservation@lemeridien.com"
+},
+{
+"n": "Le Méridien Bali Jimbaran",
+"ville": "Jimbaran",
+"pays": "IDN",
+"lat": -8.781155,
+"lon": 115.165451,
+"url": "https://www.marriott.com/DPSMD",
+"mail": "Reservations.Balijimbaran@lemeridien.com",
+"a": 2012
+},
+{
+"n": "Le Méridien Kota Kinabalu",
+"ville": "Kota Kinabalu",
+"pays": "MYS",
+"lat": 5.980062,
+"lon": 116.071595,
+"url": "https://www.marriott.com/BKIMD",
+"mail": "lemeridien.kotakinabalu@lemeridien.com"
+},
+{
+"n": "Le Méridien Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.135631,
+"lon": 101.686406,
+"url": "https://www.marriott.com/KULMD",
+"mail": "Lemeridien.Kualalumpur@lemeridien.com"
+},
+{
+"n": "Le Méridien Petaling Jaya",
+"ville": "Petaling Jaya",
+"pays": "MYS",
+"lat": 3.104624,
+"lon": 101.595629,
+"url": "https://www.marriott.com/KULJM",
+"mail": "reservations@lemeridienpj.com"
+},
+{
+"n": "Le Méridien Putrajaya",
+"ville": "Putrajaya",
+"pays": "MYS",
+"lat": 2.969242,
+"lon": 101.712362,
+"url": "https://www.marriott.com/KULDM",
+"mail": "reservation.putrajaya@lemeridien.com",
+"a": 2016
+},
+{
+"n": "Le Méridien Maldives Resort & Spa",
+"ville": "Lhaviyani Atoll",
+"pays": "MDV",
+"lat": 5.27404,
+"lon": 73.58821,
+"url": "https://www.marriott.com/MLEMD",
+"a": 2021
+},
+{
+"n": "Le Méridien Seoul, Myeongdong",
+"ville": "Seoul",
+"pays": "KOR",
+"lat": 37.561859,
+"lon": 126.982683,
+"url": "https://www.marriott.com/SELMM",
+"mail": "lm.moxy.info@marriott.com",
+"a": 2022
+},
+{
+"n": "Le Méridien Bangkok",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.730004,
+"lon": 100.530289,
+"url": "https://www.marriott.com/BKKDM",
+"mail": "reservations.lmbkk@lemeridien.com",
+"a": 2008
+},
+{
+"n": "Le Méridien Chiang Rai Resort, Thailand",
+"ville": "Chiang Rai",
+"pays": "THA",
+"lat": 19.922842,
+"lon": 99.854007,
+"url": "https://www.marriott.com/CEIMD",
+"mail": "rsvn.chiangrai@lemeridien.com",
+"a": 2008
+},
+{
+"n": "Le Méridien Khao Lak Resort & Spa",
+"ville": "Khao Lak",
+"pays": "THA",
+"lat": 8.804939,
+"lon": 98.259425,
+"url": "https://www.marriott.com/HKTML",
+"mail": "lm.hktml.Reservations@marriott.com"
+},
+{
+"n": "Le Méridien Phuket Mai Khao Beach Resort",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 8.14659,
+"lon": 98.300256,
+"url": "https://www.marriott.com/HKTMM",
+"mail": "MD.HKTMM@marriott.com"
+},
+{
+"n": "Le Méridien Phuket Beach Resort",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.864976,
+"lon": 98.282286,
+"url": "https://www.marriott.com/HKTMD",
+"mail": "reservations.phuketbeach@lemeridien.com"
+},
+{
+"n": "Le Méridien Saigon",
+"ville": "Ho Chi Minh City",
+"pays": "VNM",
+"lat": 10.7798,
+"lon": 106.707381,
+"url": "https://www.marriott.com/SGNMD",
+"mail": "lemeridien.saigon@lemeridien.com"
+},
+{
+"n": "Le Méridien Melbourne",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.811292,
+"lon": 144.97223,
+"url": "https://www.marriott.com/MELMD",
+"mail": "reservations.melbourne@lemeridien.com",
+"a": 2023
+},
+{
+"n": "Le Méridien Mexico City Reforma",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.433653,
+"lon": -99.154315,
+"url": "https://www.marriott.com/MEXDM",
+"mail": "reservations@lemeridienmexicocity.com"
+},
+{
+"n": "Le Méridien Panama",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.97602,
+"lon": -79.525394,
+"url": "https://www.marriott.com/PTYMD",
+"mail": "reservas@lemeridienpanama.com",
+"a": 2009
+},
+{
+"n": "Le Méridien Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.20295,
+"lon": 16.366482,
+"url": "https://www.marriott.com/VIEMD",
+"mail": "info@lemeridienvienna.com"
+},
+{
+"n": "Le Méridien Lav, Split",
+"ville": "Split",
+"pays": "HRV",
+"lat": 43.49222,
+"lon": 16.537562,
+"url": "https://www.marriott.com/SPUMD",
+"mail": "info@lemeridiensplit.com"
+},
+{
+"n": "Le Méridien Nice",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.69517,
+"lon": 7.26595,
+"url": "https://www.marriott.com/NCEMD",
+"mail": "hotel@lm-nice.com",
+"a": 1974
+},
+{
+"n": "Le Méridien Paris Arc De Triomphe",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.879195,
+"lon": 2.284536,
+"url": "https://www.marriott.com/PARMD",
+"mail": "standard@lemeridienparis.com"
+},
+{
+"n": "Le Méridien Batumi",
+"ville": "Batumi",
+"pays": "GEO",
+"lat": 41.654083,
+"lon": 41.637028,
+"url": "https://www.marriott.com/BUSMD",
+"mail": "info.batumi@lemeridien.com",
+"a": 2020
+},
+{
+"n": "ART Riverfront Hotel Tbilisi",
+"ville": "Tbilisi",
+"pays": "GEO",
+"lat": 41.707199,
+"lon": 44.794977,
+"url": "https://www.marriott.com/TBSMD",
+"mail": "Reservations@artriverfront.com",
+"a": 2026
+},
+{
+"n": "Le Méridien Frankfurt",
+"ville": "Frankfurt",
+"pays": "DEU",
+"lat": 50.106017,
+"lon": 8.66652,
+"url": "https://www.marriott.com/FRAMD",
+"mail": "reception@lemeridienfrankfurt.com"
+},
+{
+"n": "Le Méridien Hamburg",
+"ville": "Hamburg",
+"pays": "DEU",
+"lat": 53.558388,
+"lon": 10.008202,
+"url": "https://www.marriott.com/HAMMD",
+"mail": "info@lemeridienhamburg.com"
+},
+{
+"n": "Le Méridien Munich",
+"ville": "Munich",
+"pays": "DEU",
+"lat": 48.138911,
+"lon": 11.557907,
+"url": "https://www.marriott.com/MUCMD",
+"mail": "info@lemeridienmunich.com"
+},
+{
+"n": "Le Méridien Grand Hotel Nuremberg",
+"ville": "Nuremberg",
+"pays": "DEU",
+"lat": 49.447972,
+"lon": 11.082762,
+"url": "https://www.marriott.com/NUEMD",
+"mail": "info@lemeridiengrandnuremberg.com"
+},
+{
+"n": "Le Méridien Stuttgart",
+"ville": "Stuttgart",
+"pays": "DEU",
+"lat": 48.78372,
+"lon": 9.18899,
+"url": "https://www.marriott.com/STRMD",
+"mail": "info@lemeridienstuttgart.com"
+},
+{
+"n": "Vasia Resort and SPA, Sissi, Crete",
+"ville": "Sisi",
+"pays": "GRC",
+"lat": 35.306887,
+"lon": 25.516523,
+"url": "https://www.marriott.com/HERSM",
+"mail": "VasiaResortSpaHotel@vasiabeach.gr"
+},
+{
+"n": "Le Méridien Visconti Rome",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.907464,
+"lon": 12.470971,
+"url": "https://www.marriott.com/ROMMD",
+"mail": "info@lemeridienviscontirome.com"
+},
+{
+"n": "Le Méridien Beach Plaza",
+"ville": "Monte Carlo",
+"pays": "MCO",
+"lat": 43.747689,
+"lon": 7.435744,
+"url": "https://www.marriott.com/MCMMD",
+"mail": "reservations.montecarlo@lemeridien.com"
+},
+{
+"n": "Le Méridien Barcelona",
+"ville": "Barcelona",
+"pays": "ESP",
+"lat": 41.38371,
+"lon": 2.17113,
+"url": "https://www.marriott.com/BCNMD"
+},
+{
+"n": "Le Méridien Ra Beach Hotel & Spa",
+"ville": "El Vendrell",
+"pays": "ESP",
+"lat": 41.18703,
+"lon": 1.56163,
+"url": "https://www.marriott.com/REUMD",
+"mail": "reservasra@lemeridien.com"
+},
+{
+"n": "Le Méridien Bodrum Beach Resort",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.172059,
+"lon": 27.542217,
+"url": "https://www.marriott.com/BJVMD",
+"mail": "info@lemeridienbodrum.com"
+},
+{
+"n": "Le Méridien Istanbul Etiler",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.088764,
+"lon": 29.035256,
+"url": "https://www.marriott.com/ISTMD",
+"mail": "info.istanbul.etiler@lemeridien.com",
+"a": 2012
+},
+{
+"n": "Le Méridien City Centre Bahrain",
+"ville": "Manama",
+"pays": "BHR",
+"lat": 26.233143,
+"lon": 50.551773,
+"url": "https://www.marriott.com/BAHMD",
+"mail": "Reservations.Bahrain@marriott.com"
+},
+{
+"n": "Le Méridien City Center, Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.324448,
+"lon": 51.533816,
+"url": "https://www.marriott.com/DOHCL",
+"mail": "reservations.lemeridiencitycenterdoha@marriott.com"
+},
+{
+"n": "Le Royal Méridien Place Vendôme Lusail",
+"ville": "Lusail",
+"pays": "QAT",
+"lat": 25.406245,
+"lon": 51.51865,
+"url": "https://www.marriott.com/DOHMD",
+"mail": "dohmd.reservations@lemeridien.com",
+"a": 2022
+},
+{
+"n": "Le Méridien Al Khobar",
+"ville": "Al Khobar",
+"pays": "SAU",
+"lat": 26.301642,
+"lon": 50.223337,
+"url": "https://www.marriott.com/DHAMD",
+"mail": "reservation.alkhobar@lemeridien.com"
+},
+{
+"n": "Le Méridien Medina",
+"ville": "Medina",
+"pays": "SAU",
+"lat": 24.488545,
+"lon": 39.563731,
+"url": "https://www.marriott.com/MEDMD",
+"mail": "Reservations.01889@marriott.com"
+},
+{
+"n": "Le Méridien Towers Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.402756,
+"lon": 39.8265,
+"url": "https://www.marriott.com/JEDMK",
+"mail": "reservations.3354@lemeridien.com",
+"a": 2008
+},
+{
+"n": "Le Méridien Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.420189,
+"lon": 39.829072,
+"url": "https://www.marriott.com/JEDMM",
+"mail": "info.1890@lemeridien.com"
+},
+{
+"n": "Le Méridien Riyadh",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.728667,
+"lon": 46.667833,
+"url": "https://www.marriott.com/RUHMD",
+"mail": "lm.ruhmd.reservations@lemeridien.com"
+},
+{
+"n": "Le Méridien Tabuk",
+"ville": "Tabuk",
+"pays": "SAU",
+"lat": 28.4157,
+"lon": 36.5623,
+"url": "https://www.marriott.com/TUUMD",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Le Royal Méridien Abu Dhabi",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.49617,
+"lon": 54.365759,
+"url": "https://www.marriott.com/AUHDM"
+},
+{
+"n": "Le Méridien Abu Dhabi Resort",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.499607,
+"lon": 54.38108,
+"url": "https://www.marriott.com/AUHMD",
+"mail": "reservations.lmad@adnhmc.com"
+},
+{
+"n": "Le Méridien Dubai Hotel & Conference Centre",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.248883,
+"lon": 55.347522,
+"url": "https://www.marriott.com/DXBMD",
+"mail": "reservations.lmdubai@lemeridien.com"
+},
+{
+"n": "Le Méridien Mina Seyahi Beach Resort & Waterpark",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.091776,
+"lon": 55.147411,
+"url": "https://www.marriott.com/DXBMS",
+"mail": "service.01895@lemeridien.com"
+},
+{
+"n": "Le Royal Méridien Beach Resort & Spa",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.0838,
+"lon": 55.1409,
+"url": "https://www.marriott.com/DXBBM",
+"mail": "reservations.lrmgh@marriott.com"
+},
+{
+"n": "Le Méridien Al Aqah Beach Resort",
+"ville": "Fujairah",
+"pays": "ARE",
+"lat": 25.506786,
+"lon": 56.361724,
+"url": "https://www.marriott.com/FJRMD",
+"mail": "reservation.lmaa@lemeridien.com",
+"a": 2002
+},
+{
+"n": "Le Méridien Richmond Pinnacle Hotel",
+"ville": "Richmond",
+"pays": "CAN",
+"lat": 49.190264,
+"lon": -123.12974,
+"url": "https://www.marriott.com/YVRRL",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Le Méridien Toronto Pinnacle Hotel",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.6425,
+"lon": -79.3746,
+"url": "https://www.marriott.com/YYZLM",
+"a": 2026
+},
+{
+"n": "Le Méridien Pasadena Arcadia",
+"ville": "Arcadia",
+"pays": "USA",
+"lat": 34.139616,
+"lon": -118.037281,
+"url": "https://www.marriott.com/LAXME",
+"a": 2021
+},
+{
+"n": "Le Méridien San Diego Downtown",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.71898,
+"lon": -117.167417,
+"url": "https://www.marriott.com/SANMD",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Le Méridien Denver Downtown",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.744188,
+"lon": -104.993694,
+"url": "https://www.marriott.com/DENMD",
+"mail": "lemeridiendenver@whitelodging.com",
+"a": 2017
+},
+{
+"n": "Le Méridien Washington, D.C., The Madison",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.905133,
+"lon": -77.033993,
+"url": "https://www.marriott.com/WASMM",
+"mail": "reservations@themadisonhoteldc.com"
+},
+{
+"n": "Le Méridien Dania Beach at Fort Lauderdale Airport",
+"ville": "Dania Beach",
+"pays": "USA",
+"lat": 26.061959,
+"lon": -80.162226,
+"url": "https://www.marriott.com/FLLDA",
+"mail": "info@lemeridiendaniabeach.com"
+},
+{
+"n": "Le Méridien Tampa, The Courthouse",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.951472,
+"lon": -82.458139,
+"url": "https://www.marriott.com/TPAMD",
+"mail": "info@lemeridientampa.com"
+},
+{
+"n": "Le Méridien Atlanta Perimeter",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.927799,
+"lon": -84.338272,
+"url": "https://www.marriott.com/ATLLM"
+},
+{
+"n": "Le Méridien Essex Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.871792,
+"lon": -87.624592,
+"url": "https://www.marriott.com/CHILD",
+"mail": "frontdesk@lemeridienessexchicago.com"
+},
+{
+"n": "Le Méridien Chicago - Oakbrook Center",
+"ville": "Oak Brook",
+"pays": "USA",
+"lat": 41.84906,
+"lon": -87.948159,
+"url": "https://www.marriott.com/CHIMB",
+"mail": "front.desk@lemeridienoakbrook.com"
+},
+{
+"n": "Le Méridien Indianapolis",
+"ville": "Indianapolis",
+"pays": "USA",
+"lat": 39.765108,
+"lon": -86.159809,
+"url": "https://www.marriott.com/INDMD"
+},
+{
+"n": "Le Méridien New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.948858,
+"lon": -90.066291,
+"url": "https://www.marriott.com/MSYMD"
+},
+{
+"n": "Le Méridien Boston Cambridge",
+"ville": "Cambridge",
+"pays": "USA",
+"lat": 42.3624,
+"lon": -71.100197,
+"url": "https://www.marriott.com/BOSBM",
+"mail": "reservations@lemeridiencambridge.com"
+},
+{
+"n": "Le Méridien St. Louis Downtown",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.628736,
+"lon": -90.195467,
+"url": "https://www.marriott.com/STLMO",
+"mail": "hotel.stlmo@hawkeyehotels.com"
+},
+{
+"n": "Le Méridien St. Louis Clayton",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.647264,
+"lon": -90.336435,
+"url": "https://www.marriott.com/STLMY",
+"mail": "Info@lemeridienclayton.com"
+},
+{
+"n": "Le Méridien Charlotte",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.216904,
+"lon": -80.837799,
+"url": "https://www.marriott.com/CLTMD"
+},
+{
+"n": "Le Méridien New York, Fifth Avenue",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.746594,
+"lon": -73.986448,
+"url": "https://www.marriott.com/NYCMU"
+},
+{
+"n": "Le Méridien New York, Central Park",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.764728,
+"lon": -73.978419,
+"url": "https://www.marriott.com/NYCMO",
+"mail": "fom@lemeridienNYC.com"
+},
+{
+"n": "The Summit Hotel",
+"ville": "Cincinnati",
+"pays": "USA",
+"lat": 39.159012,
+"lon": -84.403112,
+"url": "https://www.marriott.com/CVGNM",
+"mail": "info@thesummithotel.com"
+},
+{
+"n": "Le Méridien Columbus, The Joseph",
+"ville": "Columbus",
+"pays": "USA",
+"lat": 39.975336,
+"lon": -83.002766,
+"url": "https://www.marriott.com/CMHDM",
+"mail": "info@lemeridiencolumbus.com",
+"a": 2015
+},
+{
+"n": "Le Méridien Dallas by the Galleria",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.930622,
+"lon": -96.818098,
+"url": "https://www.marriott.com/DALMD",
+"mail": "frontoffice@lemeridiendallas.com"
+},
+{
+"n": "Le Méridien Fort Worth Downtown",
+"ville": "Fort Worth",
+"pays": "USA",
+"lat": 32.75285,
+"lon": -97.32867,
+"url": "https://www.marriott.com/DALWM",
+"mail": "FWMinfo@lemeridienfortworth.com",
+"a": 2024
+},
+{
+"n": "Le Méridien Houston Downtown",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.756986,
+"lon": -95.362711,
+"url": "https://www.marriott.com/HOUDM",
+"mail": "Front.desk@lemeridienhoustondowntown.com",
+"a": 2017
+},
+{
+"n": "Le Méridien Salt Lake City Downtown",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.766167,
+"lon": -111.897028,
+"url": "https://www.marriott.com/SLCLD",
+"mail": "reservations@lemeridiensaltlake.com",
+"a": 2023
+},
+{
+"n": "Le Méridien Arlington",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 38.897316,
+"lon": -77.070129,
+"url": "https://www.marriott.com/WASRL",
+"mail": "reservations@lemeridienarlington.com"
+},
+{
+"n": "Le Méridien Santiago",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.438244,
+"lon": -70.637204,
+"url": "https://www.marriott.com/SCLHP",
+"mail": "contacto@lemeridiensantiago.cl"
+}
+]
+}

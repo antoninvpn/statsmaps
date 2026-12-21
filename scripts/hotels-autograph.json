@@ -1,5 +1,5 @@
 {
-"source": "Liste officielle de autograph-hotels.marriott.com (fichier Marriott marriott_properties_AK), 20/12/2026 : 395 fiches, position, e-mail, dates. Fable Dunedin : position OpenStreetMap (absente du fichier). Écarté : The Christopher Hotel & Residences (projet 2027 sans ville ni position). Noms sans « , Autograph Collection ». Statut P (pas encore ouvert) = en construction avec l'année prévue. E-mails nominatifs ou internes (direction, ventes) retirés. Année seulement si l'hôtel a ouvert directement sous Autograph (date d'ouverture ≈ année de construction).",
+"source": "Liste officielle de autograph-hotels.marriott.com (fichier Marriott marriott_properties_AK), 20/12/2026 : 395 fiches, position, e-mail, dates. Fable Dunedin : position OpenStreetMap (absente du fichier). Écarté : The Christopher Hotel & Residences (projet 2027 sans ville ni position). Noms sans « , Autograph Collection ». Statut P (pas encore ouvert) = en construction avec l'année prévue. E-mails nominatifs ou internes (direction, ventes) retirés. Année seulement si l'hôtel a ouvert directement sous Autograph (date d'ouverture ≈ année de construction). Positions de Chine continentale converties de GCJ-02 en WGS84 le 21/12/2026 (5 hôtels).",
 "hotels": [
 {
 "n": "Sankara Nairobi",
@@ -80,8 +80,8 @@
 "n": "The Shanhaitian Resort Sanya",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.22317,
-"lon": 109.519485,
+"lat": 18.224887,
+"lon": 109.515423,
 "url": "https://www.marriott.com/SYXAK",
 "mail": "AK.SYXAK.Reservation@autographhotels.com",
 "a": 2017
@@ -99,8 +99,8 @@
 "n": "The QuchanInner Liyang",
 "ville": "Changzhou",
 "pays": "CHN",
-"lat": 31.1909754,
-"lon": 119.5408278,
+"lat": 31.193156,
+"lon": 119.535856,
 "url": "https://www.marriott.com/CZXQL",
 "mail": "Reservation@lyqcl.com"
 },
@@ -108,8 +108,8 @@
 "n": "Nanjing, Jiangning",
 "ville": "Nanjing",
 "pays": "CHN",
-"lat": 32.0708052,
-"lon": 119.0044611,
+"lat": 32.072828,
+"lon": 118.999192,
 "url": "https://www.marriott.com/NKGAR",
 "mail": "nkgar.guestservice@autograph.com",
 "a": 2021
@@ -118,16 +118,16 @@
 "n": "The Sifang Hotel Nanjing",
 "ville": "Nanjing",
 "pays": "CHN",
-"lat": 32.113852076,
-"lon": 118.640174238,
+"lat": 32.116053,
+"lon": 118.635121,
 "url": "https://www.marriott.com/NKGAK"
 },
 {
 "n": "Flow and Co. Qingdao",
 "ville": "Qingdao",
 "pays": "CHN",
-"lat": 36.082731,
-"lon": 120.450499,
+"lat": 36.082494,
+"lon": 120.445455,
 "url": "https://www.marriott.com/TAOAK",
 "mail": "Reservation@flow-autographhotels.com",
 "a": 2024

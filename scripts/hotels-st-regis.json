@@ -1,5 +1,5 @@
 {
-"source": "Liste officielle de stregis.com (fichier Marriott marriott_properties_XR), 18/12/2026 : position, e-mail, date d'ouverture. Écartés : résidences (Bermudes, Cap Cana, Residence Club d'Aspen) et ARTEZIA Bengaluru (ex-St. Regis, rebaptisé). E-mails nominatifs (personnes) retirés. Année gardée seulement si l'hôtel a ouvert directement sous St. Regis (date d'ouverture ≈ année de construction) ; New York = 1904 (le St. Regis d'origine). Londres : ouverture prévue en 2027.",
+"source": "Liste officielle de stregis.com (fichier Marriott marriott_properties_XR), 18/12/2026 : position, e-mail, date d'ouverture. Écartés : résidences (Bermudes, Cap Cana, Residence Club d'Aspen) et ARTEZIA Bengaluru (ex-St. Regis, rebaptisé). E-mails nominatifs (personnes) retirés. Année gardée seulement si l'hôtel a ouvert directement sous St. Regis (date d'ouverture ≈ année de construction) ; New York = 1904 (le St. Regis d'origine). Londres : ouverture prévue en 2027. Positions de Chine continentale converties de GCJ-02 en WGS84 le 21/12/2026 (9 hôtels) ; position OpenStreetMap pour The St. Regis Sanya Yalong Bay Resort.",
 "hotels": [
 {
 "n": "The St. Regis New Capital, Cairo",
@@ -42,8 +42,8 @@
 "n": "The St. Regis Beijing",
 "ville": "Beijing",
 "pays": "CHN",
-"lat": 39.910847,
-"lon": 116.440155,
+"lat": 39.909474,
+"lon": 116.433954,
 "url": "https://www.marriott.com/BJSXR",
 "mail": "reservation.beijing@stregis.com",
 "a": 1997
@@ -82,8 +82,8 @@
 "n": "The St. Regis Sanya Yalong Bay Resort",
 "ville": "Sanya",
 "pays": "CHN",
-"lat": 18.218383,
-"lon": 109.612113,
+"lat": 18.218578,
+"lon": 109.612014,
 "url": "https://www.marriott.com/SYXXR",
 "mail": "reservations.sanya@stregis.com",
 "a": 2011
@@ -102,8 +102,8 @@
 "n": "The St. Regis Changsha",
 "ville": "Changsha",
 "pays": "CHN",
-"lat": 28.169556,
-"lon": 113.044209,
+"lat": 28.172784,
+"lon": 113.038418,
 "url": "https://www.marriott.com/CSXXR",
 "mail": "stregis.changsha@stregishotels.com",
 "a": 2017
@@ -122,8 +122,8 @@
 "n": "The St. Regis Chengdu",
 "ville": "Chengdu",
 "pays": "CHN",
-"lat": 30.6605,
-"lon": 104.0743,
+"lat": 30.66291,
+"lon": 104.071778,
 "url": "https://www.marriott.com/CTUXR",
 "mail": "chengdu.butler@stregis.com",
 "a": 2014
@@ -132,8 +132,8 @@
 "n": "The St. Regis Shanghai Jingan",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.231014,
-"lon": 121.456309,
+"lat": 31.232912,
+"lon": 121.451734,
 "url": "https://www.marriott.com/SHAXR",
 "mail": "reservations.shanghai@stregis.com",
 "a": 2017
@@ -142,8 +142,8 @@
 "n": "The St. Regis on the Bund, Shanghai",
 "ville": "Shanghai",
 "pays": "CHN",
-"lat": 31.228094,
-"lon": 121.496578,
+"lat": 31.230104,
+"lon": 121.492135,
 "url": "https://www.marriott.com/SHAXB",
 "mail": "sr.shaxb.reservation@stregis.com"
 },
@@ -151,8 +151,8 @@
 "n": "The St. Regis Qingdao",
 "ville": "Qingdao",
 "pays": "CHN",
-"lat": 36.0565,
-"lon": 120.3699,
+"lat": 36.056239,
+"lon": 120.364776,
 "url": "https://www.marriott.com/TAOXR",
 "a": 2021
 },
@@ -160,8 +160,8 @@
 "n": "The St. Regis Tianjin",
 "ville": "Tianjin",
 "pays": "CHN",
-"lat": 39.129677,
-"lon": 117.197406,
+"lat": 39.128638,
+"lon": 117.191097,
 "url": "https://www.marriott.com/TSNXR",
 "mail": "stregis.tianjin@stregis.com",
 "a": 2011
@@ -170,8 +170,8 @@
 "n": "The St. Regis Lhasa Resort",
 "ville": "Lhasa",
 "pays": "CHN",
-"lat": 29.646377,
-"lon": 91.141901,
+"lat": 29.649114,
+"lon": 91.140373,
 "url": "https://www.marriott.com/LXAXR",
 "mail": "reservation.lhasa@marriott.com",
 "a": 2010
