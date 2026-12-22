@@ -111,6 +111,66 @@ AVIONS = {
             ("AV-8B+ Harrier (marine)", 11, 0),
         ],
     },
+    # Pologne. Lu le 22/12/2026.
+    # À venir : 32 F-35A commandés (22 livrés), 48 FA-50 (12 livrés, 36 FA-50PL
+    # commandés). Les MiG-29 seront retirés à la fin de leurs heures de vol.
+    "POL": {
+        "source": "https://en.wikipedia.org/wiki/Polish_Air_Force",
+        "avions": [
+            ("F-35A", 22, 32),
+            ("F-16C/D", 47, 47),
+            ("FA-50", 12, 48),
+            ("MiG-29", 10, 0),
+        ],
+    },
+    # Corée du Nord. Lu le 22/12/2026. ATTENTION : le tableau compte des
+    # avions dont beaucoup ne volent plus (« 35 (4 airworthy) » pour les
+    # MiG-29, « 56 (6 airworthy) » pour les MiG-23, « 34 (10 airworthy) »
+    # pour les Su-25, 36 Il-28 opérationnels sur 80). On garde le chiffre du
+    # tableau, comme pour les autres pays. Rien de commandé.
+    "PRK": {
+        "source": "https://en.wikipedia.org/wiki/Korean_People%27s_Army_Air_Force",
+        "avions": [
+            ("MiG-21", 26, 26),
+            ("MiG-29", 35, 35),
+            ("MiG-23", 56, 56),
+            ("Su-25", 34, 34),
+            ("Il-28 (H-5)", 80, 80),
+            ("Shenyang F-5 (MiG-17)", 106, 106),
+            ("Shenyang J-6 (MiG-19)", 97, 97),
+            ("Chengdu J-7 (MiG-21)", 30, 30),
+        ],
+    },
+    # Australie. Lu le 22/12/2026. Les 12 EA-18G Growler sont rangés par
+    # Wikipédia dans la « guerre électronique », pas dans les avions de combat.
+    # Rien de commandé.
+    "AUS": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Australian_Air_Force",
+        "avions": [
+            ("F/A-18F Super Hornet", 24, 24),
+            ("F-35A", 72, 72),
+        ],
+    },
+    # Canada. Lu le 22/12/2026.
+    # À venir : 88 F-35 commandés (2 livrés), achetés pour REMPLACER les Hornet,
+    # qui partent donc tous. 85 CF-18 « en service opérationnel » (103 en
+    # inventaire) : on garde 85, le chiffre de la colonne « In service ».
+    "CAN": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_Canadian_military_aircraft",
+        "avions": [
+            ("CF-18A/B Hornet", 85, 0),
+            ("F/A-18A/B Hornet (venus d'Australie)", 10, 0),
+            ("F-35A (CF-35)", 2, 88),
+        ],
+    },
+    # Mexique. Lu le 22/12/2026. Il ne reste que 3 F-5 (2 F-5E, 1 F-5F). Le
+    # projet d'acheter 12 chasseurs neufs n'est pas une commande : non compté.
+    "MEX": {
+        "source": "https://en.wikipedia.org/wiki/Mexican_Air_Force",
+        "avions": [
+            ("F-5E/F", 3, 3),
+        ],
+    },
 }
 
 
