@@ -287,6 +287,56 @@ AVIONS = {
             ("Rafale M (aéronavale)", 41, 41),
         ],
     },
+    # Espagne : armée de l'Air et de l'Espace ET marine (Harrier, lus dans
+    # l'article « Spanish Navy »). Lu le 22/12/2026.
+    # À venir : 20 Eurofighter Tranche 4 (projet Halcón I, livrés 2026-2030)
+    # et 25 Tranche 4+ (Halcón II). Aucun retrait écrit dans le tableau.
+    "ESP": {
+        "source": "https://en.wikipedia.org/wiki/Spanish_Air_and_Space_Force",
+        "avions": [
+            ("EF-18A+/M Hornet", 55, 55),
+            ("EF-18B+/BM Hornet (biplace)", 12, 12),
+            ("Eurofighter T1", 18, 18),
+            ("Eurofighter T2", 33, 33),
+            ("Eurofighter T3A", 19, 19),
+            ("Eurofighter T4 et T4+", 0, 45),
+            ("EAV-8B+ Harrier (marine)", 12, 12),
+            ("TAV-8B Harrier biplace (marine)", 1, 1),
+        ],
+    },
+    # Allemagne. Lu le 22/12/2026 dans « List of active equipment of the
+    # German Air Force », plus récent (World Air Forces 2027, « 127 en
+    # service fin 2026 ») que l'article général, qui donne encore 141
+    # Eurofighter et 63 Tornado IDS. Les 21 Tornado ECR sont rangés dans les
+    # « Special mission aircraft » : non comptés.
+    # À venir : 34 F-35A de plus ; 38 Eurofighter Tranche 4 et 20 Tranche 5.
+    # Les Tornado IDS sont remplacés par les F-35. Les 15 Eurofighter EK
+    # seront transformés à partir d'appareils existants : pas d'avion en plus.
+    "DEU": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_equipment_of_the_German_Air_Force",
+        "avions": [
+            ("Eurofighter T1", 20, 20),
+            ("Eurofighter T2", 76, 76),
+            ("Eurofighter T3A", 31, 31),
+            ("Eurofighter T4 et T5", 0, 38 + 20),
+            ("Tornado IDS", 60, 0),
+            ("F-35A", 1, 35),
+        ],
+    },
+    # Grèce. Lu le 22/12/2026. Le tableau annonce lui-même « Combat aircraft
+    # (216) ». Les 60 F-16V sont des F-16C/D modernisés, déjà dans les 152.
+    # À venir : 20 F-35A commandés (20 de plus en option : non comptés). Les
+    # F-4 Phantom « will be soon retired ».
+    "GRC": {
+        "source": "https://en.wikipedia.org/wiki/Hellenic_Air_Force",
+        "avions": [
+            ("Rafale EG/DG", 24, 24),
+            ("F-16C/D (dont 60 F-16V)", 152, 152),
+            ("Mirage 2000-5 Mk II", 24, 24),
+            ("F-4E Phantom", 16, 0),
+            ("F-35A", 0, 20),
+        ],
+    },
 }
 
 
