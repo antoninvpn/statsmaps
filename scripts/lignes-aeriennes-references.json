@@ -1595,6 +1595,17 @@
    "vOa": "Guadalajara",
    "wd": "Q932025"
   },
+  "GDN": {
+   "aEn": "Gdańsk Lech Wałęsa Airport",
+   "aFr": "aéroport Lech-Wałęsa de Gdańsk",
+   "lat": 54.3775,
+   "lon": 18.4661,
+   "oa": "Gdańsk Lech Wałęsa Airport",
+   "vEn": "Gdańsk",
+   "vFr": "Gdańsk",
+   "vOa": "Gdańsk",
+   "wd": "Q779984"
+  },
   "GHV": {
    "aEn": "Brașov Airport",
    "aFr": "aéroport de Brașov",

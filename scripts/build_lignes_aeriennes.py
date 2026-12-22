@@ -6,19 +6,21 @@ build_lignes_aeriennes.py — la carte « Lignes aériennes » (rubrique Voyage)
 
 POUR COMMENCER (demande d'Antonin, 21 décembre 2026) : les destinations de
 Paris-Charles de Gaulle (CDG) et, pour chacune, les compagnies qui y vont.
-Plus tard : d'autres aéroports (Orly est presque prêt : mêmes fiches ADP).
+Puis Paris-Orly (ORY), ajouté le 22 décembre 2026 : mêmes fiches ADP.
 
 D'OÙ VIENNENT LES DONNÉES :
   - les DESTINATIONS et les COMPAGNIES : le site officiel de Paris Aéroport
     (Groupe ADP), parisaeroport.fr/fr/passagers/vols/destinations/cdg, et la
-    fiche de chaque destination (compagnies et terminal). Ces fiches mélangent
-    CDG et Orly : on ne garde que les lignes « Paris-CDG ». Le site a une
+    fiche de chaque destination (compagnies et terminal). La liste est la même
+    pour les deux aéroports, et chaque fiche donne pour chaque compagnie
+    « Paris-CDG Terminal 2E » et/ou « Paris-ORY Orly 3 » : c'est ce qui range
+    une ligne à CDG ou à Orly. Le site a une
     protection contre les robots : il a été lu dans le navigateur, comme un
     visiteur, et recopié dans scripts/lignes-aeriennes-cdg.json (choix
     d'Antonin : c'est la source qui fait foi) ;
   - les LIGNES À VENIR (pointillés) : Wikipédia (« Paris Charles de Gaulle
     Airport », section Airlines and destinations, mentions « begins … ») et,
-    pour la Syrie, l'annonce de l'aviation civile syrienne (voir A_VENIR) ;
+    « Paris Orly Airport » pour Orly, et, pour la Syrie, l'annonce de l'aviation civile syrienne (voir A_VENIR) ;
   - les NOMS des aéroports et des villes (français, anglais), leur POSITION,
     les NOMS et LOGOS des compagnies : Wikidata et Wikimedia Commons, avec
     OurAirports (domaine public) quand Wikidata n'a pas la position. Tout cela
@@ -58,6 +60,12 @@ AEROPORTS_DEPART = {
             "v": {"fr": "Paris", "en": "Paris"}, "iso": "FRA",
             "lat": 49.0097, "lon": 2.5479,
             "source": "https://www.parisaeroport.fr/fr/passagers/vols/destinations/cdg"},
+    # Les terminaux d'Orly s'appellent « Orly 1 » à « Orly 4 » : t remplace
+    # le mot « Terminal » dans la bulle.
+    "ORY": {"n": {"fr": "Paris-Orly", "en": "Paris Orly"},
+            "v": {"fr": "Paris", "en": "Paris"}, "iso": "FRA",
+            "lat": 48.7262, "lon": 2.3652, "t": "Orly",
+            "source": "https://www.parisaeroport.fr/fr/passagers/vols/destinations/ory"},
 }
 
 # Ce que le site d'ADP range parmi les « compagnies » mais qui n'en est pas une.
@@ -89,12 +97,15 @@ A_VENIR = [
     # Syrie (Antonin, 21/12/2026) : reprise espérée début 2027, compagnie et
     # aéroport parisien pas encore annoncés.
     ("CDG", "DAM", None, "2027", "https://sana.sy/fr/syria-and-the-world/2345567/"),
+    # Orly (Wikipédia « Paris Orly Airport », relu le 22/12/2026).
+    ("ORY", "DUS", "EW", "2027-03-28", "https://newscloud.eurowings.com/eurowings-newscloud-ticker--16-dezember-2026/"),
+    ("ORY", "GDN", "LO", "2027-04-05", "https://pressoffice.lot.com/468511-lot-polish-airlines-launches-a-new-direct-connection-between-gdansk-and-paris-orly/"),
 ]
 
 # Le pays des destinations qui ne sont pas encore sur le site d'ADP.
 PAYS_A_VENIR = {"AUS": "USA", "BNA": "USA", "SAN": "USA", "DEN": "USA", "SEA": "USA",
                 "EMA": "GBR", "CWL": "GBR", "GOA": "ITA", "NOC": "IRL", "SVG": "NOR",
-                "SZG": "AUT", "GDL": "MEX", "DAM": "SYR"}
+                "SZG": "AUT", "GDL": "MEX", "DAM": "SYR", "GDN": "POL"}
 
 # Les toponymes choisis par Antonin, sur toutes les cartes.
 TOPONYMES_FR = {
@@ -328,9 +339,15 @@ def toponyme(nom):
     return TOPONYMES_FR.get(nom, nom)
 
 
-def terminaux(texte):
-    """« Paris-CDG Terminal 2A / Paris-ORY Orly 4 » -> ["2A"] (CDG seulement)."""
-    return [m.group(1) for m in re.finditer(r"Paris-CDG Terminal\s*([0-9][A-Z]?)", texte)]
+MOTIFS_TERMINAUX = {
+    "CDG": re.compile(r"Paris-CDG Terminal\s*([0-9][A-Z]?)"),
+    "ORY": re.compile(r"Paris-ORY Orly\s*([0-9])"),
+}
+
+
+def terminaux(texte, depart):
+    """« Paris-CDG Terminal 2A / Paris-ORY Orly 4 » -> ["2A"] pour CDG, ["4"] pour ORY."""
+    return [m.group(1) for m in MOTIFS_TERMINAUX[depart].finditer(texte)]
 
 
 # Les compagnies dont le nom anglais de Wikidata ne convient pas (ou absent).
@@ -356,7 +373,7 @@ NOMS_COMPAGNIES = {
     "S4": "Azores Airlines", "DNU": "DOT LT", "HC": "Air Sénégal",
     "KLJ": "KlasJet", "F4": "Fly4 Airlines", "SS": "Corsair", "TO": "Transavia",
     "G3": "Gol", "LX": "Swiss", "QF": "Qantas", "B6": "JetBlue",
-    "DE": "Condor", "GR": "Aurigny", "CY": "Cyprus Airways", "TX": "Air Caraïbes",
+    "DE": "Condor", "GR": "Aurigny", "CY": "Cyprus Airways", "TX": "Air Caraïbes", "CAJ": "Air Caraïbes Atlantique",
 }
 
 # Les villes que Wikidata nomme mal (une région, une commune voisine…) :
@@ -433,20 +450,24 @@ def construire():
     destinations = {}
     sans_position = []
     for d in adp["destinations"]:
-        lignes = []
-        for c in d["compagnies"]:
-            if c["code"] in PAS_DES_COMPAGNIES or ("CDG", d["iata"], c["code"]) in LIGNES_RETIREES:
-                continue
-            t = terminaux(c["terminal"])
-            if t:
-                lignes.append([compagnie(c["code"], c["nom"]), " ".join(t)])
-        if not lignes:
-            continue  # destination desservie seulement depuis Orly
+        de = {}
+        for depart in AEROPORTS_DEPART:
+            lignes = []
+            for c in d["compagnies"]:
+                if c["code"] in PAS_DES_COMPAGNIES or (depart, d["iata"], c["code"]) in LIGNES_RETIREES:
+                    continue
+                t = terminaux(c["terminal"], depart)
+                if t:
+                    lignes.append([compagnie(c["code"], c["nom"]), " ".join(t)])
+            if lignes:
+                de[depart] = sorted(lignes, key=lambda l: compagnies[l[0]]["n"].lower())
+        if not de:
+            continue  # fiche sans aucune compagnie (vol saisonnier, pas encore ouvert)
         a = aeroport(d["iata"], d["nom"], d["iso2"], d["pays"])
         if not a:
             sans_position.append(d["iata"])
             continue
-        a["de"] = {"CDG": sorted(lignes, key=lambda l: compagnies[l[0]]["n"].lower())}
+        a["de"] = de
         destinations[d["iata"]] = a
 
     # Les lignes à venir : sur une destination existante, ou une nouvelle.
@@ -458,8 +479,9 @@ def construire():
                 sans_position.append(code)
                 continue
             a["iso"] = a["iso"] or PAYS_A_VENIR.get(code, "")
-            a["de"] = {depart: []}
+            a["de"] = {}
             destinations[code] = a
+        a["de"].setdefault(depart, [])
         a.setdefault("av", {}).setdefault(depart, []).append(
             {"c": compagnie(comp, comp) if comp else None, "d": date, "src": source})
 
@@ -475,9 +497,13 @@ def construire():
         "destinations": sorted(destinations.values(), key=lambda a: a["id"]),
     }
     ecrire_json(SORTIE, sortie, compact=True)
-    n_av = sum(len(a.get("av", {}).get("CDG", [])) for a in destinations.values())
-    print("CDG : %d destinations, %d compagnies, %d lignes à venir -> %s"
-          % (len(destinations), len(compagnies), n_av, os.path.relpath(SORTIE, RACINE)))
+    for depart in AEROPORTS_DEPART:
+        ici = [a for a in destinations.values() if depart in a["de"]]
+        n_comp = len({l[0] for a in ici for l in a["de"][depart]})
+        n_av = sum(len(a.get("av", {}).get(depart, [])) for a in ici)
+        print("%s : %d destinations, %d compagnies, %d lignes à venir"
+              % (depart, len(ici), n_comp, n_av))
+    print("-> %s" % os.path.relpath(SORTIE, RACINE))
 
 
 if __name__ == "__main__":

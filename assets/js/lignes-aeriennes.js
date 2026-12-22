@@ -74,7 +74,7 @@
   var bulle = null;
   var destChoisie = null;
 
-  /* L'aéroport de départ choisi (un seul pour l'instant : CDG). */
+  /* L'aéroport de départ choisi : CDG au départ, ou Orly (case « Aéroports »). */
   var depart = "CDG";
   /* Les compagnies décochées dans la case « Compagnies » : au départ, toutes
      sont cochées. */
@@ -293,6 +293,7 @@
     if (!carte || !carte.getSource("lignes")) return;
     carte.getSource("lignes").setData(lignesGeoJSON());
     carte.getSource("points").setData(pointsGeoJSON());
+    carte.getSource("depart").setData(departGeoJSON());
   }
 
   function ajouterCouches() {
@@ -436,12 +437,16 @@
       langue, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   }
 
-  /* « 2A 3 » -> « Terminaux 2A et 3 » ; « 2E » -> « Terminal 2E ». */
+  /* « 2A 3 » -> « Terminaux 2A et 3 » ; « 2E » -> « Terminal 2E ».
+     À Orly, les terminaux s'appellent « Orly 1 » à « Orly 4 » :
+     « 1 3 » -> « Orly 1 et 3 ». */
   function terminaux(texte) {
     var liste = String(texte || "").split(" ").filter(Boolean);
-    if (liste.length < 2) return t("vols_terminal") + " " + liste.join("");
-    return t("vols_terminaux") + " " + liste.slice(0, -1).join(", ") + " " +
-      t("hotels_et") + " " + liste[liste.length - 1];
+    var fin = liste.length < 2 ? liste.join("") :
+      liste.slice(0, -1).join(", ") + " " + t("hotels_et") + " " + liste[liste.length - 1];
+    var mot = departCourant().t;
+    if (mot) return mot + " " + fin;
+    return t(liste.length < 2 ? "vols_terminal" : "vols_terminaux") + " " + fin;
   }
 
   function contenuDeLaBulle(d) {
@@ -531,6 +536,13 @@
   var compagniesOuvert = false;
   var filtreCompagnie = "";
   function changer() {
+    /* Une destination que le nouvel aéroport ne dessert pas : on ferme sa bulle. */
+    if (bulle && destChoisie && !montre(destParId[destChoisie])) {
+      var b = bulle;
+      bulle = null;
+      destChoisie = null;
+      b.remove();
+    }
     fabriquerOnglets();
     dessinerListe();
     rafraichirCarte();
@@ -544,7 +556,7 @@
     var ligne = document.createElement("div");
     ligne.className = "choix-chaines__ligne";
 
-    /* La case « Aéroports » : un seul pour l'instant, CDG. */
+    /* La case « Aéroports » : CDG ou Orly. */
     var bA = document.createElement("button");
     bA.type = "button";
     bA.className = "choix-chaines__bouton choix-chaines__bouton--cat";
