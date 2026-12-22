@@ -171,6 +171,62 @@ AVIONS = {
             ("F-5E/F", 3, 3),
         ],
     },
+    # Inde : armée de l'air ET marine. Lu le 22/12/2026. La page range les
+    # biplaces d'entraînement (Mirage 2000TH, Tejas biplace, Jaguar-IB) dans
+    # une partie « Fighter trainers » à part : non comptés, comme les autres
+    # avions d'école. Les MiG-21 sont retirés depuis 2025.
+    # À venir : 141 Tejas Mk 1A et 12 Su-30MKI commandés, 26 Rafale M pour la
+    # marine. Les 114 Rafale de l'armée de l'air sont « planned », pas
+    # commandés : non comptés. Aucun retrait annoncé dans le tableau.
+    "IND": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_Indian_military_aircraft",
+        "avions": [
+            ("Mirage 2000H/I", 36, 36),
+            ("Rafale EH/DH", 36, 36),
+            ("Tejas Mk 1", 30, 30),
+            ("Tejas Mk 1A", 0, 141),
+            ("MiG-29B/UPG/UB", 59, 59),
+            ("Su-30MKI", 258, 258 + 12),
+            ("Jaguar-IM/IS", 86, 86),
+            ("Rafale M (marine)", 0, 26),
+            ("MiG-29K/KUB (marine)", 40, 40),
+        ],
+    },
+    # Singapour. Lu le 22/12/2026.
+    # À venir : 8 F-35A et 11 F-35B commandés.
+    "SGP": {
+        "source": "https://en.wikipedia.org/wiki/Republic_of_Singapore_Air_Force",
+        "avions": [
+            ("F-15SG", 40, 40),
+            ("F-16C/D", 59, 59),
+            ("F-35A", 0, 8),
+            ("F-35B", 1, 12),
+        ],
+    },
+    # Bélarus. Lu le 22/12/2026. Rien de commandé dans le tableau.
+    "BLR": {
+        "source": "https://en.wikipedia.org/wiki/Belarusian_Air_Force",
+        "avions": [
+            ("MiG-29", 32, 32),
+            ("Su-30SM/SM2", 16, 16),
+            ("Su-25", 25, 25),
+        ],
+    },
+    # Royaume-Uni : RAF et Fleet Air Arm. Lu le 22/12/2026. Les F-35B sont
+    # partagés entre les deux et listés deux fois sur la page : comptés une
+    # seule fois. Typhoon : 111 en service (125 en inventaire, avec les
+    # Tranche 1 retirés gardés pour les pièces).
+    # À venir : 12 F-35A au début des années 2030 (plan d'investissement de
+    # défense 2026). Les 4 derniers Tranche 1 (Malouines) sont remplacés par
+    # 4 Tranche 2 : le nombre de Typhoon ne bouge pas.
+    "GBR": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_United_Kingdom_military_aircraft",
+        "avions": [
+            ("Eurofighter Typhoon", 111, 111),
+            ("F-35B (RAF et marine)", 47, 47),
+            ("F-35A", 0, 12),
+        ],
+    },
 }
 
 
