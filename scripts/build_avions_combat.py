@@ -673,6 +673,21 @@ AVIONS = {
             ("MiG-31 (marine)", 32, 32),
         ],
     },
+    # Pays baltes. Lus le 22/12/2026. Aucun avion de combat : leur ciel est
+    # gardé par des chasseurs de l'OTAN (Baltic Air Policing). En Lettonie,
+    # les Super Tucano sont encore « in talks » : pas une commande.
+    "LVA": {
+        "source": "https://en.wikipedia.org/wiki/Latvian_Air_Force",
+        "avions": [],
+    },
+    "EST": {
+        "source": "https://en.wikipedia.org/wiki/Estonian_Air_Force",
+        "avions": [],
+    },
+    "LTU": {
+        "source": "https://en.wikipedia.org/wiki/Lithuanian_Air_Force",
+        "avions": [],
+    },
 }
 
 
