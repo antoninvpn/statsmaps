@@ -389,6 +389,26 @@ AVIONS = {
             ("F-35A", 27, 27 + 16),
         ],
     },
+    # Pays-Bas. Lu le 22/12/2026. Les F-16 sont partis : il ne reste que les
+    # F-35A (dont 8 pour l'entraînement).
+    # À venir : 5 F-35A commandés.
+    "NLD": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Netherlands_Air_and_Space_Force",
+        "avions": [
+            ("F-35A", 52, 57),
+        ],
+    },
+    # Belgique. Lu le 22/12/2026. (Le second tableau « Combat aircraft » de la
+    # page est celui de 1940 : ignoré.)
+    # À venir : 18 F-35A de plus (34 commandés en 2018 ; les 11 « planned »
+    # ne sont pas comptés). Les F-16 sont « gradually replaced by the F-35A ».
+    "BEL": {
+        "source": "https://en.wikipedia.org/wiki/Belgian_Air_Force",
+        "avions": [
+            ("F-16A/B", 44, 0),
+            ("F-35A", 16, 34),
+        ],
+    },
 }
 
 
