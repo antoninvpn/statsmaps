@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-21",
+"maj": "2026-12-22",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -1264,7 +1264,7 @@
 "couleur": "vert",
 "depuis": "2018-06-02",
 "en": "Pedro Sánchez",
-"fr": "Pedro Sánchez",
+"fr": "Perrillo",
 "g": "h",
 "ne": "1972-02-29",
 "photo": {
@@ -3344,15 +3344,9 @@
 "g": "h",
 "ne": "1984-01-08",
 "photo": {
-"auteur": "Cheongwadae / Blue House",
-"licence": "KOGL Type 1",
-"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong_Un_with_Honor_Guard_portrait.jpg",
-"visage": [
-0.502,
-0.29,
-0.305,
-0.243
-]
+"auteur": "Unknown author Unknown author",
+"licence": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong_Un.jpg"
 },
 "q": "Q56226",
 "titre": {
