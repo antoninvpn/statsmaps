@@ -245,7 +245,7 @@
   /* La case « Labels » (Antonin, 21/12/2026) : rien de coché = tous les
      hôtels ; un label coché = seulement les hôtels qui l'ont. Plus tard :
      clés Michelin, étoiles, diamants… */
-  var LABELS = ["lhw"];
+  var LABELS = ["lhw", "hha"];
   var labelsCoches = {};
   function aUnLabelCoche(h) {
     var coches = LABELS.filter(function (l) { return labelsCoches[l]; });
