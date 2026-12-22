@@ -23,7 +23,9 @@ CE QU'ON COMPTE
   biplaces d'entraînement (F-15DJ, F-2B…) et de guerre électronique (Tornado
   ECR), qui restent des avions de combat. Marine comprise (F-35B et Harrier
   italiens).
-  On ne compte PAS : les avions d'école (L-39, M-346…), même armés, les
+  On ne compte PAS : les bombardiers, qui auront leur propre carte (B-52,
+  B-2, Il-28… ; décision d'Antonin du 22/12/2026), les avions d'école
+  (L-39, M-346…), même armés, les
   hélicoptères (même d'attaque), les drones, les avions de transport, de
   ravitaillement et de surveillance.
 
@@ -126,8 +128,9 @@ AVIONS = {
     # Corée du Nord. Lu le 22/12/2026. ATTENTION : le tableau compte des
     # avions dont beaucoup ne volent plus (« 35 (4 airworthy) » pour les
     # MiG-29, « 56 (6 airworthy) » pour les MiG-23, « 34 (10 airworthy) »
-    # pour les Su-25, 36 Il-28 opérationnels sur 80). On garde le chiffre du
-    # tableau, comme pour les autres pays. Rien de commandé.
+    # pour les Su-25). On garde le chiffre du tableau, comme pour les autres
+    # pays. Les 80 bombardiers Il-28 ne sont pas comptés (carte à part).
+    # Rien de commandé.
     "PRK": {
         "source": "https://en.wikipedia.org/wiki/Korean_People%27s_Army_Air_Force",
         "avions": [
@@ -135,7 +138,6 @@ AVIONS = {
             ("MiG-29", 35, 35),
             ("MiG-23", 56, 56),
             ("Su-25", 34, 34),
-            ("Il-28 (H-5)", 80, 80),
             ("Shenyang F-5 (MiG-17)", 106, 106),
             ("Shenyang J-6 (MiG-19)", 97, 97),
             ("Chengdu J-7 (MiG-21)", 30, 30),
@@ -472,6 +474,42 @@ AVIONS = {
         "avions": [
             ("Eurofighter Tranche 1", 15, 15),
             ("M-346F Block 20", 0, 12),
+        ],
+    },
+    # États-Unis : armée de l'air, marine ET Marines. Lu le 22/12/2026 dans
+    # trois pages : « List of active United States Air Force aircraft »,
+    # « List of active United States naval aircraft » et « United States
+    # Marine Corps Aviation ».
+    # Armée de l'air : chasseurs (1 794) et avions d'attaque (208, dont 30
+    # AC-130J). Les bombardiers (B-1, B-2, B-21, B-52) ne sont PAS comptés :
+    # ils auront leur propre carte (Antonin, 22/12/2026).
+    # Marine : les EA-18G Growler (guerre électronique) et les F-5 / F-16
+    # « Aggressor », qui jouent l'ennemi à l'entraînement, ne sont pas comptés.
+    # À venir : 161 F-35A (« between 161 and 189 on order » : le bas de la
+    # fourchette), 27 Super Hornet, 303 F-35B/C des Marines. Les 267 F-15EX
+    # « planned », les 273 F-35C « projected » et les 100 B-21 du programme
+    # ne sont pas des commandes : non comptés.
+    # Retraits (Antonin veut les retraits dans les parenthèses, 22/12/2026),
+    # lus dans les articles de chaque avion faute de l'être dans les
+    # tableaux : les F-15C/D (« retire their fleet of F-15C/Ds by 2026 »),
+    # les A-10 (tous retirés, repoussé à 2030) et les Hornet des Marines
+    # (« fully replaced by the F-35 » en 2030).
+    "USA": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_United_States_Air_Force_aircraft",
+        "avions": [
+            ("F-15C", 42, 0),
+            ("F-15E", 203, 203),
+            ("F-15EX", 27, 27),
+            ("F-16C", 814, 814),
+            ("F-22A", 183, 183),
+            ("F-35A", 525, 525 + 161),
+            ("OA-1K Skyraider II", 8, 8),
+            ("A-10C", 170, 0),
+            ("AC-130J", 30, 30),
+            ("F/A-18E/F Super Hornet (marine)", 591, 591 + 27),
+            ("F-35C (marine)", 91, 91),
+            ("F/A-18A/C/D Hornet (Marines)", 138, 0),
+            ("F-35B/C (Marines)", 127, 127 + 303),
         ],
     },
 }
