@@ -1,0 +1,319 @@
+{
+ "source": "fr.mamashelter.com (23/12/2026) : 22 hôtels ouverts, e-mails publics de chaque hôtel, années de la page « About us » (tous ouverts directement sous ce nom) ou de la presse. Positions OpenStreetMap. En construction : presse et ennismore.com (Amsterdam printemps 2027, Toulon et Val Thorens fin 2027, Bangkok 2029 ; Porto, Downtown LA, Casablanca, Medellín, Marrakech sans date sûre). Fermés, pas ajoutés : Los Angeles Hollywood (2025), Londres (2026), Rio (absent du site).",
+ "hotels": [
+  {
+   "n": "Mama Shelter Belgrade",
+   "ville": "Belgrade",
+   "pays": "SRB",
+   "lat": 44.8200834,
+   "lon": 20.4539534,
+   "url": "https://fr.mamashelter.com/belgrade/",
+   "a": 2018,
+   "mail": "belgrade@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Bordeaux",
+   "ville": "Bordeaux",
+   "pays": "FRA",
+   "lat": 44.8399505,
+   "lon": -0.5772275,
+   "url": "https://fr.mamashelter.com/bordeaux/",
+   "a": 2013,
+   "mail": "bordeaux@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Cape Town",
+   "ville": "Cape Town",
+   "pays": "ZAF",
+   "lat": -33.9212288,
+   "lon": 18.4179906,
+   "url": "https://fr.mamashelter.com/cape-town/",
+   "a": 2026,
+   "mail": "capetown@mamashelter.com",
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Dijon",
+   "ville": "Dijon",
+   "pays": "FRA",
+   "lat": 47.3222319,
+   "lon": 5.0339552,
+   "url": "https://fr.mamashelter.com/dijon/",
+   "a": 2023,
+   "mail": "dijon@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.1800846,
+   "lon": 55.2719425,
+   "url": "https://fr.mamashelter.com/dubai/",
+   "a": 2024,
+   "mail": "dubai@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Lake Como",
+   "ville": "Como",
+   "pays": "ITA",
+   "lat": 45.8084421,
+   "lon": 9.0740218,
+   "url": "https://fr.mamashelter.com/lake-como/",
+   "a": 2026,
+   "mail": "lakecomo@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Lille",
+   "ville": "Lille",
+   "pays": "FRA",
+   "lat": 50.6386804,
+   "lon": 3.0715951,
+   "url": "https://fr.mamashelter.com/lille/",
+   "a": 2019,
+   "mail": "lille@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Lisboa",
+   "ville": "Lisbon",
+   "pays": "PRT",
+   "lat": 38.7209664,
+   "lon": -9.152393,
+   "url": "https://fr.mamashelter.com/lisboa/",
+   "a": 2022,
+   "mail": "lisboa@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Luxembourg",
+   "ville": "Luxembourg",
+   "pays": "LUX",
+   "lat": 49.6210983,
+   "lon": 6.1439035,
+   "url": "https://fr.mamashelter.com/luxembourg/",
+   "a": 2020,
+   "mail": "luxembourg@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Lyon",
+   "ville": "Lyon",
+   "pays": "FRA",
+   "lat": 45.7469523,
+   "lon": 4.8450055,
+   "url": "https://fr.mamashelter.com/lyon/",
+   "a": 2013,
+   "mail": "lyon@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Marseille",
+   "ville": "Marseille",
+   "pays": "FRA",
+   "lat": 43.2904536,
+   "lon": 5.3888637,
+   "url": "https://fr.mamashelter.com/marseille/",
+   "a": 2012,
+   "mail": "marseille@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Mexico City",
+   "ville": "Mexico City",
+   "pays": "MEX",
+   "lat": 19.4175642,
+   "lon": -99.1616571,
+   "url": "https://fr.mamashelter.com/mexico-city/",
+   "a": 2026,
+   "mail": "mexicocity@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Nice",
+   "ville": "Nice",
+   "pays": "FRA",
+   "lat": 43.7028789,
+   "lon": 7.2890237,
+   "url": "https://fr.mamashelter.com/nice/",
+   "a": 2024,
+   "mail": "nice@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Paris East",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.8599665,
+   "lon": 2.4025574,
+   "url": "https://fr.mamashelter.com/paris-east/",
+   "a": 2008,
+   "mail": "pariseast@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Paris La Défense",
+   "ville": "Puteaux",
+   "pays": "FRA",
+   "lat": 48.8857247,
+   "lon": 2.2494119,
+   "url": "https://fr.mamashelter.com/paris-la-defense/",
+   "a": 2022,
+   "mail": "parisladefense@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Paris West",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.8288087,
+   "lon": 2.2921163,
+   "url": "https://fr.mamashelter.com/paris-west/",
+   "a": 2019,
+   "mail": "pariswest@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Prague",
+   "ville": "Prague",
+   "pays": "CZE",
+   "lat": 50.1026669,
+   "lon": 14.4315985,
+   "url": "https://fr.mamashelter.com/prague/",
+   "a": 2018,
+   "mail": "prague@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Rennes",
+   "ville": "Rennes",
+   "pays": "FRA",
+   "lat": 48.112448,
+   "lon": -1.6833483,
+   "url": "https://fr.mamashelter.com/rennes/",
+   "a": 2023,
+   "mail": "rennes@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Roma",
+   "ville": "Rome",
+   "pays": "ITA",
+   "lat": 41.9090052,
+   "lon": 12.4459708,
+   "url": "https://fr.mamashelter.com/roma/",
+   "a": 2021,
+   "mail": "roma@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Singapore",
+   "ville": "Singapore",
+   "pays": "SGP",
+   "lat": 1.2981776,
+   "lon": 103.8384472,
+   "url": "https://fr.mamashelter.com/singapore/",
+   "a": 2025,
+   "mail": "singapore@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Toulouse",
+   "ville": "Toulouse",
+   "pays": "FRA",
+   "lat": 43.6049476,
+   "lon": 1.4498943,
+   "url": "https://fr.mamashelter.com/toulouse/",
+   "a": 2018,
+   "mail": "toulouse@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Zurich",
+   "ville": "Zurich",
+   "pays": "CHE",
+   "lat": 47.4108187,
+   "lon": 8.5439548,
+   "url": "https://fr.mamashelter.com/zurich/",
+   "a": 2025,
+   "mail": "zurich@mamashelter.com"
+  },
+  {
+   "n": "Mama Shelter Amsterdam",
+   "ville": "Amsterdam",
+   "pays": "NLD",
+   "lat": 52.4003737,
+   "lon": 4.8929539,
+   "url": "https://all.accor.com/hotel/C396/index.fr.shtml",
+   "e": "chantier",
+   "a": 2027,
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Toulon",
+   "ville": "Toulon",
+   "pays": "FRA",
+   "lat": 43.121352,
+   "lon": 5.9347092,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "a": 2027,
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Val Thorens",
+   "ville": "Val Thorens",
+   "pays": "FRA",
+   "lat": 45.2979109,
+   "lon": 6.5822693,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "a": 2027,
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Bangkok",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.7507609,
+   "lon": 100.5384927,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "a": 2029,
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Porto",
+   "ville": "Porto",
+   "pays": "PRT",
+   "lat": 41.1477046,
+   "lon": -8.611325,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Downtown LA",
+   "ville": "Los Angeles",
+   "pays": "USA",
+   "lat": 34.040148,
+   "lon": -118.2565136,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier"
+  },
+  {
+   "n": "Mama Shelter Casablanca",
+   "ville": "Casablanca",
+   "pays": "MAR",
+   "lat": 33.5770141,
+   "lon": -7.6480351,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Medellín",
+   "ville": "Medellín",
+   "pays": "COL",
+   "lat": 6.2006197,
+   "lon": -75.5636832,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Mama Shelter Marrakech",
+   "ville": "Marrakech",
+   "pays": "MAR",
+   "lat": 31.6258257,
+   "lon": -7.9891608,
+   "url": "https://fr.mamashelter.com/",
+   "e": "chantier",
+   "approx": true
+  }
+ ]
+}
