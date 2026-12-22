@@ -1,0 +1,26 @@
+{
+ "source": "Demande d'Antonin (22/12/2026) : jkhotelgroup.com, les hôtels de Jeff Klein. Positions OpenStreetMap, e-mails des sites officiels. Les San Vicente Clubs (West Hollywood, Santa Monica, New York) sont des clubs privés réservés aux membres : pas ajoutés.",
+ "hotels": [
+  {
+   "n": "Sunset Tower Hotel",
+   "ville": "West Hollywood",
+   "pays": "USA",
+   "lat": 34.0950903,
+   "lon": -118.3721197,
+   "url": "https://www.sunsettowerhotel.com/",
+   "mail": "info@sunsettowerhotel.com",
+   "l": "sunsettower"
+  },
+  {
+   "n": "Hotel 850 SVB",
+   "ville": "West Hollywood",
+   "pays": "USA",
+   "lat": 34.0860729,
+   "lon": -118.3847088,
+   "url": "https://www.hotel850svb.com/",
+   "mail": "info@hotel850svb.com",
+   "a": 2018,
+   "l": "hotel850"
+  }
+ ]
+}
