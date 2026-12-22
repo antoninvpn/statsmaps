@@ -367,7 +367,11 @@ def mesurer(troncons, pays, pop):
         ligne = {"iso": iso, "km": km}
         if kmp:
             ligne["kmp"] = kmp
-            ligne["pp"] = round(100 * p["kmp"] / p["km"]) if p["km"] else 0
+            # Une décimale sous 1 % : le seul tunnel payant de la Belgique
+            # (Liefkenshoek) ou des Pays-Bas (Blankenburg) fait 0,2 %, et
+            # non 0 % (remarque d'Antonin, 22/12/2026).
+            part = 100 * p["kmp"] / p["km"] if p["km"] else 0
+            ligne["pp"] = round(part, 1) if part < 1 else round(part)
         if kmc:
             ligne["kmc"] = kmc
         if kmj:

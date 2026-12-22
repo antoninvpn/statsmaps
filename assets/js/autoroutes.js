@@ -638,7 +638,7 @@
   /* Le chiffre d'un pays pour le critère choisi, tel qu'il s'écrit. */
   function valeur(p, clef) {
     var v = p[clef];
-    if (clef === "pp") return formater(v || 0) + " %";
+    if (clef === "pp") return formater(v || 0, v && v < 1 ? 1 : 0) + " %";
     if (v === null || v === undefined || v === 0) return "—";
     if (clef === "kmh") return formater(v, v < 10 ? 1 : 0) + " km";
     return formater(v) + " km";
@@ -730,7 +730,7 @@
     var h = ['<li class="fiche">', '<div class="fiche__chiffres">'];
     h.push(chiffre(formater(p.km) + " km", t("autoroutes_d_autoroute")));
     if (p.kmh) h.push(chiffre(valeur(p, "kmh"), t("autoroutes_par_million")));
-    h.push(chiffre(formater(p.pp || 0) + " %", t("autoroutes_a_peage"), p.pp ? "#b8930a" : ""));
+    h.push(chiffre(valeur(p, "pp"), t("autoroutes_a_peage"), p.pp ? "#b8930a" : ""));
     if (p.kmc) {
       h.push(chiffre(formater(p.kmc) + " km", t("autoroutes_en_construction"), COULEURS[CHANTIER]));
     }
