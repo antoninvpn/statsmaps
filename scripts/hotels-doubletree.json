@@ -1,0 +1,6138 @@
+{
+"source": "hilton.com (fichier hotel-summary-extract.json, 22/12/2026) : 757 hôtels DoubleTree by Hilton (code DT) avec leur position. Chine continentale : position OpenStreetMap quand un DoubleTree OSM est à moins de 600 m (25), sinon convertie GCJ-02 → WGS84 et marquée approx (45). En construction = pas de séjour possible avant 2027 (année du premier séjour ; Auckland Albert Street et Benxi sans année fiable). Pas d'e-mail ni d'années (règle Hilton). Écarté (même endroit) : Shenzhen Airport Residences.",
+"hotels": [
+{
+"n": "Badamdar Hotel Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.35458,
+"lon": 49.80474,
+"url": "https://www.hilton.com/fr/hotels/bakuudi-badamdar-hotel-baku/"
+},
+{
+"n": "Bahia Mar Fort Lauderdale Beach - a DoubleTree by Hilton Hotel",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.112451,
+"lon": -80.105665,
+"url": "https://www.hilton.com/fr/hotels/fllbmdt-bahia-mar-fort-lauderdale-beach/"
+},
+{
+"n": "Chateau on the Park - Christchurch, a DoubleTree by Hilton",
+"ville": "Christchurch",
+"pays": "NZL",
+"lat": -43.52648,
+"lon": 172.611368,
+"url": "https://www.hilton.com/fr/hotels/chcnzdi-chateau-on-the-park-christchurch/"
+},
+{
+"n": "Desmond Hotel Malvern, a DoubleTree by Hilton",
+"ville": "Malvern",
+"pays": "USA",
+"lat": 40.055649,
+"lon": -75.526752,
+"url": "https://www.hilton.com/fr/hotels/phlmvdt-desmond-hotel-malvern/"
+},
+{
+"n": "DoubleTree Beach Resort by Hilton Hotel Tampa Bay - North Redington Beach",
+"ville": "North Redington Beach",
+"pays": "USA",
+"lat": 27.81963,
+"lon": -82.8256,
+"url": "https://www.hilton.com/fr/hotels/nornhdt-doubletree-beach-resort-tampa-bay-north-redington-beach/"
+},
+{
+"n": "DoubleTree By Hilton Bogota Calle 100",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.685547,
+"lon": -74.054641,
+"url": "https://www.hilton.com/fr/hotels/bogeddt-doubletree-bogota-calle-100/"
+},
+{
+"n": "DoubleTree By Hilton Taipei Zhongshan",
+"ville": "Taipei",
+"pays": "TWN",
+"lat": 25.051481,
+"lon": 121.522621,
+"url": "https://www.hilton.com/fr/hotels/tsatpdi-doubletree-taipei-zhongshan/"
+},
+{
+"n": "DoubleTree Fallsview Resort & Spa by Hilton - Niagara Falls",
+"ville": "Niagara Falls",
+"pays": "CAN",
+"lat": 43.0877,
+"lon": -79.0834,
+"url": "https://www.hilton.com/fr/hotels/iagdtdt-doubletree-fallsview-resort-and-spa-niagara-falls/"
+},
+{
+"n": "DoubleTree Resort & Spa by Hilton Hotel Ocean Point - North Miami Beach",
+"ville": "North Miami Beach",
+"pays": "USA",
+"lat": 25.9362,
+"lon": -80.1211,
+"url": "https://www.hilton.com/fr/hotels/miaopdt-doubletree-resort-and-spa-ocean-point-north-miami-beach/"
+},
+{
+"n": "DoubleTree Resort by Hilton Benxi",
+"ville": "Benxi",
+"pays": "CHN",
+"lat": 41.336628,
+"lon": 124.047231,
+"url": "https://www.hilton.com/fr/hotels/shebcdi-doubletree-resort-benxi/",
+"approx": true,
+"e": "chantier"
+},
+{
+"n": "DoubleTree Resort by Hilton Curacao",
+"ville": "Willemstad",
+"pays": "CUW",
+"lat": 12.099143,
+"lon": -68.919131,
+"url": "https://www.hilton.com/fr/hotels/curkudt-doubletree-resort-curacao/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree Resort by Hilton Hainan – Xinglong Lakeside",
+"ville": "Wanning",
+"pays": "CHN",
+"lat": 18.71726,
+"lon": 110.25274,
+"url": "https://www.hilton.com/fr/hotels/wxjxadi-doubletree-resort-hainan-xinglong-lakeside/"
+},
+{
+"n": "DoubleTree Resort by Hilton Hollywood Beach",
+"ville": "Hollywood",
+"pays": "USA",
+"lat": 25.987454,
+"lon": -80.119699,
+"url": "https://www.hilton.com/fr/hotels/hwofldt-doubletree-resort-hollywood-beach/"
+},
+{
+"n": "DoubleTree Resort by Hilton Hotel Fiji - Sonaisali Island",
+"ville": "Sonaisali Island",
+"pays": "FJI",
+"lat": -17.83066,
+"lon": 177.3564,
+"url": "https://www.hilton.com/fr/hotels/nansidi-doubletree-resort-fiji-sonaisali-island/"
+},
+{
+"n": "DoubleTree Resort by Hilton Hotel Grand Key - Key West",
+"ville": "Key West",
+"pays": "USA",
+"lat": 24.5612,
+"lon": -81.7514,
+"url": "https://www.hilton.com/fr/hotels/eywdtdt-doubletree-resort-grand-key-key-west/"
+},
+{
+"n": "DoubleTree Resort by Hilton Hotel Lancaster",
+"ville": "Lancaster",
+"pays": "USA",
+"lat": 39.9918,
+"lon": -76.2875,
+"url": "https://www.hilton.com/fr/hotels/lnswvdt-doubletree-resort-lancaster/"
+},
+{
+"n": "DoubleTree Resort by Hilton Hotel Paradise Valley - Scottsdale",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.515615,
+"lon": -111.92573,
+"url": "https://www.hilton.com/fr/hotels/phxsjdt-doubletree-resort-paradise-valley-scottsdale/"
+},
+{
+"n": "DoubleTree Resort by Hilton Myrtle Beach Oceanfront",
+"ville": "Myrtle Beach",
+"pays": "USA",
+"lat": 33.65776,
+"lon": -78.91973,
+"url": "https://www.hilton.com/fr/hotels/myrdtdt-doubletree-resort-myrtle-beach-oceanfront/"
+},
+{
+"n": "DoubleTree Resort by Hilton Penang",
+"ville": "Penang",
+"pays": "MYS",
+"lat": 5.477734,
+"lon": 100.269448,
+"url": "https://www.hilton.com/fr/hotels/penmbdi-doubletree-resort-penang/"
+},
+{
+"n": "DoubleTree Suites by Hilton Austin Downtown Capitol",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.2775,
+"lon": -97.7425,
+"url": "https://www.hilton.com/fr/hotels/ausfldt-doubletree-suites-austin-downtown/"
+},
+{
+"n": "DoubleTree Suites by Hilton Bengaluru Outer Ring Road",
+"ville": "Bangalore",
+"pays": "IND",
+"lat": 12.9191,
+"lon": 77.6655,
+"url": "https://www.hilton.com/fr/hotels/blrordi-doubletree-suites-bengaluru-outer-ring-road/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel & Conference Center Chicago-Downers Grove",
+"ville": "Downers Grove",
+"pays": "USA",
+"lat": 41.830864,
+"lon": -88.034745,
+"url": "https://www.hilton.com/fr/hotels/ordwbdt-doubletree-suites-hotel-and-conference-center-chicago-downers-grove/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Anaheim Resort - Convention Center",
+"ville": "Anaheim",
+"pays": "USA",
+"lat": 33.796681,
+"lon": -117.915261,
+"url": "https://www.hilton.com/fr/hotels/snadcdt-doubletree-suites-anaheim-resort-convention-center/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Bentonville",
+"ville": "Bentonville",
+"pays": "USA",
+"lat": 36.335501,
+"lon": -94.206448,
+"url": "https://www.hilton.com/fr/hotels/bntdtdt-doubletree-suites-bentonville/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Boston - Cambridge",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.360733,
+"lon": -71.117877,
+"url": "https://www.hilton.com/fr/hotels/bossbdt-doubletree-suites-boston-cambridge/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Charlotte - SouthPark",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.1556,
+"lon": -80.8337,
+"url": "https://www.hilton.com/fr/hotels/cltdtdt-doubletree-suites-charlotte-southpark/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Cincinnati - Blue Ash",
+"ville": "Sharonville",
+"pays": "USA",
+"lat": 39.2836,
+"lon": -84.3707,
+"url": "https://www.hilton.com/fr/hotels/cvgkrdt-doubletree-suites-cincinnati-blue-ash/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Detroit Downtown - Fort Shelby",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.329235,
+"lon": -83.052666,
+"url": "https://www.hilton.com/fr/hotels/dttlfdt-doubletree-suites-detroit-downtown-fort-shelby/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Huntsville South",
+"ville": "Huntsville",
+"pays": "USA",
+"lat": 34.669689,
+"lon": -86.574511,
+"url": "https://www.hilton.com/fr/hotels/hsvmpdt-doubletree-suites-huntsville-south/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Lexington",
+"ville": "Lexington",
+"pays": "USA",
+"lat": 38.0112,
+"lon": -84.4566,
+"url": "https://www.hilton.com/fr/hotels/lexrrdt-doubletree-suites-lexington/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel McAllen",
+"ville": "McAllen",
+"pays": "USA",
+"lat": 26.1852,
+"lon": -98.2241,
+"url": "https://www.hilton.com/fr/hotels/mfedtdt-doubletree-suites-mcallen/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Melbourne Beach Oceanfront",
+"ville": "Melbourne",
+"pays": "USA",
+"lat": 28.111461,
+"lon": -80.5729,
+"url": "https://www.hilton.com/fr/hotels/mlbbodt-doubletree-suites-melbourne-beach-oceanfront/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Mt. Laurel",
+"ville": "Mount Laurel",
+"pays": "USA",
+"lat": 39.938476,
+"lon": -74.955916,
+"url": "https://www.hilton.com/fr/hotels/phlfrdt-doubletree-suites-mt-laurel/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Naples",
+"ville": "Naples",
+"pays": "USA",
+"lat": 26.2819,
+"lon": -81.8007,
+"url": "https://www.hilton.com/fr/hotels/apfgsdt-doubletree-suites-naples/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Nashville Airport",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.158346,
+"lon": -86.691091,
+"url": "https://www.hilton.com/fr/hotels/bnaebdt-doubletree-suites-nashville-airport/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Phoenix",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.451843,
+"lon": -111.988731,
+"url": "https://www.hilton.com/fr/hotels/phxfvdt-doubletree-suites-phoenix/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Raleigh - Durham",
+"ville": "Durham",
+"pays": "USA",
+"lat": 35.911203,
+"lon": -78.898483,
+"url": "https://www.hilton.com/fr/hotels/rduiidt-doubletree-suites-raleigh-durham/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Salt Lake City Downtown",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.756908,
+"lon": -111.894539,
+"url": "https://www.hilton.com/fr/hotels/slcwsdt-doubletree-suites-salt-lake-city-downtown/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Seattle Airport - Southcenter",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.454426,
+"lon": -122.260796,
+"url": "https://www.hilton.com/fr/hotels/seaspdt-doubletree-suites-seattle-airport-southcenter/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Tucson - Williams Center",
+"ville": "Tucson",
+"pays": "USA",
+"lat": 32.222572,
+"lon": -110.878342,
+"url": "https://www.hilton.com/fr/hotels/tustwdt-doubletree-suites-tucson-williams-center/"
+},
+{
+"n": "DoubleTree Suites by Hilton Hotel Tucson Airport",
+"ville": "Tucson",
+"pays": "USA",
+"lat": 32.123833,
+"lon": -110.933426,
+"url": "https://www.hilton.com/fr/hotels/tustadt-doubletree-suites-tucson-airport/"
+},
+{
+"n": "DoubleTree Suites by Hilton Minneapolis Downtown",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.9731,
+"lon": -93.2769,
+"url": "https://www.hilton.com/fr/hotels/msplsdt-doubletree-suites-minneapolis-downtown/"
+},
+{
+"n": "DoubleTree Suites by Hilton Orlando - Disney Springs® Area",
+"ville": "Lake Buena Vista",
+"pays": "USA",
+"lat": 28.379133,
+"lon": -81.506589,
+"url": "https://www.hilton.com/fr/hotels/mcofhdt-doubletree-suites-orlando-disney-springs/"
+},
+{
+"n": "DoubleTree Suites by Hilton at The Battery Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.8886,
+"lon": -84.4723,
+"url": "https://www.hilton.com/fr/hotels/atlcwdt-doubletree-suites-the-battery-atlanta/"
+},
+{
+"n": "DoubleTree by Hilton A Coruna",
+"ville": "A Coruña",
+"pays": "ESP",
+"lat": 43.374108,
+"lon": -8.400434,
+"url": "https://www.hilton.com/fr/hotels/lcgacdi-doubletree-a-coruna/"
+},
+{
+"n": "DoubleTree by Hilton Abilene Downtown Convention Center",
+"ville": "Abilene",
+"pays": "USA",
+"lat": 32.454374,
+"lon": -99.734205,
+"url": "https://www.hilton.com/fr/hotels/abidtdt-doubletree-abilene-downtown-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Abu Dhabi Yas Island Residences",
+"ville": "Abu Dhabi",
+"pays": "ARE",
+"lat": 24.489572,
+"lon": 54.597936,
+"url": "https://www.hilton.com/fr/hotels/auhyrdi-doubletree-abu-dhabi-yas-island-residences/"
+},
+{
+"n": "DoubleTree by Hilton Adana",
+"ville": "Adana",
+"pays": "TUR",
+"lat": 37.000766,
+"lon": 35.322477,
+"url": "https://www.hilton.com/fr/hotels/adadidi-doubletree-adana/"
+},
+{
+"n": "DoubleTree by Hilton Addis Ababa Airport",
+"ville": "Addis Ababa",
+"pays": "ETH",
+"lat": 8.991152,
+"lon": 38.792885,
+"url": "https://www.hilton.com/fr/hotels/addaadi-doubletree-addis-ababa-airport/"
+},
+{
+"n": "DoubleTree by Hilton Afyonkarahisar",
+"ville": "Afyonkarahisar",
+"pays": "TUR",
+"lat": 38.771,
+"lon": 30.542879,
+"url": "https://www.hilton.com/fr/hotels/krzdtdi-doubletree-afyonkarahisar/"
+},
+{
+"n": "DoubleTree by Hilton Ahmedabad",
+"ville": "Ahmedabad",
+"pays": "IND",
+"lat": 23.028446,
+"lon": 72.501671,
+"url": "https://www.hilton.com/fr/hotels/amddidi-doubletree-ahmedabad/"
+},
+{
+"n": "DoubleTree by Hilton Akron Fairlawn",
+"ville": "Akron",
+"pays": "USA",
+"lat": 41.130737,
+"lon": -81.616055,
+"url": "https://www.hilton.com/fr/hotels/cakdtdt-doubletree-akron-fairlawn/"
+},
+{
+"n": "DoubleTree by Hilton Alana - Waikiki Beach",
+"ville": "Honolulu",
+"pays": "USA",
+"lat": 21.2857,
+"lon": -157.834,
+"url": "https://www.hilton.com/fr/hotels/hnlkadt-doubletree-alana-waikiki-beach/"
+},
+{
+"n": "DoubleTree by Hilton Almaty",
+"ville": "Almaty",
+"pays": "KAZ",
+"lat": 43.24251,
+"lon": 76.924823,
+"url": "https://www.hilton.com/fr/hotels/aladtdi-doubletree-almaty/"
+},
+{
+"n": "DoubleTree by Hilton Altay Fuyun",
+"ville": "Fuyun",
+"pays": "CHN",
+"lat": 46.984145,
+"lon": 89.5227,
+"url": "https://www.hilton.com/fr/hotels/aaterdi-doubletree-altay-fuyun/"
+},
+{
+"n": "DoubleTree by Hilton Amman Hotel & Residences",
+"ville": "Amman",
+"pays": "JOR",
+"lat": 31.945833,
+"lon": 35.886667,
+"url": "https://www.hilton.com/fr/hotels/ammaddi-doubletree-amman-hotel-and-residences/"
+},
+{
+"n": "DoubleTree by Hilton Amsterdam - NDSM Wharf",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.400686,
+"lon": 4.893804,
+"url": "https://www.hilton.com/fr/hotels/amsaddi-doubletree-amsterdam-ndsm-wharf/"
+},
+{
+"n": "DoubleTree by Hilton Amsterdam Centraal Station",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.376743,
+"lon": 4.905159,
+"url": "https://www.hilton.com/fr/hotels/amscsdi-doubletree-amsterdam-centraal-station/"
+},
+{
+"n": "DoubleTree by Hilton Ankara Ankamall",
+"ville": "Ankara",
+"pays": "TUR",
+"lat": 39.951761,
+"lon": 32.832647,
+"url": "https://www.hilton.com/fr/hotels/ankdtdi-doubletree-ankara-ankamall/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Ankara Incek",
+"ville": "Ankara",
+"pays": "TUR",
+"lat": 39.832653,
+"lon": 32.718792,
+"url": "https://www.hilton.com/fr/hotels/ankckdi-doubletree-ankara-incek/"
+},
+{
+"n": "DoubleTree by Hilton Ann Arbor North",
+"ville": "Ann Arbor",
+"pays": "USA",
+"lat": 42.304229,
+"lon": -83.689781,
+"url": "https://www.hilton.com/fr/hotels/arbaadt-doubletree-ann-arbor-north/"
+},
+{
+"n": "DoubleTree by Hilton Anshan",
+"ville": "Anshan",
+"pays": "CHN",
+"lat": 41.11725,
+"lon": 122.962595,
+"url": "https://www.hilton.com/fr/hotels/aogcndi-doubletree-anshan/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Antalya City Centre",
+"ville": "Antalya",
+"pays": "TUR",
+"lat": 36.89636,
+"lon": 30.710838,
+"url": "https://www.hilton.com/fr/hotels/aytccdi-doubletree-antalya-city-centre/"
+},
+{
+"n": "DoubleTree by Hilton Antalya-Kemer All-Inclusive Resort",
+"ville": "Antalya",
+"pays": "TUR",
+"lat": 36.611,
+"lon": 30.558721,
+"url": "https://www.hilton.com/fr/hotels/aytakdi-doubletree-antalya-kemer-all-inclusive-resort/"
+},
+{
+"n": "DoubleTree by Hilton Appleton",
+"ville": "Appleton",
+"pays": "USA",
+"lat": 44.259853,
+"lon": -88.468486,
+"url": "https://www.hilton.com/fr/hotels/grbapdt-doubletree-appleton/"
+},
+{
+"n": "DoubleTree by Hilton Aqaba",
+"ville": "Aqaba",
+"pays": "JOR",
+"lat": 29.5319,
+"lon": 35.006,
+"url": "https://www.hilton.com/fr/hotels/aqjdtdi-doubletree-aqaba/"
+},
+{
+"n": "DoubleTree by Hilton Ashbourne",
+"ville": "Ashbourne",
+"pays": "IRL",
+"lat": 53.526152,
+"lon": -6.413903,
+"url": "https://www.hilton.com/fr/hotels/dubasdi-doubletree-ashbourne/",
+"e": "chantier",
+"a": 2028
+},
+{
+"n": "DoubleTree by Hilton Asheville Downtown",
+"ville": "Asheville",
+"pays": "USA",
+"lat": 35.596138,
+"lon": -82.559794,
+"url": "https://www.hilton.com/fr/hotels/avlildt-doubletree-asheville-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Atlanta Perimeter Dunwoody",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.919332,
+"lon": -84.316642,
+"url": "https://www.hilton.com/fr/hotels/atlwodt-doubletree-atlanta-perimeter-dunwoody/"
+},
+{
+"n": "DoubleTree by Hilton Atlanta Windy Hill Ballpark",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.9023,
+"lon": -84.4769,
+"url": "https://www.hilton.com/fr/hotels/atlwydt-doubletree-atlanta-windy-hill-ballpark/"
+},
+{
+"n": "DoubleTree by Hilton Auckland Albert Street",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -36.847932,
+"lon": 174.764069,
+"url": "https://www.hilton.com/fr/hotels/aklasdi-doubletree-auckland-albert-street/",
+"e": "chantier"
+},
+{
+"n": "DoubleTree by Hilton Auckland Karaka",
+"ville": "Auckland",
+"pays": "NZL",
+"lat": -37.074722,
+"lon": 174.927125,
+"url": "https://www.hilton.com/fr/hotels/aklkadi-doubletree-auckland-karaka/"
+},
+{
+"n": "DoubleTree by Hilton Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 43.682393,
+"lon": -92.981144,
+"url": "https://www.hilton.com/fr/hotels/aumtidt-doubletree-austin/"
+},
+{
+"n": "DoubleTree by Hilton Avanos - Cappadocia",
+"ville": "Avanos",
+"pays": "TUR",
+"lat": 38.714682,
+"lon": 34.828971,
+"url": "https://www.hilton.com/fr/hotels/navdtdi-doubletree-avanos-cappadocia/"
+},
+{
+"n": "DoubleTree by Hilton Bangkok Ploenchit",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.740322,
+"lon": 100.551707,
+"url": "https://www.hilton.com/fr/hotels/bkksodi-doubletree-bangkok-ploenchit/"
+},
+{
+"n": "DoubleTree by Hilton Baoding",
+"ville": "Baoding",
+"pays": "CHN",
+"lat": 38.874346,
+"lon": 115.550828,
+"url": "https://www.hilton.com/fr/hotels/bvndidi-doubletree-baoding/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Bath",
+"ville": "Bath",
+"pays": "GBR",
+"lat": 51.384242,
+"lon": -2.359275,
+"url": "https://www.hilton.com/fr/hotels/bathndi-doubletree-bath/"
+},
+{
+"n": "DoubleTree by Hilton Battle Creek",
+"ville": "Battle Creek",
+"pays": "USA",
+"lat": 42.318841,
+"lon": -85.184494,
+"url": "https://www.hilton.com/fr/hotels/azocrdt-doubletree-battle-creek/"
+},
+{
+"n": "DoubleTree by Hilton Beijing Badaling",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 40.463168,
+"lon": 115.983269,
+"url": "https://www.hilton.com/fr/hotels/bjsbddi-doubletree-beijing-badaling/"
+},
+{
+"n": "DoubleTree by Hilton Beijing East Third Ring Road",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.870541,
+"lon": 116.452235,
+"url": "https://www.hilton.com/fr/hotels/bjsetdi-doubletree-beijing-east-third-ring-road/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Belfast City Ten Square",
+"ville": "Belfast",
+"pays": "GBR",
+"lat": 54.595846,
+"lon": -5.930335,
+"url": "https://www.hilton.com/fr/hotels/bfsbfdi-doubletree-belfast-city-ten-square/"
+},
+{
+"n": "DoubleTree by Hilton Belfast Templepatrick",
+"ville": "Belfast",
+"pays": "GBR",
+"lat": 54.7098,
+"lon": -6.0943,
+"url": "https://www.hilton.com/fr/hotels/bfstpdi-doubletree-belfast-templepatrick/"
+},
+{
+"n": "DoubleTree by Hilton Ben Guerir Hotel & Residences",
+"ville": "Ben Guerir",
+"pays": "MAR",
+"lat": 32.214289,
+"lon": -7.937846,
+"url": "https://www.hilton.com/fr/hotels/rakeddi-doubletree-ben-guerir-hotel-and-residences/"
+},
+{
+"n": "DoubleTree by Hilton Bengaluru Airport",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 13.176708,
+"lon": 77.731603,
+"url": "https://www.hilton.com/fr/hotels/blrbudi-doubletree-bengaluru-airport/"
+},
+{
+"n": "DoubleTree by Hilton Bengaluru Whitefield",
+"ville": "Bengaluru",
+"pays": "IND",
+"lat": 12.968488,
+"lon": 77.716768,
+"url": "https://www.hilton.com/fr/hotels/blrkudi-doubletree-bengaluru-whitefield/"
+},
+{
+"n": "DoubleTree by Hilton Berlin Ku'damm",
+"ville": "Berlin",
+"pays": "DEU",
+"lat": 52.502561,
+"lon": 13.335271,
+"url": "https://www.hilton.com/fr/hotels/berdidi-doubletree-berlin-kudamm/"
+},
+{
+"n": "DoubleTree by Hilton Birmingham Perimeter Park",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 33.437814,
+"lon": -86.72589,
+"url": "https://www.hilton.com/fr/hotels/bhmprdt-doubletree-birmingham-perimeter-park/"
+},
+{
+"n": "DoubleTree by Hilton Bodrum Isil Club All-Inclusive Resort",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.085512,
+"lon": 27.477177,
+"url": "https://www.hilton.com/fr/hotels/bjvtrdi-doubletree-bodrum-isil-club-all-inclusive-resort/"
+},
+{
+"n": "DoubleTree by Hilton Bodrum Marina Vista",
+"ville": "Bodrum",
+"pays": "TUR",
+"lat": 37.034667,
+"lon": 27.42197,
+"url": "https://www.hilton.com/fr/hotels/bjvmvdi-doubletree-bodrum-marina-vista/"
+},
+{
+"n": "DoubleTree by Hilton Bogota Salitre AR",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.6419,
+"lon": -74.105018,
+"url": "https://www.hilton.com/fr/hotels/bogdtdt-doubletree-bogota-salitre-ar/"
+},
+{
+"n": "DoubleTree by Hilton Boston Bayside",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.318807,
+"lon": -71.045548,
+"url": "https://www.hilton.com/fr/hotels/boschdt-doubletree-boston-bayside/"
+},
+{
+"n": "DoubleTree by Hilton Boston Logan Airport Chelsea",
+"ville": "Chelsea",
+"pays": "USA",
+"lat": 42.397677,
+"lon": -71.039845,
+"url": "https://www.hilton.com/fr/hotels/bosacdt-doubletree-boston-logan-airport-chelsea/"
+},
+{
+"n": "DoubleTree by Hilton Bratislava",
+"ville": "Bratislava",
+"pays": "SVK",
+"lat": 48.1595,
+"lon": 17.1349,
+"url": "https://www.hilton.com/fr/hotels/btsdidi-doubletree-bratislava/"
+},
+{
+"n": "DoubleTree by Hilton Brescia",
+"ville": "Brescia",
+"pays": "ITA",
+"lat": 45.56604,
+"lon": 10.236568,
+"url": "https://www.hilton.com/fr/hotels/vrnbrdi-doubletree-brescia/"
+},
+{
+"n": "DoubleTree by Hilton Brighton Metropole",
+"ville": "Brighton",
+"pays": "GBR",
+"lat": 50.821516,
+"lon": -0.148947,
+"url": "https://www.hilton.com/fr/hotels/bshmedi-doubletree-brighton-metropole/"
+},
+{
+"n": "DoubleTree by Hilton Bristol City Centre",
+"ville": "Bristol",
+"pays": "GBR",
+"lat": 51.4482,
+"lon": -2.5877,
+"url": "https://www.hilton.com/fr/hotels/brsrwdi-doubletree-bristol-city-centre/"
+},
+{
+"n": "DoubleTree by Hilton Bristol North",
+"ville": "Bristol",
+"pays": "GBR",
+"lat": 51.544376,
+"lon": -2.565321,
+"url": "https://www.hilton.com/fr/hotels/bstbrdi-doubletree-bristol-north/"
+},
+{
+"n": "DoubleTree by Hilton Bristol South - Cadbury House",
+"ville": "Bristol",
+"pays": "GBR",
+"lat": 51.3733,
+"lon": -2.8099,
+"url": "https://www.hilton.com/fr/hotels/brsdtdi-doubletree-bristol-south-cadbury-house/"
+},
+{
+"n": "DoubleTree by Hilton Brome-Missisquoi Resort",
+"ville": "Cowansville",
+"pays": "CAN",
+"lat": 45.18866,
+"lon": -72.75761,
+"url": "https://www.hilton.com/fr/hotels/zbmbmdt-doubletree-brome-missisquoi-resort/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Brunswick",
+"ville": "Brunswick",
+"pays": "USA",
+"lat": 31.237095,
+"lon": -81.499835,
+"url": "https://www.hilton.com/fr/hotels/bqkridt-doubletree-brunswick/"
+},
+{
+"n": "DoubleTree by Hilton Brussels City",
+"ville": "Brussels",
+"pays": "BEL",
+"lat": 50.855416,
+"lon": 4.360186,
+"url": "https://www.hilton.com/fr/hotels/brudtdi-doubletree-brussels-city/"
+},
+{
+"n": "DoubleTree by Hilton Buena Park",
+"ville": "Buena Park",
+"pays": "USA",
+"lat": 33.857691,
+"lon": -117.997499,
+"url": "https://www.hilton.com/fr/hotels/laxbndt-doubletree-buena-park/"
+},
+{
+"n": "DoubleTree by Hilton Buenos Aires",
+"ville": "Buenos Aires",
+"pays": "ARG",
+"lat": -34.59698,
+"lon": -58.372693,
+"url": "https://www.hilton.com/fr/hotels/buesidt-doubletree-buenos-aires/"
+},
+{
+"n": "DoubleTree by Hilton Burlington Vermont",
+"ville": "South Burlington",
+"pays": "USA",
+"lat": 44.472078,
+"lon": -73.187144,
+"url": "https://www.hilton.com/fr/hotels/btvbsdt-doubletree-burlington-vermont/"
+},
+{
+"n": "DoubleTree by Hilton Calgary North",
+"ville": "Calgary",
+"pays": "CAN",
+"lat": 51.067528,
+"lon": -114.010317,
+"url": "https://www.hilton.com/fr/hotels/yyccydt-doubletree-calgary-north/"
+},
+{
+"n": "DoubleTree by Hilton Canakkale",
+"ville": "Çanakkale",
+"pays": "TUR",
+"lat": 40.127749,
+"lon": 26.409345,
+"url": "https://www.hilton.com/fr/hotels/ckzcddi-doubletree-canakkale/"
+},
+{
+"n": "DoubleTree by Hilton Cangnan",
+"ville": "Wenzhou",
+"pays": "CHN",
+"lat": 27.519886,
+"lon": 120.428894,
+"url": "https://www.hilton.com/fr/hotels/wnzcndi-doubletree-cangnan/"
+},
+{
+"n": "DoubleTree by Hilton Canton Downtown",
+"ville": "Canton",
+"pays": "USA",
+"lat": 40.796626,
+"lon": -81.374828,
+"url": "https://www.hilton.com/fr/hotels/cakcodt-doubletree-canton-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Cape Town - Upper Eastside",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.9352,
+"lon": 18.456933,
+"url": "https://www.hilton.com/fr/hotels/cptuedi-doubletree-cape-town-upper-eastside/"
+},
+{
+"n": "DoubleTree by Hilton Caracol Canela",
+"ville": "Canela",
+"pays": "BRA",
+"lat": -29.35835,
+"lon": -50.82763,
+"url": "https://www.hilton.com/fr/hotels/cxjcadt-doubletree-caracol-canela/"
+},
+{
+"n": "DoubleTree by Hilton Casablanca City Centre",
+"ville": "Casablanca",
+"pays": "MAR",
+"lat": 33.595758,
+"lon": -7.599993,
+"url": "https://www.hilton.com/fr/hotels/cassadi-doubletree-casablanca-city-centre/"
+},
+{
+"n": "DoubleTree by Hilton Celaya",
+"ville": "Celaya",
+"pays": "MEX",
+"lat": 20.518729,
+"lon": -100.79289,
+"url": "https://www.hilton.com/fr/hotels/cywcedt-doubletree-celaya/"
+},
+{
+"n": "DoubleTree by Hilton Changbaishan Hot Spring",
+"ville": "Changbaishan",
+"pays": "CHN",
+"lat": 42.191592,
+"lon": 128.169479,
+"url": "https://www.hilton.com/fr/hotels/nbsbcdi-doubletree-changbaishan-hot-spring/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Changsha Tianxin",
+"ville": "Changsha",
+"pays": "CHN",
+"lat": 28.127941,
+"lon": 112.989671,
+"url": "https://www.hilton.com/fr/hotels/csxtxdi-doubletree-changsha-tianxin/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Charleston Mount Pleasant",
+"ville": "Mt. Pleasant",
+"pays": "USA",
+"lat": 32.808889,
+"lon": -79.85,
+"url": "https://www.hilton.com/fr/hotels/chsmndt-doubletree-charleston-mount-pleasant/"
+},
+{
+"n": "DoubleTree by Hilton Charleston Riverview",
+"ville": "Charleston",
+"pays": "USA",
+"lat": 32.777587,
+"lon": -79.966725,
+"url": "https://www.hilton.com/fr/hotels/chsvwdt-doubletree-charleston-riverview/"
+},
+{
+"n": "DoubleTree by Hilton Charlotte City Center",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.227042,
+"lon": -80.839636,
+"url": "https://www.hilton.com/fr/hotels/cltctdt-doubletree-charlotte-city-center/"
+},
+{
+"n": "DoubleTree by Hilton Chatsworth",
+"ville": "Chatsworth",
+"pays": "USA",
+"lat": 34.248337,
+"lon": -118.606583,
+"url": "https://www.hilton.com/fr/hotels/burcsdt-doubletree-chatsworth/"
+},
+{
+"n": "DoubleTree by Hilton Chattanooga Hamilton Place",
+"ville": "Chattanooga",
+"pays": "USA",
+"lat": 35.041011,
+"lon": -85.161336,
+"url": "https://www.hilton.com/fr/hotels/chattdt-doubletree-chattanooga-hamilton-place/"
+},
+{
+"n": "DoubleTree by Hilton Cheltenham-Cotswolds",
+"ville": "Cheltenham",
+"pays": "GBR",
+"lat": 51.874397,
+"lon": -2.052682,
+"url": "https://www.hilton.com/fr/hotels/glochdi-doubletree-cheltenham-cotswolds/"
+},
+{
+"n": "DoubleTree by Hilton Chengdu Riverside",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.667454,
+"lon": 104.121374,
+"url": "https://www.hilton.com/fr/hotels/cturidi-doubletree-chengdu-riverside/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Chengdu Xinglong Lake",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.412457,
+"lon": 104.088829,
+"url": "https://www.hilton.com/fr/hotels/ctuxldi-doubletree-chengdu-xinglong-lake/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Cherry Hill Philadelphia",
+"ville": "Cherry Hill",
+"pays": "USA",
+"lat": 39.926408,
+"lon": -75.053486,
+"url": "https://www.hilton.com/fr/hotels/phlchdt-doubletree-cherry-hill-philadelphia/"
+},
+{
+"n": "DoubleTree by Hilton Chicago Midway Airport",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.772276,
+"lon": -87.745424,
+"url": "https://www.hilton.com/fr/hotels/mdwmddt-doubletree-chicago-midway-airport/"
+},
+{
+"n": "DoubleTree by Hilton Chicago Schaumburg",
+"ville": "Schaumburg",
+"pays": "USA",
+"lat": 42.0448,
+"lon": -88.0509,
+"url": "https://www.hilton.com/fr/hotels/chisgdt-doubletree-chicago-schaumburg/"
+},
+{
+"n": "DoubleTree by Hilton Chico",
+"ville": "Chico",
+"pays": "USA",
+"lat": 39.752005,
+"lon": -121.844375,
+"url": "https://www.hilton.com/fr/hotels/cicccdt-doubletree-chico/"
+},
+{
+"n": "DoubleTree by Hilton Clarksville Riverview",
+"ville": "Clarksville",
+"pays": "USA",
+"lat": 36.528787,
+"lon": -87.362185,
+"url": "https://www.hilton.com/fr/hotels/ckvdtdt-doubletree-clarksville/"
+},
+{
+"n": "DoubleTree by Hilton Cluj – City Plaza",
+"ville": "Cluj-Napoca",
+"pays": "ROU",
+"lat": 46.769731,
+"lon": 23.58417,
+"url": "https://www.hilton.com/fr/hotels/cljcpdi-doubletree-cluj-city-plaza/"
+},
+{
+"n": "DoubleTree by Hilton Columbus Dublin",
+"ville": "Dublin",
+"pays": "USA",
+"lat": 40.096349,
+"lon": -83.133222,
+"url": "https://www.hilton.com/fr/hotels/dubcddt-doubletree-columbus-dublin/"
+},
+{
+"n": "DoubleTree by Hilton Concord Downtown",
+"ville": "Concord",
+"pays": "USA",
+"lat": 43.209457,
+"lon": -71.536331,
+"url": "https://www.hilton.com/fr/hotels/conundt-doubletree-concord-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Corning Downtown",
+"ville": "Corning",
+"pays": "USA",
+"lat": 42.142468,
+"lon": -77.049475,
+"url": "https://www.hilton.com/fr/hotels/elmetdt-doubletree-corning-downtown/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Corpus Christi Beachfront",
+"ville": "Corpus Christi",
+"pays": "USA",
+"lat": 27.819397,
+"lon": -97.390462,
+"url": "https://www.hilton.com/fr/hotels/crpbfdt-doubletree-corpus-christi-beachfront/"
+},
+{
+"n": "DoubleTree by Hilton Coventry",
+"ville": "Coventry",
+"pays": "GBR",
+"lat": 52.43701,
+"lon": -1.432515,
+"url": "https://www.hilton.com/fr/hotels/cvthndi-doubletree-coventry/"
+},
+{
+"n": "DoubleTree by Hilton Coventry Building Society Arena",
+"ville": "Coventry",
+"pays": "GBR",
+"lat": 52.448863,
+"lon": -1.49652,
+"url": "https://www.hilton.com/fr/hotels/cvtradi-doubletree-coventry-building-society-arena/"
+},
+{
+"n": "DoubleTree by Hilton Damai Laut Resort",
+"ville": "Lumut",
+"pays": "MYS",
+"lat": 4.25983,
+"lon": 100.59165,
+"url": "https://www.hilton.com/fr/hotels/iphdldi-doubletree-damai-laut-resort/"
+},
+{
+"n": "DoubleTree by Hilton Dartford Bridge",
+"ville": "Dartford",
+"pays": "GBR",
+"lat": 51.452817,
+"lon": 0.245012,
+"url": "https://www.hilton.com/fr/hotels/gatdbdi-doubletree-dartford-bridge/"
+},
+{
+"n": "DoubleTree by Hilton Davenport",
+"ville": "Davenport",
+"pays": "USA",
+"lat": 41.520857,
+"lon": -90.573003,
+"url": "https://www.hilton.com/fr/hotels/mlididt-doubletree-davenport/"
+},
+{
+"n": "DoubleTree by Hilton Dayton Fairborn",
+"ville": "Fairborn",
+"pays": "USA",
+"lat": 39.776085,
+"lon": -84.05791,
+"url": "https://www.hilton.com/fr/hotels/dayesdt-doubletree-dayton-fairborn/"
+},
+{
+"n": "DoubleTree by Hilton Deadwood at Cadillac Jack's",
+"ville": "Deadwood",
+"pays": "USA",
+"lat": 44.385156,
+"lon": -103.720597,
+"url": "https://www.hilton.com/fr/hotels/rapdwdt-doubletree-deadwood-at-cadillac-jacks/"
+},
+{
+"n": "DoubleTree by Hilton Deerfield Beach Boca Raton",
+"ville": "Deerfield Beach",
+"pays": "USA",
+"lat": 26.320168,
+"lon": -80.113319,
+"url": "https://www.hilton.com/fr/hotels/derdtdt-doubletree-deerfield-beach-boca-raton/"
+},
+{
+"n": "DoubleTree by Hilton Denver Cherry Creek",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.707994,
+"lon": -104.941111,
+"url": "https://www.hilton.com/fr/hotels/dencpdt-doubletree-denver-cherry-creek/"
+},
+{
+"n": "DoubleTree by Hilton Denver International Airport",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.822694,
+"lon": -104.771149,
+"url": "https://www.hilton.com/fr/hotels/denaadt-doubletree-denver-international-airport/"
+},
+{
+"n": "DoubleTree by Hilton Denver Lakewood",
+"ville": "Lakewood",
+"pays": "USA",
+"lat": 39.651778,
+"lon": -105.078895,
+"url": "https://www.hilton.com/fr/hotels/denmldt-doubletree-denver-lakewood/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Derry - Londonderry",
+"ville": "Derry",
+"pays": "GBR",
+"lat": 54.99925,
+"lon": -7.32042,
+"url": "https://www.hilton.com/fr/hotels/ldydedi-doubletree-derry-londonderry/",
+"e": "chantier",
+"a": 2029
+},
+{
+"n": "DoubleTree by Hilton Detroit Novi",
+"ville": "Novi",
+"pays": "USA",
+"lat": 42.484665,
+"lon": -83.46833,
+"url": "https://www.hilton.com/fr/hotels/dtwnvdt-doubletree-detroit-novi/"
+},
+{
+"n": "DoubleTree by Hilton Deyang",
+"ville": "Deyang",
+"pays": "CHN",
+"lat": 31.130758,
+"lon": 104.428019,
+"url": "https://www.hilton.com/fr/hotels/ctueydi-doubletree-deyang/",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Dhahran",
+"ville": "Dhahran",
+"pays": "SAU",
+"lat": 26.304046,
+"lon": 50.174546,
+"url": "https://www.hilton.com/fr/hotels/dhaaudi-doubletree-dhahran/"
+},
+{
+"n": "DoubleTree by Hilton Diyarbakir",
+"ville": "Diyarbakır",
+"pays": "TUR",
+"lat": 37.929505,
+"lon": 40.171428,
+"url": "https://www.hilton.com/fr/hotels/diyardi-doubletree-diyarbakir/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Doha - Al Sadd",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.276,
+"lon": 51.498132,
+"url": "https://www.hilton.com/fr/hotels/dohsadi-doubletree-doha-al-sadd/"
+},
+{
+"n": "DoubleTree by Hilton Doha - Old Town",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.288644,
+"lon": 51.544406,
+"url": "https://www.hilton.com/fr/hotels/dohotdi-doubletree-doha-old-town/"
+},
+{
+"n": "DoubleTree by Hilton Dothan",
+"ville": "Dothan",
+"pays": "USA",
+"lat": 31.211421,
+"lon": -85.426313,
+"url": "https://www.hilton.com/fr/hotels/dhnaldt-doubletree-dothan/"
+},
+{
+"n": "DoubleTree by Hilton Dubai - Business Bay",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.186639,
+"lon": 55.280113,
+"url": "https://www.hilton.com/fr/hotels/dxbbbdi-doubletree-dubai-business-bay/"
+},
+{
+"n": "DoubleTree by Hilton Dubai - Jumeirah Beach",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.072685,
+"lon": 55.127769,
+"url": "https://www.hilton.com/fr/hotels/dxbthdi-doubletree-dubai-jumeirah-beach/"
+},
+{
+"n": "DoubleTree by Hilton Dubai Al Jadaf",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.22272,
+"lon": 55.331876,
+"url": "https://www.hilton.com/fr/hotels/dxbjadi-doubletree-dubai-al-jadaf/"
+},
+{
+"n": "DoubleTree by Hilton Dubai M Square Hotel & Residences",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.250342,
+"lon": 55.301012,
+"url": "https://www.hilton.com/fr/hotels/dxbmkdi-doubletree-dubai-m-square-hotel-and-residences/"
+},
+{
+"n": "DoubleTree by Hilton Dubai Port Saeed",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.2564,
+"lon": 55.334842,
+"url": "https://www.hilton.com/fr/hotels/dxbemdi-doubletree-dubai-port-saeed/"
+},
+{
+"n": "DoubleTree by Hilton Dubai Silicon Oasis Residences",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.124217,
+"lon": 55.377704,
+"url": "https://www.hilton.com/fr/hotels/dxbsodi-doubletree-silicon-oasis-residences/"
+},
+{
+"n": "DoubleTree by Hilton Edinburgh - Queensferry Crossing",
+"ville": "North Queensferry",
+"pays": "GBR",
+"lat": 56.012854,
+"lon": -3.404955,
+"url": "https://www.hilton.com/fr/hotels/ediqcdi-doubletree-edinburgh-queensferry-crossing/"
+},
+{
+"n": "DoubleTree by Hilton Edinburgh Airport",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.943864,
+"lon": -3.35948,
+"url": "https://www.hilton.com/fr/hotels/ediapdi-doubletree-edinburgh-airport/"
+},
+{
+"n": "DoubleTree by Hilton Edinburgh City Centre",
+"ville": "Edinburgh",
+"pays": "GBR",
+"lat": 55.945775,
+"lon": -3.203488,
+"url": "https://www.hilton.com/fr/hotels/ediccdi-doubletree-edinburgh-city-centre/"
+},
+{
+"n": "DoubleTree by Hilton Edmonton Downtown",
+"ville": "Edmonton",
+"pays": "CAN",
+"lat": 53.544474,
+"lon": -113.481892,
+"url": "https://www.hilton.com/fr/hotels/yearsdt-doubletree-edmonton-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Elazig",
+"ville": "Elazığ",
+"pays": "TUR",
+"lat": 38.674377,
+"lon": 39.21816,
+"url": "https://www.hilton.com/fr/hotels/ezsdtdi-doubletree-elazig/"
+},
+{
+"n": "DoubleTree by Hilton Evansville",
+"ville": "Evansville",
+"pays": "USA",
+"lat": 37.970996,
+"lon": -87.567383,
+"url": "https://www.hilton.com/fr/hotels/evveddt-doubletree-evansville/"
+},
+{
+"n": "DoubleTree by Hilton Fairfield Hotel & Suites",
+"ville": "Fairfield",
+"pays": "USA",
+"lat": 40.890391,
+"lon": -74.268029,
+"url": "https://www.hilton.com/fr/hotels/ewrfjdt-doubletree-fairfield-hotel-and-suites/"
+},
+{
+"n": "DoubleTree by Hilton Florence Metropole",
+"ville": "Florence",
+"pays": "ITA",
+"lat": 43.7734,
+"lon": 11.1901,
+"url": "https://www.hilton.com/fr/hotels/flrhfdi-doubletree-florence-metropole/"
+},
+{
+"n": "DoubleTree by Hilton Fort Myers at Bell Tower Shops",
+"ville": "Fort Myers",
+"pays": "USA",
+"lat": 26.551324,
+"lon": -81.86828,
+"url": "https://www.hilton.com/fr/hotels/fmybtdt-doubletree-fort-myers-at-bell-tower-shops/"
+},
+{
+"n": "DoubleTree by Hilton Fort Worth Fossil Creek",
+"ville": "Fort Worth",
+"pays": "USA",
+"lat": 32.825,
+"lon": -97.316,
+"url": "https://www.hilton.com/fr/hotels/dfwmtdt-doubletree-fort-worth-fossil-creek/"
+},
+{
+"n": "DoubleTree by Hilton Fort Worth South Hotel & Conference Center",
+"ville": "Fort Worth",
+"pays": "USA",
+"lat": 32.653,
+"lon": -97.32,
+"url": "https://www.hilton.com/fr/hotels/ftwstdt-doubletree-fort-worth-south/"
+},
+{
+"n": "DoubleTree by Hilton Foshan Nanhai",
+"ville": "Foshan",
+"pays": "CHN",
+"lat": 23.109605,
+"lon": 113.171146,
+"url": "https://www.hilton.com/fr/hotels/fuofndi-doubletree-foshan-nanhai/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Foz do Iguacu Brazil",
+"ville": "Foz do Iguaçu",
+"pays": "BRA",
+"lat": -25.566813,
+"lon": -54.558315,
+"url": "https://www.hilton.com/fr/hotels/igucudt-doubletree-foz-do-iguacu-brazil/"
+},
+{
+"n": "DoubleTree by Hilton Front Royal Blue Ridge Shadows",
+"ville": "Front Royal",
+"pays": "USA",
+"lat": 38.987707,
+"lon": -78.181638,
+"url": "https://www.hilton.com/fr/hotels/frrsddt-doubletree-front-royal-blue-ridge-shadows/"
+},
+{
+"n": "DoubleTree by Hilton Fujairah City",
+"ville": "Fujairah",
+"pays": "ARE",
+"lat": 25.120244,
+"lon": 56.324837,
+"url": "https://www.hilton.com/fr/hotels/fjrahdi-doubletree-fujairah-city/"
+},
+{
+"n": "DoubleTree by Hilton Fullerton",
+"ville": "Fullerton",
+"pays": "USA",
+"lat": 33.87714,
+"lon": -117.879395,
+"url": "https://www.hilton.com/fr/hotels/fulladt-doubletree-fullerton/"
+},
+{
+"n": "DoubleTree by Hilton Gainesville",
+"ville": "Gainesville",
+"pays": "USA",
+"lat": 29.619123,
+"lon": -82.384958,
+"url": "https://www.hilton.com/fr/hotels/gnvgldt-doubletree-gainesville/"
+},
+{
+"n": "DoubleTree by Hilton Gaziantep",
+"ville": "Gaziantep",
+"pays": "TUR",
+"lat": 37.078033,
+"lon": 37.368,
+"url": "https://www.hilton.com/fr/hotels/gztdtdi-doubletree-gaziantep/"
+},
+{
+"n": "DoubleTree by Hilton Girona",
+"ville": "Girona",
+"pays": "ESP",
+"lat": 41.983367,
+"lon": 2.811252,
+"url": "https://www.hilton.com/fr/hotels/grojpdi-doubletree-girona/"
+},
+{
+"n": "DoubleTree by Hilton Glasgow Central",
+"ville": "Glasgow",
+"pays": "GBR",
+"lat": 55.866053,
+"lon": -4.25944,
+"url": "https://www.hilton.com/fr/hotels/glagwdi-doubletree-glasgow-central/"
+},
+{
+"n": "DoubleTree by Hilton Glasgow Strathclyde",
+"ville": "Bellshill",
+"pays": "GBR",
+"lat": 55.831682,
+"lon": -4.033252,
+"url": "https://www.hilton.com/fr/hotels/glastdi-doubletree-glasgow-strathclyde/"
+},
+{
+"n": "DoubleTree by Hilton Goa - Panaji",
+"ville": "Panaji",
+"pays": "IND",
+"lat": 15.497,
+"lon": 73.884044,
+"url": "https://www.hilton.com/fr/hotels/goigddi-doubletree-goa-panaji/"
+},
+{
+"n": "DoubleTree by Hilton Grand Hotel Biscayne Bay",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.7915,
+"lon": -80.1869,
+"url": "https://www.hilton.com/fr/hotels/miabsdt-doubletree-grand-hotel-biscayne-bay/"
+},
+{
+"n": "DoubleTree by Hilton Greeley at Lincoln Park",
+"ville": "Greeley",
+"pays": "USA",
+"lat": 40.425869,
+"lon": -104.692619,
+"url": "https://www.hilton.com/fr/hotels/dengcdt-doubletree-greeley-at-lincoln-park/"
+},
+{
+"n": "DoubleTree by Hilton Greensboro Airport",
+"ville": "Greensboro",
+"pays": "USA",
+"lat": 36.077937,
+"lon": -79.947869,
+"url": "https://www.hilton.com/fr/hotels/gsobpdt-doubletree-greensboro-airport/"
+},
+{
+"n": "DoubleTree by Hilton Greenville Airport",
+"ville": "Greenville",
+"pays": "USA",
+"lat": 34.86553,
+"lon": -82.260653,
+"url": "https://www.hilton.com/fr/hotels/gspgrdt-doubletree-greenville-airport/"
+},
+{
+"n": "DoubleTree by Hilton Greenville Woodruff Road",
+"ville": "Greenville",
+"pays": "USA",
+"lat": 34.822438,
+"lon": -82.307019,
+"url": "https://www.hilton.com/fr/hotels/gspwudt-doubletree-greenville-woodruff-road/"
+},
+{
+"n": "DoubleTree by Hilton Guadalajara Centro Historico",
+"ville": "Guadalajara",
+"pays": "MEX",
+"lat": 20.675558,
+"lon": -103.347967,
+"url": "https://www.hilton.com/fr/hotels/gdldtdt-doubletree-guadalajara-centro-historico/"
+},
+{
+"n": "DoubleTree by Hilton Guang'an",
+"ville": "Guang'an",
+"pays": "CHN",
+"lat": 30.472412,
+"lon": 106.676361,
+"url": "https://www.hilton.com/fr/hotels/ckggadi-doubletree-guangan/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Guangzhou Zengcheng",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.279414,
+"lon": 113.805235,
+"url": "https://www.hilton.com/fr/hotels/cangodi-doubletree-guangzhou-zengcheng/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Guayaquil",
+"ville": "Guayaquil",
+"pays": "ECU",
+"lat": -2.187561,
+"lon": -79.878096,
+"url": "https://www.hilton.com/fr/hotels/gyeekdt-doubletree-guayaquil/"
+},
+{
+"n": "DoubleTree by Hilton Gurugram Baani Square",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.4261,
+"lon": 77.05701,
+"url": "https://www.hilton.com/fr/hotels/delgudi-doubletree-gurugram-baani-square/"
+},
+{
+"n": "DoubleTree by Hilton Guwahati",
+"ville": "Guwahati",
+"pays": "IND",
+"lat": 26.114394,
+"lon": 91.7357,
+"url": "https://www.hilton.com/fr/hotels/gaudidi-doubletree-guwahati/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Hannover Schweizerhof",
+"ville": "Hanover",
+"pays": "DEU",
+"lat": 52.376743,
+"lon": 9.747832,
+"url": "https://www.hilton.com/fr/hotels/hajscdi-doubletree-hannover-schweizerhof/"
+},
+{
+"n": "DoubleTree by Hilton Harrisonburg",
+"ville": "Harrisonburg",
+"pays": "USA",
+"lat": 38.436946,
+"lon": -78.848198,
+"url": "https://www.hilton.com/fr/hotels/hsbdtdt-doubletree-harrisonburg/"
+},
+{
+"n": "DoubleTree by Hilton Harrogate Majestic Hotel & Spa",
+"ville": "Harrogate",
+"pays": "GBR",
+"lat": 53.997059,
+"lon": -1.544443,
+"url": "https://www.hilton.com/fr/hotels/lbahadi-doubletree-harrogate-majestic-hotel-and-spa/"
+},
+{
+"n": "DoubleTree by Hilton Hartford Downtown",
+"ville": "Hartford",
+"pays": "USA",
+"lat": 41.769134,
+"lon": -72.675359,
+"url": "https://www.hilton.com/fr/hotels/hfdctdt-doubletree-hartford-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hattiesburg",
+"ville": "Hattiesburg",
+"pays": "USA",
+"lat": 31.356633,
+"lon": -89.34912,
+"url": "https://www.hilton.com/fr/hotels/hbgdtdt-doubletree-hattiesburg/"
+},
+{
+"n": "DoubleTree by Hilton Helena Downtown",
+"ville": "Helena",
+"pays": "USA",
+"lat": 46.587662,
+"lon": -112.039515,
+"url": "https://www.hilton.com/fr/hotels/hlndndt-doubletree-helena-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hilton Head Island",
+"ville": "Hilton Head Island",
+"pays": "USA",
+"lat": 32.139827,
+"lon": -80.759171,
+"url": "https://www.hilton.com/fr/hotels/hhhhidt-doubletree-hilton-head-island/"
+},
+{
+"n": "DoubleTree by Hilton Hobart",
+"ville": "Hobart",
+"pays": "AUS",
+"lat": -42.88635,
+"lon": 147.32527,
+"url": "https://www.hilton.com/fr/hotels/hbamadi-doubletree-hobart/"
+},
+{
+"n": "DoubleTree by Hilton Hot Springs",
+"ville": "Hot Springs",
+"pays": "USA",
+"lat": 34.443442,
+"lon": -93.088564,
+"url": "https://www.hilton.com/fr/hotels/hothsdt-doubletree-hot-springs/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Conference Centre Regina",
+"ville": "Regina",
+"pays": "CAN",
+"lat": 50.4474,
+"lon": -104.6062,
+"url": "https://www.hilton.com/fr/hotels/yqrccdt-doubletree-hotel-and-conference-centre-regina/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Conference Centre Warsaw",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.185168,
+"lon": 21.142131,
+"url": "https://www.hilton.com/fr/hotels/wawccdi-doubletree-hotel-and-conference-centre-warsaw/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Spa Chester",
+"ville": "Chester",
+"pays": "GBR",
+"lat": 53.206,
+"lon": -2.8551,
+"url": "https://www.hilton.com/fr/hotels/mandtdi-doubletree-hotel-and-spa-chester/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Spa Liverpool",
+"ville": "Liverpool",
+"pays": "GBR",
+"lat": 53.408255,
+"lon": -2.986844,
+"url": "https://www.hilton.com/fr/hotels/lpldldi-doubletree-hotel-and-spa-liverpool/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Suites Charleston Airport",
+"ville": "North Charleston",
+"pays": "USA",
+"lat": 32.936467,
+"lon": -80.045457,
+"url": "https://www.hilton.com/fr/hotels/chsncdt-doubletree-hotel-and-suites-charleston-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Suites Houston by the Galleria",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.738951,
+"lon": -95.468903,
+"url": "https://www.hilton.com/fr/hotels/housydt-doubletree-hotel-and-suites-houston-by-the-galleria/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Suites Jersey City",
+"ville": "Jersey City",
+"pays": "USA",
+"lat": 40.7238,
+"lon": -74.0363,
+"url": "https://www.hilton.com/fr/hotels/ewrwtdt-doubletree-hotel-and-suites-jersey-city/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Suites Pittsburgh Downtown",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.4408,
+"lon": -79.9942,
+"url": "https://www.hilton.com/fr/hotels/pitdtdt-doubletree-hotel-and-suites-pittsburgh-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel & Suites Victoria",
+"ville": "Victoria",
+"pays": "CAN",
+"lat": 48.42184,
+"lon": -123.3652,
+"url": "https://www.hilton.com/fr/hotels/yyjdsdt-doubletree-suites-victoria/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Agra",
+"ville": "Agra",
+"pays": "IND",
+"lat": 27.151801,
+"lon": 78.050899,
+"url": "https://www.hilton.com/fr/hotels/agrdtdi-doubletree-agra/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Albuquerque",
+"ville": "Albuquerque",
+"pays": "USA",
+"lat": 35.0883,
+"lon": -106.6492,
+"url": "https://www.hilton.com/fr/hotels/albsmdt-doubletree-albuquerque/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Alice Springs",
+"ville": "Alice Springs",
+"pays": "AUS",
+"lat": -23.715242,
+"lon": 133.879967,
+"url": "https://www.hilton.com/fr/hotels/aspdadi-doubletree-alice-springs/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Anhui - Suzhou",
+"ville": "Suzhou (Anhui)",
+"pays": "CHN",
+"lat": 33.665418,
+"lon": 116.944841,
+"url": "https://www.hilton.com/fr/hotels/szvasdi-doubletree-anhui-suzhou/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Annapolis",
+"ville": "Annapolis",
+"pays": "USA",
+"lat": 38.981759,
+"lon": -76.545916,
+"url": "https://www.hilton.com/fr/hotels/anpdtdt-doubletree-annapolis/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Anshun",
+"ville": "Anshun",
+"pays": "CHN",
+"lat": 26.256384,
+"lon": 105.929181,
+"url": "https://www.hilton.com/fr/hotels/avahsdi-doubletree-anshun/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Arlington DFW South",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 32.77338,
+"lon": -97.063481,
+"url": "https://www.hilton.com/fr/hotels/dfwsadt-doubletree-arlington-dfw-south/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Asheville - Biltmore",
+"ville": "Asheville",
+"pays": "USA",
+"lat": 35.563747,
+"lon": -82.542417,
+"url": "https://www.hilton.com/fr/hotels/avlbmdt-doubletree-asheville-biltmore/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Atlanta - Alpharetta",
+"ville": "Alpharetta",
+"pays": "USA",
+"lat": 34.088543,
+"lon": -84.275543,
+"url": "https://www.hilton.com/fr/hotels/atlwddt-doubletree-atlanta-alpharetta/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Atlanta - Northlake",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.847216,
+"lon": -84.24848,
+"url": "https://www.hilton.com/fr/hotels/atlladt-doubletree-atlanta-northlake/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Atlanta - Roswell",
+"ville": "Roswell",
+"pays": "USA",
+"lat": 34.0232,
+"lon": -84.3295,
+"url": "https://www.hilton.com/fr/hotels/atlrsdt-doubletree-atlanta-roswell/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Atlanta Airport",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.661377,
+"lon": -84.428268,
+"url": "https://www.hilton.com/fr/hotels/atlandt-doubletree-atlanta-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Atlantic Beach Oceanfront",
+"ville": "Atlantic Beach",
+"pays": "USA",
+"lat": 34.6979,
+"lon": -76.7811,
+"url": "https://www.hilton.com/fr/hotels/oajdtdt-doubletree-atlantic-beach-oceanfront/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Augusta",
+"ville": "Augusta",
+"pays": "USA",
+"lat": 33.486267,
+"lon": -82.084953,
+"url": "https://www.hilton.com/fr/hotels/agsdtdt-doubletree-augusta/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.326286,
+"lon": -97.705235,
+"url": "https://www.hilton.com/fr/hotels/auslndt-doubletree-austin/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Austin - University Area",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.278203,
+"lon": -97.729463,
+"url": "https://www.hilton.com/fr/hotels/ausimdt-doubletree-austin-university-area/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Austin Northwest Arboretum",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.378862,
+"lon": -97.740524,
+"url": "https://www.hilton.com/fr/hotels/ausbpdt-doubletree-austin-northwest-arboretum/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bakersfield",
+"ville": "Bakersfield",
+"pays": "USA",
+"lat": 35.382141,
+"lon": -119.046524,
+"url": "https://www.hilton.com/fr/hotels/rlbk-dt-doubletree-bakersfield/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Baltimore - BWI Airport",
+"ville": "Linthicum",
+"pays": "USA",
+"lat": 39.2007,
+"lon": -76.6892,
+"url": "https://www.hilton.com/fr/hotels/bwibadt-doubletree-baltimore-bwi-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Baltimore North - Pikesville",
+"ville": "Pikesville",
+"pays": "USA",
+"lat": 39.382462,
+"lon": -76.733917,
+"url": "https://www.hilton.com/fr/hotels/pikdtdt-doubletree-baltimore-north-pikesville/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Baton Rouge",
+"ville": "Baton Rouge",
+"pays": "USA",
+"lat": 30.421917,
+"lon": -91.132822,
+"url": "https://www.hilton.com/fr/hotels/btrcadt-doubletree-baton-rouge/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bay City - Riverfront",
+"ville": "Bay City",
+"pays": "USA",
+"lat": 43.5973,
+"lon": -83.8912,
+"url": "https://www.hilton.com/fr/hotels/mbsbcdt-doubletree-bay-city-riverfront/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Beijing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.887502,
+"lon": 116.33435,
+"url": "https://www.hilton.com/fr/hotels/bjsdtdi-doubletree-beijing/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bemidji",
+"ville": "Bemidji",
+"pays": "USA",
+"lat": 47.463709,
+"lon": -94.866063,
+"url": "https://www.hilton.com/fr/hotels/bjilsdt-doubletree-bemidji/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Berkeley Marina",
+"ville": "Berkeley",
+"pays": "USA",
+"lat": 37.8686,
+"lon": -122.3139,
+"url": "https://www.hilton.com/fr/hotels/jbkcadt-doubletree-berkeley-marina/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Billings",
+"ville": "Billings",
+"pays": "USA",
+"lat": 45.782579,
+"lon": -108.504049,
+"url": "https://www.hilton.com/fr/hotels/bildtdt-doubletree-billings/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Biloxi",
+"ville": "Biloxi",
+"pays": "USA",
+"lat": 30.394741,
+"lon": -88.894821,
+"url": "https://www.hilton.com/fr/hotels/bixdtdt-doubletree-biloxi/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Binghamton",
+"ville": "Binghamton",
+"pays": "USA",
+"lat": 42.101677,
+"lon": -75.91423,
+"url": "https://www.hilton.com/fr/hotels/bgmwsdt-doubletree-binghamton/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bloomington",
+"ville": "Bloomington",
+"pays": "USA",
+"lat": 40.461426,
+"lon": -88.968231,
+"url": "https://www.hilton.com/fr/hotels/bmidtdt-doubletree-bloomington/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bloomington - Minneapolis South",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.861492,
+"lon": -93.35289,
+"url": "https://www.hilton.com/fr/hotels/mspbsdt-doubletree-bloomington-minneapolis-south/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bogotá - Parque 93",
+"ville": "Bogotá",
+"pays": "COL",
+"lat": 4.680567,
+"lon": -74.046198,
+"url": "https://www.hilton.com/fr/hotels/bogntdt-doubletree-bogota-parque-93/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Boston - Downtown",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.349,
+"lon": -71.0642,
+"url": "https://www.hilton.com/fr/hotels/boscodt-doubletree-boston-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Boston - Milford",
+"ville": "Milford",
+"pays": "USA",
+"lat": 42.151378,
+"lon": -71.487007,
+"url": "https://www.hilton.com/fr/hotels/bosmfdt-doubletree-boston-milford/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Boston - Rockland",
+"ville": "Rockland",
+"pays": "USA",
+"lat": 42.161788,
+"lon": -70.899024,
+"url": "https://www.hilton.com/fr/hotels/bosrodt-doubletree-boston-rockland/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Boston - Westborough",
+"ville": "Westborough",
+"pays": "USA",
+"lat": 42.289696,
+"lon": -71.572388,
+"url": "https://www.hilton.com/fr/hotels/boswtdt-doubletree-boston-westborough/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Boston North Shore",
+"ville": "Danvers",
+"pays": "USA",
+"lat": 42.597528,
+"lon": -70.968906,
+"url": "https://www.hilton.com/fr/hotels/bosnsdt-doubletree-boston-north-shore/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Boston-Andover",
+"ville": "Andover",
+"pays": "USA",
+"lat": 42.696392,
+"lon": -71.207648,
+"url": "https://www.hilton.com/fr/hotels/bosordt-doubletree-boston-andover/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Bristol, Connecticut",
+"ville": "Bristol",
+"pays": "USA",
+"lat": 41.653032,
+"lon": -72.914155,
+"url": "https://www.hilton.com/fr/hotels/bdlcddt-doubletree-bristol-connecticut/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Buffalo - Amherst",
+"ville": "Amherst",
+"pays": "USA",
+"lat": 42.9899,
+"lon": -78.7954,
+"url": "https://www.hilton.com/fr/hotels/buffldt-doubletree-buffalo-amherst/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Cairns",
+"ville": "Cairns",
+"pays": "AUS",
+"lat": -16.917429,
+"lon": 145.773743,
+"url": "https://www.hilton.com/fr/hotels/cnsdcdi-doubletree-cairns/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Campbell - Pruneyard Plaza",
+"ville": "Campbell",
+"pays": "USA",
+"lat": 37.2895,
+"lon": -121.9335,
+"url": "https://www.hilton.com/fr/hotels/sjcppdt-doubletree-campbell-pruneyard-plaza/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Cape Cod - Hyannis",
+"ville": "Hyannis",
+"pays": "USA",
+"lat": 41.66114,
+"lon": -70.280296,
+"url": "https://www.hilton.com/fr/hotels/hyaccdt-doubletree-cape-cod-hyannis/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Cariari San Jose - Costa Rica",
+"ville": "San Jose",
+"pays": "CRI",
+"lat": 9.9762,
+"lon": -84.1565,
+"url": "https://www.hilton.com/fr/hotels/sjodtdt-doubletree-cariari-san-jose-costa-rica/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Carson",
+"ville": "Carson",
+"pays": "USA",
+"lat": 33.831749,
+"lon": -118.26208,
+"url": "https://www.hilton.com/fr/hotels/lgbchdt-doubletree-carson/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Cedar Rapids Convention Complex",
+"ville": "Cedar Rapids",
+"pays": "USA",
+"lat": 41.980611,
+"lon": -91.668071,
+"url": "https://www.hilton.com/fr/hotels/cidccdt-doubletree-cedar-rapids-convention-complex/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Charlotte Airport",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.1913,
+"lon": -80.9239,
+"url": "https://www.hilton.com/fr/hotels/cltapdt-doubletree-charlotte-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Charlottesville",
+"ville": "Charlottesville",
+"pays": "USA",
+"lat": 38.10069,
+"lon": -78.46372,
+"url": "https://www.hilton.com/fr/hotels/choshdt-doubletree-charlottesville/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chattanooga Downtown",
+"ville": "Chattanooga",
+"pays": "USA",
+"lat": 35.051228,
+"lon": -85.312294,
+"url": "https://www.hilton.com/fr/hotels/chachdt-doubletree-chattanooga-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago - Alsip",
+"ville": "Alsip",
+"pays": "USA",
+"lat": 41.66309,
+"lon": -87.744476,
+"url": "https://www.hilton.com/fr/hotels/chiasdt-doubletree-chicago-alsip/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago - Arlington Heights",
+"ville": "Arlington Heights",
+"pays": "USA",
+"lat": 42.044033,
+"lon": -87.985748,
+"url": "https://www.hilton.com/fr/hotels/chiardt-doubletree-chicago-arlington-heights/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago - Magnificent Mile",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.892955,
+"lon": -87.619982,
+"url": "https://www.hilton.com/fr/hotels/chimmdt-doubletree-chicago-magnificent-mile/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago - North Shore Conference Center",
+"ville": "Skokie",
+"pays": "USA",
+"lat": 42.054508,
+"lon": -87.745613,
+"url": "https://www.hilton.com/fr/hotels/chiccdt-doubletree-chicago-north-shore-conference-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago - Oak Brook",
+"ville": "Oak Brook",
+"pays": "USA",
+"lat": 41.852,
+"lon": -87.9479,
+"url": "https://www.hilton.com/fr/hotels/chioadt-doubletree-chicago-oak-brook/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago O'Hare Airport - Rosemont",
+"ville": "Rosemont",
+"pays": "USA",
+"lat": 41.979,
+"lon": -87.8624,
+"url": "https://www.hilton.com/fr/hotels/chidtdt-doubletree-chicago-ohare-airport-rosemont/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chicago Wood Dale - Elk Grove",
+"ville": "Wood Dale",
+"pays": "USA",
+"lat": 41.985603,
+"lon": -87.988266,
+"url": "https://www.hilton.com/fr/hotels/chiwddt-doubletree-chicago-wood-dale-elk-grove/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Chongqing - Nan'an",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.534874,
+"lon": 106.555649,
+"url": "https://www.hilton.com/fr/hotels/ckgnadi-doubletree-chongqing-nanan/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Chongqing North",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.581777,
+"lon": 106.527224,
+"url": "https://www.hilton.com/fr/hotels/ckgjbdi-doubletree-chongqing-north/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Chongqing Wanzhou",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 30.81569,
+"lon": 108.378611,
+"url": "https://www.hilton.com/fr/hotels/ckgcwdi-doubletree-chongqing-wanzhou/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Cincinnati Airport",
+"ville": "Hebron",
+"pays": "USA",
+"lat": 39.0574,
+"lon": -84.6584,
+"url": "https://www.hilton.com/fr/hotels/cvghbdt-doubletree-cincinnati-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Claremont",
+"ville": "Claremont",
+"pays": "USA",
+"lat": 34.107777,
+"lon": -117.723778,
+"url": "https://www.hilton.com/fr/hotels/ontcldt-doubletree-claremont/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Collinsville - St. Louis",
+"ville": "Collinsville",
+"pays": "USA",
+"lat": 38.6794,
+"lon": -90.0167,
+"url": "https://www.hilton.com/fr/hotels/stlcndt-doubletree-collinsville-st-louis/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Colorado Springs",
+"ville": "Colorado Springs",
+"pays": "USA",
+"lat": 38.7944,
+"lon": -104.8001,
+"url": "https://www.hilton.com/fr/hotels/cosp-dt-doubletree-colorado-springs/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Columbia",
+"ville": "Columbia",
+"pays": "USA",
+"lat": 39.222891,
+"lon": -76.842037,
+"url": "https://www.hilton.com/fr/hotels/bwichdt-doubletree-columbia/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Columbia, South Carolina",
+"ville": "Columbia",
+"pays": "USA",
+"lat": 34.032017,
+"lon": -81.118599,
+"url": "https://www.hilton.com/fr/hotels/caecsdt-doubletree-columbia-south-carolina/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Columbus",
+"ville": "Columbus",
+"pays": "USA",
+"lat": 32.51812,
+"lon": -84.954254,
+"url": "https://www.hilton.com/fr/hotels/csgdtdt-doubletree-columbus/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas - Campbell Centre",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.862863,
+"lon": -96.768675,
+"url": "https://www.hilton.com/fr/hotels/dfwcndt-doubletree-dallas-campbell-centre/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas - DFW Airport North",
+"ville": "Irving",
+"pays": "USA",
+"lat": 32.916634,
+"lon": -97.006767,
+"url": "https://www.hilton.com/fr/hotels/dfwindt-doubletree-dallas-dfw-airport-north/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas - Farmers Branch",
+"ville": "Farmers Branch",
+"pays": "USA",
+"lat": 32.898158,
+"lon": -96.918762,
+"url": "https://www.hilton.com/fr/hotels/dalfbdt-doubletree-dallas-farmers-branch/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas - Love Field",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.833935,
+"lon": -96.83609,
+"url": "https://www.hilton.com/fr/hotels/dallodt-doubletree-dallas-love-field/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas - Market Center",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.797386,
+"lon": -96.825989,
+"url": "https://www.hilton.com/fr/hotels/dalmkdt-doubletree-dallas-market-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas - Richardson",
+"ville": "Richardson",
+"pays": "USA",
+"lat": 32.974621,
+"lon": -96.718369,
+"url": "https://www.hilton.com/fr/hotels/dalrhdt-doubletree-dallas-richardson/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Dallas Near the Galleria",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.926647,
+"lon": -96.842628,
+"url": "https://www.hilton.com/fr/hotels/dalvvdt-doubletree-dallas-near-the-galleria/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Decatur Riverfront",
+"ville": "Decatur",
+"pays": "USA",
+"lat": 34.6106,
+"lon": -86.9775,
+"url": "https://www.hilton.com/fr/hotels/dcusadt-doubletree-decatur-riverfront/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Denver",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.762917,
+"lon": -104.904388,
+"url": "https://www.hilton.com/fr/hotels/rldv-dt-doubletree-denver/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Denver - Aurora",
+"ville": "Aurora",
+"pays": "USA",
+"lat": 39.6736,
+"lon": -104.8306,
+"url": "https://www.hilton.com/fr/hotels/denitdt-doubletree-denver-aurora/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Denver - Thornton",
+"ville": "Thornton",
+"pays": "USA",
+"lat": 39.915534,
+"lon": -104.987637,
+"url": "https://www.hilton.com/fr/hotels/dentndt-doubletree-denver-thornton/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Denver - Westminster",
+"ville": "Westminster",
+"pays": "USA",
+"lat": 39.855753,
+"lon": -105.051048,
+"url": "https://www.hilton.com/fr/hotels/dennsdt-doubletree-denver-westminster/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Denver Tech Center",
+"ville": "Greenwood Village",
+"pays": "USA",
+"lat": 39.6097,
+"lon": -104.8985,
+"url": "https://www.hilton.com/fr/hotels/denewdt-doubletree-denver-tech-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Detroit - Dearborn",
+"ville": "Detroit",
+"pays": "USA",
+"lat": 42.3311,
+"lon": -83.2177,
+"url": "https://www.hilton.com/fr/hotels/dttdbdt-doubletree-detroit-dearborn/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Downtown Wilmington - Legal District",
+"ville": "Wilmington",
+"pays": "USA",
+"lat": 39.742371,
+"lon": -75.548777,
+"url": "https://www.hilton.com/fr/hotels/ilgdtdt-doubletree-downtown-wilmington-legal-district/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Durango",
+"ville": "Durango",
+"pays": "USA",
+"lat": 37.269962,
+"lon": -107.885635,
+"url": "https://www.hilton.com/fr/hotels/rldu-dt-doubletree-durango/"
+},
+{
+"n": "DoubleTree by Hilton Hotel El Paso Downtown",
+"ville": "El Paso",
+"pays": "USA",
+"lat": 31.7606,
+"lon": -106.4913,
+"url": "https://www.hilton.com/fr/hotels/elpdwdt-doubletree-el-paso-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Esplanade Darwin",
+"ville": "Darwin",
+"pays": "AUS",
+"lat": -12.461277,
+"lon": 130.835936,
+"url": "https://www.hilton.com/fr/hotels/drweddi-doubletree-esplanade-darwin/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Fayetteville",
+"ville": "Fayetteville",
+"pays": "USA",
+"lat": 35.008797,
+"lon": -78.823212,
+"url": "https://www.hilton.com/fr/hotels/faydtdt-doubletree-fayetteville/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Flagstaff",
+"ville": "Flagstaff",
+"pays": "USA",
+"lat": 35.188,
+"lon": -111.6665,
+"url": "https://www.hilton.com/fr/hotels/flgssdt-doubletree-flagstaff/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Fort Lee - George Washington Bridge",
+"ville": "Fort Lee",
+"pays": "USA",
+"lat": 40.8603,
+"lon": -73.9765,
+"url": "https://www.hilton.com/fr/hotels/ftlfldt-doubletree-fort-lee-george-washington-bridge/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Fresno Convention Center",
+"ville": "Fresno",
+"pays": "USA",
+"lat": 36.732292,
+"lon": -119.783744,
+"url": "https://www.hilton.com/fr/hotels/fatccdt-doubletree-fresno-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Galveston Beach",
+"ville": "Galveston",
+"pays": "USA",
+"lat": 29.294632,
+"lon": -94.783264,
+"url": "https://www.hilton.com/fr/hotels/glsdtdt-doubletree-galveston-beach/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Goa - Arpora - Baga",
+"ville": "Goa",
+"pays": "IND",
+"lat": 15.575553,
+"lon": 73.761756,
+"url": "https://www.hilton.com/fr/hotels/goiabdi-doubletree-goa-arpora-baga/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Golf Resort Palm Springs",
+"ville": "Cathedral City",
+"pays": "USA",
+"lat": 33.843702,
+"lon": -116.477741,
+"url": "https://www.hilton.com/fr/hotels/pspdpdt-doubletree-golf-resort-palm-springs/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Grand Junction",
+"ville": "Grand Junction",
+"pays": "USA",
+"lat": 39.111134,
+"lon": -108.540768,
+"url": "https://www.hilton.com/fr/hotels/gjtdtdt-doubletree-grand-junction/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Grand Rapids Airport",
+"ville": "Grand Rapids",
+"pays": "USA",
+"lat": 42.913624,
+"lon": -85.550125,
+"url": "https://www.hilton.com/fr/hotels/grraidt-doubletree-grand-rapids-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Greensboro",
+"ville": "Greensboro",
+"pays": "USA",
+"lat": 36.046268,
+"lon": -79.839897,
+"url": "https://www.hilton.com/fr/hotels/gsphpdt-doubletree-greensboro/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Guangzhou",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.134237,
+"lon": 113.265667,
+"url": "https://www.hilton.com/fr/hotels/canscdi-doubletree-guangzhou/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Guangzhou - Science City",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.184292,
+"lon": 113.470176,
+"url": "https://www.hilton.com/fr/hotels/cansrdi-doubletree-guangzhou-science-city/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Gurgaon - New Delhi NCR",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.4221,
+"lon": 77.1039,
+"url": "https://www.hilton.com/fr/hotels/deldgdi-doubletree-gurgaon-new-delhi-ncr/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Hangzhou East",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.314376,
+"lon": 120.319341,
+"url": "https://www.hilton.com/fr/hotels/hghhedi-doubletree-hangzhou-east/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Hartford - Bradley Airport",
+"ville": "Windsor Locks",
+"pays": "USA",
+"lat": 41.917796,
+"lon": -72.676023,
+"url": "https://www.hilton.com/fr/hotels/bdletdt-doubletree-hartford-bradley-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Heyuan",
+"ville": "Heyuan",
+"pays": "CHN",
+"lat": 23.770159,
+"lon": 114.71367,
+"url": "https://www.hilton.com/fr/hotels/huzhadi-doubletree-heyuan/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Holland",
+"ville": "Holland",
+"pays": "USA",
+"lat": 42.7744,
+"lon": -86.0797,
+"url": "https://www.hilton.com/fr/hotels/grrhldt-doubletree-holland/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Houston - Greenway Plaza",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.7309,
+"lon": -95.4327,
+"url": "https://www.hilton.com/fr/hotels/hougwdt-doubletree-houston-greenway-plaza/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Houston Hobby Airport",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.658,
+"lon": -95.269,
+"url": "https://www.hilton.com/fr/hotels/houhodt-doubletree-houston-hobby-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Houston Intercontinental Airport",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.9471,
+"lon": -95.3328,
+"url": "https://www.hilton.com/fr/hotels/houapdt-doubletree-houston-intercontinental-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Iquitos",
+"ville": "Iquitos",
+"pays": "PER",
+"lat": -3.748936,
+"lon": -73.244166,
+"url": "https://www.hilton.com/fr/hotels/iqtipdt-doubletree-iquitos/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Irvine - Spectrum",
+"ville": "Irvine",
+"pays": "USA",
+"lat": 33.6579,
+"lon": -117.7558,
+"url": "https://www.hilton.com/fr/hotels/onaisdt-doubletree-irvine-spectrum/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Jackson",
+"ville": "Jackson",
+"pays": "USA",
+"lat": 35.654162,
+"lon": -88.851584,
+"url": "https://www.hilton.com/fr/hotels/mkldtdt-doubletree-jackson/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Jacksonville Airport",
+"ville": "Jacksonville",
+"pays": "USA",
+"lat": 30.489878,
+"lon": -81.678299,
+"url": "https://www.hilton.com/fr/hotels/jaxardt-doubletree-jacksonville-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Jacksonville Riverfront",
+"ville": "Jacksonville",
+"pays": "USA",
+"lat": 30.319856,
+"lon": -81.658012,
+"url": "https://www.hilton.com/fr/hotels/jaxjrdt-doubletree-jacksonville-riverfront/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Jakarta - Diponegoro",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.198793,
+"lon": 106.841645,
+"url": "https://www.hilton.com/fr/hotels/jktdidi-doubletree-jakarta-diponegoro/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Jefferson City",
+"ville": "Jefferson City",
+"pays": "USA",
+"lat": 38.5736,
+"lon": -92.1719,
+"url": "https://www.hilton.com/fr/hotels/jefdtdt-doubletree-jefferson-city/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Jiaxing",
+"ville": "Jiaxing",
+"pays": "CHN",
+"lat": 30.771214,
+"lon": 120.693141,
+"url": "https://www.hilton.com/fr/hotels/hghjidi-doubletree-jiaxing/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Johnson City",
+"ville": "Johnson City",
+"pays": "USA",
+"lat": 36.3351,
+"lon": -82.3762,
+"url": "https://www.hilton.com/fr/hotels/tridtdt-doubletree-johnson-city/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Kamloops",
+"ville": "Kamloops",
+"pays": "CAN",
+"lat": 50.6739,
+"lon": -120.3333,
+"url": "https://www.hilton.com/fr/hotels/kamlodt-doubletree-kamloops/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Kansas City - Overland Park",
+"ville": "Overland Park",
+"pays": "USA",
+"lat": 38.928596,
+"lon": -94.70266,
+"url": "https://www.hilton.com/fr/hotels/mcimsdt-doubletree-kansas-city-overland-park/"
+},
+{
+"n": "DoubleTree by Hilton Hotel LAX - El Segundo",
+"ville": "El Segundo",
+"pays": "USA",
+"lat": 33.919846,
+"lon": -118.391998,
+"url": "https://www.hilton.com/fr/hotels/laxegdt-doubletree-lax-el-segundo/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Lafayette",
+"ville": "Lafayette",
+"pays": "USA",
+"lat": 30.196258,
+"lon": -92.015589,
+"url": "https://www.hilton.com/fr/hotels/lftlddt-doubletree-lafayette/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Largo/Washington DC",
+"ville": "Largo",
+"pays": "USA",
+"lat": 38.91572,
+"lon": -76.848549,
+"url": "https://www.hilton.com/fr/hotels/bwilwdt-doubletree-largo-washington-dc/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Las Vegas Airport",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.0586,
+"lon": -115.1449,
+"url": "https://www.hilton.com/fr/hotels/laschdt-doubletree-las-vegas-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Laurel",
+"ville": "Laurel",
+"pays": "USA",
+"lat": 39.09742,
+"lon": -76.897705,
+"url": "https://www.hilton.com/fr/hotels/bwilmdt-doubletree-laurel/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Lawrence",
+"ville": "Lawrence",
+"pays": "USA",
+"lat": 38.979561,
+"lon": -95.257538,
+"url": "https://www.hilton.com/fr/hotels/lwcmddt-doubletree-lawrence/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Lawrenceburg",
+"ville": "Lawrenceburg",
+"pays": "USA",
+"lat": 39.092158,
+"lon": -84.847594,
+"url": "https://www.hilton.com/fr/hotels/cvgladt-doubletree-lawrenceburg/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Leominster",
+"ville": "Leominster",
+"pays": "USA",
+"lat": 42.5474,
+"lon": -71.7586,
+"url": "https://www.hilton.com/fr/hotels/orhledt-doubletree-leominster/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Libertyville - Mundelein",
+"ville": "Mundelein",
+"pays": "USA",
+"lat": 42.2377,
+"lon": -87.9962,
+"url": "https://www.hilton.com/fr/hotels/chimudt-doubletree-libertyville-mundelein/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Little Rock",
+"ville": "Little Rock",
+"pays": "USA",
+"lat": 34.748671,
+"lon": -92.27426,
+"url": "https://www.hilton.com/fr/hotels/litmbdt-doubletree-little-rock/"
+},
+{
+"n": "DoubleTree by Hilton Hotel London Ontario",
+"ville": "London",
+"pays": "CAN",
+"lat": 42.9841,
+"lon": -81.2438,
+"url": "https://www.hilton.com/fr/hotels/yxuksdt-doubletree-london-ontario/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Los Angeles - Commerce",
+"ville": "Commerce",
+"pays": "USA",
+"lat": 34.004066,
+"lon": -118.151001,
+"url": "https://www.hilton.com/fr/hotels/laxcmdt-doubletree-los-angeles-commerce/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Los Angeles - Norwalk",
+"ville": "Norwalk",
+"pays": "USA",
+"lat": 33.911545,
+"lon": -118.070786,
+"url": "https://www.hilton.com/fr/hotels/laxnwdt-doubletree-los-angeles-norwalk/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Los Angeles - Rosemead",
+"ville": "Rosemead",
+"pays": "USA",
+"lat": 34.0404,
+"lon": -118.0818,
+"url": "https://www.hilton.com/fr/hotels/laxrmdt-doubletree-los-angeles-rosemead/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Los Angeles Downtown",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 34.050587,
+"lon": -118.242638,
+"url": "https://www.hilton.com/fr/hotels/laxdtdt-doubletree-los-angeles-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Mahwah",
+"ville": "Mahwah",
+"pays": "USA",
+"lat": 41.096658,
+"lon": -74.159215,
+"url": "https://www.hilton.com/fr/hotels/mwhnjdt-doubletree-mahwah/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Melbourne - Flinders Street",
+"ville": "Melbourne",
+"pays": "AUS",
+"lat": -37.817829,
+"lon": 144.965408,
+"url": "https://www.hilton.com/fr/hotels/melfsdi-doubletree-melbourne-flinders-street/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Memphis",
+"ville": "Memphis",
+"pays": "USA",
+"lat": 35.116268,
+"lon": -89.893013,
+"url": "https://www.hilton.com/fr/hotels/memehdt-doubletree-memphis/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Miami Airport & Convention Center",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.7773,
+"lon": -80.3123,
+"url": "https://www.hilton.com/fr/hotels/miamadt-doubletree-miami-airport-and-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Milwaukee - Brookfield",
+"ville": "Brookfield",
+"pays": "USA",
+"lat": 43.0357,
+"lon": -88.1381,
+"url": "https://www.hilton.com/fr/hotels/mkebkdt-doubletree-milwaukee-brookfield/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Milwaukee Downtown",
+"ville": "Milwaukee",
+"pays": "USA",
+"lat": 43.03817,
+"lon": -87.919418,
+"url": "https://www.hilton.com/fr/hotels/mkeccdt-doubletree-milwaukee-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Minneapolis - Park Place",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.967363,
+"lon": -93.349305,
+"url": "https://www.hilton.com/fr/hotels/mspphdt-doubletree-minneapolis-park-place/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Modesto",
+"ville": "Modesto",
+"pays": "USA",
+"lat": 37.641586,
+"lon": -121.002625,
+"url": "https://www.hilton.com/fr/hotels/dsto-dt-doubletree-modesto/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Monrovia - Pasadena Area",
+"ville": "Monrovia",
+"pays": "USA",
+"lat": 34.139751,
+"lon": -118.019142,
+"url": "https://www.hilton.com/fr/hotels/laxmvdt-doubletree-monrovia-pasadena-area/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Montgomery Downtown",
+"ville": "Montgomery",
+"pays": "USA",
+"lat": 32.379253,
+"lon": -86.306808,
+"url": "https://www.hilton.com/fr/hotels/mgmmadt-doubletree-montgomery-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Murfreesboro",
+"ville": "Murfreesboro",
+"pays": "USA",
+"lat": 35.847,
+"lon": -86.4246,
+"url": "https://www.hilton.com/fr/hotels/mbtdtdt-doubletree-murfreesboro/"
+},
+{
+"n": "DoubleTree by Hilton Hotel México City Santa Fe",
+"ville": "Santa Fe",
+"pays": "MEX",
+"lat": 19.365291,
+"lon": -99.262566,
+"url": "https://www.hilton.com/fr/hotels/mexstdt-doubletree-mexico-city-santa-fe/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Nanuet",
+"ville": "Nanuet",
+"pays": "USA",
+"lat": 41.090225,
+"lon": -73.995159,
+"url": "https://www.hilton.com/fr/hotels/nycnadt-doubletree-nanuet/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Nashville Downtown",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.1655,
+"lon": -86.7802,
+"url": "https://www.hilton.com/fr/hotels/bnadudt-doubletree-nashville-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel New Bern Riverfront",
+"ville": "New Bern",
+"pays": "USA",
+"lat": 35.10316,
+"lon": -77.040237,
+"url": "https://www.hilton.com/fr/hotels/ewnmsdt-doubletree-new-bern-riverfront/"
+},
+{
+"n": "DoubleTree by Hilton Hotel New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.950421,
+"lon": -90.066041,
+"url": "https://www.hilton.com/fr/hotels/msytcdt-doubletree-new-orleans/"
+},
+{
+"n": "DoubleTree by Hilton Hotel New Orleans Airport",
+"ville": "Kenner",
+"pays": "USA",
+"lat": 30.006622,
+"lon": -90.239018,
+"url": "https://www.hilton.com/fr/hotels/msykndt-doubletree-new-orleans-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel New York City - Chelsea",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.7471,
+"lon": -73.9913,
+"url": "https://www.hilton.com/fr/hotels/nyccldt-doubletree-new-york-city-chelsea/"
+},
+{
+"n": "DoubleTree by Hilton Hotel New York Times Square West",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.756802,
+"lon": -73.99307,
+"url": "https://www.hilton.com/fr/hotels/nycswdt-doubletree-new-york-times-square-west/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Newark - Fremont",
+"ville": "Newark",
+"pays": "USA",
+"lat": 37.521999,
+"lon": -121.990837,
+"url": "https://www.hilton.com/fr/hotels/nwkbddt-doubletree-newark-fremont/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Newark Airport",
+"ville": "Newark",
+"pays": "USA",
+"lat": 40.711914,
+"lon": -74.163435,
+"url": "https://www.hilton.com/fr/hotels/ewrnadt-doubletree-newark-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Newark Ohio",
+"ville": "Newark",
+"pays": "USA",
+"lat": 40.060212,
+"lon": -82.401293,
+"url": "https://www.hilton.com/fr/hotels/cmhnedt-doubletree-newark-ohio/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Niagara Falls New York",
+"ville": "Niagara Falls",
+"pays": "USA",
+"lat": 43.081576,
+"lon": -79.056567,
+"url": "https://www.hilton.com/fr/hotels/iagbadt-doubletree-niagara-falls-new-york/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Ningbo - Chunxiao",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.763644,
+"lon": 121.904233,
+"url": "https://www.hilton.com/fr/hotels/ngbncdi-doubletree-ningbo-chunxiao/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Norfolk Airport",
+"ville": "Norfolk",
+"pays": "USA",
+"lat": 36.8756,
+"lon": -76.2094,
+"url": "https://www.hilton.com/fr/hotels/orfnadt-doubletree-norfolk-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel North Charleston - Convention Center",
+"ville": "North Charleston",
+"pays": "USA",
+"lat": 32.870277,
+"lon": -80.024585,
+"url": "https://www.hilton.com/fr/hotels/chscodt-doubletree-north-charleston-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Oak Ridge - Knoxville",
+"ville": "Oak Ridge",
+"pays": "USA",
+"lat": 36.007964,
+"lon": -84.262978,
+"url": "https://www.hilton.com/fr/hotels/orkdtdt-doubletree-oak-ridge-knoxville/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Oklahoma City Airport",
+"ville": "Oklahoma City",
+"pays": "USA",
+"lat": 35.44469,
+"lon": -97.599066,
+"url": "https://www.hilton.com/fr/hotels/okcardt-doubletree-oklahoma-city-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Omaha Downtown",
+"ville": "Omaha",
+"pays": "USA",
+"lat": 41.260349,
+"lon": -95.93763,
+"url": "https://www.hilton.com/fr/hotels/omah-dt-doubletree-omaha-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Ontario Airport",
+"ville": "Ontario",
+"pays": "USA",
+"lat": 34.06508,
+"lon": -117.610946,
+"url": "https://www.hilton.com/fr/hotels/onto-dt-doubletree-ontario-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Orlando Airport",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.464197,
+"lon": -81.311485,
+"url": "https://www.hilton.com/fr/hotels/mcohndt-doubletree-orlando-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Orlando East-UCF Area",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.599718,
+"lon": -81.211525,
+"url": "https://www.hilton.com/fr/hotels/orloedt-doubletree-orlando-east-ucf-area/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Philadelphia Airport",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.888991,
+"lon": -75.232586,
+"url": "https://www.hilton.com/fr/hotels/phldadt-doubletree-philadelphia-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Philadelphia Center City",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.948,
+"lon": -75.1642,
+"url": "https://www.hilton.com/fr/hotels/phlbldt-doubletree-philadelphia-center-city/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Phoenix - Gilbert",
+"ville": "Gilbert",
+"pays": "USA",
+"lat": 33.310565,
+"lon": -111.747201,
+"url": "https://www.hilton.com/fr/hotels/phxstdt-doubletree-phoenix-gilbert/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Pittsburgh - Cranberry",
+"ville": "Mars",
+"pays": "USA",
+"lat": 40.6683,
+"lon": -80.0951,
+"url": "https://www.hilton.com/fr/hotels/pitmadt-doubletree-pittsburgh-cranberry/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Pittsburgh - Green Tree",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.4182,
+"lon": -80.0606,
+"url": "https://www.hilton.com/fr/hotels/pitgtdt-doubletree-pittsburgh-green-tree/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Pittsburgh Airport",
+"ville": "Moon Township",
+"pays": "USA",
+"lat": 40.509048,
+"lon": -80.224541,
+"url": "https://www.hilton.com/fr/hotels/pitardt-doubletree-pittsburgh-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Pleasanton at the Club",
+"ville": "Pleasanton",
+"pays": "USA",
+"lat": 37.7012,
+"lon": -121.9177,
+"url": "https://www.hilton.com/fr/hotels/plepcdt-doubletree-pleasanton-at-the-club/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Port Huron",
+"ville": "Port Huron",
+"pays": "USA",
+"lat": 42.9984,
+"lon": -82.4272,
+"url": "https://www.hilton.com/fr/hotels/phntedt-doubletree-port-huron/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Portland",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.530773,
+"lon": -122.655571,
+"url": "https://www.hilton.com/fr/hotels/rllc-dt-doubletree-portland/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Portland - Tigard",
+"ville": "Tigard",
+"pays": "USA",
+"lat": 45.447186,
+"lon": -122.775345,
+"url": "https://www.hilton.com/fr/hotels/pdxptdt-doubletree-portland-tigard/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Portland, ME",
+"ville": "Portland",
+"pays": "USA",
+"lat": 43.634701,
+"lon": -70.337732,
+"url": "https://www.hilton.com/fr/hotels/pwmmmdt-doubletree-portland-me/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Princeton",
+"ville": "Princeton",
+"pays": "USA",
+"lat": 40.3664,
+"lon": -74.5972,
+"url": "https://www.hilton.com/fr/hotels/pctdtdt-doubletree-princeton/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Pune - Chinchwad",
+"ville": "Pune",
+"pays": "IND",
+"lat": 18.642321,
+"lon": 73.798428,
+"url": "https://www.hilton.com/fr/hotels/pnqchdi-doubletree-pune-chinchwad/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Putian",
+"ville": "Putian",
+"pays": "CHN",
+"lat": 25.454495,
+"lon": 119.005136,
+"url": "https://www.hilton.com/fr/hotels/foclddi-doubletree-putian/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Qingdao-Jimo",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.390429,
+"lon": 120.438853,
+"url": "https://www.hilton.com/fr/hotels/taolxdi-doubletree-qingdao-jimo/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Qinghai - Golmud",
+"ville": "Golmud",
+"pays": "CHN",
+"lat": 36.392142,
+"lon": 94.9023,
+"url": "https://www.hilton.com/fr/hotels/goqqgdi-doubletree-qinghai-golmud/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Queenstown",
+"ville": "Queenstown",
+"pays": "NZL",
+"lat": -45.0286,
+"lon": 168.729,
+"url": "https://www.hilton.com/fr/hotels/zqnaldi-doubletree-queenstown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Queretaro",
+"ville": "Querétaro",
+"pays": "MEX",
+"lat": 20.5777,
+"lon": -100.3729,
+"url": "https://www.hilton.com/fr/hotels/qrodtdt-doubletree-queretaro/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Racine Harbourwalk",
+"ville": "Racine",
+"pays": "USA",
+"lat": 42.731266,
+"lon": -87.780072,
+"url": "https://www.hilton.com/fr/hotels/racgldt-doubletree-racine-harbourwalk/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Raleigh - Cary",
+"ville": "Cary",
+"pays": "USA",
+"lat": 35.757618,
+"lon": -78.736297,
+"url": "https://www.hilton.com/fr/hotels/rduaydt-doubletree-raleigh-cary/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Raleigh-Durham Airport at Research Triangle Park",
+"ville": "Durham",
+"pays": "USA",
+"lat": 35.88409,
+"lon": -78.844315,
+"url": "https://www.hilton.com/fr/hotels/rdudadt-doubletree-raleigh-durham-airport-at-research-triangle-park/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Reading",
+"ville": "Reading",
+"pays": "USA",
+"lat": 40.33529,
+"lon": -75.924055,
+"url": "https://www.hilton.com/fr/hotels/rdgdtdt-doubletree-reading/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Richmond - Midlothian",
+"ville": "Richmond",
+"pays": "USA",
+"lat": 37.5093,
+"lon": -77.5987,
+"url": "https://www.hilton.com/fr/hotels/ricksdt-doubletree-richmond-midlothian/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Rochester",
+"ville": "Rochester",
+"pays": "USA",
+"lat": 43.086197,
+"lon": -77.607491,
+"url": "https://www.hilton.com/fr/hotels/rocdtdt-doubletree-rochester/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Rocky Mount",
+"ville": "Rocky Mount",
+"pays": "USA",
+"lat": 35.97348,
+"lon": -77.847214,
+"url": "https://www.hilton.com/fr/hotels/rwidtdt-doubletree-rocky-mount/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Sacramento",
+"ville": "Sacramento",
+"pays": "USA",
+"lat": 38.600986,
+"lon": -121.433098,
+"url": "https://www.hilton.com/fr/hotels/rlsa-dt-doubletree-sacramento/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Salem, Oregon",
+"ville": "Salem",
+"pays": "USA",
+"lat": 44.9495,
+"lon": -122.9913,
+"url": "https://www.hilton.com/fr/hotels/slensdt-doubletree-salem-oregon/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Salt Lake City Airport",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.773,
+"lon": -112.0139,
+"url": "https://www.hilton.com/fr/hotels/slcardt-doubletree-salt-lake-city-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Antonio Downtown",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.422025,
+"lon": -98.503701,
+"url": "https://www.hilton.com/fr/hotels/satdwdt-doubletree-san-antonio-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Bernardino",
+"ville": "San Bernardino",
+"pays": "USA",
+"lat": 34.0653,
+"lon": -117.280039,
+"url": "https://www.hilton.com/fr/hotels/sbtdtdt-doubletree-san-bernardino/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Diego - Del Mar",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.9358,
+"lon": -117.2363,
+"url": "https://www.hilton.com/fr/hotels/sancedt-doubletree-san-diego-del-mar/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Diego - Hotel Circle",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.758876,
+"lon": -117.17843,
+"url": "https://www.hilton.com/fr/hotels/sancldt-doubletree-san-diego-hotel-circle/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Diego - Mission Valley",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.769863,
+"lon": -117.160332,
+"url": "https://www.hilton.com/fr/hotels/sdgo-dt-doubletree-san-diego-mission-valley/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Francisco Airport",
+"ville": "Burlingame",
+"pays": "USA",
+"lat": 37.590625,
+"lon": -122.350917,
+"url": "https://www.hilton.com/fr/hotels/sfoaodt-doubletree-san-francisco-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Jose",
+"ville": "San Jose",
+"pays": "USA",
+"lat": 37.371635,
+"lon": -121.92276,
+"url": "https://www.hilton.com/fr/hotels/jose-dt-doubletree-san-jose/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Juan",
+"ville": "San Juan",
+"pays": "PRI",
+"lat": 18.4518,
+"lon": -66.064,
+"url": "https://www.hilton.com/fr/hotels/sjudtdt-doubletree-san-juan/"
+},
+{
+"n": "DoubleTree by Hilton Hotel San Pedro - Port of Los Angeles",
+"ville": "San Pedro",
+"pays": "USA",
+"lat": 33.716793,
+"lon": -118.282806,
+"url": "https://www.hilton.com/fr/hotels/lgbspdt-doubletree-san-pedro-port-of-los-angeles/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Santa Fe",
+"ville": "Santa Fe",
+"pays": "USA",
+"lat": 35.639763,
+"lon": -106.015167,
+"url": "https://www.hilton.com/fr/hotels/safcrdt-doubletree-santa-fe/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Santiago - Vitacura",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.41584,
+"lon": -70.60408,
+"url": "https://www.hilton.com/fr/hotels/sclsvdt-doubletree-santiago-vitacura/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Savannah Airport",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.1395,
+"lon": -81.2317,
+"url": "https://www.hilton.com/fr/hotels/savaidt-doubletree-savannah-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Savannah Historic District",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.082082,
+"lon": -81.095753,
+"url": "https://www.hilton.com/fr/hotels/savhtdt-doubletree-savannah-historic-district/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Seattle Airport",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.4356,
+"lon": -122.2944,
+"url": "https://www.hilton.com/fr/hotels/ctac-dt-doubletree-seattle-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Shanghai - Pudong",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.21302,
+"lon": 121.529945,
+"url": "https://www.hilton.com/fr/hotels/shaspdi-doubletree-shanghai-pudong/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Shiyan",
+"ville": "Shiyan",
+"pays": "CHN",
+"lat": 32.661832,
+"lon": 110.787673,
+"url": "https://www.hilton.com/fr/hotels/xfnshdi-doubletree-shiyan/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Sonoma Wine Country",
+"ville": "Rohnert Park",
+"pays": "USA",
+"lat": 38.3655,
+"lon": -122.7078,
+"url": "https://www.hilton.com/fr/hotels/rlsc-dt-doubletree-sonoma-wine-country/"
+},
+{
+"n": "DoubleTree by Hilton Hotel South Bend",
+"ville": "South Bend",
+"pays": "USA",
+"lat": 41.676797,
+"lon": -86.248827,
+"url": "https://www.hilton.com/fr/hotels/sbnsbdt-doubletree-south-bend/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Spokane City Center",
+"ville": "Spokane",
+"pays": "USA",
+"lat": 47.6611,
+"lon": -117.4141,
+"url": "https://www.hilton.com/fr/hotels/spcc-dt-doubletree-spokane-city-center/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Springfield",
+"ville": "Springfield",
+"pays": "USA",
+"lat": 37.240837,
+"lon": -93.262314,
+"url": "https://www.hilton.com/fr/hotels/sgfdtdt-doubletree-springfield/"
+},
+{
+"n": "DoubleTree by Hilton Hotel St Paul Downtown",
+"ville": "Saint Paul",
+"pays": "USA",
+"lat": 44.947727,
+"lon": -93.093483,
+"url": "https://www.hilton.com/fr/hotels/mspmsdt-doubletree-st-paul-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel St. Louis - Chesterfield",
+"ville": "Chesterfield",
+"pays": "USA",
+"lat": 38.65946,
+"lon": -90.564675,
+"url": "https://www.hilton.com/fr/hotels/stlscdt-doubletree-st-louis-chesterfield/"
+},
+{
+"n": "DoubleTree by Hilton Hotel St. Louis - Westport",
+"ville": "Saint Louis",
+"pays": "USA",
+"lat": 38.693821,
+"lon": -90.449272,
+"url": "https://www.hilton.com/fr/hotels/stlwpdt-doubletree-st-louis-westport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Sterling - Dulles Airport",
+"ville": "Sterling",
+"pays": "USA",
+"lat": 39.017948,
+"lon": -77.427696,
+"url": "https://www.hilton.com/fr/hotels/iadsldt-doubletree-sterling-dulles-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Sunrise - Sawgrass Mills",
+"ville": "Sunrise",
+"pays": "USA",
+"lat": 26.1446,
+"lon": -80.3253,
+"url": "https://www.hilton.com/fr/hotels/fllsmdt-doubletree-sunrise-sawgrass-mills/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Syracuse",
+"ville": "East Syracuse",
+"pays": "USA",
+"lat": 43.087776,
+"lon": -76.083733,
+"url": "https://www.hilton.com/fr/hotels/syrdtdt-doubletree-syracuse/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Tallahassee",
+"ville": "Tallahassee",
+"pays": "USA",
+"lat": 30.44129,
+"lon": -84.281609,
+"url": "https://www.hilton.com/fr/hotels/thlapdt-doubletree-tallahassee/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Tinton Falls - Eatontown",
+"ville": "Eatontown",
+"pays": "USA",
+"lat": 40.284832,
+"lon": -74.079865,
+"url": "https://www.hilton.com/fr/hotels/jfketdt-doubletree-tinton-falls-eatontown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Toronto Airport West",
+"ville": "Mississauga",
+"pays": "CAN",
+"lat": 43.643444,
+"lon": -79.632868,
+"url": "https://www.hilton.com/fr/hotels/ytoawdt-doubletree-toronto-airport-west/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Toronto Downtown",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.6547,
+"lon": -79.386,
+"url": "https://www.hilton.com/fr/hotels/ytocsdt-doubletree-toronto-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Torrance - South Bay",
+"ville": "Torrance",
+"pays": "USA",
+"lat": 33.834423,
+"lon": -118.354454,
+"url": "https://www.hilton.com/fr/hotels/laxthdt-doubletree-torrance-south-bay/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Tucson - Reid Park",
+"ville": "Tucson",
+"pays": "USA",
+"lat": 32.215278,
+"lon": -110.909492,
+"url": "https://www.hilton.com/fr/hotels/tusbtdt-doubletree-tucson-reid-park/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Tulsa - Warren Place",
+"ville": "Tulsa",
+"pays": "USA",
+"lat": 36.073141,
+"lon": -95.924143,
+"url": "https://www.hilton.com/fr/hotels/tulsydt-doubletree-tulsa-warren-place/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Tulsa Downtown",
+"ville": "Tulsa",
+"pays": "USA",
+"lat": 36.147656,
+"lon": -95.99642,
+"url": "https://www.hilton.com/fr/hotels/tulsddt-doubletree-tulsa-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Vancouver, Washington",
+"ville": "Vancouver",
+"pays": "USA",
+"lat": 45.620946,
+"lon": -122.541545,
+"url": "https://www.hilton.com/fr/hotels/vanvwdt-doubletree-vancouver-washington/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Veracruz",
+"ville": "Veracruz",
+"pays": "MEX",
+"lat": 19.19421,
+"lon": -96.126199,
+"url": "https://www.hilton.com/fr/hotels/vermadt-doubletree-veracruz/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Virginia Beach",
+"ville": "Virginia Beach",
+"pays": "USA",
+"lat": 36.84536,
+"lon": -75.991928,
+"url": "https://www.hilton.com/fr/hotels/orfbndt-doubletree-virginia-beach/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Washington DC - Crystal City",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 38.864005,
+"lon": -77.052526,
+"url": "https://www.hilton.com/fr/hotels/dcaaedt-doubletree-washington-dc-crystal-city/"
+},
+{
+"n": "DoubleTree by Hilton Hotel West Edmonton",
+"ville": "Edmonton",
+"pays": "CAN",
+"lat": 53.5558,
+"lon": -113.6064,
+"url": "https://www.hilton.com/fr/hotels/yegnmdt-doubletree-west-edmonton/"
+},
+{
+"n": "DoubleTree by Hilton Hotel West Palm Beach Airport",
+"ville": "West Palm Beach",
+"pays": "USA",
+"lat": 26.698848,
+"lon": -80.071728,
+"url": "https://www.hilton.com/fr/hotels/pbiaadt-doubletree-west-palm-beach-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Wichita Airport",
+"ville": "Wichita",
+"pays": "USA",
+"lat": 37.651615,
+"lon": -97.430107,
+"url": "https://www.hilton.com/fr/hotels/ictardt-doubletree-wichita-airport/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Williamsburg",
+"ville": "Williamsburg",
+"pays": "USA",
+"lat": 37.243446,
+"lon": -76.65918,
+"url": "https://www.hilton.com/fr/hotels/wbgkrdt-doubletree-williamsburg/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Wilmington",
+"ville": "Wilmington",
+"pays": "USA",
+"lat": 39.8195,
+"lon": -75.546295,
+"url": "https://www.hilton.com/fr/hotels/ilgcpdt-doubletree-wilmington/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Winston Salem - University",
+"ville": "Winston Salem",
+"pays": "USA",
+"lat": 36.1793,
+"lon": -80.2773,
+"url": "https://www.hilton.com/fr/hotels/intwudt-doubletree-winston-salem-university/"
+},
+{
+"n": "DoubleTree by Hilton Hotel Wuhu",
+"ville": "Wuhu",
+"pays": "CHN",
+"lat": 31.331409,
+"lon": 118.35133,
+"url": "https://www.hilton.com/fr/hotels/nkgwudi-doubletree-wuhu/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Xiamen - Haicang",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.48075,
+"lon": 118.022684,
+"url": "https://www.hilton.com/fr/hotels/xmnxhdi-doubletree-xiamen-haicang/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel Xiamen - Wuyuan Bay",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.532313,
+"lon": 118.181765,
+"url": "https://www.hilton.com/fr/hotels/xmnwbdi-doubletree-xiamen-wuyuan-bay/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Hotel and Executive Meeting Center Palm Beach Gardens",
+"ville": "Palm Beach Gardens",
+"pays": "USA",
+"lat": 26.839643,
+"lon": -80.10405,
+"url": "https://www.hilton.com/fr/hotels/pbimpdt-doubletree-hotel-and-executive-meeting-center-palm-beach-gardens/"
+},
+{
+"n": "DoubleTree by Hilton Hotel at the Entrance to Universal Orlando",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.4786,
+"lon": -81.457,
+"url": "https://www.hilton.com/fr/hotels/mcoundt-doubletree-at-the-entrance-to-universal-orlando/"
+},
+{
+"n": "DoubleTree by Hilton Houston Medical Center Hotel & Suites",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.707,
+"lon": -95.405,
+"url": "https://www.hilton.com/fr/hotels/houmhdt-doubletree-houston-medical-center-hotel-and-suites/"
+},
+{
+"n": "DoubleTree by Hilton Houston Westchase",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.721,
+"lon": -95.559,
+"url": "https://www.hilton.com/fr/hotels/iahwedt-doubletree-houston-westchase/"
+},
+{
+"n": "DoubleTree by Hilton Hull",
+"ville": "Kingston upon Hull",
+"pays": "GBR",
+"lat": 53.747023,
+"lon": -0.347734,
+"url": "https://www.hilton.com/fr/hotels/huyukdi-doubletree-hull/"
+},
+{
+"n": "DoubleTree by Hilton Huntington",
+"ville": "Huntington",
+"pays": "USA",
+"lat": 38.422069,
+"lon": -82.441715,
+"url": "https://www.hilton.com/fr/hotels/htsdtdt-doubletree-huntington/"
+},
+{
+"n": "DoubleTree by Hilton Islantilla Beach Golf Resort",
+"ville": "Lepe",
+"pays": "ESP",
+"lat": 37.21516,
+"lon": -7.230832,
+"url": "https://www.hilton.com/fr/hotels/hevirdi-doubletree-islantilla-beach-golf-resort/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul - Avcilar",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.994181,
+"lon": 28.706796,
+"url": "https://www.hilton.com/fr/hotels/istavdi-doubletree-istanbul-avcilar/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul - Moda",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.9868,
+"lon": 29.0212,
+"url": "https://www.hilton.com/fr/hotels/istimdi-doubletree-istanbul-moda/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul - Old Town",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.009382,
+"lon": 28.960454,
+"url": "https://www.hilton.com/fr/hotels/istotdi-doubletree-istanbul-old-town/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul - Piyalepasa",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.04,
+"lon": 28.966284,
+"url": "https://www.hilton.com/fr/hotels/istikdi-doubletree-istanbul-piyalepasa/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul - Sirkeci",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.013587,
+"lon": 28.978207,
+"url": "https://www.hilton.com/fr/hotels/istsidi-doubletree-istanbul-sirkeci/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul - Tuzla",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.846041,
+"lon": 29.296369,
+"url": "https://www.hilton.com/fr/hotels/isttidi-doubletree-istanbul-tuzla/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul Gayrettepe",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.067514,
+"lon": 29.004356,
+"url": "https://www.hilton.com/fr/hotels/istesdi-doubletree-istanbul-gayrettepe/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul Macka",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.04272,
+"lon": 28.996037,
+"url": "https://www.hilton.com/fr/hotels/istmkdi-doubletree-istanbul-macka/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul Topkapi",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.026,
+"lon": 28.920707,
+"url": "https://www.hilton.com/fr/hotels/isttodi-doubletree-istanbul-topkapi/"
+},
+{
+"n": "DoubleTree by Hilton Istanbul Umraniye",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.025,
+"lon": 29.105361,
+"url": "https://www.hilton.com/fr/hotels/istumdi-doubletree-istanbul-umraniye/"
+},
+{
+"n": "DoubleTree by Hilton Izmir - Alsancak",
+"ville": "Izmir",
+"pays": "TUR",
+"lat": 38.426982,
+"lon": 27.139915,
+"url": "https://www.hilton.com/fr/hotels/izmiadi-doubletree-izmir-alsancak/"
+},
+{
+"n": "DoubleTree by Hilton Izmir Airport",
+"ville": "Izmir",
+"pays": "TUR",
+"lat": 38.308107,
+"lon": 27.159356,
+"url": "https://www.hilton.com/fr/hotels/izmapdi-doubletree-izmir-airport/"
+},
+{
+"n": "DoubleTree by Hilton Izmir Karsiyaka",
+"ville": "Izmir",
+"pays": "TUR",
+"lat": 38.4824,
+"lon": 27.0848,
+"url": "https://www.hilton.com/fr/hotels/adbtkdi-doubletree-izmir-karsiyaka/"
+},
+{
+"n": "DoubleTree by Hilton Jabal Omar Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.423,
+"lon": 39.818293,
+"url": "https://www.hilton.com/fr/hotels/makdmdi-doubletree-jabal-omar-makkah/"
+},
+{
+"n": "DoubleTree by Hilton Jaipur Airport",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.829978,
+"lon": 75.810603,
+"url": "https://www.hilton.com/fr/hotels/jaiapdi-doubletree-jaipur-airport/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Jaipur Amer",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 27.047665,
+"lon": 75.903934,
+"url": "https://www.hilton.com/fr/hotels/jaiamdi-doubletree-jaipur-amer/"
+},
+{
+"n": "DoubleTree by Hilton Jakarta Bintaro Jaya",
+"ville": "Tangerang Selatan",
+"pays": "IDN",
+"lat": -6.286136,
+"lon": 106.729005,
+"url": "https://www.hilton.com/fr/hotels/jktbtdi-doubletree-jakarta-bintaro-jaya/"
+},
+{
+"n": "DoubleTree by Hilton Jakarta Kemayoran",
+"ville": "Jakarta",
+"pays": "IDN",
+"lat": -6.142386,
+"lon": 106.854214,
+"url": "https://www.hilton.com/fr/hotels/jktkedi-doubletree-jakarta-kemayoran/"
+},
+{
+"n": "DoubleTree by Hilton Jamestown",
+"ville": "Jamestown",
+"pays": "USA",
+"lat": 42.097102,
+"lon": -79.24335,
+"url": "https://www.hilton.com/fr/hotels/jhwdtdt-doubletree-jamestown/"
+},
+{
+"n": "DoubleTree by Hilton Jeddah Al Andalus Mall",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.507653,
+"lon": 39.215858,
+"url": "https://www.hilton.com/fr/hotels/jeddydi-doubletree-jeddah-al-andalus-mall/"
+},
+{
+"n": "DoubleTree by Hilton Jeddah Al Nahda",
+"ville": "Jeddah",
+"pays": "SAU",
+"lat": 21.630545,
+"lon": 39.133721,
+"url": "https://www.hilton.com/fr/hotels/jedandi-doubletree-jeddah-al-nahda/"
+},
+{
+"n": "DoubleTree by Hilton Jiangxi Fuzhou",
+"ville": "Fuzhou (Jiangxi)",
+"pays": "CHN",
+"lat": 27.564913,
+"lon": 116.206229,
+"url": "https://www.hilton.com/fr/hotels/khnfzdi-doubletree-jiangxi-fuzhou/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Jizan",
+"ville": "Jazan",
+"pays": "SAU",
+"lat": 16.910294,
+"lon": 42.545754,
+"url": "https://www.hilton.com/fr/hotels/gizdidi-doubletree-jizan/"
+},
+{
+"n": "DoubleTree by Hilton Johor Bahru",
+"ville": "Johor Bahru",
+"pays": "MYS",
+"lat": 1.465259,
+"lon": 103.76017,
+"url": "https://www.hilton.com/fr/hotels/jhbdtdi-doubletree-johor-bahru/"
+},
+{
+"n": "DoubleTree by Hilton Kaifeng",
+"ville": "Kaifeng",
+"pays": "CHN",
+"lat": 34.809,
+"lon": 114.25365,
+"url": "https://www.hilton.com/fr/hotels/cgokadi-doubletree-kaifeng/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Kansas City Airport",
+"ville": "Kansas City",
+"pays": "USA",
+"lat": 39.310133,
+"lon": -94.683513,
+"url": "https://www.hilton.com/fr/hotels/mkcpcdt-doubletree-kansas-city-airport/"
+},
+{
+"n": "DoubleTree by Hilton Kars Sarikamis",
+"ville": "Kars",
+"pays": "TUR",
+"lat": 40.323645,
+"lon": 42.616589,
+"url": "https://www.hilton.com/fr/hotels/ksyutdi-doubletree-kars-sarikamis/"
+},
+{
+"n": "DoubleTree by Hilton Kazan City Center",
+"ville": "Kazan",
+"pays": "RUS",
+"lat": 55.792,
+"lon": 49.109393,
+"url": "https://www.hilton.com/fr/hotels/kznccdi-doubletree-kazan-city-center/"
+},
+{
+"n": "DoubleTree by Hilton Kelowna",
+"ville": "Kelowna",
+"pays": "CAN",
+"lat": 49.8853,
+"lon": -119.42573,
+"url": "https://www.hilton.com/fr/hotels/ylwondt-doubletree-kelowna/"
+},
+{
+"n": "DoubleTree by Hilton Kingston",
+"ville": "Kingston",
+"pays": "CAN",
+"lat": 44.252407,
+"lon": -76.536328,
+"url": "https://www.hilton.com/fr/hotels/ygkkcdt-doubletree-kingston/"
+},
+{
+"n": "DoubleTree by Hilton Kintele",
+"ville": "Brazzaville",
+"pays": "COG",
+"lat": -4.15154,
+"lon": 15.33594,
+"url": "https://www.hilton.com/fr/hotels/bzvktdi-doubletree-kintele/"
+},
+{
+"n": "DoubleTree by Hilton Kitchener",
+"ville": "Kitchener",
+"pays": "CAN",
+"lat": 43.428083,
+"lon": -80.43379,
+"url": "https://www.hilton.com/fr/hotels/yhmcmdt-doubletree-kitchener/"
+},
+{
+"n": "DoubleTree by Hilton Kosice",
+"ville": "Košice",
+"pays": "SVK",
+"lat": 48.7174,
+"lon": 21.2599,
+"url": "https://www.hilton.com/fr/hotels/kscdtdi-doubletree-kosice/"
+},
+{
+"n": "DoubleTree by Hilton Krakow Hotel & Convention Center",
+"ville": "Krakow",
+"pays": "POL",
+"lat": 50.064775,
+"lon": 19.982,
+"url": "https://www.hilton.com/fr/hotels/krkccdi-doubletree-krakow-hotel-and-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Kuala Lumpur",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.161438,
+"lon": 101.719918,
+"url": "https://www.hilton.com/fr/hotels/kuldtdi-doubletree-kuala-lumpur/"
+},
+{
+"n": "DoubleTree by Hilton Kunming Airport",
+"ville": "Kunming",
+"pays": "CHN",
+"lat": 25.066456,
+"lon": 102.926174,
+"url": "https://www.hilton.com/fr/hotels/kmgapdi-doubletree-kunming-airport/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Kusadasi",
+"ville": "Kuşadası",
+"pays": "TUR",
+"lat": 37.871,
+"lon": 27.264744,
+"url": "https://www.hilton.com/fr/hotels/xkukudi-doubletree-kusadasi/"
+},
+{
+"n": "DoubleTree by Hilton Kyoto Higashiyama",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.995157,
+"lon": 135.769563,
+"url": "https://www.hilton.com/fr/hotels/itmhadi-doubletree-kyoto-higashiyama/"
+},
+{
+"n": "DoubleTree by Hilton Kyoto Station",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.984152,
+"lon": 135.76281,
+"url": "https://www.hilton.com/fr/hotels/itmksdi-doubletree-kyoto-station/"
+},
+{
+"n": "DoubleTree by Hilton La Torre Golf & Spa Resort",
+"ville": "Murcia",
+"pays": "ESP",
+"lat": 37.82376,
+"lon": -1.000195,
+"url": "https://www.hilton.com/fr/hotels/mjvltdi-doubletree-la-torre-golf-and-spa-resort/"
+},
+{
+"n": "DoubleTree by Hilton Lafayette East",
+"ville": "Lafayette",
+"pays": "USA",
+"lat": 40.41634,
+"lon": -86.823462,
+"url": "https://www.hilton.com/fr/hotels/lafdtdt-doubletree-lafayette-east/"
+},
+{
+"n": "DoubleTree by Hilton Lagoa Azores",
+"ville": "Lagoa",
+"pays": "PRT",
+"lat": 37.749644,
+"lon": -25.580032,
+"url": "https://www.hilton.com/fr/hotels/pdlladi-doubletree-lagoa-azores/"
+},
+{
+"n": "DoubleTree by Hilton Lansing",
+"ville": "Lansing",
+"pays": "USA",
+"lat": 42.734058,
+"lon": -84.551318,
+"url": "https://www.hilton.com/fr/hotels/landtdt-doubletree-lansing/"
+},
+{
+"n": "DoubleTree by Hilton Laredo",
+"ville": "Laredo",
+"pays": "USA",
+"lat": 27.522,
+"lon": -99.504,
+"url": "https://www.hilton.com/fr/hotels/lrdindt-doubletree-laredo/"
+},
+{
+"n": "DoubleTree by Hilton Las Vegas East Flamingo",
+"ville": "Las Vegas",
+"pays": "USA",
+"lat": 36.11567,
+"lon": -115.15121,
+"url": "https://www.hilton.com/fr/hotels/lasevdt-doubletree-las-vegas-east-flamingo/"
+},
+{
+"n": "DoubleTree by Hilton Leeds City Centre",
+"ville": "Leeds",
+"pays": "GBR",
+"lat": 53.7937,
+"lon": -1.549,
+"url": "https://www.hilton.com/fr/hotels/lbaccdi-doubletree-leeds-city-centre/"
+},
+{
+"n": "DoubleTree by Hilton Lima San Isidro",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.095262,
+"lon": -77.033182,
+"url": "https://www.hilton.com/fr/hotels/limaldt-doubletree-lima-san-isidro/"
+},
+{
+"n": "DoubleTree by Hilton Lincoln",
+"ville": "Lincoln",
+"pays": "GBR",
+"lat": 53.229801,
+"lon": -0.546732,
+"url": "https://www.hilton.com/fr/hotels/huylndi-doubletree-lincoln/"
+},
+{
+"n": "DoubleTree by Hilton Lingshui Hot Spring",
+"ville": "Lingshui",
+"pays": "CHN",
+"lat": 18.444423,
+"lon": 109.845503,
+"url": "https://www.hilton.com/fr/hotels/haklgdi-doubletree-lingshui-hot-spring/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Lisbon - Fontana Park",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.731264,
+"lon": -9.1444,
+"url": "https://www.hilton.com/fr/hotels/lisfpdi-doubletree-lisbon-fontana-park/"
+},
+{
+"n": "DoubleTree by Hilton Lisbon Airport",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.785951,
+"lon": -9.123477,
+"url": "https://www.hilton.com/fr/hotels/lisladi-doubletree-lisbon-airport/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Lisle Naperville",
+"ville": "Lisle",
+"pays": "USA",
+"lat": 41.807601,
+"lon": -88.110322,
+"url": "https://www.hilton.com/fr/hotels/napdtdt-doubletree-lisle-naperville/"
+},
+{
+"n": "DoubleTree by Hilton Livermore",
+"ville": "Livermore",
+"pays": "USA",
+"lat": 37.70428,
+"lon": -121.73833,
+"url": "https://www.hilton.com/fr/hotels/oaklidt-doubletree-livermore/"
+},
+{
+"n": "DoubleTree by Hilton Ljubljana",
+"ville": "Ljubljana",
+"pays": "SVN",
+"lat": 46.081798,
+"lon": 14.513586,
+"url": "https://www.hilton.com/fr/hotels/ljusldi-doubletree-ljubljana/"
+},
+{
+"n": "DoubleTree by Hilton Lodz",
+"ville": "Łódź",
+"pays": "POL",
+"lat": 51.757308,
+"lon": 19.443094,
+"url": "https://www.hilton.com/fr/hotels/lcjdldi-doubletree-lodz/"
+},
+{
+"n": "DoubleTree by Hilton London - Chelsea",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.474141,
+"lon": -0.183941,
+"url": "https://www.hilton.com/fr/hotels/lonlcdi-doubletree-london-chelsea/"
+},
+{
+"n": "DoubleTree by Hilton London - Ealing",
+"ville": "Ealing",
+"pays": "GBR",
+"lat": 51.511569,
+"lon": -0.290703,
+"url": "https://www.hilton.com/fr/hotels/lonecdi-doubletree-london-ealing/"
+},
+{
+"n": "DoubleTree by Hilton London - Hyde Park",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51,
+"lon": -0.191,
+"url": "https://www.hilton.com/fr/hotels/lonhydi-doubletree-london-hyde-park/"
+},
+{
+"n": "DoubleTree by Hilton London - Marble Arch",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.514784,
+"lon": -0.15685,
+"url": "https://www.hilton.com/fr/hotels/lonmadi-doubletree-london-marble-arch/"
+},
+{
+"n": "DoubleTree by Hilton London - Tower of London",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.51079,
+"lon": -0.07801,
+"url": "https://www.hilton.com/fr/hotels/lontldi-doubletree-london-tower-of-london/"
+},
+{
+"n": "DoubleTree by Hilton London - Victoria",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.4941,
+"lon": -0.1434,
+"url": "https://www.hilton.com/fr/hotels/lonvcdi-doubletree-london-victoria/"
+},
+{
+"n": "DoubleTree by Hilton London - West End",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.520065,
+"lon": -0.12218,
+"url": "https://www.hilton.com/fr/hotels/lhrlbdi-doubletree-london-west-end/"
+},
+{
+"n": "DoubleTree by Hilton London Angel Kings Cross",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.532072,
+"lon": -0.109611,
+"url": "https://www.hilton.com/fr/hotels/lonlidi-doubletree-london-angel-kings-cross/"
+},
+{
+"n": "DoubleTree by Hilton London Elstree",
+"ville": "Borehamwood",
+"pays": "GBR",
+"lat": 51.657037,
+"lon": -0.250429,
+"url": "https://www.hilton.com/fr/hotels/lonledi-doubletree-london-elstree/"
+},
+{
+"n": "DoubleTree by Hilton London ExCel",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.507478,
+"lon": 0.038738,
+"url": "https://www.hilton.com/fr/hotels/lonexdi-doubletree-london-excel/"
+},
+{
+"n": "DoubleTree by Hilton London Greenwich",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.474346,
+"lon": -0.019485,
+"url": "https://www.hilton.com/fr/hotels/longwdi-doubletree-london-greenwich/"
+},
+{
+"n": "DoubleTree by Hilton London Heathrow Airport",
+"ville": "Hounslow",
+"pays": "GBR",
+"lat": 51.480199,
+"lon": -0.411276,
+"url": "https://www.hilton.com/fr/hotels/lhrcldi-doubletree-london-heathrow-airport/"
+},
+{
+"n": "DoubleTree by Hilton London Kensington",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.495086,
+"lon": -0.183754,
+"url": "https://www.hilton.com/fr/hotels/lcyskdi-doubletree-london-kensington/"
+},
+{
+"n": "DoubleTree by Hilton London Kingston Upon Thames",
+"ville": "Kingston upon Thames",
+"pays": "GBR",
+"lat": 51.413493,
+"lon": -0.305382,
+"url": "https://www.hilton.com/fr/hotels/lonktdi-doubletree-london-kingston-upon-thames/"
+},
+{
+"n": "DoubleTree by Hilton Long Island City New York",
+"ville": "Long Island City",
+"pays": "USA",
+"lat": 40.758558,
+"lon": -73.943479,
+"url": "https://www.hilton.com/fr/hotels/lgapidt-doubletree-long-island-city-new-york/"
+},
+{
+"n": "DoubleTree by Hilton Lubbock University Area",
+"ville": "Lubbock",
+"pays": "USA",
+"lat": 33.590507,
+"lon": -101.854824,
+"url": "https://www.hilton.com/fr/hotels/lbbuadt-doubletree-lubbock-university-area/"
+},
+{
+"n": "DoubleTree by Hilton Luxembourg",
+"ville": "Luxembourg",
+"pays": "LUX",
+"lat": 49.639947,
+"lon": 6.147716,
+"url": "https://www.hilton.com/fr/hotels/lxmhidi-doubletree-luxembourg/"
+},
+{
+"n": "DoubleTree by Hilton Lyon Eurexpo",
+"ville": "Saint-Priest",
+"pays": "FRA",
+"lat": 45.715686,
+"lon": 4.929121,
+"url": "https://www.hilton.com/fr/hotels/lysledi-doubletree-lyon-eurexpo/"
+},
+{
+"n": "DoubleTree by Hilton Madinah Gate",
+"ville": "Medina",
+"pays": "SAU",
+"lat": 24.4711,
+"lon": 39.698206,
+"url": "https://www.hilton.com/fr/hotels/medmgdi-doubletree-madinah-gate/"
+},
+{
+"n": "DoubleTree by Hilton Madison Downtown",
+"ville": "Madison",
+"pays": "USA",
+"lat": 43.071331,
+"lon": -89.394135,
+"url": "https://www.hilton.com/fr/hotels/msndtdt-doubletree-madison-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Madison East",
+"ville": "Madison",
+"pays": "USA",
+"lat": 43.127803,
+"lon": -89.309607,
+"url": "https://www.hilton.com/fr/hotels/msnmadt-doubletree-madison-east/"
+},
+{
+"n": "DoubleTree by Hilton Madrid Principe de Vergara",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.436735,
+"lon": -3.679064,
+"url": "https://www.hilton.com/fr/hotels/madpvdi-doubletree-madrid-principe-de-vergara/"
+},
+{
+"n": "DoubleTree by Hilton Madrid-Prado",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.415096,
+"lon": -3.696793,
+"url": "https://www.hilton.com/fr/hotels/madprdi-doubletree-madrid-prado/"
+},
+{
+"n": "DoubleTree by Hilton Makkah Aziziyah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.40125,
+"lon": 39.872514,
+"url": "https://www.hilton.com/fr/hotels/makdtdi-doubletree-makkah-aziziyah/"
+},
+{
+"n": "DoubleTree by Hilton Malta",
+"ville": "St Paul's Bay",
+"pays": "MLT",
+"lat": 35.954031,
+"lon": 14.41765,
+"url": "https://www.hilton.com/fr/hotels/mlaspdi-doubletree-malta/"
+},
+{
+"n": "DoubleTree by Hilton Managua",
+"ville": "Managua",
+"pays": "NIC",
+"lat": 12.102111,
+"lon": -86.262034,
+"url": "https://www.hilton.com/fr/hotels/mganadt-doubletree-managua/"
+},
+{
+"n": "DoubleTree by Hilton Manchester - Piccadilly",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.478776,
+"lon": -2.233019,
+"url": "https://www.hilton.com/fr/hotels/manpddi-doubletree-manchester-piccadilly/"
+},
+{
+"n": "DoubleTree by Hilton Manchester Airport",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.366227,
+"lon": -2.270581,
+"url": "https://www.hilton.com/fr/hotels/manhidi-doubletree-manchester-airport/"
+},
+{
+"n": "DoubleTree by Hilton Manchester Downtown",
+"ville": "Manchester",
+"pays": "USA",
+"lat": 42.988358,
+"lon": -71.464212,
+"url": "https://www.hilton.com/fr/hotels/mhtmndt-doubletree-manchester-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Mangroovy El Gouna Resort",
+"ville": "El Gouna",
+"pays": "EGY",
+"lat": 27.416,
+"lon": 33.673507,
+"url": "https://www.hilton.com/fr/hotels/hrgegdi-doubletree-mangroovy-el-gouna-resort/"
+},
+{
+"n": "DoubleTree by Hilton Manhattan",
+"ville": "Manhattan",
+"pays": "USA",
+"lat": 39.170026,
+"lon": -96.597366,
+"url": "https://www.hilton.com/fr/hotels/mhkrddt-doubletree-manhattan/"
+},
+{
+"n": "DoubleTree by Hilton Manisa",
+"ville": "Manisa",
+"pays": "TUR",
+"lat": 38.615752,
+"lon": 27.398928,
+"url": "https://www.hilton.com/fr/hotels/adbmadi-doubletree-manisa/"
+},
+{
+"n": "DoubleTree by Hilton Mazatlan",
+"ville": "Mazatlán",
+"pays": "MEX",
+"lat": 23.254799,
+"lon": -106.458827,
+"url": "https://www.hilton.com/fr/hotels/mztdtdt-doubletree-mazatlan/"
+},
+{
+"n": "DoubleTree by Hilton McLean Tysons",
+"ville": "McLean",
+"pays": "USA",
+"lat": 38.920224,
+"lon": -77.227411,
+"url": "https://www.hilton.com/fr/hotels/mcldtdt-doubletree-mclean-tysons/"
+},
+{
+"n": "DoubleTree by Hilton Melaka",
+"ville": "Melaka",
+"pays": "MYS",
+"lat": 2.182957,
+"lon": 102.262402,
+"url": "https://www.hilton.com/fr/hotels/mkzmmdi-doubletree-melaka/"
+},
+{
+"n": "DoubleTree by Hilton Miami Doral",
+"ville": "Doral",
+"pays": "USA",
+"lat": 25.791088,
+"lon": -80.362115,
+"url": "https://www.hilton.com/fr/hotels/miadrdt-doubletree-miami-doral/"
+},
+{
+"n": "DoubleTree by Hilton Miami North I-95",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.848084,
+"lon": -80.208533,
+"url": "https://www.hilton.com/fr/hotels/miantdt-doubletree-miami-north-i-95/"
+},
+{
+"n": "DoubleTree by Hilton Midland West Loop I-250",
+"ville": "Midland",
+"pays": "USA",
+"lat": 31.99486,
+"lon": -102.155103,
+"url": "https://www.hilton.com/fr/hotels/mafwldt-doubletree-midland-west-loop-i-250/"
+},
+{
+"n": "DoubleTree by Hilton Milan",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.5,
+"lon": 9.1382,
+"url": "https://www.hilton.com/fr/hotels/mildtdi-doubletree-milan/"
+},
+{
+"n": "DoubleTree by Hilton Milan Malpensa Solbiate Olona",
+"ville": "Solbiate Olona",
+"pays": "ITA",
+"lat": 45.643754,
+"lon": 8.864771,
+"url": "https://www.hilton.com/fr/hotels/mxpsodi-doubletree-milan-malpensa-solbiate-olona/"
+},
+{
+"n": "DoubleTree by Hilton Milton Keynes",
+"ville": "Milton Keynes",
+"pays": "GBR",
+"lat": 52.0102,
+"lon": -0.7355,
+"url": "https://www.hilton.com/fr/hotels/ltndtdi-doubletree-milton-keynes/"
+},
+{
+"n": "DoubleTree by Hilton Minneapolis Airport",
+"ville": "Bloomington",
+"pays": "USA",
+"lat": 44.86124,
+"lon": -93.24327,
+"url": "https://www.hilton.com/fr/hotels/mspmpdt-doubletree-minneapolis-airport/"
+},
+{
+"n": "DoubleTree by Hilton Minsk",
+"ville": "Minsk",
+"pays": "BLR",
+"lat": 53.908507,
+"lon": 27.548599,
+"url": "https://www.hilton.com/fr/hotels/msqdtdi-doubletree-minsk/"
+},
+{
+"n": "DoubleTree by Hilton Monroe Township Cranbury",
+"ville": "Monroe",
+"pays": "USA",
+"lat": 40.344252,
+"lon": -74.478122,
+"url": "https://www.hilton.com/fr/hotels/ewrtsdt-doubletree-monroe-township-cranbury/"
+},
+{
+"n": "DoubleTree by Hilton Montreal",
+"ville": "Montreal",
+"pays": "CAN",
+"lat": 45.50704,
+"lon": -73.565422,
+"url": "https://www.hilton.com/fr/hotels/ymqdtdt-doubletree-montreal/"
+},
+{
+"n": "DoubleTree by Hilton Montreal Airport",
+"ville": "Dorval",
+"pays": "CAN",
+"lat": 45.450576,
+"lon": -73.740588,
+"url": "https://www.hilton.com/fr/hotels/yqbdadt-doubletree-montreal-airport/"
+},
+{
+"n": "DoubleTree by Hilton Moscow - Vnukovo Airport",
+"ville": "Moscow",
+"pays": "RUS",
+"lat": 55.6061,
+"lon": 37.2912,
+"url": "https://www.hilton.com/fr/hotels/vkoapdi-doubletree-moscow-vnukovo-airport/"
+},
+{
+"n": "DoubleTree by Hilton Mt. Vernon",
+"ville": "Mt Vernon",
+"pays": "USA",
+"lat": 38.316482,
+"lon": -88.954998,
+"url": "https://www.hilton.com/fr/hotels/mvnpbdt-doubletree-mt-vernon/"
+},
+{
+"n": "DoubleTree by Hilton Muscat Al Waha",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.547868,
+"lon": 58.663107,
+"url": "https://www.hilton.com/fr/hotels/mctawdi-doubletree-muscat-al-waha/"
+},
+{
+"n": "DoubleTree by Hilton Muscat Qurum",
+"ville": "Muscat",
+"pays": "OMN",
+"lat": 23.610393,
+"lon": 58.497275,
+"url": "https://www.hilton.com/fr/hotels/mctqudi-doubletree-muscat-qurum/"
+},
+{
+"n": "DoubleTree by Hilton Naha",
+"ville": "Naha",
+"pays": "JPN",
+"lat": 26.211997,
+"lon": 127.674989,
+"url": "https://www.hilton.com/fr/hotels/okanadi-doubletree-naha/"
+},
+{
+"n": "DoubleTree by Hilton Naha Shuri Castle",
+"ville": "Naha",
+"pays": "JPN",
+"lat": 26.220275,
+"lon": 127.710681,
+"url": "https://www.hilton.com/fr/hotels/okanjdi-doubletree-naha-shuri-castle/"
+},
+{
+"n": "DoubleTree by Hilton Nairobi Hurlingham",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.301,
+"lon": 36.784739,
+"url": "https://www.hilton.com/fr/hotels/nbohudi-doubletree-nairobi-hurlingham/"
+},
+{
+"n": "DoubleTree by Hilton Nanning Wuxiang",
+"ville": "Nanning",
+"pays": "CHN",
+"lat": 22.758424,
+"lon": 108.386098,
+"url": "https://www.hilton.com/fr/hotels/nngjcdi-doubletree-nanning-wuxiang/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Nantong Haimen",
+"ville": "Nantong",
+"pays": "CHN",
+"lat": 31.873043,
+"lon": 121.17986,
+"url": "https://www.hilton.com/fr/hotels/ntghmdi-doubletree-nantong-haimen/",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Napa Valley American Canyon",
+"ville": "American Canyon",
+"pays": "USA",
+"lat": 38.1729,
+"lon": -122.2526,
+"url": "https://www.hilton.com/fr/hotels/oakacdt-doubletree-napa-valley-american-canyon/"
+},
+{
+"n": "DoubleTree by Hilton Naples Oriente",
+"ville": "Naples",
+"pays": "ITA",
+"lat": 40.842772,
+"lon": 14.250186,
+"url": "https://www.hilton.com/fr/hotels/napindi-doubletree-naples-oriente/"
+},
+{
+"n": "DoubleTree by Hilton Nashua",
+"ville": "Nashua",
+"pays": "USA",
+"lat": 42.787331,
+"lon": -71.504318,
+"url": "https://www.hilton.com/fr/hotels/ashssdt-doubletree-nashua/"
+},
+{
+"n": "DoubleTree by Hilton Nathiagali",
+"ville": "Nathiagali",
+"pays": "PAK",
+"lat": 34.067711,
+"lon": 73.400056,
+"url": "https://www.hilton.com/fr/hotels/isbnadi-doubletree-nathiagali/"
+},
+{
+"n": "DoubleTree by Hilton Neenah",
+"ville": "Neenah",
+"pays": "USA",
+"lat": 44.18532,
+"lon": -88.460506,
+"url": "https://www.hilton.com/fr/hotels/oshnedt-doubletree-neenah/"
+},
+{
+"n": "DoubleTree by Hilton New York Downtown",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.704,
+"lon": -74.0126,
+"url": "https://www.hilton.com/fr/hotels/nycbpdt-doubletree-new-york-downtown/"
+},
+{
+"n": "DoubleTree by Hilton New York JFK Airport",
+"ville": "Jamaica",
+"pays": "USA",
+"lat": 40.667319,
+"lon": -73.798616,
+"url": "https://www.hilton.com/fr/hotels/jfkmtdt-doubletree-new-york-jfk-airport/"
+},
+{
+"n": "DoubleTree by Hilton New York LaGuardia Airport",
+"ville": "East Elmhurst",
+"pays": "USA",
+"lat": 40.767059,
+"lon": -73.867039,
+"url": "https://www.hilton.com/fr/hotels/nyclgdt-doubletree-new-york-laguardia-airport/"
+},
+{
+"n": "DoubleTree by Hilton New York Midtown Fifth Ave",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.760168,
+"lon": -73.978191,
+"url": "https://www.hilton.com/fr/hotels/nycfadt-doubletree-new-york-midtown-fifth-ave/"
+},
+{
+"n": "DoubleTree by Hilton New York Times Square South",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.753808,
+"lon": -73.992716,
+"url": "https://www.hilton.com/fr/hotels/nycsodt-doubletree-new-york-times-square-south/"
+},
+{
+"n": "DoubleTree by Hilton Newark Penn Station",
+"ville": "Newark",
+"pays": "USA",
+"lat": 40.73522,
+"lon": -74.165019,
+"url": "https://www.hilton.com/fr/hotels/ewrhddt-doubletree-newark-penn-station/"
+},
+{
+"n": "DoubleTree by Hilton Newcastle International Airport",
+"ville": "Newcastle",
+"pays": "GBR",
+"lat": 55.036486,
+"lon": -1.712189,
+"url": "https://www.hilton.com/fr/hotels/nclnadi-doubletree-newcastle-international-airport/"
+},
+{
+"n": "DoubleTree by Hilton Nice Centre Iconic",
+"ville": "Nice",
+"pays": "FRA",
+"lat": 43.705,
+"lon": 7.263556,
+"url": "https://www.hilton.com/fr/hotels/ncefrdi-doubletree-nice-centre-iconic/"
+},
+{
+"n": "DoubleTree by Hilton Ningbo Beilun",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 29.901581,
+"lon": 121.832399,
+"url": "https://www.hilton.com/fr/hotels/ngbnbdi-doubletree-ningbo-beilun/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton North Haven",
+"ville": "North Haven",
+"pays": "USA",
+"lat": 41.401299,
+"lon": -72.851412,
+"url": "https://www.hilton.com/fr/hotels/hvnwadt-doubletree-north-haven/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton North Vancouver",
+"ville": "North Vancouver",
+"pays": "CAN",
+"lat": 49.31294,
+"lon": -123.02655,
+"url": "https://www.hilton.com/fr/hotels/yvrxzdt-doubletree-north-vancouver/"
+},
+{
+"n": "DoubleTree by Hilton Nottingham - Gateway",
+"ville": "Nottingham",
+"pays": "GBR",
+"lat": 52.986151,
+"lon": -1.201015,
+"url": "https://www.hilton.com/fr/hotels/emanudi-doubletree-nottingham-gateway/"
+},
+{
+"n": "DoubleTree by Hilton Noumea Ilot Maitre Resort",
+"ville": "Nouméa",
+"pays": "NCL",
+"lat": -22.333401,
+"lon": 166.410004,
+"url": "https://www.hilton.com/fr/hotels/noudidi-doubletree-noumea-ilot-maitre-resort/"
+},
+{
+"n": "DoubleTree by Hilton Novosibirsk",
+"ville": "Novosibirsk",
+"pays": "RUS",
+"lat": 55.0257,
+"lon": 82.929,
+"url": "https://www.hilton.com/fr/hotels/ovbdtdi-doubletree-novosibirsk/"
+},
+{
+"n": "DoubleTree by Hilton Ocean City Oceanfront",
+"ville": "Ocean City",
+"pays": "USA",
+"lat": 38.361492,
+"lon": -75.071664,
+"url": "https://www.hilton.com/fr/hotels/bwiocdt-doubletree-ocean-city-oceanfront/"
+},
+{
+"n": "DoubleTree by Hilton Okinawa Chatan Resort",
+"ville": "Chatan",
+"pays": "JPN",
+"lat": 26.317814,
+"lon": 127.753674,
+"url": "https://www.hilton.com/fr/hotels/okadidi-doubletree-okinawa-chatan-resort/"
+},
+{
+"n": "DoubleTree by Hilton Olympia Downtown Capitol District",
+"ville": "Olympia",
+"pays": "USA",
+"lat": 47.0478,
+"lon": -122.9028,
+"url": "https://www.hilton.com/fr/hotels/olmcwdt-doubletree-olympia-downtown-capitol-district/"
+},
+{
+"n": "DoubleTree by Hilton Omaha Southwest",
+"ville": "Omaha",
+"pays": "USA",
+"lat": 41.22599,
+"lon": -96.025029,
+"url": "https://www.hilton.com/fr/hotels/omastdt-doubletree-omaha-southwest/"
+},
+{
+"n": "DoubleTree by Hilton Oradea",
+"ville": "Oradea",
+"pays": "ROU",
+"lat": 47.054284,
+"lon": 21.948752,
+"url": "https://www.hilton.com/fr/hotels/omrdtdi-doubletree-oradea/"
+},
+{
+"n": "DoubleTree by Hilton Orlando Downtown",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.558977,
+"lon": -81.378807,
+"url": "https://www.hilton.com/fr/hotels/mcooddt-doubletree-orlando-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Orlando Theme Park Resort",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.419098,
+"lon": -81.460082,
+"url": "https://www.hilton.com/fr/hotels/mcosrdt-doubletree-orlando-theme-park-resort/"
+},
+{
+"n": "DoubleTree by Hilton Osaka Castle",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.690637,
+"lon": 135.521579,
+"url": "https://www.hilton.com/fr/hotels/osaocdi-doubletree-osaka-castle/"
+},
+{
+"n": "DoubleTree by Hilton Ottawa Downtown",
+"ville": "Ottawa",
+"pays": "CAN",
+"lat": 45.425818,
+"lon": -75.689632,
+"url": "https://www.hilton.com/fr/hotels/yowoddt-doubletree-ottawa-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Owatonna",
+"ville": "Owatonna",
+"pays": "USA",
+"lat": 44.1362,
+"lon": -93.254784,
+"url": "https://www.hilton.com/fr/hotels/owaffdt-doubletree-owatonna/"
+},
+{
+"n": "DoubleTree by Hilton Owerri Concorde",
+"ville": "Owerri",
+"pays": "NGA",
+"lat": 5.473682,
+"lon": 7.01975,
+"url": "https://www.hilton.com/fr/hotels/qowocdi-doubletree-owerri-concorde/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Palmdale",
+"ville": "Palmdale",
+"pays": "USA",
+"lat": 34.581212,
+"lon": -118.135222,
+"url": "https://www.hilton.com/fr/hotels/burpadt-doubletree-palmdale/"
+},
+{
+"n": "DoubleTree by Hilton Paris Bougival",
+"ville": "Bougival",
+"pays": "FRA",
+"lat": 48.867619,
+"lon": 2.14538,
+"url": "https://www.hilton.com/fr/hotels/cdgpbdi-doubletree-paris-bougival/"
+},
+{
+"n": "DoubleTree by Hilton Paris Boulogne",
+"ville": "Boulogne-Billancourt",
+"pays": "FRA",
+"lat": 48.836307,
+"lon": 2.252716,
+"url": "https://www.hilton.com/fr/hotels/parpbdi-doubletree-paris-boulogne/"
+},
+{
+"n": "DoubleTree by Hilton Perth Northbridge",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.948226,
+"lon": 115.858398,
+"url": "https://www.hilton.com/fr/hotels/perdtdi-doubletree-perth-northbridge/"
+},
+{
+"n": "DoubleTree by Hilton Perth Waterfront",
+"ville": "Perth",
+"pays": "AUS",
+"lat": -31.959519,
+"lon": 115.858843,
+"url": "https://www.hilton.com/fr/hotels/perbsdi-doubletree-perth-waterfront/"
+},
+{
+"n": "DoubleTree by Hilton Phoenix Chandler",
+"ville": "Chandler",
+"pays": "USA",
+"lat": 33.304284,
+"lon": -111.97021,
+"url": "https://www.hilton.com/fr/hotels/phxcpdt-doubletree-phoenix-chandler/"
+},
+{
+"n": "DoubleTree by Hilton Phoenix Mesa",
+"ville": "Mesa",
+"pays": "USA",
+"lat": 33.387379,
+"lon": -111.853813,
+"url": "https://www.hilton.com/fr/hotels/meswhdt-doubletree-phoenix-mesa/"
+},
+{
+"n": "DoubleTree by Hilton Phoenix Midtown",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.492974,
+"lon": -112.075438,
+"url": "https://www.hilton.com/fr/hotels/phxardt-doubletree-phoenix-midtown/"
+},
+{
+"n": "DoubleTree by Hilton Phoenix North",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.5791,
+"lon": -112.12,
+"url": "https://www.hilton.com/fr/hotels/phxntdt-doubletree-phoenix-north/"
+},
+{
+"n": "DoubleTree by Hilton Phuket Banthai Resort",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.89073,
+"lon": 98.294873,
+"url": "https://www.hilton.com/fr/hotels/hktpadi-doubletree-phuket-banthai-resort/"
+},
+{
+"n": "DoubleTree by Hilton Pleasant Prairie Kenosha",
+"ville": "Pleasant Prairie",
+"pays": "USA",
+"lat": 42.519468,
+"lon": -87.949979,
+"url": "https://www.hilton.com/fr/hotels/mkepkdt-doubletree-pleasant-prairie-kenosha/"
+},
+{
+"n": "DoubleTree by Hilton Plovdiv Center",
+"ville": "Plovdiv",
+"pays": "BGR",
+"lat": 42.145263,
+"lon": 24.755481,
+"url": "https://www.hilton.com/fr/hotels/pdvdtdi-doubletree-plovdiv-center/"
+},
+{
+"n": "DoubleTree by Hilton Pointe Claire Montreal Airport West",
+"ville": "Pointe-Claire",
+"pays": "CAN",
+"lat": 45.4621,
+"lon": -73.826876,
+"url": "https://www.hilton.com/fr/hotels/yulandt-doubletree-pointe-claire-montreal-airport-west/"
+},
+{
+"n": "DoubleTree by Hilton Pointe-Noire",
+"ville": "Pointe-Noire",
+"pays": "COG",
+"lat": -4.803513,
+"lon": 11.849505,
+"url": "https://www.hilton.com/fr/hotels/pnrpndi-doubletree-pointe-noire/"
+},
+{
+"n": "DoubleTree by Hilton Pomona",
+"ville": "Pomona",
+"pays": "USA",
+"lat": 34.044364,
+"lon": -117.803339,
+"url": "https://www.hilton.com/fr/hotels/ontpodt-doubletree-pomona/"
+},
+{
+"n": "DoubleTree by Hilton Porto Alegre",
+"ville": "Porto Alegre",
+"pays": "BRA",
+"lat": -30.080704,
+"lon": -51.247557,
+"url": "https://www.hilton.com/fr/hotels/poabrdt-doubletree-porto-alegre/"
+},
+{
+"n": "DoubleTree by Hilton Poughkeepsie Convention Center",
+"ville": "Poughkeepsie",
+"pays": "USA",
+"lat": 41.705725,
+"lon": -73.928577,
+"url": "https://www.hilton.com/fr/hotels/poughdt-doubletree-poughkeepsie-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Providence Airport Warwick",
+"ville": "Warwick",
+"pays": "USA",
+"lat": 41.72518,
+"lon": -71.44004,
+"url": "https://www.hilton.com/fr/hotels/pvdaidt-doubletree-providence-airport-warwick/"
+},
+{
+"n": "DoubleTree by Hilton Punta Cana Downtown",
+"ville": "Punta Cana",
+"pays": "DOM",
+"lat": 18.63671,
+"lon": -68.395838,
+"url": "https://www.hilton.com/fr/hotels/pujoydt-doubletree-punta-cana-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Putrajaya Lakeside",
+"ville": "Putrajaya",
+"pays": "MYS",
+"lat": 2.900371,
+"lon": 101.669599,
+"url": "https://www.hilton.com/fr/hotels/kulprdi-doubletree-putrajaya-lakeside/"
+},
+{
+"n": "DoubleTree by Hilton Qidong",
+"ville": "Qidong",
+"pays": "CHN",
+"lat": 31.812886,
+"lon": 121.655534,
+"url": "https://www.hilton.com/fr/hotels/pvgqddi-doubletree-qidong/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Qingdao Oriental Movie Metropolis",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 35.899282,
+"lon": 120.109819,
+"url": "https://www.hilton.com/fr/hotels/taommdi-doubletree-qingdao-oriental-movie-metropolis/"
+},
+{
+"n": "DoubleTree by Hilton Quebec Resort",
+"ville": "Quebec City",
+"pays": "CAN",
+"lat": 46.883353,
+"lon": -71.30649,
+"url": "https://www.hilton.com/fr/hotels/yqbqcdt-doubletree-quebec-resort/"
+},
+{
+"n": "DoubleTree by Hilton Quincy",
+"ville": "Quincy",
+"pays": "USA",
+"lat": 39.930055,
+"lon": -91.410845,
+"url": "https://www.hilton.com/fr/hotels/uindtdt-doubletree-quincy/"
+},
+{
+"n": "DoubleTree by Hilton Quzhou",
+"ville": "Quzhou",
+"pays": "CHN",
+"lat": 28.961447,
+"lon": 118.84214,
+"url": "https://www.hilton.com/fr/hotels/juzqzdi-doubletree-quzhou/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Raleigh Crabtree Valley",
+"ville": "Raleigh",
+"pays": "USA",
+"lat": 35.837017,
+"lon": -78.670846,
+"url": "https://www.hilton.com/fr/hotels/rduvldt-doubletree-raleigh-crabtree-valley/"
+},
+{
+"n": "DoubleTree by Hilton Raleigh Midtown",
+"ville": "Raleigh",
+"pays": "USA",
+"lat": 35.81769,
+"lon": -78.60121,
+"url": "https://www.hilton.com/fr/hotels/rdumtdt-doubletree-raleigh-midtown/"
+},
+{
+"n": "DoubleTree by Hilton Rapid City Downtown Convention Center",
+"ville": "Rapid City",
+"pays": "USA",
+"lat": 44.087849,
+"lon": -103.223598,
+"url": "https://www.hilton.com/fr/hotels/rapdcdt-doubletree-rapid-city-downtown-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Resort & Spa Marjan Island",
+"ville": "Ras Al Khaimah",
+"pays": "ARE",
+"lat": 25.669701,
+"lon": 55.743667,
+"url": "https://www.hilton.com/fr/hotels/rktmidi-doubletree-resort-and-spa-marjan-island/"
+},
+{
+"n": "DoubleTree by Hilton Richmond Airport",
+"ville": "Sandston",
+"pays": "USA",
+"lat": 37.527098,
+"lon": -77.329185,
+"url": "https://www.hilton.com/fr/hotels/ricordt-doubletree-richmond-airport/"
+},
+{
+"n": "DoubleTree by Hilton Riyadh - Al Muroj Business Gate",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.764664,
+"lon": 46.65716,
+"url": "https://www.hilton.com/fr/hotels/ruhamdi-doubletree-riyadh-al-muroj-business-gate/"
+},
+{
+"n": "DoubleTree by Hilton Riyadh Financial District Hotel & Suites",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.764673,
+"lon": 46.654924,
+"url": "https://www.hilton.com/fr/hotels/ruhfddi-doubletree-riyadh-financial-district/"
+},
+{
+"n": "DoubleTree by Hilton Riyadh Olaya North",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.706067,
+"lon": 46.675683,
+"url": "https://www.hilton.com/fr/hotels/ruhthdi-doubletree-riyadh-olaya-north/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Rome Monti",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.898932,
+"lon": 12.496693,
+"url": "https://www.hilton.com/fr/hotels/fcomodi-doubletree-rome-monti/"
+},
+{
+"n": "DoubleTree by Hilton Roseville Minneapolis",
+"ville": "Roseville",
+"pays": "USA",
+"lat": 45.017595,
+"lon": -93.18623,
+"url": "https://www.hilton.com/fr/hotels/mspacdt-doubletree-roseville-minneapolis/"
+},
+{
+"n": "DoubleTree by Hilton Rotterdam Centre",
+"ville": "Rotterdam",
+"pays": "NLD",
+"lat": 51.912632,
+"lon": 4.482802,
+"url": "https://www.hilton.com/fr/hotels/rtmdtdi-doubletree-rotterdam-centre/"
+},
+{
+"n": "DoubleTree by Hilton Royal Parc Soestduinen",
+"ville": "Soestduinen",
+"pays": "NLD",
+"lat": 52.142181,
+"lon": 5.293154,
+"url": "https://www.hilton.com/fr/hotels/splsodi-doubletree-royal-parc-soestduinen/"
+},
+{
+"n": "DoubleTree by Hilton Rugao",
+"ville": "Rugao",
+"pays": "CHN",
+"lat": 32.369299,
+"lon": 120.57444,
+"url": "https://www.hilton.com/fr/hotels/rugdtdi-doubletree-rugao/"
+},
+{
+"n": "DoubleTree by Hilton Salisbury",
+"ville": "Salisbury",
+"pays": "USA",
+"lat": 38.36423,
+"lon": -75.59687,
+"url": "https://www.hilton.com/fr/hotels/sbymadt-doubletree-salisbury/"
+},
+{
+"n": "DoubleTree by Hilton San Antonio Airport",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.521494,
+"lon": -98.502615,
+"url": "https://www.hilton.com/fr/hotels/satatdt-doubletree-san-antonio-airport/"
+},
+{
+"n": "DoubleTree by Hilton San Antonio Northwest",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.589792,
+"lon": -98.622422,
+"url": "https://www.hilton.com/fr/hotels/satjrdt-doubletree-san-antonio-northwest/"
+},
+{
+"n": "DoubleTree by Hilton San Diego Bayside",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.726448,
+"lon": -117.22354,
+"url": "https://www.hilton.com/fr/hotels/sannydt-doubletree-san-diego-bayside/"
+},
+{
+"n": "DoubleTree by Hilton San Francisco Airport North Bayfront",
+"ville": "Brisbane",
+"pays": "USA",
+"lat": 37.6729,
+"lon": -122.3884,
+"url": "https://www.hilton.com/fr/hotels/sfonodt-doubletree-san-francisco-airport-north-bayfront/"
+},
+{
+"n": "DoubleTree by Hilton San Francisco South Airport Blvd",
+"ville": "South San Francisco",
+"pays": "USA",
+"lat": 37.646758,
+"lon": -122.404486,
+"url": "https://www.hilton.com/fr/hotels/sfosadt-doubletree-san-francisco-airport-south-blvd/"
+},
+{
+"n": "DoubleTree by Hilton Sanliurfa",
+"ville": "Şanlıurfa",
+"pays": "TUR",
+"lat": 37.181538,
+"lon": 38.806406,
+"url": "https://www.hilton.com/fr/hotels/gnydtdi-doubletree-sanliurfa/"
+},
+{
+"n": "DoubleTree by Hilton Santiago Kennedy",
+"ville": "Santiago",
+"pays": "CHL",
+"lat": -33.403145,
+"lon": -70.585973,
+"url": "https://www.hilton.com/fr/hotels/sclskdt-doubletree-santiago-kennedy/"
+},
+{
+"n": "DoubleTree by Hilton Sanya Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.2915,
+"lon": 109.385725,
+"url": "https://www.hilton.com/fr/hotels/syxdidi-doubletree-sanya-bay/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Sao Paulo Itaim",
+"ville": "São Paulo",
+"pays": "BRA",
+"lat": -23.583321,
+"lon": -46.679413,
+"url": "https://www.hilton.com/fr/hotels/saodtdt-doubletree-sao-paulo-itaim/"
+},
+{
+"n": "DoubleTree by Hilton Sarasota Bradenton Airport",
+"ville": "Sarasota",
+"pays": "USA",
+"lat": 27.397607,
+"lon": -82.545785,
+"url": "https://www.hilton.com/fr/hotels/tpasadt-doubletree-sarasota-bradenton-airport/"
+},
+{
+"n": "DoubleTree by Hilton Schenectady Downtown",
+"ville": "Schenectady",
+"pays": "USA",
+"lat": 42.812228,
+"lon": -73.935885,
+"url": "https://www.hilton.com/fr/hotels/schntdt-doubletree-schenectady-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Seoul Pangyo",
+"ville": "Seongnam-si",
+"pays": "KOR",
+"lat": 37.38,
+"lon": 127.104453,
+"url": "https://www.hilton.com/fr/hotels/selsedi-doubletree-seoul-pangyo/"
+},
+{
+"n": "DoubleTree by Hilton Seoul Pangyo Residences",
+"ville": "Seongnam-si",
+"pays": "KOR",
+"lat": 37.38089,
+"lon": 127.10418,
+"url": "https://www.hilton.com/fr/hotels/selpydi-doubletree-seoul-pangyo-residences/"
+},
+{
+"n": "DoubleTree by Hilton Seychelles - Allamanda Resort and Spa",
+"ville": "Victoria",
+"pays": "SYC",
+"lat": -4.777,
+"lon": 55.523434,
+"url": "https://www.hilton.com/fr/hotels/sezdtdi-doubletree-seychelles-allamanda-resort-and-spa/"
+},
+{
+"n": "DoubleTree by Hilton Shah Alam i-City",
+"ville": "Shah Alam",
+"pays": "MYS",
+"lat": 3.06332,
+"lon": 101.483323,
+"url": "https://www.hilton.com/fr/hotels/szbsadi-doubletree-shah-alam-i-city/"
+},
+{
+"n": "DoubleTree by Hilton Shanghai Hengshan Road",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.208265,
+"lon": 121.446181,
+"url": "https://www.hilton.com/fr/hotels/shaaadi-doubletree-shanghai-hengshan-road/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Shanghai Hongqiao",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.17918,
+"lon": 121.293534,
+"url": "https://www.hilton.com/fr/hotels/shadtdi-doubletree-shanghai-hongqiao/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Shanghai Jinshan",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 30.731711,
+"lon": 121.347073,
+"url": "https://www.hilton.com/fr/hotels/shajsdi-doubletree-shanghai-jinshan/",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Shanwei",
+"ville": "Shanwei",
+"pays": "CHN",
+"lat": 22.795174,
+"lon": 115.291539,
+"url": "https://www.hilton.com/fr/hotels/swadidi-doubletree-shanwei/"
+},
+{
+"n": "DoubleTree by Hilton Sharjah Waterfront Hotel & Residences",
+"ville": "Sharjah",
+"pays": "ARE",
+"lat": 25.32635,
+"lon": 55.391295,
+"url": "https://www.hilton.com/fr/hotels/shjawdi-doubletree-sharjah-waterfront-hotel-and-residences/"
+},
+{
+"n": "DoubleTree by Hilton Sharm El Sheikh - Sharm Bay",
+"ville": "Sharm El Sheikh",
+"pays": "EGY",
+"lat": 27.965525,
+"lon": 34.400241,
+"url": "https://www.hilton.com/fr/hotels/sshsbdi-doubletree-sharm-el-sheikh-sharm-bay/"
+},
+{
+"n": "DoubleTree by Hilton Sheffield City",
+"ville": "Sheffield",
+"pays": "GBR",
+"lat": 53.369369,
+"lon": -1.471595,
+"url": "https://www.hilton.com/fr/hotels/dsasddi-doubletree-sheffield-city/"
+},
+{
+"n": "DoubleTree by Hilton Shenmu",
+"ville": "Shenmu",
+"pays": "CHN",
+"lat": 38.902722,
+"lon": 110.471656,
+"url": "https://www.hilton.com/fr/hotels/uynyndi-doubletree-shenmu/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Shenyang",
+"ville": "Shenyang",
+"pays": "CHN",
+"lat": 41.790845,
+"lon": 123.44868,
+"url": "https://www.hilton.com/fr/hotels/shedtdi-doubletree-shenyang/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Shenzhen Airport",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.610692,
+"lon": 113.847358,
+"url": "https://www.hilton.com/fr/hotels/szxapdi-doubletree-shenzhen-airport/"
+},
+{
+"n": "DoubleTree by Hilton Shenzhen Bay",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.533179,
+"lon": 113.94398,
+"url": "https://www.hilton.com/fr/hotels/szxpodi-doubletree-shenzhen-bay/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Shenzhen Longhua",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.659058,
+"lon": 114.03311,
+"url": "https://www.hilton.com/fr/hotels/szxdjdi-doubletree-shenzhen-longhua/"
+},
+{
+"n": "DoubleTree by Hilton Shenzhen Nanshan Hotel & Residences",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.546683,
+"lon": 113.908591,
+"url": "https://www.hilton.com/fr/hotels/szxsddi-doubletree-shenzhen-nanshan-hotel-and-residences/"
+},
+{
+"n": "DoubleTree by Hilton Shymkent",
+"ville": "Shymkent",
+"pays": "KAZ",
+"lat": 42.327261,
+"lon": 69.583592,
+"url": "https://www.hilton.com/fr/hotels/citcsdi-doubletree-shymkent/"
+},
+{
+"n": "DoubleTree by Hilton Sighisoara - Cavaler",
+"ville": "Sighișoara",
+"pays": "ROU",
+"lat": 46.22058,
+"lon": 24.796172,
+"url": "https://www.hilton.com/fr/hotels/tgmscdi-doubletree-sighisoara-cavaler/"
+},
+{
+"n": "DoubleTree by Hilton Silverdale",
+"ville": "Silverdale",
+"pays": "USA",
+"lat": 47.649278,
+"lon": -122.690752,
+"url": "https://www.hilton.com/fr/hotels/seasidt-doubletree-silverdale/"
+},
+{
+"n": "DoubleTree by Hilton Singapore Robertson Quay",
+"ville": "Singapore",
+"pays": "SGP",
+"lat": 1.288756,
+"lon": 103.837407,
+"url": "https://www.hilton.com/fr/hotels/sindidi-doubletree-singapore-robertson-quay/"
+},
+{
+"n": "DoubleTree by Hilton Sioux City",
+"ville": "Sioux City",
+"pays": "USA",
+"lat": 42.4905,
+"lon": -96.4018,
+"url": "https://www.hilton.com/fr/hotels/suxgodt-doubletree-sioux-city/"
+},
+{
+"n": "DoubleTree by Hilton Sittard",
+"ville": "Sittard",
+"pays": "NLD",
+"lat": 50.997649,
+"lon": 5.865123,
+"url": "https://www.hilton.com/fr/hotels/mstsidi-doubletree-sittard/"
+},
+{
+"n": "DoubleTree by Hilton Skopje",
+"ville": "Skopje",
+"pays": "MKD",
+"lat": 41.990337,
+"lon": 21.47312,
+"url": "https://www.hilton.com/fr/hotels/skpabdi-doubletree-skopje/"
+},
+{
+"n": "DoubleTree by Hilton South Charlotte Tyvola",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.161204,
+"lon": -80.88831,
+"url": "https://www.hilton.com/fr/hotels/cltcedt-doubletree-south-charlotte-tyvola/"
+},
+{
+"n": "DoubleTree by Hilton Southampton",
+"ville": "Southampton",
+"pays": "GBR",
+"lat": 50.953071,
+"lon": -1.402078,
+"url": "https://www.hilton.com/fr/hotels/souhndi-doubletree-southampton/"
+},
+{
+"n": "DoubleTree by Hilton Springdale",
+"ville": "Springdale",
+"pays": "USA",
+"lat": 36.175134,
+"lon": -94.181991,
+"url": "https://www.hilton.com/fr/hotels/fyvdtdt-doubletree-springdale/"
+},
+{
+"n": "DoubleTree by Hilton St. Anne's Manor",
+"ville": "Wokingham",
+"pays": "GBR",
+"lat": 51.410406,
+"lon": -0.798535,
+"url": "https://www.hilton.com/fr/hotels/brasadi-doubletree-st-annes-manor/"
+},
+{
+"n": "DoubleTree by Hilton St. Augustine Historic District",
+"ville": "St Augustine",
+"pays": "USA",
+"lat": 29.9043,
+"lon": -81.3181,
+"url": "https://www.hilton.com/fr/hotels/ustsmdt-doubletree-st-augustine-historic-district/"
+},
+{
+"n": "DoubleTree by Hilton St. John's Harbourview",
+"ville": "St. John's",
+"pays": "CAN",
+"lat": 47.569959,
+"lon": -52.700436,
+"url": "https://www.hilton.com/fr/hotels/yytcadt-doubletree-st-johns-harbourview/"
+},
+{
+"n": "DoubleTree by Hilton St. Louis Airport",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.733309,
+"lon": -90.357487,
+"url": "https://www.hilton.com/fr/hotels/stlwrdt-doubletree-st-louis-airport/"
+},
+{
+"n": "DoubleTree by Hilton St. Louis Forest Park",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.63857,
+"lon": -90.261557,
+"url": "https://www.hilton.com/fr/hotels/stlpkdt-doubletree-st-louis-forest-park/"
+},
+{
+"n": "DoubleTree by Hilton St. Paul East",
+"ville": "St. Paul",
+"pays": "USA",
+"lat": 44.949301,
+"lon": -93.006057,
+"url": "https://www.hilton.com/fr/hotels/mspstdt-doubletree-st-paul-east/"
+},
+{
+"n": "DoubleTree by Hilton Stamford",
+"ville": "Stamford",
+"pays": "USA",
+"lat": 41.043524,
+"lon": -73.550007,
+"url": "https://www.hilton.com/fr/hotels/bdrsfdt-doubletree-stamford/"
+},
+{
+"n": "DoubleTree by Hilton Stoke on Trent",
+"ville": "Stoke-on-Trent",
+"pays": "GBR",
+"lat": 53.026589,
+"lon": -2.195619,
+"url": "https://www.hilton.com/fr/hotels/mandidi-doubletree-stoke-on-trent/"
+},
+{
+"n": "DoubleTree by Hilton Stratford-upon-Avon",
+"ville": "Stratford-upon-Avon",
+"pays": "GBR",
+"lat": 52.193984,
+"lon": -1.712605,
+"url": "https://www.hilton.com/fr/hotels/bhxsadi-doubletree-stratford-upon-avon/"
+},
+{
+"n": "DoubleTree by Hilton Suites Trabzon Yomra",
+"ville": "Trabzon",
+"pays": "TUR",
+"lat": 40.968911,
+"lon": 39.837071,
+"url": "https://www.hilton.com/fr/hotels/tzxondi-doubletree-suites-trabzon-yomra/"
+},
+{
+"n": "DoubleTree by Hilton Sulphur Lake Charles",
+"ville": "Sulphur",
+"pays": "USA",
+"lat": 30.214702,
+"lon": -93.379622,
+"url": "https://www.hilton.com/fr/hotels/lchsudt-doubletree-sulphur-lake-charles/"
+},
+{
+"n": "DoubleTree by Hilton Summerville Nexton",
+"ville": "Summerville",
+"pays": "USA",
+"lat": 33.043535,
+"lon": -80.150932,
+"url": "https://www.hilton.com/fr/hotels/chsnxdt-doubletree-summerville-nexton/"
+},
+{
+"n": "DoubleTree by Hilton Surabaya",
+"ville": "Surabaya",
+"pays": "IDN",
+"lat": -7.256874,
+"lon": 112.737033,
+"url": "https://www.hilton.com/fr/hotels/subindi-doubletree-surabaya/"
+},
+{
+"n": "DoubleTree by Hilton Suva",
+"ville": "Suva",
+"pays": "FJI",
+"lat": -18.140819,
+"lon": 178.421811,
+"url": "https://www.hilton.com/fr/hotels/suvbudi-doubletree-suva/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Swindon",
+"ville": "Swindon",
+"pays": "GBR",
+"lat": 51.546944,
+"lon": -1.85305,
+"url": "https://www.hilton.com/fr/hotels/swihndi-doubletree-swindon/"
+},
+{
+"n": "DoubleTree by Hilton Taizhou Shenxianju",
+"ville": "Taizhou",
+"pays": "CHN",
+"lat": 28.739113,
+"lon": 120.610161,
+"url": "https://www.hilton.com/fr/hotels/hynbtdi-doubletree-taizhou-shenxianju/"
+},
+{
+"n": "DoubleTree by Hilton Tampa Rocky Point Waterfront",
+"ville": "Tampa",
+"pays": "USA",
+"lat": 27.970343,
+"lon": -82.569557,
+"url": "https://www.hilton.com/fr/hotels/tparhdt-doubletree-tampa-rocky-point-waterfront/"
+},
+{
+"n": "DoubleTree by Hilton Tashkent",
+"ville": "Tashkent",
+"pays": "UZB",
+"lat": 41.303283,
+"lon": 69.319513,
+"url": "https://www.hilton.com/fr/hotels/tasdidi-doubletree-tashkent/"
+},
+{
+"n": "DoubleTree by Hilton Tokyo Ariake",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.634477,
+"lon": 139.792253,
+"url": "https://www.hilton.com/fr/hotels/tyoardi-doubletree-tokyo-ariake/"
+},
+{
+"n": "DoubleTree by Hilton Toluca",
+"ville": "Toluca",
+"pays": "MEX",
+"lat": 19.302468,
+"lon": -99.626069,
+"url": "https://www.hilton.com/fr/hotels/tlctldt-doubletree-toluca/"
+},
+{
+"n": "DoubleTree by Hilton Toronto Airport",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.686332,
+"lon": -79.596356,
+"url": "https://www.hilton.com/fr/hotels/ytoapdt-doubletree-toronto-airport/"
+},
+{
+"n": "DoubleTree by Hilton Toronto Airport East",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.69009,
+"lon": -79.58375,
+"url": "https://www.hilton.com/fr/hotels/yyzeadt-doubletree-toronto-airport-east/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "DoubleTree by Hilton Toyama",
+"ville": "Toyama",
+"pays": "JPN",
+"lat": 36.69999,
+"lon": 137.211783,
+"url": "https://www.hilton.com/fr/hotels/toyshdi-doubletree-toyama/"
+},
+{
+"n": "DoubleTree by Hilton Trabzon",
+"ville": "Trabzon",
+"pays": "TUR",
+"lat": 41.011793,
+"lon": 39.614934,
+"url": "https://www.hilton.com/fr/hotels/tzxgidi-doubletree-trabzon/"
+},
+{
+"n": "DoubleTree by Hilton Trieste",
+"ville": "Trieste",
+"pays": "ITA",
+"lat": 45.650421,
+"lon": 13.773951,
+"url": "https://www.hilton.com/fr/hotels/trsdtdi-doubletree-trieste/"
+},
+{
+"n": "DoubleTree by Hilton Trujillo",
+"ville": "Trujillo",
+"pays": "PER",
+"lat": -8.136856,
+"lon": -79.034357,
+"url": "https://www.hilton.com/fr/hotels/trueedt-doubletree-trujillo/"
+},
+{
+"n": "DoubleTree by Hilton Tucson Downtown Convention Center",
+"ville": "Tucson",
+"pays": "USA",
+"lat": 32.218102,
+"lon": -110.973927,
+"url": "https://www.hilton.com/fr/hotels/tusaudt-doubletree-tucson-downtown-at-the-convention-center/"
+},
+{
+"n": "DoubleTree by Hilton Turin Lingotto",
+"ville": "Turin",
+"pays": "ITA",
+"lat": 45.035015,
+"lon": 7.665364,
+"url": "https://www.hilton.com/fr/hotels/trntldi-doubletree-turin-lingotto/"
+},
+{
+"n": "DoubleTree by Hilton Tyumen",
+"ville": "Tyumen",
+"pays": "RUS",
+"lat": 57.153616,
+"lon": 65.548051,
+"url": "https://www.hilton.com/fr/hotels/tjmosdi-doubletree-tyumen/"
+},
+{
+"n": "DoubleTree by Hilton Utica",
+"ville": "Utica",
+"pays": "USA",
+"lat": 43.102436,
+"lon": -75.230935,
+"url": "https://www.hilton.com/fr/hotels/zuanydt-doubletree-utica/"
+},
+{
+"n": "DoubleTree by Hilton Van",
+"ville": "Van",
+"pays": "TUR",
+"lat": 38.445,
+"lon": 43.323881,
+"url": "https://www.hilton.com/fr/hotels/vandidi-doubletree-van/"
+},
+{
+"n": "DoubleTree by Hilton Varanasi",
+"ville": "Varanasi",
+"pays": "IND",
+"lat": 25.351508,
+"lon": 82.993611,
+"url": "https://www.hilton.com/fr/hotels/vnsdidi-doubletree-varanasi/"
+},
+{
+"n": "DoubleTree by Hilton Vienna Bosei",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.1629,
+"lon": 16.3403,
+"url": "https://www.hilton.com/fr/hotels/viewidi-doubletree-vienna-bosei/"
+},
+{
+"n": "DoubleTree by Hilton Vientiane",
+"ville": "Vientiane",
+"pays": "LAO",
+"lat": 17.964623,
+"lon": 102.606332,
+"url": "https://www.hilton.com/fr/hotels/vtevldi-doubletree-vientiane/"
+},
+{
+"n": "DoubleTree by Hilton Virginia Beach Oceanfront South",
+"ville": "Virginia Beach",
+"pays": "USA",
+"lat": 36.83537,
+"lon": -75.971158,
+"url": "https://www.hilton.com/fr/hotels/orfvidt-doubletree-virginia-beach-oceanfront-south/"
+},
+{
+"n": "DoubleTree by Hilton Washington DC North/Gaithersburg",
+"ville": "Gaithersburg",
+"pays": "USA",
+"lat": 39.149177,
+"lon": -77.213457,
+"url": "https://www.hilton.com/fr/hotels/gaigwdt-doubletree-washington-dc-north-gaithersburg/"
+},
+{
+"n": "DoubleTree by Hilton Washington DC Silver Spring",
+"ville": "Silver Spring",
+"pays": "USA",
+"lat": 38.998714,
+"lon": -77.030404,
+"url": "https://www.hilton.com/fr/hotels/dcagsdt-doubletree-washington-dc-silver-spring/"
+},
+{
+"n": "DoubleTree by Hilton Washington Dulles Airport",
+"ville": "Herndon",
+"pays": "USA",
+"lat": 38.932598,
+"lon": -77.427956,
+"url": "https://www.hilton.com/fr/hotels/iaddddt-doubletree-washington-dulles-airport/"
+},
+{
+"n": "DoubleTree by Hilton Washington Meadow Lands Casino Area",
+"ville": "Washington",
+"pays": "USA",
+"lat": 40.218994,
+"lon": -80.204244,
+"url": "https://www.hilton.com/fr/hotels/pitmpdt-doubletree-washington-meadow-lands-casino-area/"
+},
+{
+"n": "DoubleTree by Hilton Weerawila Rajawarna Resort",
+"ville": "Weerawila",
+"pays": "LKA",
+"lat": 6.282573,
+"lon": 81.232378,
+"url": "https://www.hilton.com/fr/hotels/wrzrjdi-doubletree-weerawila-rajawarna-resort/"
+},
+{
+"n": "DoubleTree by Hilton Weihai",
+"ville": "Weihai",
+"pays": "CHN",
+"lat": 37.503425,
+"lon": 122.119216,
+"url": "https://www.hilton.com/fr/hotels/wehwhdi-doubletree-weihai/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Wellington",
+"ville": "Wellington",
+"pays": "NZL",
+"lat": -41.284446,
+"lon": 174.775646,
+"url": "https://www.hilton.com/fr/hotels/wlgntdi-doubletree-wellington/"
+},
+{
+"n": "DoubleTree by Hilton West Fargo Sanford Medical Center Area",
+"ville": "West Fargo",
+"pays": "USA",
+"lat": 46.850909,
+"lon": -96.886588,
+"url": "https://www.hilton.com/fr/hotels/biswfdt-doubletree-west-fargo-sanford-medical-center-area/"
+},
+{
+"n": "DoubleTree by Hilton West Kelowna",
+"ville": "West Kelowna",
+"pays": "CAN",
+"lat": 49.828416,
+"lon": -119.635833,
+"url": "https://www.hilton.com/fr/hotels/ylmwkdt-doubletree-west-kelowna/"
+},
+{
+"n": "DoubleTree by Hilton Whittier Los Angeles",
+"ville": "Whittier",
+"pays": "USA",
+"lat": 33.974712,
+"lon": -118.037034,
+"url": "https://www.hilton.com/fr/hotels/laxwidt-doubletree-whittier-los-angeles/"
+},
+{
+"n": "DoubleTree by Hilton Wilkes-Barre",
+"ville": "Wilkes-Barre",
+"pays": "USA",
+"lat": 41.250849,
+"lon": -75.8141,
+"url": "https://www.hilton.com/fr/hotels/avpbadt-doubletree-wilkes-barre/"
+},
+{
+"n": "DoubleTree by Hilton Wilmington Wrightsville Beach",
+"ville": "Wilmington",
+"pays": "USA",
+"lat": 34.24374,
+"lon": -77.88154,
+"url": "https://www.hilton.com/fr/hotels/ilmwidt-doubletree-wilmington-wrightsville-beach/"
+},
+{
+"n": "DoubleTree by Hilton Windsor Hotel & Suites",
+"ville": "Windsor",
+"pays": "CAN",
+"lat": 42.31892,
+"lon": -83.042949,
+"url": "https://www.hilton.com/fr/hotels/yqgwidt-doubletree-windsor-hotel-and-suites/"
+},
+{
+"n": "DoubleTree by Hilton Woking",
+"ville": "Woking",
+"pays": "GBR",
+"lat": 51.321898,
+"lon": -0.555714,
+"url": "https://www.hilton.com/fr/hotels/xwowodi-doubletree-woking/"
+},
+{
+"n": "DoubleTree by Hilton Wroclaw",
+"ville": "Wrocław",
+"pays": "POL",
+"lat": 51.10788,
+"lon": 17.04267,
+"url": "https://www.hilton.com/fr/hotels/wrodtdi-doubletree-wroclaw/"
+},
+{
+"n": "DoubleTree by Hilton Ya'an",
+"ville": "Ya'an",
+"pays": "CHN",
+"lat": 30.01806,
+"lon": 103.047552,
+"url": "https://www.hilton.com/fr/hotels/ctuycdi-doubletree-yaan/"
+},
+{
+"n": "DoubleTree by Hilton Yancheng Dayangwan",
+"ville": "Yancheng",
+"pays": "CHN",
+"lat": 33.425702,
+"lon": 120.182432,
+"url": "https://www.hilton.com/fr/hotels/ynzyddi-doubletree-yancheng-dayangwan/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Yangzhou",
+"ville": "Yangzhou",
+"pays": "CHN",
+"lat": 32.38488,
+"lon": 119.386991,
+"url": "https://www.hilton.com/fr/hotels/ytydtdi-doubletree-yangzhou/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Yanji",
+"ville": "Yanji",
+"pays": "CHN",
+"lat": 42.905588,
+"lon": 129.466688,
+"url": "https://www.hilton.com/fr/hotels/ynjdidi-doubletree-yanji/"
+},
+{
+"n": "DoubleTree by Hilton Yantai Golden Coast Hotel & Suites",
+"ville": "Yantai",
+"pays": "CHN",
+"lat": 37.572487,
+"lon": 121.176586,
+"url": "https://www.hilton.com/fr/hotels/yntgbdi-doubletree-yantai-golden-coast-hotel-and-suites/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Yerevan City Centre",
+"ville": "Yerevan",
+"pays": "ARM",
+"lat": 40.172228,
+"lon": 44.507457,
+"url": "https://www.hilton.com/fr/hotels/evnyedi-doubletree-yerevan-city-centre/"
+},
+{
+"n": "DoubleTree by Hilton York",
+"ville": "York",
+"pays": "GBR",
+"lat": 53.962817,
+"lon": -1.077318,
+"url": "https://www.hilton.com/fr/hotels/lbaykdi-doubletree-york/"
+},
+{
+"n": "DoubleTree by Hilton Youngstown Downtown",
+"ville": "Youngstown",
+"pays": "USA",
+"lat": 41.100212,
+"lon": -80.648818,
+"url": "https://www.hilton.com/fr/hotels/yngdodt-doubletree-youngstown-downtown/"
+},
+{
+"n": "DoubleTree by Hilton Zagreb",
+"ville": "Zagreb",
+"pays": "HRV",
+"lat": 45.801812,
+"lon": 16.001628,
+"url": "https://www.hilton.com/fr/hotels/zagcrdi-doubletree-zagreb/"
+},
+{
+"n": "DoubleTree by Hilton Zhangzhou",
+"ville": "Zhangzhou",
+"pays": "CHN",
+"lat": 24.505596,
+"lon": 117.699648,
+"url": "https://www.hilton.com/fr/hotels/xmnzzdi-doubletree-zhangzhou/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Zhengzhou Airport Aerotropolis",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.502432,
+"lon": 113.917562,
+"url": "https://www.hilton.com/fr/hotels/cgozudi-doubletree-zhengzhou-airport-aerotropolis/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Zhengzhou East",
+"ville": "Zhengzhou",
+"pays": "CHN",
+"lat": 34.770417,
+"lon": 113.786069,
+"url": "https://www.hilton.com/fr/hotels/cgodidi-doubletree-zhengzhou-east/",
+"approx": true
+},
+{
+"n": "DoubleTree by Hilton Zhuhai Hengqin",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.137594,
+"lon": 113.540276,
+"url": "https://www.hilton.com/fr/hotels/zuhaidi-doubletree-zhuhai-hengqin/"
+},
+{
+"n": "DoubleTree by Hilton Zigong",
+"ville": "Zigong",
+"pays": "CHN",
+"lat": 29.321263,
+"lon": 104.770581,
+"url": "https://www.hilton.com/fr/hotels/ybpdidi-doubletree-zigong/",
+"approx": true
+},
+{
+"n": "El Pardo Lima - A DoubleTree by Hilton Hotel",
+"ville": "Lima",
+"pays": "PER",
+"lat": -12.118489,
+"lon": -77.032577,
+"url": "https://www.hilton.com/fr/hotels/limpudt-el-pardo-lima/"
+},
+{
+"n": "GALLERYone - a DoubleTree Suites by Hilton Hotel",
+"ville": "Fort Lauderdale",
+"pays": "USA",
+"lat": 26.137365,
+"lon": -80.1092,
+"url": "https://www.hilton.com/fr/hotels/flltsdt-galleryone-doubletree-suites/"
+},
+{
+"n": "Grand Naniloa Hotel Hilo - a DoubleTree by Hilton",
+"ville": "Hilo",
+"pays": "USA",
+"lat": 19.729482,
+"lon": -155.065305,
+"url": "https://www.hilton.com/fr/hotels/itohndt-grand-naniloa-hotel-hilo/"
+},
+{
+"n": "Highline Vail - a DoubleTree by Hilton",
+"ville": "Vail",
+"pays": "USA",
+"lat": 39.629563,
+"lon": -106.419743,
+"url": "https://www.hilton.com/fr/hotels/egevcdt-highline-vail/"
+},
+{
+"n": "Hotel Belvoir Springfield",
+"ville": "Springfield",
+"pays": "USA",
+"lat": 38.7748,
+"lon": -77.1783,
+"url": "https://www.hilton.com/fr/hotels/sprvadt-doubletree-hotel-belvoir-springfield/"
+},
+{
+"n": "Hotel Fera Anaheim, a DoubleTree by Hilton",
+"ville": "Orange",
+"pays": "USA",
+"lat": 33.789163,
+"lon": -117.89036,
+"url": "https://www.hilton.com/fr/hotels/snaccdt-hotel-fera-anaheim/"
+},
+{
+"n": "Hotel MdR Marina del Rey - a DoubleTree by Hilton",
+"ville": "Marina del Rey",
+"pays": "USA",
+"lat": 33.9861,
+"lon": -118.4425,
+"url": "https://www.hilton.com/fr/hotels/laxmadt-hotel-mdr-marina-del-rey/"
+},
+{
+"n": "Hotel Zessa Orange County Airport, a DoubleTree by Hilton",
+"ville": "Santa Ana",
+"pays": "USA",
+"lat": 33.7004,
+"lon": -117.8661,
+"url": "https://www.hilton.com/fr/hotels/staocdt-hotel-zessa-orange-county-airport/"
+},
+{
+"n": "Inn at The Colonnade Baltimore - a DoubleTree by Hilton Hotel",
+"ville": "Baltimore",
+"pays": "USA",
+"lat": 39.332703,
+"lon": -76.61763,
+"url": "https://www.hilton.com/fr/hotels/bwicudt-inn-at-the-colonnade-baltimore/"
+},
+{
+"n": "Island House Hotel Orange Beach - a DoubleTree by Hilton",
+"ville": "Orange Beach",
+"pays": "USA",
+"lat": 30.272805,
+"lon": -87.569647,
+"url": "https://www.hilton.com/fr/hotels/pnsobdt-island-house-hotel-orange-beach/"
+},
+{
+"n": "President Abraham Lincoln Springfield - a DoubleTree by Hilton Hotel",
+"ville": "Springfield",
+"pays": "USA",
+"lat": 39.8007,
+"lon": -89.6459,
+"url": "https://www.hilton.com/fr/hotels/spiasdt-president-abraham-lincoln-springfield/"
+},
+{
+"n": "Royal Pines Hotel Urawa",
+"ville": "Saitama",
+"pays": "JPN",
+"lat": 35.860734,
+"lon": 139.652614,
+"url": "https://www.hilton.com/fr/hotels/hnduadi-royal-pines-hotel-urawa/"
+},
+{
+"n": "The Bevy Hotel Boerne, a DoubleTree by Hilton",
+"ville": "Boerne",
+"pays": "USA",
+"lat": 29.775143,
+"lon": -98.72726,
+"url": "https://www.hilton.com/fr/hotels/satbvdt-the-bevy-hotel-boerne/"
+},
+{
+"n": "The Broadway Columbia - a DoubleTree by Hilton Hotel",
+"ville": "Columbia",
+"pays": "USA",
+"lat": 38.9518,
+"lon": -92.3246,
+"url": "https://www.hilton.com/fr/hotels/coutbdt-the-broadway-columbia/"
+},
+{
+"n": "The Emily Morgan San Antonio - a DoubleTree by Hilton Hotel",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.426571,
+"lon": -98.485771,
+"url": "https://www.hilton.com/fr/hotels/satemdt-the-emily-morgan-san-antonio/"
+},
+{
+"n": "The Hollis Halifax - a DoubleTree Suites by Hilton Hotel",
+"ville": "Halifax",
+"pays": "CAN",
+"lat": 44.646796,
+"lon": -63.572263,
+"url": "https://www.hilton.com/fr/hotels/yhzhhdt-the-hollis-halifax/"
+},
+{
+"n": "The Kingsley Bloomfield Hills - a DoubleTree by Hilton",
+"ville": "Bloomfield Hills",
+"pays": "USA",
+"lat": 42.581169,
+"lon": -83.243699,
+"url": "https://www.hilton.com/fr/hotels/dtwbhdt-the-kingsley-bloomfield-hills/"
+},
+{
+"n": "The Lismore Hotel Eau Claire - a DoubleTree by Hilton Hotel",
+"ville": "Eau Claire",
+"pays": "USA",
+"lat": 44.811508,
+"lon": -91.499721,
+"url": "https://www.hilton.com/fr/hotels/eaudtdt-the-lismore-hotel-eau-claire/"
+},
+{
+"n": "The Park Vista - a DoubleTree by Hilton Hotel - Gatlinburg",
+"ville": "Gatlinburg",
+"pays": "USA",
+"lat": 35.6971,
+"lon": -83.5073,
+"url": "https://www.hilton.com/fr/hotels/gktpvdt-the-park-vista-gatlinburg/"
+},
+{
+"n": "The Tudor Arms Hotel Cleveland - a DoubleTree by Hilton",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.500946,
+"lon": -81.612933,
+"url": "https://www.hilton.com/fr/hotels/cleucdt-the-tudor-arms-hotel-cleveland/"
+},
+{
+"n": "Tutwiler Hotel Birmingham, a DoubleTree by Hilton",
+"ville": "Birmingham",
+"pays": "USA",
+"lat": 33.520012,
+"lon": -86.808977,
+"url": "https://www.hilton.com/fr/hotels/bhmdtdt-doubletree-tutwiler-hotel-birmingham/"
+},
+{
+"n": "Westmark Fairbanks Hotel & Conference Center",
+"ville": "Fairbanks",
+"pays": "USA",
+"lat": 64.840051,
+"lon": -147.712565,
+"url": "https://www.hilton.com/fr/hotels/faifbdt-westmark-fairbanks-hotel-and-conference-center/"
+},
+{
+"n": "the Alloy King of Prussia - a DoubleTree by Hilton",
+"ville": "King of Prussia",
+"pays": "USA",
+"lat": 40.092295,
+"lon": -75.370112,
+"url": "https://www.hilton.com/fr/hotels/phlvfdt-the-alloy-king-of-prussia/"
+},
+{
+"n": "the Curtis Denver - a DoubleTree by Hilton Hotel",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.745949,
+"lon": -104.997269,
+"url": "https://www.hilton.com/fr/hotels/denchdt-the-curtis-denver/"
+}
+]
+}

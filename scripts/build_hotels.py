@@ -311,6 +311,8 @@ NIHI = os.path.join(RACINE, "scripts", "hotels-nihi.json")
 HILTON = os.path.join(RACINE, "scripts", "hotels-hilton.json")
 # CANOPY by Hilton : même fichier hilton.com, code PY (22/12/2026).
 CANOPY = os.path.join(RACINE, "scripts", "hotels-canopy.json")
+# DOUBLETREE by Hilton : même fichier hilton.com, code DT (22/12/2026).
+DOUBLETREE = os.path.join(RACINE, "scripts", "hotels-doubletree.json")
 # HYATT REGENCY : liste hyatt.com collée par Antonin (22/12/2026).
 HYATTREGENCY = os.path.join(RACINE, "scripts", "hotels-hyatt-regency.json")
 BDHOTELS = os.path.join(RACINE, "scripts", "hotels-bd-hotels.json")
@@ -371,11 +373,23 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("oberoi", OBEROI), ("roccoforte", ROCCOFORTE), ("bbhotels", BBHOTELS), ("holidayinnexpress", HOLIDAYINNEXPRESS), ("maybourne", MAYBOURNE), ("thepig", THEPIG), ("exclusive", EXCLUSIVE), ("iconic", ICONIC), ("autograph", AUTOGRAPH), ("sofitel", SOFITEL), ("holidayinnclub", HOLIDAYINNCLUB), ("grandhyatt", GRANDHYATT), ("ibisstyles", IBISSTYLES), ("ibisbudget", IBISBUDGET), ("ibis", IBIS), ("lemeridien", LEMERIDIEN), ("westin", WESTIN), ("hastings", HASTINGS), ("wandareign", WANDAREIGN), ("jumeirah", JUMEIRAH), ("hotelf1", HOTELF1), ("nihi", NIHI), ("hilton", HILTON), ("canopy", CANOPY), ("hyattregency", HYATTREGENCY), ("bdhotels", BDHOTELS), ("jkhotels", JKHOTELS), ("nobu", NOBU), ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("oberoi", OBEROI), ("roccoforte", ROCCOFORTE), ("bbhotels", BBHOTELS), ("holidayinnexpress", HOLIDAYINNEXPRESS), ("maybourne", MAYBOURNE), ("thepig", THEPIG), ("exclusive", EXCLUSIVE), ("iconic", ICONIC), ("autograph", AUTOGRAPH), ("sofitel", SOFITEL), ("holidayinnclub", HOLIDAYINNCLUB), ("grandhyatt", GRANDHYATT), ("ibisstyles", IBISSTYLES), ("ibisbudget", IBISBUDGET), ("ibis", IBIS), ("lemeridien", LEMERIDIEN), ("westin", WESTIN), ("hastings", HASTINGS), ("wandareign", WANDAREIGN), ("jumeirah", JUMEIRAH), ("hotelf1", HOTELF1), ("nihi", NIHI), ("hilton", HILTON), ("canopy", CANOPY), ("hyattregency", HYATTREGENCY), ("bdhotels", BDHOTELS), ("jkhotels", JKHOTELS), ("nobu", NOBU), ("doubletree", DOUBLETREE), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
+VILLES_FR_AMERIQUE = {"New Orleans", "Philadelphia", "St. Louis", "Montreal", "Quebec City"}
+
+
+def ville_fr(ville, pays):
+    """London (Ontario), Athens (Géorgie)… ne sont pas Londres et Athènes."""
+    if pays in ("USA", "CAN") and ville not in VILLES_FR_AMERIQUE:
+        return ville
+    return VILLES_FR.get(ville, ville)
+
+
 VILLES_FR = {
+    "Moscow": "Moscou", "Novosibirsk": "Novossibirsk", "Tyumen": "Tioumen", "Hanover": "Hanovre", "Cluj-Napoca": "Cluj-Napoca",
+    "Sharjah": "Charjah", "Sonaisali Island": "Île Sonaisali", "Shymkent": "Chymkent", "St Paul's Bay": "San Pawl il-Baħar",
     "Algiers": "Alger", "Mainz": "Mayence", "Thessaloniki": "Thessalonique", "Dusseldorf": "Düsseldorf",
     "Edinburgh": "Édimbourg", "St Peter Port": "Saint-Pierre-Port",
     "Quebec City": "Québec", "Montreal": "Montréal", "Hamburg": "Hambourg", "Monte Carlo": "Monte-Carlo", "Tangier": "Tanger", "Kunshan": "Kunshan", "Ho Chi Minh City": "Hô Chi Minh-Ville", "Gaafu Alif Atoll": "Atoll Gaafu Alif", "Taif": "Taëf", "New Taipei": "Nouveau Taipei", "Dhaalu Atoll": "Atoll Dhaalu", "Tamuda Bay": "Baie de Tamuda", "Shaviyani Atoll": "Atoll Shaviyani", "Dresden": "Dresde", "Havana": "La Havane", "Dead Sea": "Mer Morte", "Masai Mara": "Masaï Mara", "Taormina": "Taormine", "North Ari Atoll": "Atoll Ari Nord", "Rangali Island": "Île Rangali", "Caesarea": "Césarée", "Tétouan": "Tétouan", "North Malé Atoll": "Atoll de Malé Nord", "Herceg Novi": "Herceg Novi", "Cappadocia": "Cappadoce", "Genoa": "Gênes", "Naples": "Naples", "Lindos": "Lindos", "Osa Peninsula": "Péninsule d'Osa", "Cologne": "Cologne", "Rethymno": "Réthymnon", "Galápagos": "Galápagos", "San Sebastián": "Saint-Sébastien", "Timișoara": "Timișoara", "Haifa": "Haïfa", "Grand Cayman": "Grand Caïman", "Manchester (Vermont)": "Manchester (Vermont)",
@@ -468,7 +482,7 @@ def main():
                     "n": r["n"],
                     "m": marque,
                     "e": r.get("e", OUVERT),
-                    "v": {"fr": VILLES_FR.get(r["ville"], r["ville"]), "en": r["ville"]} if r["ville"] else None,
+                    "v": {"fr": ville_fr(r["ville"], r["pays"]), "en": r["ville"]} if r["ville"] else None,
                     "iso": r["pays"],
                     "lat": r["lat"],
                     "lon": r["lon"],
