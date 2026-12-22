@@ -828,6 +828,31 @@ AVIONS = {
             ("PC-9M Hudournik", 9, 9),
         ],
     },
+    # Arabie saoudite. Lue le 22/12/2026. F-15 : 210 en tout (C/D, SR et SA
+    # sur une même case), dont 21 servent à l'entraînement. Les F-35 ne sont
+    # qu'une vente « proposed », approuvée par les États-Unis : pas une
+    # commande, non comptés.
+    "SAU": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Saudi_Air_Force",
+        "avions": [
+            ("Eurofighter Typhoon", 72, 72),
+            ("Tornado IDS", 81, 81),
+            ("F-15C/D, F-15SR, F-15SA", 210, 210),
+        ],
+    },
+    # Émirats arabes unis. Lus le 22/12/2026. Biplaces de conversion rangés
+    # avec les avions de combat : comptés. À venir : 80 Rafale F4 et 24
+    # Calidus B-250 (attaque légère) commandés. Aucun retrait écrit pour les
+    # Mirage 2000.
+    "ARE": {
+        "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates_Air_Force",
+        "avions": [
+            ("Mirage 2000-9", 44 + 15, 44 + 15),
+            ("F-16E/F Block 60", 55 + 21, 55 + 21),
+            ("Rafale F4", 0, 80),
+            ("Calidus B-250", 0, 24),
+        ],
+    },
 }
 
 
