@@ -91,7 +91,12 @@ UNITE_APERCU = 0.001
 TOLERANCE_APERCU = 0.0025
 
 # Les trois états d'un tronçon, dans les fichiers produits.
-GRATUIT, PEAGE, CHANTIER = 0, 1, 2
+GRATUIT, PEAGE, CHANTIER, PROJET = 0, 1, 2, 3
+
+# Les autoroutes PROJETÉES (highway=proposed + proposed=motorway), ajoutées
+# à la demande d'Antonin le 22/12/2026. Bien plus rares : on les demande par
+# carrés de 30 degrés, dans un cache à part (fichiers p_…).
+PAS_PROJETS = 30
 
 RATTACHES = {"HKG": "CHN", "MAC": "CHN"}
 
@@ -207,15 +212,14 @@ def population():
 
 # --- Étape 1 : télécharger les autoroutes, carré par carré ----------------
 
-def carres_a_demander(pays):
-    """Les carrés de 5 degrés qui touchent au moins un pays du site."""
+def carres_a_demander(pays, P=PAS_TELECHARGEMENT):
+    """Les carrés qui touchent au moins un pays du site."""
     carres = set()
     # Contour par contour, et non le cadre du pays entier : celui des Fidji
     # ou de la Russie, à cheval sur le 180e méridien, ferait le tour du monde.
     for anneau in (a for p in pays for a in p["anneaux"]):
         x0, x1 = min(x for x, _ in anneau), max(x for x, _ in anneau)
         y0, y1 = min(y for _, y in anneau), max(y for _, y in anneau)
-        P = PAS_TELECHARGEMENT
         for i in range(int(math.floor(x0 / P)), int(math.floor(x1 / P)) + 1):
             for j in range(int(math.floor(y0 / P)), int(math.floor(y1 / P)) + 1):
                 if j * P < -60:      # l'Antarctique
@@ -226,25 +230,30 @@ def carres_a_demander(pays):
     return sorted(carres)
 
 
-def nom_du_carre(sud, ouest, taille):
-    return f"c_{sud:g}_{ouest:g}_{taille:g}.json"
+def nom_du_carre(sud, ouest, taille, famille="c"):
+    return f"{famille}_{sud:g}_{ouest:g}_{taille:g}.json"
 
 
-def un_carre(sud, ouest, taille):
+def un_carre(sud, ouest, taille, famille="c"):
     """Les autoroutes d'un carré, depuis le cache ou depuis Overpass.
 
     Rangées sous une forme réduite : [id, état, sens unique, ref, nom,
     [lon, lat, lon, lat…] en cent-millièmes de degré]."""
-    chemin = os.path.join(CACHE, nom_du_carre(sud, ouest, taille))
+    chemin = os.path.join(CACHE, nom_du_carre(sud, ouest, taille, famille))
     if os.path.exists(chemin) and "--neuf" not in sys.argv:
         with open(chemin, encoding="utf-8") as f:
             return json.load(f)
     nord, est = sud + taille, ouest + taille
     cadre = f"({sud},{ouest},{nord},{est})"
-    requete = ("[out:json][timeout:900][maxsize:2000000000];("
-               f'way["highway"="motorway"]{cadre};'
-               f'way["highway"="construction"]["construction"="motorway"]{cadre};'
-               ");out tags geom qt;")
+    if famille == "p":
+        requete = ("[out:json][timeout:900][maxsize:2000000000];"
+                   f'way["highway"="proposed"]["proposed"="motorway"]{cadre};'
+                   "out tags geom qt;")
+    else:
+        requete = ("[out:json][timeout:900][maxsize:2000000000];("
+                   f'way["highway"="motorway"]{cadre};'
+                   f'way["highway"="construction"]["construction"="motorway"]{cadre};'
+                   ");out tags geom qt;")
     try:
         d = demander_overpass(requete)
     except Exception as e:
@@ -255,8 +264,8 @@ def un_carre(sud, ouest, taille):
         tout, morceaux = [], []
         for ds in (0, moitie):
             for do in (0, moitie):
-                tout += un_carre(sud + ds, ouest + do, moitie)
-                morceaux.append(os.path.join(CACHE, nom_du_carre(sud + ds, ouest + do, moitie)))
+                tout += un_carre(sud + ds, ouest + do, moitie, famille)
+                morceaux.append(os.path.join(CACHE, nom_du_carre(sud + ds, ouest + do, moitie, famille)))
         # Les quatre morceaux réunis sous le nom du grand carré, pour ne pas
         # le redemander la prochaine fois.
         with open(chemin, "w", encoding="utf-8") as f:
@@ -271,8 +280,8 @@ def un_carre(sud, ouest, taille):
         if len(geo) < 2:
             continue
         tags = e.get("tags", {})
-        if tags.get("highway") == "construction":
-            etat = CHANTIER
+        if tags.get("highway") in ("construction", "proposed"):
+            etat = CHANTIER if tags.get("highway") == "construction" else PROJET
             sens_unique = 1 if tags.get("oneway") in ("yes", "-1", "1", "true") else 0
         else:
             peage = tags.get("toll") == "yes" or tags.get("toll:motorcar") == "yes"
@@ -291,14 +300,16 @@ def un_carre(sud, ouest, taille):
     return reduit
 
 
-def tout_telecharger(pays):
-    carres = carres_a_demander(pays)
-    dit(f"{len(carres)} carrés de {PAS_TELECHARGEMENT}° à demander à OpenStreetMap")
+def tout_telecharger(pays, famille="c"):
+    taille = PAS_PROJETS if famille == "p" else PAS_TELECHARGEMENT
+    carres = carres_a_demander(pays, taille)
+    quoi = "autoroutes projetées" if famille == "p" else "autoroutes"
+    dit(f"{len(carres)} carrés de {taille}° à demander à OpenStreetMap ({quoi})")
     troncons = {}
     for n, (sud, ouest) in enumerate(carres, 1):
-        deja = os.path.exists(os.path.join(CACHE, nom_du_carre(sud, ouest, PAS_TELECHARGEMENT)))
+        deja = os.path.exists(os.path.join(CACHE, nom_du_carre(sud, ouest, taille, famille)))
         t0 = time.time()
-        liste = un_carre(sud, ouest, PAS_TELECHARGEMENT)
+        liste = un_carre(sud, ouest, taille, famille)
         for w in liste:
             troncons[w[0]] = w
         if not deja:
@@ -338,9 +349,11 @@ def mesurer(troncons, pays, pop):
         if not iso:
             continue
         km = longueur(c) * (0.5 if sens_unique else 1)
-        p = chiffres.setdefault(iso, {"km": 0, "kmp": 0, "kmc": 0})
+        p = chiffres.setdefault(iso, {"km": 0, "kmp": 0, "kmc": 0, "kmj": 0})
         if etat == CHANTIER:
             p["kmc"] += km
+        elif etat == PROJET:
+            p["kmj"] += km
         else:
             p["km"] += km
             if etat == PEAGE:
@@ -348,7 +361,8 @@ def mesurer(troncons, pays, pop):
     liste = []
     for iso, p in chiffres.items():
         km, kmp, kmc = round(p["km"]), round(p["kmp"]), round(p["kmc"])
-        if km < 1 and kmc < 1:
+        kmj = round(p["kmj"])
+        if km < 1 and kmc < 1 and kmj < 1:
             continue
         ligne = {"iso": iso, "km": km}
         if kmp:
@@ -356,6 +370,8 @@ def mesurer(troncons, pays, pop):
             ligne["pp"] = round(100 * p["kmp"] / p["km"]) if p["km"] else 0
         if kmc:
             ligne["kmc"] = kmc
+        if kmj:
+            ligne["kmj"] = kmj
         if pop.get(iso) and km:
             # Kilomètres par million d'habitants, une décimale sous 10.
             v = p["km"] / pop[iso]
@@ -445,7 +461,7 @@ def apercu(troncons):
     # Pour chaque arête entre deux cases, l'état qui l'emporte : une
     # autoroute ouverte passe avant un chantier, le péage avant le gratuit
     # (un péage se voit mieux qu'une barrière ouverte quelques cases).
-    priorite = {CHANTIER: 0, GRATUIT: 1, PEAGE: 2}
+    priorite = {PROJET: -1, CHANTIER: 0, GRATUIT: 1, PEAGE: 2}
     aretes = {}
     # Chaque case retient aussi la position MOYENNE des points de route qui y
     # tombent : le trait passera par là, et non par le centre de la case.
@@ -532,6 +548,9 @@ def main():
     pays = charger_pays()
     troncons = tout_telecharger(pays)
     dit(f"{len(troncons)} tronçons d'autoroute dans le monde")
+    projets = tout_telecharger(pays, "p")
+    dit(f"{len(projets)} tronçons d'autoroute projetée")
+    troncons += projets
     if "--telecharger" in sys.argv:
         return
     os.makedirs(SORTIE, exist_ok=True)

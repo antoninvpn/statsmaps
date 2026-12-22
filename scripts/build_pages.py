@@ -122,9 +122,9 @@ LANGUES_DE = {
 CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes", "autoroutes"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes"}
-# La carte des autoroutes GARDE sa légende : ses trois couleurs (gratuit,
-# péage, chantier) ne se devinent pas (22/12/2026).
+SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes", "autoroutes"}
+# La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
+# sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
 # Les cartes qui ne colorient pas des pays et ont donc leur propre moteur.
 # La carte des métros dessine des lignes sur des villes : ni curseur des

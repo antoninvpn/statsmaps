@@ -243,6 +243,9 @@ window.StatsMapsTextes = {
     autoroutes_leg_gratuite: "Autoroute gratuite",
     autoroutes_leg_peage: "Autoroute à péage",
     autoroutes_leg_chantier: "Autoroute en construction",
+    autoroutes_leg_projet: "Autoroute projetée",
+    autoroutes_projetee: "projetée",
+    autoroutes_en_projet: "en projet",
     autoroutes_leg_zoom: "Zoome pour voir le tracé exact. Clique sur une autoroute pour son numéro.",
     autoroutes_source: 'Autoroutes : <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (highway=motorway, sans les bretelles ; les deux chaussées comptées une fois), au {date} · Habitants : FMI · Photos satellite et noms des lieux : Esri',
 
@@ -527,6 +530,9 @@ window.StatsMapsTextes = {
     autoroutes_leg_gratuite: "Toll-free motorway",
     autoroutes_leg_peage: "Toll motorway",
     autoroutes_leg_chantier: "Motorway under construction",
+    autoroutes_leg_projet: "Planned motorway",
+    autoroutes_projetee: "planned",
+    autoroutes_en_projet: "planned",
     autoroutes_leg_zoom: "Zoom in to see the exact route. Click a motorway to see its number.",
     autoroutes_source: 'Motorways: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (highway=motorway, without slip roads; both carriageways counted once), as of {date} · Population: IMF · Satellite imagery and place names: Esri',
 

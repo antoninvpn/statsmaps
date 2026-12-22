@@ -2192,3 +2192,35 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   border-radius: 2px;
 }
 .bulle-autoroute__etat { color: var(--texte-tres-doux); font-size: 12px; }
+
+/* Les quatre cases à cocher de la carte des autoroutes, sous le titre du
+   panneau : gratuite, à péage, en construction, projetée. Elles servent
+   aussi de légende (Antonin, 22/12/2026). */
+.cases-autoroutes {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 8px 0 10px;
+}
+.cases-autoroutes__case {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--texte-doux);
+  cursor: pointer;
+  user-select: none;
+}
+.cases-autoroutes__case input {
+  margin: 0;
+  width: 15px;
+  height: 15px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.cases-autoroutes__trait {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 4px;
+  border-radius: 2px;
+}

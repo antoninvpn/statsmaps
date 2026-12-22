@@ -7,6 +7,7 @@
        VERT ...... gratuite
        JAUNE ..... à péage
        ROUGE ..... en construction (trait plein, choix d'Antonin)
+       ROSE ...... projetée (ajoutée le 22/12/2026)
 
    Comme metro.js, elle lit deux informations sur la balise <body> :
        data-langue="fr"                → dans quelle langue
@@ -44,8 +45,9 @@
   /* Les trois couleurs choisies par Antonin le 22/12/2026. */
   /* Chantiers en ROUGE plein (Antonin, 22/12/2026 : d'abord orange en
      pointillés, puis orange plein, puis rouge). */
-  var COULEURS = ["#22A84F", "#F5C400", "#E0302B"];   /* gratuit, péage, chantier */
-  var GRATUIT = 0, PEAGE = 1, CHANTIER = 2;
+  /* Projets en ROSE plein (Antonin, 22/12/2026). */
+  var COULEURS = ["#22A84F", "#F5C400", "#E0302B", "#E86FB0"];  /* gratuit, péage, chantier, projet */
+  var GRATUIT = 0, PEAGE = 1, CHANTIER = 2, PROJET = 3;
 
   /* À partir de ce zoom, l'aperçu cède la place aux vrais tracés. */
   var ZOOM_DETAIL = 7;
@@ -299,7 +301,8 @@
   }
 
   var COULEUR_SELON_ETAT = ["match", ["get", "s"],
-    PEAGE, COULEURS[PEAGE], CHANTIER, COULEURS[CHANTIER], COULEURS[GRATUIT]];
+    PEAGE, COULEURS[PEAGE], CHANTIER, COULEURS[CHANTIER], PROJET, COULEURS[PROJET],
+    COULEURS[GRATUIT]];
 
   /* Les couches du site, posées sur le fond. Rappelée à chaque changement de
      fond (satellite / plan), qui efface tout ce qui était posé dessus. */
@@ -342,58 +345,119 @@
     if (satellite) {
       carte.addLayer({
         id: "apercu-lisere", type: "line", source: "apercu",
+        filter: filtreDesEtats(TOUS_LES_ETATS),
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": "rgba(10, 14, 20, 0.55)", "line-width": epaisseur(2.2),
                  "line-opacity": disparition() },
       }, sousLesNoms);
       carte.addLayer({
         id: "detail-lisere", type: "line", source: "detail", minzoom: ZOOM_DETAIL - 0.6,
-        filter: ["!=", ["get", "s"], CHANTIER],
+        filter: filtreDesEtats(TOUS_LES_ETATS),
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": "rgba(10, 14, 20, 0.55)", "line-width": epaisseur(2),
                  "line-opacity": apparition() },
       }, sousLesNoms);
     }
 
-    /* Les chantiers d'abord, SOUS les autoroutes ouvertes. En trait plein
-       et non en pointillés (choix d'Antonin, 22/12/2026). */
+    /* Les projets et les chantiers d'abord (le chantier par-dessus le
+       projet), SOUS les autoroutes ouvertes : là où une autoroute est
+       prolongée, c'est celle qui roule qu'on veut voir en entier. Tout en
+       trait plein (choix d'Antonin, 22/12/2026). */
     carte.addLayer({
-      id: "apercu-chantiers", type: "line", source: "apercu",
-      filter: ["==", ["get", "s"], CHANTIER],
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: { "line-color": COULEURS[CHANTIER], "line-width": epaisseur(1.2),
+      id: "apercu-futur", type: "line", source: "apercu",
+      filter: filtreDesEtats(FUTURS),
+      layout: { "line-cap": "round", "line-join": "round", "line-sort-key": ["-", 0, ["get", "s"]] },
+      paint: { "line-color": COULEUR_SELON_ETAT, "line-width": epaisseur(1.1),
                "line-opacity": disparition() },
     }, sousLesNoms);
     carte.addLayer({
       id: "apercu", type: "line", source: "apercu",
-      filter: ["!=", ["get", "s"], CHANTIER],
+      filter: filtreDesEtats(OUVERTS),
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": COULEUR_SELON_ETAT, "line-width": epaisseur(),
                "line-opacity": disparition() },
     }, sousLesNoms);
     carte.addLayer({
-      id: "detail-chantiers", type: "line", source: "detail", minzoom: ZOOM_DETAIL - 0.6,
-      filter: ["==", ["get", "s"], CHANTIER],
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: { "line-color": COULEURS[CHANTIER], "line-width": epaisseur(1.1),
+      id: "detail-futur", type: "line", source: "detail", minzoom: ZOOM_DETAIL - 0.6,
+      filter: filtreDesEtats(FUTURS),
+      layout: { "line-cap": "round", "line-join": "round", "line-sort-key": ["-", 0, ["get", "s"]] },
+      paint: { "line-color": COULEUR_SELON_ETAT, "line-width": epaisseur(1.05),
                "line-opacity": apparition() },
     }, sousLesNoms);
     carte.addLayer({
       id: "detail", type: "line", source: "detail", minzoom: ZOOM_DETAIL - 0.6,
-      filter: ["!=", ["get", "s"], CHANTIER],
+      filter: filtreDesEtats(OUVERTS),
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": COULEUR_SELON_ETAT, "line-width": epaisseur(),
                "line-opacity": apparition() },
     }, sousLesNoms);
-    /* Une bande invisible et large, pour toucher une autoroute du doigt. */
+    /* Une bande invisible et large, pour toucher une autoroute du doigt
+       (seulement celles qui sont cochées). */
     carte.addLayer({
       id: "detail-clic", type: "line", source: "detail", minzoom: ZOOM_CLIC,
+      filter: filtreDesEtats(TOUS_LES_ETATS),
       paint: { "line-color": "#000", "line-opacity": 0, "line-width": 14 },
     });
 
     if (window.StatsMapsFrontieres && fondActuel) {
-      window.StatsMapsFrontieres.poser(carte, "apercu-chantiers");
+      window.StatsMapsFrontieres.poser(carte, "apercu-futur");
     }
+  }
+
+  /* --- Les cases à cocher ---------------------------------------------------
+
+     Quatre cases dans le panneau de gauche, une par état, qui servent aussi
+     de légende (demande d'Antonin, 22/12/2026 : la légende de droite est
+     retirée). Décocher une case efface ces autoroutes de la carte. */
+  var OUVERTS = [GRATUIT, PEAGE];
+  var FUTURS = [CHANTIER, PROJET];
+  var TOUS_LES_ETATS = [GRATUIT, PEAGE, CHANTIER, PROJET];
+  var coches = {};
+  TOUS_LES_ETATS.forEach(function (e) { coches[e] = true; });
+
+  function filtreDesEtats(groupe) {
+    var gardes = groupe.filter(function (e) { return coches[e]; });
+    return ["in", ["get", "s"], ["literal", gardes]];
+  }
+
+  function appliquerLesCoches() {
+    if (!carte) return;
+    [["apercu-lisere", TOUS_LES_ETATS], ["detail-lisere", TOUS_LES_ETATS],
+     ["apercu-futur", FUTURS], ["apercu", OUVERTS], ["detail-futur", FUTURS],
+     ["detail", OUVERTS], ["detail-clic", TOUS_LES_ETATS]].forEach(function (c) {
+      if (carte.getLayer(c[0])) carte.setFilter(c[0], filtreDesEtats(c[1]));
+    });
+    if (bulle) { bulle.remove(); bulle = null; }
+  }
+
+  function fabriquerCases() {
+    var boite = document.createElement("div");
+    boite.className = "cases-autoroutes";
+    boite.setAttribute("role", "group");
+    boite.setAttribute("aria-label", t("legende"));
+    var libelles = ["autoroutes_leg_gratuite", "autoroutes_leg_peage",
+                    "autoroutes_leg_chantier", "autoroutes_leg_projet"];
+    TOUS_LES_ETATS.forEach(function (e) {
+      var l = document.createElement("label");
+      l.className = "cases-autoroutes__case";
+      var c = document.createElement("input");
+      c.type = "checkbox";
+      c.checked = coches[e];
+      c.addEventListener("change", function () {
+        coches[e] = c.checked;
+        appliquerLesCoches();
+      });
+      var trait = document.createElement("span");
+      trait.className = "cases-autoroutes__trait";
+      trait.style.background = COULEURS[e];
+      var texte = document.createElement("span");
+      texte.textContent = t(libelles[e]);
+      l.appendChild(c);
+      l.appendChild(trait);
+      l.appendChild(texte);
+      boite.appendChild(l);
+    });
+    panneau.soustitre.parentNode.insertBefore(boite, panneau.soustitre.nextSibling);
   }
 
   /* --- 4. Les tracés ------------------------------------------------------- */
@@ -520,7 +584,8 @@
   function ouvrirBulle(p, ou) {
     if (bulle) bulle.remove();
     var etat = Number(p.s);
-    var mots = [t("autoroutes_gratuite"), t("autoroutes_a_peage"), t("autoroutes_en_construction")];
+    var mots = [t("autoroutes_gratuite"), t("autoroutes_a_peage"), t("autoroutes_en_construction"),
+                t("autoroutes_projetee")];
     var ref = p.r ? String(p.r).split(";").join(" · ") : t("autoroutes_une_autoroute");
     bulle = new maplibregl.Popup({ closeButton: false, offset: 8, maxWidth: "240px" })
       .setLngLat(ou)
@@ -662,6 +727,9 @@
     if (p.kmc) {
       h.push(chiffre(formater(p.kmc) + " km", t("autoroutes_en_construction"), COULEURS[CHANTIER]));
     }
+    if (p.kmj) {
+      h.push(chiffre(formater(p.kmj) + " km", t("autoroutes_en_projet"), "#d4569b"));
+    }
     h.push("</div>");
 
     /* Les phrases : la part gratuite et à péage en kilomètres, et le rang
@@ -756,6 +824,7 @@
           new Intl.DateTimeFormat(langue, { day: "numeric", month: "long", year: "numeric" })
             .format(new Date(monde.maj + "T12:00:00")));
 
+        fabriquerCases();
         fabriquerOnglets();
         dessinerClassement();
         brancherTiroir();
