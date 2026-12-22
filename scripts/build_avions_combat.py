@@ -781,6 +781,21 @@ AVIONS = {
             ("J-35 (marine)", 4, 4),
         ],
     },
+    # Taïwan. Lu le 22/12/2026 dans « List of equipment of the Republic of
+    # China Air Force » (la page de l'armée de l'air n'a que l'organigramme).
+    # Partie « Fighter aircraft », biplaces de conversion compris, comme
+    # ailleurs. À venir : 54 F-16C Block 70 « on order » et 9 F-16D
+    # « additional ». Aucun retrait écrit.
+    "TWN": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Air_Force",
+        "avions": [
+            ("F-CK-1C/D Ching-kuo", 103 + 26, 103 + 26),
+            ("Mirage 2000-5EI/DI", 43 + 9, 43 + 9),
+            ("F-16A/B Block 72", 111 + 27, 111 + 27),
+            ("F-16C Block 70", 5, 5 + 54),
+            ("F-16D Block 70", 1, 1 + 9),
+        ],
+    },
 }
 
 
