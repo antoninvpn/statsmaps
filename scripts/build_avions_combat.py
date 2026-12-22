@@ -819,6 +819,15 @@ AVIONS = {
             ("F-7PG", 53, 0),
         ],
     },
+    # Slovénie. Lue le 22/12/2026. Les 9 PC-9M Hudournik (turbopropulseurs
+    # d'école armés) sont rangés dans « Combat aircraft », comme « light
+    # attack aircraft » : comptés, comme les Super Tucano.
+    "SVN": {
+        "source": "https://en.wikipedia.org/wiki/Slovenian_Air_Force_and_Air_Defence",
+        "avions": [
+            ("PC-9M Hudournik", 9, 9),
+        ],
+    },
 }
 
 
