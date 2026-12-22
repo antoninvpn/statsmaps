@@ -100,6 +100,20 @@ PAS_PROJETS = 30
 
 RATTACHES = {"HKG": "CHN", "MAC": "CHN"}
 
+# Monaco n'a pas d'autoroute : l'A8 et le tunnel de l'A500 passent juste
+# au-dessus, en France, mais le contour simplifié de Monaco dans pays.json
+# déborde sur eux (remarque d'Antonin, 22/12/2026).
+# Même chose pour le Liechtenstein : ses 16 km étaient l'A13 suisse, qui
+# longe le Rhin côté suisse (remarque d'Antonin, 22/12/2026).
+PAYS_RENDUS = {"MCO": "FRA", "LIE": "CHE"}
+
+# Les tronçons qu'OpenStreetMap classe « motorway » par erreur, écartés à
+# la main (numéro de « way » OSM). À revoir à chaque mise à jour.
+TRONCONS_ECARTES = {
+    1595225917,  # « Communirt By Pass Road », Sierra Leone : une route
+                 # ordinaire ; le pays n'a pas d'autoroute (22/12/2026)
+}
+
 
 # --- Petits outils --------------------------------------------------------
 
@@ -345,7 +359,7 @@ def mesurer(troncons, pays, pop):
         cle = (round(lon, 2), round(lat, 2))
         if cle not in memo:
             memo[cle] = pays_du_point(lon, lat, pays)
-        iso = memo[cle]
+        iso = PAYS_RENDUS.get(memo[cle], memo[cle])
         if not iso:
             continue
         km = longueur(c) * (0.5 if sens_unique else 1)
@@ -555,6 +569,7 @@ def main():
     projets = tout_telecharger(pays, "p")
     dit(f"{len(projets)} tronçons d'autoroute projetée")
     troncons += projets
+    troncons = [w for w in troncons if w[0] not in TRONCONS_ECARTES]
     if "--telecharger" in sys.argv:
         return
     os.makedirs(SORTIE, exist_ok=True)
