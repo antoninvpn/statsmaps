@@ -337,6 +337,58 @@ AVIONS = {
             ("F-35A", 0, 20),
         ],
     },
+    # Roumanie. Lu le 22/12/2026. F-16 : « 64 / 67 », soit 64 en service sur
+    # 67, les 3 derniers (venus de Norvège) restant à livrer. Les MiG-21 sont
+    # retirés depuis 2023.
+    # À venir : les 3 F-16 et 32 F-35A commandés.
+    "ROU": {
+        "source": "https://en.wikipedia.org/wiki/Romanian_Air_Force",
+        "avions": [
+            ("F-16AM/BM", 64, 67),
+            ("F-35A", 0, 32),
+        ],
+    },
+    # Norvège. Lu le 22/12/2026. Les F-16 sont partis : il ne reste que les
+    # F-35A (52 achetés, tous livrés en avril 2025 ; 44 dans le tableau).
+    "NOR": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Norwegian_Air_Force",
+        "avions": [
+            ("F-35A", 44, 44),
+        ],
+    },
+    # Suède. Lu le 22/12/2026. Les 24 JAS 39A/B sont stockés (« 0 » en
+    # service) ; les biplaces JAS 39D sont rangés avec les avions d'école.
+    # À venir : 60 Gripen E commandés (9 livrés). Les 12 de plus sont
+    # seulement « planned » : non comptés. Les Gripen C/D restent après 2030.
+    "SWE": {
+        "source": "https://en.wikipedia.org/wiki/Swedish_Air_Force",
+        "avions": [
+            ("JAS 39C Gripen", 71, 71),
+            ("JAS 39E Gripen", 9, 60),
+        ],
+    },
+    # Finlande. Lu le 22/12/2026. Les F/A-18D biplaces sont rangés avec les
+    # avions d'école : non comptés.
+    # À venir : 64 F-35A en tout (12 livrés, 52 commandés), achetés pour
+    # remplacer les Hornet à la fin des années 2020.
+    "FIN": {
+        "source": "https://en.wikipedia.org/wiki/Finnish_Air_Force",
+        "avions": [
+            ("F/A-18C Hornet", 53, 0),
+            ("F-35A", 12, 64),
+        ],
+    },
+    # Danemark. Lu le 22/12/2026. Les F-16 ont été retirés le 18 janvier 2026
+    # (ceux qui restaient sont partis en Argentine et en Ukraine).
+    # F-35A : « 21+6 trainers », les 6 servant à l'entraînement aux
+    # États-Unis restent des F-35A : comptés.
+    # À venir : 16 F-35A commandés en 2026.
+    "DNK": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Danish_Air_Force",
+        "avions": [
+            ("F-35A", 27, 27 + 16),
+        ],
+    },
 }
 
 
