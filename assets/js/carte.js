@@ -218,6 +218,10 @@
       tranches: [10, 50, 100, 200, 500, 1000],
       clair: PALETTE_CLAIR,
       sombre: PALETTE_SOMBRE,
+      /* Zéro avion de combat (Cuba, Moldavie) : en NOIR, comme sur l'ancienne
+         carte Google My Maps d'Antonin (choix du 22/12/2026). Sans cela, un
+         pays sans aucun avion avait le même rouge que le Mexique et ses 3 F-5. */
+      zero: "#000000",
     },
 
     /* La population n'a ni « bon » ni « mauvais » côté : personne ne dira
@@ -409,6 +413,7 @@
 
   /* La couleur d'un pays, utilisée pour le liseré coloré du classement. */
   function couleurDeLaValeur(valeur) {
+    if (reglages.zero && valeur === 0) return reglages.zero;
     var couleurs = couleursActuelles();
     var pour_couleur = valeurDeCouleur(valeur);
     var index = 0;
@@ -622,6 +627,15 @@
     var etapes = ["step", ["to-number", ["feature-state", "valeur"], 0], couleurs[0]];
     for (var i = 0; i < tranches.length; i++) {
       etapes.push(tranches[i], couleurs[i + 1]);
+    }
+    /* Une couleur à part pour la valeur zéro (voir "zero" dans CARTES). En
+       comparaison, l'écart reprend la main : on ne l'applique pas. */
+    if (reglages.zero && !comparaisonPossible()) {
+      etapes = [
+        "case",
+        ["==", ["to-number", ["feature-state", "valeur"], -1], 0], reglages.zero,
+        etapes,
+      ];
     }
     return [
       "case",
@@ -1515,6 +1529,10 @@
       '<div class="legende__barre">' + cases + "</div>" +
       '<div class="legende__valeurs nombre"><span></span>' + reperes + "<span></span></div>" +
       '<div class="legende__nd"><i></i>' + t("non_disponible") + "</div>" +
+      (reglages.zero && !comparaison && donneesBase && donneesBase.legende_zero
+        ? '<div class="legende__nd"><i style="background:' + reglages.zero + ';box-shadow:inset 0 0 0 1px var(--texte-tres-doux)"></i>' +
+          echapper(donneesBase.legende_zero[langue] || donneesBase.legende_zero.fr) + "</div>"
+        : "") +
       (donneesBase && donneesBase.note_futur && !comparaison
         ? '<div class="legende__unite" style="margin-top:8px">' +
           echapper(donneesBase.note_futur[langue] || donneesBase.note_futur.fr) + "</div>"

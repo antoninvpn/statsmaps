@@ -323,6 +323,9 @@ def main():
                    "en": "Wikipedia, from Flight Global (World Air Forces 2026)"},
         "source_url": "https://www.flightglobal.com/defence/world-air-forces",
         "valeurs": dict(sorted(valeurs.items())),
+        # La ligne de la légende pour les pays à zéro, coloriés en noir
+        # ("zero" dans assets/js/carte.js).
+        "legende_zero": {"fr": "Aucun avion de combat", "en": "No combat aircraft"},
         # Le chiffre entre parenthèses, et la phrase qui l'explique (légende).
         "futur": futur,
         "note_futur": {
