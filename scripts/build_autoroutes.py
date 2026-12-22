@@ -16,7 +16,7 @@ Aucune installation nécessaire (bibliothèque standard de Python uniquement).
     (A6, Autobahn, Interstate…) et RIEN d'autre : ni les bretelles
     (motorway_link), ni les voies express à 2×2 voies (trunk), dont la
     définition change d'un pays à l'autre.
-  · Trois couleurs sur la carte : VERT gratuit, JAUNE à péage, ORANGE en
+  · Trois couleurs sur la carte : VERT gratuit, JAUNE à péage, ROUGE en
     construction (highway=construction + construction=motorway).
   · Quatre façons de classer les pays : km, km par million d'habitants,
     part à péage, km en construction.

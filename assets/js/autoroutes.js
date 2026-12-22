@@ -6,7 +6,7 @@
    couleurs :
        VERT ...... gratuite
        JAUNE ..... à péage
-       ORANGE .... en construction (en pointillés)
+       ROUGE ..... en construction (trait plein, choix d'Antonin)
 
    Comme metro.js, elle lit deux informations sur la balise <body> :
        data-langue="fr"                → dans quelle langue
@@ -42,7 +42,9 @@
   /* --- 1. Réglages --------------------------------------------------------- */
 
   /* Les trois couleurs choisies par Antonin le 22/12/2026. */
-  var COULEURS = ["#22A84F", "#F5C400", "#E8833A"];   /* gratuit, péage, chantier */
+  /* Chantiers en ROUGE plein (Antonin, 22/12/2026 : d'abord orange en
+     pointillés, puis orange plein, puis rouge). */
+  var COULEURS = ["#22A84F", "#F5C400", "#E0302B"];   /* gratuit, péage, chantier */
   var GRATUIT = 0, PEAGE = 1, CHANTIER = 2;
 
   /* À partir de ce zoom, l'aperçu cède la place aux vrais tracés. */
@@ -353,13 +355,14 @@
       }, sousLesNoms);
     }
 
-    /* Les chantiers d'abord, en pointillés, SOUS les autoroutes ouvertes. */
+    /* Les chantiers d'abord, SOUS les autoroutes ouvertes. En trait plein
+       et non en pointillés (choix d'Antonin, 22/12/2026). */
     carte.addLayer({
       id: "apercu-chantiers", type: "line", source: "apercu",
       filter: ["==", ["get", "s"], CHANTIER],
-      layout: { "line-cap": "butt", "line-join": "round" },
+      layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": COULEURS[CHANTIER], "line-width": epaisseur(1.2),
-               "line-opacity": disparition(), "line-dasharray": [2, 1.5] },
+               "line-opacity": disparition() },
     }, sousLesNoms);
     carte.addLayer({
       id: "apercu", type: "line", source: "apercu",
@@ -371,9 +374,9 @@
     carte.addLayer({
       id: "detail-chantiers", type: "line", source: "detail", minzoom: ZOOM_DETAIL - 0.6,
       filter: ["==", ["get", "s"], CHANTIER],
-      layout: { "line-cap": "butt", "line-join": "round" },
+      layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": COULEURS[CHANTIER], "line-width": epaisseur(1.1),
-               "line-opacity": apparition(), "line-dasharray": [2, 1.5] },
+               "line-opacity": apparition() },
     }, sousLesNoms);
     carte.addLayer({
       id: "detail", type: "line", source: "detail", minzoom: ZOOM_DETAIL - 0.6,
@@ -657,9 +660,7 @@
     if (p.kmh) h.push(chiffre(valeur(p, "kmh"), t("autoroutes_par_million")));
     h.push(chiffre(formater(p.pp || 0) + " %", t("autoroutes_a_peage"), p.pp ? "#b8930a" : ""));
     if (p.kmc) {
-      h.push('<span class="fiche__chiffre est-chantier"><b class="nombre">' +
-        echapper(formater(p.kmc) + " km") + "</b><i>" +
-        echapper(t("autoroutes_en_construction")) + "</i></span>");
+      h.push(chiffre(formater(p.kmc) + " km", t("autoroutes_en_construction"), COULEURS[CHANTIER]));
     }
     h.push("</div>");
 
@@ -720,7 +721,7 @@
       '<div class="legende__titre">' + echapper(t("legende")) + "</div>" +
       ligne(COULEURS[GRATUIT], t("autoroutes_leg_gratuite")) +
       ligne(COULEURS[PEAGE], t("autoroutes_leg_peage")) +
-      ligne(COULEURS[CHANTIER], t("autoroutes_leg_chantier"), true) +
+      ligne(COULEURS[CHANTIER], t("autoroutes_leg_chantier")) +
       '<div class="legende__note">' + echapper(t("autoroutes_leg_zoom")) + "</div>";
   }
 
