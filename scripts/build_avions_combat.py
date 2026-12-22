@@ -796,6 +796,13 @@ AVIONS = {
             ("F-16D Block 70", 1, 1 + 9),
         ],
     },
+    # Nouvelle-Zélande. Lue le 22/12/2026. Aucun avion de combat depuis la
+    # dissolution de sa force aérienne de combat (Skyhawk) en 2001 : patrouille
+    # maritime, transport, hélicoptères et avions d'école seulement.
+    "NZL": {
+        "source": "https://en.wikipedia.org/wiki/Royal_New_Zealand_Air_Force",
+        "avions": [],
+    },
 }
 
 
