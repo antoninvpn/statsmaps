@@ -102,6 +102,11 @@
     ratio:  { tranches: [-60, -30, -10, 10, 30, 60], decimales: 0 },
     points: { tranches: [-4, -2, -0.5, 0.5, 2, 4],   decimales: 1 },
     annees: { tranches: [-10, -5, -1, 1, 5, 10],     decimales: 0 },
+    /* Un écart en NOMBRE de choses (avions de combat) : une simple
+       soustraction, « +120 avions ». Un pourcentage ne marche pas ici : un
+       pays qui n'a aucun avion (Estonie) ne pourrait servir de référence,
+       puisqu'on ne divise pas par zéro. L'unité vient de la carte (ecart_unite). */
+    nombre: { tranches: [-200, -50, -10, 10, 50, 200], decimales: 0 },
   };
 
   var CARTES = {
@@ -217,7 +222,10 @@
       /* Aruba, Porto Rico, Hong Kong et Macao avec leur État (Antonin,
          22/12/2026) : leur séparation ne vaut que pour les cartes du FMI. */
       rattacher: true,
-      ecart: "ratio",
+      /* Comparer en nombre d'avions et non en % : ainsi un pays à zéro
+         (Estonie, Cuba) peut lui aussi servir de référence (Antonin, 22/12). */
+      ecart: "nombre",
+      ecart_unite: { fr: "avions", en: "aircraft" },
       tranches: [10, 50, 100, 200, 500, 1000],
       clair: PALETTE_CLAIR,
       sombre: PALETTE_SOMBRE,
@@ -461,6 +469,12 @@
     return { tranches: reglages.ecart_tranches, decimales: base.decimales };
   }
 
+  /* « avions » / « aircraft » : l'unité d'un écart en nombre (voir ECARTS). */
+  function uniteDEcart() {
+    var u = reglages.ecart_unite || reglagesBase.ecart_unite || {};
+    return u[langue] || u.en || "";
+  }
+
   /* L'écart entre un pays et la référence, dans l'unité de la carte.
      Renvoie null quand le calcul n'a pas de sens : pays sans chiffre cette
      année-là, ou référence à zéro (on ne divise pas par zéro). */
@@ -527,6 +541,7 @@
 
     if (mesure === "ratio") return signe + texte + " %";
     if (mesure === "points") return signe + texte + " " + t("unite_points");
+    if (mesure === "nombre") return signe + texte + " " + uniteDEcart();
     return signe + motAnnees(Math.abs(ecart));
   }
 
@@ -1473,7 +1488,8 @@
       titre = t("ecart_titre");
       unite =
         reglages.ecart === "ratio" ? "%" :
-        reglages.ecart === "points" ? t("unite_points") : t("unite_annees");
+        reglages.ecart === "points" ? t("unite_points") :
+        reglages.ecart === "nombre" ? uniteDEcart() : t("unite_annees");
 
       /* Les seuils de l'écart s'écrivent avec leur signe : c'est lui qui dit
          de quel côté de la référence on se trouve. */
