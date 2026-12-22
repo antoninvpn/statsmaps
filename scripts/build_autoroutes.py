@@ -85,6 +85,10 @@ TOLERANCE_DETAIL = 1.2e-4  # en degrés, ~13 m
 # tombent alors dans les mêmes cases et ne font plus qu'un trait, et le
 # fichier reste léger. À l'écran, 2 km font moins d'un pixel jusqu'au zoom 6.
 GRILLE_APERCU = 0.02
+# Les points de l'aperçu sont écrits au millième de degré (~100 m), et les
+# lignes droites allégées à ~250 m près.
+UNITE_APERCU = 0.001
+TOLERANCE_APERCU = 0.0025
 
 # Les trois états d'un tronçon, dans les fichiers produits.
 GRATUIT, PEAGE, CHANTIER = 0, 1, 2
@@ -443,10 +447,23 @@ def apercu(troncons):
     # (un péage se voit mieux qu'une barrière ouverte quelques cases).
     priorite = {CHANTIER: 0, GRATUIT: 1, PEAGE: 2}
     aretes = {}
+    # Chaque case retient aussi la position MOYENNE des points de route qui y
+    # tombent : le trait passera par là, et non par le centre de la case.
+    # Sans cela, une autoroute en biais dessinait des marches d'escalier
+    # (remarque d'Antonin, 22/12/2026).
+    sommes = {}
     for _, etat, _, _, _, c in troncons:
         cases = []
         for i in range(0, len(c), 2):
-            k = (round(c[i] / 1e5 / g), round(c[i + 1] / 1e5 / g))
+            x, y = c[i] / 1e5, c[i + 1] / 1e5
+            k = (round(x / g), round(y / g))
+            m = sommes.get(k)
+            if m is None:
+                sommes[k] = [x, y, 1]
+            else:
+                m[0] += x
+                m[1] += y
+                m[2] += 1
             if not cases or cases[-1] != k:
                 cases.append(k)
         for a, b in zip(cases, cases[1:]):
@@ -486,13 +503,25 @@ def apercu(troncons):
                 traits.append((etat, marcher(case, v, etat)))
     lignes = []
     nb_points = 0
+    u = UNITE_APERCU
     for etat, trait in traits:
-        trait = simplifier(trait, 0.5)
-        nb_points += len(trait)
-        lignes.append([etat] + en_deltas(trait))
+        vrais = []
+        for k in trait:
+            sx, sy, n = sommes[k]
+            vrais.append((sx / n, sy / n))
+        vrais = simplifier(vrais, TOLERANCE_APERCU)
+        entiers = []
+        for x, y in vrais:
+            e = (round(x / u), round(y / u))
+            if not entiers or entiers[-1] != e:
+                entiers.append(e)
+        if len(entiers) < 2:
+            continue
+        nb_points += len(entiers)
+        lignes.append([etat] + en_deltas(entiers))
     chemin = os.path.join(SORTIE, "apercu.json")
     with open(chemin, "w", encoding="utf-8") as f:
-        json.dump({"g": g, "l": lignes}, f, separators=(",", ":"))
+        json.dump({"g": u, "l": lignes}, f, separators=(",", ":"))
     dit(f"  aperçu : {len(lignes)} traits, {nb_points} points, "
         f"{os.path.getsize(chemin) / 1e6:.1f} Mo")
 

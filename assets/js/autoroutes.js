@@ -322,15 +322,11 @@
         "line-opacity": ["interpolate", ["linear"], ["zoom"], 1, 0.9, 12, 0.75],
       } : { "line-color": couleurCSS("--contour-pays"), "line-width": 0.4 },
     });
-    /* Le pays choisi : un contour plus marqué. */
-    carte.addLayer({
-      id: "pays-choisi", type: "line", source: "pays",
-      filter: ["==", ["get", "iso"], paysChoisi || ""],
-      paint: {
-        "line-color": satellite ? "#ffffff" : couleurCSS("--accent") || "#2f6fde",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 1, 1.5, 6, 2.5, 12, 3.5],
-      },
-    });
+    /* Pas de contour épais autour du pays choisi : il était tiré des
+       contours SIMPLIFIÉS du site, et coupait les lacs et les vallées au
+       zoom d'un pays (remarque d'Antonin, 22/12/2026). Seules restent les
+       frontières, précises de près (frontieres-fines.js), comme sur la
+       carte des métros. */
 
     /* Sur une photo, les noms des lieux restent au-dessus des autoroutes. */
     var sousLesNoms;
@@ -623,12 +619,6 @@
     var p = chiffresParIso[iso];
     if (!p) return;
     paysChoisi = iso;
-    if (carte && carte.getLayer("pays-choisi")) {
-      carte.setFilter("pays-choisi", ["any",
-        ["==", ["get", "iso"], iso]].concat(Object.keys(RATTACHES).filter(function (r) {
-          return RATTACHES[r] === iso;
-        }).map(function (r) { return ["==", ["get", "iso"], r]; })));
-    }
     if (voler) volerVersPays(iso);
     dessinerFichePays(p);
     var boite = document.getElementById("panneau");
@@ -639,9 +629,6 @@
 
   function fermerPays() {
     paysChoisi = null;
-    if (carte && carte.getLayer("pays-choisi")) {
-      carte.setFilter("pays-choisi", ["==", ["get", "iso"], ""]);
-    }
     panneau.retour.hidden = true;
     panneau.titre.textContent = panneau.titreDeLaPage;
     panneau.recherche.hidden = false;
