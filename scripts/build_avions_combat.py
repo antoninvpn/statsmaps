@@ -271,6 +271,22 @@ AVIONS = {
             ("Su-30K", 12, 12),
         ],
     },
+    # France : armée de l'Air et de l'Espace ET aéronavale. Lu le 22/12/2026.
+    # La page « List of active military aircraft of the French Armed Forces »
+    # recopie les tableaux des articles de chaque armée : chiffres lus dans
+    # « French Air and Space Force » et « French Naval Aviation ».
+    # À venir : 42 Rafale de la tranche 5 commandés. Les Mirage 2000-5F
+    # partiront vers 2030, remplacés par ces Rafale. Les Mirage 2000D, tout
+    # juste modernisés, restent.
+    "FRA": {
+        "source": "https://en.wikipedia.org/wiki/French_Air_and_Space_Force",
+        "avions": [
+            ("Rafale B/C", 113, 113 + 42),
+            ("Mirage 2000-5F", 22, 0),
+            ("Mirage 2000D (dont 50 RMV)", 52, 52),
+            ("Rafale M (aéronavale)", 41, 41),
+        ],
+    },
 }
 
 
