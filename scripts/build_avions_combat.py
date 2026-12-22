@@ -803,6 +803,22 @@ AVIONS = {
         "source": "https://en.wikipedia.org/wiki/Royal_New_Zealand_Air_Force",
         "avions": [],
     },
+    # Pakistan. Lu le 22/12/2026. Colonne « In service » (pas « Total
+    # (acquired) »). À venir : 40 J-35AE, 16 J-10CE et 8 JF-17 Block 3
+    # commandés. Les Mirage III, Mirage 5 et F-7PG sont « phasing out » :
+    # retirés dans le chiffre futur.
+    "PAK": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_Pakistan_Air_Force_aircraft",
+        "avions": [
+            ("J-35AE", 0, 40),
+            ("J-10CE", 20, 20 + 16),
+            ("JF-17", 175, 175 + 8),
+            ("F-16A/B/C/D", 75, 75),
+            ("Mirage III", 49, 0),
+            ("Mirage 5", 37, 0),
+            ("F-7PG", 53, 0),
+        ],
+    },
 }
 
 
