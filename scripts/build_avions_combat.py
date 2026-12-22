@@ -688,6 +688,37 @@ AVIONS = {
         "source": "https://en.wikipedia.org/wiki/Lithuanian_Air_Force",
         "avions": [],
     },
+    # Suisse. Lu le 22/12/2026. Les F/A-18D biplaces sont rangés avec les
+    # avions d'école. À venir : 30 F-35A « to be received, replacing the
+    # F/A-18C/D » ; les F-5E « will be phased out in 2027 ».
+    "CHE": {
+        "source": "https://en.wikipedia.org/wiki/Swiss_Air_Force",
+        "avions": [
+            ("F-5E", 9, 0),
+            ("F/A-18C", 25, 0),
+            ("F-35A", 0, 30),
+        ],
+    },
+    # Hongrie. Lu le 22/12/2026. Le tableau donne 17 Gripen (un écrasé le
+    # 24/08/2026). L'organigramme parle encore de 12 C + 2 D + 4 C commandés :
+    # on suit le tableau, qui ne signale plus de commande.
+    "HUN": {
+        "source": "https://en.wikipedia.org/wiki/Hungarian_Air_Force",
+        "avions": [
+            ("JAS 39C/D Gripen", 17, 17),
+        ],
+    },
+    # Bulgarie. Lu le 22/12/2026. F-16 Block 70 : « 6/10 » et « 2/6 » (livrés
+    # sur commandés), donc 8 aujourd'hui et 16 plus tard. Les MiG-29 sont
+    # « being replaced by 16 F-16 » : retirés dans le chiffre futur.
+    "BGR": {
+        "source": "https://en.wikipedia.org/wiki/Bulgarian_Air_Force",
+        "avions": [
+            ("F-16C/D Block 70", 8, 16),
+            ("MiG-29", 12, 0),
+            ("Su-25K", 5, 5),
+        ],
+    },
 }
 
 
