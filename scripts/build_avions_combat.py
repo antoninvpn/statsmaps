@@ -446,6 +446,34 @@ AVIONS = {
             ("Rafale B F3-R", 2, 2),
         ],
     },
+    # Turquie. Lu le 22/12/2026 (« List of Turkish Air Force aircraft »).
+    # À venir : 40 F-16 Block 70 (contrat en cours fin 2026), 20 Eurofighter
+    # Tranche 4 et 20 KAAN Block 10 commandés. Les 24 Eurofighter Tranche 3A
+    # d'occasion sont seulement « planned », et les 6 F-35A restés stockés aux
+    # États-Unis (la Turquie a été exclue du programme) : non comptés.
+    "TUR": {
+        "source": "https://en.wikipedia.org/wiki/List_of_Turkish_Air_Force_aircraft",
+        "avions": [
+            ("F-16C/D Block 30TM", 34, 34),
+            ("F-16C/D Block 40 et 50", 172, 172),
+            ("F-16C/D Block 50+", 29, 29),
+            ("F-16C/D Block 70", 0, 40),
+            ("Eurofighter Tranche 4", 0, 20),
+            ("F-4E Terminator 2020", 30, 30),
+            ("KAAN Block 10", 0, 20),
+        ],
+    },
+    # Autriche. Lu le 22/12/2026. Le tableau annonce « Combat aircraft (15) ».
+    # À venir : 12 M-346F, avions de combat légers rangés par Wikipédia dans
+    # les avions de combat (même si le World Air Forces les classe parmi les
+    # avions d'école) : comptés.
+    "AUT": {
+        "source": "https://en.wikipedia.org/wiki/Austrian_Air_Force",
+        "avions": [
+            ("Eurofighter Tranche 1", 15, 15),
+            ("M-346F Block 20", 0, 12),
+        ],
+    },
 }
 
 
