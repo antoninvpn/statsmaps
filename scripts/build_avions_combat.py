@@ -754,6 +754,33 @@ AVIONS = {
             ("FA-50", 60, 60),
         ],
     },
+    # Chine : armée de l'air ET aviation navale. Lu le 22/12/2026 dans « List
+    # of active People's Liberation Army Air Force aircraft » (la page de
+    # l'armée de l'air y renvoie) et « People's Liberation Army Navy Air
+    # Force ». Fourchettes (J-11 « 440 - 450 », J-16 « 330-450 ») : le bas,
+    # comme ailleurs. « 57+ », « 50+ », « 4+ » : le nombre écrit.
+    # Bombardiers H-6 (219+) non comptés (carte à part).
+    # À venir : aucune commande chiffrée. Les J-8 sont « phasing out » :
+    # retirés. Pour les Su-27UBK et les JH-7, seuls les plus vieux partent
+    # (« older airframes slowly being phased out ») : gardés.
+    "CHN": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_People%27s_Liberation_Army_Air_Force_aircraft",
+        "avions": [
+            ("J-10A/S/B/C", 236 + 77 + 55 + 240, 236 + 77 + 55 + 240),
+            ("J-20A/S", 500, 500),
+            ("J-8F/H", 40, 0),
+            ("J-11/B/BS/BG", 440, 440),
+            ("J-16", 330, 330),
+            ("J-35A", 57, 57),
+            ("Su-27UBK", 32, 32),
+            ("Su-30MKK/MK2", 97, 97),
+            ("Su-35S", 24, 24),
+            ("JH-7A", 200, 200),
+            ("J-11B/BS (marine)", 50, 50),
+            ("J-15 / J-15T (marine)", 60 + 50, 60 + 50),
+            ("J-35 (marine)", 4, 4),
+        ],
+    },
 }
 
 
