@@ -256,12 +256,12 @@
      clés Michelin, étoiles, diamants… */
   var LABELS = ["lhw", "hha"];
   var labelsCoches = {};
-  function aUnLabelCoche(h) {
-    var coches = LABELS.filter(function (l) { return labelsCoches[l]; });
-    return !coches.length || (h.lab || []).some(function (l) { return labelsCoches[l]; });
+  function aLesLabelsCoches(h) {
+    /* Plusieurs labels cochés = les hôtels qui les ont TOUS (Antonin, 22/12/2026). */
+    return LABELS.every(function (l) { return !labelsCoches[l] || (h.lab || []).indexOf(l) >= 0; });
   }
   function montre(h) {
-    return !chainesCachees[h.m] && !categoriesCachees[categorieDe(h)] && aUnLabelCoche(h) && (voirChantiers || h.e !== "chantier");
+    return !chainesCachees[h.m] && !categoriesCachees[categorieDe(h)] && aLesLabelsCoches(h) && (voirChantiers || h.e !== "chantier");
   }
   var bulle = null;
   var geoFrontieres = null;
