@@ -1,0 +1,264 @@
+{
+ "source": "Demande d'Antonin (22/12/2026) : les hôtels de BD Hotels (Richard Born et Ira Drukier, New York). Positions OpenStreetMap, sites et e-mails officiels. Écartés : Blakely et Chambers (vendus en 2026). bdgrouphotels.com est une autre société (Mexique). Les Pod sont en Essentiel (Antonin) (« cat »).",
+ "hotels": [
+  {
+   "n": "The Bowery Hotel",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7260374,
+   "lon": -73.9914423,
+   "url": "https://theboweryhotel.com/",
+   "l": "bowery",
+   "mail": "reservations@bohonyc.com",
+   "a": 2007,
+   "p": [
+    [
+     "🇳🇿🇺🇸",
+     "Sean MacPherson"
+    ],
+    [
+     "🇺🇸",
+     "Eric Goode",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "BD Hotels",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "Richard Born"
+    ],
+    [
+     "🇺🇸",
+     "Ira Drukier",
+     null,
+     "et"
+    ]
+   ]
+  },
+  {
+   "n": "The Ludlow Hotel",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7218279,
+   "lon": -73.9871952,
+   "url": "https://ludlowhotel.com/",
+   "l": "ludlow",
+   "mail": "info@ludlowhotel.com",
+   "p": [
+    [
+     "🇳🇿🇺🇸",
+     "Sean MacPherson"
+    ],
+    [
+     "🇺🇸",
+     "BD Hotels",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "Richard Born"
+    ],
+    [
+     "🇺🇸",
+     "Ira Drukier",
+     null,
+     "et"
+    ]
+   ]
+  },
+  {
+   "n": "The Marlton Hotel",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7326372,
+   "lon": -73.9968132,
+   "url": "https://www.marltonhotel.com/",
+   "l": "marlton",
+   "mail": "reservations@marltonhotel.com",
+   "p": [
+    [
+     "🇳🇿🇺🇸",
+     "Sean MacPherson"
+    ],
+    [
+     "🇺🇸",
+     "BD Hotels",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "Richard Born"
+    ],
+    [
+     "🇺🇸",
+     "Ira Drukier",
+     null,
+     "et"
+    ]
+   ]
+  },
+  {
+   "n": "Hotel Chelsea",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7443742,
+   "lon": -73.9968175,
+   "url": "https://hotelchelsea.com/",
+   "l": "chelsea",
+   "p": [
+    [
+     "🇳🇿🇺🇸",
+     "Sean MacPherson"
+    ],
+    [
+     "🇺🇸",
+     "BD Hotels",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "Richard Born"
+    ],
+    [
+     "🇺🇸",
+     "Ira Drukier",
+     null,
+     "et"
+    ]
+   ]
+  },
+  {
+   "n": "The Maritime Hotel",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7424358,
+   "lon": -74.003867,
+   "url": "https://themaritimehotel.com/",
+   "l": "maritime",
+   "a": 2003,
+   "p": [
+    [
+     "🇳🇿🇺🇸",
+     "Sean MacPherson"
+    ],
+    [
+     "🇺🇸",
+     "Eric Goode",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "BD Hotels",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "Richard Born"
+    ],
+    [
+     "🇺🇸",
+     "Ira Drukier",
+     null,
+     "et"
+    ]
+   ]
+  },
+  {
+   "n": "The Mercer",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7249122,
+   "lon": -73.9986434,
+   "url": "https://mercerhotel.com/",
+   "l": "mercer",
+   "mail": "reservations@mercerhotel.com"
+  },
+  {
+   "n": "The Greenwich Hotel",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7198779,
+   "lon": -74.010019,
+   "url": "https://www.thegreenwichhotel.com/",
+   "l": "greenwich",
+   "mail": "reservations@thegreenwichhotel.com",
+   "a": 2008,
+   "p": [
+    [
+     "🇺🇸",
+     "Robert De Niro"
+    ],
+    [
+     "🇺🇸",
+     "BD Hotels",
+     null,
+     "et"
+    ],
+    [
+     "🇺🇸",
+     "Richard Born"
+    ],
+    [
+     "🇺🇸",
+     "Ira Drukier",
+     null,
+     "et"
+    ]
+   ]
+  },
+  {
+   "n": "Pod 39",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7494051,
+   "lon": -73.9765731,
+   "url": "https://www.thepodhotel.com/pod-39/",
+   "l": "pod",
+   "mail": "info@podhotel39.com",
+   "cat": "essentiel"
+  },
+  {
+   "n": "Pod 51",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7557125,
+   "lon": -73.9690916,
+   "url": "https://www.thepodhotel.com/pod-51/",
+   "l": "pod",
+   "mail": "info@podhotel51.com",
+   "a": 2007,
+   "cat": "essentiel"
+  },
+  {
+   "n": "Pod Times Square",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7584977,
+   "lon": -73.9932281,
+   "url": "https://www.thepodhotel.com/pod-times-square/",
+   "l": "pod",
+   "cat": "essentiel"
+  },
+  {
+   "n": "Pod Brooklyn",
+   "ville": "Brooklyn",
+   "pays": "USA",
+   "lat": 40.7152835,
+   "lon": -73.9588191,
+   "url": "https://www.thepodhotel.com/pod-brooklyn",
+   "l": "pod",
+   "mail": "reservations@podhotelbk.com",
+   "cat": "essentiel"
+  }
+ ]
+}
