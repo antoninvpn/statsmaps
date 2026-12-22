@@ -638,15 +638,22 @@
   /* Le chiffre d'un pays pour le critère choisi, tel qu'il s'écrit. */
   function valeur(p, clef) {
     var v = p[clef];
+    if (clef === "pp") return formater(v || 0) + " %";
     if (v === null || v === undefined || v === 0) return "—";
-    if (clef === "pp") return formater(v) + " %";
     if (clef === "kmh") return formater(v, v < 10 ? 1 : 0) + " km";
     return formater(v) + " km";
   }
 
+  /* Dans l'onglet Péage, TOUS les pays qui ont des autoroutes, même à 0 %
+     (la Belgique, l'Allemagne… : demande d'Antonin, 22/12/2026). À égalité,
+     le pays qui a le plus de kilomètres passe devant. */
   function paysClasses(clef) {
-    return monde.pays.filter(function (p) { return (p[clef] || 0) > 0; })
-      .sort(function (a, b) { return (b[clef] || 0) - (a[clef] || 0); });
+    var garder = clef === "pp"
+      ? function (p) { return (p.km || 0) > 0; }
+      : function (p) { return (p[clef] || 0) > 0; };
+    return monde.pays.filter(garder).sort(function (a, b) {
+      return (b[clef] || 0) - (a[clef] || 0) || (b.km || 0) - (a.km || 0);
+    });
   }
 
   function dessinerClassement() {
@@ -740,7 +747,7 @@
         .replace("{g}", formater(gratuit))
         .replace("{p}", formater(p.kmp || 0))) + "</p>");
     CRITERES.forEach(function (c) {
-      if (!p[c.clef]) return;
+      if (!p[c.clef] && !(c.clef === "pp" && p.km)) return;
       var classes = paysClasses(c.clef);
       var rang = classes.indexOf(p) + 1;
       if (rang <= 0) return;
