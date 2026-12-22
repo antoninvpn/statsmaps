@@ -409,6 +409,43 @@ AVIONS = {
             ("F-35A", 16, 34),
         ],
     },
+    # Slovaquie. Lu le 22/12/2026. Les MiG-29 sont retirés depuis 2022 (les
+    # autres tableaux de la page sont ceux des avions retirés).
+    # À venir : 4 F-16 Block 70 de plus (14 en tout).
+    "SVK": {
+        "source": "https://en.wikipedia.org/wiki/Slovak_Air_Force",
+        "avions": [
+            ("F-16C Block 70", 9, 9),
+            ("F-16D Block 70", 1, 5),
+        ],
+    },
+    # Tchéquie. Lu le 22/12/2026. Les L-159 sont des avions de combat légers,
+    # rangés dans les avions de combat : comptés.
+    # À venir : 24 F-35A, livrés de 2029 à 2035, choisis pour prendre la suite
+    # des Gripen loués à la Suède (« after lease of the JAS 39 ends »).
+    "CZE": {
+        "source": "https://en.wikipedia.org/wiki/Czech_Air_Force",
+        "avions": [
+            ("JAS 39C Gripen (loués)", 12, 0),
+            ("L-159A", 16, 16),
+            ("F-35A", 0, 24),
+        ],
+    },
+    # Albanie. Lu le 22/12/2026. « The Albanian Air Force has retired all of
+    # its fixed-wing aircraft » : seulement des hélicoptères.
+    "ALB": {
+        "source": "https://en.wikipedia.org/wiki/Albanian_Air_Force",
+        "avions": [],
+    },
+    # Croatie. Lu le 22/12/2026. Les MiG-21 sont partis : 12 Rafale achetés
+    # d'occasion à la France. Rien de plus commandé.
+    "HRV": {
+        "source": "https://en.wikipedia.org/wiki/Croatian_Air_Force",
+        "avions": [
+            ("Rafale C F3-R", 10, 10),
+            ("Rafale B F3-R", 2, 2),
+        ],
+    },
 }
 
 
