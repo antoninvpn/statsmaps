@@ -227,6 +227,50 @@ AVIONS = {
             ("F-35A", 0, 12),
         ],
     },
+    # Moldavie. Lu le 22/12/2026. Le tableau ne liste que des transports et
+    # des hélicoptères : ses derniers MiG-29 ont été vendus (aux États-Unis,
+    # au Yémen, à l'Érythrée). Aucun avion de combat.
+    "MDA": {
+        "source": "https://en.wikipedia.org/wiki/Moldovan_Air_Force",
+        "avions": [],
+    },
+    # Brésil : armée de l'air ET marine. Lu le 22/12/2026.
+    # Les 81 Super Tucano (A-29) sont des avions d'attaque légers
+    # (« COIN », contre-guérilla), rangés dans les avions de combat : comptés.
+    # À venir : « 39 on order » pour le Gripen, lu comme 39 DE PLUS que les 13
+    # livrés ; les F-5 et les AMX sont « being replaced by the JAS-39 Gripen ».
+    "BRA": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_Brazilian_military_aircraft",
+        "avions": [
+            ("Gripen F-39E/F", 13, 13 + 39),
+            ("F-5EM", 34, 0),
+            ("AMX A-1", 10, 0),
+            ("A-29 Super Tucano", 81, 81),
+            ("A-4KU Skyhawk (marine)", 3, 3),
+        ],
+    },
+    # Argentine. Lu le 22/12/2026. Les A-4AR ont été retirés en mai 2026 :
+    # il ne reste que les F-16 venus du Danemark. Les 11 Pampa III sont rangés
+    # dans les avions de combat mais leur type est « Training » : avions
+    # d'école, non comptés.
+    # À venir : 12 F-16 de plus (« 12 (+12 on order) »).
+    "ARG": {
+        "source": "https://en.wikipedia.org/wiki/Argentine_Air_Force",
+        "avions": [
+            ("F-16A/B MLU", 12, 24),
+        ],
+    },
+    # Angola. Lu le 22/12/2026. Les commandes de la page concernent des
+    # hélicoptères, des avions d'école et des drones : rien pour le combat.
+    "AGO": {
+        "source": "https://en.wikipedia.org/wiki/National_Air_Force_of_Angola",
+        "avions": [
+            ("EMB 314 Super Tucano", 6, 6),
+            ("MiG-23", 22, 22),
+            ("Su-22", 9, 9),
+            ("Su-30K", 12, 12),
+        ],
+    },
 }
 
 
