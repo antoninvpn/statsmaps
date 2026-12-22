@@ -164,7 +164,7 @@ CATEGORIES = [
     ("infrastructure", "🏗️", ["metro"]),
     # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
     # passent depuis Infrastructure.
-    # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly et Beauvais le 22/12/2026.
+    # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly, Beauvais et Nice le 22/12/2026.
     ("voyage", "🧳", ["hotels", "lignes-aeriennes"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     # Armée : ouverte le 22/12/2026 avec les avions de combat (Antonin).
@@ -427,8 +427,8 @@ LANGUES.append({
             "nav": "Lignes aériennes", "nav_court": "Lignes aériennes",
             "texte": "Les destinations de chaque aéroport, et les compagnies qui y vont.",
             "h1": "Carte des lignes aériennes",
-            "titre": "Carte des lignes aériennes — toutes les destinations de Paris-Charles de Gaulle (CDG), Paris-Orly (ORY) et Paris-Beauvais (BVA), et les compagnies qui y vont | StatsMaps",
-            "description": "La carte des lignes aériennes au départ de Paris-Charles de Gaulle (Roissy), de Paris-Orly et de Paris-Beauvais : chaque destination, les compagnies qui y vont avec leur logo et leur terminal, et les nouvelles lignes à venir. D’après les sites officiels de Paris Aéroport et de l’aéroport de Beauvais.",
+            "titre": "Carte des lignes aériennes — toutes les destinations de Paris (Charles de Gaulle, Orly, Beauvais) et de Nice, et les compagnies qui y vont | StatsMaps",
+            "description": "La carte des lignes aériennes au départ de Paris-Charles de Gaulle (Roissy), Paris-Orly, Paris-Beauvais et Nice Côte d’Azur : chaque destination, les compagnies qui y vont avec leur logo et leur terminal, et les nouvelles lignes à venir. D’après les sites officiels des aéroports.",
         },
         "metro": {
             "slug": "metro",
@@ -617,8 +617,8 @@ LANGUES.append({
             "nav": "Airline routes", "nav_court": "Airline routes",
             "texte": "Every airport’s destinations, and the airlines that fly there.",
             "h1": "Map of airline routes",
-            "titre": "Map of airline routes — every destination from Paris Charles de Gaulle (CDG), Paris Orly (ORY) and Paris Beauvais (BVA), and the airlines that fly there | StatsMaps",
-            "description": "A map of airline routes from Paris Charles de Gaulle (Roissy), Paris Orly and Paris Beauvais: every destination, the airlines that fly there with their logo and terminal, and new routes coming soon. Based on the official websites of Paris Aéroport and Beauvais airport.",
+            "titre": "Map of airline routes — every destination from Paris (Charles de Gaulle, Orly, Beauvais) and Nice, and the airlines that fly there | StatsMaps",
+            "description": "A map of airline routes from Paris Charles de Gaulle (Roissy), Paris Orly, Paris Beauvais and Nice Côte d’Azur: every destination, the airlines that fly there with their logo and terminal, and new routes coming soon. Based on the airports’ official websites.",
         },
         "hotels": {
             "slug": "hotels",

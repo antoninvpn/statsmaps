@@ -1,0 +1,1813 @@
+{
+ "date": "2026-12-22",
+ "source": "https://www.nice.aeroport.fr/vols/compagnies-aeriennes",
+ "note": "Le site de l'aéroport de Nice donne, pour chaque compagnie, son terminal et ses villes. Les villes à plusieurs aéroports (Londres, Paris, New York, Istanbul) sont réparties d'après Wikipédia et la page « Vol Nice-Londres » du site.",
+ "destinations": [
+  {
+   "iata": "ATH",
+   "nom": "Athènes",
+   "ville": "Athènes",
+   "iso2": "GR",
+   "fiche": "https://www.nice.aeroport.fr/grece/vol-nice-athenes",
+   "compagnies": [
+    {
+     "code": "A3",
+     "nom": "AEGEAN",
+     "terminal": "1"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "DUB",
+   "nom": "Dublin",
+   "ville": "Dublin",
+   "iso2": "IE",
+   "fiche": "https://www.nice.aeroport.fr/irlande/vol-nice-dublin",
+   "compagnies": [
+    {
+     "code": "EI",
+     "nom": "AER LINGUS",
+     "terminal": "2"
+    },
+    {
+     "code": "FR",
+     "nom": "RYANAIR",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "ORK",
+   "nom": "Cork",
+   "ville": "Cork",
+   "iso2": "IE",
+   "fiche": "https://www.nice.aeroport.fr/irlande/vol-nice-cork",
+   "compagnies": [
+    {
+     "code": "EI",
+     "nom": "AER LINGUS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "ALG",
+   "nom": "Alger",
+   "ville": "Alger",
+   "iso2": "DZ",
+   "fiche": "https://www.nice.aeroport.fr/algerie/vol-nice-alger",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "CZL",
+   "nom": "Constantine",
+   "ville": "Constantine",
+   "iso2": "DZ",
+   "fiche": "https://www.nice.aeroport.fr/algerie/vol-nice-constantine",
+   "compagnies": [
+    {
+     "code": "AH",
+     "nom": "AIR ALGERIE",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "VNO",
+   "nom": "Vilnius",
+   "ville": "Vilnius",
+   "iso2": "LT",
+   "fiche": "https://www.nice.aeroport.fr/lituanie/vol-nice-vilnius",
+   "compagnies": [
+    {
+     "code": "BT",
+     "nom": "AIR BALTIC",
+     "terminal": "1"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "RIX",
+   "nom": "Riga",
+   "ville": "Riga",
+   "iso2": "LV",
+   "fiche": "https://www.nice.aeroport.fr/lettonie/vol-nice-riga",
+   "compagnies": [
+    {
+     "code": "BT",
+     "nom": "AIR BALTIC",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "TLL",
+   "nom": "Tallinn",
+   "ville": "Tallinn",
+   "iso2": "EE",
+   "fiche": "https://www.nice.aeroport.fr/estonie/vol-nice-tallinn",
+   "compagnies": [
+    {
+     "code": "BT",
+     "nom": "AIR BALTIC",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "YUL",
+   "nom": "Montreal",
+   "ville": "Montreal",
+   "iso2": "CA",
+   "fiche": "https://www.nice.aeroport.fr/canada/vol-nice-montreal",
+   "compagnies": [
+    {
+     "code": "AC",
+     "nom": "AIR CANADA",
+     "terminal": "2"
+    },
+    {
+     "code": "TS",
+     "nom": "AIR TRANSAT",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "BIA",
+   "nom": "Bastia",
+   "ville": "Bastia",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-bastia",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "CLY",
+   "nom": "Calvi",
+   "ville": "Calvi",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-calvi",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "FSC",
+   "nom": "Figari",
+   "ville": "Figari",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-figari",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "AJA",
+   "nom": "Ajaccio",
+   "ville": "Ajaccio",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-ajaccio",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "FLR",
+   "nom": "Florence",
+   "ville": "Florence",
+   "iso2": "IT",
+   "fiche": "https://www.nice.aeroport.fr/italie/vol-nice-florence",
+   "compagnies": [
+    {
+     "code": "XK",
+     "nom": "AIR CORSICA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "CDG",
+   "nom": "Paris",
+   "ville": "Paris",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-paris",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "2"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BOD",
+   "nom": "Bordeaux",
+   "ville": "Bordeaux",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-bordeaux",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "2"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "LYS",
+   "nom": "Lyon",
+   "ville": "Lyon",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-lyon",
+   "compagnies": [
+    {
+     "code": "AF",
+     "nom": "AIR FRANCE",
+     "terminal": "2"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BEG",
+   "nom": "Belgrade",
+   "ville": "Belgrade",
+   "iso2": "RS",
+   "fiche": "https://www.nice.aeroport.fr/serbie/vol-nice-belgrade",
+   "compagnies": [
+    {
+     "code": "JU",
+     "nom": "AIR SERBIA",
+     "terminal": "2"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "PHL",
+   "nom": "Philadelphie",
+   "ville": "Philadelphie",
+   "iso2": "US",
+   "fiche": "https://www.nice.aeroport.fr/etats-unis/vol-nice-philadelphie",
+   "compagnies": [
+    {
+     "code": "AA",
+     "nom": "AMERICAN AIRLINES",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "VIE",
+   "nom": "Vienne",
+   "ville": "Vienne",
+   "iso2": "AT",
+   "fiche": "https://www.nice.aeroport.fr/autriche/vol-nice-vienne",
+   "compagnies": [
+    {
+     "code": "OS",
+     "nom": "AUSTRIAN AIRLINES",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "LHR",
+   "nom": "Londres",
+   "ville": "Londres",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-londres",
+   "compagnies": [
+    {
+     "code": "BA",
+     "nom": "BRITISH AIRWAYS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "LGW",
+   "nom": "Londres",
+   "ville": "Londres",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-londres",
+   "compagnies": [
+    {
+     "code": "BA",
+     "nom": "BRITISH AIRWAYS",
+     "terminal": "1"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "LCY",
+   "nom": "Londres",
+   "ville": "Londres",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-londres",
+   "compagnies": [
+    {
+     "code": "BA",
+     "nom": "BRITISH AIRWAYS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "STN",
+   "nom": "Londres",
+   "ville": "Londres",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-londres",
+   "compagnies": [
+    {
+     "code": "BA",
+     "nom": "BRITISH AIRWAYS",
+     "terminal": "1"
+    },
+    {
+     "code": "FR",
+     "nom": "RYANAIR",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "BRU",
+   "nom": "Bruxelles",
+   "ville": "Bruxelles",
+   "iso2": "BE",
+   "fiche": "https://www.nice.aeroport.fr/belgique/vol-nice-bruxelles",
+   "compagnies": [
+    {
+     "code": "SN",
+     "nom": "BRUSSELS AIRLINES",
+     "terminal": "1"
+    },
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BVE",
+   "nom": "Brive",
+   "ville": "Brive",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-brive",
+   "compagnies": [
+    {
+     "code": "CE",
+     "nom": "CHALAIR AVIATION",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "JFK",
+   "nom": "New York",
+   "ville": "New York",
+   "iso2": "US",
+   "fiche": "https://www.nice.aeroport.fr/etats-unis/vol-nice-new-york",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "ATL",
+   "nom": "Atlanta",
+   "ville": "Atlanta",
+   "iso2": "US",
+   "fiche": "https://www.nice.aeroport.fr/etats-unis/vol-nice-atlanta",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BOS",
+   "nom": "Boston",
+   "ville": "Boston",
+   "iso2": "US",
+   "fiche": "https://www.nice.aeroport.fr/etats-unis/vol-nice-boston",
+   "compagnies": [
+    {
+     "code": "DL",
+     "nom": "DELTA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "LTN",
+   "nom": "Londres",
+   "ville": "Londres",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-londres",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "AGP",
+   "nom": "Malaga",
+   "ville": "Malaga",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-malaga",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "IB",
+     "nom": "IBERIA",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "RVN",
+   "nom": "Rovaniemi",
+   "ville": "Rovaniemi",
+   "iso2": "FI",
+   "fiche": "https://www.nice.aeroport.fr/finlande/vol-nice-rovaniemi",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "PMI",
+   "nom": "Palma de Majorque",
+   "ville": "Palma de Majorque",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-palma-de-majorque",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "IB",
+     "nom": "IBERIA",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "AGA",
+   "nom": "Agadir",
+   "ville": "Agadir",
+   "iso2": "MA",
+   "fiche": "https://www.nice.aeroport.fr/maroc/vol-nice-agadir",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BRS",
+   "nom": "Bristol",
+   "ville": "Bristol",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-bristol",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "RAK",
+   "nom": "Marrakech",
+   "ville": "Marrakech",
+   "iso2": "MA",
+   "fiche": "https://www.nice.aeroport.fr/maroc/vol-nice-marrakech",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BIQ",
+   "nom": "Biarritz",
+   "ville": "Biarritz",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-biarritz",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "EDI",
+   "nom": "Edimbourg",
+   "ville": "Edimbourg",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-edimbourg",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "SXB",
+   "nom": "Strasbourg",
+   "ville": "Strasbourg",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-strasbourg",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "HRG",
+   "nom": "Hurghada",
+   "ville": "Hurghada",
+   "iso2": "EG",
+   "fiche": "https://www.nice.aeroport.fr/egypte/vol-nice-hurghada",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BHX",
+   "nom": "Birmingham",
+   "ville": "Birmingham",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-birmingham",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "TLS",
+   "nom": "Toulouse",
+   "ville": "Toulouse",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-toulouse",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "TFS",
+   "nom": "Tenerife",
+   "ville": "Tenerife",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-tenerife",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "MAD",
+   "nom": "Madrid",
+   "ville": "Madrid",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-madrid",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "IB",
+     "nom": "IBERIA",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "NTE",
+   "nom": "Nantes",
+   "ville": "Nantes",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-nantes",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "RNS",
+   "nom": "Rennes",
+   "ville": "Rennes",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-rennes",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "SPX",
+   "nom": "Le Caire",
+   "ville": "Le Caire",
+   "iso2": "EG",
+   "fiche": "https://www.nice.aeroport.fr/egypte/vol-nice-le-caire",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "PRG",
+   "nom": "Prague",
+   "ville": "Prague",
+   "iso2": "CZ",
+   "fiche": "https://www.nice.aeroport.fr/republique-tcheque/vol-nice-prague",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    },
+    {
+     "code": "QS",
+     "nom": "SMARTWINGS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "ORY",
+   "nom": "Paris",
+   "ville": "Paris",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-paris",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA FRANCE",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "CHQ",
+   "nom": "La Canée",
+   "ville": "La Canée",
+   "iso2": "GR",
+   "fiche": "https://www.nice.aeroport.fr/grece/vol-nice-la-canee",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "IBZ",
+   "nom": "Ibiza",
+   "ville": "Ibiza",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-ibiza",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "IB",
+     "nom": "IBERIA",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "BER",
+   "nom": "Berlin",
+   "ville": "Berlin",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-berlin",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "RBA",
+   "nom": "Rabat",
+   "ville": "Rabat",
+   "iso2": "MA",
+   "fiche": "https://www.nice.aeroport.fr/maroc/vol-nice-rabat",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "FCO",
+   "nom": "Rome",
+   "ville": "Rome",
+   "iso2": "IT",
+   "fiche": "https://www.nice.aeroport.fr/italie/vol-nice-rome",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "AZ",
+     "nom": "ITA AIRWAYS",
+     "terminal": "1"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "LIL",
+   "nom": "Lille",
+   "ville": "Lille",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-lille",
+   "compagnies": [
+    {
+     "code": "U2",
+     "nom": "EASYJET",
+     "terminal": "2"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "TLV",
+   "nom": "Tel Aviv",
+   "ville": "Tel Aviv",
+   "iso2": "IL",
+   "fiche": "https://www.nice.aeroport.fr/israel/vol-nice-tel-aviv",
+   "compagnies": [
+    {
+     "code": "LY",
+     "nom": "EL AL",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "DXB",
+   "nom": "Dubai",
+   "ville": "Dubai",
+   "iso2": "AE",
+   "fiche": "https://www.nice.aeroport.fr/emirats-arabes-unis/vol-nice-dubai",
+   "compagnies": [
+    {
+     "code": "EK",
+     "nom": "EMIRATES",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "AUH",
+   "nom": "Abou Dabi",
+   "ville": "Abou Dabi",
+   "iso2": "AE",
+   "fiche": "https://www.nice.aeroport.fr/emirats-arabes-unis/vol-nice-abou-dabi",
+   "compagnies": [
+    {
+     "code": "EY",
+     "nom": "ETIHAD AIRWAYS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "HAJ",
+   "nom": "Hanovre",
+   "ville": "Hanovre",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-hanovre",
+   "compagnies": [
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "STR",
+   "nom": "Stuttgart",
+   "ville": "Stuttgart",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-stuttgart",
+   "compagnies": [
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "CGN",
+   "nom": "Cologne",
+   "ville": "Cologne",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-cologne",
+   "compagnies": [
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "HAM",
+   "nom": "Hambourg",
+   "ville": "Hambourg",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-hambourg",
+   "compagnies": [
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "DUS",
+   "nom": "Dusseldorf",
+   "ville": "Dusseldorf",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-dusseldorf",
+   "compagnies": [
+    {
+     "code": "EW",
+     "nom": "EUROWINGS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "HEL",
+   "nom": "Helsinki",
+   "ville": "Helsinki",
+   "iso2": "FI",
+   "fiche": "https://www.nice.aeroport.fr/finlande/vol-nice-helsinki",
+   "compagnies": [
+    {
+     "code": "AY",
+     "nom": "FINNAIR",
+     "terminal": "2"
+    },
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "RMO",
+   "nom": "Chisinau",
+   "ville": "Chisinau",
+   "iso2": "MD",
+   "fiche": "https://www.nice.aeroport.fr/moldavie/vol-nice-chisinau",
+   "compagnies": [
+    {
+     "code": "5F",
+     "nom": "FLYONE",
+     "terminal": "1"
+    },
+    {
+     "code": "U5",
+     "nom": "SkyUp Malta",
+     "terminal": "1"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "EVN",
+   "nom": "Yerevan",
+   "ville": "Yerevan",
+   "iso2": "AM",
+   "fiche": "https://www.nice.aeroport.fr/armenie/vol-nice-yerevan",
+   "compagnies": [
+    {
+     "code": "5F",
+     "nom": "FLYONE",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "TBS",
+   "nom": "Tbilissi",
+   "ville": "Tbilissi",
+   "iso2": "GE",
+   "fiche": "https://www.nice.aeroport.fr/georgie/vol-nice-tbilissi",
+   "compagnies": [
+    {
+     "code": "A9",
+     "nom": "GEORGIAN AIRWAYS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BAH",
+   "nom": "Bahreïn",
+   "ville": "Bahreïn",
+   "iso2": "BH",
+   "fiche": "https://www.nice.aeroport.fr/bahrein/vol-nice-bahrein",
+   "compagnies": [
+    {
+     "code": "GF",
+     "nom": "GULF AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "MXP",
+   "nom": "Milan",
+   "ville": "Milan",
+   "iso2": "IT",
+   "fiche": "https://www.nice.aeroport.fr/italie/vol-nice-milan",
+   "compagnies": [
+    {
+     "code": "GF",
+     "nom": "GULF AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "KEF",
+   "nom": "Reykjavik",
+   "ville": "Reykjavik",
+   "iso2": "IS",
+   "fiche": "https://www.nice.aeroport.fr/islande/vol-nice-reykjavik",
+   "compagnies": [
+    {
+     "code": "FI",
+     "nom": "ICELANDAIR",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "LBA",
+   "nom": "Leeds Bradford",
+   "ville": "Leeds Bradford",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-leeds-bradford",
+   "compagnies": [
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "MAN",
+   "nom": "Manchester",
+   "ville": "Manchester",
+   "iso2": "GB",
+   "fiche": "https://www.nice.aeroport.fr/royaume-uni/vol-nice-manchester",
+   "compagnies": [
+    {
+     "code": "LS",
+     "nom": "JET2.COM",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "AMS",
+   "nom": "Amsterdam",
+   "ville": "Amsterdam",
+   "iso2": "NL",
+   "fiche": "https://www.nice.aeroport.fr/pays-bas/vol-nice-amsterdam",
+   "compagnies": [
+    {
+     "code": "KL",
+     "nom": "KLM",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "EWR",
+   "nom": "New York",
+   "ville": "New York",
+   "iso2": "US",
+   "fiche": "https://www.nice.aeroport.fr/etats-unis/vol-nice-new-york",
+   "compagnies": [
+    {
+     "code": "B0",
+     "nom": "LA COMPAGNIE",
+     "terminal": "2"
+    },
+    {
+     "code": "UA",
+     "nom": "UNITED AIRLINES",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "WAW",
+   "nom": "Varsovie",
+   "ville": "Varsovie",
+   "iso2": "PL",
+   "fiche": "https://www.nice.aeroport.fr/pologne/vol-nice-varsovie",
+   "compagnies": [
+    {
+     "code": "LO",
+     "nom": "LOT POLISH AIRLINES",
+     "terminal": "1"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "MUC",
+   "nom": "Munich",
+   "ville": "Munich",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-munich",
+   "compagnies": [
+    {
+     "code": "LH",
+     "nom": "LUFTHANSA",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "FRA",
+   "nom": "Francfort",
+   "ville": "Francfort",
+   "iso2": "DE",
+   "fiche": "https://www.nice.aeroport.fr/allemagne/vol-nice-francfort",
+   "compagnies": [
+    {
+     "code": "LH",
+     "nom": "LUFTHANSA",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "LUX",
+   "nom": "Luxembourg",
+   "ville": "Luxembourg",
+   "iso2": "LU",
+   "fiche": "https://www.nice.aeroport.fr/luxembourg/vol-nice-luxembourg",
+   "compagnies": [
+    {
+     "code": "LG",
+     "nom": "LUXAIR",
+     "terminal": "1"
+    },
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "AAL",
+   "nom": "Aalborg",
+   "ville": "Aalborg",
+   "iso2": "DK",
+   "fiche": "https://www.nice.aeroport.fr/danemark/vol-nice-aalborg",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "ARN",
+   "nom": "Stockholm",
+   "ville": "Stockholm",
+   "iso2": "SE",
+   "fiche": "https://www.nice.aeroport.fr/suede/vol-nice-stockholm",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    },
+    {
+     "code": "SK",
+     "nom": "SAS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "CPH",
+   "nom": "Copenhague",
+   "ville": "Copenhague",
+   "iso2": "DK",
+   "fiche": "https://www.nice.aeroport.fr/danemark/vol-nice-copenhague",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    },
+    {
+     "code": "SK",
+     "nom": "SAS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "SVG",
+   "nom": "Stavanger",
+   "ville": "Stavanger",
+   "iso2": "NO",
+   "fiche": "https://www.nice.aeroport.fr/norvege/vol-nice-stavanger",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    },
+    {
+     "code": "SK",
+     "nom": "SAS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "TRD",
+   "nom": "Trondheim",
+   "ville": "Trondheim",
+   "iso2": "NO",
+   "fiche": "https://www.nice.aeroport.fr/norvege/vol-nice-trondheim",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "GOT",
+   "nom": "Göteborg",
+   "ville": "Göteborg",
+   "iso2": "SE",
+   "fiche": "https://www.nice.aeroport.fr/suede/vol-nice-goteborg",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    },
+    {
+     "code": "SK",
+     "nom": "SAS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BLL",
+   "nom": "Billund",
+   "ville": "Billund",
+   "iso2": "DK",
+   "fiche": "https://www.nice.aeroport.fr/danemark/vol-nice-billund",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "BGO",
+   "nom": "Bergen",
+   "ville": "Bergen",
+   "iso2": "NO",
+   "fiche": "https://www.nice.aeroport.fr/norvege/vol-nice-bergen",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "OSL",
+   "nom": "Oslo",
+   "ville": "Oslo",
+   "iso2": "NO",
+   "fiche": "https://www.nice.aeroport.fr/norvege/vol-nice-oslo",
+   "compagnies": [
+    {
+     "code": "D8",
+     "nom": "NORWEGIAN AIR SWEDEN",
+     "terminal": "1"
+    },
+    {
+     "code": "SK",
+     "nom": "SAS",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "DJE",
+   "nom": "Djerba",
+   "ville": "Djerba",
+   "iso2": "TN",
+   "fiche": "https://www.nice.aeroport.fr/tunisie/vol-nice-djerba",
+   "compagnies": [
+    {
+     "code": "BJ",
+     "nom": "NOUVELAIR TUNISIE",
+     "terminal": "1"
+    },
+    {
+     "code": "TU",
+     "nom": "TUNISAIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "TUN",
+   "nom": "Tunis",
+   "ville": "Tunis",
+   "iso2": "TN",
+   "fiche": "https://www.nice.aeroport.fr/tunisie/vol-nice-tunis",
+   "compagnies": [
+    {
+     "code": "BJ",
+     "nom": "NOUVELAIR TUNISIE",
+     "terminal": "1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA FRANCE",
+     "terminal": "2"
+    },
+    {
+     "code": "TU",
+     "nom": "TUNISAIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "MIR",
+   "nom": "Monastir",
+   "ville": "Monastir",
+   "iso2": "TN",
+   "fiche": "https://www.nice.aeroport.fr/tunisie/vol-nice-monastir",
+   "compagnies": [
+    {
+     "code": "BJ",
+     "nom": "NOUVELAIR TUNISIE",
+     "terminal": "1"
+    },
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA FRANCE",
+     "terminal": "2"
+    },
+    {
+     "code": "TU",
+     "nom": "TUNISAIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "SAW",
+   "nom": "Istanbul",
+   "ville": "Istanbul",
+   "iso2": "TR",
+   "fiche": "https://www.nice.aeroport.fr/turquie/vol-nice-istanbul",
+   "compagnies": [
+    {
+     "code": "PC",
+     "nom": "PEGASUS AIRLINES",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "DOH",
+   "nom": "Doha",
+   "ville": "Doha",
+   "iso2": "QA",
+   "fiche": "https://www.nice.aeroport.fr/qatar/vol-nice-doha",
+   "compagnies": [
+    {
+     "code": "QR",
+     "nom": "QATAR AIRWAYS",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "CMN",
+   "nom": "Casablanca",
+   "ville": "Casablanca",
+   "iso2": "MA",
+   "fiche": "https://www.nice.aeroport.fr/maroc/vol-nice-casablanca",
+   "compagnies": [
+    {
+     "code": "AT",
+     "nom": "ROYAL AIR MAROC",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "RUH",
+   "nom": "Riyad",
+   "ville": "Riyad",
+   "iso2": "SA",
+   "fiche": "https://www.nice.aeroport.fr/arabie-saoudite/vol-nice-riyad",
+   "compagnies": [
+    {
+     "code": "SV",
+     "nom": "SAUDI ARABIAN AIRLINES",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "ZRH",
+   "nom": "Zurich",
+   "ville": "Zurich",
+   "iso2": "CH",
+   "fiche": "https://www.nice.aeroport.fr/suisse/vol-nice-zurich",
+   "compagnies": [
+    {
+     "code": "LX",
+     "nom": "SWISS INTERNATIONAL",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "GVA",
+   "nom": "Genève",
+   "ville": "Genève",
+   "iso2": "CH",
+   "fiche": "https://www.nice.aeroport.fr/suisse/vol-nice-geneve",
+   "compagnies": [
+    {
+     "code": "LX",
+     "nom": "SWISS INTERNATIONAL",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "LIS",
+   "nom": "Lisbonne",
+   "ville": "Lisbonne",
+   "iso2": "PT",
+   "fiche": "https://www.nice.aeroport.fr/portugal/vol-nice-lisbonne",
+   "compagnies": [
+    {
+     "code": "TP",
+     "nom": "TAP",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "OTP",
+   "nom": "Bucarest",
+   "ville": "Bucarest",
+   "iso2": "RO",
+   "fiche": "https://www.nice.aeroport.fr/roumanie/vol-nice-bucarest",
+   "compagnies": [
+    {
+     "code": "RO",
+     "nom": "TAROM",
+     "terminal": "2"
+    },
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "EIN",
+   "nom": "Eindhoven",
+   "ville": "Eindhoven",
+   "iso2": "NL",
+   "fiche": "https://www.nice.aeroport.fr/pays-bas/vol-nice-eindhoven",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA FRANCE",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "DSS",
+   "nom": "Dakar",
+   "ville": "Dakar",
+   "iso2": "SN",
+   "fiche": "https://www.nice.aeroport.fr/senegal/vol-nice-dakar",
+   "compagnies": [
+    {
+     "code": "TO",
+     "nom": "TRANSAVIA FRANCE",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "IST",
+   "nom": "Istanbul",
+   "ville": "Istanbul",
+   "iso2": "TR",
+   "fiche": "https://www.nice.aeroport.fr/turquie/vol-nice-istanbul",
+   "compagnies": [
+    {
+     "code": "TK",
+     "nom": "TURKISH AIRLINES",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "BES",
+   "nom": "Brest",
+   "ville": "Brest",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-brest",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "VCE",
+   "nom": "Venise",
+   "ville": "Venise",
+   "iso2": "IT",
+   "fiche": "https://www.nice.aeroport.fr/italie/vol-nice-venise",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "CFR",
+   "nom": "Caen",
+   "ville": "Caen",
+   "iso2": "FR",
+   "fiche": "https://www.nice.aeroport.fr/france/vol-nice-caen",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "VOLOTEA",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BCN",
+   "nom": "Barcelone",
+   "ville": "Barcelone",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-barcelone",
+   "compagnies": [
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "SVQ",
+   "nom": "Séville",
+   "ville": "Séville",
+   "iso2": "ES",
+   "fiche": "https://www.nice.aeroport.fr/espagne/vol-nice-seville",
+   "compagnies": [
+    {
+     "code": "VY",
+     "nom": "VUELING",
+     "terminal": "1"
+    }
+   ]
+  },
+  {
+   "iata": "TRF",
+   "nom": "Sandefjord",
+   "ville": "Sandefjord",
+   "iso2": "NO",
+   "fiche": "https://www.nice.aeroport.fr/norvege/vol-nice-sandefjord",
+   "compagnies": [
+    {
+     "code": "WF",
+     "nom": "WIDEROE",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "KRK",
+   "nom": "Cracovie",
+   "ville": "Cracovie",
+   "iso2": "PL",
+   "fiche": "https://www.nice.aeroport.fr/pologne/vol-nice-cracovie",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BUD",
+   "nom": "Budapest",
+   "ville": "Budapest",
+   "iso2": "HU",
+   "fiche": "https://www.nice.aeroport.fr/hongrie/vol-nice-budapest",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "WRO",
+   "nom": "Wroclaw",
+   "ville": "Wroclaw",
+   "iso2": "PL",
+   "fiche": "https://www.nice.aeroport.fr/pologne/vol-nice-wroclaw",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "BTS",
+   "nom": "Bratislava",
+   "ville": "Bratislava",
+   "iso2": "SK",
+   "fiche": "https://www.nice.aeroport.fr/slovaquie/vol-nice-bratislava",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "TIA",
+   "nom": "Tirana",
+   "ville": "Tirana",
+   "iso2": "AL",
+   "fiche": "https://www.nice.aeroport.fr/albanie/vol-nice-tirana",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "GDN",
+   "nom": "Gdansk",
+   "ville": "Gdansk",
+   "iso2": "PL",
+   "fiche": "https://www.nice.aeroport.fr/pologne/vol-nice-gdansk",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  },
+  {
+   "iata": "SOF",
+   "nom": "Sofia",
+   "ville": "Sofia",
+   "iso2": "BG",
+   "fiche": "https://www.nice.aeroport.fr/bulgarie/vol-nice-sofia",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "WIZZ AIR",
+     "terminal": "2"
+    }
+   ]
+  }
+ ]
+}

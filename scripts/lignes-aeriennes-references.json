@@ -11,6 +11,16 @@
    "vOa": "Annaba",
    "wd": "Q979270"
   },
+  "AAL": {
+   "aEn": "Aalborg Airport",
+   "aFr": "aéroport d'Aalborg",
+   "lat": 57.0928,
+   "lon": 9.8492,
+   "oa": "Aalborg Airport",
+   "vEn": "Aalborg",
+   "vOa": "Aalborg",
+   "wd": "Q478620"
+  },
   "ABJ": {
    "aEn": "Port Bouet Airport",
    "aFr": "aéroport international Félix-Houphouët-Boigny",
@@ -858,6 +868,17 @@
    "vOa": "Matoury",
    "wd": "Q794542"
   },
+  "CDG": {
+   "aEn": "Paris-Charles de Gaulle Airport",
+   "aFr": "aéroport Paris-Charles-de-Gaulle",
+   "lat": 49.0097,
+   "lon": 2.5478,
+   "oa": "Charles de Gaulle International Airport",
+   "vEn": "Paris",
+   "vFr": "Paris",
+   "vOa": "Paris (Roissy-en-France, Val-d'Oise)",
+   "wd": "Q46280"
+  },
   "CFE": {
    "aEn": "Clermont-Ferrand Auvergne Airport",
    "aFr": "aéroport de Clermont-Ferrand Auvergne",
@@ -890,6 +911,17 @@
    "vFr": "Caen",
    "vOa": "Caen",
    "wd": "Q1431038"
+  },
+  "CGN": {
+   "aEn": "Cologne Bonn Airport",
+   "aFr": "aéroport de Cologne/Bonn",
+   "lat": 50.8659,
+   "lon": 7.1427,
+   "oa": "Cologne Bonn Airport",
+   "vEn": "Cologne",
+   "vFr": "Cologne",
+   "vOa": "Köln (Cologne)",
+   "wd": "Q157741"
   },
   "CHQ": {
    "aEn": "Chania International Airport",
@@ -1341,6 +1373,14 @@
    "vFr": "Bergerac",
    "vOa": "Bergerac",
    "wd": "Q619977"
+  },
+  "EIN": {
+   "aEn": "Eindhoven Air Base",
+   "lat": 51.4517,
+   "lon": 5.3831,
+   "oa": "Eindhoven Airport",
+   "vOa": "Eindhoven",
+   "wd": "Q56289584"
   },
   "ELU": {
    "aEn": "Guemar Airport",
@@ -2354,6 +2394,17 @@
    "vOa": "Łódź",
    "wd": "Q764554"
   },
+  "LCY": {
+   "aEn": "London City Airport",
+   "aFr": "aéroport de Londres City",
+   "lat": 51.5053,
+   "lon": 0.0553,
+   "oa": "London City Airport",
+   "vEn": "London",
+   "vFr": "Londres",
+   "vOa": "London",
+   "wd": "Q8982"
+  },
   "LDE": {
    "aEn": "Tarbes-Lourdes-Pyrénées Airport",
    "aFr": "aéroport de Tarbes-Lourdes-Pyrénées",
@@ -3077,6 +3128,17 @@
    "vFr": "Oran",
    "vOa": "Es-Sénia",
    "wd": "Q637028"
+  },
+  "ORY": {
+   "aEn": "Orly Airport",
+   "aFr": "aéroport de Paris-Orly",
+   "lat": 48.7233,
+   "lon": 2.3794,
+   "oa": "Paris-Orly Airport",
+   "vEn": "Paris",
+   "vFr": "Paris",
+   "vOa": "Paris (Orly, Val-de-Marne)",
+   "wd": "Q223416"
   },
   "OSL": {
    "aEn": "Oslo Airport",
@@ -3920,6 +3982,17 @@
    "vOa": "London, Essex",
    "wd": "Q8709"
   },
+  "STR": {
+   "aEn": "Stuttgart Airport",
+   "aFr": "aéroport de Stuttgart",
+   "lat": 48.6899,
+   "lon": 9.222,
+   "oa": "Stuttgart Airport",
+   "vEn": "Stuttgart",
+   "vFr": "Stuttgart",
+   "vOa": "Stuttgart",
+   "wd": "Q158732"
+  },
   "SUF": {
    "aEn": "Lamezia Terme International Airport",
    "aFr": "aéroport de Lamezia Terme",
@@ -3952,6 +4025,17 @@
    "vFr": "Séville",
    "vOa": "Seville",
    "wd": "Q1344758"
+  },
+  "SXB": {
+   "aEn": "Strasbourg Airport",
+   "aFr": "aéroport de Strasbourg-Entzheim",
+   "lat": 48.5419,
+   "lon": 7.6344,
+   "oa": "Strasbourg Airport",
+   "vEn": "Strasbourg",
+   "vFr": "Strasbourg",
+   "vOa": "Strasbourg",
+   "wd": "Q1165367"
   },
   "SXM": {
    "aEn": "Princess Juliana International Airport",
@@ -4214,6 +4298,17 @@
    "oa": "Taiwan Taoyuan International Airport",
    "vOa": "Taoyuan",
    "wd": "Q44856"
+  },
+  "TRD": {
+   "aEn": "Trondheim Airport",
+   "aFr": "aéroport de Trondheim Værnes",
+   "lat": 63.4575,
+   "lon": 10.9242,
+   "oa": "Trondheim Airport, Værnes",
+   "vEn": "Trondheim",
+   "vFr": "Trondheim",
+   "vOa": "Trondheim",
+   "wd": "Q729886"
   },
   "TRF": {
    "aEn": "Sandefjord Airport",
@@ -4823,12 +4918,23 @@
    "pays": "FR",
    "wd": "Q23979091"
   },
+  "BJ": {
+   "fichier": "BJ.svg",
+   "logo": "Nouvelair Logo.svg",
+   "nom": "Nouvelair",
+   "pays": "TN",
+   "wd": "Q225988"
+  },
   "BR": {
    "fichier": "BR.svg",
    "logo": "Logo EVA Air.svg",
    "nom": "EVA Air",
    "pays": "TW",
    "wd": "Q715113"
+  },
+  "BT": {
+   "nom": "airBaltic",
+   "pays": "LV"
   },
   "C3": {
    "fichier": "C3.png",
@@ -5116,6 +5222,7 @@
    "fichier": "KL.svg",
    "logo": "KLM logo.svg",
    "nom": "KLM",
+   "pays": "NL",
    "wd": "Q181912"
   },
   "KLJ": {
@@ -5457,6 +5564,11 @@
    "pays": "CA",
    "wd": "Q407869"
   },
+  "TU": {
+   "nom": "Tunisair",
+   "pays": "TN",
+   "wd": "Q692811"
+  },
   "TW": {
    "fichier": "TW.svg",
    "logo": "Trinity Airways.svg",
@@ -5477,6 +5589,11 @@
    "nom": "easyJet",
    "pays": "GB",
    "wd": "Q191551"
+  },
+  "U5": {
+   "nom": "SkyUp MT",
+   "pays": "MT",
+   "wd": "Q125206321"
   },
   "UA": {
    "fichier": "UA.svg",
@@ -5578,6 +5695,10 @@
    "nom": "RwandAir",
    "pays": "RW",
    "wd": "Q392542"
+  },
+  "WF": {
+   "nom": "Widerøe",
+   "pays": "NO"
   },
   "WS": {
    "fichier": "WS.svg",

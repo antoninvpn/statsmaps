@@ -7,7 +7,7 @@ build_lignes_aeriennes.py — la carte « Lignes aériennes » (rubrique Voyage)
 POUR COMMENCER (demande d'Antonin, 21 décembre 2026) : les destinations de
 Paris-Charles de Gaulle (CDG) et, pour chacune, les compagnies qui y vont.
 Puis Paris-Orly (ORY), ajouté le 22 décembre 2026 : mêmes fiches ADP.
-Puis Paris-Beauvais (BVA), le même jour : son site officiel (voir plus bas).
+Puis Paris-Beauvais (BVA) et Nice (NCE), le même jour : leurs sites officiels.
 
 D'OÙ VIENNENT LES DONNÉES :
   - les DESTINATIONS et les COMPAGNIES : le site officiel de Paris Aéroport
@@ -23,6 +23,11 @@ D'OÙ VIENNENT LES DONNÉES :
     et la fiche de chaque destination, qui nomme l'aéroport (code entre
     parenthèses) et les compagnies (« Ryanair et Wizz Air proposent des vols… »).
     Recopié dans scripts/lignes-aeriennes-bva.json. Pas de terminal par ligne ;
+  - pour NICE : le site officiel nice.aeroport.fr/vols/compagnies-aeriennes,
+    qui donne pour chaque compagnie son terminal (1 ou 2) et ses villes. Les
+    villes à plusieurs aéroports (Londres, Paris, New York, Istanbul) sont
+    réparties d'après Wikipédia et la page « Vol Nice-Londres » du site.
+    Recopié dans scripts/lignes-aeriennes-nce.json ;
   - les LIGNES À VENIR (pointillés) : Wikipédia (« Paris Charles de Gaulle
     Airport », section Airlines and destinations, mentions « begins … ») et,
     « Paris Orly Airport » pour Orly, et, pour la Syrie, l'annonce de l'aviation civile syrienne (voir A_VENIR) ;
@@ -51,6 +56,9 @@ import urllib.request
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ADP = os.path.join(RACINE, "scripts", "lignes-aeriennes-cdg.json")  # CDG et Orly
 BVA = os.path.join(RACINE, "scripts", "lignes-aeriennes-bva.json")
+NCE = os.path.join(RACINE, "scripts", "lignes-aeriennes-nce.json")
+# Les relevés « simples » : chaque compagnie de la fiche fait une ligne.
+RELEVES_SIMPLES = (("BVA", BVA), ("NCE", NCE))
 REFERENCES = os.path.join(RACINE, "scripts", "lignes-aeriennes-references.json")
 DOSSIER = os.path.join(RACINE, "data", "lignes-aeriennes")
 LOGOS = os.path.join(DOSSIER, "logos")
@@ -76,6 +84,10 @@ AEROPORTS_DEPART = {
             "v": {"fr": "Beauvais", "en": "Beauvais"}, "iso": "FRA",
             "lat": 49.4544, "lon": 2.1128,
             "source": "https://www.aeroportparisbeauvais.com/vols/destinations"},
+    "NCE": {"n": {"fr": "Nice Côte d'Azur", "en": "Nice Côte d'Azur"},
+            "v": {"fr": "Nice", "en": "Nice"}, "iso": "FRA",
+            "lat": 43.6584, "lon": 7.2159,
+            "source": "https://www.nice.aeroport.fr/vols/compagnies-aeriennes"},
 }
 
 # Ce que le site d'ADP range parmi les « compagnies » mais qui n'en est pas une.
@@ -304,11 +316,10 @@ def telecharger_logos(compagnies_ref):
 
 def faire_references():
     adp = lire_json(ADP)
-    bva = lire_json(BVA)
-    codes = sorted(set(d["iata"] for d in adp["destinations"] + bva["destinations"]) |
-                   set(a[1] for a in A_VENIR))
+    toutes = adp["destinations"] + [d for _, c in RELEVES_SIMPLES for d in lire_json(c)["destinations"]]
+    codes = sorted(set(d["iata"] for d in toutes) | set(a[1] for a in A_VENIR))
     compagnies = {}
-    for d in adp["destinations"] + bva["destinations"]:
+    for d in toutes:
         for c in d["compagnies"]:
             compagnies[c["code"]] = c["nom"]
     noms_a_venir = {"AM": "Aeromexico", "AF": "Air France", "AS": "Alaska Airlines",
@@ -387,6 +398,7 @@ NOMS_COMPAGNIES = {
     "G3": "Gol", "LX": "Swiss", "QF": "Qantas", "B6": "JetBlue",
     "DE": "Condor", "GR": "Aurigny", "CY": "Cyprus Airways", "TX": "Air Caraïbes", "CAJ": "Air Caraïbes Atlantique",
     "FR": "Ryanair", "OE": "Lauda", "PQ": "SkyUp",
+    "BT": "airBaltic", "WF": "Widerøe", "U5": "SkyUp Malta", "BJ": "Nouvelair", "A9": "Georgian Airways",
 }
 
 # Les villes que Wikidata nomme mal (une région, une commune voisine…) :
@@ -416,6 +428,8 @@ VILLES = {
     "MXP": ("Milan", "Milan"), "TSR": ("Timișoara", "Timișoara"),
     "FSC": ("Figari", "Figari"), "TSF": ("Trévise (Venise)", "Treviso (Venice)"),
     "PMI": ("Palma de Majorque", "Palma de Mallorca"),
+    # Nice (22/12/2026)
+    "FRA": ("Francfort", "Frankfurt"), "BVE": ("Brive", "Brive"),
 }
 AEROPORTS_NOMS = {
     "PPT": ("aéroport international de Tahiti-Faa'a", "Faa'a International Airport"),
@@ -426,7 +440,6 @@ AEROPORTS_NOMS = {
 
 def construire():
     adp = lire_json(ADP)
-    bva = lire_json(BVA)
     ref = lire_json(REFERENCES) if os.path.exists(REFERENCES) else {"aeroports": {}, "compagnies": {}}
     vers_iso3 = iso3_par_iso2()
 
@@ -488,21 +501,23 @@ def construire():
         a["de"] = de
         destinations[d["iata"]] = a
 
-    # Beauvais : chaque compagnie de la fiche fait la ligne (pas de terminal).
-    for d in bva["destinations"]:
-        lignes = [[compagnie(c["code"], c["nom"]), ""] for c in d["compagnies"]
-                  if ("BVA", d["iata"], c["code"]) not in LIGNES_RETIREES]
-        if not lignes:
-            continue
-        a = destinations.get(d["iata"])
-        if not a:
-            a = aeroport(d["iata"], d["ville"], d["iso2"])
-            if not a:
-                sans_position.append(d["iata"])
+    # Beauvais et Nice : chaque compagnie de la fiche fait une ligne
+    # (terminal « 1 », « 2 », ou rien à Beauvais).
+    for depart, chemin in RELEVES_SIMPLES:
+        for d in lire_json(chemin)["destinations"]:
+            lignes = [[compagnie(c["code"], c["nom"]), c["terminal"]] for c in d["compagnies"]
+                      if (depart, d["iata"], c["code"]) not in LIGNES_RETIREES]
+            if not lignes:
                 continue
-            a["de"] = {}
-            destinations[d["iata"]] = a
-        a["de"]["BVA"] = sorted(lignes, key=lambda l: compagnies[l[0]]["n"].lower())
+            a = destinations.get(d["iata"])
+            if not a:
+                a = aeroport(d["iata"], d["ville"], d["iso2"])
+                if not a:
+                    sans_position.append(d["iata"])
+                    continue
+                a["de"] = {}
+                destinations[d["iata"]] = a
+            a["de"][depart] = sorted(lignes, key=lambda l: compagnies[l[0]]["n"].lower())
 
     # Les lignes à venir : sur une destination existante, ou une nouvelle.
     for depart, code, comp, date, source in A_VENIR:
