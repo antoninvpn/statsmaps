@@ -512,6 +512,59 @@ AVIONS = {
             ("F-35B/C (Marines)", 127, 127 + 303),
         ],
     },
+    # Portugal. Lu le 22/12/2026. Les F-16BM biplaces sont rangés avec les
+    # avions d'école. Successeur « à choisir » : rien de commandé.
+    "PRT": {
+        "source": "https://en.wikipedia.org/wiki/Portuguese_Air_Force",
+        "avions": [
+            ("F-16AM", 20, 20),
+        ],
+    },
+    # Colombie. Lu le 22/12/2026. Les AC-47T (DC-3 armés de mitrailleuses,
+    # comme les AC-130J américains) et les Super Tucano (attaque légère) sont
+    # rangés dans les avions de combat : comptés.
+    # À venir : 17 Gripen commandés ; les Kfir sont « phasing out ».
+    "COL": {
+        "source": "https://en.wikipedia.org/wiki/Colombian_Aerospace_Force",
+        "avions": [
+            ("Gripen", 0, 17),
+            ("Kfir", 16, 0),
+            ("AC-47T", 6, 6),
+            ("A-29 Super Tucano", 24, 24),
+        ],
+    },
+    # Bahreïn. Lu le 22/12/2026. Le tableau ne liste que les F-16 (les F-5
+    # n'apparaissent plus que dans l'organigramme des escadrons) : on suit le
+    # tableau.
+    "BHR": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Bahraini_Air_Force",
+        "avions": [
+            ("F-16V Viper (Block 70)", 16, 16),
+            ("F-16C/D", 20, 20),
+        ],
+    },
+    # Sri Lanka. Lu le 22/12/2026. Seuls 2 ou 3 des F-7 volent encore ; ils
+    # « will be retired » quand les Kfir rénovés seront en service.
+    "LKA": {
+        "source": "https://en.wikipedia.org/wiki/Sri_Lanka_Air_Force",
+        "avions": [
+            ("Kfir C-12", 5, 5),
+            ("F-7GS", 5, 0),
+        ],
+    },
+    # Ouzbékistan. Lu le 22/12/2026. Le nombre de Su-30SM est « ? » dans le
+    # tableau : non compté, faute de chiffre. J-10CE : « 6+ » (au moins six
+    # vus au défilé d'août 2026). Les drones armés (TB2, Anka…) ne sont pas
+    # comptés.
+    # À venir : les MiG-29 sont « to be phased-out ».
+    "UZB": {
+        "source": "https://en.wikipedia.org/wiki/Uzbekistan_Air_and_Air_Defence_Forces",
+        "avions": [
+            ("J-10CE", 6, 6),
+            ("MiG-29A", 26, 0),
+            ("Su-25", 13, 13),
+        ],
+    },
 }
 
 
