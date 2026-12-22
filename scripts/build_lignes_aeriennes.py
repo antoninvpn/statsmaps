@@ -121,13 +121,22 @@ A_VENIR = [
     ("CDG", "DAM", None, "2027", "https://sana.sy/fr/syria-and-the-world/2345567/"),
     # Orly (Wikipédia « Paris Orly Airport », relu le 22/12/2026).
     ("ORY", "DUS", "EW", "2027-03-28", "https://newscloud.eurowings.com/eurowings-newscloud-ticker--16-dezember-2026/"),
+    # Nice : American Airlines vers New York-JFK, 1 vol par jour en A321XLR
+    # (Antonin, 22/12/2026 : premier vol au départ de Nice le 7 mai 2027).
+    ("NCE", "JFK", "AA", "2027-05-07", "https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d%27Azur_Airport#Airlines_and_destinations"),
+    # Nice (Wikipédia « Nice Côte d'Azur Airport », relu le 22/12/2026).
+    ("NCE", "GLA", "BA", "2027-05-16", "https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d%27Azur_Airport#Airlines_and_destinations"),
+    ("NCE", "CAI", "MS", "2027-06-01", "https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d%27Azur_Airport#Airlines_and_destinations"),
+    ("NCE", "DLE", "XK", "2027-06-02", "https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d%27Azur_Airport#Airlines_and_destinations"),
+    ("NCE", "YYZ", "AC", "2027-06-16", "https://en.wikipedia.org/wiki/Nice_C%C3%B4te_d%27Azur_Airport#Airlines_and_destinations"),
     ("ORY", "GDN", "LO", "2027-04-05", "https://pressoffice.lot.com/468511-lot-polish-airlines-launches-a-new-direct-connection-between-gdansk-and-paris-orly/"),
 ]
 
 # Le pays des destinations qui ne sont pas encore sur le site d'ADP.
 PAYS_A_VENIR = {"AUS": "USA", "BNA": "USA", "SAN": "USA", "DEN": "USA", "SEA": "USA",
                 "EMA": "GBR", "CWL": "GBR", "GOA": "ITA", "NOC": "IRL", "SVG": "NOR",
-                "SZG": "AUT", "GDL": "MEX", "DAM": "SYR", "GDN": "POL"}
+                "SZG": "AUT", "GDL": "MEX", "DAM": "SYR", "GDN": "POL",
+                "GLA": "GBR", "CAI": "EGY", "DLE": "FRA", "YYZ": "CAN"}
 
 # Les toponymes choisis par Antonin, sur toutes les cartes.
 TOPONYMES_FR = {
