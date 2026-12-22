@@ -737,6 +737,23 @@ AVIONS = {
             ("J-22 Orao", 17, 17),
         ],
     },
+    # Corée du Sud. Lu le 22/12/2026. Les FA-50 (chasseurs légers dérivés de
+    # l'avion d'école T-50) sont rangés dans les avions de combat : comptés.
+    # KF-21 Boramae : 1 en service (les 6 prototypes ne comptent pas).
+    # À venir : 20 F-35A et 20 KF-21 commandés. Aucun retrait écrit pour les
+    # KF-5 dans le tableau.
+    "KOR": {
+        "source": "https://en.wikipedia.org/wiki/Republic_of_Korea_Air_Force",
+        "avions": [
+            ("KF-5E/F", 61, 61),
+            ("F-15K", 59, 59),
+            ("KF-16C/U", 118, 118),
+            ("KF-16D", 49, 49),
+            ("F-35A", 40, 40 + 20),
+            ("KF-21 Boramae", 1, 1 + 20),
+            ("FA-50", 60, 60),
+        ],
+    },
 }
 
 
