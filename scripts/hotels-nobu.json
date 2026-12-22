@@ -1,0 +1,481 @@
+{
+ "source": "nobuhotels.com/hotel-collection (22/12/2026) : 20 hôtels ouverts et 30 « coming soon » (= en construction). Positions OpenStreetMap ; « approx » quand l'adresse exacte n'est pas publiée. Année seulement si l'hôtel a ouvert directement sous le nom Nobu (pas Barcelone, Londres, Marrakech, Palo Alto, Varsovie, Atlantic City, Miami Beach) ; 2027 Barbuda : Afar ; 2028 San Juan et 2029 Monte Rei : nobuhotels.com. Le Kuwait (résidences et restaurant sans hôtel) n'est pas ajouté.",
+ "hotels": [
+  {
+   "n": "Nobu Hotel Atlanta",
+   "ville": "Atlanta",
+   "pays": "USA",
+   "lat": 33.8543074,
+   "lon": -84.3634506,
+   "url": "https://www.nobuhotels.com/atlanta/",
+   "a": 2022
+  },
+  {
+   "n": "Nobu Hotel at Caesars Atlantic City",
+   "ville": "Atlantic City",
+   "pays": "USA",
+   "lat": 39.3562506,
+   "lon": -74.4359078,
+   "url": "https://www.caesars.com/nobu-atlantic-city/hotel"
+  },
+  {
+   "n": "Nobu Hotel Barcelona",
+   "ville": "Barcelona",
+   "pays": "ESP",
+   "lat": 41.3796588,
+   "lon": 2.1425262,
+   "url": "https://www.nobuhotels.com/barcelona/"
+  },
+  {
+   "n": "Nobu Hotel Chicago",
+   "ville": "Chicago",
+   "pays": "USA",
+   "lat": 41.8841107,
+   "lon": -87.649653,
+   "url": "https://www.nobuhotels.com/chicago/",
+   "a": 2020
+  },
+  {
+   "n": "Nobu Hotel Ibiza Bay",
+   "ville": "Ibiza",
+   "pays": "ESP",
+   "lat": 38.91833,
+   "lon": 1.4566854,
+   "url": "https://www.nobuhotelibizabay.com/",
+   "a": 2017,
+   "mail": "info-ibiza@nobuhotels.com"
+  },
+  {
+   "n": "Nobu Hotel Caesars Palace",
+   "ville": "Las Vegas",
+   "pays": "USA",
+   "lat": 36.1167079,
+   "lon": -115.1751896,
+   "url": "https://www.caesars.com/nobu-caesars-palace/hotel",
+   "a": 2013
+  },
+  {
+   "n": "Nobu Hotel London Portman Square",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.5161292,
+   "lon": -0.1579068,
+   "url": "https://www.nobuhotels.com/london-portman/",
+   "mail": "guestservices-portmansquare@nobuhotels.com"
+  },
+  {
+   "n": "Nobu Hotel Los Cabos",
+   "ville": "Cabo San Lucas",
+   "pays": "MEX",
+   "lat": 22.8845297,
+   "lon": -109.984812,
+   "url": "https://www.nobuhotels.com/los-cabos/",
+   "a": 2019,
+   "mail": "reservations@nobuhotelloscabos.com"
+  },
+  {
+   "n": "Nobu Hotel Madrid",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.4178802,
+   "lon": -3.6983323,
+   "url": "https://www.nobuhotels.com/madrid/",
+   "a": 2026,
+   "mail": "inquiry-madrid@nobuhotels.com"
+  },
+  {
+   "n": "Nobu Ryokan Malibu",
+   "ville": "Malibu",
+   "pays": "USA",
+   "lat": 34.0391107,
+   "lon": -118.6712244,
+   "url": "https://www.nobuhotels.com/malibu/",
+   "a": 2017
+  },
+  {
+   "n": "Nobu Hotel Manila",
+   "ville": "Manila",
+   "pays": "PHL",
+   "lat": 14.523726,
+   "lon": 120.993013,
+   "url": "https://www.nobuhotels.com/hotel-collection/",
+   "a": 2015
+  },
+  {
+   "n": "Nobu Hotel Marbella",
+   "ville": "Marbella",
+   "pays": "ESP",
+   "lat": 36.5040648,
+   "lon": -4.9250537,
+   "url": "https://www.nobuhotels.com/marbella/",
+   "a": 2018
+  },
+  {
+   "n": "Nobu Hotel Marrakech",
+   "ville": "Marrakech",
+   "pays": "MAR",
+   "lat": 31.6224234,
+   "lon": -8.0006359,
+   "url": "https://www.nobuhotels.com/marrakech/"
+  },
+  {
+   "n": "Nobu Hotel Miami Beach",
+   "ville": "Miami Beach",
+   "pays": "USA",
+   "lat": 25.8194734,
+   "lon": -80.1217672,
+   "url": "https://www.nobuhotels.com/miami-beach/"
+  },
+  {
+   "n": "Nobu Hotel at Caesars New Orleans",
+   "ville": "New Orleans",
+   "pays": "USA",
+   "lat": 29.949775,
+   "lon": -90.0654498,
+   "url": "https://www.caesars.com/nobu-new-orleans",
+   "a": 2024
+  },
+  {
+   "n": "Nobu Hotel Palo Alto",
+   "ville": "Palo Alto",
+   "pays": "USA",
+   "lat": 37.4436027,
+   "lon": -122.1615453,
+   "url": "https://www.nobuhotels.com/palo-alto/",
+   "mail": "guestservices-paloalto@nobuhotels.com"
+  },
+  {
+   "n": "Nobu Hotel Roma",
+   "ville": "Rome",
+   "pays": "ITA",
+   "lat": 41.9083091,
+   "lon": 12.4894783,
+   "url": "https://www.nobuhotels.com/roma/",
+   "a": 2025
+  },
+  {
+   "n": "Nobu Hotel San Sebastián",
+   "ville": "San Sebastián",
+   "pays": "ESP",
+   "lat": 43.3141072,
+   "lon": -1.9937294,
+   "url": "https://www.nobuhotels.com/san-sebastian/",
+   "a": 2023
+  },
+  {
+   "n": "Nobu Hotel Toronto",
+   "ville": "Toronto",
+   "pays": "CAN",
+   "lat": 43.64565,
+   "lon": -79.3901667,
+   "url": "https://www.nobuhotels.com/toronto/",
+   "a": 2025
+  },
+  {
+   "n": "Nobu Hotel Warsaw",
+   "ville": "Warsaw",
+   "pays": "POL",
+   "lat": 52.22304,
+   "lon": 21.0078454,
+   "url": "https://www.nobuhotels.com/warsaw/",
+   "mail": "guestservices-warsaw@nobuhotels.com"
+  },
+  {
+   "n": "Nobu Beach Inn Barbuda",
+   "ville": "Coco Point",
+   "pays": "ATG",
+   "lat": 17.5436988,
+   "lon": -61.7665359,
+   "url": "https://www.nobubeachinn.com/",
+   "e": "chantier",
+   "a": 2027,
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Nashville",
+   "ville": "Nashville",
+   "pays": "USA",
+   "lat": 36.178,
+   "lon": -86.776,
+   "url": "https://www.nobuhotels.com/hotel-collection/nashville/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Hotel Plaza Athénée Nobu New York",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7666004,
+   "lon": -73.9683038,
+   "url": "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-new-york/",
+   "e": "chantier"
+  },
+  {
+   "n": "Nobu Hotel Orlando",
+   "ville": "Orlando",
+   "pays": "USA",
+   "lat": 28.4616154,
+   "lon": -81.4661053,
+   "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-orlando/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Punta Cana",
+   "ville": "Punta Cana",
+   "pays": "DOM",
+   "lat": 18.556551,
+   "lon": -68.3691611,
+   "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-punta-cana/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel San Juan",
+   "ville": "San Juan",
+   "pays": "PRI",
+   "lat": 18.4661805,
+   "lon": -66.1164295,
+   "url": "https://www.nobuhotels.com/hotel-collection/sanjuan/",
+   "e": "chantier",
+   "a": 2028,
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Tulum",
+   "ville": "Tulum",
+   "pays": "MEX",
+   "lat": 20.2086114,
+   "lon": -87.4304296,
+   "url": "https://www.nobuhotels.com/hotel-collection/tulum/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Baku",
+   "ville": "Baku",
+   "pays": "AZE",
+   "lat": 40.5588769,
+   "lon": 50.0065319,
+   "url": "https://www.nobuhotels.com/hotel-collection/baku/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Elbtower Hamburg",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.5349181,
+   "lon": 10.0260408,
+   "url": "https://www.nobuhotels.com/hotel-collection/hamburg/",
+   "e": "chantier"
+  },
+  {
+   "n": "Nobu Hotel Lisbon",
+   "ville": "Lisbon",
+   "pays": "PRT",
+   "lat": 38.7203545,
+   "lon": -9.1457173,
+   "url": "https://www.nobuhotels.com/hotel-collection/lisbon/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Kraków",
+   "ville": "Krakow",
+   "pays": "POL",
+   "lat": 50.0575535,
+   "lon": 19.9176803,
+   "url": "https://www.nobuhotels.com/hotel-collection/krakow/",
+   "e": "chantier"
+  },
+  {
+   "n": "Nobu Hotel Manchester",
+   "ville": "Manchester",
+   "pays": "GBR",
+   "lat": 53.4752075,
+   "lon": -2.2494008,
+   "url": "https://www.nobuhotels.com/hotel-collection/manchester/",
+   "e": "chantier"
+  },
+  {
+   "n": "Nobu Hotel Monte Rei",
+   "ville": "Vila Nova de Cacela",
+   "pays": "PRT",
+   "lat": 37.2130661,
+   "lon": -7.5503233,
+   "url": "https://www.nobuhotels.com/hotel-collection/algarve/",
+   "e": "chantier",
+   "a": 2029,
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Montenegro",
+   "ville": "Budva",
+   "pays": "MNE",
+   "lat": 42.2885656,
+   "lon": 18.8419505,
+   "url": "https://www.nobuhotels.com/hotel-collection/montenegro/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Sofia",
+   "ville": "Sofia",
+   "pays": "BGR",
+   "lat": 42.6941714,
+   "lon": 23.3265711,
+   "url": "https://www.nobuhotels.com/hotel-collection/sofia/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Varna",
+   "ville": "Varna",
+   "pays": "BGR",
+   "lat": 43.2072646,
+   "lon": 27.9294773,
+   "url": "https://www.nobuhotels.com/hotel-collection/varna/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Woolfox",
+   "ville": "Rutland",
+   "pays": "GBR",
+   "lat": 52.7038817,
+   "lon": -0.5622349,
+   "url": "https://www.nobuhotels.com/hotel-collection/woolfox/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Abu Dhabi",
+   "ville": "Abu Dhabi",
+   "pays": "ARE",
+   "lat": 24.5401926,
+   "lon": 54.3993174,
+   "url": "https://www.nobuhotels.com/hotel-collection/abu-dhabi/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Bahrain",
+   "ville": "Manama",
+   "pays": "BHR",
+   "lat": 26.2416766,
+   "lon": 50.5670593,
+   "url": "https://www.nobuhotels.com/hotel-collection/bahrain/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel New Cairo",
+   "ville": "Cairo",
+   "pays": "EGY",
+   "lat": 30.0123303,
+   "lon": 31.5155539,
+   "url": "https://www.nobuhotels.com/hotel-collection/new-cairo/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel West Cairo",
+   "ville": "Cairo",
+   "pays": "EGY",
+   "lat": 30.0702533,
+   "lon": 30.8799211,
+   "url": "https://www.nobuhotels.com/hotel-collection/west-cairo/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel North Coast Egypt",
+   "ville": "Ras El Hekma",
+   "pays": "EGY",
+   "lat": 31.0846584,
+   "lon": 28.0284885,
+   "url": "https://www.nobuhotels.com/hotel-collection/northcoastegypt/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Al Khobar",
+   "ville": "Al Khobar",
+   "pays": "SAU",
+   "lat": 26.2942461,
+   "lon": 50.2250079,
+   "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-al-khobar/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Al Marjan Island",
+   "ville": "Ras Al Khaimah",
+   "pays": "ARE",
+   "lat": 25.6810601,
+   "lon": 55.7432555,
+   "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-al-marjan-island/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Muscat",
+   "ville": "Muscat",
+   "pays": "OMN",
+   "lat": 23.5091205,
+   "lon": 58.6599331,
+   "url": "https://www.nobuhotels.com/hotel-collection/muscat/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Maldives",
+   "ville": "Munyafushi",
+   "pays": "MDV",
+   "lat": 1.9892572,
+   "lon": 73.3092175,
+   "url": "https://www.nobuhotels.com/hotel-collection/maldives/",
+   "e": "chantier"
+  },
+  {
+   "n": "Nobu Hotel Bangkok",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.717,
+   "lon": 100.513,
+   "url": "https://www.nobuhotels.com/hotel-collection/bangkok/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Plaza Athénée Nobu Hotel & Spa Bangkok",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.7232362,
+   "lon": 100.5141301,
+   "url": "https://www.nobuhotels.com/hotel-collection/plaza-athenee-nobu-hotel-bangkok/",
+   "e": "chantier"
+  },
+  {
+   "n": "Nobu Hotel Danang",
+   "ville": "Da Nang",
+   "pays": "VNM",
+   "lat": 16.0635336,
+   "lon": 108.2435983,
+   "url": "https://www.nobuhotels.com/hotel-collection/nobu-hotel-danang/",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Nobu Hotel Saigon",
+   "ville": "Ho Chi Minh City",
+   "pays": "VNM",
+   "lat": 10.7753939,
+   "lon": 106.6996264,
+   "url": "https://www.nobuhotels.com/hotel-collection/saigon/",
+   "e": "chantier",
+   "approx": true
+  }
+ ]
+}
