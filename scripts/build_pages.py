@@ -95,6 +95,7 @@ CARTES = [
     ("millionnaires",           "💎", None,               None,      True),
     ("population",              "👥", None,               None,      True),
     ("metro",                   "🚇", None,               None,      True),
+    ("autoroutes",              "🛣️", None,               None,      True),
     ("hotels",                  "🏨", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
@@ -118,16 +119,19 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes", "autoroutes"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
 SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes"}
+# La carte des autoroutes GARDE sa légende : ses trois couleurs (gratuit,
+# péage, chantier) ne se devinent pas (22/12/2026).
 
 # Les cartes qui ne colorient pas des pays et ont donc leur propre moteur.
 # La carte des métros dessine des lignes sur des villes : ni curseur des
 # années, ni classement de pays coloriés, ni comparateur.
 MOTEURS = {
     "metro": "metro.js",
+    "autoroutes": "autoroutes.js",
     "hotels": "hotels.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
     "entreprises": "bourse.js",
@@ -140,6 +144,7 @@ MOTEURS = {
 # à le télécharger sans attendre d'avoir lu tout le reste.
 PRECHARGES = {
     "metro": "data/metro/monde.json",
+    "autoroutes": "data/autoroutes/monde.json",
     "hotels": "data/hotels/hotels.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
     "entreprises": "data/bourse/entreprises.json",
@@ -161,7 +166,8 @@ CATEGORIES = [
                         "millionnaires",
                         "entreprises"]),
     ("demographie", "👥", ["population"]),
-    ("infrastructure", "🏗️", ["metro"]),
+    # Autoroutes : ajoutée le 22/12/2026 (Antonin), d'après OpenStreetMap.
+    ("infrastructure", "🏗️", ["metro", "autoroutes"]),
     # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
     # passent depuis Infrastructure.
     # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly, Beauvais et Nice le 22/12/2026.
@@ -310,7 +316,7 @@ LANGUES.append({
             "nom": "Infrastructure",
             "texte": "Les réseaux qui font tenir une ville et un pays.",
             "h1": "Les infrastructures du monde, en cartes.",
-            "intro": "Les métros du monde, ville par ville et ligne par ligne, dans leurs vraies couleurs.",
+            "intro": "Les métros du monde, ville par ville et ligne par ligne, dans leurs vraies couleurs ; et les autoroutes, gratuites, à péage et en construction.",
         },
         "voyage": {
             "slug": "voyage",
@@ -430,6 +436,15 @@ LANGUES.append({
             "titre": "Carte des lignes aériennes — toutes les destinations de Paris (Charles de Gaulle, Orly, Beauvais) et de Nice, et les compagnies qui y vont | StatsMaps",
             "description": "La carte des lignes aériennes au départ de Paris-Charles de Gaulle (Roissy), Paris-Orly, Paris-Beauvais et Nice Côte d’Azur : chaque destination, les compagnies qui y vont avec leur logo et leur terminal, et les nouvelles lignes à venir. D’après les sites officiels des aéroports.",
         },
+        "autoroutes": {
+            "slug": "autoroutes",
+            "nom": "Autoroutes",
+            "nav": "Autoroutes", "nav_court": "Autoroutes",
+            "texte": "Toutes les autoroutes du monde : gratuites, à péage et en construction.",
+            "h1": "Carte des autoroutes du monde",
+            "titre": "Carte des autoroutes du monde — gratuites, à péage et en construction | StatsMaps",
+            "description": "La carte de toutes les autoroutes du monde, d’après OpenStreetMap : en vert les gratuites, en jaune celles à péage, en orange celles en construction. Classement des pays par kilomètres d’autoroute, par habitant, part à péage et chantiers.",
+        },
         "metro": {
             "slug": "metro",
             "nom": "Métros",
@@ -514,7 +529,7 @@ LANGUES.append({
             "nom": "Infrastructure",
             "texte": "The networks that hold a city and a country together.",
             "h1": "The world’s infrastructure, mapped.",
-            "intro": "The world’s metro systems, city by city and line by line, in their real colours.",
+            "intro": "The world’s metro systems, city by city and line by line, in their real colours; and its motorways, toll-free, toll and under construction.",
         },
         "voyage": {
             "slug": "travel",
@@ -628,6 +643,15 @@ LANGUES.append({
             "h1": "Map of the world’s hotels",
             "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI and Hilton, open and under construction | StatsMaps",
             "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI and Hilton hotels around the world, plus the Ritz Paris and the Ritz London, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
+        },
+        "autoroutes": {
+            "slug": "motorways",
+            "nom": "Motorways",
+            "nav": "Motorways", "nav_court": "Motorways",
+            "texte": "Every motorway in the world: toll-free, toll and under construction.",
+            "h1": "Map of the world’s motorways",
+            "titre": "Map of the world’s motorways — toll-free, toll and under construction | StatsMaps",
+            "description": "A map of every motorway in the world, from OpenStreetMap: toll-free in green, toll roads in yellow, under construction in orange. Countries ranked by kilometres of motorway, per inhabitant, share of toll roads and construction.",
         },
         "metro": {
             "slug": "metro",
@@ -954,7 +978,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "lignes-aeriennes"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "lignes-aeriennes", "autoroutes"}
 
 
 def chiffres_presents(id_carte):

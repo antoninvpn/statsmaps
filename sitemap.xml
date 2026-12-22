@@ -240,6 +240,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/autoroutes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/autoroutes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/motorways/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/autoroutes/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/motorways/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/autoroutes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/motorways/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/autoroutes/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/hotels/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/hotels/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/hotels/"/>

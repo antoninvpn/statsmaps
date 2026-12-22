@@ -8,6 +8,10 @@
 # C'est gros, ça se retélécharge tout seul, et ce n'est pas le site.
 scripts/.cache-metro/
 
+# Ce que build_autoroutes.py a téléchargé chez OpenStreetMap (plusieurs
+# centaines de mégaoctets, qui se retéléchargent tout seuls).
+scripts/.cache-autoroutes/
+
 # Ce que build_bourse.py a téléchargé chez Wikidata (pas les logos, qui
 # eux font partie du site et sont dans data/bourse/logos/).
 scripts/.cache-bourse/
