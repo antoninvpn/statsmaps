@@ -565,6 +565,45 @@ AVIONS = {
             ("Su-25", 13, 13),
         ],
     },
+    # Arménie. Lu le 22/12/2026. Les 2 Su-25 biplaces sont rangés avec les
+    # avions d'école. Le second tableau (armée de l'air du Haut-Karabakh,
+    # dissoute en 2023) n'est pas compté.
+    "ARM": {
+        "source": "https://en.wikipedia.org/wiki/Armenian_Air_Force",
+        "avions": [
+            ("Su-25K", 16, 16),
+            ("Su-30SM", 4, 4),
+        ],
+    },
+    # Géorgie. Lu le 22/12/2026. Partie « Attack » du tableau.
+    "GEO": {
+        "source": "https://en.wikipedia.org/wiki/Georgian_Air_Force",
+        "avions": [
+            ("Su-25", 9, 9),
+        ],
+    },
+    # Syrie. Lu le 22/12/2026. Après la chute du régime Assad, Flight Global
+    # a retiré la Syrie de son annuaire ; Wikipédia cite l'IISS (Military
+    # Balance 2026) : 2 Su-22.
+    "SYR": {
+        "source": "https://en.wikipedia.org/wiki/Syrian_Air_Force",
+        "avions": [
+            ("Su-22M3/M4", 2, 2),
+        ],
+    },
+    # Israël. Lu le 22/12/2026. Le chiffre 66 couvre deux lignes du tableau
+    # (rowspan) : les F-15A/C/D ET les F-15I. La case vide est celle des
+    # F-15IA, pas encore livrés.
+    # À venir : 50 F-15IA et 52 F-35I commandés.
+    "ISR": {
+        "source": "https://en.wikipedia.org/wiki/Israeli_Air_Force",
+        "avions": [
+            ("F-15A/C/D et F-15I", 66, 66),
+            ("F-15IA", 0, 50),
+            ("F-16C/I", 173, 173),
+            ("F-35I", 48, 48 + 52),
+        ],
+    },
 }
 
 
