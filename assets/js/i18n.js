@@ -214,7 +214,7 @@ window.StatsMapsTextes = {
     vols_prevu_annee: "reprise espérée en {d}",
     vols_compagnie_inconnue: "Compagnie pas encore annoncée",
     vols_source: "source",
-    vols_source_pied: 'Destinations, compagnies et terminaux : <a href="https://www.parisaeroport.fr/fr/passagers/vols/destinations/cdg" target="_blank" rel="noopener">Paris Aéroport</a> (relevé du {maj}) · Lignes à venir : Wikipédia et annonces des compagnies · Noms et logos : Wikidata, Wikimedia Commons · Positions : Wikidata, OurAirports',
+    vols_source_pied: 'Destinations, compagnies et terminaux : <a href="https://www.parisaeroport.fr/fr/passagers/vols/destinations/cdg" target="_blank" rel="noopener">Paris Aéroport</a> et <a href="https://www.aeroportparisbeauvais.com/vols/destinations" target="_blank" rel="noopener">Aéroport Paris-Beauvais</a> (relevé du {maj}) · Lignes à venir : Wikipédia et annonces des compagnies · Noms et logos : Wikidata, Wikimedia Commons · Positions : Wikidata, OurAirports',
     metro_source: 'Liste des métros, ouverture, dernière extension : Wikipédia (<a href="https://en.wikipedia.org/wiki/List_of_metro_systems" target="_blank" rel="noopener">List of metro systems</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>) · Tracés, couleurs, stations : OpenStreetMap · Noms, fréquentation, dates des stations : Wikidata · Stations de Sydney : Wikipédia · Logos : Wikimedia Commons · Photos satellite et noms des lieux : Esri',
 
     /* --- La carte des entreprises cotées ------------------------------------
@@ -470,7 +470,7 @@ window.StatsMapsTextes = {
     vols_prevu_annee: "expected to resume in {d}",
     vols_compagnie_inconnue: "Airline not yet announced",
     vols_source: "source",
-    vols_source_pied: 'Destinations, airlines and terminals: <a href="https://www.parisaeroport.fr/fr/passagers/vols/destinations/cdg" target="_blank" rel="noopener">Paris Aéroport</a> (as of {maj}) · Upcoming routes: Wikipedia and airline announcements · Names and logos: Wikidata, Wikimedia Commons · Positions: Wikidata, OurAirports',
+    vols_source_pied: 'Destinations, airlines and terminals: <a href="https://www.parisaeroport.fr/fr/passagers/vols/destinations/cdg" target="_blank" rel="noopener">Paris Aéroport</a> and <a href="https://www.aeroportparisbeauvais.com/vols/destinations" target="_blank" rel="noopener">Paris Beauvais Airport</a> (as of {maj}) · Upcoming routes: Wikipedia and airline announcements · Names and logos: Wikidata, Wikimedia Commons · Positions: Wikidata, OurAirports',
     metro_source: 'Metro list, opening, last expansion: Wikipedia (<a href="https://en.wikipedia.org/wiki/List_of_metro_systems" target="_blank" rel="noopener">List of metro systems</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>) · Lines, colours, stations: OpenStreetMap · Names, ridership, station dates: Wikidata · Sydney stations: Wikipedia · Logos: Wikimedia Commons · Satellite imagery and place names: Esri',
 
     /* La carte des entreprises cotées */

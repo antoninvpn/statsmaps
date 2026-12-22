@@ -330,6 +330,17 @@
    "vOa": "Manama",
    "wd": "Q637639"
   },
+  "BAY": {
+   "aEn": "Maramures International Airport",
+   "aFr": "aéroport de Baia Mare",
+   "lat": 47.6583,
+   "lon": 23.4664,
+   "oa": "Maramureș International Airport",
+   "vEn": "Baia Mare",
+   "vFr": "Baia Mare",
+   "vOa": "Tăuții-Măgherăuș",
+   "wd": "Q1430921"
+  },
   "BBU": {
    "aEn": "Bucharest Băneasa Aurel Vlaicu International Airport",
    "aFr": "aéroport international Aurel-Vlaicu",
@@ -891,6 +902,17 @@
    "vOa": "Souda",
    "wd": "Q1232348"
   },
+  "CIA": {
+   "aEn": "Rome Ciampino Airport",
+   "aFr": "aéroport international de Rome-Ciampino",
+   "lat": 41.7995,
+   "lon": 12.5914,
+   "oa": "Ciampino–G. B. Pastine International Airport",
+   "vEn": "Rome",
+   "vFr": "Rome",
+   "vOa": "Rome",
+   "wd": "Q1132616"
+  },
   "CIY": {
    "aEn": "Comiso Airport",
    "aFr": "aéroport de Comiso",
@@ -923,6 +945,17 @@
    "vFr": "Conakry",
    "vOa": "Conakry",
    "wd": "Q644978"
+  },
+  "CLJ": {
+   "aEn": "Cluj International Airport",
+   "aFr": "aéroport international de Cluj",
+   "lat": 46.7851,
+   "lon": 23.6861,
+   "oa": "Avram Iancu Cluj International Airport",
+   "vEn": "Cluj-Napoca",
+   "vFr": "Cluj-Napoca",
+   "vOa": "Cluj-Napoca",
+   "wd": "Q1068685"
   },
   "CLT": {
    "aEn": "Charlotte Douglas International Airport",
@@ -1000,6 +1033,17 @@
    "vFr": "Le Cap",
    "vOa": "Cape Town",
    "wd": "Q854130"
+  },
+  "CRA": {
+   "aEn": "Craiova Airport",
+   "aFr": "aéroport international de Craiova",
+   "lat": 44.3181,
+   "lon": 23.8886,
+   "oa": "Craiova International Airport",
+   "vEn": "Craiova",
+   "vFr": "Craiova",
+   "vOa": "Craiova",
+   "wd": "Q1431146"
   },
   "CSK": {
    "aEn": "Cap Skirring Airport",
@@ -1683,6 +1727,17 @@
    "vOa": "Patras",
    "wd": "Q996497"
   },
+  "GRO": {
+   "aEn": "Girona-Costa Brava Airport",
+   "aFr": "aéroport de Gérone-Costa Brava",
+   "lat": 41.8981,
+   "lon": 2.766,
+   "oa": "Girona-Costa Brava Airport",
+   "vEn": "Girona",
+   "vFr": "Gérone",
+   "vOa": "Girona",
+   "wd": "Q1142410"
+  },
   "GRU": {
    "aEn": "São Paulo-Guarulhos International Airport",
    "aFr": "aéroport international de São Paulo-Guarulhos",
@@ -1847,6 +1902,17 @@
    "vFr": "Houston",
    "vOa": "Houston",
    "wd": "Q744748"
+  },
+  "IAS": {
+   "aEn": "Iași International Airport",
+   "aFr": "aéroport international de Iași",
+   "lat": 47.1789,
+   "lon": 27.62,
+   "oa": "Iaşi International Airport",
+   "vEn": "Iași",
+   "vFr": "Iași",
+   "vOa": "Iaşi",
+   "wd": "Q1431529"
   },
   "IBZ": {
    "aEn": "Ibiza Airport",
@@ -2177,6 +2243,17 @@
    "vFr": "Kaunas",
    "vOa": "Kaunas",
    "wd": "Q847695"
+  },
+  "KUT": {
+   "aEn": "Kutaisi International Airport",
+   "aFr": "aéroport international David-IV de Koutaïssi",
+   "lat": 42.1764,
+   "lon": 42.4825,
+   "oa": "David the Builder Kutaisi International Airport",
+   "vEn": "Kutaisi",
+   "vFr": "Koutaïssi",
+   "vOa": "Kopitnari",
+   "wd": "Q1156904"
   },
   "KWE": {
    "aEn": "Guiyang Longdongbao International Airport",
@@ -3210,6 +3287,16 @@
    "vOa": "Pointe Noire",
    "wd": "Q1432398"
   },
+  "POZ": {
+   "aEn": "Poznań-Ławica Airport",
+   "aFr": "aéroport Henryk-Wieniawski de Poznań",
+   "lat": 52.421,
+   "lon": 16.8263,
+   "oa": "Poznań-Ławica Airport",
+   "vEn": "Poznań",
+   "vOa": "Poznań",
+   "wd": "Q1361639"
+  },
   "PPT": {
    "aEn": "Tahiti-Faa'a Airbase",
    "aFr": "Détachement air 190 Tahiti-Faa'a",
@@ -3383,6 +3470,17 @@
    "vFr": "Rodez",
    "vOa": "Rodez/Marcillac",
    "wd": "Q1432617"
+  },
+  "REG": {
+   "aEn": "Reggio Calabria Airport",
+   "aFr": "aéroport de Reggio de Calabre",
+   "lat": 38.0719,
+   "lon": 15.6536,
+   "oa": "Reggio Calabria Airport",
+   "vEn": "Reggio Calabria",
+   "vFr": "Reggio de Calabre",
+   "vOa": "Reggio Calabria",
+   "wd": "Q1432582"
   },
   "REU": {
    "aEn": "Reus Airport",
@@ -3656,6 +3754,17 @@
    "vFr": "Singapour",
    "vOa": "Singapore",
    "wd": "Q32159"
+  },
+  "SJJ": {
+   "aEn": "Sarajevo International Airport (SJJ)",
+   "aFr": "aéroport international de Sarajevo",
+   "lat": 43.8261,
+   "lon": 18.3374,
+   "oa": "Sarajevo International Airport",
+   "vEn": "Sarajevo",
+   "vFr": "Sarajevo",
+   "vOa": "Sarajevo",
+   "wd": "Q740392"
   },
   "SJO": {
    "aEn": "Juan Santamaría International Airport",
@@ -3954,6 +4063,17 @@
    "vOa": "Podgorica",
    "wd": "Q844825"
   },
+  "TGM": {
+   "aEn": "Târgu Mureș International Airport",
+   "aFr": "aéroport international de Târgu Mureș",
+   "lat": 46.4678,
+   "lon": 24.4125,
+   "oa": "Târgu Mureş Transilvania International Airport",
+   "vEn": "Târgu Mureș",
+   "vFr": "Târgu Mureș",
+   "vOa": "Recea",
+   "wd": "Q645100"
+  },
   "TIA": {
    "aEn": "Tirana International Airport Nënë Tereza",
    "aFr": "aéroport international de Tirana",
@@ -4117,6 +4237,39 @@
    "vOa": "Caselle Torinese (TO)",
    "wd": "Q528184"
   },
+  "TRS": {
+   "aEn": "Trieste – Friuli Venezia Giulia Airport",
+   "aFr": "aéroport du Frioul-Vénétie julienne",
+   "lat": 45.8212,
+   "lon": 13.4856,
+   "oa": "Trieste Airport",
+   "vEn": "Trieste",
+   "vFr": "Trieste",
+   "vOa": "Ronchi dei Legionari/Trieste",
+   "wd": "Q893154"
+  },
+  "TSF": {
+   "aEn": "Treviso Airport",
+   "aFr": "aéroport de Trévise",
+   "lat": 45.6508,
+   "lon": 12.1978,
+   "oa": "Treviso Airport",
+   "vEn": "Venice",
+   "vFr": "Venise",
+   "vOa": "Treviso (TV)",
+   "wd": "Q513474"
+  },
+  "TSR": {
+   "aEn": "Traian Vuia International Airport",
+   "aFr": "aéroport international Traian-Vuia",
+   "lat": 45.81,
+   "lon": 21.3381,
+   "oa": "Timișoara Traian Vuia International Airport",
+   "vEn": "Timiș County",
+   "vFr": "Timiș",
+   "vOa": "Timişoara",
+   "wd": "Q1417736"
+  },
   "TTU": {
    "aEn": "Tetouan Saniat R'mel Airport",
    "aFr": "Aéroport de Tétouan Saniat R'mel",
@@ -4139,6 +4292,17 @@
    "vOa": "Tunis",
    "wd": "Q1141214"
   },
+  "TZL": {
+   "aEn": "Tuzla International Airport",
+   "aFr": "aéroport international de Tuzla",
+   "lat": 44.4586,
+   "lon": 18.7248,
+   "oa": "Tuzla International Airport",
+   "vEn": "Tuzla",
+   "vFr": "Tuzla",
+   "vOa": "Dubrave Gornje",
+   "wd": "Q1433133"
+  },
   "UGC": {
    "aEn": "Urgench International Airport",
    "aFr": "aéroport d'Ourguentch",
@@ -4160,6 +4324,17 @@
    "vFr": "Al-'Ula",
    "vOa": "Al-Ula",
    "wd": "Q4120431"
+  },
+  "VAR": {
+   "aEn": "Varna Airport",
+   "aFr": "aéroport de Varna",
+   "lat": 43.2319,
+   "lon": 27.8253,
+   "oa": "Varna Airport",
+   "vEn": "Varna",
+   "vFr": "Varna",
+   "vOa": "Varna",
+   "wd": "Q1423410"
   },
   "VCE": {
    "aEn": "Venice Marco Polo Airport",
@@ -4259,6 +4434,28 @@
    "vFr": "Varsovie",
    "vOa": "Warsaw",
    "wd": "Q465071"
+  },
+  "WMI": {
+   "aEn": "Warsaw-Modlin Mazovia Airport",
+   "aFr": "aéroport de Mazovie Varsovie-Modlin",
+   "lat": 52.4511,
+   "lon": 20.6517,
+   "oa": "Warsaw Modlin Airport",
+   "vEn": "Warsaw",
+   "vFr": "Varsovie",
+   "vOa": "Nowy Dwór Mazowiecki",
+   "wd": "Q1401995"
+  },
+  "WRO": {
+   "aEn": "Wrocław – Copernicus Airport",
+   "aFr": "aéroport de Wrocław-Nicolas-Copernic",
+   "lat": 51.1028,
+   "lon": 16.8858,
+   "oa": "Copernicus Wrocław Airport",
+   "vEn": "Wrocław",
+   "vFr": "Wrocław",
+   "vOa": "Wrocław",
+   "wd": "Q1107152"
   },
   "XCR": {
    "aEn": "Vatry Air Base",
@@ -4379,6 +4576,17 @@
    "vFr": "Toronto",
    "vOa": "Toronto",
    "wd": "Q242066"
+  },
+  "ZAD": {
+   "aEn": "Zadar Airport",
+   "aFr": "aéroport de Zadar",
+   "lat": 44.1083,
+   "lon": 15.3467,
+   "oa": "Zadar Airport",
+   "vEn": "Zadar",
+   "vFr": "Zadar",
+   "vOa": "Zadar",
+   "wd": "Q155359"
   },
   "ZAG": {
    "aEn": "Zagreb Airport",
@@ -4775,6 +4983,13 @@
    "pays": "IS",
    "wd": "Q216645"
   },
+  "FR": {
+   "fichier": "FR.svg",
+   "logo": "Ryanair wordmark.svg",
+   "nom": "Ryanair",
+   "pays": "IE",
+   "wd": "Q170614"
+  },
   "FRO": {
    "nom": "Frost Air",
    "wd": "Q140726936"
@@ -5032,6 +5247,10 @@
    "pays": "IT",
    "wd": "Q73986"
   },
+  "OE": {
+   "nom": "Lauda Europe",
+   "pays": "MT"
+  },
   "OS": {
    "fichier": "OS.svg",
    "logo": "Austrian Airlines Logo 2018.svg",
@@ -5071,6 +5290,13 @@
    "nom": "Pakistan International Airlines",
    "pays": "PK",
    "wd": "Q204887"
+  },
+  "PQ": {
+   "fichier": "PQ.svg",
+   "logo": "SkyUp Airlines logo.svg",
+   "nom": "SkyUp",
+   "pays": "UA",
+   "wd": "Q47009940"
   },
   "PUE": {
    "fichier": "PUE.svg",

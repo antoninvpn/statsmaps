@@ -442,6 +442,7 @@
      « 1 3 » -> « Orly 1 et 3 ». */
   function terminaux(texte) {
     var liste = String(texte || "").split(" ").filter(Boolean);
+    if (!liste.length) return "";  /* Beauvais : pas de terminal par ligne */
     var fin = liste.length < 2 ? liste.join("") :
       liste.slice(0, -1).join(", ") + " " + t("hotels_et") + " " + liste[liste.length - 1];
     var mot = departCourant().t;

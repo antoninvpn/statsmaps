@@ -1,0 +1,1175 @@
+{
+ "date": "2026-12-22",
+ "source": "https://www.aeroportparisbeauvais.com/vols/destinations",
+ "destinations": [
+  {
+   "iata": "AGA",
+   "nom": "Agadir",
+   "ville": "Agadir",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/agadir",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "ALC",
+   "nom": "Alicante",
+   "ville": "Alicante",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/alicante",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "AMM",
+   "nom": "Amman",
+   "ville": "Amman",
+   "iso2": "JO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/amman",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BAY",
+   "nom": "Baia Mare",
+   "ville": "Baia Mare",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/baia-mare",
+   "compagnies": [
+    {
+     "code": "H4",
+     "nom": "HiSky",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BCN",
+   "nom": "Barcelone",
+   "ville": "Barcelone",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/barcelone",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BRI",
+   "nom": "Bari",
+   "ville": "Bari",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/bari",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BIA",
+   "nom": "Bastia",
+   "ville": "Bastia",
+   "iso2": "FR",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/bastia",
+   "compagnies": [
+    {
+     "code": "V7",
+     "nom": "Volotea",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BEG",
+   "nom": "Belgrade",
+   "ville": "Belgrade",
+   "iso2": "RS",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/belgrade",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BHX",
+   "nom": "Birmingham",
+   "ville": "Birmingham",
+   "iso2": "GB",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/birmingham",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BLQ",
+   "nom": "Bologne",
+   "ville": "Bologne",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/bologne",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BDS",
+   "nom": "Brindisi",
+   "ville": "Brindisi",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/brindisi",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "OTP",
+   "nom": "Bucarest",
+   "ville": "Bucarest",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/bucarest",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BUD",
+   "nom": "Budapest",
+   "ville": "Budapest",
+   "iso2": "HU",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/budapest",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "CAG",
+   "nom": "Cagliari",
+   "ville": "Cagliari",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/cagliari",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "CTA",
+   "nom": "Catane",
+   "ville": "Catane",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/catane",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "RMO",
+   "nom": "Chişinău",
+   "ville": "Chişinău",
+   "iso2": "MD",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/chisinau",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    },
+    {
+     "code": "H4",
+     "nom": "HiSky",
+     "terminal": ""
+    },
+    {
+     "code": "PQ",
+     "nom": "SkyUp",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "CLJ",
+   "nom": "Cluj-Napoca",
+   "ville": "Cluj-Napoca",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/cluj-napoca",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    },
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "CPH",
+   "nom": "Copenhague",
+   "ville": "Copenhague",
+   "iso2": "DK",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/copenhague",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "ORK",
+   "nom": "Cork",
+   "ville": "Cork",
+   "iso2": "IE",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/cork",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "KRK",
+   "nom": "Cracovie",
+   "ville": "Cracovie",
+   "iso2": "PL",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/cracovie",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    },
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "CRA",
+   "nom": "Craiova",
+   "ville": "Craiova",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/craiova",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "DUB",
+   "nom": "Dublin",
+   "ville": "Dublin",
+   "iso2": "IE",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/dublin",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "DBV",
+   "nom": "Dubrovnik",
+   "ville": "Dubrovnik",
+   "iso2": "HR",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/dubrovnik",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "EDI",
+   "nom": "Edimbourg",
+   "ville": "Edimbourg",
+   "iso2": "GB",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/edimbourg",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "EVN",
+   "nom": "Erevan",
+   "ville": "Erevan",
+   "iso2": "AM",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/erevan",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "ESU",
+   "nom": "Essaouira",
+   "ville": "Essaouira",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/essaouira",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "FAO",
+   "nom": "Faro",
+   "ville": "Faro",
+   "iso2": "PT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/faro",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "FEZ",
+   "nom": "Fès",
+   "ville": "Fès",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/fes",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "FSC",
+   "nom": "Figari",
+   "ville": "Figari",
+   "iso2": "FR",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/figari",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "GDN",
+   "nom": "Gdansk",
+   "ville": "Gdansk",
+   "iso2": "PL",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/gdansk",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "GRO",
+   "nom": "Gérone",
+   "ville": "Gérone",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/gerone",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "IAS",
+   "nom": "Iași",
+   "ville": "Iași",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/iasi",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    },
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "IBZ",
+   "nom": "Ibiza",
+   "ville": "Ibiza",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/ibiza",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "KUT",
+   "nom": "Koutaïssi",
+   "ville": "Koutaïssi",
+   "iso2": "GE",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/koutaissi",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "LIS",
+   "nom": "Lisbonne",
+   "ville": "Lisbonne",
+   "iso2": "PT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/lisbonne",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "FNC",
+   "nom": "Madère Funchal",
+   "ville": "Madère Funchal",
+   "iso2": "PT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/madere-funchal",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "MAD",
+   "nom": "Madrid",
+   "ville": "Madrid",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/madrid",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "AGP",
+   "nom": "Malaga",
+   "ville": "Malaga",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/malaga",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "MLA",
+   "nom": "Malte",
+   "ville": "Malte",
+   "iso2": "MT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/malte",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "MAN",
+   "nom": "Manchester",
+   "ville": "Manchester",
+   "iso2": "GB",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/manchester",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "RAK",
+   "nom": "Marrakech",
+   "ville": "Marrakech",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/marrakech",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "BGY",
+   "nom": "Milan-Bergame",
+   "ville": "Milan-Bergame",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/milan-bergame",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "MXP",
+   "nom": "Milan-Malpensa",
+   "ville": "Milan-Malpensa",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/milan-malpensa",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "NDR",
+   "nom": "Nador",
+   "ville": "Nador",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/nador",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "NAP",
+   "nom": "Naples",
+   "ville": "Naples",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/naples",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "OLB",
+   "nom": "Olbia",
+   "ville": "Olbia",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/olbia",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "OUD",
+   "nom": "Oujda",
+   "ville": "Oujda",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/oujda",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "PMO",
+   "nom": "Palerme",
+   "ville": "Palerme",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/palerme",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "PMI",
+   "nom": "Palma de Majorque",
+   "ville": "Palma de Majorque",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/palma-de-majorque",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "PFO",
+   "nom": "Paphos",
+   "ville": "Paphos",
+   "iso2": "CY",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/paphos",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "PSA",
+   "nom": "Pise",
+   "ville": "Pise",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/pise",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TGD",
+   "nom": "Podgorica",
+   "ville": "Podgorica",
+   "iso2": "ME",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/podgorica",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "OPO",
+   "nom": "Porto",
+   "ville": "Porto",
+   "iso2": "PT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/porto",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "POZ",
+   "nom": "Poznań",
+   "ville": "Poznań",
+   "iso2": "PL",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/poznan",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    },
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "PRG",
+   "nom": "Prague",
+   "ville": "Prague",
+   "iso2": "CZ",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/prague",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "RBA",
+   "nom": "Rabat",
+   "ville": "Rabat",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/rabat",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "REG",
+   "nom": "Reggio Calabria",
+   "ville": "Reggio Calabria",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/reggio-calabria",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "CIA",
+   "nom": "Rome",
+   "ville": "Rome",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/rome",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "RVN",
+   "nom": "Rovaniemi",
+   "ville": "Rovaniemi",
+   "iso2": "FI",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/rovaniemi",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "SJJ",
+   "nom": "Sarajevo",
+   "ville": "Sarajevo",
+   "iso2": "BA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/sarajevo",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "SVQ",
+   "nom": "Séville",
+   "ville": "Séville",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/seville",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "SKP",
+   "nom": "Skopje",
+   "ville": "Skopje",
+   "iso2": "MK",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/skopje",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "SOF",
+   "nom": "Sofia",
+   "ville": "Sofia",
+   "iso2": "BG",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/sofia",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "ARN",
+   "nom": "Stockholm",
+   "ville": "Stockholm",
+   "iso2": "SE",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/stockholm",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TNG",
+   "nom": "Tanger",
+   "ville": "Tanger",
+   "iso2": "MA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/tanger",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TGM",
+   "nom": "Târgu Mureș",
+   "ville": "Târgu Mureș",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/targu-mures",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TFS",
+   "nom": "Ténérife",
+   "ville": "Ténérife",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/tenerife",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "SKG",
+   "nom": "Thessalonique",
+   "ville": "Thessalonique",
+   "iso2": "GR",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/thessalonique",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TSR",
+   "nom": "Timisoara",
+   "ville": "Timisoara",
+   "iso2": "RO",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/timisoara",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TIA",
+   "nom": "Tirana",
+   "ville": "Tirana",
+   "iso2": "AL",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/tirana",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    },
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TRS",
+   "nom": "Trieste",
+   "ville": "Trieste",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/trieste",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TZL",
+   "nom": "Tuzla",
+   "ville": "Tuzla",
+   "iso2": "BA",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/tuzla",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "VLC",
+   "nom": "Valence",
+   "ville": "Valence",
+   "iso2": "ES",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/valence",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "VAR",
+   "nom": "Varna",
+   "ville": "Varna",
+   "iso2": "BG",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/varna",
+   "compagnies": [
+    {
+     "code": "W6",
+     "nom": "Wizz Air",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "WMI",
+   "nom": "Varsovie",
+   "ville": "Varsovie",
+   "iso2": "PL",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/varsovie",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "TSF",
+   "nom": "Venise-Trevise",
+   "ville": "Venise-Trevise",
+   "iso2": "IT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/venise-trevise",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "VIE",
+   "nom": "Vienne",
+   "ville": "Vienne",
+   "iso2": "AT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/vienne",
+   "compagnies": [
+    {
+     "code": "OE",
+     "nom": "Lauda",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "VNO",
+   "nom": "Vilnius",
+   "ville": "Vilnius",
+   "iso2": "LT",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/vilnius",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "WRO",
+   "nom": "Wroclaw",
+   "ville": "Wroclaw",
+   "iso2": "PL",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/wroclaw",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "ZAD",
+   "nom": "Zadar",
+   "ville": "Zadar",
+   "iso2": "HR",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/zadar",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  },
+  {
+   "iata": "ZAG",
+   "nom": "Zagreb",
+   "ville": "Zagreb",
+   "iso2": "HR",
+   "fiche": "https://www.aeroportparisbeauvais.com/vols/destinations/zagreb",
+   "compagnies": [
+    {
+     "code": "FR",
+     "nom": "Ryanair",
+     "terminal": ""
+    }
+   ]
+  }
+ ]
+}
