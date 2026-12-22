@@ -1,0 +1,451 @@
+{
+"source": "hilton.com (fichier hotel-summary-extract.json, 22/12/2026) : les 55 hôtels Canopy by Hilton (code PY) avec leur position. Chine : Chengdu et West Lake à la position OpenStreetMap, les 3 autres converties GCJ-02 → WGS84. Ouverture en 2027 = en construction. Pas d'e-mail ni d'années (règle Hilton).",
+"hotels": [
+{
+"n": "Canopy by Hilton Atlanta Midtown",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.793239,
+"lon": -84.388054,
+"url": "https://www.hilton.com/fr/hotels/atlmwpy-canopy-atlanta-midtown/"
+},
+{
+"n": "Canopy by Hilton Austin Downtown",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.270115,
+"lon": -97.748612,
+"url": "https://www.hilton.com/fr/hotels/ausskpy-canopy-austin-downtown/"
+},
+{
+"n": "Canopy by Hilton Baltimore Harbor Point",
+"ville": "Baltimore",
+"pays": "USA",
+"lat": 39.27998,
+"lon": -76.59752,
+"url": "https://www.hilton.com/fr/hotels/bwihppy-canopy-baltimore-harbor-point/"
+},
+{
+"n": "Canopy by Hilton Bangkok Sukhumvit",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.737517,
+"lon": 100.557856,
+"url": "https://www.hilton.com/fr/hotels/bkkthpy-canopy-bangkok-sukhumvit/"
+},
+{
+"n": "Canopy by Hilton Boston Downtown",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.361656,
+"lon": -71.055908,
+"url": "https://www.hilton.com/fr/hotels/bostnpy-canopy-boston-downtown/"
+},
+{
+"n": "Canopy by Hilton Cancun La Isla",
+"ville": "Cancun",
+"pays": "MEX",
+"lat": 21.112228,
+"lon": -86.761985,
+"url": "https://www.hilton.com/fr/hotels/cunlipy-canopy-cancun-la-isla/"
+},
+{
+"n": "Canopy by Hilton Cannes",
+"ville": "Cannes",
+"pays": "FRA",
+"lat": 43.548464,
+"lon": 7.012171,
+"url": "https://www.hilton.com/fr/hotels/ceqcfpy-canopy-cannes/"
+},
+{
+"n": "Canopy by Hilton Cape Town Longkloof",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.928114,
+"lon": 18.410538,
+"url": "https://www.hilton.com/fr/hotels/cptlopy-canopy-cape-town-longkloof/"
+},
+{
+"n": "Canopy by Hilton Charlotte Southpark",
+"ville": "Charlotte",
+"pays": "USA",
+"lat": 35.149639,
+"lon": -80.839319,
+"url": "https://www.hilton.com/fr/hotels/cltpypy-canopy-charlotte-southpark/"
+},
+{
+"n": "Canopy by Hilton Chengdu City Centre",
+"ville": "Chengdu",
+"pays": "CHN",
+"lat": 30.658334,
+"lon": 104.062172,
+"url": "https://www.hilton.com/fr/hotels/ctulcpy-canopy-chengdu-city-centre/"
+},
+{
+"n": "Canopy by Hilton Chicago Central Loop",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.878423,
+"lon": -87.63488,
+"url": "https://www.hilton.com/fr/hotels/chijbpy-canopy-chicago-central-loop/"
+},
+{
+"n": "Canopy by Hilton Columbus Downtown Short North",
+"ville": "Columbus",
+"pays": "USA",
+"lat": 39.968824,
+"lon": -82.999831,
+"url": "https://www.hilton.com/fr/hotels/cmhpypy-canopy-columbus-downtown-short-north/"
+},
+{
+"n": "Canopy by Hilton Dallas Frisco Station",
+"ville": "Frisco",
+"pays": "USA",
+"lat": 33.115334,
+"lon": -96.829167,
+"url": "https://www.hilton.com/fr/hotels/dfwfspy-canopy-dallas-frisco-station/"
+},
+{
+"n": "Canopy by Hilton Dallas Uptown",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.806788,
+"lon": -96.794966,
+"url": "https://www.hilton.com/fr/hotels/dfwrmpy-canopy-dallas-uptown/"
+},
+{
+"n": "Canopy by Hilton Deer Valley",
+"ville": "Park City",
+"pays": "USA",
+"lat": 40.635636,
+"lon": -111.451535,
+"url": "https://www.hilton.com/fr/hotels/slcvepy-canopy-deer-valley/"
+},
+{
+"n": "Canopy by Hilton Dubai Al Seef",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.256274,
+"lon": 55.311944,
+"url": "https://www.hilton.com/fr/hotels/dxbsepy-canopy-dubai-al-seef/"
+},
+{
+"n": "Canopy by Hilton Dubai The Greens",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.096708,
+"lon": 55.169426,
+"url": "https://www.hilton.com/fr/hotels/dxbgrpy-canopy-dubai-the-greens/"
+},
+{
+"n": "Canopy by Hilton Grand Rapids Downtown",
+"ville": "Grand Rapids",
+"pays": "USA",
+"lat": 42.960295,
+"lon": -85.670228,
+"url": "https://www.hilton.com/fr/hotels/grrgrpy-canopy-grand-rapids-downtown/"
+},
+{
+"n": "Canopy by Hilton Hangzhou Jinsha Lake",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.313389,
+"lon": 120.308737,
+"url": "https://www.hilton.com/fr/hotels/hghpypy-canopy-hangzhou-jinsha-lake/"
+},
+{
+"n": "Canopy by Hilton Hangzhou West Lake",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.252362,
+"lon": 120.162677,
+"url": "https://www.hilton.com/fr/hotels/hghwlpy-canopy-hangzhou-west-lake/"
+},
+{
+"n": "Canopy by Hilton Istanbul Taksim",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 41.036627,
+"lon": 28.979984,
+"url": "https://www.hilton.com/fr/hotels/isttkpy-canopy-istanbul-taksim/"
+},
+{
+"n": "Canopy by Hilton Ithaca Downtown",
+"ville": "Ithaca",
+"pays": "USA",
+"lat": 42.439785,
+"lon": -76.495122,
+"url": "https://www.hilton.com/fr/hotels/ithsspy-canopy-ithaca-downtown/"
+},
+{
+"n": "Canopy by Hilton Izmir Bomonti",
+"ville": "Izmir",
+"pays": "TUR",
+"lat": 38.434669,
+"lon": 27.163869,
+"url": "https://www.hilton.com/fr/hotels/izmirpy-canopy-izmir-bomonti/"
+},
+{
+"n": "Canopy by Hilton Jersey City Arts District",
+"ville": "Jersey City",
+"pays": "USA",
+"lat": 40.719915,
+"lon": -74.040709,
+"url": "https://www.hilton.com/fr/hotels/ewradpy-canopy-jersey-city-arts-district/"
+},
+{
+"n": "Canopy by Hilton London City",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.513,
+"lon": -0.074906,
+"url": "https://www.hilton.com/fr/hotels/lonpypy-canopy-london-city/"
+},
+{
+"n": "Canopy by Hilton Madrid Castellana",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.451271,
+"lon": -3.693614,
+"url": "https://www.hilton.com/fr/hotels/madespy-canopy-madrid-castellana/"
+},
+{
+"n": "Canopy by Hilton Memphis Downtown Beale Street",
+"ville": "Memphis",
+"pays": "USA",
+"lat": 35.142851,
+"lon": -90.051439,
+"url": "https://www.hilton.com/fr/hotels/memcdpy-canopy-memphis-downtown-beale-street/"
+},
+{
+"n": "Canopy by Hilton Milan Duomo",
+"ville": "Milan",
+"pays": "ITA",
+"lat": 45.460817,
+"lon": 9.184454,
+"url": "https://www.hilton.com/fr/hotels/linmnpy-canopy-milan-duomo/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Canopy by Hilton Minneapolis Mill District",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.976731,
+"lon": -93.259175,
+"url": "https://www.hilton.com/fr/hotels/mspmipy-canopy-minneapolis-mill-district/"
+},
+{
+"n": "Canopy by Hilton Nashville Downtown The Gulch",
+"ville": "Nashville",
+"pays": "USA",
+"lat": 36.151084,
+"lon": -86.782145,
+"url": "https://www.hilton.com/fr/hotels/bnaglpy-canopy-nashville-downtown-the-gulch/"
+},
+{
+"n": "Canopy by Hilton New Orleans Downtown",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.954735,
+"lon": -90.074221,
+"url": "https://www.hilton.com/fr/hotels/msypypy-canopy-new-orleans-downtown/"
+},
+{
+"n": "Canopy by Hilton New York City 34th Street",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.751966,
+"lon": -73.992511,
+"url": "https://www.hilton.com/fr/hotels/nycpypy-canopy-new-york-city-34th-street/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Canopy by Hilton Okinawa Miyako Island Resort",
+"ville": "Miyakojima",
+"pays": "JPN",
+"lat": 24.799733,
+"lon": 125.259117,
+"url": "https://www.hilton.com/fr/hotels/okapypy-canopy-okinawa-miyako-island-resort/"
+},
+{
+"n": "Canopy by Hilton Osaka Umeda",
+"ville": "Osaka",
+"pays": "JPN",
+"lat": 34.706247,
+"lon": 135.493418,
+"url": "https://www.hilton.com/fr/hotels/osapypy-canopy-osaka-umeda/"
+},
+{
+"n": "Canopy by Hilton Paris Eiffel Tower",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.864438,
+"lon": 2.285037,
+"url": "https://www.hilton.com/fr/hotels/parpypy-canopy-paris-eiffel-tower/"
+},
+{
+"n": "Canopy by Hilton Philadelphia Center City",
+"ville": "Philadelphia",
+"pays": "USA",
+"lat": 39.951009,
+"lon": -75.159893,
+"url": "https://www.hilton.com/fr/hotels/phloppy-canopy-philadelphia-center-city/"
+},
+{
+"n": "Canopy by Hilton Portland Pearl District",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.526354,
+"lon": -122.680423,
+"url": "https://www.hilton.com/fr/hotels/pdxpepy-canopy-portland-pearl-district/"
+},
+{
+"n": "Canopy by Hilton Portland Waterfront",
+"ville": "Portland",
+"pays": "USA",
+"lat": 43.653999,
+"lon": -70.25589,
+"url": "https://www.hilton.com/fr/hotels/pwmoppy-canopy-portland-waterfront/"
+},
+{
+"n": "Canopy by Hilton Reykjavik City Centre",
+"ville": "Reykjavik",
+"pays": "ISL",
+"lat": 64.146479,
+"lon": -21.92993,
+"url": "https://www.hilton.com/fr/hotels/rekcapy-canopy-reykjavik-city-centre/"
+},
+{
+"n": "Canopy by Hilton San Antonio Riverwalk",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.424826,
+"lon": -98.491657,
+"url": "https://www.hilton.com/fr/hotels/satpypy-canopy-san-antonio-riverwalk/"
+},
+{
+"n": "Canopy by Hilton San Francisco SoMa",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.782434,
+"lon": -122.402136,
+"url": "https://www.hilton.com/fr/hotels/sfopypy-canopy-san-francisco-soma/"
+},
+{
+"n": "Canopy by Hilton Sao Paulo Jardins",
+"ville": "Sao Paulo",
+"pays": "BRA",
+"lat": -23.571378,
+"lon": -46.653269,
+"url": "https://www.hilton.com/fr/hotels/grujapy-canopy-sao-paulo-jardins/"
+},
+{
+"n": "Canopy by Hilton Scottsdale Old Town",
+"ville": "Scottsdale",
+"pays": "USA",
+"lat": 33.492452,
+"lon": -111.928116,
+"url": "https://www.hilton.com/fr/hotels/phxotpy-canopy-scottsdale-old-town/"
+},
+{
+"n": "Canopy by Hilton Seychelles Resort",
+"ville": "Mahé",
+"pays": "SYC",
+"lat": -4.732671,
+"lon": 55.491992,
+"url": "https://www.hilton.com/fr/hotels/sezmapy-canopy-seychelles-resort/"
+},
+{
+"n": "Canopy by Hilton Shanghai Belfry Plaza",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 30.887282,
+"lon": 121.090526,
+"url": "https://www.hilton.com/fr/hotels/shabppy-canopy-shanghai-belfry-plaza/"
+},
+{
+"n": "Canopy by Hilton Sioux Falls Downtown",
+"ville": "Sioux Falls",
+"pays": "USA",
+"lat": 43.553882,
+"lon": -96.724745,
+"url": "https://www.hilton.com/fr/hotels/fsdlapy-canopy-sioux-falls-downtown/"
+},
+{
+"n": "Canopy by Hilton Tempe Downtown",
+"ville": "Tempe",
+"pays": "USA",
+"lat": 33.422088,
+"lon": -111.938144,
+"url": "https://www.hilton.com/fr/hotels/phxtypy-canopy-tempe-downtown/"
+},
+{
+"n": "Canopy by Hilton Toronto Yorkville",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.672042,
+"lon": -79.377446,
+"url": "https://www.hilton.com/fr/hotels/ytzpypy-canopy-toronto-yorkville/"
+},
+{
+"n": "Canopy by Hilton Warsaw",
+"ville": "Warsaw",
+"pays": "POL",
+"lat": 52.224209,
+"lon": 21.012126,
+"url": "https://www.hilton.com/fr/hotels/wawarpy-canopy-warsaw/",
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Canopy by Hilton Washington DC Bethesda North",
+"ville": "North Bethesda",
+"pays": "USA",
+"lat": 39.0508,
+"lon": -77.116915,
+"url": "https://www.hilton.com/fr/hotels/dcabnpy-canopy-washington-dc-bethesda-north/"
+},
+{
+"n": "Canopy by Hilton Washington DC Embassy Row",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.906836,
+"lon": -77.036921,
+"url": "https://www.hilton.com/fr/hotels/dcaempy-canopy-washington-dc-embassy-row/"
+},
+{
+"n": "Canopy by Hilton Washington DC The Wharf",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.878694,
+"lon": -77.023377,
+"url": "https://www.hilton.com/fr/hotels/dcacupy-canopy-washington-dc-the-wharf/"
+},
+{
+"n": "Canopy by Hilton West Palm Beach Downtown",
+"ville": "West Palm Beach",
+"pays": "USA",
+"lat": 26.706868,
+"lon": -80.053254,
+"url": "https://www.hilton.com/fr/hotels/pbicppy-canopy-west-palm-beach-downtown/"
+},
+{
+"n": "Canopy by Hilton Xi'an Qujiang",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.213883,
+"lon": 108.958593,
+"url": "https://www.hilton.com/fr/hotels/xiypypy-canopy-xian-qujiang/"
+},
+{
+"n": "Canopy by Hilton Zagreb City Centre",
+"ville": "Zagreb",
+"pays": "HRV",
+"lat": 45.805762,
+"lon": 15.985184,
+"url": "https://www.hilton.com/fr/hotels/zagzcpy-canopy-zagreb-city-centre/"
+}
+]
+}
