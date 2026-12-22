@@ -371,7 +371,8 @@ NOMS_COMPAGNIES = {
     "IR": "Iran Air", "TG": "Thai Airways", "LXE": "Amelia", "8R": "Amelia",
     "ARL": "Airlec", "HOT": "Valletta Airlines", "3F": "FlyOne Armenia",
     "S4": "Azores Airlines", "DNU": "DOT LT", "HC": "Air Sénégal",
-    "KLJ": "KlasJet", "F4": "Fly4 Airlines", "SS": "Corsair", "TO": "Transavia",
+    "KLJ": "KlasJet", "F4": "Fly4 Airlines", "SS": "Corsair", "TO": "Transavia France", "HV": "Transavia",  # TO = filiale d'Air France (Orly) ; HV = filiale de KLM (Pays-Bas)
+   
     "G3": "Gol", "LX": "Swiss", "QF": "Qantas", "B6": "JetBlue",
     "DE": "Condor", "GR": "Aurigny", "CY": "Cyprus Airways", "TX": "Air Caraïbes", "CAJ": "Air Caraïbes Atlantique",
 }
