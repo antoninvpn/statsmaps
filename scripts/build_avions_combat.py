@@ -719,6 +719,24 @@ AVIONS = {
             ("Su-25K", 5, 5),
         ],
     },
+    # Irlande. Lu le 22/12/2026. Aucun avion de combat depuis 1999 (retrait
+    # des Fouga Magister) : c'est la Royal Air Force qui intervient dans son
+    # ciel. Seulement des avions d'école (PC-9M), de transport et de
+    # patrouille.
+    "IRL": {
+        "source": "https://en.wikipedia.org/wiki/Irish_Air_Corps",
+        "avions": [],
+    },
+    # Serbie. Lu le 22/12/2026. MiG-29SM : 10 (« 1 lost in 2026 »). À venir :
+    # 12 Rafale F4 commandés. Aucun retrait écrit pour les MiG-29 et les Orao.
+    "SRB": {
+        "source": "https://en.wikipedia.org/wiki/Serbian_Air_Force_and_Air_Defence",
+        "avions": [
+            ("MiG-29SM", 10, 10),
+            ("Rafale F4", 0, 12),
+            ("J-22 Orao", 17, 17),
+        ],
+    },
 }
 
 
