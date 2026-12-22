@@ -611,6 +611,68 @@ AVIONS = {
         "source": "https://en.wikipedia.org/wiki/Air_Wing_of_the_Armed_Forces_of_Malta",
         "avions": [],
     },
+    # Iran (armée de l'air seulement, comme la page : les Gardiens de la
+    # révolution ont leur propre liste). Lu le 22/12/2026. Les 12 Su-30SM2
+    # d'occasion ont été livrés en décembre 2026.
+    # Pertes de la guerre de 2026 (demande d'Antonin) : tableau « Total
+    # aircraft losses » de « List of aviation shootdowns and accidents during
+    # the 2026 Iran war ». Déjà déduites dans la liste pour les F-14 (40 en
+    # 2018 - 5 en 2025 - 3 en 2026 = 32) et les Su-24 (« after recent war
+    # losses, 18 remain »). À déduire ici : 10 J-7, 1 F-4 (+ 1 F-4 écrasé le
+    # 19/02/2026, chiffre de 2014), 2 F-5.
+    # Saegheh, Kowsar et Azarakhsh (dérivés iraniens du F-5) sont rangés
+    # parmi les chasseurs : comptés.
+    "IRN": {
+        "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Iranian_Air_Force",
+        "avions": [
+            ("MiG-29", 29, 29),
+            ("F-14A", 32, 32),
+            ("Su-30SM2", 12, 12),
+            ("Saegheh", 6, 6),
+            ("Kowsar", 5, 5),
+            ("Azarakhsh", 4, 4),
+            ("J-7", 12 - 10, 12 - 10),
+            ("Mirage F1", 17, 17),
+            ("F-4D/E", 60 - 2, 60 - 2),
+            ("F-5E/F", 48 - 2, 48 - 2),
+            ("Su-24MK", 18, 18),
+        ],
+    },
+    # Russie : armée de l'air ET aviation navale. Lu le 22/12/2026 dans
+    # « List of active Russian military aircraft ». Les chiffres de cette page
+    # se contredisent d'un tableau à l'autre ; choix faits :
+    # - Armée de l'air : le tableau « Russian Air Force » (colonne « In
+    #   service »). MiG-31 « 128-247 » : le bas de la fourchette (comme les
+    #   F-35 américains). Su-27 « <422 » : ce 422 est le total Su-27/30/35 de
+    #   Flight Global, pas un nombre de Su-27 ; on prend le détail du premier
+    #   tableau (12 + 18 + 47 + 24 = 101). MiG-29 « 256 » : total MiG-29/35
+    #   de Flight Global, donc 250 une fois retirés les 6 MiG-35 comptés à part.
+    # - Aviation navale : seuls les nombres « in service » écrits (Su-30SM 22
+    #   + 12 Su-30SM2, MiG-29K 19 + 3, MiG-31 10 + 22). Les « calculated
+    #   about 48 / more than 72 » (Su-27, Su-33) sont des estimations de
+    #   rédacteurs : non comptés.
+    # - Bombardiers (Tu-160, Tu-95, Tu-22M) : non comptés (carte à part).
+    # À venir : 78 Su-57 et 30 Su-35 commandés, 9 Su-30SM2 restants pour la
+    # marine. Retraits : les Su-24 « to be replaced by the Su-34 » et les
+    # MiG-29 « to be replaced by the MiG-35 ».
+    "RUS": {
+        "source": "https://en.wikipedia.org/wiki/List_of_active_Russian_military_aircraft",
+        "avions": [
+            ("Su-57", 33, 33 + 78),
+            ("Su-35S", 118, 118 + 30),
+            ("Su-34", 138, 138),
+            ("Su-30SM/M2", 110, 110),
+            ("MiG-35", 6, 6),
+            ("MiG-31", 128, 128),
+            ("MiG-29", 250, 0),
+            ("Su-27", 101, 101),
+            ("Su-25", 175, 175),
+            ("Su-24M", 259, 0),
+            ("Su-30SM/SM2 (marine)", 34, 34 + 9),
+            ("MiG-29K (marine)", 22, 22),
+            ("MiG-31 (marine)", 32, 32),
+        ],
+    },
 }
 
 
