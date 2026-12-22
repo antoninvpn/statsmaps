@@ -853,6 +853,19 @@ AVIONS = {
             ("Calidus B-250", 0, 24),
         ],
     },
+    # Qatar. Lu le 22/12/2026. Biplaces de conversion comptés. Les Mirage
+    # 2000 et Alphajet de la « Reserve fleet » sont en réserve : non comptés,
+    # comme les avions stockés ailleurs. À venir : 12 Eurofighter « being
+    # sold to Turkey » (la Turquie ne les compte pas encore : ils sont parmi
+    # ses 24 « planned »).
+    "QAT": {
+        "source": "https://en.wikipedia.org/wiki/Qatar_Emiri_Air_Force",
+        "avions": [
+            ("Rafale EQ/DQ", 30 + 6, 30 + 6),
+            ("Eurofighter Typhoon T3A", 20 + 4, 20 + 4 - 12),
+            ("F-15QA", 48, 48),
+        ],
+    },
 }
 
 
