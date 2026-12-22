@@ -214,6 +214,9 @@
        la population, une simple taille : plus il y en a, plus c'est vert.
        De zéro (Cuba) à quelques milliers (États-Unis).                      */
     "avions-de-combat": {
+      /* Aruba, Porto Rico, Hong Kong et Macao avec leur État (Antonin,
+         22/12/2026) : leur séparation ne vaut que pour les cartes du FMI. */
+      rattacher: true,
       ecart: "ratio",
       tranches: [10, 50, 100, 200, 500, 1000],
       clair: PALETTE_CLAIR,
@@ -1900,9 +1903,23 @@
       charger("data/pays.json"),
       charger("data/" + idCarte + ".json"),
       charger("data/meta.json"),
+      /* Porto Rico, Hong Kong, Macao et Aruba sont à part sur les cartes du
+         FMI, qui les compte à part. Sur une carte qui ne vient pas du FMI
+         (les avions de combat), ils prennent la couleur de leur État : même
+         fichier que la carte des dirigeants (scripts/build_geojson.py). */
+      reglagesBase.rattacher ? charger("data/pays-dirigeants.json") : null,
     ])
       .then(function (resultats) {
         geo = resultats[0];
+        var rattaches = resultats[3];
+        if (rattaches) {
+          geo.features = geo.features.filter(function (f) {
+            return rattaches.retires.indexOf(f.properties.iso) < 0;
+          });
+          geo.features.forEach(function (f) {
+            if (rattaches.formes[f.properties.iso]) f.geometry = rattaches.formes[f.properties.iso];
+          });
+        }
         donneesBase = resultats[1];
         donnees = donneesBase;
         meta = resultats[2];

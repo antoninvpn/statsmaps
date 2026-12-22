@@ -604,6 +604,13 @@ AVIONS = {
             ("F-35I", 48, 48 + 52),
         ],
     },
+    # Malte. Lu le 22/12/2026. L'escadre aérienne n'a que des avions de
+    # patrouille maritime, des hélicoptères et des drones : aucun avion de
+    # combat.
+    "MLT": {
+        "source": "https://en.wikipedia.org/wiki/Air_Wing_of_the_Armed_Forces_of_Malta",
+        "avions": [],
+    },
 }
 
 
@@ -613,7 +620,10 @@ def main():
     # disparaître (le moteur ne range que les pays présents dans le fichier).
     autres = json.load(open(os.path.join(RACINE, "data", "population.json"),
                             encoding="utf-8"))["valeurs"]
-    valeurs = {iso: {} for iso in autres}
+    # Aruba, Porto Rico, Hong Kong et Macao font partie de leur État sur
+    # cette carte (Antonin, 22/12/2026) : pas de ligne à part pour eux.
+    valeurs = {iso: {} for iso in autres
+               if iso not in ("ABW", "PRI", "HKG", "MAC")}
     futur = {}
     for iso, pays in sorted(AVIONS.items()):
         aujourdhui = sum(a for _, a, _ in pays["avions"])
