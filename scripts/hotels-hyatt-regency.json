@@ -1,0 +1,2055 @@
+{
+"source": "hyatt.com/hyatt-regency « Explore », liste collée par Antonin le 22/12/2026 (le site bloque les robots) : 253 adresses. Positions : OpenStreetMap, sinon Wikidata ; « approx » = placé d'après l'adresse (rue ou quartier). « Ouverture prochaine » = en construction (Halong Bay : printemps 2027). Kathmandu fermé pour reconstruction. Lisle : « Indisponible » chez Hyatt, sans raison trouvée, laissé ouvert. Pas d'e-mails ni d'années.",
+"hotels": [
+{
+"n": "Hyatt Regency Cape Town",
+"ville": "Cape Town",
+"pays": "ZAF",
+"lat": -33.921432,
+"lon": 18.41578,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cptrc-hyatt-regency-cape-town"
+},
+{
+"n": "Hyatt Regency Algiers Airport",
+"ville": "Algiers",
+"pays": "DZA",
+"lat": 36.704033,
+"lon": 3.205493,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/algra-hyatt-regency-algiers-airport"
+},
+{
+"n": "Hyatt Regency Nairobi Westlands",
+"ville": "Nairobi",
+"pays": "KEN",
+"lat": -1.267542,
+"lon": 36.808103,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/nborn-hyatt-regency-nairobi-westlands"
+},
+{
+"n": "Hyatt Regency Casablanca",
+"ville": "Casablanca",
+"pays": "MAR",
+"lat": 33.596087,
+"lon": -7.618828,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/casab-hyatt-regency-casablanca"
+},
+{
+"n": "Hyatt Regency Taghazout",
+"ville": "Taghazout",
+"pays": "MAR",
+"lat": 30.531844,
+"lon": -9.694675,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/agart-hyatt-regency-taghazout"
+},
+{
+"n": "Hyatt Regency Lagos Ikeja",
+"ville": "Lagos",
+"pays": "NGA",
+"lat": 6.584109,
+"lon": 3.353365,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/losrl-hyatt-regency-lagos-ikeja",
+"e": "chantier"
+},
+{
+"n": "Hyatt Regency Dar es Salaam, The Kilimanjaro",
+"ville": "Dar es Salaam",
+"pays": "TZA",
+"lat": -6.816733,
+"lon": 39.293157,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/darhr-hyatt-regency-dar-es-salaam-the-kilimanjaro"
+},
+{
+"n": "Hyatt Regency Harare The Meikles",
+"ville": "Harare",
+"pays": "ZWE",
+"lat": -17.830597,
+"lon": 31.052811,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hrerh-hyatt-regency-harare-the-meikles"
+},
+{
+"n": "Hyatt Regency Cairo West",
+"ville": "Giza",
+"pays": "EGY",
+"lat": 30.018329,
+"lon": 31.073055,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hberc-hyatt-regency-cairo-west"
+},
+{
+"n": "Hyatt Regency Addis Ababa",
+"ville": "Addis Ababa",
+"pays": "ETH",
+"lat": 9.010219,
+"lon": 38.763913,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/addra-hyatt-regency-addis-ababa"
+},
+{
+"n": "Hyatt Regency Calgary",
+"ville": "Calgary",
+"pays": "CAN",
+"lat": 51.046205,
+"lon": -114.062593,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/calrc-hyatt-regency-calgary"
+},
+{
+"n": "Hyatt Regency Vancouver",
+"ville": "Vancouver",
+"pays": "CAN",
+"lat": 49.285185,
+"lon": -123.120638,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/yvrrv-hyatt-regency-vancouver"
+},
+{
+"n": "Hyatt Regency Niagara Falls Fallsview",
+"ville": "Niagara Falls",
+"pays": "CAN",
+"lat": 43.079576,
+"lon": -79.082084,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ca101-hyatt-regency-niagara-falls-fallsview"
+},
+{
+"n": "Hyatt Regency Toronto",
+"ville": "Toronto",
+"pays": "CAN",
+"lat": 43.64645,
+"lon": -79.391812,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/torrt-hyatt-regency-toronto"
+},
+{
+"n": "Hyatt Regency Birmingham - The Wynfrey Hotel",
+"ville": "Hoover",
+"pays": "USA",
+"lat": 33.379767,
+"lon": -86.807653,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bhmhr-hyatt-regency-birmingham-the-wynfrey-hotel"
+},
+{
+"n": "Hyatt Regency Anchorage",
+"ville": "Anchorage",
+"pays": "USA",
+"lat": 61.216921,
+"lon": -149.87617,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ancra-hyatt-regency-anchorage"
+},
+{
+"n": "Hyatt Regency Phoenix",
+"ville": "Phoenix",
+"pays": "USA",
+"lat": 33.449852,
+"lon": -112.071845,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/phxrp-hyatt-regency-phoenix"
+},
+{
+"n": "Hyatt Regency Huntington Beach Resort and Spa",
+"ville": "Huntington Beach",
+"pays": "USA",
+"lat": 33.650793,
+"lon": -117.990631,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hunrh-hyatt-regency-huntington-beach-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Irvine",
+"ville": "Irvine",
+"pays": "USA",
+"lat": 33.677896,
+"lon": -117.84024,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/snari-hyatt-regency-irvine"
+},
+{
+"n": "Hyatt Regency La Jolla at Aventine",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.870792,
+"lon": -117.225665,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/jolla-hyatt-regency-la-jolla-at-aventine"
+},
+{
+"n": "Hyatt Regency Long Beach",
+"ville": "Long Beach",
+"pays": "USA",
+"lat": 33.76316,
+"lon": -118.190821,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lgbrl-hyatt-regency-long-beach"
+},
+{
+"n": "Hyatt Regency Los Angeles International Airport",
+"ville": "Los Angeles",
+"pays": "USA",
+"lat": 33.946076,
+"lon": -118.395166,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/laxla-hyatt-regency-los-angeles-international-airport"
+},
+{
+"n": "Hyatt Regency Mission Bay Spa and Marina",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.764911,
+"lon": -117.240339,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sanis-hyatt-regency-mission-bay-spa-and-marina"
+},
+{
+"n": "Hyatt Regency Monterey Hotel and Spa on Del Monte Golf Course",
+"ville": "Monterey",
+"pays": "USA",
+"lat": 36.592027,
+"lon": -121.876678,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mrydm-hyatt-regency-monterey-hotel-and-spa-on-del-monte-golf-course"
+},
+{
+"n": "Hyatt Regency Newport Beach",
+"ville": "Newport Beach",
+"pays": "USA",
+"lat": 33.617762,
+"lon": -117.888061,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/newpo-hyatt-regency-newport-beach"
+},
+{
+"n": "Hyatt Regency Newport Beach West",
+"ville": "Newport Beach",
+"pays": "USA",
+"lat": 33.6677,
+"lon": -117.8656,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/snarj-hyatt-regency-newport-beach-west"
+},
+{
+"n": "Hyatt Regency Orange County",
+"ville": "Garden Grove",
+"pays": "USA",
+"lat": 33.789574,
+"lon": -117.916569,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/alica-hyatt-regency-orange-county"
+},
+{
+"n": "Hyatt Regency Sacramento",
+"ville": "Sacramento",
+"pays": "USA",
+"lat": 38.577823,
+"lon": -121.490686,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sacra-hyatt-regency-sacramento"
+},
+{
+"n": "Hyatt Regency San Diego Mission Valley",
+"ville": "San Diego",
+"pays": "USA",
+"lat": 32.765012,
+"lon": -117.15053,
+"url": "https://www.hyatt.com/hyatt-regency/en-US/sanrm-hyatt-regency-san-diego-mission-valley",
+"e": "chantier"
+},
+{
+"n": "Hyatt Regency San Francisco",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.79429,
+"lon": -122.395736,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sfors-hyatt-regency-san-francisco"
+},
+{
+"n": "Hyatt Regency San Francisco Airport",
+"ville": "Burlingame",
+"pays": "USA",
+"lat": 37.593804,
+"lon": -122.365369,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sfobu-hyatt-regency-san-francisco-airport"
+},
+{
+"n": "Hyatt Regency San Francisco Downtown SOMA",
+"ville": "San Francisco",
+"pays": "USA",
+"lat": 37.786546,
+"lon": -122.40308,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sford-hyatt-regency-san-francisco-downtown-soma"
+},
+{
+"n": "Hyatt Regency Santa Clara",
+"ville": "Santa Clara",
+"pays": "USA",
+"lat": 37.405062,
+"lon": -121.976429,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/clara-hyatt-regency-santa-clara"
+},
+{
+"n": "Hyatt Regency Sonoma Wine Country",
+"ville": "Santa Rosa",
+"pays": "USA",
+"lat": 38.435788,
+"lon": -122.718983,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sonom-hyatt-regency-sonoma-wine-country"
+},
+{
+"n": "Hyatt Regency Valencia",
+"ville": "Santa Clarita",
+"pays": "USA",
+"lat": 34.4172,
+"lon": -118.562728,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/valen-hyatt-regency-valencia"
+},
+{
+"n": "Hyatt Regency Westlake",
+"ville": "Westlake Village",
+"pays": "USA",
+"lat": 34.15522,
+"lon": -118.825406,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/westl-hyatt-regency-westlake"
+},
+{
+"n": "Hyatt Regency Ontario",
+"ville": "Ontario",
+"pays": "USA",
+"lat": 34.069962,
+"lon": -117.57571,
+"url": "https://www.hyatt.com/hyatt-regency/en-US/ontro-hyatt-regency-ontario",
+"e": "chantier"
+},
+{
+"n": "Hyatt Regency Greenville",
+"ville": "Greenville",
+"pays": "USA",
+"lat": 34.853213,
+"lon": -82.397066,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/gsprg-hyatt-regency-greenville"
+},
+{
+"n": "Hyatt Regency Aurora-Denver Conference Center",
+"ville": "Aurora",
+"pays": "USA",
+"lat": 39.737386,
+"lon": -104.835131,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/denhy-hyatt-regency-denver-anschutz-center"
+},
+{
+"n": "Hyatt Regency Denver at Colorado Convention Center",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.743443,
+"lon": -104.993567,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dencc-hyatt-regency-denver-at-colorado-convention-center"
+},
+{
+"n": "Hyatt Regency Denver Tech Center",
+"ville": "Denver",
+"pays": "USA",
+"lat": 39.630374,
+"lon": -104.898944,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/denve-hyatt-regency-denver-tech-center"
+},
+{
+"n": "Hyatt Regency Greenwich",
+"ville": "Old Greenwich",
+"pays": "USA",
+"lat": 41.04722,
+"lon": -73.567438,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/gwich-hyatt-regency-greenwich"
+},
+{
+"n": "Hyatt Regency Washington on Capitol Hill",
+"ville": "Washington",
+"pays": "USA",
+"lat": 38.895429,
+"lon": -77.011633,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/wasrw-hyatt-regency-washington-on-capitol-hill"
+},
+{
+"n": "Hyatt Regency Clearwater Beach Resort and Suites",
+"ville": "Clearwater Beach",
+"pays": "USA",
+"lat": 27.973677,
+"lon": -82.82922,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/pierc-hyatt-regency-clearwater-beach-resort-and-suites"
+},
+{
+"n": "Hyatt Regency Coconut Point Resort & Spa",
+"ville": "Bonita Springs",
+"pays": "USA",
+"lat": 26.397969,
+"lon": -81.837775,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/naprn-hyatt-regency-coconut-point-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Coral Gables",
+"ville": "Coral Gables",
+"pays": "USA",
+"lat": 25.751864,
+"lon": -80.255745,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/coral-hyatt-regency-coral-gables"
+},
+{
+"n": "Hyatt Regency Grand Cypress Resort",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.381947,
+"lon": -81.510573,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/vista-hyatt-regency-grand-cypress-resort"
+},
+{
+"n": "Hyatt Regency Jacksonville Riverfront",
+"ville": "Jacksonville",
+"pays": "USA",
+"lat": 30.324353,
+"lon": -81.655956,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/jaxrj-hyatt-regency-jacksonville-riverfront"
+},
+{
+"n": "Hyatt Regency Miami",
+"ville": "Miami",
+"pays": "USA",
+"lat": 25.770641,
+"lon": -80.190588,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/miarm-hyatt-regency-miami"
+},
+{
+"n": "Hyatt Regency Orlando",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.427128,
+"lon": -81.467039,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mcoro-hyatt-regency-orlando"
+},
+{
+"n": "Hyatt Regency Orlando International Airport",
+"ville": "Orlando",
+"pays": "USA",
+"lat": 28.431186,
+"lon": -81.30628,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/orlan-hyatt-regency-orlando-international-airport"
+},
+{
+"n": "Hyatt Regency Atlanta",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.761609,
+"lon": -84.386779,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/atlra-hyatt-regency-atlanta"
+},
+{
+"n": "Hyatt Regency Atlanta Perimeter at Villa Christina",
+"ville": "Atlanta",
+"pays": "USA",
+"lat": 33.913327,
+"lon": -84.341885,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/atlhs-hyatt-regency-atlanta-perimeter-at-villa-christina"
+},
+{
+"n": "Hyatt Regency Gwinnett Place Atlanta",
+"ville": "Duluth",
+"pays": "USA",
+"lat": 33.947985,
+"lon": -84.128308,
+"url": "https://www.hyatt.com/hyatt-regency/en-US/atlrg-hyatt-regency-gwinnett-place-atlanta",
+"e": "chantier"
+},
+{
+"n": "Hyatt Regency Savannah",
+"ville": "Savannah",
+"pays": "USA",
+"lat": 32.081713,
+"lon": -81.091593,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/savrs-hyatt-regency-savannah"
+},
+{
+"n": "Hyatt Regency Suites Atlanta Northwest",
+"ville": "Marietta",
+"pays": "USA",
+"lat": 33.906283,
+"lon": -84.466386,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/atlrs-hyatt-regency-suites-atlanta-northwest"
+},
+{
+"n": "Hyatt Regency Maui Resort and Spa",
+"ville": "Lahaina",
+"pays": "USA",
+"lat": 20.912499,
+"lon": -156.691992,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/oggrm-hyatt-regency-maui-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Waikiki Beach Resort and Spa",
+"ville": "Honolulu",
+"pays": "USA",
+"lat": 21.276165,
+"lon": -157.825183,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hnlrw-hyatt-regency-waikiki-beach-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.887492,
+"lon": -87.622234,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chirc-hyatt-regency-chicago"
+},
+{
+"n": "Hyatt Regency Deerfield",
+"ville": "Deerfield",
+"pays": "USA",
+"lat": 42.153947,
+"lon": -87.870656,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/deerf-hyatt-regency-deerfield"
+},
+{
+"n": "Hyatt Regency Lisle near Naperville",
+"ville": "Lisle",
+"pays": "USA",
+"lat": 41.806924,
+"lon": -88.078786,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lisle-hyatt-regency-lisle-near-naperville"
+},
+{
+"n": "Hyatt Regency McCormick Place Chicago",
+"ville": "Chicago",
+"pays": "USA",
+"lat": 41.851966,
+"lon": -87.617902,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chimc-hyatt-regency-mccormick-place-chicago"
+},
+{
+"n": "Hyatt Regency O'Hare Chicago",
+"ville": "Rosemont",
+"pays": "USA",
+"lat": 41.981349,
+"lon": -87.859297,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chiro-hyatt-regency-ohare"
+},
+{
+"n": "Hyatt Regency Schaumburg, Chicago",
+"ville": "Schaumburg",
+"pays": "USA",
+"lat": 42.052225,
+"lon": -88.033542,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chirw-hyatt-regency-schaumburg-chicago"
+},
+{
+"n": "Hyatt Regency Indianapolis",
+"ville": "Indianapolis",
+"pays": "USA",
+"lat": 39.766414,
+"lon": -86.160857,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/indri-hyatt-regency-indianapolis"
+},
+{
+"n": "Hyatt Regency Coralville Hotel & Conference Center",
+"ville": "Coralville",
+"pays": "USA",
+"lat": 41.68134,
+"lon": -91.558516,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/iowrc-hyatt-regency-coralville-hotel-and-conference-center"
+},
+{
+"n": "Hyatt Regency Wichita",
+"ville": "Wichita",
+"pays": "USA",
+"lat": 37.682766,
+"lon": -97.34136,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/wicrw-hyatt-regency-wichita"
+},
+{
+"n": "Hyatt Regency Lexington",
+"ville": "Lexington",
+"pays": "USA",
+"lat": 38.048288,
+"lon": -84.501805,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lexrl-hyatt-regency-lexington"
+},
+{
+"n": "Hyatt Regency Louisville",
+"ville": "Louisville",
+"pays": "USA",
+"lat": 38.253366,
+"lon": -85.756485,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sdfrl-hyatt-regency-louisville"
+},
+{
+"n": "Hyatt Regency New Orleans",
+"ville": "New Orleans",
+"pays": "USA",
+"lat": 29.949546,
+"lon": -90.077377,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/msyrn-hyatt-regency-new-orleans"
+},
+{
+"n": "Hyatt Regency Baltimore Inner Harbor",
+"ville": "Baltimore",
+"pays": "USA",
+"lat": 39.284912,
+"lon": -76.614106,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bwirb-hyatt-regency-baltimore-inner-harbor"
+},
+{
+"n": "Hyatt Regency Bethesda",
+"ville": "Bethesda",
+"pays": "USA",
+"lat": 38.984104,
+"lon": -77.094868,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bethe-hyatt-regency-bethesda"
+},
+{
+"n": "Hyatt Regency Chesapeake Bay Golf Resort, Spa and Marina",
+"ville": "Cambridge",
+"pays": "USA",
+"lat": 38.562036,
+"lon": -76.048327,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chesa-hyatt-regency-chesapeake-bay-golf-resort-spa-and-marina"
+},
+{
+"n": "Hyatt Regency Boston",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.353404,
+"lon": -71.060771,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bosto-hyatt-regency-boston"
+},
+{
+"n": "Hyatt Regency Boston Harbor",
+"ville": "Boston",
+"pays": "USA",
+"lat": 42.359188,
+"lon": -71.027179,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bosha-hyatt-regency-boston-harbor"
+},
+{
+"n": "Hyatt Regency Boston/Cambridge",
+"ville": "Cambridge",
+"pays": "USA",
+"lat": 42.354096,
+"lon": -71.105426,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bosrc-hyatt-regency-boston-cambridge"
+},
+{
+"n": "Hyatt Regency Bloomington - Minneapolis",
+"ville": "Bloomington",
+"pays": "USA",
+"lat": 44.857587,
+"lon": -93.226161,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/msprb-hyatt-regency-bloomington-minneapolis"
+},
+{
+"n": "Hyatt Regency Minneapolis",
+"ville": "Minneapolis",
+"pays": "USA",
+"lat": 44.97103,
+"lon": -93.277894,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/msprm-hyatt-regency-minneapolis"
+},
+{
+"n": "Hyatt Regency St. Louis at The Arch",
+"ville": "St. Louis",
+"pays": "USA",
+"lat": 38.626158,
+"lon": -90.187707,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/stlrs-hyatt-regency-st-louis-at-the-arch"
+},
+{
+"n": "Hyatt Regency Lake Tahoe Resort, Spa and Casino",
+"ville": "Incline Village",
+"pays": "USA",
+"lat": 39.2395,
+"lon": -119.9431,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tvllt-hyatt-regency-lake-tahoe-resort-spa-and-casino"
+},
+{
+"n": "Hyatt Regency Jersey City on the Hudson",
+"ville": "Jersey City",
+"pays": "USA",
+"lat": 40.717095,
+"lon": -74.031602,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/newjp-hyatt-regency-jersey-city-on-the-hudson"
+},
+{
+"n": "Hyatt Regency Morristown",
+"ville": "Morristown",
+"pays": "USA",
+"lat": 40.800091,
+"lon": -74.48089,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/morrm-hyatt-regency-morristown"
+},
+{
+"n": "Hyatt Regency New Brunswick",
+"ville": "New Brunswick",
+"pays": "USA",
+"lat": 40.496265,
+"lon": -74.441287,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ewrrn-hyatt-regency-new-brunswick"
+},
+{
+"n": "Hyatt Regency Princeton",
+"ville": "Princeton",
+"pays": "USA",
+"lat": 40.323869,
+"lon": -74.64436,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/princ-hyatt-regency-princeton"
+},
+{
+"n": "Hyatt Regency Buffalo/Hotel and Conference Center",
+"ville": "Buffalo",
+"pays": "USA",
+"lat": 42.888243,
+"lon": -78.874059,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/buffa-hyatt-regency-buffalo-hotel-and-conference-center"
+},
+{
+"n": "Hyatt Regency JFK Airport at Resorts World New York",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.672998,
+"lon": -73.832578,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/jfkrj-hyatt-regency-jfk-airport-at-resorts-world-new-york"
+},
+{
+"n": "Hyatt Regency Long Island",
+"ville": "Hauppauge",
+"pays": "USA",
+"lat": 40.815231,
+"lon": -73.171189,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/haupp-hyatt-regency-long-island"
+},
+{
+"n": "Hyatt Regency Rochester",
+"ville": "Rochester",
+"pays": "USA",
+"lat": 43.156413,
+"lon": -77.608233,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/roche-hyatt-regency-rochester"
+},
+{
+"n": "Hyatt Regency Times Square",
+"ville": "New York",
+"pays": "USA",
+"lat": 40.760636,
+"lon": -73.985112,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/nycrt-hyatt-regency-times-square"
+},
+{
+"n": "Hyatt Regency Tamaya Resort and Spa",
+"ville": "Santa Ana Pueblo",
+"pays": "USA",
+"lat": 35.350546,
+"lon": -106.545318,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tamay-hyatt-regency-tamaya-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Cincinnati",
+"ville": "Cincinnati",
+"pays": "USA",
+"lat": 39.100415,
+"lon": -84.515635,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cinci-hyatt-regency-cincinnati"
+},
+{
+"n": "Hyatt Regency Cleveland at The Arcade",
+"ville": "Cleveland",
+"pays": "USA",
+"lat": 41.500758,
+"lon": -81.690752,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/clerc-hyatt-regency-cleveland-at-the-arcade"
+},
+{
+"n": "Hyatt Regency Columbus",
+"ville": "Columbus",
+"pays": "USA",
+"lat": 39.96973,
+"lon": -83.001391,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cmhrc-hyatt-regency-columbus"
+},
+{
+"n": "Hyatt Regency Tulsa Downtown",
+"ville": "Tulsa",
+"pays": "USA",
+"lat": 36.153931,
+"lon": -95.991154,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tulrt-hyatt-regency-tulsa-downtown"
+},
+{
+"n": "Hyatt Regency Portland at the Oregon Convention Center",
+"ville": "Portland",
+"pays": "USA",
+"lat": 45.530481,
+"lon": -122.662712,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/pdxrp-hyatt-regency-portland-at-the-oregon-convention-center"
+},
+{
+"n": "Hyatt Regency Pittsburgh International Airport",
+"ville": "Pittsburgh",
+"pays": "USA",
+"lat": 40.496323,
+"lon": -80.259939,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/pitap-hyatt-regency-pittsburgh-international-airport"
+},
+{
+"n": "Hyatt Regency Grand Reserve Puerto Rico",
+"ville": "Río Grande",
+"pays": "PRI",
+"lat": 18.417772,
+"lon": -65.793769,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sjurc-hyatt-regency-grand-reserve-puerto-rico"
+},
+{
+"n": "Hyatt Regency Austin",
+"ville": "Austin",
+"pays": "USA",
+"lat": 30.26073,
+"lon": -97.746734,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ausra-hyatt-regency-austin"
+},
+{
+"n": "Hyatt Regency Baytown – Houston",
+"ville": "Baytown",
+"pays": "USA",
+"lat": 29.709185,
+"lon": -94.994922,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/iahrb-hyatt-regency-baytown-houston"
+},
+{
+"n": "Hyatt Regency Conroe",
+"ville": "Conroe",
+"pays": "USA",
+"lat": 30.26626,
+"lon": -95.462343,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/iahrc-hyatt-regency-conroe",
+"approx": true
+},
+{
+"n": "Hyatt Regency Dallas",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.775786,
+"lon": -96.809295,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dfwrd-hyatt-regency-dallas"
+},
+{
+"n": "Hyatt Regency DFW International Airport",
+"ville": "Dallas",
+"pays": "USA",
+"lat": 32.897555,
+"lon": -97.038489,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dfwap-hyatt-regency-dfw-international-airport"
+},
+{
+"n": "Hyatt Regency Frisco - Dallas",
+"ville": "Frisco",
+"pays": "USA",
+"lat": 33.099274,
+"lon": -96.812865,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dfwro-hyatt-regency-frisco-dallas"
+},
+{
+"n": "Hyatt Regency Hill Country Resort and Villas",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.461211,
+"lon": -98.681488,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sanhc-hyatt-regency-hill-country-resort-and-villas"
+},
+{
+"n": "Hyatt Regency Houston Downtown",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.756925,
+"lon": -95.369307,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hourh-hyatt-regency-houston-downtown"
+},
+{
+"n": "Hyatt Regency Houston West",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.786386,
+"lon": -95.619071,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/houro-hyatt-regency-houston-west"
+},
+{
+"n": "Hyatt Regency Houston/Galleria",
+"ville": "Houston",
+"pays": "USA",
+"lat": 29.738283,
+"lon": -95.467406,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hourg-hyatt-regency-houston-galleria"
+},
+{
+"n": "Hyatt Regency Lost Pines Resort and Spa",
+"ville": "Lost Pines",
+"pays": "USA",
+"lat": 30.163304,
+"lon": -97.444735,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/auslp-hyatt-regency-lost-pines-resort-and-spa"
+},
+{
+"n": "Hyatt Regency San Antonio Riverwalk",
+"ville": "San Antonio",
+"pays": "USA",
+"lat": 29.425572,
+"lon": -98.488309,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/satrs-hyatt-regency-san-antonio-riverwalk"
+},
+{
+"n": "Hyatt Regency Salt Lake City",
+"ville": "Salt Lake City",
+"pays": "USA",
+"lat": 40.765624,
+"lon": -111.894602,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/slcrs-hyatt-regency-salt-lake-city"
+},
+{
+"n": "Hyatt Regency Crystal City at Reagan National Airport",
+"ville": "Arlington",
+"pays": "USA",
+"lat": 38.848741,
+"lon": -77.0517,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/wasrc-hyatt-regency-crystal-city-at-reagan-national-airport"
+},
+{
+"n": "Hyatt Regency Dulles",
+"ville": "Herndon",
+"pays": "USA",
+"lat": 38.960826,
+"lon": -77.423243,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dulle-hyatt-regency-dulles"
+},
+{
+"n": "Hyatt Regency Reston",
+"ville": "Reston",
+"pays": "USA",
+"lat": 38.958262,
+"lon": -77.356011,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/resto-hyatt-regency-reston"
+},
+{
+"n": "Hyatt Regency Tysons Corner Center",
+"ville": "Tysons",
+"pays": "USA",
+"lat": 38.91871,
+"lon": -77.219952,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/iadrt-hyatt-regency-tysons-corner-center"
+},
+{
+"n": "Hyatt Regency Bellevue on Seattle's Eastside",
+"ville": "Bellevue",
+"pays": "USA",
+"lat": 47.618258,
+"lon": -122.20116,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/belle-hyatt-regency-bellevue-on-seattles-eastside"
+},
+{
+"n": "Hyatt Regency Lake Washington at Seattle's Southport",
+"ville": "Renton",
+"pays": "USA",
+"lat": 47.502902,
+"lon": -122.20544,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/searl-hyatt-regency-lake-washington-at-seattles-southport"
+},
+{
+"n": "Hyatt Regency Seattle",
+"ville": "Seattle",
+"pays": "USA",
+"lat": 47.61486,
+"lon": -122.334459,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sears-hyatt-regency-seattle"
+},
+{
+"n": "Hyatt Regency Green Bay",
+"ville": "Green Bay",
+"pays": "USA",
+"lat": 44.51757,
+"lon": -88.010592,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/grbrg-hyatt-regency-green-bay"
+},
+{
+"n": "Hyatt Regency Milwaukee",
+"ville": "Milwaukee",
+"pays": "USA",
+"lat": 43.040907,
+"lon": -87.915058,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mkerm-hyatt-regency-milwaukee"
+},
+{
+"n": "Hyatt Regency Cartagena",
+"ville": "Cartagena",
+"pays": "COL",
+"lat": 10.410503,
+"lon": -75.551138,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ctgrc-hyatt-regency-cartagena"
+},
+{
+"n": "Hyatt Regency Andares Guadalajara",
+"ville": "Zapopan",
+"pays": "MEX",
+"lat": 20.71262,
+"lon": -103.41229,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/gdlrg-hyatt-regency-andares-guadalajara"
+},
+{
+"n": "Hyatt Regency Merida",
+"ville": "Mérida",
+"pays": "MEX",
+"lat": 20.98523,
+"lon": -89.619529,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/merid-hyatt-regency-merida"
+},
+{
+"n": "Hyatt Regency Mexico City",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.42715,
+"lon": -99.19267,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mexhr-hyatt-regency-mexico-city"
+},
+{
+"n": "Hyatt Regency Mexico City Insurgentes",
+"ville": "Mexico City",
+"pays": "MEX",
+"lat": 19.392913,
+"lon": -99.172204,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mexrm-hyatt-regency-mexico-city-insurgentes"
+},
+{
+"n": "Hyatt Regency San Luis Potosí",
+"ville": "San Luis Potosí",
+"pays": "MEX",
+"lat": 22.1369,
+"lon": -101.0296,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/slprs-hyatt-regency-san-luis-potosi",
+"approx": true
+},
+{
+"n": "Hyatt Regency Villahermosa",
+"ville": "Villahermosa",
+"pays": "MEX",
+"lat": 17.995157,
+"lon": -92.940104,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/villa-hyatt-regency-villahermosa"
+},
+{
+"n": "Hyatt Regency Panama City",
+"ville": "Panama City",
+"pays": "PAN",
+"lat": 8.981534,
+"lon": -79.524332,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ptyrp-hyatt-regency-panama-city"
+},
+{
+"n": "Hyatt Regency Baku",
+"ville": "Baku",
+"pays": "AZE",
+"lat": 40.388146,
+"lon": 49.824214,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bakph-hyatt-regency-baku"
+},
+{
+"n": "Hyatt Regency Phnom Penh",
+"ville": "Phnom Penh",
+"pays": "KHM",
+"lat": 11.566054,
+"lon": 104.928055,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/pnhrp-hyatt-regency-phnom-penh"
+},
+{
+"n": "Hyatt Regency Incheon Paradise City",
+"ville": "Incheon",
+"pays": "KOR",
+"lat": 37.4395,
+"lon": 126.457,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kraaa-hyatt-regency-incheon-paradise-city",
+"approx": true
+},
+{
+"n": "Hyatt Regency Guam",
+"ville": "Tumon Bay",
+"pays": "GUM",
+"lat": 13.512728,
+"lon": 144.804873,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/guamh-hyatt-regency-guam"
+},
+{
+"n": "Hyatt Regency Ahmedabad",
+"ville": "Ahmedabad",
+"pays": "IND",
+"lat": 23.0487,
+"lon": 72.5725,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/amdhr-hyatt-regency-ahmedabad",
+"approx": true
+},
+{
+"n": "Hyatt Regency Amritsar Hotel & Spa",
+"ville": "Amritsar",
+"pays": "IND",
+"lat": 31.61832,
+"lon": 74.90821,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/atqhy-hyatt-regency-amritsar-hotel-and-spa"
+},
+{
+"n": "Hyatt Regency Kolkata",
+"ville": "Kolkata",
+"pays": "IND",
+"lat": 22.56975,
+"lon": 88.40488,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kolka-hyatt-regency-kolkata"
+},
+{
+"n": "Hyatt Regency Chandigarh",
+"ville": "Chandigarh",
+"pays": "IND",
+"lat": 30.7044,
+"lon": 76.80009,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ixchr-hyatt-regency-chandigarh"
+},
+{
+"n": "Hyatt Regency Chennai",
+"ville": "Chennai",
+"pays": "IND",
+"lat": 13.042871,
+"lon": 80.248738,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chenn-hyatt-regency-chennai"
+},
+{
+"n": "Hyatt Regency Dehradun Resort and Spa",
+"ville": "Dehradun",
+"pays": "IND",
+"lat": 30.396,
+"lon": 78.0795,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/delrh-hyatt-regency-dehradun",
+"approx": true
+},
+{
+"n": "Hyatt Regency Delhi",
+"ville": "Delhi",
+"pays": "IND",
+"lat": 28.56969,
+"lon": 77.1859,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/delrd-hyatt-regency-delhi"
+},
+{
+"n": "Hyatt Regency Dharamshala Resort",
+"ville": "Dharamshala",
+"pays": "IND",
+"lat": 32.226146,
+"lon": 76.321021,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dhmrm-hyatt-regency-dharamshala-resort"
+},
+{
+"n": "Hyatt Regency Gurgaon",
+"ville": "Gurgaon",
+"pays": "IND",
+"lat": 28.392202,
+"lon": 76.97651,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/delrg-hyatt-regency-gurgaon"
+},
+{
+"n": "Hyatt Regency Jaipur Mansarovar",
+"ville": "Jaipur",
+"pays": "IND",
+"lat": 26.8305,
+"lon": 75.7536,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/jairj-hyatt-regency-jaipur-mansarovar"
+},
+{
+"n": "Hyatt Regency Kochi Malayattoor",
+"ville": "Malayattoor",
+"pays": "IND",
+"lat": 10.20023,
+"lon": 76.552116,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cokrm-hyatt-regency-kochi-malayattoor",
+"approx": true
+},
+{
+"n": "Hyatt Regency Lucknow",
+"ville": "Lucknow",
+"pays": "IND",
+"lat": 26.86612,
+"lon": 81.00547,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lkorl-hyatt-regency-lucknow"
+},
+{
+"n": "Hyatt Regency Ludhiana",
+"ville": "Ludhiana",
+"pays": "IND",
+"lat": 30.885955,
+"lon": 75.788038,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/luhrl-hyatt-regency-ludhiana"
+},
+{
+"n": "Hyatt Regency Pune & Residences",
+"ville": "Pune",
+"pays": "IND",
+"lat": 18.559458,
+"lon": 73.911957,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/punhr-hyatt-regency-pune"
+},
+{
+"n": "Hyatt Regency Thrissur",
+"ville": "Thrissur",
+"pays": "IND",
+"lat": 10.541621,
+"lon": 76.183746,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cokrt-hyatt-regency-thrissur"
+},
+{
+"n": "Hyatt Regency Trivandrum",
+"ville": "Thiruvananthapuram",
+"pays": "IND",
+"lat": 8.497263,
+"lon": 76.958254,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/trvrt-hyatt-regency-trivandrum"
+},
+{
+"n": "Hyatt Regency Bali",
+"ville": "Sanur",
+"pays": "IDN",
+"lat": -8.70189,
+"lon": 115.26207,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dpsbl-hyatt-regency-bali"
+},
+{
+"n": "Hyatt Regency Yogyakarta",
+"ville": "Yogyakarta",
+"pays": "IDN",
+"lat": -7.74154,
+"lon": 110.37478,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/yogya-hyatt-regency-yogyakarta"
+},
+{
+"n": "Hyatt Regency Hakone Resort and Spa",
+"ville": "Hakone",
+"pays": "JPN",
+"lat": 35.2501,
+"lon": 139.03708,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hakhr-hyatt-regency-hakone-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Kyoto",
+"ville": "Kyoto",
+"pays": "JPN",
+"lat": 34.98861,
+"lon": 135.773706,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kyoto-hyatt-regency-kyoto"
+},
+{
+"n": "Hyatt Regency Naha, Okinawa",
+"ville": "Naha",
+"pays": "JPN",
+"lat": 26.214399,
+"lon": 127.690021,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/okarn-hyatt-regency-naha-okinawa"
+},
+{
+"n": "Hyatt Regency Seragaki Island, Okinawa",
+"ville": "Onna",
+"pays": "JPN",
+"lat": 26.512197,
+"lon": 127.868882,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/okaro-hyatt-regency-seragaki-island-okinawa"
+},
+{
+"n": "Hyatt Regency Tokyo",
+"ville": "Tokyo",
+"pays": "JPN",
+"lat": 35.690712,
+"lon": 139.691163,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tyoty-hyatt-regency-tokyo"
+},
+{
+"n": "Hyatt Regency Tokyo Bay",
+"ville": "Urayasu",
+"pays": "JPN",
+"lat": 35.637687,
+"lon": 139.925943,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/nrtzt-hyatt-regency-tokyo-bay"
+},
+{
+"n": "Hyatt Regency Yokohama",
+"ville": "Yokohama",
+"pays": "JPN",
+"lat": 35.44583,
+"lon": 139.64526,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hndry-hyatt-regency-yokohama"
+},
+{
+"n": "Hyatt Regency Bishkek",
+"ville": "Bishkek",
+"pays": "KGZ",
+"lat": 42.879585,
+"lon": 74.612711,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bishk-hyatt-regency-bishkek"
+},
+{
+"n": "Hyatt Regency Kinabalu",
+"ville": "Kota Kinabalu",
+"pays": "MYS",
+"lat": 5.98505,
+"lon": 116.075192,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bkiki-hyatt-regency-kinabalu"
+},
+{
+"n": "Hyatt Regency Kuala Lumpur at KL Midtown",
+"ville": "Kuala Lumpur",
+"pays": "MYS",
+"lat": 3.18147,
+"lon": 101.669383,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kulrk-hyatt-regency-kuala-lumpur-at-kl-midtown"
+},
+{
+"n": "Hyatt Regency Kuantan Resort",
+"ville": "Kuantan",
+"pays": "MYS",
+"lat": 3.810846,
+"lon": 103.371747,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kuakt-hyatt-regency-kuantan-resort"
+},
+{
+"n": "Hyatt Regency Penang",
+"ville": "Penang",
+"pays": "MYS",
+"lat": 5.37,
+"lon": 100.316726,
+"url": "https://www.hyatt.com/hyatt-regency/en-US/penjd-hyatt-regency-penang",
+"e": "chantier"
+},
+{
+"n": "Hyatt Regency Kathmandu",
+"ville": "Kathmandu",
+"pays": "NPL",
+"lat": 27.722004,
+"lon": 85.356818,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kathm-hyatt-regency-kathmandu",
+"e": "reouverture"
+},
+{
+"n": "Hyatt Regency Tashkent",
+"ville": "Tashkent",
+"pays": "UZB",
+"lat": 41.316533,
+"lon": 69.277659,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tasrt-hyatt-regency-tashkent"
+},
+{
+"n": "Hyatt Regency Manila, City of Dreams",
+"ville": "Manila",
+"pays": "PHL",
+"lat": 14.525232,
+"lon": 120.992087,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mnlhy-hyatt-regency-manila-city-of-dreams"
+},
+{
+"n": "Hyatt Regency Dushanbe",
+"ville": "Dushanbe",
+"pays": "TJK",
+"lat": 38.582538,
+"lon": 68.766981,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dushr-hyatt-regency-dushanbe"
+},
+{
+"n": "Hyatt Regency Bangkok Sukhumvit",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.739907,
+"lon": 100.557162,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bkkhr-hyatt-regency-bangkok-sukhumvit"
+},
+{
+"n": "Hyatt Regency Bangkok Suvarnabhumi Airport",
+"ville": "Bangkok",
+"pays": "THA",
+"lat": 13.696142,
+"lon": 100.751835,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bkkrb-hyatt-regency-bangkok-suvarnabhumi-airport"
+},
+{
+"n": "Hyatt Regency Hua Hin",
+"ville": "Hua Hin",
+"pays": "THA",
+"lat": 12.537049,
+"lon": 99.967775,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/huahi-hyatt-regency-hua-hin"
+},
+{
+"n": "Hyatt Regency Koh Samui",
+"ville": "Ko Samui",
+"pays": "THA",
+"lat": 9.555863,
+"lon": 100.079372,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/usmrk-hyatt-regency-koh-samui"
+},
+{
+"n": "Hyatt Regency Phuket Resort",
+"ville": "Phuket",
+"pays": "THA",
+"lat": 7.946765,
+"lon": 98.271148,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/phuhr-hyatt-regency-phuket-resort"
+},
+{
+"n": "Hyatt Regency Danang Resort and Spa",
+"ville": "Da Nang",
+"pays": "VNM",
+"lat": 16.012613,
+"lon": 108.263744,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/danhr-hyatt-regency-danang-resort-and-spa"
+},
+{
+"n": "Hyatt Regency Halong Bay",
+"ville": "Ha Long",
+"pays": "VNM",
+"lat": 20.957,
+"lon": 107.045,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/vdorh-hyatt-regency-halong-bay",
+"approx": true,
+"e": "chantier",
+"a": 2027
+},
+{
+"n": "Hyatt Regency Nha Trang",
+"ville": "Nha Trang",
+"pays": "VNM",
+"lat": 12.240704,
+"lon": 109.19635,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cxrrn-hyatt-regency-nha-trang"
+},
+{
+"n": "Hyatt Regency Beijing Shiyuan",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 40.441,
+"lon": 115.9586,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/nayrs-hyatt-regency-beijing-shiyuan",
+"approx": true
+},
+{
+"n": "Hyatt Regency Beijing Wangjing",
+"ville": "Beijing",
+"pays": "CHN",
+"lat": 39.990215,
+"lon": 116.469891,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/nayrw-hyatt-regency-beijing-wangjing"
+},
+{
+"n": "Hyatt Regency Changbaishan",
+"ville": "Baishan",
+"pays": "CHN",
+"lat": 42.104082,
+"lon": 127.504818,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/nbshr-hyatt-regency-changbaishan"
+},
+{
+"n": "Hyatt Regency Changchun",
+"ville": "Changchun",
+"pays": "CHN",
+"lat": 43.877339,
+"lon": 125.317625,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/cgqhr-hyatt-regency-changchun"
+},
+{
+"n": "Hyatt Regency Changshu Kuncheng Lake",
+"ville": "Changshu",
+"pays": "CHN",
+"lat": 31.597321,
+"lon": 120.764229,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/suzrc-hyatt-regency-changshu-kuncheng-lake"
+},
+{
+"n": "Hyatt Regency Chongqing",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.582727,
+"lon": 106.533945,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/chong-hyatt-regency-chongqing",
+"approx": true
+},
+{
+"n": "Hyatt Regency Dongguan",
+"ville": "Dongguan",
+"pays": "CHN",
+"lat": 22.92692,
+"lon": 113.88519,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dongg-hyatt-regency-dongguan"
+},
+{
+"n": "Hyatt Regency Fuzhou Cangshan",
+"ville": "Fuzhou",
+"pays": "CHN",
+"lat": 26.009682,
+"lon": 119.261804,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/fochr-hyatt-regency-fuzhou-cangshan"
+},
+{
+"n": "Hyatt Regency Guangzhou Zengcheng",
+"ville": "Guangzhou",
+"pays": "CHN",
+"lat": 23.152411,
+"lon": 113.605011,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/canhr-hyatt-regency-guangzhou-zengcheng"
+},
+{
+"n": "Hyatt Regency Guiyang",
+"ville": "Guiyang",
+"pays": "CHN",
+"lat": 26.644596,
+"lon": 106.638882,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/guihr-hyatt-regency-guiyang"
+},
+{
+"n": "Hyatt Regency Hainan Ocean Paradise Resort",
+"ville": "Lingshui",
+"pays": "CHN",
+"lat": 18.446415,
+"lon": 110.04635,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hakrh-hyatt-regency-hainan-ocean-paradise-resort",
+"approx": true
+},
+{
+"n": "Hyatt Regency Hangzhou International Airport",
+"ville": "Hangzhou",
+"pays": "CHN",
+"lat": 30.236848,
+"lon": 120.428526,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hghrh-hyatt-regency-hangzhou-international-airport"
+},
+{
+"n": "Hyatt Regency Hengqin",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.127537,
+"lon": 113.512236,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mfmrh-hyatt-regency-hengqin"
+},
+{
+"n": "Hyatt Regency Huangshan Hengjiangwan",
+"ville": "Huangshan",
+"pays": "CHN",
+"lat": 29.740181,
+"lon": 118.277757,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/txnrh-hyatt-regency-huangshan-hengjiangwan",
+"approx": true
+},
+{
+"n": "Hyatt Regency Jiaxing Nanhu",
+"ville": "Jiaxing",
+"pays": "CHN",
+"lat": 30.759161,
+"lon": 120.75848,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/hghrj-hyatt-regency-jiaxing-nanhu",
+"approx": true
+},
+{
+"n": "Hyatt Regency Jinan",
+"ville": "Jinan",
+"pays": "CHN",
+"lat": 36.662274,
+"lon": 116.994036,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/jinhr-hyatt-regency-jinan"
+},
+{
+"n": "Hyatt Regency Lanzhou",
+"ville": "Lanzhou",
+"pays": "CHN",
+"lat": 36.062469,
+"lon": 103.839533,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lhwrl-hyatt-regency-lanzhou"
+},
+{
+"n": "Hyatt Regency Metropolitan Chongqing",
+"ville": "Chongqing",
+"pays": "CHN",
+"lat": 29.5597,
+"lon": 106.574919,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ckgro-hyatt-regency-metropolitan-chongqing"
+},
+{
+"n": "Hyatt Regency Ningbo Hangzhou Bay",
+"ville": "Ningbo",
+"pays": "CHN",
+"lat": 30.324914,
+"lon": 121.216409,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ngbrn-hyatt-regency-ningbo-hangzhou-bay",
+"approx": true
+},
+{
+"n": "Hyatt Regency Qingdao",
+"ville": "Qingdao",
+"pays": "CHN",
+"lat": 36.088074,
+"lon": 120.457317,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/qinhr-hyatt-regency-qingdao"
+},
+{
+"n": "Hyatt Regency Sanya Tianli Bay",
+"ville": "Sanya",
+"pays": "CHN",
+"lat": 18.292429,
+"lon": 109.358138,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/syxrs-hyatt-regency-sanya-tianli-bay"
+},
+{
+"n": "Hyatt Regency Shanghai Global Harbor",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.236119,
+"lon": 121.408428,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/shapr-hyatt-regency-shanghai-global-harbor"
+},
+{
+"n": "Hyatt Regency Shanghai Jiading",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.354085,
+"lon": 121.258732,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sharj-hyatt-regency-shanghai-jiading"
+},
+{
+"n": "Hyatt Regency Shanghai Lingang",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 30.9115,
+"lon": 121.929,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sharl-hyatt-regency-shanghai-lingang",
+"approx": true
+},
+{
+"n": "Hyatt Regency Shanghai Songjiang",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.05738,
+"lon": 121.243096,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/shars-hyatt-regency-shanghai-songjiang"
+},
+{
+"n": "Hyatt Regency Shanghai, Wujiaochang",
+"ville": "Shanghai",
+"pays": "CHN",
+"lat": 31.302491,
+"lon": 121.514777,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/shwhr-hyatt-regency-shanghai-wujiaochang"
+},
+{
+"n": "Hyatt Regency Shenzhen Airport",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.624968,
+"lon": 113.807253,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/szxra-hyatt-regency-shenzhen-airport"
+},
+{
+"n": "Hyatt Regency Shenzhen Yantian",
+"ville": "Shenzhen",
+"pays": "CHN",
+"lat": 22.554193,
+"lon": 114.233342,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/szxry-hyatt-regency-shenzhen-yantian"
+},
+{
+"n": "Hyatt Regency Suzhou",
+"ville": "Suzhou",
+"pays": "CHN",
+"lat": 31.32605,
+"lon": 120.709406,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/suzhr-hyatt-regency-suzhou"
+},
+{
+"n": "Hyatt Regency Tianjin East",
+"ville": "Tianjin",
+"pays": "CHN",
+"lat": 39.142567,
+"lon": 117.25006,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/etihr-hyatt-regency-tianjin-east",
+"approx": true
+},
+{
+"n": "Hyatt Regency Wuhan Optics Valley",
+"ville": "Wuhan",
+"pays": "CHN",
+"lat": 30.509781,
+"lon": 114.417255,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/wuhrw-hyatt-regency-wuhan-optics-valley"
+},
+{
+"n": "Hyatt Regency Xi'an",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.204374,
+"lon": 108.981902,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/xiyhr-hyatt-regency-xian"
+},
+{
+"n": "Hyatt Regency Xi'an Chanba",
+"ville": "Xi'an",
+"pays": "CHN",
+"lat": 34.325,
+"lon": 109.02,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/xiyrx-hyatt-regency-xian-chanba",
+"approx": true
+},
+{
+"n": "Hyatt Regency Xiamen Wuyuanwan",
+"ville": "Xiamen",
+"pays": "CHN",
+"lat": 24.527,
+"lon": 118.178,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/xmnrw-hyatt-regency-xiamen-wuyuanwan",
+"approx": true
+},
+{
+"n": "Hyatt Regency Zhuhai Airport",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.017567,
+"lon": 113.376458,
+"url": "https://www.hyatt.com/hyatt-regency/en-US/zuhra-hyatt-regency-zhuhai-airport"
+},
+{
+"n": "Hyatt Regency Zhuhai Gongbei",
+"ville": "Zhuhai",
+"pays": "CHN",
+"lat": 22.2188,
+"lon": 113.546,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/zuhrg-hyatt-regency-zhuhai-gongbei",
+"approx": true
+},
+{
+"n": "Hyatt Regency Zhuzhou",
+"ville": "Zhuzhou",
+"pays": "CHN",
+"lat": 27.799828,
+"lon": 113.115927,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/csxrz-hyatt-regency-zhuzhou"
+},
+{
+"n": "Hyatt Regency Hong Kong, Sha Tin",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.411213,
+"lon": 114.211213,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/shahr-hyatt-regency-hong-kong-sha-tin"
+},
+{
+"n": "Hyatt Regency Hong Kong, Tsim Sha Tsui",
+"ville": "Hong Kong",
+"pays": "CHN",
+"lat": 22.297517,
+"lon": 114.173844,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/honhr-hyatt-regency-hong-kong-tsim-sha-tsui"
+},
+{
+"n": "Hyatt Regency Taoyuan International Airport",
+"ville": "Taoyuan",
+"pays": "TWN",
+"lat": 25.068677,
+"lon": 121.221574,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tpera-hyatt-regency-taoyuan-international-airport"
+},
+{
+"n": "Hyatt Regency Brisbane",
+"ville": "Brisbane",
+"pays": "AUS",
+"lat": -27.470288,
+"lon": 153.024409,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bnerb-hyatt-regency-brisbane"
+},
+{
+"n": "Hyatt Regency Sydney",
+"ville": "Sydney",
+"pays": "AUS",
+"lat": -33.869903,
+"lon": 151.203263,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sydrs-hyatt-regency-sydney"
+},
+{
+"n": "Hyatt Regency Aruba Resort Spa and Casino",
+"ville": "Palm Beach",
+"pays": "ABW",
+"lat": 12.571761,
+"lon": -70.045579,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/aruba-hyatt-regency-aruba-resort-spa-and-casino"
+},
+{
+"n": "Hyatt Regency Trinidad",
+"ville": "Port of Spain",
+"pays": "TTO",
+"lat": 10.650584,
+"lon": -61.516536,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/trirt-hyatt-regency-trinidad"
+},
+{
+"n": "Hyatt Regency Cologne",
+"ville": "Cologne",
+"pays": "DEU",
+"lat": 50.940384,
+"lon": 6.969588,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/colog-hyatt-regency-cologne"
+},
+{
+"n": "Hyatt Regency Dusseldorf",
+"ville": "Dusseldorf",
+"pays": "DEU",
+"lat": 51.216548,
+"lon": 6.752746,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dusse-hyatt-regency-dusseldorf"
+},
+{
+"n": "Hyatt Regency Mainz",
+"ville": "Mainz",
+"pays": "DEU",
+"lat": 49.996699,
+"lon": 8.2812,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mainz-hyatt-regency-mainz"
+},
+{
+"n": "Hyatt Regency Vienna",
+"ville": "Vienna",
+"pays": "AUT",
+"lat": 48.184774,
+"lon": 16.382806,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/vieaz-hyatt-regency-vienna"
+},
+{
+"n": "Hyatt Regency Pravets Resort",
+"ville": "Pravets",
+"pays": "BGR",
+"lat": 42.908965,
+"lon": 23.894247,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sofrp-hyatt-regency-pravets-resort"
+},
+{
+"n": "Hyatt Regency Sofia",
+"ville": "Sofia",
+"pays": "BGR",
+"lat": 42.696239,
+"lon": 23.335882,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/sofrs-hyatt-regency-sofia"
+},
+{
+"n": "Hyatt Regency Zadar",
+"ville": "Zadar",
+"pays": "HRV",
+"lat": 44.120807,
+"lon": 15.225905,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/zadrz-hyatt-regency-zadar"
+},
+{
+"n": "Hyatt Regency Barcelona Tower",
+"ville": "L'Hospitalet de Llobregat",
+"pays": "ESP",
+"lat": 41.346059,
+"lon": 2.108513,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/bcnrb-hyatt-regency-barcelona-tower"
+},
+{
+"n": "Hyatt Regency Hesperia Madrid",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.438824,
+"lon": -3.691747,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/madrm-hyatt-regency-hesperia-madrid"
+},
+{
+"n": "Hyatt Regency Madrid Residences",
+"ville": "Madrid",
+"pays": "ESP",
+"lat": 40.437115,
+"lon": -3.689182,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/madra-hyatt-regency-madrid-residences"
+},
+{
+"n": "Hyatt Regency Paris Étoile",
+"ville": "Paris",
+"pays": "FRA",
+"lat": 48.880216,
+"lon": 2.284241,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/parhr-hyatt-regency-paris-etoile"
+},
+{
+"n": "Hyatt Regency Thessaloniki",
+"ville": "Thessaloniki",
+"pays": "GRC",
+"lat": 40.522276,
+"lon": 22.999508,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/thess-hyatt-regency-thessaloniki"
+},
+{
+"n": "Hyatt Regency Rome Central",
+"ville": "Rome",
+"pays": "ITA",
+"lat": 41.896567,
+"lon": 12.506306,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/romrt-hyatt-regency-rome-central"
+},
+{
+"n": "Hyatt Regency Malta",
+"ville": "St Julian's",
+"pays": "MLT",
+"lat": 35.924192,
+"lon": 14.486892,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/mlarm-hyatt-regency-malta"
+},
+{
+"n": "Hyatt Regency Kotor Bay Resort",
+"ville": "Kotor",
+"pays": "MNE",
+"lat": 42.465356,
+"lon": 18.733518,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/tivrk-hyatt-regency-kotor-bay-resort"
+},
+{
+"n": "Hyatt Regency Amsterdam",
+"ville": "Amsterdam",
+"pays": "NLD",
+"lat": 52.361778,
+"lon": 4.911721,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/amsra-hyatt-regency-amsterdam"
+},
+{
+"n": "Hyatt Regency Lisbon",
+"ville": "Lisbon",
+"pays": "PRT",
+"lat": 38.698305,
+"lon": -9.186633,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lishr-hyatt-regency-lisbon"
+},
+{
+"n": "Hyatt Regency Vilamoura Algarve",
+"ville": "Vilamoura",
+"pays": "PRT",
+"lat": 37.074698,
+"lon": -8.114064,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/faorq-hyatt-regency-vilamoura-algarve"
+},
+{
+"n": "Hyatt Regency Birmingham",
+"ville": "Birmingham",
+"pays": "GBR",
+"lat": 52.478035,
+"lon": -1.909254,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/birmi-hyatt-regency-birmingham"
+},
+{
+"n": "Hyatt Regency London - The Churchill",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.515454,
+"lon": -0.157212,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lonch-hyatt-regency-london-the-churchill"
+},
+{
+"n": "Hyatt Regency London Albert Embankment",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.491832,
+"lon": -0.1214,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lonre-hyatt-regency-london-albert-embankment"
+},
+{
+"n": "Hyatt Regency London Blackfriars",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.512262,
+"lon": -0.104642,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lonrb-hyatt-regency-london-blackfriars"
+},
+{
+"n": "Hyatt Regency London Olympia",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.497489,
+"lon": -0.211073,
+"url": "https://www.hyatt.com/hyatt-regency/en-US/lonry-hyatt-regency-london-olympia"
+},
+{
+"n": "Hyatt Regency London Stratford",
+"ville": "London",
+"pays": "GBR",
+"lat": 51.542454,
+"lon": -0.006973,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/lhrrs-hyatt-regency-london-stratford"
+},
+{
+"n": "Hyatt Regency Manchester",
+"ville": "Manchester",
+"pays": "GBR",
+"lat": 53.467294,
+"lon": -2.238395,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/manrm-hyatt-regency-manchester"
+},
+{
+"n": "Hyatt Regency Belgrade",
+"ville": "Belgrade",
+"pays": "SRB",
+"lat": 44.813099,
+"lon": 20.434508,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/belgr-hyatt-regency-belgrade"
+},
+{
+"n": "Hyatt Regency Zurich Airport Convention Center",
+"ville": "Zurich",
+"pays": "CHE",
+"lat": 47.44956,
+"lon": 8.565586,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/zrhrz-hyatt-regency-zurich-airport-convention-center"
+},
+{
+"n": "Hyatt Regency Istanbul Ataköy",
+"ville": "Istanbul",
+"pays": "TUR",
+"lat": 40.97529,
+"lon": 28.857003,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/isthr-hyatt-regency-istanbul-atakoy"
+},
+{
+"n": "Hyatt Regency Kyiv",
+"ville": "Kyiv",
+"pays": "UKR",
+"lat": 50.453184,
+"lon": 30.518401,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kievh-hyatt-regency-kyiv"
+},
+{
+"n": "Hyatt Regency Riyadh Olaya",
+"ville": "Riyadh",
+"pays": "SAU",
+"lat": 24.698199,
+"lon": 46.682116,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/ruhhr-hyatt-regency-riyadh-olaya"
+},
+{
+"n": "Jabal Omar Hyatt Regency Makkah",
+"ville": "Mecca",
+"pays": "SAU",
+"lat": 21.420818,
+"lon": 39.821761,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/jedhr-jabal-omar-hyatt-regency-makkah"
+},
+{
+"n": "Hyatt Regency Aqaba Ayla",
+"ville": "Aqaba",
+"pays": "JOR",
+"lat": 29.546826,
+"lon": 34.990108,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/aqjra-hyatt-regency-aqaba-ayla-resort"
+},
+{
+"n": "Hyatt Regency Al Kout Mall",
+"ville": "Fahaheel",
+"pays": "KWT",
+"lat": 29.078159,
+"lon": 48.137652,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/kwirk-hyatt-regency-al-kout-mall"
+},
+{
+"n": "Hyatt Regency Oryx Doha",
+"ville": "Doha",
+"pays": "QAT",
+"lat": 25.268505,
+"lon": 51.553958,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dohrd-hyatt-regency-oryx-doha"
+},
+{
+"n": "Hyatt Regency Dubai",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.278838,
+"lon": 55.30461,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dxbrd-hyatt-regency-dubai"
+},
+{
+"n": "Hyatt Regency Dubai Creek Heights",
+"ville": "Dubai",
+"pays": "ARE",
+"lat": 25.23438,
+"lon": 55.32394,
+"url": "https://www.hyatt.com/hyatt-regency/fr-FR/dxbhc-hyatt-regency-dubai-creek-heights"
+}
+]
+}
