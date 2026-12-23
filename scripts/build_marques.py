@@ -1069,6 +1069,45 @@ MARQUES = [
      "adresse": "222 North Pacific Coast Highway",
      "lat": 33.919115, "lon": -118.395276,
      "url": {"fr": "https://www.rarebeauty.com/", "en": "https://www.rarebeauty.com/"}},
+
+    {"id": "salomon", "n": "Salomon", "cat": "pleinair", "d": "🇫🇷",
+     "proprio": [["🇫🇮", "Amer Sports"],
+                 ["🇨🇳", {"fr": "ANTA Sports (premier actionnaire)", "en": "ANTA Sports (largest shareholder)"}]],
+     "iso": "FRA", "v": {"fr": "Épagny Metz-Tessy, près d'Annecy", "en": "Épagny Metz-Tessy, near Annecy"},
+     "adresse": "14 chemin des Croiselets",
+     "lat": 45.936601, "lon": 6.120828,
+     "url": {"fr": "https://www.salomon.com/", "en": "https://www.salomon.com/"}},
+
+    {"id": "crocs", "n": "Crocs", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "USA", "v": {"fr": "Broomfield, près de Denver", "en": "Broomfield, near Denver"},
+     "adresse": "500 Eldorado Boulevard",
+     "lat": 39.92292, "lon": -105.129229,
+     "url": {"fr": "https://www.crocs.com/", "en": "https://www.crocs.com/"}},
+
+    # Adresse des mentions légales du site ; le registre officiel garde le 34 boulevard Saint-Germain (première boutique).
+    {"id": "diptyque", "n": "Diptyque", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇬🇧", "Manzanita Capital"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "36 avenue de l'Opéra",
+     "lat": 48.869067, "lon": 2.333211,
+     "url": {"fr": "https://diptyqueparis.com/fr-fr", "en": "https://diptyqueparis.com/"}},
+
+    {"id": "jeffreestar", "n": "Jeffree Star Cosmetics", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Jeffree Star"], ["🇺🇸", "Jeff Cohen"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "9440 Lurline Avenue, Chatsworth",
+     "lat": 34.241673, "lon": -118.58407,
+     "url": {"fr": "https://jeffreestarcosmetics.com/", "en": "https://jeffreestarcosmetics.com/"}},
+
+    # Rachetée à Amorepacific en 2025 ; a repris le nom Annick Goutal en 2026.
+    {"id": "annickgoutal", "n": "Annick Goutal", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Interparfums"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "10 rue de Solférino",
+     "lat": 48.859753, "lon": 2.323033,
+     "url": {"fr": "https://www.annickgoutal.com/", "en": "https://www.annickgoutal.com/"}},
 ]
 
 
