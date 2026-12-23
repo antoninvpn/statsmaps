@@ -301,6 +301,61 @@ MARQUES = [
      "adresse": "Víkurhvarf 7",
      "lat": 64.096231, "lon": -21.8127,
      "url": {"fr": "https://eu.bioeffect.com/", "en": "https://www.bioeffect.com/"}},
+
+    # --- 23/12/2026, suite ---
+
+    {"id": "guerlain", "n": "Guerlain", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "68 avenue des Champs-Élysées",
+     "lat": 48.870911, "lon": 2.305166,
+     "url": {"fr": "https://www.guerlain.com/fr/fr-fr/", "en": "https://www.guerlain.com/"}},
+
+    # Marque née à Paris (drapeau choisi par nous), siège à Amsterdam.
+    {"id": "karllagerfeld", "n": "Karl Lagerfeld", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "G-III Apparel Group"]],
+     "iso": "NLD", "v": {"fr": "Amsterdam", "en": "Amsterdam"},
+     "adresse": "Raadhuisstraat 32",
+     "lat": 52.373613, "lon": 4.886621,
+     "url": {"fr": "https://www.karllagerfeld.com/fr-fr", "en": "https://www.karllagerfeld.com/"}},
+
+    {"id": "dior", "n": "Dior", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "30 avenue Montaigne",
+     "lat": 48.866693, "lon": 2.30612,
+     "url": {"fr": "https://www.dior.com/fr_fr", "en": "https://www.dior.com/"}},
+
+    {"id": "gucci", "n": "Gucci", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇫🇷", "Kering"]],
+     "iso": "ITA", "v": {"fr": "Florence", "en": "Florence"},
+     "adresse": "Via de' Tornabuoni 73/R",
+     "lat": 43.771207, "lon": 11.251253,
+     "url": {"fr": "https://www.gucci.com/fr/fr/", "en": "https://www.gucci.com/"}},
+
+    # Siège officiel à Yamaguchi ; grands bureaux à Tokyo (Ariake et Roppongi).
+    {"id": "uniqlo", "n": "Uniqlo", "cat": "economique", "d": "🇯🇵",
+     "proprio": [["🇯🇵", "Fast Retailing"]],
+     "iso": "JPN", "v": {"fr": "Yamaguchi", "en": "Yamaguchi"},
+     "adresse": "10717-1 Sayama",
+     "lat": 34.034442, "lon": 131.334372,
+     "url": {"fr": "https://www.uniqlo.com/fr/fr/", "en": "https://www.uniqlo.com/"}},
+
+    # « Majority-owned by Thais », dit l'entreprise ; pas de liste publiée.
+    {"id": "jimthompson", "n": "Jim Thompson", "cat": "premium", "d": "🇹🇭",
+     "proprio": [["🇹🇭", {"fr": "actionnaires thaïlandais (majoritaires)",
+                          "en": "Thai shareholders (majority)"}]],
+     "iso": "THA", "v": {"fr": "Bangkok", "en": "Bangkok"},
+     "adresse": "96 Soi Phueng Mi 29, Sukhumvit 93",
+     "lat": 13.703227, "lon": 100.619509,
+     "url": {"fr": "https://www.jimthompson.com/", "en": "https://www.jimthompson.com/"}},
+
+    {"id": "havaianas", "n": "Havaianas", "cat": "economique", "d": "🇧🇷",
+     "proprio": [["🇧🇷", "Alpargatas"]],
+     "iso": "BRA", "v": {"fr": "São Paulo", "en": "São Paulo"},
+     "adresse": "Avenida das Nações Unidas, 14261",
+     "lat": -23.623732, "lon": -46.702285,
+     "url": {"fr": "https://www.havaianas-store.com/fr", "en": "https://havaianas.com/"}},
 ]
 
 
