@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇸🇬"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇸🇬"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -452,6 +452,11 @@
     }).join("");
   }
 
+  /* « Zara (1975-) » : l'année de lancement, quand elle est donnée. */
+  function nomEtDate(m) {
+    return m.n + (m.depuis ? " (" + m.depuis + "-)" : "");
+  }
+
   function ligneDeBulle(titre, contenu) {
     return '<div class="bulle-hotel__chaine">' + echapper(t(titre)) + " " + contenu + '</div>';
   }
@@ -460,7 +465,7 @@
     return '<div class="bulle-hotel">' +
       '<div class="bulle-hotel__entete">' +
         '<img class="bulle-hotel__logo bulle-marque__logo" src="' + fichierDuLogo(m) + '" alt="">' +
-        '<div class="bulle-hotel__nom">' + echapper(m.n) + '</div>' +
+        '<div class="bulle-hotel__nom">' + echapper(nomEtDate(m)) + '</div>' +
       '</div>' +
       ligneDeBulle("marques_siege", drapeau((paysParIso[m.iso] || {}).d) +
         echapper(traduit(m.v) + ", " + nomDuPays(m.iso))) +
@@ -673,7 +678,7 @@
     li.className = "classement__ville ligne-hotel" + (choisie === m.id ? " est-choisi" : "");
     li.innerHTML =
       '<img class="ligne-hotel__logo ligne-marque__logo" src="' + fichierDuLogo(m) + '" alt="">' +
-      '<span class="nom">' + echapper(m.n) + '<small>' + echapper(traduit(m.v)) + '</small></span>';
+      '<span class="nom">' + echapper(nomEtDate(m)) + '<small>' + echapper(traduit(m.v)) + '</small></span>';
     li.addEventListener("click", function () { ouvrirMarque(m.id, true); });
     return li;
   }

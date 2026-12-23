@@ -241,6 +241,66 @@ MARQUES = [
      "adresse": "9341 Courtland Drive NE",
      "lat": 43.134254, "lon": -85.541851,
      "url": {"fr": "https://www.merrell.com/FR/fr_FR/home", "en": "https://www.merrell.com/"}},
+
+    # --- 23/12/2026, suite. "depuis" : année de lancement, affichée « (1975-) »
+    # après le nom ; demandée par Antonin pour Zara. ---
+
+    # Cotée à New York. Les actions de catégorie B (famille Lauren) ont environ 86 %
+    # des droits de vote (assemblée 2026).
+    {"id": "ralphlauren", "n": "Ralph Lauren", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Lauren (86 % des droits de vote)",
+                          "en": "Lauren family (86% of voting rights)"},
+                  {"fr": "cotée en bourse, actionnaire de contrôle",
+                   "en": "publicly listed, controlling shareholder"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "650 Madison Avenue",
+     "lat": 40.76388, "lon": -73.971616,
+     "url": {"fr": "https://www.ralphlauren.fr/", "en": "https://www.ralphlauren.com/"}},
+
+    {"id": "zara", "n": "Zara", "depuis": 1975, "cat": "economique", "d": "🇪🇸",
+     "proprio": [["🇪🇸", "Inditex"]],
+     "iso": "ESP", "v": {"fr": "Arteixo, près de La Corogne", "en": "Arteixo, near A Coruña"},
+     "adresse": "Avenida da Deputación, Sabón",
+     "lat": 43.313099, "lon": -8.504318,
+     "url": {"fr": "https://www.zara.com/fr/", "en": "https://www.zara.com/"}},
+
+    {"id": "balenciaga", "n": "Balenciaga", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Kering"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "40 rue de Sèvres",
+     "lat": 48.849563, "lon": 2.32251,
+     "url": {"fr": "https://www.balenciaga.com/fr-fr", "en": "https://www.balenciaga.com/en-us"}},
+
+    # Exor : 24,1 % au 30/06/2026. Le partage du reste n'est pas publié.
+    {"id": "louboutin", "n": "Christian Louboutin", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "fondateurs, dont Christian Louboutin",
+                          "en": "founders, including Christian Louboutin"},
+                  {"fr": "majorité", "en": "majority"}],
+                 ["🇮🇹", {"fr": "Exor (famille Agnelli)", "en": "Exor (Agnelli family)"}, 24.1]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "19 rue Jean-Jacques Rousseau",
+     "lat": 48.8627, "lon": 2.340781,
+     "url": {"fr": "https://eu.christianlouboutin.com/fr_fr/", "en": "https://us.christianlouboutin.com/"}},
+
+    # 1913 Group : nouveau nom de Prada Group depuis le 01/12/2026.
+    {"id": "versace", "n": "Versace", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "1913 Group"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Piazza Luigi Einaudi 4",
+     "lat": 45.482824, "lon": 9.194704,
+     "url": {"fr": "https://www.versace.com/fr/fr/", "en": "https://www.versace.com/"}},
+
+    # --- Beauté (23/12/2026) ---
+
+    # Bioeffect hf., séparée d'ORF Líftækni en 2022 avec les mêmes actionnaires ; TEG
+    # Commerce (Quantifi) est entrée au capital fin 2025. Pas de liste des parts publiée.
+    {"id": "bioeffect", "n": "BIOEFFECT", "cat": "beaute", "d": "🇮🇸",
+     "proprio": [["", {"fr": "plusieurs actionnaires, parts non communiquées",
+                       "en": "several shareholders, stakes not disclosed"}]],
+     "iso": "ISL", "v": {"fr": "Kópavogur, près de Reykjavik", "en": "Kópavogur, near Reykjavik"},
+     "adresse": "Víkurhvarf 7",
+     "lat": 64.096231, "lon": -21.8127,
+     "url": {"fr": "https://eu.bioeffect.com/", "en": "https://www.bioeffect.com/"}},
 ]
 
 
