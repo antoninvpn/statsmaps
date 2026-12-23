@@ -148,6 +148,55 @@ MARQUES = [
      "adresse": "Hansestraße 48",
      "lat": 52.320531, "lon": 10.482302,
      "url": {"fr": "https://www.newyorker.de/fr/", "en": "https://www.newyorker.de/"}},
+
+    # --- Sport (23/12/2026) ---
+
+    # Cotée à New York ; part de Chip Wilson, son fondateur, au 30/04/2026.
+    {"id": "lululemon", "n": "Lululemon", "cat": "sport", "d": "🇨🇦",
+     "proprio": [["🇨🇦", "Chip Wilson",
+                  {"fr": "cotée en bourse, premier actionnaire (8,7 %)",
+                   "en": "publicly listed, largest shareholder (8.7%)"}]],
+     "iso": "CAN", "v": {"fr": "Vancouver", "en": "Vancouver"},
+     "adresse": "1818 Cornwall Avenue",
+     "lat": 49.271996, "lon": -123.147093,
+     "url": {"fr": "https://www.lululemon.fr/", "en": "https://shop.lululemon.com/"}},
+
+    # En juillet 2026, Ben Francis négociait le rachat d'une partie des 21 %.
+    {"id": "gymshark", "n": "Gymshark", "cat": "sport", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Ben Francis", 70], ["🇺🇸", "General Atlantic", 21]],
+     "iso": "GBR", "v": {"fr": "Solihull", "en": "Solihull"},
+     "adresse": "Blythe Valley Park",
+     "lat": 52.37359, "lon": -1.793731,
+     "url": {"fr": "https://www.gymshark.com/", "en": "https://www.gymshark.com/"}},
+
+    # Cotée à New York. Swoosh LLC, la société de la famille Knight, a 78,8 % des
+    # actions de catégorie A, qui élisent la majorité du conseil (06/2026).
+    {"id": "nike", "n": "Nike", "cat": "sport", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Knight (Swoosh LLC)", "en": "Knight family (Swoosh LLC)"},
+                  {"fr": "cotée en bourse, actionnaire de contrôle",
+                   "en": "publicly listed, controlling shareholder"}]],
+     "iso": "USA", "v": {"fr": "Beaverton (Oregon)", "en": "Beaverton (Oregon)"},
+     "adresse": "One Bowerman Drive",
+     "lat": 45.510314, "lon": -122.831375,
+     "url": {"fr": "https://www.nike.com/fr/", "en": "https://www.nike.com/"}},
+
+    {"id": "converse", "n": "Converse", "cat": "sport", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Nike"]],
+     "iso": "USA", "v": {"fr": "Boston", "en": "Boston"},
+     "adresse": "1 Lovejoy Wharf",
+     "lat": 42.367572, "lon": -71.059312,
+     "url": {"fr": "https://www.converse.com/fr/", "en": "https://www.converse.com/"}},
+
+    # Fondée en 2021, fabriquée surtout en Turquie (d'abord à Istanbul). Adresse et
+    # mentions : wahhid.ru, 23/12/2026. Le site ne dit pas qui possède la marque ; il
+    # ne nomme que la personne qui exploite la boutique en ligne : on ne l'affiche pas.
+    # Position approchée : le n° 13 n'est pas dans OpenStreetMap, placé d'après les 1 et 3.
+    {"id": "wahhid", "n": "WAHHID", "cat": "sport", "d": "🇷🇺",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "RUS", "v": {"fr": "Makhatchkala (Daghestan)", "en": "Makhachkala (Dagestan)"},
+     "adresse": "13 rue Tcheerov",
+     "lat": 42.98255, "lon": 47.47685,
+     "url": {"fr": "https://wahhid.ru/", "en": "https://wahhid.ru/"}},
 ]
 
 

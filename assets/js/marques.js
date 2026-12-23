@@ -197,7 +197,14 @@
     return new Promise(function (ok) {
       var image = new Image();
       image.onload = function () { logos[m.id] = image; ok(); };
-      image.onerror = function () { ok(); };
+      /* Connexion coupée en route : on réessaie trois fois avant de renoncer,
+         sinon la marque n'aurait qu'une tuile blanche. */
+      var essais = 0;
+      image.onerror = function () {
+        essais += 1;
+        if (essais > 3) { ok(); return; }
+        setTimeout(function () { image.src = fichierDuLogo(m) + "?essai=" + essais; }, 300 * essais);
+      };
       image.src = fichierDuLogo(m);
     });
   }
