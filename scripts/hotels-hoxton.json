@@ -1,0 +1,257 @@
+{
+ "source": "thehoxton.com (23/12/2026) : 19 hôtels ouverts, e-mails publics « hello. », années de la page « About us » (Édimbourg et Dublin : ennismore.com). Positions OpenStreetMap (Bengaluru : fiche all.accor.com). En construction : les 6 de la page « New openings ». Pas ajoutés, car absents du site de la marque : Nashville (2027 ou 2028) et Mexico (2028).",
+ "hotels": [
+  {
+   "n": "The Hoxton, Herengracht",
+   "ville": "Amsterdam",
+   "pays": "NLD",
+   "lat": 52.37181,
+   "lon": 4.8873904,
+   "url": "https://thehoxton.com/fr/amsterdam/herengracht/",
+   "a": 2015,
+   "mail": "hello.amsterdam@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Lloyd",
+   "ville": "Amsterdam",
+   "pays": "NLD",
+   "lat": 52.3742473,
+   "lon": 4.9347806,
+   "url": "https://thehoxton.com/fr/amsterdam/lloyd/",
+   "a": 2023,
+   "mail": "hello.lloyd@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Poblenou",
+   "ville": "Barcelona",
+   "pays": "ESP",
+   "lat": 41.4036273,
+   "lon": 2.1902743,
+   "url": "https://thehoxton.com/fr/poblenou/",
+   "a": 2022,
+   "mail": "hello.poblenou@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Brussels",
+   "ville": "Brussels",
+   "pays": "BEL",
+   "lat": 50.8557187,
+   "lon": 4.3632631,
+   "url": "https://thehoxton.com/fr/brussels/",
+   "a": 2023,
+   "mail": "hello.brussels@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Charlottenburg",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.5008246,
+   "lon": 13.3291182,
+   "url": "https://thehoxton.com/fr/charlottenburg/",
+   "a": 2023,
+   "mail": "hello.charlottenburg@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Chicago",
+   "ville": "Chicago",
+   "pays": "USA",
+   "lat": 41.8858848,
+   "lon": -87.6491365,
+   "url": "https://thehoxton.com/fr/chicago/",
+   "a": 2019,
+   "mail": "hello.chicago@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Downtown LA",
+   "ville": "Los Angeles",
+   "pays": "USA",
+   "lat": 34.0397565,
+   "lon": -118.2585247,
+   "url": "https://thehoxton.com/fr/downtown-la/",
+   "a": 2019,
+   "mail": "hello.DTLA@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Dublin",
+   "ville": "Dublin",
+   "pays": "IRL",
+   "lat": 53.3431428,
+   "lon": -6.2641152,
+   "url": "https://thehoxton.com/fr/dublin/",
+   "a": 2025,
+   "mail": "hello.dublin@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Edinburgh",
+   "ville": "Edinburgh",
+   "pays": "GBR",
+   "lat": 55.9469831,
+   "lon": -3.2170487,
+   "url": "https://thehoxton.com/fr/edinburgh/",
+   "a": 2025,
+   "mail": "hello.edinburgh@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Florence",
+   "ville": "Florence",
+   "pays": "ITA",
+   "lat": 43.7820618,
+   "lon": 11.2600577,
+   "url": "https://thehoxton.com/fr/italy/florence/",
+   "a": 2025,
+   "mail": "hello.florence@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Rome",
+   "ville": "Rome",
+   "pays": "ITA",
+   "lat": 41.9182793,
+   "lon": 12.4974892,
+   "url": "https://thehoxton.com/fr/italy/rome/",
+   "a": 2021,
+   "mail": "hello.rome@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Holborn",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.5172111,
+   "lon": -0.1220985,
+   "url": "https://thehoxton.com/fr/london/holborn/",
+   "a": 2014,
+   "mail": "hello.holborn@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Shepherd's Bush",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.5046936,
+   "lon": -0.224872,
+   "url": "https://thehoxton.com/fr/london/shepherds-bush/",
+   "a": 2022,
+   "mail": "hello.shebu@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Shoreditch",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.5254468,
+   "lon": -0.0828393,
+   "url": "https://thehoxton.com/fr/london/shoreditch/",
+   "a": 2006,
+   "mail": "hello.shoreditch@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Southwark",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.5058441,
+   "lon": -0.1047575,
+   "url": "https://thehoxton.com/fr/london/southwark/",
+   "a": 2019,
+   "mail": "hello.southwark@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Paris",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.870201,
+   "lon": 2.346506,
+   "url": "https://thehoxton.com/fr/paris/",
+   "a": 2017,
+   "mail": "hello.paris@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Portland",
+   "ville": "Portland",
+   "pays": "USA",
+   "lat": 45.5233927,
+   "lon": -122.6747363,
+   "url": "https://thehoxton.com/fr/portland/",
+   "a": 2018,
+   "mail": "hello.portland@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Vienna",
+   "ville": "Vienna",
+   "pays": "AUT",
+   "lat": 48.2011842,
+   "lon": 16.3812852,
+   "url": "https://thehoxton.com/fr/vienna/",
+   "a": 2024,
+   "mail": "hello.vienna@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Williamsburg",
+   "ville": "Brooklyn",
+   "pays": "USA",
+   "lat": 40.7208284,
+   "lon": -73.9587821,
+   "url": "https://thehoxton.com/fr/williamsburg/",
+   "a": 2018,
+   "mail": "hello.williamsburg@thehox.com"
+  },
+  {
+   "n": "The Hoxton, Bengaluru City",
+   "ville": "Bengaluru",
+   "pays": "IND",
+   "lat": 12.966965,
+   "lon": 77.594319,
+   "url": "https://thehoxton.com/fr/bengaluru-city/",
+   "a": 2027,
+   "e": "chantier"
+  },
+  {
+   "n": "The Hoxton, Dubai Media City",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.0944745,
+   "lon": 55.1520355,
+   "url": "https://thehoxton.com/fr/dubai-media-city/",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "The Hoxton, Hamburg",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.5495957,
+   "lon": 9.9880249,
+   "url": "https://thehoxton.com/fr/hamburg/",
+   "a": 2027,
+   "e": "chantier"
+  },
+  {
+   "n": "The Hoxton, Madrid",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.4148041,
+   "lon": -3.7007913,
+   "url": "https://thehoxton.com/fr/madrid/",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "The Hoxton, Melbourne",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.8296995,
+   "lon": 144.9963437,
+   "url": "https://thehoxton.com/fr/melbourne/",
+   "a": 2027,
+   "e": "chantier"
+  },
+  {
+   "n": "The Hoxton, Oslo",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.916307,
+   "lon": 10.748935,
+   "url": "https://thehoxton.com/fr/oslo/",
+   "a": 2027,
+   "e": "chantier"
+  }
+ ]
+}
