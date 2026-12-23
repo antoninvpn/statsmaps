@@ -1248,6 +1248,30 @@ MARQUES = [
      "adresse": "17634 NE Airport Way",
      "lat": 45.55311, "lon": -122.483463,
      "url": {"fr": "https://global.danner.com/", "en": "https://www.danner.com/"}},
+
+    # Maison à Rome ; siège juridique à Milan (Via Turati 16/18).
+    {"id": "valentino", "n": "Valentino", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇶🇦", "Mayhoola", 70], ["🇫🇷", "Kering", 30]],
+     "iso": "ITA", "v": {"fr": "Rome", "en": "Rome"},
+     "adresse": "Piazza Mignanelli 22",
+     "lat": 41.90521, "lon": 12.483562,
+     "url": {"fr": "https://www.valentino.com/fr-fr", "en": "https://www.valentino.com/en-us"}},
+
+    # Adresse du registre brésilien des entreprises (maison mère).
+    {"id": "misci", "n": "Misci", "cat": "premium", "d": "🇧🇷",
+     "proprio": [["🇧🇷", "Airon Martin"], ["🇧🇷", "Wil Fernandes"]],
+     "iso": "BRA", "v": {"fr": "São Paulo", "en": "São Paulo"},
+     "adresse": "Rua Belmiro Braga, 46",
+     "lat": -23.560376, "lon": -46.686972,
+     "url": {"fr": "https://www.misci.com/", "en": "https://www.misci.com/"}},
+
+    # La famille Etro est sortie du capital le 19/12/2025.
+    {"id": "etro", "n": "Etro", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇺🇸", {"fr": "L Catterton (majoritaire)", "en": "L Catterton (majority)"}]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Spartaco 3",
+     "lat": 45.459527, "lon": 9.208037,
+     "url": {"fr": "https://www.etro.com/fr-fr", "en": "https://www.etro.com/fr-en"}},
 ]
 
 
