@@ -1211,6 +1211,43 @@ MARQUES = [
      "adresse": "250 Coromar Drive",
      "lat": 34.428702, "lon": -119.862892,
      "url": {"fr": "https://www.hoka.com/fr/fr/", "en": "https://www.hoka.com/en/us/"}},
+
+    {"id": "ouai", "n": "Ouai", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Procter & Gamble"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "5750 Wilshire Boulevard",
+     "lat": 34.0616, "lon": -118.354948,
+     "url": {"fr": "https://theouai.com/", "en": "https://theouai.com/"}},
+
+    {"id": "schwarzkopf", "n": "Schwarzkopf", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", "Henkel"]],
+     "iso": "DEU", "v": {"fr": "Düsseldorf", "en": "Düsseldorf"},
+     "adresse": "Henkelstraße 67",
+     "lat": 51.175682, "lon": 6.839556,
+     "url": {"fr": "https://www.schwarzkopf.fr/", "en": "https://www.schwarzkopf.com/"}},
+
+    # Même bâtiment qu'Abercrombie & Fitch : mêmes coordonnées exprès.
+    {"id": "hollister", "n": "Hollister", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Abercrombie & Fitch Co."]],
+     "iso": "USA", "v": {"fr": "New Albany (Ohio)", "en": "New Albany (Ohio)"},
+     "adresse": "6301 Fitch Path",
+     "lat": 40.092652, "lon": -82.775594,
+     "url": {"fr": "https://www.hollisterco.com/shop/eu", "en": "https://www.hollisterco.com/"}},
+
+    # Cotée en bourse ; part du fondateur au 17/12/2026, sans celle de sa femme.
+    {"id": "urbanoutfitters", "n": "Urban Outfitters", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Richard Hayne", 11.8]],
+     "iso": "USA", "v": {"fr": "Philadelphie", "en": "Philadelphia"},
+     "adresse": "5000 South Broad Street",
+     "lat": 39.889979, "lon": -75.17594,
+     "url": {"fr": "https://www.urbanoutfitters.com/fr-fr", "en": "https://www.urbanoutfitters.com/"}},
+
+    {"id": "danner", "n": "Danner", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "LaCrosse Footwear"], ["🇯🇵", "ABC-Mart"]],
+     "iso": "USA", "v": {"fr": "Portland (Oregon)", "en": "Portland (Oregon)"},
+     "adresse": "17634 NE Airport Way",
+     "lat": 45.55311, "lon": -122.483463,
+     "url": {"fr": "https://global.danner.com/", "en": "https://www.danner.com/"}},
 ]
 
 
