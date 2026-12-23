@@ -1272,6 +1272,43 @@ MARQUES = [
      "adresse": "Via Spartaco 3",
      "lat": 45.459527, "lon": 9.208037,
      "url": {"fr": "https://www.etro.com/fr-fr", "en": "https://www.etro.com/fr-en"}},
+
+    # Placée au niveau de l'arrondissement exprès : l'adresse déclarée est peut-être un domicile. Pas de site, seulement Instagram.
+    {"id": "lucastremsal", "n": "Lucas Tremsal", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["", "Lucas Tremsal"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "15e arrondissement",
+     "lat": 48.8412, "lon": 2.3003,
+     "url": {"fr": "https://www.instagram.com/lucastremsal/", "en": "https://www.instagram.com/lucastremsal/"}},
+
+    {"id": "margiela", "n": "Maison Margiela", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇮🇹", "OTB"], ["🇮🇹", "Renzo Rosso"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "12 place des États-Unis",
+     "lat": 48.868385, "lon": 2.293829,
+     "url": {"fr": "https://www.maisonmargiela.com/fr-fr/", "en": "https://www.maisonmargiela.com/en-us/"}},
+
+    {"id": "marni", "n": "Marni", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "OTB"], ["🇮🇹", "Renzo Rosso"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Gian Carlo Sismondi 70/B",
+     "lat": 45.465553, "lon": 9.234113,
+     "url": {"fr": "https://www.marni.com/fr-fr/", "en": "https://www.marni.com/en-us/"}},
+
+    # OTB est passé de 70 à 100 % en juin 2026.
+    {"id": "viktorrolf", "n": "Viktor & Rolf", "cat": "luxe", "d": "🇳🇱",
+     "proprio": [["🇮🇹", "OTB"], ["🇮🇹", "Renzo Rosso"]],
+     "iso": "NLD", "v": {"fr": "Amsterdam", "en": "Amsterdam"},
+     "adresse": "Danzigerkade 55",
+     "lat": 52.400689, "lon": 4.876196,
+     "url": {"fr": "https://www.viktor-rolf.com/", "en": "https://www.viktor-rolf.com/"}},
+
+    {"id": "maxmara", "n": "Max Mara", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Maramotti", "en": "Maramotti family"}]],
+     "iso": "ITA", "v": {"fr": "Reggio d'Émilie, près de Parme", "en": "Reggio Emilia, near Parma"},
+     "adresse": "Via Giulia Maramotti Fontanesi 4",
+     "lat": 44.731034, "lon": 10.637391,
+     "url": {"fr": "https://www.maxmara.com/", "en": "https://www.maxmara.com/"}},
 ]
 
 
