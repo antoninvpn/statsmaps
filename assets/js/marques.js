@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -265,7 +265,7 @@
       var ville = villes.filter(function (v) {
         var dx = (v[0].lon - m.lon) * Math.cos(m.lat * Math.PI / 180);
         var dy = v[0].lat - m.lat;
-        return Math.sqrt(dx * dx + dy * dy) * 111 < 45;   /* moins de 45 km */
+        return Math.sqrt(dx * dx + dy * dy) * 111 < 85;   /* moins de 85 km */
       })[0];
       if (ville) ville.push(m); else villes.push([m]);
     });
@@ -278,6 +278,8 @@
           (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37];
       });
     });
+    /* Genève : sans ce petit décalage, Rolex est caché par les logos de Milan. */
+    if (decalages.rolex) decalages.rolex = [-50, 27];
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */

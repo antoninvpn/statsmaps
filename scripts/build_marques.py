@@ -427,6 +427,47 @@ MARQUES = [
      "adresse": "Via Borgonuovo 11",
      "lat": 45.471226, "lon": 9.190717,
      "url": {"fr": "https://www.armani.com/fr-fr/", "en": "https://www.armani.com/"}},
+
+    # LVMH est passé de 85 à 94 % (annonce de janvier 2026). Siège à Quarona, bureaux
+    # de direction à Milan ; point posé sur le site de l'entreprise à Quarona.
+    {"id": "loropiana", "n": "Loro Piana", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇫🇷", "LVMH", 94],
+                 ["🇮🇹", {"fr": "famille Loro Piana", "en": "Loro Piana family"}, 6]],
+     "iso": "ITA", "v": {"fr": "Quarona (Piémont)", "en": "Quarona (Piedmont)"},
+     "adresse": "Corso Rolandi 10",
+     "lat": 45.75669, "lon": 8.269027,
+     "url": {"fr": "https://www.loropiana.com/fr/", "en": "https://www.loropiana.com/en/"}},
+
+    # --- Montres (23/12/2026) ---
+
+    {"id": "rolex", "n": "Rolex", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "fondation Hans Wilsdorf", "en": "Hans Wilsdorf Foundation"}]],
+     "iso": "CHE", "v": {"fr": "Genève", "en": "Geneva"},
+     "adresse": "Rue François-Dussaud 3-5-7",
+     "lat": 46.192856, "lon": 6.133448,
+     "url": {"fr": "https://www.rolex.com/fr", "en": "https://www.rolex.com/"}},
+
+    # Marque suédoise (Antonin avait écrit 🇧🇪). Timex a tout racheté le 02/07/2026.
+    {"id": "danielwellington", "n": "Daniel Wellington", "cat": "montres", "d": "🇸🇪",
+     "proprio": [["🇺🇸", "Timex Group"]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Vasagatan 12",
+     "lat": 59.329839, "lon": 18.060317,
+     "url": {"fr": "https://www.danielwellington.com/fr/", "en": "https://www.danielwellington.com/"}},
+
+    {"id": "gshock", "n": "G-SHOCK", "cat": "montres", "d": "🇯🇵",
+     "proprio": [["🇯🇵", "Casio"]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "1-6-2 Hon-machi, Shibuya",
+     "lat": 35.680737, "lon": 139.685165,
+     "url": {"fr": "https://www.casio.com/fr/watches/gshock/", "en": "https://www.casio.com/intl/watches/gshock/"}},
+
+    {"id": "seiko", "n": "Seiko", "cat": "montres", "d": "🇯🇵",
+     "proprio": [["🇯🇵", "Seiko Group"]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "1-26-1 Ginza",
+     "lat": 35.673904, "lon": 139.771881,
+     "url": {"fr": "https://www.seikowatches.com/fr-fr", "en": "https://www.seikowatches.com/global-en"}},
 ]
 
 
