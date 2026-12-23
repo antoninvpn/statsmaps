@@ -283,12 +283,14 @@
       /* Paris (plus de 9 marques) : quatre lignes au plus, vers la gauche, pour ne
          cacher ni Londres ni Milan. */
       var grande = ville.length > 9;
-      /* Paris un peu plus bas (Londres), Milan un peu plus haut (Florence). */
-      var milan = ville.some(function (m) { return m.id === "armani"; });
-      var hauteur = grande ? 20 : milan ? -24 :
-        ville[0].id === "boss" ? -20 :     /* HUGO, sinon caché par Versace */
-        ville[0].id === "bershka" ? 18 : 0;  /* Barcelone, sous Patek Philippe */
-      var colonnes = grande ? Math.ceil(ville.length / 4) : Math.ceil(Math.sqrt(ville.length / 3));
+      /* Petits réglages pour que les groupes voisins ne se cachent pas. */
+      var contient = function (id) { return ville.some(function (m) { return m.id === id; }); };
+      var londres = contient("burberry"), barcelone = contient("bershka");
+      var hauteur = grande ? 20 : londres ? -18 : contient("armani") ? -6 :
+        contient("boss") ? -20 : barcelone ? 28 : 0;
+      var cote = londres ? 24 : 0;
+      var colonnes = grande ? Math.ceil(ville.length / 4) : barcelone ? 1 :
+        Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
       regrouper(ville, 0.25).forEach(function (voisines) {
         if (voisines.length < 2) return;
@@ -299,7 +301,7 @@
       });
       ville.forEach(function (m, i) {
         decalages[m.id] = [
-          ((i % colonnes) - (colonnes - 1) / 2) * 82 - (grande ? 50 + (colonnes - 3) * 41 : 0),
+          ((i % colonnes) - (colonnes - 1) / 2) * 82 + cote - (grande ? 50 + (colonnes - 3) * 41 : 0),
           (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
       });
     });

@@ -690,6 +690,45 @@ MARQUES = [
      "adresse": "Neuenhofstraße 180",
      "lat": 50.7631, "lon": 6.151439,
      "url": {"fr": "https://be.babor.com/", "en": "https://uk.babor.com/"}},
+
+    # Un départ du siège pour Paris a été annoncé en 2014 ; création restée à Milan.
+    {"id": "miumiu", "n": "Miu Miu", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "1913 Group"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Antonio Fogazzaro 28",
+     "lat": 45.457036, "lon": 9.210415,
+     "url": {"fr": "https://www.miumiu.com/fr/fr.html", "en": "https://www.miumiu.com/"}},
+
+    # Marque espagnole lancée en 1985 ; 1991 est la date d'entrée d'Inditex.
+    {"id": "massimodutti", "n": "Massimo Dutti", "depuis": 1985, "cat": "premium", "d": "🇪🇸",
+     "proprio": [["🇪🇸", "Inditex"]],
+     "iso": "ESP", "v": {"fr": "Tordera, près de Barcelone", "en": "Tordera, near Barcelona"},
+     "adresse": "Carrer de la Mare de Déu de Montserrat 17",
+     "lat": 41.696372, "lon": 2.728086,
+     "url": {"fr": "https://www.massimodutti.com/fr/", "en": "https://www.massimodutti.com/"}},
+
+    {"id": "celine", "n": "Celine", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "16 rue Vivienne",
+     "lat": 48.867866, "lon": 2.340156,
+     "url": {"fr": "https://www.celine.com/fr-fr/home", "en": "https://www.celine.com/"}},
+
+    # Cotée en bourse ; part du capital au 31/08/2026 (environ 85 % des votes).
+    {"id": "hm", "n": "H&M", "cat": "economique", "d": "🇸🇪",
+     "proprio": [["🇸🇪", {"fr": "famille Persson", "en": "Persson family"}, 68.3]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Mäster Samuelsgatan 46A",
+     "lat": 59.33312, "lon": 18.06295,
+     "url": {"fr": "https://www2.hm.com/fr_fr/index.html", "en": "https://www2.hm.com/"}},
+
+    # Marque suédoise (Collection of Style), siège à Londres.
+    {"id": "cos", "n": "COS", "cat": "premium", "d": "🇸🇪",
+     "proprio": [["🇸🇪", "H&M Group"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "1 New Oxford Street",
+     "lat": 51.517155, "lon": -0.123306,
+     "url": {"fr": "https://www.cos.com/fr-fr", "en": "https://www.cos.com/"}},
 ]
 
 
