@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇰", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇰", "🇩🇪", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -285,10 +285,11 @@
       var grande = ville.length > 9;
       /* Petits réglages pour que les groupes voisins ne se cachent pas. */
       var contient = function (id) { return ville.some(function (m) { return m.id === id; }); };
-      var londres = contient("burberry"), barcelone = contient("bershka");
-      var hauteur = grande ? 20 : londres ? -52 : contient("armani") ? -6 :
+      var londres = contient("burberry"), barcelone = contient("bershka"),
+        newYork = contient("ralphlauren");
+      var hauteur = grande ? 20 : londres ? -37 : newYork ? 66 : contient("armani") ? -6 :
         contient("boss") ? -20 : barcelone ? 28 : 0;
-      var cote = londres ? 24 : 0;
+      var cote = londres ? 24 : newYork ? 30 : 0;
       var colonnes = grande ? Math.ceil(ville.length / 4) : londres || barcelone ? 1 :
         Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
@@ -310,6 +311,8 @@
     if (decalages.patekphilippe) decalages.patekphilippe = [-50, 66];
     if (decalages.weleda) decalages.weleda = [-94, 38];
     if (decalages.mulberry) decalages.mulberry = [-20, 0];   /* sinon sous Aspinal */
+    if (decalages.thebodyshop) decalages.thebodyshop = [-130, -20];   /* sinon sous Balenciaga */
+    if (decalages.babor && decalages.martine) decalages.babor = [37, 0];
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */

@@ -772,6 +772,45 @@ MARQUES = [
      "adresse": "Building 5, Sihai City, Wanhui 2nd Road, Panyu",
      "lat": 23.007636, "lon": 113.345687,
      "url": {"fr": "https://fr.shein.com/", "en": "https://www.shein.com/"}},
+
+    # Adresse de contact officielle (une boîte postale) : celle des bureaux n'est pas publiée.
+    {"id": "cecred", "n": "Cécred", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Beyoncé"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "5482 Wilshire Boulevard",
+     "lat": 34.062167, "lon": -118.347962,
+     "url": {"fr": "https://cecred.com/", "en": "https://cecred.com/"}},
+
+    {"id": "martine", "n": "Martine Cosmetics", "cat": "beaute", "d": "🇧🇪",
+     "proprio": [["🇧🇪", "Gaëlle Garcia Diaz"]],
+     "iso": "BEL", "v": {"fr": "Braine-l'Alleud, près de Bruxelles", "en": "Braine-l'Alleud, near Brussels"},
+     "adresse": "4 chemin du Blanc Caillou",
+     "lat": 50.69038, "lon": 4.348263,
+     "url": {"fr": "https://martinecosmetics.com/", "en": "https://martinecosmetics.com/en"}},
+
+    {"id": "thebodyshop", "n": "The Body Shop", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Auréa"]],
+     "iso": "GBR", "v": {"fr": "Brighton", "en": "Brighton"},
+     "adresse": "Plus X, Lewes Road",
+     "lat": 50.842454, "lon": -0.12071,
+     "url": {"fr": "https://www.thebodyshop.com/", "en": "https://www.thebodyshop.com/"}},
+
+    # Gérée par Kendo (LVMH). LVMH négocie la vente de sa moitié à MarcyPen, le fonds de
+    # Jay-Z : rien de signé trouvé au 23/12/2026, à revérifier.
+    {"id": "fentybeauty", "n": "Fenty Beauty", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇧🇧", "Rihanna", 50], ["🇫🇷", "LVMH", 50]],
+     "iso": "USA", "v": {"fr": "San Francisco", "en": "San Francisco"},
+     "adresse": "425 Market Street",
+     "lat": 37.791204, "lon": -122.398153,
+     "url": {"fr": "https://fentybeauty.com/", "en": "https://fentybeauty.com/"}},
+
+    # Née à Toronto, dirigée depuis New York.
+    {"id": "mac", "n": "MAC", "cat": "beaute", "d": "🇨🇦",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "767 Fifth Avenue",
+     "lat": 40.763538, "lon": -73.972252,
+     "url": {"fr": "https://www.maccosmetics.fr/", "en": "https://www.maccosmetics.com/"}},
 ]
 
 
