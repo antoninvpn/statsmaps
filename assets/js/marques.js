@@ -258,19 +258,27 @@
      logos seraient exactement l'un sur l'autre. On les range alors en petite
      grille, et ils reprennent leur vraie place quand on s'approche. */
   var decalages = {};
-  var memeAdresse = {};   /* BOSS et HUGO : l'écart reste, même de près */
-  function calculerDecalages() {
-    var villes = [];
-    decalages = {};
-    memeAdresse = {};
-    marques.filter(montre).forEach(function (m) {
-      var ville = villes.filter(function (v) {
-        var dx = (v[0].lon - m.lon) * Math.cos(m.lat * Math.PI / 180);
-        var dy = v[0].lat - m.lat;
-        return Math.sqrt(dx * dx + dy * dy) * 111 < 85;   /* moins de 85 km */
+  /* Marques à moins de 250 m (BOSS et HUGO ; Estée Lauder, Clinique et Aerin) : de
+     près aussi, leurs logos restent l'un au-dessus de l'autre. */
+  var ecartsDePres = {};
+  /* Range ensemble les marques à moins de « km » kilomètres de la première. */
+  function regrouper(liste, km) {
+    var groupes = [];
+    liste.forEach(function (m) {
+      var groupe = groupes.filter(function (g) {
+        var dx = (g[0].lon - m.lon) * Math.cos(m.lat * Math.PI / 180);
+        var dy = g[0].lat - m.lat;
+        return Math.sqrt(dx * dx + dy * dy) * 111 < km;
       })[0];
-      if (ville) ville.push(m); else villes.push([m]);
+      if (groupe) groupe.push(m); else groupes.push([m]);
     });
+    return groupes;
+  }
+
+  function calculerDecalages() {
+    decalages = {};
+    ecartsDePres = {};
+    var villes = regrouper(marques.filter(montre), 85);
     villes.forEach(function (ville) {
       /* Paris (plus de 9 marques) : quatre lignes au plus, vers la gauche, pour ne
          cacher ni Londres ni Milan. */
@@ -282,11 +290,14 @@
         ville[0].id === "bershka" ? 18 : 0;  /* Barcelone, sous Patek Philippe */
       var colonnes = grande ? Math.ceil(ville.length / 4) : Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
-      var ensemble = ville.length > 1 && ville.every(function (m) {
-        return m.lat === ville[0].lat && m.lon === ville[0].lon;
+      regrouper(ville, 0.25).forEach(function (voisines) {
+        if (voisines.length < 2) return;
+        voisines.forEach(function (m, i) {
+          ecartsDePres[m.id] = [0, (i - (voisines.length - 1) / 2) * 37 +
+                                   (voisines.length === ville.length ? hauteur : 0)];
+        });
       });
       ville.forEach(function (m, i) {
-        if (ensemble) memeAdresse[m.id] = true;
         decalages[m.id] = [
           ((i % colonnes) - (colonnes - 1) / 2) * 82 - (grande ? 50 + (colonnes - 3) * 41 : 0),
           (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
@@ -313,8 +324,8 @@
     ECARTS.forEach(function (e) {
       var choix = ["match", ["get", "id"]];
       Object.keys(decalages).forEach(function (id) {
-        choix.push(id, ["literal", decalages[id].map(function (d) {
-          return d * (memeAdresse[id] ? 1 : e[1]);
+        choix.push(id, ["literal", decalages[id].map(function (d, axe) {
+          return d * e[1] + (ecartsDePres[id] || [0, 0])[axe] * (1 - e[1]);
         })]);
       });
       choix.push(["literal", [0, 0]]);
@@ -462,14 +473,13 @@
      part (ou une précision, « minorité ») ouvre un nouveau propriétaire,
      précédé de « et » ; sans part, c'est le propriétaire du précédent. */
   function proprietaires(m) {
-    /* Chacun a sa part : « 40 % A, 40 % B et 20 % C ». */
-    var tousAvecPart = m.proprio.every(function (p) { return p[2]; });
+    /* « 40 % A, 40 % B et 20 % C », ou « Groupe, 40 % A et 20 % B ». */
     var dernier = m.proprio.length - 1;
     return m.proprio.map(function (p, i) {
       var part = !p[2] ? "" : typeof p[2] === "number"
         ? p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ")
         : traduit(p[2]) + " ";
-      var avant = i === 0 ? "" : p[2] && !(tousAvecPart && i < dernier) ? " " + t("hotels_et") + " " : ", ";
+      var avant = i === 0 ? "" : p[2] && i === dernier ? " " + t("hotels_et") + " " : ", ";
       return avant + echapper(part) + drapeau(p[0]) + echapper(traduit(p[1]));
     }).join("");
   }
@@ -501,8 +511,11 @@
   function placerLaBulle() {
     if (!bulle || !choisie) return;
     var z = carte.getZoom();
-    var part = (memeAdresse[choisie] ? 1 : auZoom(ECARTS, z)) * auZoom(TAILLES, z);
-    var d = decalages[choisie] || [0, 0];
+    var loin = auZoom(ECARTS, z), part = auZoom(TAILLES, z);
+    var pres = ecartsDePres[choisie] || [0, 0];
+    var d = (decalages[choisie] || [0, 0]).map(function (v, axe) {
+      return v * loin + pres[axe] * (1 - loin);
+    });
     var x = d[0] * part, y = d[1] * part, v = 18, h = 26;
     bulle.setOffset({
       "top": [x, y + v], "top-left": [x, y + v], "top-right": [x, y + v],

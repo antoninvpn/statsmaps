@@ -609,14 +609,15 @@ MARQUES = [
      "lat": 37.801722, "lon": -122.402296,
      "url": {"fr": "https://www.levi.com/FR/fr_FR/", "en": "https://www.levi.com/"}},
 
-    # Cotée en bourse ; parts au 31/12/2025.
-    {"id": "loreal", "n": "L'Oréal", "cat": "beaute", "d": "🇫🇷",
-     "proprio": [["🇫🇷", {"fr": "famille Bettencourt Meyers", "en": "Bettencourt Meyers family"}, 34.8],
+    # Groupe coté en bourse ; parts dans le groupe au 31/12/2025.
+    {"id": "lorealparis", "n": "L'Oréal Paris", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"],
+                 ["🇫🇷", {"fr": "famille Bettencourt Meyers", "en": "Bettencourt Meyers family"}, 34.8],
                  ["🇨🇭", "Nestlé", 20.2]],
      "iso": "FRA", "v": {"fr": "Clichy, près de Paris", "en": "Clichy, near Paris"},
      "adresse": "41 rue Martre",
      "lat": 48.89998, "lon": 2.308463,
-     "url": {"fr": "https://www.loreal.com/fr/", "en": "https://www.loreal.com/en/"}},
+     "url": {"fr": "https://www.loreal-paris.fr/", "en": "https://www.loreal-paris.co.uk/"}},
 
     {"id": "skinceuticals", "n": "SkinCeuticals", "cat": "beaute", "d": "🇺🇸",
      "proprio": [["🇫🇷", "L'Oréal"]],
@@ -632,6 +633,45 @@ MARQUES = [
      "adresse": "425 Market Street",
      "lat": 37.791204, "lon": -122.398153,
      "url": {"fr": "https://olehenriksen.com/", "en": "https://olehenriksen.com/"}},
+
+    # Discussions de fusion avec Puig arrêtées le 21/05/2026.
+    {"id": "esteelauder", "n": "Estée Lauder", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Lauder", "en": "Lauder family"},
+                  {"fr": "cotée en bourse, actionnaire de contrôle",
+                   "en": "publicly listed, controlling shareholder"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "767 Fifth Avenue",
+     "lat": 40.763538, "lon": -73.972252,
+     "url": {"fr": "https://www.esteelauder.fr/", "en": "https://www.esteelauder.com/"}},
+
+    {"id": "clinique", "n": "Clinique", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "767 Fifth Avenue",
+     "lat": 40.763538, "lon": -73.972252,
+     "url": {"fr": "https://www.clinique.fr/", "en": "https://www.clinique.com/"}},
+
+    {"id": "aveda", "n": "Aveda", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "Blaine, près de Minneapolis", "en": "Blaine, near Minneapolis"},
+     "adresse": "4000 Pheasant Ridge Drive",
+     "lat": 45.16228, "lon": -93.169291,
+     "url": {"fr": "https://www.aveda.fr/", "en": "https://www.aveda.com/"}},
+
+    {"id": "theordinary", "n": "The Ordinary", "cat": "beaute", "d": "🇨🇦",
+     "proprio": [["🇨🇦", "DECIEM"], ["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "CAN", "v": {"fr": "Toronto", "en": "Toronto"},
+     "adresse": "15 Fraser Avenue",
+     "lat": 43.63566, "lon": -79.42306,
+     "url": {"fr": "https://theordinary.com/fr-fr", "en": "https://theordinary.com/"}},
+
+    # Estée Lauder n'a que la licence des parfums et de la beauté.
+    {"id": "aerin", "n": "Aerin", "cat": "luxe", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Aerin Lauder"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "595 Madison Avenue",
+     "lat": 40.762442, "lon": -73.972068,
+     "url": {"fr": "https://www.aerin.com/", "en": "https://www.aerin.com/"}},
 ]
 
 
