@@ -811,6 +811,51 @@ MARQUES = [
      "adresse": "767 Fifth Avenue",
      "lat": 40.763538, "lon": -73.972252,
      "url": {"fr": "https://www.maccosmetics.fr/", "en": "https://www.maccosmetics.com/"}},
+
+    {"id": "paulaschoice", "n": "Paula's Choice", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇬🇧", "Unilever"]],
+     "iso": "USA", "v": {"fr": "Seattle", "en": "Seattle"},
+     "adresse": "605 5th Avenue South",
+     "lat": 47.597101, "lon": -122.328546,
+     "url": {"fr": "https://www.paulaschoice.fr/", "en": "https://www.paulaschoice.com/"}},
+
+    # Marque française. Les parts exactes n'ont pas été trouvées.
+    {"id": "byterry", "n": "By Terry", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "indépendante, fondée par Terry de Gunzburg",
+                          "en": "independent, founded by Terry de Gunzburg"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "22 rue Erlanger",
+     "lat": 48.846403, "lon": 2.261086,
+     "url": {"fr": "https://eu.byterry.com/fr", "en": "https://www.byterry.com/"}},
+
+    {"id": "headshoulders", "n": "Head & Shoulders", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Procter & Gamble"]],
+     "iso": "USA", "v": {"fr": "Cincinnati", "en": "Cincinnati"},
+     "adresse": "1 Procter & Gamble Plaza",
+     "lat": 39.10304, "lon": -84.507582,
+     "url": {"fr": "https://www.headandshoulders.fr/", "en": "https://www.headandshoulders.com/"}},
+
+    {"id": "peterthomasroth", "n": "Peter Thomas Roth", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "son fondateur, Peter Thomas Roth", "en": "its founder, Peter Thomas Roth"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "400 Park Avenue",
+     "lat": 40.760028, "lon": -73.972452,
+     "url": {"fr": "https://www.peterthomasroth.com/", "en": "https://www.peterthomasroth.com/"}},
+
+    {"id": "lancome", "n": "Lancôme", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "14 rue Royale",
+     "lat": 48.868147, "lon": 2.323298,
+     "url": {"fr": "https://www.lancome.fr/", "en": "https://www.lancome-usa.com/"}},
+
+    # Adelis est majoritaire depuis 2018, les dirigeants sont minoritaires.
+    {"id": "didriksons", "n": "Didriksons", "cat": "pleinair", "d": "🇸🇪",
+     "proprio": [["🇸🇪", "Adelis"], ["", {"fr": "dirigeants", "en": "management"}]],
+     "iso": "SWE", "v": {"fr": "Borås", "en": "Borås"},
+     "adresse": "Prognosgatan 8",
+     "lat": 57.692385, "lon": 12.809104,
+     "url": {"fr": "https://www.didriksons.com/", "en": "https://www.didriksons.com/"}},
 ]
 
 
