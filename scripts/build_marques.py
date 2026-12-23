@@ -893,6 +893,20 @@ MARQUES = [
      "adresse": "32 St James's Street",
      "lat": 51.507085, "lon": -0.139575,
      "url": {"fr": "https://thomaspink.com/", "en": "https://thomaspink.com/"}},
+
+    {"id": "kiabi", "n": "Kiabi", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
+     "iso": "FRA", "v": {"fr": "Lezennes, près de Lille", "en": "Lezennes, near Lille"},
+     "adresse": "4 A rue du Moulin de Lezennes",
+     "lat": 50.61634, "lon": 3.121824,
+     "url": {"fr": "https://www.kiabi.com/", "en": "https://www.kiabi.com/"}},
+
+    {"id": "brioni", "n": "Brioni", "cat": "luxe", "d": "🇮🇹",
+     "proprio": KERING,
+     "iso": "ITA", "v": {"fr": "Rome", "en": "Rome"},
+     "adresse": "Piazza di San Bernardo 101",
+     "lat": 41.9039, "lon": 12.4941,
+     "url": {"fr": "https://www.brioni.com/fr/fr", "en": "https://www.brioni.com/"}},
 ]
 
 

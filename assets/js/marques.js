@@ -288,6 +288,7 @@
       var londres = contient("burberry"), barcelone = contient("bershka"),
         newYork = contient("ralphlauren");
       var hauteur = grande ? 20 : londres ? -18 : newYork ? 85 : contient("armani") ? -6 :
+        contient("bvlgari") ? 18 :
         contient("boss") ? -20 : barcelone ? 28 : 0;
       var cote = londres ? 24 : newYork ? 30 : 0;
       var colonnes = grande ? Math.ceil(ville.length / 4) : londres || barcelone ? 1 :
@@ -316,6 +317,8 @@
     if (decalages.headshoulders) decalages.headshoulders = [-10, 24];   /* sinon sur Abercrombie */
     /* Londres a déjà une colonne pleine : celui-ci va en mer du Nord. */
     if (decalages.thomaspink && decalages.burberry) decalages.thomaspink = [106, -84];
+    /* Lille est sous les logos de Paris : Kiabi prend la place libre en bas à droite. */
+    if (decalages.kiabi && decalages.guerlain) decalages.kiabi = [-67, 132];
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */
