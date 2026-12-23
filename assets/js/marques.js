@@ -254,88 +254,27 @@
     return c.getImageData(0, 0, L, H);
   }
 
-  /* Plusieurs marques ont leur siège dans la même ville : vus de loin, leurs
-     logos seraient exactement l'un sur l'autre. On les range alors en petite
-     grille, et ils reprennent leur vraie place quand on s'approche. */
+  /* Comme sur la carte des hôtels, chaque logo reste sur sa vraie adresse, quel que
+     soit le zoom. Seule exception : les marques du même bâtiment (BOSS et HUGO,
+     Estée Lauder, Clinique et MAC...) sont rangées l'une au-dessus de l'autre, à tous
+     les zooms, sinon une seule se verrait. */
   var decalages = {};
-  /* Marques à moins de 250 m (BOSS et HUGO ; Estée Lauder, Clinique et Aerin) : de
-     près aussi, leurs logos restent l'un au-dessus de l'autre. */
-  var ecartsDePres = {};
-  /* Range ensemble les marques à moins de « km » kilomètres de la première. */
-  function regrouper(liste, km) {
-    var groupes = [];
-    liste.forEach(function (m) {
-      var groupe = groupes.filter(function (g) {
-        var dx = (g[0].lon - m.lon) * Math.cos(m.lat * Math.PI / 180);
-        var dy = g[0].lat - m.lat;
-        return Math.sqrt(dx * dx + dy * dy) * 111 < km;
-      })[0];
-      if (groupe) groupe.push(m); else groupes.push([m]);
-    });
-    return groupes;
+  function memeBatiment(a, b) {
+    var dx = (a.lon - b.lon) * Math.cos(a.lat * Math.PI / 180), dy = a.lat - b.lat;
+    return Math.sqrt(dx * dx + dy * dy) * 111000 < 20;   /* mètres */
   }
 
   function calculerDecalages() {
     decalages = {};
-    ecartsDePres = {};
-    var villes = regrouper(marques.filter(montre), 85);
-    villes.forEach(function (ville) {
-      /* Paris (plus de 9 marques) : quatre lignes au plus, vers la gauche, pour ne
-         cacher ni Londres ni Milan. */
-      var grande = ville.length > 9 && !ville.some(function (m) { return m.id === "ralphlauren"; });
-      /* Petits réglages pour que les groupes voisins ne se cachent pas. */
-      var contient = function (id) { return ville.some(function (m) { return m.id === id; }); };
-      var londres = contient("burberry"), barcelone = contient("bershka"),
-        newYork = contient("ralphlauren");
-      var hauteur = grande ? 20 : londres ? -18 : newYork ? 85 : contient("armani") ? -6 :
-        contient("bvlgari") ? 18 :
-        contient("boss") ? -20 : barcelone ? 28 : 0;
-      var cote = londres ? 24 : newYork ? 30 : 0;
-      var colonnes = grande ? Math.ceil(ville.length / 4) : londres || barcelone ? 1 :
-        Math.ceil(Math.sqrt(ville.length / 3));
-      var lignes = Math.ceil(ville.length / colonnes);
-      regrouper(ville, 0.25).forEach(function (voisines) {
-        if (voisines.length < 2) return;
-        voisines.forEach(function (m, i) {
-          ecartsDePres[m.id] = [0, (i - (voisines.length - 1) / 2) * 37 +
-                                   (voisines.length === ville.length ? hauteur : 0)];
-        });
-      });
-      ville.forEach(function (m, i) {
-        decalages[m.id] = [
-          ((i % colonnes) - (colonnes - 1) / 2) * 82 + cote - (grande ? 50 + (colonnes - 3) * 41 : 0),
-          (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
-      });
+    var visibles = marques.filter(montre);
+    visibles.forEach(function (m) {
+      var voisines = visibles.filter(function (v) { return memeBatiment(m, v); });
+      if (voisines.length < 2) return;
+      decalages[m.id] = [0, (voisines.indexOf(m) - (voisines.length - 1) / 2) * 37];
     });
-    /* Suisse : sans ce petit décalage, ces logos sont cachés par ceux de Milan. */
-    if (decalages.rolex) decalages.rolex = [-50, 27];
-    if (decalages.patekphilippe) decalages.patekphilippe = [-50, 66];
-    if (decalages.weleda) decalages.weleda = [-86, 38];
-    if (decalages.mulberry) decalages.mulberry = [-20, 0];   /* sinon sous Aspinal */
-    if (decalages.thebodyshop) decalages.thebodyshop = [-130, -20];   /* sinon sous Balenciaga */
-    if (decalages.babor && decalages.martine) decalages.babor = [37, 0];
-    if (decalages.headshoulders) decalages.headshoulders = [-10, 24];   /* sinon sur Abercrombie */
-    /* Londres a déjà une colonne pleine : celui-ci va en mer du Nord. */
-    if (decalages.thomaspink && decalages.burberry) decalages.thomaspink = [106, -84];
-    /* Lille est sous les logos de Paris : Kiabi prend la place libre en bas à droite. */
-    if (decalages.kiabi && decalages.guerlain) decalages.kiabi = [-67, 132];
-    /* Côte ouest américaine : villes trop proches, on range les logos à la main. */
-    if (decalages.arcteryx && decalages.aritzia && decalages.lululemon) {
-      decalages.lululemon = [-41, -74];
-      decalages.aritzia = [41, -74];
-      decalages.arcteryx = [-41, -37];
-      if (decalages.viberg) decalages.viberg = [41, -49];
-      if (decalages.paulaschoice) decalages.paulaschoice = [0, -24];
-    }
-    if (decalages.skims && decalages.cecred && decalages.fentybeauty) {
-      decalages.skims[1] += 26;
-      decalages.cecred[1] += 26;
-      if (decalages.patagonia) decalages.patagonia = [-82, 10];
-    }
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */
-  var ECARTS = [[9, 1], [12, 0]];                   /* zoom, part du décalage */
   function auZoom(paliers, zoom) {
     if (zoom <= paliers[0][0]) return paliers[0][1];
     for (var i = 1; i < paliers.length; i++) {
@@ -346,18 +285,13 @@
   }
 
   function decalageDesLogos() {
-    var expression = ["interpolate", ["linear"], ["zoom"]];
-    ECARTS.forEach(function (e) {
-      var choix = ["match", ["get", "id"]];
-      Object.keys(decalages).forEach(function (id) {
-        choix.push(id, ["literal", decalages[id].map(function (d, axe) {
-          return d * e[1] + (ecartsDePres[id] || [0, 0])[axe] * (1 - e[1]);
-        })]);
-      });
-      choix.push(["literal", [0, 0]]);
-      expression.push(e[0], choix.length > 3 ? choix : choix[2]);
+    var choix = ["match", ["get", "id"]];
+    Object.keys(decalages).forEach(function (id) {
+      choix.push(id, ["literal", decalages[id]]);
     });
-    return expression;
+    if (choix.length === 2) return [0, 0];
+    choix.push(["literal", [0, 0]]);
+    return choix;
   }
 
   function marquesGeoJSON() {
@@ -536,12 +470,7 @@
   /* La bulle suit le logo, y compris quand il est décalé (voir plus haut). */
   function placerLaBulle() {
     if (!bulle || !choisie) return;
-    var z = carte.getZoom();
-    var loin = auZoom(ECARTS, z), part = auZoom(TAILLES, z);
-    var pres = ecartsDePres[choisie] || [0, 0];
-    var d = (decalages[choisie] || [0, 0]).map(function (v, axe) {
-      return v * loin + pres[axe] * (1 - loin);
-    });
+    var part = auZoom(TAILLES, carte.getZoom()), d = decalages[choisie] || [0, 0];
     var x = d[0] * part, y = d[1] * part, v = 18, h = 26;
     bulle.setOffset({
       "top": [x, y + v], "top-left": [x, y + v], "top-right": [x, y + v],
