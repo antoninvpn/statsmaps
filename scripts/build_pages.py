@@ -98,6 +98,7 @@ CARTES = [
     ("autoroutes",              "🛣️", None,               None,      True),
     ("hotels",                  "🏨", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
+    ("marques",                 "🛍️", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
@@ -119,10 +120,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes", "autoroutes"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes", "autoroutes", "marques"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes", "autoroutes"}
+SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes", "autoroutes", "marques"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -134,6 +135,7 @@ MOTEURS = {
     "autoroutes": "autoroutes.js",
     "hotels": "hotels.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
+    "marques": "marques.js",
     "entreprises": "bourse.js",
     "dirigeants": "dirigeants.js",
     "dirigeants-regions": "dirigeants.js",
@@ -147,6 +149,7 @@ PRECHARGES = {
     "autoroutes": "data/autoroutes/monde.json",
     "hotels": "data/hotels/hotels.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
+    "marques": "data/marques/marques.json",
     "entreprises": "data/bourse/entreprises.json",
     "dirigeants": "data/dirigeants.json",
     "dirigeants-regions": "data/regions.json",
@@ -172,6 +175,8 @@ CATEGORIES = [
     # passent depuis Infrastructure.
     # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly, Beauvais et Nice le 22/12/2026.
     ("voyage", "🧳", ["hotels", "lignes-aeriennes"]),
+    # Shopping : ouverte le 23/12/2026 avec la carte des marques (Antonin).
+    ("shopping", "🛍️", ["marques"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     # Armée : ouverte le 22/12/2026 avec les avions de combat (Antonin).
     ("armee", "🛡️", ["avions-de-combat"]),
@@ -325,6 +330,13 @@ LANGUES.append({
             "h1": "Le voyage, en cartes.",
             "intro": "Les hôtels du monde, ouverts et en construction, avec leur site officiel et les sites où les réserver ; et les lignes aériennes, aéroport par aéroport et compagnie par compagnie.",
         },
+        "shopping": {
+            "slug": "shopping",
+            "nom": "Shopping",
+            "texte": "Les grandes marques, et l’endroit d’où elles sont dirigées.",
+            "h1": "Le shopping, en cartes.",
+            "intro": "Les grandes marques du monde : où se trouve leur siège et à qui elles appartiennent.",
+        },
         "politique": {
             "slug": "politique",
             "nom": "Politique",
@@ -436,6 +448,15 @@ LANGUES.append({
             "titre": "Carte des lignes aériennes — toutes les destinations de Paris (Charles de Gaulle, Orly, Beauvais) et de Nice, et les compagnies qui y vont | StatsMaps",
             "description": "La carte des lignes aériennes au départ de Paris-Charles de Gaulle (Roissy), Paris-Orly, Paris-Beauvais et Nice Côte d’Azur : chaque destination, les compagnies qui y vont avec leur logo et leur terminal, et les nouvelles lignes à venir. D’après les sites officiels des aéroports.",
         },
+        "marques": {
+            "slug": "marques",
+            "nom": "Marques",
+            "nav": "Marques", "nav_court": "Marques",
+            "texte": "Le siège des grandes marques, et leurs propriétaires.",
+            "h1": "Carte des marques du monde",
+            "titre": "Carte des marques du monde — où se trouve leur siège, et à qui elles appartiennent | StatsMaps",
+            "description": "La carte des grandes marques du monde : Louis Vuitton, Hermès, Chanel, Burberry, Mulberry et Strathberry. Pour chacune, son siège, son propriétaire et son site officiel.",
+        },
         "autoroutes": {
             "slug": "autoroutes",
             "nom": "Autoroutes",
@@ -537,6 +558,13 @@ LANGUES.append({
             "texte": "Where to stay around the world, how to book, and where you can fly.",
             "h1": "Travel, mapped.",
             "intro": "The world’s hotels, open and under construction, with their official website and the sites where you can book them; and airline routes, airport by airport and airline by airline.",
+        },
+        "shopping": {
+            "slug": "shopping",
+            "nom": "Shopping",
+            "texte": "The great brands, and where they are run from.",
+            "h1": "Shopping, mapped.",
+            "intro": "The world’s great brands: where their headquarters are and who owns them.",
         },
         "politique": {
             "slug": "politics",
@@ -643,6 +671,15 @@ LANGUES.append({
             "h1": "Map of the world’s hotels",
             "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI, Hilton, Canopy, Hyatt Regency, BD Hotels, JK Hotel Group, Nobu, DoubleTree, Mama Shelter, The Hoxton, Signiel, The Grand Lotte, Lotte Hotels, Art Villas, L7 Hotels, Lotte City Hotels, Lotte Resort and Breev, open and under construction | StatsMaps",
             "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI, Hilton, Canopy, Hyatt Regency, BD Hotels, JK Hotel Group, Nobu, DoubleTree, Mama Shelter, The Hoxton, Signiel, The Grand Lotte, Lotte Hotels, Art Villas, L7 Hotels, Lotte City Hotels, Lotte Resort and Breev hotels around the world, plus the Ritz Paris and the Ritz London, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
+        },
+        "marques": {
+            "slug": "brands",
+            "nom": "Brands",
+            "nav": "Brands", "nav_court": "Brands",
+            "texte": "Where the great brands are based, and who owns them.",
+            "h1": "Map of the world’s brands",
+            "titre": "Map of the world’s brands — where they are based and who owns them | StatsMaps",
+            "description": "A map of the world’s great brands: Louis Vuitton, Hermès, Chanel, Burberry, Mulberry and Strathberry. For each one, its headquarters, its owner and its official website.",
         },
         "autoroutes": {
             "slug": "motorways",
@@ -978,7 +1015,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "lignes-aeriennes", "autoroutes"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "lignes-aeriennes", "autoroutes", "marques"}
 
 
 def chiffres_presents(id_carte):

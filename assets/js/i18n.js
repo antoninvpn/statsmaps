@@ -198,6 +198,19 @@ window.StatsMapsTextes = {
     hotels_reserver_sur: "Chercher aussi sur",
     hotels_pas_encore: "Pas encore réservable : le site officiel permet de laisser ses coordonnées.",
 
+    /* --- La carte des marques (assets/js/marques.js) ---------------------- */
+    marques_titre: "Marques",
+    marques_recherche: "Rechercher une marque, une ville, un pays…",
+    marques_rien_trouve: "Aucune marque trouvée.",
+    marques_categories: "Catégories",
+    marques_categorie: "Catégorie :",
+    marques_siege: "Siège :",
+    marques_proprietaire: "Propriétaire :",
+    marques_site_officiel: "Site officiel",
+    marques_compteur: "{n} marques",
+    marques_compteur_un: "{n} marque",
+    marques_cat_luxe: "Luxe",
+
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
     vols_titre: "Lignes aériennes",
     vols_recherche: "Rechercher une ville, un pays, une compagnie…",
@@ -489,6 +502,19 @@ window.StatsMapsTextes = {
     hotels_site_officiel: "Hotel’s official website",
     hotels_reserver_sur: "Also search on",
     hotels_pas_encore: "Not bookable yet: you can register your interest on the official website.",
+
+    /* --- Brands map -------------------------------------------------------- */
+    marques_titre: "Brands",
+    marques_recherche: "Search for a brand, city or country…",
+    marques_rien_trouve: "No brand found.",
+    marques_categories: "Categories",
+    marques_categorie: "Category:",
+    marques_siege: "Headquarters:",
+    marques_proprietaire: "Owner:",
+    marques_site_officiel: "Official website",
+    marques_compteur: "{n} brands",
+    marques_compteur_un: "{n} brand",
+    marques_cat_luxe: "Luxury",
 
     /* --- Airline routes map ----------------------------------------------- */
     vols_titre: "Airline routes",
