@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇳🇱", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -459,7 +459,7 @@
         '<img class="bulle-hotel__logo bulle-marque__logo" src="' + fichierDuLogo(m) + '" alt="">' +
         '<div class="bulle-hotel__nom">' + echapper(nomEtDate(m)) + '</div>' +
       '</div>' +
-      ligneDeBulle("marques_siege", drapeau((paysParIso[m.iso] || {}).d) +
+      ligneDeBulle("marques_siege", drapeau(drapeauDuSiege(m)) +
         echapper(traduit(m.v) + ", " + nomDuPays(m.iso))) +
       ligneDeBulle("marques_proprietaire", proprietaires(m)) +
       ligneDeBulle("marques_categorie", echapper(t("marques_cat_" + m.cat))) +
@@ -519,10 +519,15 @@
     });
   }
 
-  /* Par pays d'origine (l'ordre d'Antonin), puis par nom. */
+  /* Le drapeau du pays où se trouve le siège (et non celui où la marque est née). */
+  function drapeauDuSiege(m) {
+    return (paysParIso[m.iso] || {}).d;
+  }
+
+  /* Par pays du siège (l'ordre d'Antonin), puis par nom. */
   function marquesRangees() {
     function rang(m) {
-      var i = ORDRE_PAYS.indexOf(m.d);
+      var i = ORDRE_PAYS.indexOf(drapeauDuSiege(m));
       return i < 0 ? 900 : i;
     }
     return marques.slice().sort(function (a, b) {
@@ -610,7 +615,7 @@
     marquesRangees().forEach(function (m) {
       var li = ligneDeCase(!marquesCachees[m.id],
         '<img class="ligne-hotel__logo" src="' + fichierDuLogo(m) + '" alt="">' +
-        '<span class="choix-chaines__nom">' + drapeau(m.d) + echapper(m.n) + '</span>',
+        '<span class="choix-chaines__nom">' + drapeau(drapeauDuSiege(m)) + echapper(m.n) + '</span>',
         function (oui) { marquesCachees[m.id] = !oui; });
       if (categoriesCachees[m.cat]) li.className = "est-hors-categorie";
       var seule = document.createElement("button");

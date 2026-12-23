@@ -37,7 +37,8 @@ DOSSIER = os.path.join(RACINE, "data", "marques")
 PARIS = {"fr": "Paris", "en": "Paris"}
 LONDRES = {"fr": "Londres", "en": "London"}
 
-# d ......... le drapeau de la marque : le pays où elle est née
+# d ......... le drapeau de la marque : le pays où elle est née (pour mémoire : le
+#             site affiche partout le drapeau du siège, tiré de « iso »)
 # proprio ... [drapeau, nom, part ou précision (facultatif)] ; un nom ou une
 #             précision qui se traduit s'écrit {"fr": …, "en": …}
 # Chaîne demandée par Antonin (23/12/2026), la même pour toutes les marques de Kering.
@@ -1108,6 +1109,54 @@ MARQUES = [
      "adresse": "10 rue de Solférino",
      "lat": 48.859753, "lon": 2.323033,
      "url": {"fr": "https://www.annickgoutal.com/", "en": "https://www.annickgoutal.com/"}},
+
+    # Vendue par LVMH en septembre 2024. Adresse : mentions légales du site.
+    {"id": "offwhite", "n": "Off-White", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇺🇸", "Bluestar Alliance"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Piazza Arcole 4",
+     "lat": 45.450092, "lon": 9.172538,
+     "url": {"fr": "https://www.off---white.com/", "en": "https://www.off---white.com/"}},
+
+    # Pauline Laigneau et Charif Debs : 80 % depuis décembre 2024.
+    {"id": "gemmyo", "n": "Gemmyo", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "fondateurs", "en": "founders"}, 80]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "26 rue Berthollet",
+     "lat": 48.838544, "lon": 2.345591,
+     "url": {"fr": "https://www.gemmyo.com/", "en": "https://www.gemmyo.com/"}},
+
+    {"id": "mauboussin", "n": "Mauboussin", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Galeries Lafayette (majorité)", "en": "Galeries Lafayette (majority)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "31 rue Cambacérès",
+     "lat": 48.874017, "lon": 2.317572,
+     "url": {"fr": "https://www.mauboussin.fr/", "en": "https://www.mauboussin.fr/"}},
+
+    # Le groupe indique son siège à Barcelone ; le domicile légal est à Madrid (Calle Velázquez 150).
+    {"id": "festina", "n": "Festina", "cat": "montres", "d": "🇪🇸",
+     "proprio": [["🇪🇸", "Miguel Rodríguez"]],
+     "iso": "ESP", "v": {"fr": "Barcelone", "en": "Barcelona"},
+     "adresse": "Via Laietana 20",
+     "lat": 41.383977, "lon": 2.178966,
+     "url": {"fr": "https://www.festina.com/", "en": "https://www.festina.com/"}},
+
+    # Propriétaires vendeurs depuis mars 2025 : à surveiller.
+    {"id": "besson", "n": "Besson Chaussures", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Weinberg Capital Partners"],
+                 ["🇫🇷", {"fr": "groupe Philippe Ginestet", "en": "Philippe Ginestet group"}]],
+     "iso": "FRA", "v": {"fr": "Aubière, près de Clermont-Ferrand", "en": "Aubière, near Clermont-Ferrand"},
+     "adresse": "1 avenue des Frères Montgolfier",
+     "lat": 45.753151, "lon": 3.14158,
+     "url": {"fr": "https://www.besson-shoes.com/fr/", "en": "https://www.besson-shoes.com/fr/"}},
+
+    # Société Ici Japon. L'adresse sert aussi de domiciliation au gérant : on ne place que l'arrondissement.
+    {"id": "tousimparfaits", "n": "Tous Imparfaits", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Benoît Theveny (Tev, Ici Japon)", "en": "Benoît Theveny (Tev, Ici Japon)"}]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "Katsushika",
+     "lat": 35.743391, "lon": 139.847347,
+     "url": {"fr": "https://tousimparfaits.com/", "en": "https://tousimparfaits.com/"}},
 ]
 
 
