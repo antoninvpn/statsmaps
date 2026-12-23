@@ -1157,6 +1157,60 @@ MARQUES = [
      "adresse": "Katsushika",
      "lat": 35.743391, "lon": 139.847347,
      "url": {"fr": "https://tousimparfaits.com/", "en": "https://tousimparfaits.com/"}},
+
+    # Cotée en bourse ; ANTA a racheté la part de la famille Pinault (Artémis) le 07/10/2026.
+    {"id": "puma", "n": "Puma", "cat": "sport", "d": "🇩🇪",
+     "proprio": [["🇨🇳", "ANTA Sports", 29.1]],
+     "iso": "DEU", "v": {"fr": "Herzogenaurach, près de Nuremberg", "en": "Herzogenaurach, near Nuremberg"},
+     "adresse": "Puma Way 1",
+     "lat": 49.574506, "lon": 10.901126,
+     "url": {"fr": "https://eu.puma.com/fr/fr/home", "en": "https://us.puma.com/us/en"}},
+
+    {"id": "adidas", "n": "Adidas", "cat": "sport", "d": "🇩🇪",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "DEU", "v": {"fr": "Herzogenaurach, près de Nuremberg", "en": "Herzogenaurach, near Nuremberg"},
+     "adresse": "Adi-Dassler-Straße 1",
+     "lat": 49.579679, "lon": 10.916726,
+     "url": {"fr": "https://www.adidas.fr/", "en": "https://www.adidas.com/"}},
+
+    {"id": "jmweston", "n": "J.M. Weston", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "EPI"], ["🇫🇷", {"fr": "famille Descours", "en": "Descours family"}]],
+     "iso": "FRA", "v": {"fr": "Limoges", "en": "Limoges"},
+     "adresse": "65 rue Nicolas Appert",
+     "lat": 45.877533, "lon": 1.277005,
+     "url": {"fr": "https://www.jmweston.com/", "en": "https://www.jmweston.com/"}},
+
+    # Cotée à New York ; part de L Catterton au 30/09/2026.
+    {"id": "birkenstock", "n": "Birkenstock", "cat": "premium", "d": "🇩🇪",
+     "proprio": [["🇺🇸", "L Catterton", 43.2]],
+     "iso": "DEU", "v": {"fr": "Linz am Rhein, près de Bonn", "en": "Linz am Rhein, near Bonn"},
+     "adresse": "Burg Ockenfels",
+     "lat": 50.574267, "lon": 7.272524,
+     "url": {"fr": "https://www.birkenstock.com/", "en": "https://www.birkenstock.com/"}},
+
+    {"id": "lasportiva", "n": "La Sportiva", "cat": "pleinair", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Delladio", "en": "Delladio family"}]],
+     "iso": "ITA", "v": {"fr": "Ziano di Fiemme (Dolomites)", "en": "Ziano di Fiemme (Dolomites)"},
+     "adresse": "Via Ischia 2",
+     "lat": 46.283278, "lon": 11.554496,
+     "url": {"fr": "https://www.lasportiva.com/", "en": "https://www.lasportiva.com/"}},
+
+    # Reprise en mai 2024.
+    {"id": "lesoulor", "n": "Le Soulor", "cat": "pleinair", "d": "🇫🇷",
+     "proprio": [["", "Jean-Baptiste O'Neill"]],
+     "iso": "FRA", "v": {"fr": "Nay, près de Pau", "en": "Nay, near Pau"},
+     "adresse": "1 place du Maréchal de Lattre de Tassigny",
+     "lat": 43.181424, "lon": -0.260905,
+     "url": {"fr": "https://www.lesoulor1925.com/", "en": "https://www.lesoulor1925.com/"}},
+
+    # Née à Annecy en 2009, dirigée depuis la Californie.
+    {"id": "hoka", "n": "Hoka", "cat": "sport", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "Deckers Brands"]],
+     "iso": "USA", "v": {"fr": "Goleta, près de Santa Barbara", "en": "Goleta, near Santa Barbara"},
+     "adresse": "250 Coromar Drive",
+     "lat": 34.428702, "lon": -119.862892,
+     "url": {"fr": "https://www.hoka.com/fr/fr/", "en": "https://www.hoka.com/en/us/"}},
 ]
 
 
