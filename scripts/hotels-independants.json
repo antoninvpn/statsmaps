@@ -1,128 +1,146 @@
 {
-"source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom). Summer Palace Hotel (颐和宾馆, ex-Aman Summer Palace jusqu'au 30/12/2025) : position OSM (颐和安缦), année Trip.com ; ni site, ni e-mail, ni logo trouvés : son « logo » est son nom écrit. Shebara Resort (île Sheybarah, ouvert en novembre 2024) et Desert Rock (montagnes du Hejaz, ouvert en décembre 2024) : hôtels de Red Sea Global, gérés par sa filiale Red Sea Global Hospitality ; position Shebara OSM, Desert Rock Trip.com (absent d'OSM) ; e-mail et logos : sites officiels (21/12/2026).",
-"hotels": [
-{
-"n": "Ritz Paris",
-"ville": "Paris",
-"pays": "FRA",
-"lat": 48.8679688,
-"lon": 2.3288445,
-"url": "https://www.ritzparis.com/fr",
-"mail": "reservations@ritzparis.com",
-"a": 1898,
-"l": "ritzparis",
-"p": [
-[
-"🇪🇬",
-{
-"fr": "Famille Al-Fayed",
-"en": "Al-Fayed family"
-}
-]
-]
-},
-{
-"n": "The Ritz London",
-"ville": "London",
-"pays": "GBR",
-"lat": 51.5071911,
-"lon": -0.1414246,
-"url": "https://www.theritzlondon.com/",
-"mail": "reservations@theritzlondon.com",
-"a": 1906,
-"l": "ritzlondon",
-"p": [
-[
-"🇶🇦",
-"Abdulhadi Mana Al-Hajri"
-]
-]
-},
-{
-"n": "Summer Palace Hotel",
-"ville": "Beijing",
-"pays": "CHN",
-"lat": 39.998049,
-"lon": 116.2760263,
-"a": 2008,
-"l": "summerpalace",
-"p": [
-[
-"🇨🇳",
-"Beijing Tourism Group"
-],
-[
-"🇨🇳",
-{
-"fr": "État chinois",
-"en": "Chinese state"
-}
-]
-]
-},
-{
-"n": "Shebara Resort",
-"ville": "Red Sea",
-"pays": "SAU",
-"lat": 25.3630346,
-"lon": 36.9085558,
-"url": "https://www.shebara.sa/en/",
-"mail": "reservations@redseaglobalhospitality.com",
-"a": 2024,
-"l": "shebara",
-"p": [
-[
-"🇸🇦",
-"Red Sea Global"
-],
-[
-"🇸🇦",
-"Public Investment Fund"
-],
-[
-"🇸🇦",
-{
-"fr": "gouvernement de l'Arabie saoudite",
-"en": "Government of Saudi Arabia"
-}
-],
-[
-"🇸🇦",
-"Mohammed bin Salman"
-]
-]
-},
-{
-"n": "Desert Rock",
-"ville": "Red Sea",
-"pays": "SAU",
-"lat": 25.712938,
-"lon": 37.239313,
-"url": "https://www.desertrock.sa/en/",
-"mail": "reservations@redseaglobalhospitality.com",
-"a": 2024,
-"l": "desertrock",
-"p": [
-[
-"🇸🇦",
-"Red Sea Global"
-],
-[
-"🇸🇦",
-"Public Investment Fund"
-],
-[
-"🇸🇦",
-{
-"fr": "gouvernement de l'Arabie saoudite",
-"en": "Government of Saudi Arabia"
-}
-],
-[
-"🇸🇦",
-"Mohammed bin Salman"
-]
-]
-}
-]
+ "source": "Hôtels indépendants (hors chaîne), ajoutés un par un à la demande d'Antonin (17/12/2026). Positions : OpenStreetMap ; années : OpenStreetMap/Wikidata ; e-mails et logos : sites officiels. « l » = nom du fichier logo, « p » = propriétaires (drapeau, nom). Summer Palace Hotel (颐和宾馆, ex-Aman Summer Palace jusqu'au 30/12/2025) : position OSM (颐和安缦), année Trip.com ; ni site, ni e-mail, ni logo trouvés : son « logo » est son nom écrit. Shebara Resort (île Sheybarah, ouvert en novembre 2024) et Desert Rock (montagnes du Hejaz, ouvert en décembre 2024) : hôtels de Red Sea Global, gérés par sa filiale Red Sea Global Hospitality ; position Shebara OSM, Desert Rock Trip.com (absent d'OSM) ; e-mail et logos : sites officiels (21/12/2026). West Village Eurohostel (23/12/2026) : ex-The Jane, 113 Jane Street ; position OSM (The Jane) ; propriétaire Jeff Klein (Wikipédia) mais pas un hôtel de JK Hotel Group (Antonin) ; année 2025 choisie par Antonin (bâtiment de 1908, renommé en 2025).",
+ "hotels": [
+  {
+   "n": "Ritz Paris",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.8679688,
+   "lon": 2.3288445,
+   "url": "https://www.ritzparis.com/fr",
+   "mail": "reservations@ritzparis.com",
+   "a": 1898,
+   "l": "ritzparis",
+   "p": [
+    [
+     "🇪🇬",
+     {
+      "fr": "Famille Al-Fayed",
+      "en": "Al-Fayed family"
+     }
+    ]
+   ]
+  },
+  {
+   "n": "The Ritz London",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.5071911,
+   "lon": -0.1414246,
+   "url": "https://www.theritzlondon.com/",
+   "mail": "reservations@theritzlondon.com",
+   "a": 1906,
+   "l": "ritzlondon",
+   "p": [
+    [
+     "🇶🇦",
+     "Abdulhadi Mana Al-Hajri"
+    ]
+   ]
+  },
+  {
+   "n": "Summer Palace Hotel",
+   "ville": "Beijing",
+   "pays": "CHN",
+   "lat": 39.998049,
+   "lon": 116.2760263,
+   "a": 2008,
+   "l": "summerpalace",
+   "p": [
+    [
+     "🇨🇳",
+     "Beijing Tourism Group"
+    ],
+    [
+     "🇨🇳",
+     {
+      "fr": "État chinois",
+      "en": "Chinese state"
+     }
+    ]
+   ]
+  },
+  {
+   "n": "Shebara Resort",
+   "ville": "Red Sea",
+   "pays": "SAU",
+   "lat": 25.3630346,
+   "lon": 36.9085558,
+   "url": "https://www.shebara.sa/en/",
+   "mail": "reservations@redseaglobalhospitality.com",
+   "a": 2024,
+   "l": "shebara",
+   "p": [
+    [
+     "🇸🇦",
+     "Red Sea Global"
+    ],
+    [
+     "🇸🇦",
+     "Public Investment Fund"
+    ],
+    [
+     "🇸🇦",
+     {
+      "fr": "gouvernement de l'Arabie saoudite",
+      "en": "Government of Saudi Arabia"
+     }
+    ],
+    [
+     "🇸🇦",
+     "Mohammed bin Salman"
+    ]
+   ]
+  },
+  {
+   "n": "Desert Rock",
+   "ville": "Red Sea",
+   "pays": "SAU",
+   "lat": 25.712938,
+   "lon": 37.239313,
+   "url": "https://www.desertrock.sa/en/",
+   "mail": "reservations@redseaglobalhospitality.com",
+   "a": 2024,
+   "l": "desertrock",
+   "p": [
+    [
+     "🇸🇦",
+     "Red Sea Global"
+    ],
+    [
+     "🇸🇦",
+     "Public Investment Fund"
+    ],
+    [
+     "🇸🇦",
+     {
+      "fr": "gouvernement de l'Arabie saoudite",
+      "en": "Government of Saudi Arabia"
+     }
+    ],
+    [
+     "🇸🇦",
+     "Mohammed bin Salman"
+    ]
+   ]
+  },
+  {
+   "n": "West Village Eurohostel",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7383282,
+   "lon": -74.0093219,
+   "url": "https://www.westvillageeurohostel.com/",
+   "mail": "info@westvillageeurohostel.com",
+   "l": "eurohostel",
+   "cat": "auberge",
+   "p": [
+    [
+     "🇺🇸",
+     "Jeff Klein"
+    ]
+   ],
+   "a": 2025
+  }
+ ]
 }
