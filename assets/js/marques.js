@@ -282,12 +282,12 @@
     villes.forEach(function (ville) {
       /* Paris (plus de 9 marques) : quatre lignes au plus, vers la gauche, pour ne
          cacher ni Londres ni Milan. */
-      var grande = ville.length > 9;
+      var grande = ville.length > 9 && !ville.some(function (m) { return m.id === "ralphlauren"; });
       /* Petits réglages pour que les groupes voisins ne se cachent pas. */
       var contient = function (id) { return ville.some(function (m) { return m.id === id; }); };
       var londres = contient("burberry"), barcelone = contient("bershka"),
         newYork = contient("ralphlauren");
-      var hauteur = grande ? 20 : londres ? -37 : newYork ? 85 : contient("armani") ? -6 :
+      var hauteur = grande ? 20 : londres ? -18 : newYork ? 85 : contient("armani") ? -6 :
         contient("boss") ? -20 : barcelone ? 28 : 0;
       var cote = londres ? 24 : newYork ? 30 : 0;
       var colonnes = grande ? Math.ceil(ville.length / 4) : londres || barcelone ? 1 :
@@ -314,10 +314,8 @@
     if (decalages.thebodyshop) decalages.thebodyshop = [-130, -20];   /* sinon sous Balenciaga */
     if (decalages.babor && decalages.martine) decalages.babor = [37, 0];
     if (decalages.headshoulders) decalages.headshoulders = [-10, 24];   /* sinon sur Abercrombie */
-    /* Sinon Lancôme est caché par Weleda : on le met sous By Terry. */
-    if (decalages.lancome && decalages.byterry && decalages.weleda) {
-      decalages.lancome = [decalages.byterry[0], decalages.byterry[1] + 37];
-    }
+    /* Londres a déjà une colonne pleine : celui-ci va en mer du Nord. */
+    if (decalages.thomaspink && decalages.burberry) decalages.thomaspink = [106, -84];
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */

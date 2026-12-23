@@ -856,6 +856,43 @@ MARQUES = [
      "adresse": "Prognosgatan 8",
      "lat": 57.692385, "lon": 12.809104,
      "url": {"fr": "https://www.didriksons.com/", "en": "https://www.didriksons.com/"}},
+
+    {"id": "kenzo", "n": "Kenzo", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "18 rue Vivienne",
+     "lat": 48.868225, "lon": 2.339772,
+     "url": {"fr": "https://www.kenzo.com/fr-fr/accueil", "en": "https://www.kenzo.com/"}},
+
+    {"id": "fendi", "n": "Fendi", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "ITA", "v": {"fr": "Rome", "en": "Rome"},
+     "adresse": "Palazzo della Civiltà Italiana, Quadrato della Concordia 3",
+     "lat": 41.836705, "lon": 12.465124,
+     "url": {"fr": "https://www.fendi.com/fr-fr/", "en": "https://www.fendi.com/"}},
+
+    # Vendue par LVMH le 01/09/2026.
+    {"id": "marcjacobs", "n": "Marc Jacobs", "cat": "luxe", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "WHP Global", 50], ["🇺🇸", "G-III", 50]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "72 Spring Street",
+     "lat": 40.722463, "lon": -73.997719,
+     "url": {"fr": "https://www.marcjacobs.com/", "en": "https://www.marcjacobs.com/"}},
+
+    {"id": "chaumet", "n": "Chaumet", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "12 place Vendôme",
+     "lat": 48.866976, "lon": 2.329961,
+     "url": {"fr": "https://www.chaumet.com/fr-fr", "en": "https://www.chaumet.com/"}},
+
+    # Vendue par LVMH en 2021, puis rachetée par ces deux groupes américains début 2025.
+    {"id": "thomaspink", "n": "Thomas Pink", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "CP Brands"], ["🇺🇸", "Icon Luxury Group"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "32 St James's Street",
+     "lat": 51.507085, "lon": -0.139575,
+     "url": {"fr": "https://thomaspink.com/", "en": "https://thomaspink.com/"}},
 ]
 
 
