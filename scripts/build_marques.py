@@ -197,6 +197,50 @@ MARQUES = [
      "adresse": "13 rue Tcheerov",
      "lat": 42.98255, "lon": 47.47685,
      "url": {"fr": "https://wahhid.ru/", "en": "https://wahhid.ru/"}},
+
+    # --- Plein air (23/12/2026) ---
+
+    # Mousse Partners, la société d'investissement de la famille Wertheimer (Chanel),
+    # a 49 % ; le reste est surtout au couple dirigeant (Bændablaðið).
+    {"id": "66north", "n": "66°North", "cat": "pleinair", "d": "🇮🇸",
+     "proprio": [["🇮🇸", "Helgi Óskarsson", {"fr": "majorité", "en": "majority"}],
+                 ["🇮🇸", "Bjarney Harðardóttir"],
+                 ["🇫🇷", {"fr": "famille Wertheimer (Chanel)", "en": "Wertheimer family (Chanel)"}, 49]],
+     "iso": "ISL", "v": {"fr": "Garðabær, près de Reykjavik", "en": "Garðabær, near Reykjavik"},
+     "adresse": "Miðhraun 11",
+     "lat": 64.077374, "lon": -21.923653,
+     "url": {"fr": "https://www.66north.com/", "en": "https://www.66north.com/"}},
+
+    {"id": "llbean", "n": "L.L.Bean", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille du fondateur, Leon Leonwood Bean",
+                          "en": "family of the founder, Leon Leonwood Bean"}]],
+     "iso": "USA", "v": {"fr": "Freeport (Maine)", "en": "Freeport (Maine)"},
+     "adresse": "15 Casco Street",
+     "lat": 43.848734, "lon": -70.109984,
+     "url": {"fr": "https://www.llbean.com/", "en": "https://www.llbean.com/"}},
+
+    # Dans l'immeuble de VF Corporation, son propriétaire.
+    {"id": "thenorthface", "n": "The North Face", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "VF Corporation"]],
+     "iso": "USA", "v": {"fr": "Denver", "en": "Denver"},
+     "adresse": "1551 Wewatta Street",
+     "lat": 39.752238, "lon": -105.003248,
+     "url": {"fr": "https://www.thenorthface.fr/", "en": "https://www.thenorthface.com/"}},
+
+    {"id": "carhartt", "n": "Carhartt", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille du fondateur, Hamilton Carhartt",
+                          "en": "family of the founder, Hamilton Carhartt"}]],
+     "iso": "USA", "v": {"fr": "Dearborn, près de Détroit", "en": "Dearborn, near Detroit"},
+     "adresse": "5750 Mercury Drive",
+     "lat": 42.332563, "lon": -83.204248,
+     "url": {"fr": "https://www.carhartt.com/", "en": "https://www.carhartt.com/"}},
+
+    {"id": "merrell", "n": "Merrell", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Wolverine World Wide"]],
+     "iso": "USA", "v": {"fr": "Rockford (Michigan)", "en": "Rockford (Michigan)"},
+     "adresse": "9341 Courtland Drive NE",
+     "lat": 43.134254, "lon": -85.541851,
+     "url": {"fr": "https://www.merrell.com/FR/fr_FR/home", "en": "https://www.merrell.com/"}},
 ]
 
 
