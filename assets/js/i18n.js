@@ -210,6 +210,8 @@ window.StatsMapsTextes = {
     marques_compteur: "{n} marques",
     marques_compteur_un: "{n} marque",
     marques_cat_luxe: "Luxe",
+    marques_cat_premium: "Premium",
+    marques_cat_economique: "Économique",
 
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
     vols_titre: "Lignes aériennes",
@@ -515,6 +517,8 @@ window.StatsMapsTextes = {
     marques_compteur: "{n} brands",
     marques_compteur_un: "{n} brand",
     marques_cat_luxe: "Luxury",
+    marques_cat_premium: "Premium",
+    marques_cat_economique: "Economy",
 
     /* --- Airline routes map ----------------------------------------------- */
     vols_titre: "Airline routes",

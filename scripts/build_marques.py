@@ -83,6 +83,71 @@ MARQUES = [
      "adresse": "34 Melville Street",
      "lat": 55.9500163, "lon": -3.2127209,
      "url": {"fr": "https://www.strathberry.com/", "en": "https://www.strathberry.com/"}},
+
+    # --- Ajoutées le 23/12/2026 (drapeaux donnés par Antonin) ---
+
+    # Siège à Lysaker, à la sortie d'Oslo (registre norvégien, Brønnøysund).
+    # HongShan (ex-Sequoia Capital China) est majoritaire depuis 2022 ; la part
+    # exacte n'est pas publiée.
+    {"id": "holzweiler", "n": "Holzweiler", "cat": "premium", "d": "🇳🇴",
+     "proprio": [["🇨🇳", "HongShan", {"fr": "majorité", "en": "majority"}],
+                 ["🇳🇴", {"fr": "famille Holzweiler", "en": "Holzweiler family"},
+                  {"fr": "minorité", "en": "minority"}]],
+     "iso": "NOR", "v": {"fr": "Lysaker, près d’Oslo", "en": "Lysaker, near Oslo"},
+     "adresse": "Lysaker brygge 23",
+     "lat": 59.909241, "lon": 10.642493,
+     "url": {"fr": "https://holzweileroslo.com/en", "en": "https://holzweileroslo.com/en"}},
+
+    # Altor cherchait à vendre en juillet 2025 : à surveiller.
+    {"id": "daleofnorway", "n": "Dale of Norway", "cat": "premium", "d": "🇳🇴",
+     "proprio": [["🇸🇪", "Altor", 80], ["🇫🇷", "Rossignol", 20]],
+     "iso": "NOR", "v": {"fr": "Dalekvam", "en": "Dalekvam"},
+     "adresse": "Sandlivegen",
+     "lat": 60.587884, "lon": 5.819093,
+     "url": {"fr": "https://eu.daleofnorway.com/", "en": "https://eu.daleofnorway.com/"}},
+
+    {"id": "barbour", "n": "Barbour", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "famille Barbour", "en": "Barbour family"}]],
+     "iso": "GBR", "v": {"fr": "South Shields", "en": "South Shields"},
+     "adresse": "Simonside",
+     "lat": 54.973051, "lon": -1.459291,
+     "url": {"fr": "https://www.barbour.com/fr", "en": "https://www.barbour.com/"}},
+
+    # Frasers Group a passé les 50 % le 23/10/2026.
+    {"id": "hugoboss", "n": "Hugo Boss", "cat": "premium", "d": "🇩🇪",
+     "proprio": [["🇬🇧", "Frasers Group", 50.08],
+                 ["🇮🇹", {"fr": "famille Marzotto", "en": "Marzotto family"}, 14]],
+     "iso": "DEU", "v": {"fr": "Metzingen", "en": "Metzingen"},
+     "adresse": "Holy-Allee 3",
+     "lat": 48.546136, "lon": 9.271261,
+     "url": {"fr": "https://www.hugoboss.com/fr/home", "en": "https://www.hugoboss.com/"}},
+
+    # Cotée à Toronto ; son fondateur garde la majorité des votes (01/2026).
+    {"id": "aritzia", "n": "Aritzia", "cat": "premium", "d": "🇨🇦",
+     "proprio": [["🇨🇦", {"fr": "Brian Hill (65,4 % des droits de vote)",
+                          "en": "Brian Hill (65.4% of voting rights)"}, 15.9]],
+     "iso": "CAN", "v": {"fr": "Vancouver", "en": "Vancouver"},
+     "adresse": "611 Alexander Street",
+     "lat": 49.284605, "lon": -123.091471,
+     "url": {"fr": "https://www.aritzia.com/", "en": "https://www.aritzia.com/"}},
+
+    # Position à une centaine de mètres près : placée dans la bonne partie de la
+    # rue d'après les numéros voisins (le 22-24 n'est pas dans OpenStreetMap).
+    # Séparation d'avec ABF annoncée pour fin 2027 : propriétaires à revoir.
+    {"id": "primark", "n": "Primark", "cat": "economique", "d": "🇮🇪",
+     "proprio": [["🇬🇧", "Associated British Foods"], ["🇬🇧", "Wittington Investments"]],
+     "iso": "IRL", "v": {"fr": "Dublin", "en": "Dublin"},
+     "adresse": "Arthur Ryan House, 22-24 Parnell Street",
+     "lat": 53.3505, "lon": -6.2668,
+     "url": {"fr": "https://www.primark.com/fr-fr", "en": "https://www.primark.com/"}},
+
+    # Le fondateur, Friedrich Knapp, est mort en novembre 2024.
+    {"id": "newyorker", "n": "New Yorker", "cat": "economique", "d": "🇩🇪",
+     "proprio": [["🇩🇪", {"fr": "famille Knapp", "en": "Knapp family"}]],
+     "iso": "DEU", "v": {"fr": "Braunschweig", "en": "Braunschweig"},
+     "adresse": "Hansestraße 48",
+     "lat": 52.320531, "lon": 10.482302,
+     "url": {"fr": "https://www.newyorker.de/fr/", "en": "https://www.newyorker.de/"}},
 ]
 
 

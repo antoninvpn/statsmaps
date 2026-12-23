@@ -26,8 +26,9 @@
   var HAUTEUR_TUILE = 72;      /* en pixels d'écran Retina : 36 à l'affichage */
   var ZOOM_SIEGE = 13;         /* le zoom auquel on arrive sur un siège */
 
-  /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇸🇬"];
+  /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
+     avec en plus l'Irlande et la Norvège. */
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇳🇴", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇸🇬"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -350,10 +351,19 @@
     if (choisie && !montre(marqueParId[choisie]) && bulle) bulle.remove();
   }
 
-  /* Au départ, la carte est cadrée sur les sièges (et non sur le monde). */
+  /* Au départ, la carte est cadrée sur la région où il y a le plus de sièges :
+     cadrée sur le monde entier, les logos d'Europe seraient les uns sur les
+     autres. Un siège isolé (Vancouver) se trouve par la liste ou en dézoomant. */
   function cadre() {
-    var lons = marques.map(function (m) { return m.lon; });
-    var lats = marques.map(function (m) { return m.lat; });
+    var ici = [];
+    marques.forEach(function (centre) {
+      var autour = marques.filter(function (m) {
+        return Math.abs(m.lon - centre.lon) < 25 && Math.abs(m.lat - centre.lat) < 15;
+      });
+      if (autour.length > ici.length) ici = autour;
+    });
+    var lons = ici.map(function (m) { return m.lon; });
+    var lats = ici.map(function (m) { return m.lat; });
     return [[Math.min.apply(null, lons) - 2, Math.min.apply(null, lats) - 1],
             [Math.max.apply(null, lons) + 2, Math.max.apply(null, lats) + 1]];
   }
