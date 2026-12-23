@@ -356,6 +356,77 @@ MARQUES = [
      "adresse": "Avenida das Nações Unidas, 14261",
      "lat": -23.623732, "lon": -46.702285,
      "url": {"fr": "https://www.havaianas-store.com/fr", "en": "https://havaianas.com/"}},
+
+    # --- 23/12/2026, suite ---
+
+    {"id": "pullandbear", "n": "Pull&Bear", "depuis": 1991, "cat": "economique", "d": "🇪🇸",
+     "proprio": [["🇪🇸", "Inditex"]],
+     "iso": "ESP", "v": {"fr": "Narón, près de Ferrol", "en": "Narón, near Ferrol"},
+     "adresse": "Avenida de Gonzalo Navarro 37-43",
+     "lat": 43.530325, "lon": -8.202478,
+     "url": {"fr": "https://www.pullandbear.com/fr/", "en": "https://www.pullandbear.com/"}},
+
+    {"id": "prada", "n": "Prada", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "1913 Group"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Antonio Fogazzaro 28",
+     "lat": 45.457036, "lon": 9.210415,
+     "url": {"fr": "https://www.prada.com/fr/fr.html", "en": "https://www.prada.com/"}},
+
+    # Marque américaine, siège mondial à Amsterdam.
+    {"id": "tommyhilfiger", "n": "Tommy Hilfiger", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "PVH"]],
+     "iso": "NLD", "v": {"fr": "Amsterdam", "en": "Amsterdam"},
+     "adresse": "Danzigerkade 165",
+     "lat": 52.401948, "lon": 4.87523,
+     "url": {"fr": "https://fr.tommy.com/", "en": "https://usa.tommy.com/"}},
+
+    {"id": "calvinklein", "n": "Calvin Klein", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "PVH"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "205 West 39th Street",
+     "lat": 40.754592, "lon": -73.988932,
+     "url": {"fr": "https://www.calvinklein.fr/", "en": "https://www.calvinklein.us/"}},
+
+    # Joaillerie
+
+    # Direction générale ; le siège légal est à la boutique, Via dei Condotti 11.
+    {"id": "bvlgari", "n": "Bvlgari", "cat": "joaillerie", "d": "🇮🇹",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "ITA", "v": {"fr": "Rome", "en": "Rome"},
+     "adresse": "Lungotevere Marzio 11",
+     "lat": 41.903497, "lon": 12.474327,
+     "url": {"fr": "https://www.bulgari.com/fr-fr/", "en": "https://www.bulgari.com/"}},
+
+    {"id": "cartier", "n": "Cartier", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "33 rue Boissy d'Anglas",
+     "lat": 48.869755, "lon": 2.322213,
+     "url": {"fr": "https://www.cartier.com/fr-fr/home", "en": "https://www.cartier.com/"}},
+
+    {"id": "tiffany", "n": "Tiffany & Co.", "cat": "joaillerie", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "200 Fifth Avenue",
+     "lat": 40.742155, "lon": -73.989865,
+     "url": {"fr": "https://www.tiffany.fr/", "en": "https://www.tiffany.com/"}},
+
+    {"id": "vancleefarpels", "n": "Van Cleef & Arpels", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "22 place Vendôme",
+     "lat": 48.867661, "lon": 2.330523,
+     "url": {"fr": "https://www.vancleefarpels.com/fr/fr/home.html", "en": "https://www.vancleefarpels.com/"}},
+
+    # Vente de 15 % annoncée le 16/12/2026, à conclure début 2027 : 10 % L'Oréal,
+    # 2 % EssilorLuxottica, 3 % aux héritiers. À mettre à jour à ce moment-là.
+    {"id": "armani", "n": "Armani", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "fondation Giorgio Armani", "en": "Giorgio Armani Foundation"}]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Borgonuovo 11",
+     "lat": 45.471226, "lon": 9.190717,
+     "url": {"fr": "https://www.armani.com/fr-fr/", "en": "https://www.armani.com/"}},
 ]
 
 

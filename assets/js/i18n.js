@@ -215,6 +215,7 @@ window.StatsMapsTextes = {
     marques_cat_sport: "Sport",
     marques_cat_pleinair: "Plein air",
     marques_cat_beaute: "Beauté",
+    marques_cat_joaillerie: "Joaillerie",
 
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
     vols_titre: "Lignes aériennes",
@@ -525,6 +526,7 @@ window.StatsMapsTextes = {
     marques_cat_sport: "Sports",
     marques_cat_pleinair: "Outdoor",
     marques_cat_beaute: "Beauty",
+    marques_cat_joaillerie: "Jewellery",
 
     /* --- Airline routes map ----------------------------------------------- */
     vols_titre: "Airline routes",

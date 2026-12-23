@@ -265,7 +265,7 @@
       var ville = villes.filter(function (v) {
         var dx = (v[0].lon - m.lon) * Math.cos(m.lat * Math.PI / 180);
         var dy = v[0].lat - m.lat;
-        return Math.sqrt(dx * dx + dy * dy) * 111 < 30;   /* moins de 30 km */
+        return Math.sqrt(dx * dx + dy * dy) * 111 < 45;   /* moins de 45 km */
       })[0];
       if (ville) ville.push(m); else villes.push([m]);
     });

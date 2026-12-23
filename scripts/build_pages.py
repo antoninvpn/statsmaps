@@ -455,7 +455,7 @@ LANGUES.append({
             "texte": "Le siège des grandes marques, et leurs propriétaires.",
             "h1": "Carte des marques du monde",
             "titre": "Carte des marques du monde — où se trouve leur siège, et à qui elles appartiennent | StatsMaps",
-            "description": "La carte des grandes marques du monde : Louis Vuitton, Hermès, Chanel, Burberry, Mulberry, Strathberry, Holzweiler, Dale of Norway, Barbour, Hugo Boss, Aritzia, Primark, New Yorker, Lululemon, Gymshark, Nike, Converse, WAHHID, 66°North, L.L.Bean, The North Face, Carhartt, Merrell, Ralph Lauren, Zara, Balenciaga, Christian Louboutin, Versace, BIOEFFECT, Guerlain, Karl Lagerfeld, Dior, Gucci, Uniqlo, Jim Thompson et Havaianas. Pour chacune, son siège, son propriétaire et son site officiel.",
+            "description": "La carte des grandes marques du monde : Louis Vuitton, Hermès, Chanel, Burberry, Mulberry, Strathberry, Holzweiler, Dale of Norway, Barbour, Hugo Boss, Aritzia, Primark, New Yorker, Lululemon, Gymshark, Nike, Converse, WAHHID, 66°North, L.L.Bean, The North Face, Carhartt, Merrell, Ralph Lauren, Zara, Balenciaga, Christian Louboutin, Versace, BIOEFFECT, Guerlain, Karl Lagerfeld, Dior, Gucci, Uniqlo, Jim Thompson, Havaianas, Pull&Bear, Prada, Tommy Hilfiger, Calvin Klein, Bvlgari, Cartier, Tiffany & Co., Van Cleef & Arpels et Armani. Pour chacune, son siège, son propriétaire et son site officiel.",
         },
         "autoroutes": {
             "slug": "autoroutes",
@@ -679,7 +679,7 @@ LANGUES.append({
             "texte": "Where the great brands are based, and who owns them.",
             "h1": "Map of the world’s brands",
             "titre": "Map of the world’s brands — where they are based and who owns them | StatsMaps",
-            "description": "A map of the world’s great brands: Louis Vuitton, Hermès, Chanel, Burberry, Mulberry, Strathberry, Holzweiler, Dale of Norway, Barbour, Hugo Boss, Aritzia, Primark, New Yorker, Lululemon, Gymshark, Nike, Converse, WAHHID, 66°North, L.L.Bean, The North Face, Carhartt, Merrell, Ralph Lauren, Zara, Balenciaga, Christian Louboutin, Versace, BIOEFFECT, Guerlain, Karl Lagerfeld, Dior, Gucci, Uniqlo, Jim Thompson and Havaianas. For each one, its headquarters, its owner and its official website.",
+            "description": "A map of the world’s great brands: Louis Vuitton, Hermès, Chanel, Burberry, Mulberry, Strathberry, Holzweiler, Dale of Norway, Barbour, Hugo Boss, Aritzia, Primark, New Yorker, Lululemon, Gymshark, Nike, Converse, WAHHID, 66°North, L.L.Bean, The North Face, Carhartt, Merrell, Ralph Lauren, Zara, Balenciaga, Christian Louboutin, Versace, BIOEFFECT, Guerlain, Karl Lagerfeld, Dior, Gucci, Uniqlo, Jim Thompson, Havaianas, Pull&Bear, Prada, Tommy Hilfiger, Calvin Klein, Bvlgari, Cartier, Tiffany & Co., Van Cleef & Arpels and Armani. For each one, its headquarters, its owner and its official website.",
         },
         "autoroutes": {
             "slug": "motorways",
