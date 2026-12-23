@@ -1,0 +1,157 @@
+{
+ "source": "lottehotel.com (23/12/2026), page « Find a hotel ». Années : page « History » du site et Wikipédia en coréen, seulement si l'hôtel a ouvert directement sous la marque. Positions OpenStreetMap (Arai : service japonais GSI). Sotchi (2027) : page « History ». Ulsan (juillet 2027) : presse coréenne. Pas d'adresse e-mail en .ru ni mail.ru. Resort de Songdo pas ajouté : aucune date récente.",
+ "hotels": [
+  {
+   "n": "Lotte Hotel World",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5113937,
+   "lon": 127.0998326,
+   "url": "https://www.lottehotel.com/world-hotel/en",
+   "a": 1988,
+   "mail": "rsv.hotel.world@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Busan",
+   "ville": "Busan",
+   "pays": "KOR",
+   "lat": 35.1569065,
+   "lon": 129.0555145,
+   "url": "https://www.lottehotel.com/busan-hotel/en",
+   "a": 1997,
+   "mail": "rsv.hotel.busan@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Jeju",
+   "ville": "Seogwipo",
+   "pays": "KOR",
+   "lat": 33.2484997,
+   "lon": 126.4106667,
+   "url": "https://www.lottehotel.com/jeju-hotel/en",
+   "a": 2000,
+   "mail": "rsv.hotel.jeju@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Ulsan",
+   "ville": "Ulsan",
+   "pays": "KOR",
+   "lat": 35.5385742,
+   "lon": 129.338009,
+   "url": "https://www.lottehotel.com/ulsan-hotel/en",
+   "a": 2002,
+   "mail": "rsv.hotel.ulsan@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Yangon",
+   "ville": "Yangon",
+   "pays": "MMR",
+   "lat": 16.8445256,
+   "lon": 96.1372436,
+   "url": "https://www.lottehotel.com/yangon-hotel/en",
+   "a": 2017,
+   "mail": "reservation.mm@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Hanoi",
+   "ville": "Hanoi",
+   "pays": "VNM",
+   "lat": 21.0321679,
+   "lon": 105.8124934,
+   "url": "https://www.lottehotel.com/hanoi-hotel/en",
+   "a": 2014,
+   "mail": "hotelhanoi@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Saigon",
+   "ville": "Ho Chi Minh City",
+   "pays": "VNM",
+   "lat": 10.7789032,
+   "lon": 106.7066394,
+   "url": "https://www.lottehotel.com/saigon-hotel/en",
+   "mail": "reservation.saigon@lotte.net"
+  },
+  {
+   "n": "Lotte New York Palace",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.7579803,
+   "lon": -73.974769,
+   "url": "https://www.lottenypalace.com/"
+  },
+  {
+   "n": "New Yorker Hotel by Lotte Hotels",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.752795,
+   "lon": -73.9936323,
+   "url": "https://www.lottehotel.com/newyorker-hotel/en",
+   "mail": "reservations@nyhotel.com",
+   "cat": "premium"
+  },
+  {
+   "n": "Lotte Hotel Seattle",
+   "ville": "Seattle",
+   "pays": "USA",
+   "lat": 47.6052518,
+   "lon": -122.33084,
+   "url": "https://www.lottehotelseattle.com/",
+   "a": 2020,
+   "mail": "rsv@lottehotelseattle.com"
+  },
+  {
+   "n": "Lotte Hotel Guam",
+   "ville": "Tamuning",
+   "pays": "GUM",
+   "lat": 13.5202813,
+   "lon": 144.8071649,
+   "url": "https://www.lottehotel.com/guam-hotel/en",
+   "mail": "lotteguamreservation@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Moscow",
+   "ville": "Moscow",
+   "pays": "RUS",
+   "lat": 55.7501358,
+   "lon": 37.5837586,
+   "url": "https://www.lottehotel.com/moscow-hotel/en",
+   "a": 2010
+  },
+  {
+   "n": "Lotte Hotel St. Petersburg",
+   "ville": "Saint Petersburg",
+   "pays": "RUS",
+   "lat": 59.9315147,
+   "lon": 30.310698,
+   "url": "https://www.lottehotel.com/stpetersburg-hotel/en",
+   "a": 2017
+  },
+  {
+   "n": "Lotte Hotel Samara",
+   "ville": "Samara",
+   "pays": "RUS",
+   "lat": 53.1929862,
+   "lon": 50.1049217,
+   "url": "https://www.lottehotel.com/samara-hotel/en"
+  },
+  {
+   "n": "Lotte Hotel Vladivostok",
+   "ville": "Vladivostok",
+   "pays": "RUS",
+   "lat": 43.1182252,
+   "lon": 131.8886769,
+   "url": "https://www.lottehotel.com/vladivostok-hotel/en",
+   "mail": "reservationvvo@lotte.net"
+  },
+  {
+   "n": "Lotte Hotel Sochi",
+   "ville": "Sochi",
+   "pays": "RUS",
+   "lat": 43.5917341,
+   "lon": 39.7158148,
+   "url": "https://www.lottehotel.com/global/en/about-lottehotel/history",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  }
+ ]
+}

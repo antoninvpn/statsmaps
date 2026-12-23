@@ -1,0 +1,25 @@
+{
+ "source": "lottehotel.com (23/12/2026), page « Find a hotel ». Années : page « History » du site et Wikipédia en coréen, seulement si l'hôtel a ouvert directement sous la marque. Positions OpenStreetMap (Arai : service japonais GSI). Sotchi (2027) : page « History ». Ulsan (juillet 2027) : presse coréenne. Pas d'adresse e-mail en .ru ni mail.ru. Resort de Songdo pas ajouté : aucune date récente.",
+ "hotels": [
+  {
+   "n": "Signiel Seoul",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5125735,
+   "lon": 127.1028174,
+   "url": "https://www.lottehotel.com/seoul-signiel/en",
+   "a": 2017,
+   "mail": "rsv.signiel.seoul@lotte.net"
+  },
+  {
+   "n": "Signiel Busan",
+   "ville": "Busan",
+   "pays": "KOR",
+   "lat": 35.1598007,
+   "lon": 129.169609,
+   "url": "https://www.lottehotel.com/busan-signiel/en",
+   "a": 2020,
+   "mail": "rsv.signiel.busan@lotte.net"
+  }
+ ]
+}

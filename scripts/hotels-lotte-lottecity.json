@@ -1,0 +1,92 @@
+{
+ "source": "lottehotel.com (23/12/2026), page « Find a hotel ». Années : page « History » du site et Wikipédia en coréen, seulement si l'hôtel a ouvert directement sous la marque. Positions OpenStreetMap (Arai : service japonais GSI). Sotchi (2027) : page « History ». Ulsan (juillet 2027) : presse coréenne. Pas d'adresse e-mail en .ru ni mail.ru. Resort de Songdo pas ajouté : aucune date récente.",
+ "hotels": [
+  {
+   "n": "Lotte City Hotel Gimpo Airport",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.563832,
+   "lon": 126.8027024,
+   "url": "https://www.lottehotel.com/gimpo-city/en",
+   "a": 2011,
+   "mail": "rsv.city.gmpairport@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Guro",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.4848365,
+   "lon": 126.8963924,
+   "url": "https://www.lottehotel.com/guro-city/en",
+   "a": 2014,
+   "mail": "rsv.city.guro@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Mapo",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5447608,
+   "lon": 126.9506748,
+   "url": "https://www.lottehotel.com/mapo-city/en",
+   "a": 2009,
+   "mail": "rsv.city.mapo@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Myeongdong",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5669379,
+   "lon": 126.9879997,
+   "url": "https://www.lottehotel.com/myeongdong-city/en",
+   "a": 2016,
+   "mail": "rsv.city.mdong@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Jeju",
+   "ville": "Jeju",
+   "pays": "KOR",
+   "lat": 33.4907076,
+   "lon": 126.4864813,
+   "url": "https://www.lottehotel.com/jeju-city/en",
+   "a": 2014,
+   "mail": "rsv.city.jeju@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Daejeon",
+   "ville": "Daejeon",
+   "pays": "KOR",
+   "lat": 36.3761674,
+   "lon": 127.3930305,
+   "url": "https://www.lottehotel.com/daejeon-city/en",
+   "a": 2014,
+   "mail": "rsv.city.daejeon@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Ulsan",
+   "ville": "Ulsan",
+   "pays": "KOR",
+   "lat": 35.5375428,
+   "lon": 129.3297865,
+   "url": "https://www.lottehotel.com/ulsan-city/en",
+   "a": 2015,
+   "mail": "rsv.city.ulsan@lotte.net"
+  },
+  {
+   "n": "Lotte City Hotel Kinshicho",
+   "ville": "Tokyo",
+   "pays": "JPN",
+   "lat": 35.6974599,
+   "lon": 139.8154672,
+   "url": "https://lottecityhotel.jp/en/",
+   "a": 2010
+  },
+  {
+   "n": "Lotte City Hotel Tashkent Palace",
+   "ville": "Tashkent",
+   "pays": "UZB",
+   "lat": 41.3099522,
+   "lon": 69.2687591,
+   "url": "https://www.lottehotel.com/tashkentpalace-city/en"
+  }
+ ]
+}

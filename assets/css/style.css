@@ -1933,6 +1933,14 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--doubletree { height: 22px; padding: 1px 3px; }
 .ligne-hotel__logo--mamashelter { height: 22px; padding: 4px 3px; }
 .ligne-hotel__logo--hoxton { height: 22px; padding: 6px 2px; }
+.ligne-hotel__logo--signiel { height: 22px; padding: 6px 2px; }
+.ligne-hotel__logo--grandlotte { height: 22px; padding: 4px 2px; }
+.ligne-hotel__logo--lottehotel { height: 22px; padding: 4px 2px; }
+.ligne-hotel__logo--artvillas { height: 22px; padding: 7px 2px; }
+.ligne-hotel__logo--l7 { height: 22px; padding: 7px 2px; }
+.ligne-hotel__logo--lottecity { height: 22px; padding: 2px 2px; }
+.ligne-hotel__logo--lotteresort { height: 22px; padding: 4px 2px; }
+.ligne-hotel__logo--breev { height: 22px; padding: 2px 2px; }
 .ligne-hotel__logo--estelle { height: 22px; padding: 2px; }
 .ligne-hotel__logo--eurohostel { height: 22px; padding: 5px 2px; }
 .ligne-hotel__logo--hyattregency { height: 22px; padding: 4px 1px; }
@@ -2020,6 +2028,14 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--doubletree { height: 36px; padding: 5px 3px; }
 .bulle-hotel__logo--mamashelter { height: 36px; padding: 8px 4px; }
 .bulle-hotel__logo--hoxton { height: 36px; padding: 10px 3px; }
+.bulle-hotel__logo--signiel { height: 36px; padding: 10px 3px; }
+.bulle-hotel__logo--grandlotte { height: 36px; padding: 6px 3px; }
+.bulle-hotel__logo--lottehotel { height: 36px; padding: 6px 3px; }
+.bulle-hotel__logo--artvillas { height: 36px; padding: 11px 3px; }
+.bulle-hotel__logo--l7 { height: 36px; padding: 11px 3px; }
+.bulle-hotel__logo--lottecity { height: 36px; padding: 3px 3px; }
+.bulle-hotel__logo--lotteresort { height: 36px; padding: 6px 3px; }
+.bulle-hotel__logo--breev { height: 36px; padding: 3px 3px; }
 .bulle-hotel__logo--estelle { height: 36px; padding: 5px 3px; }
 .bulle-hotel__logo--eurohostel { height: 36px; padding: 10px 2px; }
 .bulle-hotel__logo--hyattregency { height: 36px; padding: 8px 2px; }

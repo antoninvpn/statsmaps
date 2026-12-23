@@ -1,0 +1,55 @@
+{
+ "source": "lottehotel.com (23/12/2026), page « Find a hotel ». Années : page « History » du site et Wikipédia en coréen, seulement si l'hôtel a ouvert directement sous la marque. Positions OpenStreetMap (Arai : service japonais GSI). Sotchi (2027) : page « History ». Ulsan (juillet 2027) : presse coréenne. Pas d'adresse e-mail en .ru ni mail.ru. Resort de Songdo pas ajouté : aucune date récente.",
+ "hotels": [
+  {
+   "n": "Lotte Resort Buyeo",
+   "ville": "Buyeo",
+   "pays": "KOR",
+   "lat": 36.303954,
+   "lon": 126.9008794,
+   "url": "https://www.lottehotel.com/resort-buyeo/en",
+   "a": 2010,
+   "mail": "lotteresort.rsv@lotte.net"
+  },
+  {
+   "n": "Lotte Hotels & Resorts Gimhae",
+   "ville": "Gimhae",
+   "pays": "KOR",
+   "lat": 35.1809829,
+   "lon": 128.8255888,
+   "url": "https://www.lottehotel.com/resort-gimhae/en",
+   "a": 2024,
+   "mail": "lotteresort.rsv@lotte.net"
+  },
+  {
+   "n": "Lotte Resort Sokcho",
+   "ville": "Sokcho",
+   "pays": "KOR",
+   "lat": 38.1806824,
+   "lon": 128.6121477,
+   "url": "https://www.lottehotel.com/resort-sokcho/en",
+   "a": 2017,
+   "mail": "lotteresort.rsv@lotte.net"
+  },
+  {
+   "n": "Lotte Arai Resort",
+   "ville": "Myoko",
+   "pays": "JPN",
+   "lat": 36.989899,
+   "lon": 138.182144,
+   "url": "https://www.lottehotel.com/arai-resort/en",
+   "mail": "arairesort@lotte.net"
+  },
+  {
+   "n": "Lotte Resort Ulsan",
+   "ville": "Ulsan",
+   "pays": "KOR",
+   "lat": 35.63355,
+   "lon": 129.42474,
+   "url": "https://www.lottehotel.com/global/en/brands/about/lotte-resort",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  }
+ ]
+}

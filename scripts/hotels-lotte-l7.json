@@ -1,0 +1,81 @@
+{
+ "source": "lottehotel.com (23/12/2026), page « Find a hotel ». Années : page « History » du site et Wikipédia en coréen, seulement si l'hôtel a ouvert directement sous la marque. Positions OpenStreetMap (Arai : service japonais GSI). Sotchi (2027) : page « History ». Ulsan (juillet 2027) : presse coréenne. Pas d'adresse e-mail en .ru ni mail.ru. Resort de Songdo pas ajouté : aucune date récente.",
+ "hotels": [
+  {
+   "n": "L7 Gangnam",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5057026,
+   "lon": 127.0517173,
+   "url": "https://www.lottehotel.com/gangnam-l7/en",
+   "a": 2017,
+   "mail": "rsv.l7.gangnam@lotte.net"
+  },
+  {
+   "n": "L7 Hongdae",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5557367,
+   "lon": 126.9216279,
+   "url": "https://www.lottehotel.com/hongdae-l7/en",
+   "a": 2018,
+   "mail": "rsv.l7.hongdae@lotte.net"
+  },
+  {
+   "n": "L7 Myeongdong",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.5612297,
+   "lon": 126.9868853,
+   "url": "https://www.lottehotel.com/myeongdong-l7/en",
+   "a": 2016,
+   "mail": "rsv.L7.mdong@lotte.net"
+  },
+  {
+   "n": "L7 Haeundae",
+   "ville": "Busan",
+   "pays": "KOR",
+   "lat": 35.1601581,
+   "lon": 129.159975,
+   "url": "https://www.lottehotel.com/haeundae-l7/en",
+   "a": 2024,
+   "mail": "rsv.l7.haeundae@lotte.net"
+  },
+  {
+   "n": "L7 Chungjang",
+   "ville": "Gwangju",
+   "pays": "KOR",
+   "lat": 35.1477853,
+   "lon": 126.9117977,
+   "url": "https://www.lottehotel.com/chungjang-l7/en",
+   "mail": "rsv.l7.chungjang@lottehotel.com"
+  },
+  {
+   "n": "L7 Gwangmyeong",
+   "ville": "Gwangmyeong",
+   "pays": "KOR",
+   "lat": 37.4191621,
+   "lon": 126.8831027,
+   "url": "https://www.lottehotel.com/gwangmyeong-l7/en",
+   "mail": "rsv.l7.gmyeong@lotte.net"
+  },
+  {
+   "n": "L7 West Lake Hanoi",
+   "ville": "Hanoi",
+   "pays": "VNM",
+   "lat": 21.0748062,
+   "lon": 105.8123756,
+   "url": "https://www.lottehotel.com/westlakehanoi-l7/en",
+   "a": 2023,
+   "mail": "rsv.l7westlake@lotte.vn"
+  },
+  {
+   "n": "L7 Chicago",
+   "ville": "Chicago",
+   "pays": "USA",
+   "lat": 41.8864913,
+   "lon": -87.6260067,
+   "url": "https://www.l7chicago.com/"
+  }
+ ]
+}

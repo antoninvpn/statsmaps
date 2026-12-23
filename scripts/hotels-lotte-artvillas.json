@@ -1,0 +1,15 @@
+{
+ "source": "lottehotel.com (23/12/2026), page « Find a hotel ». Années : page « History » du site et Wikipédia en coréen, seulement si l'hôtel a ouvert directement sous la marque. Positions OpenStreetMap (Arai : service japonais GSI). Sotchi (2027) : page « History ». Ulsan (juillet 2027) : presse coréenne. Pas d'adresse e-mail en .ru ni mail.ru. Resort de Songdo pas ajouté : aucune date récente.",
+ "hotels": [
+  {
+   "n": "Art Villas Jeju",
+   "ville": "Seogwipo",
+   "pays": "KOR",
+   "lat": 33.2811007,
+   "lon": 126.4158427,
+   "url": "https://www.lottehotel.com/resort-artvillas/en",
+   "a": 2012,
+   "mail": "art_reservation@lotte.net"
+  }
+ ]
+}
