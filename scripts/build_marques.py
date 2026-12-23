@@ -521,7 +521,7 @@ MARQUES = [
     # L'Oréal : 10 % depuis février 2025. Puig avait eu 10 %, rachetés depuis.
     {"id": "jacquemus", "n": "Jacquemus", "cat": "luxe", "d": "🇫🇷",
      "proprio": [["🇫🇷", "Simon Porte Jacquemus", {"fr": "majorité", "en": "majority"}],
-                 ["🇫🇷", "L'Oréal", 10]],
+                 ["🇫🇷", "L'Oréal Groupe", 10]],
      "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
      "adresse": "64 rue de Lisbonne",
      "lat": 48.877469, "lon": 2.307439,
@@ -555,7 +555,7 @@ MARQUES = [
      "url": {"fr": "https://www.shiseido.fr/", "en": "https://www.shiseido.com/"}},
 
     {"id": "shuuemura", "n": "Shu Uemura", "cat": "beaute", "d": "🇯🇵",
-     "proprio": [["🇫🇷", "L'Oréal"]],
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
      "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
      "adresse": "Shinjuku Park Tower, 3-7-1 Nishi-Shinjuku",
      "lat": 35.68668, "lon": 139.690826,
@@ -620,7 +620,7 @@ MARQUES = [
      "url": {"fr": "https://www.loreal-paris.fr/", "en": "https://www.loreal-paris.co.uk/"}},
 
     {"id": "skinceuticals", "n": "SkinCeuticals", "cat": "beaute", "d": "🇺🇸",
-     "proprio": [["🇫🇷", "L'Oréal"]],
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
      "iso": "USA", "v": {"fr": "New York", "en": "New York"},
      "adresse": "10 Hudson Yards",
      "lat": 40.752686, "lon": -74.001546,
