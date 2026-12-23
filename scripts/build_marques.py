@@ -63,11 +63,12 @@ MARQUES = [
      "lat": 48.8688713, "lon": 2.3217186,
      "url": {"fr": "https://www.hermes.com/fr/fr/", "en": "https://www.hermes.com/"}},
 
-    # Née à Paris, dirigée depuis Londres.
+    # En France à la demande d'Antonin : siège de la société française (la maison mère est à Londres).
     {"id": "chanel", "n": "Chanel", "cat": "luxe", "d": "🇫🇷",
      "proprio": [["🇫🇷", {"fr": "famille Wertheimer", "en": "Wertheimer family"}]],
-     "iso": "GBR", "v": LONDRES, "adresse": "5 Barlow Place",
-     "lat": 51.5105184, "lon": -0.1435631,
+     "iso": "FRA", "v": {"fr": "Neuilly-sur-Seine, près de Paris", "en": "Neuilly-sur-Seine, near Paris"},
+     "adresse": "135 avenue Charles de Gaulle",
+     "lat": 48.882419, "lon": 2.266663,
      "url": {"fr": "https://www.chanel.com/fr/", "en": "https://www.chanel.com/"}},
 
     # Cotée à Londres, sans propriétaire principal.
