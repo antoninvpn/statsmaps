@@ -286,10 +286,10 @@
       /* Petits réglages pour que les groupes voisins ne se cachent pas. */
       var contient = function (id) { return ville.some(function (m) { return m.id === id; }); };
       var londres = contient("burberry"), barcelone = contient("bershka");
-      var hauteur = grande ? 20 : londres ? -18 : contient("armani") ? -6 :
+      var hauteur = grande ? 20 : londres ? -52 : contient("armani") ? -6 :
         contient("boss") ? -20 : barcelone ? 28 : 0;
       var cote = londres ? 24 : 0;
-      var colonnes = grande ? Math.ceil(ville.length / 4) : barcelone ? 1 :
+      var colonnes = grande ? Math.ceil(ville.length / 4) : londres || barcelone ? 1 :
         Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
       regrouper(ville, 0.25).forEach(function (voisines) {
@@ -309,6 +309,7 @@
     if (decalages.rolex) decalages.rolex = [-50, 27];
     if (decalages.patekphilippe) decalages.patekphilippe = [-50, 66];
     if (decalages.weleda) decalages.weleda = [-94, 38];
+    if (decalages.mulberry) decalages.mulberry = [-20, 0];   /* sinon sous Aspinal */
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */

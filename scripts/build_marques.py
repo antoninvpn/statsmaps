@@ -729,6 +729,49 @@ MARQUES = [
      "adresse": "1 New Oxford Street",
      "lat": 51.517155, "lon": -0.123306,
      "url": {"fr": "https://www.cos.com/fr-fr", "en": "https://www.cos.com/"}},
+
+    {"id": "aspinal", "n": "Aspinal of London", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Iain Burton", 76.4]],
+     "iso": "GBR", "v": {"fr": "Fernhurst (Sussex)", "en": "Fernhurst (Sussex)"},
+     "adresse": "Aspinal House, Midhurst Road",
+     "lat": 51.034132, "lon": -0.722683,
+     "url": {"fr": "https://www.aspinaloflondon.com/", "en": "https://www.aspinaloflondon.com/"}},
+
+    {"id": "abercrombie", "n": "Abercrombie & Fitch", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "USA", "v": {"fr": "New Albany (Ohio)", "en": "New Albany (Ohio)"},
+     "adresse": "6301 Fitch Path",
+     "lat": 40.092652, "lon": -82.775594,
+     "url": {"fr": "https://www.abercrombie.com/shop/eu", "en": "https://www.abercrombie.com/"}},
+
+    # Cotée en bourse ; part de la famille Fisher au 13/03/2026.
+    {"id": "gap", "n": "Gap", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Fisher", "en": "Fisher family"}, 38.7]],
+     "iso": "USA", "v": {"fr": "San Francisco", "en": "San Francisco"},
+     "adresse": "2 Folsom Street",
+     "lat": 37.790794, "lon": -122.390982,
+     "url": {"fr": "https://www.gap-france.fr/", "en": "https://www.gap.com/"}},
+
+    # Pas cotée en bourse : parts non publiées.
+    {"id": "skims", "n": "Skims", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Kim Kardashian"], ["🇸🇪", "Jens Grede"],
+                 ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "1601 Vine Street",
+     "lat": 34.099915, "lon": -118.326768,
+     "url": {"fr": "https://skims.com/", "en": "https://skims.com/"}},
+
+    # Cotée à Hong Kong depuis septembre 2026. La presse dit « siège à Singapour », mais les
+    # documents officiels ne donnent que Guangzhou (activité) et les îles Caïmans (société).
+    # Parts calculées avec le rapport du premier semestre 2026.
+    {"id": "shein", "n": "Shein", "depuis": 2012, "cat": "ultrafastfashion", "d": "🇨🇳",
+     "proprio": [["🇨🇳", "Xu Yangtian", 30.3],
+                 ["🇨🇳", {"fr": "les trois autres fondateurs", "en": "the three other founders"}, 29.3]],
+     "iso": "CHN", "v": {"fr": "Guangzhou", "en": "Guangzhou"},
+     "adresse": "Building 5, Sihai City, Wanhui 2nd Road, Panyu",
+     "lat": 23.007636, "lon": 113.345687,
+     "url": {"fr": "https://fr.shein.com/", "en": "https://www.shein.com/"}},
 ]
 
 
