@@ -1036,6 +1036,39 @@ MARQUES = [
      "adresse": "Marlborough House, 298 Regents Park Road",
      "lat": 51.598925, "lon": -0.195916,
      "url": {"fr": "https://www.lisaeldridge.com/", "en": "https://www.lisaeldridge.com/"}},
+
+    # Jay Schottenstein (PDG) et son épouse : 9,61 % au 05/05/2026.
+    {"id": "americaneagle", "n": "American Eagle Outfitters", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "USA", "v": {"fr": "Pittsburgh", "en": "Pittsburgh"},
+     "adresse": "77 Hot Metal Street",
+     "lat": 40.426805, "lon": -79.963465,
+     "url": {"fr": "https://www.ae.com/", "en": "https://www.ae.com/"}},
+
+    {"id": "jomalone", "n": "Jo Malone London", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "One Fitzroy, 6 Mortimer Street",
+     "lat": 51.518932, "lon": -0.137242,
+     "url": {"fr": "https://www.jomalone.co.uk/", "en": "https://www.jomalone.co.uk/"}},
+
+    # Fondée par Hailey Bieber, vendue à e.l.f. Beauty en 2025. Adresse tirée d'annuaires : le site ne donne qu'une boîte postale à Beverly Hills.
+    {"id": "rhode", "n": "Rhode", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "e.l.f. Beauty"]],
+     "iso": "USA", "v": {"fr": "Beverly Hills, près de Los Angeles", "en": "Beverly Hills, near Los Angeles"},
+     "adresse": "9300 Wilshire Boulevard",
+     "lat": 34.066967, "lon": -118.394137,
+     "url": {"fr": "https://www.rhodeskin.com/", "en": "https://www.rhodeskin.com/"}},
+
+    # Pas cotée en bourse : environ 51 % pour Selena Gomez, d'après une estimation de Forbes.
+    {"id": "rarebeauty", "n": "Rare Beauty", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Selena Gomez (majorité)", "en": "Selena Gomez (majority)"}],
+                 ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "222 North Pacific Coast Highway",
+     "lat": 33.919115, "lon": -118.395276,
+     "url": {"fr": "https://www.rarebeauty.com/", "en": "https://www.rarebeauty.com/"}},
 ]
 
 
