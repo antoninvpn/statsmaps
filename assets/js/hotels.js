@@ -929,7 +929,7 @@
   /* Dans la case « Chaînes », les chaînes sont rangées par pays (celui du
      premier drapeau), dans l'ordre voulu par Antonin (18/12/2026), puis par
      nom ; les indépendants en dernier. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇯🇵", "🇰🇷", "🇸🇬"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇸🇬"];
   function ordreDesChaines() {
     function rang(m) {
       if (m === "independant") return 999;
