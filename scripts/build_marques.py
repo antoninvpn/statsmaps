@@ -998,6 +998,44 @@ MARQUES = [
      "adresse": "Unit 60, The Runnings",
      "lat": 51.919962, "lon": -2.096744,
      "url": {"fr": "https://www.superdry.com/", "en": "https://www.superdry.com/"}},
+
+    # La mode est faite sous licence par Zegna ; les bureaux sont ceux de Tom Ford International.
+    {"id": "tomford", "n": "Tom Ford", "cat": "luxe", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "595 Madison Avenue",
+     "lat": 40.762442, "lon": -73.972068,
+     "url": {"fr": "https://www.tomford.com/", "en": "https://www.tomford.com/"}},
+
+    {"id": "armandthiery", "n": "Armand Thiery", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Deveaux", "en": "Deveaux family"}]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "2 bis rue de Villiers",
+     "lat": 48.887349, "lon": 2.283657,
+     "url": {"fr": "https://www.armandthiery.fr/", "en": "https://www.armandthiery.fr/"}},
+
+    # Position approximative : un point de l'avenue Shuanglong (WGS84, OpenStreetMap), le numéro n'y figure pas.
+    {"id": "lilysilk", "n": "Lilysilk", "cat": "premium", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "Lily Lin (fondatrice) et des investisseurs", "en": "Lily Lin (founder) and investors"}]],
+     "iso": "CHN", "v": {"fr": "Nanjing", "en": "Nanjing"},
+     "adresse": "2881 Shuanglong Avenue, Jiangning",
+     "lat": 31.886289, "lon": 118.825576,
+     "url": {"fr": "https://www.lilysilk.com/fr", "en": "https://www.lilysilk.com/us"}},
+
+    {"id": "lush", "n": "Lush", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Mark et Mo Constantine (fondateurs)", "en": "Mark and Mo Constantine (founders)"}],
+                 ["🇬🇧", {"fr": "salariés (10 %)", "en": "employees (10%)"}]],
+     "iso": "GBR", "v": {"fr": "Poole", "en": "Poole"},
+     "adresse": "29 High Street",
+     "lat": 50.713326, "lon": -1.987215,
+     "url": {"fr": "https://www.lush.com/fr/fr", "en": "https://www.lush.com/uk/en"}},
+
+    {"id": "lisaeldridge", "n": "Lisa Eldridge", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Lisa Eldridge (majorité)", "en": "Lisa Eldridge (majority)"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "Marlborough House, 298 Regents Park Road",
+     "lat": 51.598925, "lon": -0.195916,
+     "url": {"fr": "https://www.lisaeldridge.com/", "en": "https://www.lisaeldridge.com/"}},
 ]
 
 
