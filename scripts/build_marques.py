@@ -984,6 +984,20 @@ MARQUES = [
      "adresse": "Floragatan 13",
      "lat": 59.34283, "lon": 18.075587,
      "url": {"fr": "https://www.acnestudios.com/fr/fr/home", "en": "https://www.acnestudios.com/"}},
+
+    {"id": "lacoste", "n": "Lacoste", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Maus Frères"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "31-37 boulevard de Montmorency",
+     "lat": 48.853729, "lon": 2.263187,
+     "url": {"fr": "https://www.lacoste.com/fr/", "en": "https://www.lacoste.com/"}},
+
+    {"id": "superdry", "n": "Superdry", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Julian Dunkerton (fondateur, 75 % ou plus)", "en": "Julian Dunkerton (founder, 75% or more)"}]],
+     "iso": "GBR", "v": {"fr": "Cheltenham", "en": "Cheltenham"},
+     "adresse": "Unit 60, The Runnings",
+     "lat": 51.919962, "lon": -2.096744,
+     "url": {"fr": "https://www.superdry.com/", "en": "https://www.superdry.com/"}},
 ]
 
 
