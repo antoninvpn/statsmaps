@@ -907,6 +907,52 @@ MARQUES = [
      "adresse": "Piazza di San Bernardo 101",
      "lat": 41.9039, "lon": 12.4941,
      "url": {"fr": "https://www.brioni.com/fr/fr", "en": "https://www.brioni.com/"}},
+
+    {"id": "canadagoose", "n": "Canada Goose", "cat": "pleinair", "d": "🇨🇦",
+     "proprio": [["🇺🇸", {"fr": "Bain Capital (55,5 % des votes)", "en": "Bain Capital (55.5% of votes)"}],
+                 ["🇨🇦", {"fr": "Dani Reiss (36,2 % des votes)", "en": "Dani Reiss (36.2% of votes)"}]],
+     "iso": "CAN", "v": {"fr": "Toronto", "en": "Toronto"},
+     "adresse": "100 Queens Quay East",
+     "lat": 43.643711, "lon": -79.37105,
+     "url": {"fr": "https://www.canadagoose.com/", "en": "https://www.canadagoose.com/"}},
+
+    {"id": "arcteryx", "n": "Arc'teryx", "cat": "pleinair", "d": "🇨🇦",
+     "proprio": [["🇫🇮", "Amer Sports"],
+                 ["🇨🇳", {"fr": "ANTA Sports (premier actionnaire)", "en": "ANTA Sports (largest shareholder)"}]],
+     "iso": "CAN", "v": {"fr": "North Vancouver", "en": "North Vancouver"},
+     "adresse": "2220 Dollarton Highway",
+     "lat": 49.306151, "lon": -123.013445,
+     "url": {"fr": "https://arcteryx.com/fr/fr", "en": "https://arcteryx.com/"}},
+
+    {"id": "viberg", "n": "Viberg", "cat": "premium", "d": "🇨🇦",
+     "proprio": [["🇨🇦", {"fr": "famille Viberg", "en": "Viberg family"}]],
+     "iso": "CAN", "v": {"fr": "Victoria", "en": "Victoria"},
+     "adresse": "601 Boleskine Road",
+     "lat": 48.452129, "lon": -123.377344,
+     "url": {"fr": "https://viberg.com/", "en": "https://viberg.com/"}},
+
+    {"id": "columbia", "n": "Columbia", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Columbia Sportswear"],
+                 ["🇺🇸", {"fr": "Timothy Boyle (43,6 %)", "en": "Timothy Boyle (43.6%)"}]],
+     "iso": "USA", "v": {"fr": "Portland (Oregon)", "en": "Portland (Oregon)"},
+     "adresse": "14375 NW Science Park Drive",
+     "lat": 45.52967, "lon": -122.824887,
+     "url": {"fr": "https://www.columbiasportswear.fr/", "en": "https://www.columbia.com/"}},
+
+    {"id": "osprey", "n": "Osprey", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Helen of Troy"]],
+     "iso": "USA", "v": {"fr": "Cortez (Colorado)", "en": "Cortez (Colorado)"},
+     "adresse": "800 North Park Street",
+     "lat": 37.357104, "lon": -108.574393,
+     "url": {"fr": "https://www.osprey.com/", "en": "https://www.osprey.com/"}},
+
+    {"id": "patagonia", "n": "Patagonia", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Holdfast Collective", 98],
+                 ["🇺🇸", "Patagonia Purpose Trust", 2]],
+     "iso": "USA", "v": {"fr": "Ventura (Californie)", "en": "Ventura (California)"},
+     "adresse": "259 West Santa Clara Street",
+     "lat": 34.280537, "lon": -119.30491,
+     "url": {"fr": "https://www.patagonia.com/home/", "en": "https://www.patagonia.com/home/"}},
 ]
 
 

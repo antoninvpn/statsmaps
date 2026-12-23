@@ -319,6 +319,19 @@
     if (decalages.thomaspink && decalages.burberry) decalages.thomaspink = [106, -84];
     /* Lille est sous les logos de Paris : Kiabi prend la place libre en bas à droite. */
     if (decalages.kiabi && decalages.guerlain) decalages.kiabi = [-67, 132];
+    /* Côte ouest américaine : villes trop proches, on range les logos à la main. */
+    if (decalages.arcteryx && decalages.aritzia && decalages.lululemon) {
+      decalages.lululemon = [-41, -74];
+      decalages.aritzia = [41, -74];
+      decalages.arcteryx = [-41, -37];
+      if (decalages.viberg) decalages.viberg = [41, -49];
+      if (decalages.paulaschoice) decalages.paulaschoice = [0, -24];
+    }
+    if (decalages.skims && decalages.cecred && decalages.fentybeauty) {
+      decalages.skims[1] += 26;
+      decalages.cecred[1] += 26;
+      if (decalages.patagonia) decalages.patagonia = [-82, 10];
+    }
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */
