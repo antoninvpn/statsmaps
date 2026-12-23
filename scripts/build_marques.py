@@ -44,6 +44,11 @@ LONDRES = {"fr": "Londres", "en": "London"}
 KERING = [["🇫🇷", "Kering"], ["🇫🇷", "Artémis"], ["🇫🇷", "Financière Pinault"],
           ["🇫🇷", {"fr": "famille Pinault", "en": "Pinault family"}]]
 
+# L'entreprise, puis ses principaux actionnaires.
+HUGO_BOSS = [["🇩🇪", "Hugo Boss"],
+             ["🇬🇧", {"fr": "Frasers Group (50,08 %)", "en": "Frasers Group (50.08%)"}],
+             ["🇮🇹", {"fr": "famille Marzotto (14 %)", "en": "Marzotto family (14%)"}]]
+
 MARQUES = [
     {"id": "louisvuitton", "n": "Louis Vuitton", "cat": "luxe", "d": "🇫🇷",
      "proprio": [["🇫🇷", "LVMH"]],
@@ -117,10 +122,17 @@ MARQUES = [
      "lat": 54.973051, "lon": -1.459291,
      "url": {"fr": "https://www.barbour.com/fr", "en": "https://www.barbour.com/"}},
 
-    # Frasers Group a passé les 50 % le 23/10/2026.
-    {"id": "hugoboss", "n": "Hugo Boss", "cat": "premium", "d": "🇩🇪",
-     "proprio": [["🇬🇧", "Frasers Group", 50.08],
-                 ["🇮🇹", {"fr": "famille Marzotto", "en": "Marzotto family"}, 14]],
+    # Deux marques de l'entreprise Hugo Boss, à la même adresse (demandé par Antonin le
+    # 23/12/2026). Frasers Group a passé les 50 % le 23/10/2026.
+    {"id": "boss", "n": "BOSS", "cat": "premium", "d": "🇩🇪",
+     "proprio": HUGO_BOSS,
+     "iso": "DEU", "v": {"fr": "Metzingen", "en": "Metzingen"},
+     "adresse": "Holy-Allee 3",
+     "lat": 48.546136, "lon": 9.271261,
+     "url": {"fr": "https://www.hugoboss.com/fr/home", "en": "https://www.hugoboss.com/"}},
+
+    {"id": "hugo", "n": "HUGO", "cat": "premium", "d": "🇩🇪",
+     "proprio": HUGO_BOSS,
      "iso": "DEU", "v": {"fr": "Metzingen", "en": "Metzingen"},
      "adresse": "Holy-Allee 3",
      "lat": 48.546136, "lon": 9.271261,

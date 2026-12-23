@@ -258,9 +258,11 @@
      logos seraient exactement l'un sur l'autre. On les range alors en petite
      grille, et ils reprennent leur vraie place quand on s'approche. */
   var decalages = {};
+  var memeAdresse = {};   /* BOSS et HUGO : l'écart reste, même de près */
   function calculerDecalages() {
     var villes = [];
     decalages = {};
+    memeAdresse = {};
     marques.filter(montre).forEach(function (m) {
       var ville = villes.filter(function (v) {
         var dx = (v[0].lon - m.lon) * Math.cos(m.lat * Math.PI / 180);
@@ -275,10 +277,15 @@
       var grande = ville.length > 9;
       /* Paris un peu plus bas (Londres), Milan un peu plus haut (Florence). */
       var milan = ville.some(function (m) { return m.id === "armani"; });
-      var hauteur = grande ? 20 : milan ? -24 : 0;
+      var hauteur = grande ? 20 : milan ? -24 :
+        ville[0].id === "boss" ? -20 : 0;   /* HUGO, sinon caché par Versace */
       var colonnes = grande ? 3 : Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
+      var ensemble = ville.length > 1 && ville.every(function (m) {
+        return m.lat === ville[0].lat && m.lon === ville[0].lon;
+      });
       ville.forEach(function (m, i) {
+        if (ensemble) memeAdresse[m.id] = true;
         decalages[m.id] = [
           ((i % colonnes) - (colonnes - 1) / 2) * 82 - (grande ? 50 : 0),
           (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
@@ -305,7 +312,9 @@
     ECARTS.forEach(function (e) {
       var choix = ["match", ["get", "id"]];
       Object.keys(decalages).forEach(function (id) {
-        choix.push(id, ["literal", decalages[id].map(function (d) { return d * e[1]; })]);
+        choix.push(id, ["literal", decalages[id].map(function (d) {
+          return d * (memeAdresse[id] ? 1 : e[1]);
+        })]);
       });
       choix.push(["literal", [0, 0]]);
       expression.push(e[0], choix.length > 3 ? choix : choix[2]);
@@ -491,7 +500,7 @@
   function placerLaBulle() {
     if (!bulle || !choisie) return;
     var z = carte.getZoom();
-    var part = auZoom(ECARTS, z) * auZoom(TAILLES, z);
+    var part = (memeAdresse[choisie] ? 1 : auZoom(ECARTS, z)) * auZoom(TAILLES, z);
     var d = decalages[choisie] || [0, 0];
     var x = d[0] * part, y = d[1] * part, v = 18, h = 26;
     bulle.setOffset({
@@ -652,7 +661,7 @@
   function dessinerListe() {
     var cherche = sansAccents(panneau.recherche.value.trim());
     var liste = marques.filter(function (m) {
-      return montre(m) && (!cherche || sansAccents([m.n, traduit(m.v), m.v.en, nomDuPays(m.iso),
+      return montre(m) && (!cherche || sansAccents([m.n, m.proprio.map(function (p) { return traduit(p[1]); }).join(" "), traduit(m.v), m.v.en, nomDuPays(m.iso),
         (paysParIso[m.iso] || {}).en].join(" ")).indexOf(cherche) >= 0);
     });
     /* Par pays du siège (ordre alphabétique de la langue), puis par nom. */
