@@ -672,6 +672,24 @@ MARQUES = [
      "adresse": "595 Madison Avenue",
      "lat": 40.762442, "lon": -73.972068,
      "url": {"fr": "https://www.aerin.com/", "en": "https://www.aerin.com/"}},
+
+    # Marque suisse, avec une grande filiale allemande (Schwäbisch Gmünd). Les deux
+    # actionnaires ont ensemble 77,1 % des votes et 34,2 % du capital (rapport 2025).
+    {"id": "weleda", "n": "Weleda", "cat": "beaute", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "Société anthroposophique universelle et Klinik Arlesheim",
+                          "en": "General Anthroposophical Society and Klinik Arlesheim"},
+                  {"fr": "77,1 % des votes", "en": "77.1% of votes"}]],
+     "iso": "CHE", "v": {"fr": "Arlesheim, près de Bâle", "en": "Arlesheim, near Basel"},
+     "adresse": "Dychweg 14",
+     "lat": 47.4955, "lon": 7.607172,
+     "url": {"fr": "https://www.weleda.fr/", "en": "https://www.weleda.com/"}},
+
+    {"id": "babor", "n": "Babor", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", {"fr": "famille Vossen", "en": "Vossen family"}]],
+     "iso": "DEU", "v": {"fr": "Aix-la-Chapelle", "en": "Aachen"},
+     "adresse": "Neuenhofstraße 180",
+     "lat": 50.7631, "lon": 6.151439,
+     "url": {"fr": "https://be.babor.com/", "en": "https://uk.babor.com/"}},
 ]
 
 

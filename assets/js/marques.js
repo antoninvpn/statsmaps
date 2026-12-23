@@ -303,9 +303,10 @@
           (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
       });
     });
-    /* Genève : sans ce petit décalage, ces logos sont cachés par ceux de Milan. */
+    /* Suisse : sans ce petit décalage, ces logos sont cachés par ceux de Milan. */
     if (decalages.rolex) decalages.rolex = [-50, 27];
     if (decalages.patekphilippe) decalages.patekphilippe = [-50, 66];
+    if (decalages.weleda) decalages.weleda = [-94, 38];
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */
