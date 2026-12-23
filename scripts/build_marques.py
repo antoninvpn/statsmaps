@@ -953,6 +953,37 @@ MARQUES = [
      "adresse": "259 West Santa Clara Street",
      "lat": 34.280537, "lon": -119.30491,
      "url": {"fr": "https://www.patagonia.com/home/", "en": "https://www.patagonia.com/home/"}},
+
+    {"id": "fjallraven", "n": "Fjällräven", "cat": "pleinair", "d": "🇸🇪",
+     "proprio": [["🇨🇭", "Fenix Outdoor"],
+                 ["🇸🇪", {"fr": "Martin Nordin (52,9 % des votes)", "en": "Martin Nordin (52.9% of votes)"}]],
+     "iso": "SWE", "v": {"fr": "Örnsköldsvik", "en": "Örnsköldsvik"},
+     "adresse": "Brogatan 141",
+     "lat": 63.288117, "lon": 18.620681,
+     "url": {"fr": "https://www.fjallraven.com/", "en": "https://www.fjallraven.com/"}},
+
+    {"id": "halti", "n": "Halti", "cat": "pleinair", "d": "🇫🇮",
+     "proprio": [["🇫🇮", "Ingman Group"]],
+     "iso": "FIN", "v": {"fr": "Söderkulla, près de Helsinki", "en": "Söderkulla, near Helsinki"},
+     "adresse": "Massbyntie 101",
+     "lat": 60.298041, "lon": 25.297477,
+     "url": {"fr": "https://halti.com/", "en": "https://halti.com/"}},
+
+    {"id": "aigle", "n": "Aigle", "cat": "pleinair", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Maus Frères"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "57 boulevard de Montmorency",
+     "lat": 48.851332, "lon": 2.262397,
+     "url": {"fr": "https://www.aigle.com/fr/fr/", "en": "https://www.aigle.com/"}},
+
+    {"id": "acnestudios", "n": "Acne Studios", "cat": "luxe", "d": "🇸🇪",
+     "proprio": [["🇸🇪", {"fr": "Mikael Schiller et Jonny Johansson", "en": "Mikael Schiller and Jonny Johansson"}, {"fr": "majorité", "en": "majority"}],
+                 ["🇨🇳", "IDG Capital", 30.1],
+                 ["🇨🇳🇭🇰", "I.T Group", 10.9]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Floragatan 13",
+     "lat": 59.34283, "lon": 18.075587,
+     "url": {"fr": "https://www.acnestudios.com/fr/fr/home", "en": "https://www.acnestudios.com/"}},
 ]
 
 
