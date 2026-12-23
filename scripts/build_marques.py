@@ -591,6 +591,47 @@ MARQUES = [
      "adresse": "",
      "lat": 43.6532, "lon": -79.3832,
      "url": {"fr": "https://www.saintjavelin.com/", "en": "https://www.saintjavelin.com/"}},
+
+    {"id": "loewe", "n": "Loewe", "cat": "luxe", "d": "🇪🇸",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "ESP", "v": {"fr": "Madrid", "en": "Madrid"},
+     "adresse": "Calle de Goya 4",
+     "lat": 40.425204, "lon": -3.687466,
+     "url": {"fr": "https://www.loewe.com/eur/fr/home", "en": "https://www.loewe.com/"}},
+
+    {"id": "levis", "n": "Levi's", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Haas (descendants de Levi Strauss)",
+                          "en": "Haas family (descendants of Levi Strauss)"},
+                  {"fr": "cotée en bourse, actionnaire de contrôle",
+                   "en": "publicly listed, controlling shareholder"}]],
+     "iso": "USA", "v": {"fr": "San Francisco", "en": "San Francisco"},
+     "adresse": "1155 Battery Street",
+     "lat": 37.801722, "lon": -122.402296,
+     "url": {"fr": "https://www.levi.com/FR/fr_FR/", "en": "https://www.levi.com/"}},
+
+    # Cotée en bourse ; parts au 31/12/2025.
+    {"id": "loreal", "n": "L'Oréal", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Bettencourt Meyers", "en": "Bettencourt Meyers family"}, 34.8],
+                 ["🇨🇭", "Nestlé", 20.2]],
+     "iso": "FRA", "v": {"fr": "Clichy, près de Paris", "en": "Clichy, near Paris"},
+     "adresse": "41 rue Martre",
+     "lat": 48.89998, "lon": 2.308463,
+     "url": {"fr": "https://www.loreal.com/fr/", "en": "https://www.loreal.com/en/"}},
+
+    {"id": "skinceuticals", "n": "SkinCeuticals", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "10 Hudson Yards",
+     "lat": 40.752686, "lon": -74.001546,
+     "url": {"fr": "https://www.skinceuticals.fr/", "en": "https://www.skinceuticals.com/"}},
+
+    # Marque d'un Danois, dirigée depuis San Francisco par Kendo, filiale de LVMH.
+    {"id": "olehenriksen", "n": "Ole Henriksen", "cat": "beaute", "d": "🇩🇰",
+     "proprio": [["🇺🇸", "Kendo"], ["🇫🇷", "LVMH"]],
+     "iso": "USA", "v": {"fr": "San Francisco", "en": "San Francisco"},
+     "adresse": "425 Market Street",
+     "lat": 37.791204, "lon": -122.398153,
+     "url": {"fr": "https://olehenriksen.com/", "en": "https://olehenriksen.com/"}},
 ]
 
 

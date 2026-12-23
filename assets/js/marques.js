@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇰", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -272,7 +272,7 @@
       if (ville) ville.push(m); else villes.push([m]);
     });
     villes.forEach(function (ville) {
-      /* Paris (plus de 9 marques) : trois colonnes, un peu vers la gauche, pour ne
+      /* Paris (plus de 9 marques) : quatre lignes au plus, vers la gauche, pour ne
          cacher ni Londres ni Milan. */
       var grande = ville.length > 9;
       /* Paris un peu plus bas (Londres), Milan un peu plus haut (Florence). */
@@ -280,7 +280,7 @@
       var hauteur = grande ? 20 : milan ? -24 :
         ville[0].id === "boss" ? -20 :     /* HUGO, sinon caché par Versace */
         ville[0].id === "bershka" ? 18 : 0;  /* Barcelone, sous Patek Philippe */
-      var colonnes = grande ? 3 : Math.ceil(Math.sqrt(ville.length / 3));
+      var colonnes = grande ? Math.ceil(ville.length / 4) : Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
       var ensemble = ville.length > 1 && ville.every(function (m) {
         return m.lat === ville[0].lat && m.lon === ville[0].lon;
@@ -288,7 +288,7 @@
       ville.forEach(function (m, i) {
         if (ensemble) memeAdresse[m.id] = true;
         decalages[m.id] = [
-          ((i % colonnes) - (colonnes - 1) / 2) * 82 - (grande ? 50 : 0),
+          ((i % colonnes) - (colonnes - 1) / 2) * 82 - (grande ? 50 + (colonnes - 3) * 41 : 0),
           (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
       });
     });
