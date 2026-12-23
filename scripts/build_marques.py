@@ -40,6 +40,10 @@ LONDRES = {"fr": "Londres", "en": "London"}
 # d ......... le drapeau de la marque : le pays où elle est née
 # proprio ... [drapeau, nom, part ou précision (facultatif)] ; un nom ou une
 #             précision qui se traduit s'écrit {"fr": …, "en": …}
+# Chaîne demandée par Antonin (23/12/2026), la même pour toutes les marques de Kering.
+KERING = [["🇫🇷", "Kering"], ["🇫🇷", "Artémis"], ["🇫🇷", "Financière Pinault"],
+          ["🇫🇷", {"fr": "famille Pinault", "en": "Pinault family"}]]
+
 MARQUES = [
     {"id": "louisvuitton", "n": "Louis Vuitton", "cat": "luxe", "d": "🇫🇷",
      "proprio": [["🇫🇷", "LVMH"]],
@@ -265,7 +269,7 @@ MARQUES = [
      "url": {"fr": "https://www.zara.com/fr/", "en": "https://www.zara.com/"}},
 
     {"id": "balenciaga", "n": "Balenciaga", "cat": "luxe", "d": "🇫🇷",
-     "proprio": [["🇫🇷", "Kering"]],
+     "proprio": KERING,
      "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
      "adresse": "40 rue de Sèvres",
      "lat": 48.849563, "lon": 2.32251,
@@ -327,7 +331,7 @@ MARQUES = [
      "url": {"fr": "https://www.dior.com/fr_fr", "en": "https://www.dior.com/"}},
 
     {"id": "gucci", "n": "Gucci", "cat": "luxe", "d": "🇮🇹",
-     "proprio": [["🇫🇷", "Kering"]],
+     "proprio": KERING,
      "iso": "ITA", "v": {"fr": "Florence", "en": "Florence"},
      "adresse": "Via de' Tornabuoni 73/R",
      "lat": 43.771207, "lon": 11.251253,
@@ -468,6 +472,65 @@ MARQUES = [
      "adresse": "1-26-1 Ginza",
      "lat": 35.673904, "lon": 139.771881,
      "url": {"fr": "https://www.seikowatches.com/fr-fr", "en": "https://www.seikowatches.com/global-en"}},
+
+    # --- 23/12/2026, suite ---
+
+    # Stefano Gabbana a quitté la présidence le 01/01/2026 et réfléchit à vendre ses 40 % :
+    # à surveiller. Position du n° 10 estimée entre les n° 1 et 11 de la rue.
+    {"id": "dolcegabbana", "n": "Dolce & Gabbana", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "Domenico Dolce", 40], ["🇮🇹", "Stefano Gabbana", 40],
+                 ["🇮🇹", {"fr": "Alfonso et Dorotea Dolce", "en": "Alfonso and Dorotea Dolce"}, 20]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Carlo Goldoni 10",
+     "lat": 45.46913, "lon": 9.2095,
+     "url": {"fr": "https://www.dolcegabbana.com/fr-fr/", "en": "https://www.dolcegabbana.com/"}},
+
+    {"id": "yvessaintlaurent", "n": "Yves Saint Laurent", "cat": "luxe", "d": "🇫🇷",
+     "proprio": KERING,
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "37-39 rue de Bellechasse",
+     "lat": 48.85698, "lon": 2.321723,
+     "url": {"fr": "https://www.ysl.com/fr-fr", "en": "https://www.ysl.com/"}},
+
+    {"id": "givenchy", "n": "Givenchy", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "3 avenue George V",
+     "lat": 48.865383, "lon": 2.301139,
+     "url": {"fr": "https://www.givenchy.com/fr/fr/homepage", "en": "https://www.givenchy.com/"}},
+
+    {"id": "patekphilippe", "n": "Patek Philippe", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "famille Stern", "en": "Stern family"}]],
+     "iso": "CHE", "v": {"fr": "Plan-les-Ouates, près de Genève", "en": "Plan-les-Ouates, near Geneva"},
+     "adresse": "Chemin du Pont-du-Centenaire 141",
+     "lat": 46.167267, "lon": 6.112856,
+     "url": {"fr": "https://www.patek.com/fr/accueil", "en": "https://www.patek.com/en/home"}},
+
+    # L'Oréal : 10 % depuis février 2025. Puig avait eu 10 %, rachetés depuis.
+    {"id": "jacquemus", "n": "Jacquemus", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Simon Porte Jacquemus", {"fr": "majorité", "en": "majority"}],
+                 ["🇫🇷", "L'Oréal", 10]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "64 rue de Lisbonne",
+     "lat": 48.877469, "lon": 2.307439,
+     "url": {"fr": "https://www.jacquemus.com/fr", "en": "https://www.jacquemus.com/"}},
+
+    {"id": "chloe", "n": "Chloé", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "5-7 avenue Percier",
+     "lat": 48.874272, "lon": 2.314255,
+     "url": {"fr": "https://www.chloe.com/fr", "en": "https://www.chloe.com/"}},
+
+    # Ligne du groupe Armani, posée sur les bureaux de la Via Bergognone (premier siège
+    # cité par le groupe). Même mise à jour qu'Armani à prévoir début 2027.
+    {"id": "emporioarmani", "n": "Emporio Armani", "cat": "premium", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "groupe Armani", "en": "Armani Group"}],
+                 ["🇮🇹", {"fr": "fondation Giorgio Armani", "en": "Giorgio Armani Foundation"}]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Bergognone 59",
+     "lat": 45.451741, "lon": 9.165335,
+     "url": {"fr": "https://www.armani.com/fr-fr/emporio-armani/", "en": "https://www.armani.com/en-us/emporio-armani/"}},
 ]
 
 

@@ -270,16 +270,23 @@
       if (ville) ville.push(m); else villes.push([m]);
     });
     villes.forEach(function (ville) {
-      var colonnes = Math.ceil(Math.sqrt(ville.length / 3));
+      /* Paris (plus de 9 marques) : trois colonnes, un peu vers la gauche, pour ne
+         cacher ni Londres ni Milan. */
+      var grande = ville.length > 9;
+      /* Paris un peu plus bas (Londres), Milan un peu plus haut (Florence). */
+      var milan = ville.some(function (m) { return m.id === "armani"; });
+      var hauteur = grande ? 20 : milan ? -24 : 0;
+      var colonnes = grande ? 3 : Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
       ville.forEach(function (m, i) {
         decalages[m.id] = [
-          ((i % colonnes) - (colonnes - 1) / 2) * 82,
-          (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37];
+          ((i % colonnes) - (colonnes - 1) / 2) * 82 - (grande ? 50 : 0),
+          (Math.floor(i / colonnes) - (lignes - 1) / 2) * 37 + hauteur];
       });
     });
-    /* Genève : sans ce petit décalage, Rolex est caché par les logos de Milan. */
+    /* Genève : sans ce petit décalage, ces logos sont cachés par ceux de Milan. */
     if (decalages.rolex) decalages.rolex = [-50, 27];
+    if (decalages.patekphilippe) decalages.patekphilippe = [-50, 66];
   }
 
   var TAILLES = [[0.5, 0.55], [4, 0.75], [8, 1]];   /* zoom, taille du logo */
@@ -445,11 +452,14 @@
      part (ou une précision, « minorité ») ouvre un nouveau propriétaire,
      précédé de « et » ; sans part, c'est le propriétaire du précédent. */
   function proprietaires(m) {
+    /* Chacun a sa part : « 40 % A, 40 % B et 20 % C ». */
+    var tousAvecPart = m.proprio.every(function (p) { return p[2]; });
+    var dernier = m.proprio.length - 1;
     return m.proprio.map(function (p, i) {
       var part = !p[2] ? "" : typeof p[2] === "number"
         ? p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ")
         : traduit(p[2]) + " ";
-      var avant = i === 0 ? "" : p[2] ? " " + t("hotels_et") + " " : ", ";
+      var avant = i === 0 ? "" : p[2] && !(tousAvecPart && i < dernier) ? " " + t("hotels_et") + " " : ", ";
       return avant + echapper(part) + drapeau(p[0]) + echapper(traduit(p[1]));
     }).join("");
   }
