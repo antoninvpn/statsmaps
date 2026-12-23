@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇩🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
@@ -278,7 +278,8 @@
       /* Paris un peu plus bas (Londres), Milan un peu plus haut (Florence). */
       var milan = ville.some(function (m) { return m.id === "armani"; });
       var hauteur = grande ? 20 : milan ? -24 :
-        ville[0].id === "boss" ? -20 : 0;   /* HUGO, sinon caché par Versace */
+        ville[0].id === "boss" ? -20 :     /* HUGO, sinon caché par Versace */
+        ville[0].id === "bershka" ? 18 : 0;  /* Barcelone, sous Patek Philippe */
       var colonnes = grande ? 3 : Math.ceil(Math.sqrt(ville.length / 3));
       var lignes = Math.ceil(ville.length / colonnes);
       var ensemble = ville.length > 1 && ville.every(function (m) {

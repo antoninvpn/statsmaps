@@ -543,6 +543,54 @@ MARQUES = [
      "adresse": "Via Bergognone 59",
      "lat": 45.451741, "lon": 9.165335,
      "url": {"fr": "https://www.armani.com/fr-fr/emporio-armani/", "en": "https://www.armani.com/en-us/emporio-armani/"}},
+
+    # --- 23/12/2026, suite ---
+
+    {"id": "shiseido", "n": "Shiseido", "cat": "beaute", "d": "🇯🇵",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "7-5-5 Ginza",
+     "lat": 35.669964, "lon": 139.761597,
+     "url": {"fr": "https://www.shiseido.fr/", "en": "https://www.shiseido.com/"}},
+
+    {"id": "shuuemura", "n": "Shu Uemura", "cat": "beaute", "d": "🇯🇵",
+     "proprio": [["🇫🇷", "L'Oréal"]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "Shinjuku Park Tower, 3-7-1 Nishi-Shinjuku",
+     "lat": 35.68668, "lon": 139.690826,
+     "url": {"fr": "https://fr.shuuemura.ca/", "en": "https://www.shuuemura-usa.com/"}},
+
+    {"id": "bershka", "n": "Bershka", "depuis": 1998, "cat": "economique", "d": "🇪🇸",
+     "proprio": [["🇪🇸", "Inditex"]],
+     "iso": "ESP", "v": {"fr": "Tordera, près de Barcelone", "en": "Tordera, near Barcelona"},
+     "adresse": "Polígono Inditex, Carretera Tordera-Palafolls",
+     "lat": 41.697175, "lon": 2.729858,
+     "url": {"fr": "https://www.bershka.com/fr/", "en": "https://www.bershka.com/"}},
+
+    {"id": "mango", "n": "Mango", "cat": "economique", "d": "🇪🇸",
+     "proprio": [["🇪🇸", {"fr": "famille Andic", "en": "Andic family"}, 95], ["🇪🇸", "Toni Ruiz", 5]],
+     "iso": "ESP", "v": {"fr": "Palau-solità i Plegamans, près de Barcelone", "en": "Palau-solità i Plegamans, near Barcelona"},
+     "adresse": "Carrer dels Mercaders 9-11",
+     "lat": 41.560184, "lon": 2.180167,
+     "url": {"fr": "https://shop.mango.com/fr/fr", "en": "https://shop.mango.com/"}},
+
+    # Antonin avait écrit « 1999?- » : lancée en 1994, rachetée par Inditex en 1999.
+    {"id": "stradivarius", "n": "Stradivarius", "depuis": 1994, "cat": "economique", "d": "🇪🇸",
+     "proprio": [["🇪🇸", "Inditex"]],
+     "iso": "ESP", "v": {"fr": "Cerdanyola del Vallès, près de Barcelone", "en": "Cerdanyola del Vallès, near Barcelona"},
+     "adresse": "Avinguda de la Ciència 26-36",
+     "lat": 41.490077, "lon": 2.111532,
+     "url": {"fr": "https://www.stradivarius.com/fr/", "en": "https://www.stradivarius.com/"}},
+
+    # Entreprise basée à Toronto, vêtements fabriqués à Kyiv. Pas d'adresse publique :
+    # point posé au centre de Toronto.
+    {"id": "saintjavelin", "n": "Saint Javelin", "cat": "pleinair", "d": "🇺🇦",
+     "proprio": [["🇨🇦", {"fr": "Christian Borys (fondateur)", "en": "Christian Borys (founder)"}]],
+     "iso": "CAN", "v": {"fr": "Toronto", "en": "Toronto"},
+     "adresse": "",
+     "lat": 43.6532, "lon": -79.3832,
+     "url": {"fr": "https://www.saintjavelin.com/", "en": "https://www.saintjavelin.com/"}},
 ]
 
 
