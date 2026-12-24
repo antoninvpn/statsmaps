@@ -150,5 +150,15 @@
    "waldorf-astoria-amsterdam",
    "waldorf-astoria-versailles-trianon-palace"
   ]
+ },
+ "slh": {
+  "source": "slh.com/discover-destinations (carte des membres, 749 hôtels, 24/12/2026) : membres déjà sur la carte, retrouvés par la position et le nom.",
+  "ids": [
+   "culloden-estate-and-spa",
+   "nobu-hotel-ibiza-bay",
+   "nobu-hotel-marbella",
+   "nobu-hotel-marrakech",
+   "nobu-hotel-warsaw"
+  ]
  }
 }
