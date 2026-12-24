@@ -1535,6 +1535,59 @@ MARQUES = [
      "adresse": "1413 3rd Street Promenade",
      "lat": 34.015491, "lon": -118.495752,
      "url": {"fr": "https://us.brandymelville.com/", "en": "https://us.brandymelville.com/"}},
+
+    {"id": "balmain", "n": "Balmain", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇶🇦", "Mayhoola"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "44 rue François Ier",
+     "lat": 48.868559, "lon": 2.304071,
+     "url": {"fr": "https://balmain.com/fr-fr", "en": "https://balmain.com/"}},
+
+    # Chez Artémis directement, pas chez Kering.
+    {"id": "courreges", "n": "Courrèges", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Artémis"], ["🇫🇷", "Financière Pinault"], ["🇫🇷", {"fr": "famille Pinault", "en": "Pinault family"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "40 rue François Ier",
+     "lat": 48.868335, "lon": 2.304429,
+     "url": {"fr": "https://www.courreges.com/fr", "en": "https://www.courreges.com/us"}},
+
+    # Foulards en soie. Adresse de contact professionnelle vue sur Moddity (2023) ; la boutique www.innangelo.com ne répondait plus le 24/12/2026.
+    {"id": "innangelo", "n": "Innangelo", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["", {"fr": "Inna Zobova et Bruno Aveillan (fondateurs)", "en": "Inna Zobova and Bruno Aveillan (founders)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "76 avenue des Champs-Élysées",
+     "lat": 48.87118, "lon": 2.304351,
+     "url": {"fr": "https://innangelo.com/", "en": "https://innangelo.com/"}},
+
+    # S'appelle Rabanne depuis 2023.
+    {"id": "rabanne", "n": "Rabanne (Paco Rabanne)", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "65-67 avenue des Champs-Élysées",
+     "lat": 48.870505, "lon": 2.304197,
+     "url": {"fr": "https://fashion.rabanne.com/", "en": "https://fashion.rabanne.com/"}},
+
+    {"id": "erborian", "n": "Erborian", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇱🇺", {"fr": "Groupe L'Occitane", "en": "L'Occitane Group"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "2 cour de l'Île Louviers (Morland)",
+     "lat": 48.84968, "lon": 2.362986,
+     "url": {"fr": "https://fr.erborian.com/", "en": "https://www.erborian.com/"}},
+
+    {"id": "larocheposay", "n": "La Roche-Posay", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "La Roche-Posay, près de Châtellerault", "en": "La Roche-Posay, near Châtellerault"},
+     "adresse": "avenue René Levayer",
+     "lat": 46.779516, "lon": 0.825676,
+     "url": {"fr": "https://www.laroche-posay.fr/", "en": "https://www.laroche-posay.us/"}},
+
+    # Même immeuble que SkinCeuticals.
+    {"id": "cerave", "n": "CeraVe", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "10 Hudson Yards",
+     "lat": 40.752686, "lon": -74.001546,
+     "url": {"fr": "https://www.cerave.fr/", "en": "https://www.cerave.com/"}},
 ]
 
 
