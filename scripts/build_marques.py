@@ -1505,6 +1505,44 @@ MARQUES = [
      "adresse": "60 bis avenue d'Iéna",
      "lat": 48.868466, "lon": 2.295979,
      "url": {"fr": "https://zadig-et-voltaire.com/eu/fr/", "en": "https://zadig-et-voltaire.com/eu/en/"}},
+
+    # Adresse de Coty donnée dans les conditions du site officiel.
+    {"id": "kylie", "n": "Kylie Cosmetics", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Coty", 51], ["🇺🇸", {"fr": "Kylie Jenner et sa famille", "en": "Kylie Jenner and her family"}, 49]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "350 5th Avenue (Empire State Building)",
+     "lat": 40.748442, "lon": -73.985659,
+     "url": {"fr": "https://kyliecosmetics.com/", "en": "https://kyliecosmetics.com/"}},
+
+    {"id": "zeeman", "n": "Zeeman", "cat": "economique", "d": "🇳🇱",
+     "proprio": [["🇳🇱", {"fr": "famille Zeeman", "en": "Zeeman family"}]],
+     "iso": "NLD", "v": {"fr": "Alphen-sur-le-Rhin, près de Leyde", "en": "Alphen aan den Rijn, near Leiden"},
+     "adresse": "De Schans 15",
+     "lat": 52.117262, "lon": 4.668534,
+     "url": {"fr": "https://www.zeeman.com/fr-fr", "en": "https://www.zeeman.com/"}},
+
+    {"id": "loccitane", "n": "L'Occitane en Provence", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇱🇺", {"fr": "Groupe L'Occitane", "en": "L'Occitane Group"}], ["🇦🇹", {"fr": "Reinold Geiger (majoritaire)", "en": "Reinold Geiger (majority)"}]],
+     "iso": "FRA", "v": {"fr": "Manosque", "en": "Manosque"},
+     "adresse": "Zone industrielle Saint-Maurice",
+     "lat": 43.800198, "lon": 5.815395,
+     "url": {"fr": "https://fr.loccitane.com/", "en": "https://www.loccitane.com/"}},
+
+    # Berceau et usine de la marque ; la société qui édite le site est à Manosque, chez L'Occitane.
+    {"id": "melvita", "n": "Melvita", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇱🇺", {"fr": "Groupe L'Occitane", "en": "L'Occitane Group"}]],
+     "iso": "FRA", "v": {"fr": "Lagorce, en Ardèche", "en": "Lagorce, Ardèche"},
+     "adresse": "La Fontaine du Cade",
+     "lat": 44.486323, "lon": 4.41432,
+     "url": {"fr": "https://fr.melvita.com/", "en": "https://www.melvita.com/"}},
+
+    # Adresse trouvée dans des annuaires seulement : la marque ne la publie pas. Née en Italie ; marque déposée par une société suisse.
+    {"id": "brandymelville", "n": "Brandy Melville", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["🇮🇹", {"fr": "famille Marsan", "en": "Marsan family"}]],
+     "iso": "USA", "v": {"fr": "Santa Monica, près de Los Angeles", "en": "Santa Monica, near Los Angeles"},
+     "adresse": "1413 3rd Street Promenade",
+     "lat": 34.015491, "lon": -118.495752,
+     "url": {"fr": "https://us.brandymelville.com/", "en": "https://us.brandymelville.com/"}},
 ]
 
 
