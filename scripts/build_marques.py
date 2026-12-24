@@ -1644,14 +1644,6 @@ MARQUES = [
      "lat": 48.906501, "lon": 2.33933,
      "url": {"fr": "https://www.celio.com/fr-fr", "en": "https://www.celio.com/fr-fr"}},
 
-    # Ligne femme de Celio lancée en mars 2026 (remplace Be Camaïeu) ; logo recomposé d'après l'affiche de lancement.
-    {"id": "celiowomen", "n": "Celio Women", "cat": "economique", "d": "🇫🇷",
-     "proprio": [["🇫🇷", {"fr": "famille Grosman", "en": "Grosman family"}]],
-     "iso": "FRA", "v": {"fr": "Saint-Ouen-sur-Seine, près de Paris", "en": "Saint-Ouen-sur-Seine, near Paris"},
-     "adresse": "21 rue Blanqui",
-     "lat": 48.906501, "lon": 2.33933,
-     "url": {"fr": "https://www.celio.com/fr-fr/femme", "en": "https://www.celio.com/fr-fr/femme"}},
-
     {"id": "jules", "n": "Jules", "cat": "economique", "d": "🇫🇷",
      "proprio": [["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
      "iso": "FRA", "v": {"fr": "Roubaix, près de Lille", "en": "Roubaix, near Lille"},
