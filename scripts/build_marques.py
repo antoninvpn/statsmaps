@@ -1628,6 +1628,68 @@ MARQUES = [
      "adresse": "2008 Park Place",
      "lat": 33.904291, "lon": -118.388335,
      "url": {"fr": "https://www.hauslabs.com/", "en": "https://www.hauslabs.com/"}},
+
+    # Sisley Paris (cosmétiques), pas la marque de vêtements de Benetton.
+    {"id": "sisley", "n": "Sisley", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille d'Ornano", "en": "d'Ornano family"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "3 avenue de Friedland",
+     "lat": 48.874574, "lon": 2.304352,
+     "url": {"fr": "https://www.sisley-paris.com/fr-FR/", "en": "https://www.sisley-paris.com/en-US/"}},
+
+    {"id": "celio", "n": "Celio", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Grosman", "en": "Grosman family"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Ouen-sur-Seine, près de Paris", "en": "Saint-Ouen-sur-Seine, near Paris"},
+     "adresse": "21 rue Blanqui",
+     "lat": 48.906501, "lon": 2.33933,
+     "url": {"fr": "https://www.celio.com/fr-fr", "en": "https://www.celio.com/fr-fr"}},
+
+    # Ligne femme de Celio lancée en mars 2026 (remplace Be Camaïeu) ; logo recomposé d'après l'affiche de lancement.
+    {"id": "celiowomen", "n": "Celio Women", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Grosman", "en": "Grosman family"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Ouen-sur-Seine, près de Paris", "en": "Saint-Ouen-sur-Seine, near Paris"},
+     "adresse": "21 rue Blanqui",
+     "lat": 48.906501, "lon": 2.33933,
+     "url": {"fr": "https://www.celio.com/fr-fr/femme", "en": "https://www.celio.com/fr-fr/femme"}},
+
+    {"id": "jules", "n": "Jules", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
+     "iso": "FRA", "v": {"fr": "Roubaix, près de Lille", "en": "Roubaix, near Lille"},
+     "adresse": "152 avenue Alfred Motte",
+     "lat": 50.6733, "lon": 3.193168,
+     "url": {"fr": "https://www.jules.com/fr-fr/", "en": "https://www.jules.com/fr-fr/"}},
+
+    # Position estimée d'après les numéros voisins de la rue.
+    {"id": "rowie", "n": "Rowie", "cat": "premium", "d": "🇦🇺",
+     "proprio": [["🇦🇺", "Rowie Moore"]],
+     "iso": "AUS", "v": {"fr": "Byron Bay", "en": "Byron Bay"},
+     "adresse": "Unit 2, 18 Banksia Drive",
+     "lat": -28.6345, "lon": 153.5862,
+     "url": {"fr": "https://www.rowiethelabel.com/", "en": "https://www.rowiethelabel.com/"}},
+
+    # Lunettes de soleil ; parts non publiées.
+    {"id": "velvetcanyon", "n": "Velvet Canyon", "cat": "premium", "d": "🇦🇺",
+     "proprio": [["🇦🇺", {"fr": "Bec Nolan, Cass Moase et Ali Mitton (fondatrices)", "en": "Bec Nolan, Cass Moase and Ali Mitton (founders)"}]],
+     "iso": "AUS", "v": {"fr": "Melbourne", "en": "Melbourne"},
+     "adresse": "Suite 314, 91-95 Murphy Street, Richmond",
+     "lat": -37.818112, "lon": 145.011858,
+     "url": {"fr": "https://velvetcanyon.com/", "en": "https://velvetcanyon.com/"}},
+
+    # Adresse des conditions du site (ABG Juicy Couture LLC) ; Wikipédia place encore la marque à Los Angeles.
+    {"id": "juicycouture", "n": "Juicy Couture", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "1411 Broadway",
+     "lat": 40.754211, "lon": -73.987565,
+     "url": {"fr": "https://juicycouture.com/", "en": "https://juicycouture.com/"}},
+
+    # Adresse vue dans des annuaires ; position estimée d'après les numéros voisins.
+    {"id": "rossiboots", "n": "Rossi Boots", "cat": "pleinair", "d": "🇦🇺",
+     "proprio": [["🇦🇺", "S. Kidman & Co"], ["🇦🇺", "Hancock Prospecting (Gina Rinehart)"]],
+     "iso": "AUS", "v": {"fr": "Kilburn, près d'Adélaïde", "en": "Kilburn, near Adelaide"},
+     "adresse": "492 Churchill Road",
+     "lat": -34.8547, "lon": 138.5827,
+     "url": {"fr": "https://rossiboots.com.au/", "en": "https://rossiboots.com.au/"}},
 ]
 
 
