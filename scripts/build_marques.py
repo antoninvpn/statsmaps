@@ -1383,6 +1383,43 @@ MARQUES = [
      "adresse": "48 rue Cambon",
      "lat": 48.868962, "lon": 2.328356,
      "url": {"fr": "https://www.darphin.fr/", "en": "https://www.darphin.com/"}},
+
+    # Siège déménagé d'Elstree à Londres le 18/12/2026.
+    {"id": "medik8", "n": "Medik8", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇫🇷", {"fr": "L'Oréal Groupe (majoritaire)", "en": "L'Oréal Groupe (majority)"}], ["🇬🇧", "Inflexion"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "Hay's Galleria, 1 Hays Lane",
+     "lat": 51.505667, "lon": -0.083359,
+     "url": {"fr": "https://fr.medik8.com/", "en": "https://www.medik8.com/"}},
+
+    {"id": "skinrocks", "n": "Skin Rocks", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Caroline Hirons (majoritaire)", "en": "Caroline Hirons (majority)"}], ["🇬🇧", "Redrice Ventures"], ["🇬🇧", "JamJar Investments"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "5 St Mary Abbots Place",
+     "lat": 51.497156, "lon": -0.203074,
+     "url": {"fr": "https://skinrocks.com/", "en": "https://skinrocks.com/"}},
+
+    # Vente à PAI Partners (France) annoncée le 04/11/2026, à conclure début 2027 : propriétaire à changer alors.
+    {"id": "elemis", "n": "Elemis", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇱🇺", {"fr": "Groupe L'Occitane", "en": "L'Occitane Group"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "1 Baker Street",
+     "lat": 51.516437, "lon": -0.155141,
+     "url": {"fr": "https://elemis.com/fr", "en": "https://elemis.com/uk"}},
+
+    {"id": "kiko", "n": "Kiko Milano", "cat": "beaute", "d": "🇮🇹",
+     "proprio": [["🇺🇸", {"fr": "L Catterton (majoritaire)", "en": "L Catterton (majority)"}], ["🇮🇹", {"fr": "famille Percassi", "en": "Percassi family"}]],
+     "iso": "ITA", "v": {"fr": "Bergame, près de Milan", "en": "Bergamo, near Milan"},
+     "adresse": "Via Giorgio e Guido Paglia 1/D",
+     "lat": 45.692675, "lon": 9.667437,
+     "url": {"fr": "https://www.kikocosmetics.com/fr-fr/", "en": "https://www.kikocosmetics.com/en-gb/"}},
+
+    {"id": "penhaligons", "n": "Penhaligon's", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "6 Dryden Street",
+     "lat": 51.514723, "lon": -0.122756,
+     "url": {"fr": "https://www.penhaligons.com/fr/fr", "en": "https://www.penhaligons.com/uk/en"}},
 ]
 
 
