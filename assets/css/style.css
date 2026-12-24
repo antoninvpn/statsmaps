@@ -278,7 +278,7 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 0.5em; letter-spacing: -0.015em; }
   margin-bottom: 32px;
 }
 
-/* Le logo et « StatsMaps » en tête de l'accueil, centrés. Le nom est écrit
+/* Le logo et, juste en dessous, « StatsMaps », centrés en tête de l'accueil. Le nom est écrit
    en Fraunces, une police à empattements libre (licence SIL OFL), hébergée
    ici même comme Inter (choix d'Antonin du 21 novembre 2026). Seul ce titre
    l'utilise : le reste du site reste en Inter. */
@@ -294,9 +294,9 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 0.5em; letter-spacing: -0.015em; }
   font-weight: 600;
   letter-spacing: -0.01em;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 16px;
+  gap: 10px;
 }
 .accueil__marque img {
   width: clamp(44px, 7vw, 60px);
