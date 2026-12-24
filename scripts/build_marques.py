@@ -1588,6 +1588,46 @@ MARQUES = [
      "adresse": "10 Hudson Yards",
      "lat": 40.752686, "lon": -74.001546,
      "url": {"fr": "https://www.cerave.fr/", "en": "https://www.cerave.com/"}},
+
+    # Cotée à New York ; propriétaire de Rhode.
+    {"id": "elf", "n": "e.l.f. Beauty", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire", "en": "publicly listed, no majority shareholder"}]],
+     "iso": "USA", "v": {"fr": "Oakland, près de San Francisco", "en": "Oakland, near San Francisco"},
+     "adresse": "601 12th Street",
+     "lat": 37.804287, "lon": -122.276373,
+     "url": {"fr": "https://www.elfcosmetics.com/", "en": "https://www.elfcosmetics.com/"}},
+
+    # Huda Kattan a racheté la part du fonds TSG en juin 2025 : 100 % à elle.
+    {"id": "hudabeauty", "n": "Huda Beauty", "cat": "beaute", "d": "🇦🇪",
+     "proprio": [["🇺🇸", "Huda Kattan"]],
+     "iso": "ARE", "v": {"fr": "Dubaï", "en": "Dubai"},
+     "adresse": "JBC 3, Cluster Y, Jumeirah Lakes Towers",
+     "lat": 25.078085, "lon": 55.153909,
+     "url": {"fr": "https://hudabeauty.com/", "en": "https://hudabeauty.com/"}},
+
+    # Siège déplacé de Montpellier à Paris le 29/07/2026 (registre) ; les mentions légales du site disent encore Montpellier.
+    {"id": "forme", "n": "For.me", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Fabian Cayuela-Ruiz"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "23 rue Clapeyron",
+     "lat": 48.882256, "lon": 2.323488,
+     "url": {"fr": "https://for-me.fr/", "en": "https://for-me.fr/"}},
+
+    # Adresse postale donnée par le site, chez son cabinet de gestion ; pas de bureaux publiés.
+    {"id": "rembeauty", "n": "r.e.m. beauty", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Ariana Grande"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "1880 Century Park East",
+     "lat": 34.061911, "lon": -118.414154,
+     "url": {"fr": "https://rembeauty.com/", "en": "https://rembeauty.com/"}},
+
+    # Adresse vue dans des registres d'importation ; parts non publiées.
+    {"id": "hauslabs", "n": "Haus Labs", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Lady Gaga"], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "2008 Park Place",
+     "lat": 33.904291, "lon": -118.388335,
+     "url": {"fr": "https://www.hauslabs.com/", "en": "https://www.hauslabs.com/"}},
 ]
 
 
