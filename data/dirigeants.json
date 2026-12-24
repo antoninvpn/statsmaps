@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-23",
+"maj": "2026-12-24",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -3344,9 +3344,15 @@
 "g": "h",
 "ne": "1984-01-08",
 "photo": {
-"auteur": "Unknown author Unknown author",
-"licence": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong_Un.jpg"
+"auteur": "Cheongwadae / Blue House",
+"licence": "KOGL Type 1",
+"page": "https://commons.wikimedia.org/wiki/File:Kim_Jong_Un_with_Honor_Guard_portrait.jpg",
+"visage": [
+0.502,
+0.29,
+0.305,
+0.243
+]
 },
 "q": "Q56226",
 "titre": {
