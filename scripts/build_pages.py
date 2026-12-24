@@ -955,7 +955,7 @@ MODELE_VIGNETTES = """<!DOCTYPE html>
 
 {entete}
   <main class="accueil">
-{tete}
+{tete}{recherche}
 
     <div class="vignettes">
 {vignettes}
@@ -964,9 +964,62 @@ MODELE_VIGNETTES = """<!DOCTYPE html>
 
 {pied}
   <script src="{base}assets/js/barre.js"></script>
-</body>
+{script_recherche}</body>
 </html>
 """
+
+# LA BARRE DE RECHERCHE DE L'ACCUEIL (demande d'Antonin du 24 décembre 2026)
+# Des mots que l'on peut taper sans qu'ils soient dans le nom de la carte. Le
+# nom de la rubrique, la phrase et la description de la carte sont cherchés
+# aussi : inutile de les répéter ici (« Zara » est déjà dans la description
+# des marques). Une nouvelle carte est trouvée même sans ligne ci-dessous.
+MOTS_RECHERCHE = {
+    "fr": {
+        "pib-nominal": "produit intérieur brut richesse économie nominal dollars FMI",
+        "pib-ppa": "PPA produit intérieur brut richesse coût de la vie FMI",
+        "pib-par-habitant": "produit intérieur brut richesse niveau de vie nominal FMI",
+        "pib-par-habitant-ppa": "PPA produit intérieur brut richesse niveau de vie coût FMI",
+        "croissance": "récession économie FMI",
+        "inflation": "hausse des prix coût de la vie FMI",
+        "dette-publique": "endettement État déficit emprunt FMI",
+        "millionnaires": "riches fortune argent milliardaires UBS",
+        "population": "habitants démographie nombre de personnes gens",
+        "metro": "métropolitain transports stations lignes train souterrain RATP subway",
+        "autoroutes": "routes péage voiture conduire",
+        "hotels": "hébergement dormir réserver chambre luxe palace vacances",
+        "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
+        "marques": "magasins boutiques vêtements mode luxe beauté cosmétiques chaussures montres bijoux siège propriétaire",
+        "entreprises": "bourse actions sociétés sièges capitalisation",
+        "dirigeants": "présidents premiers ministres rois chefs d'État gouvernement politique",
+        "dirigeants-regions": "gouverneurs provinces États présidents de région Inde Canada Australie États-Unis France",
+        "avions-de-combat": "armée chasseurs Rafale F-35 F-16 militaire aviation défense guerre",
+    },
+    "en": {
+        "pib-nominal": "gross domestic product wealth economy nominal dollars IMF",
+        "pib-ppa": "PPP gross domestic product wealth cost of living IMF",
+        "pib-par-habitant": "gross domestic product wealth standard of living nominal IMF",
+        "pib-par-habitant-ppa": "PPP gross domestic product wealth standard cost of living IMF",
+        "croissance": "recession economy IMF",
+        "inflation": "rising prices cost of living IMF",
+        "dette-publique": "government national debt deficit borrowing IMF",
+        "millionnaires": "rich wealth money fortune billionaires UBS",
+        "population": "inhabitants people demographics",
+        "metro": "subway underground tube transit stations lines train",
+        "autoroutes": "highways freeways roads toll car driving",
+        "hotels": "accommodation stay book room luxury palace holiday",
+        "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
+        "marques": "shops stores clothing fashion luxury beauty cosmetics shoes watches jewellery headquarters owner",
+        "entreprises": "stock exchange market shares corporations headquarters capitalisation",
+        "dirigeants": "presidents prime ministers kings heads of state government politics",
+        "dirigeants-regions": "governors provinces states India Canada Australia United States France",
+        "avions-de-combat": "army fighters jets Rafale F-35 F-16 military air force defence war planes",
+    },
+}
+
+TEXTES_RECHERCHE = {
+    "fr": ("Rechercher une carte…", "Rechercher une carte", "Aucune carte trouvée"),
+    "en": ("Search for a map…", "Search for a map", "No map found"),
+}
 
 # Le mot « accueil » dans chaque langue, pour les boutons de la page 404.
 ACCUEIL_MOT = {"fr": "Accueil", "en": "Home"}
@@ -1305,6 +1358,37 @@ def nom_dans_la_liste(langue, id_carte, champ="nav"):
     return nom
 
 
+def barre_de_recherche(langue):
+    """La barre de recherche de l'accueil, avec toutes les cartes du site déjà
+    écrites dedans (cachées) : assets/js/recherche.js montre les bonnes."""
+    invite, nom, rien = TEXTES_RECHERCHE[langue["code"]]
+    lignes = []
+    for id_carte, *_ in CARTES:
+        if not carte_dans(id_carte, langue["code"]):
+            continue
+        carte = langue["cartes"][id_carte]
+        rubrique = langue["categories"][CATEGORIE_DE[id_carte]]["nom"]
+        mots = " ".join([rubrique, MOTS_RECHERCHE[langue["code"]].get(id_carte, ""),
+                         carte["texte"], carte.get("description", "")])
+        lignes.append(
+            '        <li role="presentation" data-mots="%s"><a id="carte-%s" role="option" href="%s/">'
+            '<span class="recherche__nom">%s</span>'
+            '<span class="recherche__rubrique">%s</span></a></li>'
+            % (echapper(mots), id_carte, carte["slug"], echapper(carte["nom"]), echapper(rubrique)))
+    return """
+    <div class="recherche" id="recherche-cartes" role="search" hidden>
+      <svg class="recherche__loupe" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="m17 17-4-4m2-4.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" placeholder="%s" aria-label="%s" role="combobox"
+             aria-expanded="false" aria-controls="recherche-resultats" aria-autocomplete="list"
+             autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+      <ul class="recherche__resultats" id="recherche-resultats" role="listbox" aria-label="%s" hidden>
+%s
+      </ul>
+      <p class="recherche__resultats recherche__vide" role="status" hidden>%s</p>
+    </div>
+""" % (invite, nom, nom, "\n".join(lignes), rien)
+
+
 def page_accueil(langue):
     """L'accueil : les CATÉGORIES, et non les cartes. Chaque vignette annonce
     ce qu'elle contient, pour qu'on sache où l'on va avant de cliquer."""
@@ -1338,6 +1422,9 @@ def page_accueil(langue):
         tete=('    <h1 class="accueil__titre accueil__marque">'
               '<img src="%sfavicon.svg" alt="StatsMaps" width="150" height="150"></h1>\n'
               % remonter(profondeur(langue))),
+        recherche=barre_de_recherche(langue),
+        script_recherche='  <script src="%sassets/js/recherche.js"></script>\n'
+                         % remonter(profondeur(langue)),
         vignettes="\n".join(vignettes),
         # Pas de ligne de bas de page, ni ici ni sur les pages de rubrique
         # (demande d'Antonin du 20 novembre 2026). Les sources restent écrites
@@ -1378,6 +1465,8 @@ def page_categorie(langue, id_categorie):
         tete='    <h1 class="accueil__titre">%s</h1>\n' % (
             echapper(categorie["nom"])
             + ("\u00a0:" if langue["hreflang"].startswith("fr") else ":")),
+        recherche="",  # la barre de recherche est sur l'accueil seulement
+        script_recherche="",
         vignettes="\n".join(vignettes),
         pied="",
     )
