@@ -1332,11 +1332,11 @@ def page_accueil(langue):
         alternates=alternates(ACCUEIL),
         base=remonter(profondeur(langue)),
         entete=entete(langue),
-        # Sur l'accueil, le logo (le même dessin que l'icône de l'onglet) et
-        # le nom du site, au-dessus des rubriques (demande d'Antonin du
-        # 21 novembre 2026). Pas de phrase d'introduction.
+        # Sur l'accueil, le logo (le même dessin que l'icône de l'onglet),
+        # au-dessus des rubriques. « StatsMaps » est écrit dans le logo : il
+        # n'est donc pas répété dessous (choix d'Antonin du 24 décembre 2026).
         tete=('    <h1 class="accueil__titre accueil__marque">'
-              '<img src="%sfavicon.svg" alt="" width="56" height="56">StatsMaps</h1>\n'
+              '<img src="%sfavicon.svg" alt="StatsMaps" width="150" height="150"></h1>\n'
               % remonter(profondeur(langue))),
         vignettes="\n".join(vignettes),
         # Pas de ligne de bas de page, ni ici ni sur les pages de rubrique
@@ -1440,7 +1440,7 @@ def page_404(modele):
 # chercher la nouvelle version. Si le fichier ne change pas, l'adresse reste
 # la même et le navigateur peut continuer à se servir de sa copie.
 _EMPREINTES = {}
-_ADRESSE_FICHIER = re.compile(r'(assets/(?:css|js)/[\w.-]+\.(?:css|js))"')
+_ADRESSE_FICHIER = re.compile(r'(assets/(?:css|js)/[\w.-]+\.(?:css|js)|favicon\.svg)"')
 
 
 def empreinte(chemin_relatif):
