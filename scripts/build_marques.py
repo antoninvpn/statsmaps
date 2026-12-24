@@ -1310,6 +1310,79 @@ MARQUES = [
      "adresse": "Via Giulia Maramotti Fontanesi 4",
      "lat": 44.731034, "lon": 10.637391,
      "url": {"fr": "https://www.maxmara.com/", "en": "https://www.maxmara.com/"}},
+
+    # Cotée à Londres ; bail du siège à échéance fin 2026, déménagement possible.
+    {"id": "drmartens", "n": "Dr. Martens", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Permira", 38.2]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "28 Jamestown Road",
+     "lat": 51.540185, "lon": -0.147422,
+     "url": {"fr": "https://www.drmartens.com/fr/fr/", "en": "https://www.drmartens.com/uk/en_gb/"}},
+
+    {"id": "solovair", "n": "Solovair", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "NPS Shoes"], ["🇬🇧", {"fr": "famille Tilley", "en": "Tilley family"}]],
+     "iso": "GBR", "v": {"fr": "Wollaston, près de Northampton", "en": "Wollaston, near Northampton"},
+     "adresse": "17 South Street",
+     "lat": 52.256063, "lon": -0.669767,
+     "url": {"fr": "https://nps-solovair.com/", "en": "https://nps-solovair.com/"}},
+
+    {"id": "jcrew", "n": "J.Crew", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Anchorage Capital Group (majoritaire)", "en": "Anchorage Capital Group (majority)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "225 Liberty Street",
+     "lat": 40.712272, "lon": -74.015436,
+     "url": {"fr": "https://www.jcrew.com/", "en": "https://www.jcrew.com/"}},
+
+    # 51,2 % de SMCP mis en vente fin 2025 : acheteur non trouvé en décembre 2026.
+    {"id": "sandro", "n": "Sandro", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "SMCP"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "150 boulevard Haussmann",
+     "lat": 48.875312, "lon": 2.311888,
+     "url": {"fr": "https://fr.sandro-paris.com/", "en": "https://us.sandro-paris.com/"}},
+
+    {"id": "sanjo", "n": "Sanjo", "cat": "sport", "d": "🇵🇹",
+     "proprio": [["🇵🇹", "M2Bewear"], ["🇵🇹", {"fr": "Carlos Palhares (majoritaire)", "en": "Carlos Palhares (majority)"}]],
+     "iso": "PRT", "v": {"fr": "Braga", "en": "Braga"},
+     "adresse": "Rua 5 de Outubro 484",
+     "lat": 41.559186, "lon": -8.450072,
+     "url": {"fr": "https://sanjo.pt/", "en": "https://sanjo.pt/en"}},
+
+    {"id": "rouje", "n": "Rouje", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Jeanne Damas"], ["", {"fr": "autres actionnaires", "en": "other shareholders"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "11 bis rue Bachaumont",
+     "lat": 48.865975, "lon": 2.345572,
+     "url": {"fr": "https://www.rouje.com/", "en": "https://www.rouje.com/en"}},
+
+    {"id": "sezane", "n": "Sézane", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Morgane Sézalory (première actionnaire)", "en": "Morgane Sézalory (largest shareholder)"}], ["🇺🇸", "General Atlantic"], ["🇫🇷", {"fr": "Téthys Invest (famille Bettencourt Meyers)", "en": "Téthys Invest (Bettencourt Meyers family)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "115 rue du Bac",
+     "lat": 48.852164, "lon": 2.323717,
+     "url": {"fr": "https://www.sezane.com/fr-fr", "en": "https://www.sezane.com/en-en"}},
+
+    {"id": "newbalance", "n": "New Balance", "cat": "sport", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Jim Davis et sa famille", "en": "Jim Davis and family"}]],
+     "iso": "USA", "v": {"fr": "Boston", "en": "Boston"},
+     "adresse": "100 Guest Street",
+     "lat": 42.357222, "lon": -71.142383,
+     "url": {"fr": "https://www.newbalance.fr/", "en": "https://www.newbalance.com/"}},
+
+    # Fabrique des parfums et des arômes pour d'autres marques ; cotée en Suisse.
+    {"id": "givaudan", "n": "Givaudan", "cat": "beaute", "d": "🇨🇭",
+     "proprio": [["🇺🇸", {"fr": "Bill Gates (premier actionnaire)", "en": "Bill Gates (largest shareholder)"}, 12]],
+     "iso": "CHE", "v": {"fr": "Vernier, près de Genève", "en": "Vernier, near Geneva"},
+     "adresse": "Chemin de la Parfumerie 5",
+     "lat": 46.206564, "lon": 6.078627,
+     "url": {"fr": "https://www.givaudan.com/", "en": "https://www.givaudan.com/"}},
+
+    {"id": "darphin", "n": "Darphin", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "48 rue Cambon",
+     "lat": 48.868962, "lon": 2.328356,
+     "url": {"fr": "https://www.darphin.fr/", "en": "https://www.darphin.com/"}},
 ]
 
 

@@ -28,7 +28,7 @@
 
   /* L'ordre des pays dans la liste des marques : celui de la carte des hôtels,
      avec en plus l'Irlande et la Norvège. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇳🇱", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇳🇱", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇵🇹", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇧🇷"];
 
   var corps = document.body;
   var langue = corps.getAttribute("data-langue") || "fr";
