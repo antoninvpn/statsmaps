@@ -1369,14 +1369,6 @@ MARQUES = [
      "lat": 42.357222, "lon": -71.142383,
      "url": {"fr": "https://www.newbalance.fr/", "en": "https://www.newbalance.com/"}},
 
-    # Fabrique des parfums et des arômes pour d'autres marques ; cotée en Suisse.
-    {"id": "givaudan", "n": "Givaudan", "cat": "beaute", "d": "🇨🇭",
-     "proprio": [["🇺🇸", {"fr": "Bill Gates (premier actionnaire)", "en": "Bill Gates (largest shareholder)"}, 12]],
-     "iso": "CHE", "v": {"fr": "Vernier, près de Genève", "en": "Vernier, near Geneva"},
-     "adresse": "Chemin de la Parfumerie 5",
-     "lat": 46.206564, "lon": 6.078627,
-     "url": {"fr": "https://www.givaudan.com/", "en": "https://www.givaudan.com/"}},
-
     {"id": "darphin", "n": "Darphin", "cat": "beaute", "d": "🇫🇷",
      "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
      "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
