@@ -1734,6 +1734,45 @@ MARQUES = [
      "adresse": "Piazza San Babila 3",
      "lat": 45.466523, "lon": 9.197161,
      "url": {"fr": "https://www.robertocavalli.com/", "en": "https://www.robertocavalli.com/"}},
+
+    # Rachetée en juin 2025 ; revendue depuis juillet 2026 dans les magasins Vib's.
+    {"id": "jennyfer", "n": "Jennyfer", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Groupe Beaumanoir", "en": "Beaumanoir Group"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Malo", "en": "Saint-Malo"},
+     "adresse": "10 impasse du Grand Jardin",
+     "lat": 48.627735, "lon": -1.98763,
+     "url": {"fr": "https://www.jennyfer.com/", "en": "https://www.jennyfer.com/"}},
+
+    # Née à Marseille, liquidée en mars 2025 ; propriétaire et adresse d'après kaporal.fr.
+    {"id": "kaporal", "n": "Kaporal", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Distribrands Corp"]],
+     "iso": "FRA", "v": {"fr": "Villeurbanne, près de Lyon", "en": "Villeurbanne, near Lyon"},
+     "adresse": "92 rue Louis Becker",
+     "lat": 45.765195, "lon": 4.871869,
+     "url": {"fr": "https://kaporal.fr/", "en": "https://kaporal.fr/"}},
+
+    # La société MBSC est enregistrée 116 avenue des Champs-Élysées ; le siège de la marque est resté dans le Maine-et-Loire.
+    {"id": "ikks", "n": "IKKS", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Michaël Benabou et Santiago Cucci (MBSC)", "en": "Michaël Benabou and Santiago Cucci (MBSC)"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Macaire-en-Mauges, près de Cholet", "en": "Saint-Macaire-en-Mauges, near Cholet"},
+     "adresse": "94 rue Choletaise",
+     "lat": 47.120317, "lon": -0.980322,
+     "url": {"fr": "https://www.ikks.com/", "en": "https://www.ikks.com/"}},
+
+    # Vendue par MF Brands (Lacoste) en avril 2025.
+    {"id": "thekooples", "n": "The Kooples", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Verdoso"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "9 rue Christophe Colomb",
+     "lat": 48.869755, "lon": 2.299444,
+     "url": {"fr": "https://www.thekooples.com/fr/fr/", "en": "https://www.thekooples.com/fr/fr/"}},
+
+    {"id": "calzedonia", "n": "Calzedonia", "cat": "economique", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "Oniverse"], ["🇮🇹", "Sandro Veronesi"]],
+     "iso": "ITA", "v": {"fr": "Dossobuono, près de Vérone", "en": "Dossobuono, near Verona"},
+     "adresse": "Via Monte Baldo 20",
+     "lat": 45.394534, "lon": 10.900561,
+     "url": {"fr": "https://www.calzedonia.com/fr/", "en": "https://www.calzedonia.com/"}},
 ]
 
 
