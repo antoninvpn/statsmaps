@@ -1459,6 +1459,52 @@ MARQUES = [
      "adresse": "100 Minxin Road, Shangcheng",
      "lat": 30.254365, "lon": 120.214423,
      "url": {"fr": "https://www.maogepingbeauty.com/", "en": "https://www.maogepingbeauty.com/"}},
+
+    # Cotée à Hong Kong ; part au 31/03/2026 (rapport annuel). Usine et siège historique à Changshu.
+    {"id": "bosideng", "n": "Bosideng", "cat": "pleinair", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "famille Gao", "en": "Gao family"}, 60.1]],
+     "iso": "CHN", "v": {"fr": "Shanghai", "en": "Shanghai"},
+     "adresse": "18 Zhengfu Road, Yangpu",
+     "lat": 31.311471, "lon": 121.513437,
+     "url": {"fr": "https://www.bosideng.com/en", "en": "https://www.bosideng.com/en"}},
+
+    # Deux entreprises depuis fin 2023 : Antonelle en France, Magi (Rob Cromb) en Australie.
+    {"id": "kookai", "n": "Kookaï", "depuis": 1983, "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Antonelle – Un jour ailleurs (France)", "en": "Antonelle – Un jour ailleurs (France)"}], ["🇦🇺", {"fr": "Magi (Australie)", "en": "Magi (Australia)"}]],
+     "iso": "FRA", "v": {"fr": "Pantin, près de Paris", "en": "Pantin, near Paris"},
+     "adresse": "100 avenue du Général Leclerc",
+     "lat": 48.897404, "lon": 2.404969,
+     "url": {"fr": "https://kookai.fr/", "en": "https://www.kookai.com.au/"}},
+
+    # Reprise en août 2025 ; vendue chez La Halle depuis le 09/09/2026, plus de boutiques à elle.
+    {"id": "nafnaf", "n": "Naf Naf", "depuis": 1973, "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Groupe Beaumanoir", "en": "Beaumanoir Group"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Malo", "en": "Saint-Malo"},
+     "adresse": "10 impasse du Grand Jardin",
+     "lat": 48.627735, "lon": -1.98763,
+     "url": {"fr": "https://www.lahalle.com/marque-nafnaf-s", "en": "https://www.lahalle.com/marque-nafnaf-s"}},
+
+    # Bureaux de la marque à Paris ; la société qui l'exploite est à Saint-Malo, chez Beaumanoir.
+    {"id": "morgan", "n": "Morgan", "depuis": 1987, "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Groupe Beaumanoir", "en": "Beaumanoir Group"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "104 avenue du Président Kennedy",
+     "lat": 48.853076, "lon": 2.280968,
+     "url": {"fr": "https://www.morgandetoi.fr/", "en": "https://www.morgandetoi.fr/"}},
+
+    {"id": "promod", "n": "Promod", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Pollet", "en": "Pollet family"}]],
+     "iso": "FRA", "v": {"fr": "Marcq-en-Barœul, près de Lille", "en": "Marcq-en-Barœul, near Lille"},
+     "adresse": "chemin du Verseau",
+     "lat": 50.690556, "lon": 3.122244,
+     "url": {"fr": "https://www.promod.fr/fr-fr/", "en": "https://www.promod.com/en/"}},
+
+    {"id": "zadigvoltaire", "n": "Zadig & Voltaire", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Thierry Gillier (majoritaire)", "en": "Thierry Gillier (majority)"}], ["🇱🇺", "Peninsula Capital"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "60 bis avenue d'Iéna",
+     "lat": 48.868466, "lon": 2.295979,
+     "url": {"fr": "https://zadig-et-voltaire.com/eu/fr/", "en": "https://zadig-et-voltaire.com/eu/en/"}},
 ]
 
 
