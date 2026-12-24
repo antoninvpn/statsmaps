@@ -1682,6 +1682,58 @@ MARQUES = [
      "adresse": "492 Churchill Road",
      "lat": -34.8547, "lon": 138.5827,
      "url": {"fr": "https://rossiboots.com.au/", "en": "https://rossiboots.com.au/"}},
+
+    {"id": "rituals", "n": "Rituals", "cat": "beaute", "d": "🇳🇱",
+     "proprio": [["🇳🇱", {"fr": "Raymond Cloosterman (fondateur, majoritaire)", "en": "Raymond Cloosterman (founder, majority)"}]],
+     "iso": "NLD", "v": {"fr": "Amsterdam", "en": "Amsterdam"},
+     "adresse": "Herengracht 541",
+     "lat": 52.36518, "lon": 4.894586,
+     "url": {"fr": "https://www.rituals.com/fr-fr/home", "en": "https://www.rituals.com/en-gb/home"}},
+
+    {"id": "berluti", "n": "Berluti", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "120 rue du Faubourg Saint-Honoré",
+     "lat": 48.872156, "lon": 2.313813,
+     "url": {"fr": "https://www.berluti.com/fr-fr/homepage/", "en": "https://www.berluti.com/en-int/homepage/"}},
+
+    {"id": "bottegaveneta", "n": "Bottega Veneta", "cat": "luxe", "d": "🇮🇹",
+     "proprio": KERING,
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Piazza San Fedele 1/3",
+     "lat": 45.466381, "lon": 9.191084,
+     "url": {"fr": "https://www.bottegaveneta.com/fr-fr", "en": "https://www.bottegaveneta.com/en-gb"}},
+
+    {"id": "philippplein", "n": "Philipp Plein", "cat": "luxe", "d": "🇨🇭",
+     "proprio": [["🇩🇪", "Philipp Plein"]],
+     "iso": "CHE", "v": {"fr": "Lugano", "en": "Lugano"},
+     "adresse": "Via Pietro Capelli 18",
+     "lat": 46.007572, "lon": 8.961207,
+     "url": {"fr": "https://www.plein.com/fr/home/", "en": "https://www.plein.com/"}},
+
+    # Aeffe en restructuration : offre de rachat d'Oxy Capital, plan attendu au tribunal de Bologne en février 2027.
+    {"id": "moschino", "n": "Moschino", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "Aeffe"], ["🇮🇹", {"fr": "famille Ferretti", "en": "Ferretti family"}]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via San Gregorio 28",
+     "lat": 45.480219, "lon": 9.203361,
+     "url": {"fr": "https://www.moschino.com/", "en": "https://www.moschino.com/"}},
+
+    # A racheté les 30 % de L Catterton en février 2025.
+    {"id": "zanotti", "n": "Giuseppe Zanotti", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "Giuseppe Zanotti"]],
+     "iso": "ITA", "v": {"fr": "San Mauro Pascoli, près de Rimini", "en": "San Mauro Pascoli, near Rimini"},
+     "adresse": "Via dell'Artigianato 28",
+     "lat": 44.114118, "lon": 12.418334,
+     "url": {"fr": "https://www.giuseppezanotti.com/", "en": "https://www.giuseppezanotti.com/"}},
+
+    # Marquee Brands majoritaire (accord de mai 2026), Damac reste actionnaire.
+    {"id": "robertocavalli", "n": "Roberto Cavalli", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇺🇸", "Marquee Brands"], ["🇦🇪", "Damac"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Piazza San Babila 3",
+     "lat": 45.466523, "lon": 9.197161,
+     "url": {"fr": "https://www.robertocavalli.com/", "en": "https://www.robertocavalli.com/"}},
 ]
 
 
