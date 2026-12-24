@@ -1420,6 +1420,45 @@ MARQUES = [
      "adresse": "6 Dryden Street",
      "lat": 51.514723, "lon": -0.122756,
      "url": {"fr": "https://www.penhaligons.com/fr/fr", "en": "https://www.penhaligons.com/uk/en"}},
+
+    # 75,13 % achetés par ANTA en octobre 2023. Le certificat de maiaactive.com n'est pas valide (24/12/2026) : boutique officielle Tmall à la place.
+    {"id": "maiaactive", "n": "Maia Active", "cat": "sport", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "ANTA Sports (majoritaire)", "en": "ANTA Sports (majority)"}]],
+     "iso": "CHN", "v": {"fr": "Shanghai", "en": "Shanghai"},
+     "adresse": "228 Wending Road, Xuhui",
+     "lat": 31.187355, "lon": 121.427831,
+     "url": {"fr": "https://maiaactive.tmall.com/", "en": "https://maiaactive.tmall.com/"}},
+
+    # Bureaux à Chaoyang ; l'adresse déclarée (Miyun) n'est qu'une domiciliation.
+    {"id": "songmont", "n": "Songmont", "cat": "premium", "d": "🇨🇳",
+     "proprio": [["🇨🇳", "Fu Song", 90], ["🇨🇳", "Wang Jie", 10]],
+     "iso": "CHN", "v": {"fr": "Pékin", "en": "Beijing"},
+     "adresse": "11 Haohua Creative Park, Chaoyang",
+     "lat": 40.024874, "lon": 116.500955,
+     "url": {"fr": "https://songmontofficial.com/", "en": "https://songmontofficial.com/"}},
+
+    # Cotée à Hong Kong ; part au 30/06/2026 (rapport semestriel).
+    {"id": "laopugold", "n": "Laopu Gold", "cat": "joaillerie", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "Xu Gaoming et Xu Dongbo", "en": "Xu Gaoming and Xu Dongbo"}, 58.1]],
+     "iso": "CHN", "v": {"fr": "Pékin", "en": "Beijing"},
+     "adresse": "Oriental Plaza, 1 East Chang'an Avenue, Dongcheng",
+     "lat": 39.908355, "lon": 116.405912,
+     "url": {"fr": "https://www.lphj.com/", "en": "https://www.lphj.com/"}},
+
+    {"id": "icicle", "n": "Icicle", "cat": "luxe", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "ICCF Group (Ye Shouzeng et Tao Xiaoma, fondateurs)", "en": "ICCF Group (Ye Shouzeng and Tao Xiaoma, founders)"}]],
+     "iso": "CHN", "v": {"fr": "Shanghai", "en": "Shanghai"},
+     "adresse": "1016 Tianlin Road, Minhang",
+     "lat": 31.167181, "lon": 121.383779,
+     "url": {"fr": "https://eu.icicle.com/", "en": "https://eu.icicle.com/en"}},
+
+    # Cotée à Hong Kong ; part au 30/06/2026 (rapport semestriel).
+    {"id": "maogeping", "n": "Mao Geping", "cat": "beaute", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "Mao Geping et son épouse Wang Liqun", "en": "Mao Geping and his wife Wang Liqun"}, 46.5]],
+     "iso": "CHN", "v": {"fr": "Hangzhou", "en": "Hangzhou"},
+     "adresse": "100 Minxin Road, Shangcheng",
+     "lat": 30.254365, "lon": 120.214423,
+     "url": {"fr": "https://www.maogepingbeauty.com/", "en": "https://www.maogepingbeauty.com/"}},
 ]
 
 
