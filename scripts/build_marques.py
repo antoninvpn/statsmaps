@@ -2414,6 +2414,73 @@ MARQUES = [
      "adresse": "151 boulevard Victor-Hugo",
      "lat": 48.903325, "lon": 2.319497,
      "url": {"fr": "https://fr.eugeneperma-professionnel.com/", "en": "https://en.eugeneperma-professionnel.com/"}},
+
+    {"id": "lauramercier", "n": "Laura Mercier", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Orveon"], ["🇺🇸", "Advent International"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "579 Fifth Avenue",
+     "lat": 40.756625, "lon": -73.978011,
+     "url": {"fr": "https://www.lauramercier.com/", "en": "https://www.lauramercier.com/"}},
+
+    # iFamilySC est cotée ; l'offre d'achat du japonais Marubeni a échoué en novembre 2026.
+    {"id": "romand", "n": "rom&nd (Romand, 롬앤)", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "iFamilySC"], ["🇰🇷", "Kim Tae-wook", 28.4]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "122 Dongnam-ro, Songpa",
+     "lat": 37.4904, "lon": 127.12475,
+     "url": {"fr": "https://romandbeauty.com/", "en": "https://romandbeauty.com/"}},
+
+    {"id": "sephoracollection", "n": "Sephora Collection", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Sephora"], ["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Neuilly-sur-Seine, près de Paris", "en": "Neuilly-sur-Seine, near Paris"},
+     "adresse": "41 rue Ybry",
+     "lat": 48.887598, "lon": 2.259962,
+     "url": {"fr": "https://www.sephora.fr/sephora-collection/SEPHO-HubPage.html", "en": "https://www.sephora.com/brand/sephora-collection"}},
+
+    # Même immeuble que SkinCeuticals et CeraVe.
+    {"id": "maybelline", "n": "Maybelline New York", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "10 Hudson Yards",
+     "lat": 40.752686, "lon": -74.001546,
+     "url": {"fr": "https://www.maybelline.fr/", "en": "https://www.maybelline.com/"}},
+
+    {"id": "natashadenona", "n": "Natasha Denona", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["", "Natasha Denona"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "39 East 30th Street",
+     "lat": 40.745047, "lon": -73.983759,
+     "url": {"fr": "https://natashadenona.com/", "en": "https://natashadenona.com/"}},
+
+    # Position : Plumeria House, la boutique de la marque devant l'immeuble Better Way.
+    {"id": "mistine", "n": "Mistine", "cat": "beaute", "d": "🇹🇭",
+     "proprio": [["🇹🇭", "Better Way (Thailand)"]],
+     "iso": "THA", "v": {"fr": "Bangkok", "en": "Bangkok"},
+     "adresse": "Ramkhamhaeng Road, Saphan Sung",
+     "lat": 13.792049, "lon": 100.703074,
+     "url": {"fr": "https://mistinecosmetics.com/", "en": "https://mistinecosmetics.com/"}},
+
+    {"id": "violettefr", "n": "VIOLETTE_FR", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "Violette Serrat"], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "55 Washington Street, Brooklyn",
+     "lat": 40.702858, "lon": -73.989079,
+     "url": {"fr": "https://www.violettefr.com/fr-fr", "en": "https://www.violettefr.com/"}},
+
+    # Le site ne dit que « Paris » : point à la mairie du 7e arrondissement, sans adresse.
+    {"id": "jod", "n": "JOD", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Olivia Bordeaux-Groult"], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "",
+     "lat": 48.856866, "lon": 2.320044,
+     "url": {"fr": "https://jodcosmetics.com/", "en": "https://jodcosmetics.com/"}},
+
+    {"id": "charlottetilbury", "n": "Charlotte Tilbury", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇪🇸", "Puig", 85], ["🇬🇧", "Charlotte Tilbury"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "8 Surrey Street",
+     "lat": 51.512015, "lon": -0.115493,
+     "url": {"fr": "https://www.charlottetilbury.com/fr", "en": "https://www.charlottetilbury.com/uk"}},
 ]
 
 
