@@ -2108,6 +2108,45 @@ MARQUES = [
      "adresse": "13 rue Pavée",
      "lat": 48.856504, "lon": 2.360746,
      "url": {"fr": "https://fr.caudalie.com/", "en": "https://us.caudalie.com/"}},
+
+    {"id": "nuxe", "n": "Nuxe", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Jabès (majoritaire)", "en": "Jabès family (majority)"}], ["🇧🇪", "Sofina"]],
+     "iso": "FRA", "v": {"fr": "Boulogne-Billancourt, près de Paris", "en": "Boulogne-Billancourt, near Paris"},
+     "adresse": "127 rue d'Aguesseau",
+     "lat": 48.837915, "lon": 2.237969,
+     "url": {"fr": "https://fr.nuxe.com/", "en": "https://us.nuxe.com/"}},
+
+    # Adresse donnée par les mentions légales de vichy.fr (L'Oréal France).
+    {"id": "vichy", "n": "Vichy", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891417, "lon": 2.29651,
+     "url": {"fr": "https://www.vichy.fr/", "en": "https://www.vichyusa.com/"}},
+
+    # Même siège que Klorane (Pierre Fabre Dermo-Cosmétique) ; l'usine et les thermes sont à Avène.
+    {"id": "avene", "n": "Avène", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Pierre Fabre"], ["🇫🇷", "Fondation Pierre Fabre"]],
+     "iso": "FRA", "v": {"fr": "Lavaur, près de Toulouse", "en": "Lavaur, near Toulouse"},
+     "adresse": "Les Cauquillous",
+     "lat": 43.724019, "lon": 1.748281,
+     "url": {"fr": "https://www.eau-thermale-avene.fr/", "en": "https://www.aveneusa.com/"}},
+
+    # Même siège que Jules ; s'appelait Bizzbee.
+    {"id": "bzb", "n": "BZB", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Holtex Services"], ["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
+     "iso": "FRA", "v": {"fr": "Roubaix, près de Lille", "en": "Roubaix, near Lille"},
+     "adresse": "152 avenue Alfred Motte",
+     "lat": 50.6733, "lon": 3.193168,
+     "url": {"fr": "https://www.b-z-b.com/", "en": "https://www.b-z-b.com/"}},
+
+    # Siège de Swarovski International Holding AG ; usine historique à Wattens (Autriche).
+    {"id": "swarovski", "n": "Swarovski", "cat": "joaillerie", "d": "🇨🇭",
+     "proprio": [["🇦🇹", {"fr": "famille Swarovski", "en": "Swarovski family"}]],
+     "iso": "CHE", "v": {"fr": "Männedorf, près de Zurich", "en": "Männedorf, near Zurich"},
+     "adresse": "Alte Landstrasse 411",
+     "lat": 47.24781, "lon": 8.707184,
+     "url": {"fr": "https://www.swarovski.com/fr-FR/", "en": "https://www.swarovski.com/en-US/"}},
 ]
 
 
