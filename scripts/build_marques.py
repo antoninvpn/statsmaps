@@ -2481,6 +2481,65 @@ MARQUES = [
      "adresse": "8 Surrey Street",
      "lat": 51.512015, "lon": -0.115493,
      "url": {"fr": "https://www.charlottetilbury.com/fr", "en": "https://www.charlottetilbury.com/uk"}},
+
+    # Fabricant de maquillage de Guangzhou, qui vend aussi sous sa marque. Position : quartier de Nanling.
+    {"id": "sheeneffect", "n": "SheenEffect", "cat": "beaute", "d": "🇨🇳",
+     "proprio": [["🇨🇳", "Guangzhou Sheeneffect Technology"]],
+     "iso": "CHN", "v": {"fr": "Guangzhou", "en": "Guangzhou"},
+     "adresse": "Nanling, Baiyun",
+     "lat": 23.277387, "lon": 113.291234,
+     "url": {"fr": "https://www.sheeneffect.net/", "en": "https://www.sheeneffect.net/"}},
+
+    {"id": "skintific", "n": "Skintific", "cat": "beaute", "d": "🇨🇳",
+     "proprio": [["🇨🇳", "Fimedia"]],
+     "iso": "CHN", "v": {"fr": "Guangzhou", "en": "Guangzhou"},
+     "adresse": "393 Linjiang Avenue, Tiande Plaza",
+     "lat": 23.116706, "lon": 113.326811,
+     "url": {"fr": "https://fr.skintific.com/", "en": "https://skintific.com/"}},
+
+    {"id": "jlobeauty", "n": "JLo Beauty", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Jennifer Lopez"], ["🇺🇸", "Guthy-Renker"]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "100 North Pacific Coast Highway",
+     "lat": 33.91696, "lon": -118.395391,
+     "url": {"fr": "https://jlobeauty.com/", "en": "https://jlobeauty.com/"}},
+
+    {"id": "abouttone", "n": "About Tone (어바웃톤)", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "BBIA"], ["🇰🇷", {"fr": "Soulbrain Holdings (majoritaire)", "en": "Soulbrain Holdings (majority)"}]],
+     "iso": "KOR", "v": {"fr": "Incheon, près de Séoul", "en": "Incheon, near Seoul"},
+     "adresse": "165 Convensia-daero, Posco Tower Songdo",
+     "lat": 37.389394, "lon": 126.644228,
+     "url": {"fr": "https://about-tone.com/", "en": "https://about-tone.com/"}},
+
+    {"id": "numbuzin", "n": "numbuzin (넘버즈인)", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "Benow"], ["🇰🇷", "Lee Il-joo", 33.8], ["🇰🇷", "Kim Dae-young", 33.1]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "411 Seocho-daero, GT Tower",
+     "lat": 37.498063, "lon": 127.025944,
+     "url": {"fr": "https://numbuzin.com/", "en": "https://numbuzin.com/"}},
+
+    # Reprise en 2023 par ses créanciers après la faillite de Forma Brands.
+    {"id": "morphe", "n": "Morphe", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Forma Brands"], ["🇺🇸", "Jefferies"], ["🇺🇸", "Cerberus"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "10303 Norris Avenue, Pacoima",
+     "lat": 34.257211, "lon": -118.40312,
+     "url": {"fr": "https://www.morphe.com/", "en": "https://www.morphe.com/"}},
+
+    {"id": "painted", "n": "Painted", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "James Charles"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "16030 Ventura Boulevard, Encino",
+     "lat": 34.1562, "lon": -118.4829,
+     "url": {"fr": "https://painted.co/fr-eu", "en": "https://painted.co/"}},
+
+    # Même entreprise et même immeuble que numbuzin.
+    {"id": "knock", "n": "Knock Bodycare", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "Benow"], ["🇰🇷", "Lee Il-joo", 33.8], ["🇰🇷", "Kim Dae-young", 33.1]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "411 Seocho-daero, GT Tower",
+     "lat": 37.498063, "lon": 127.025944,
+     "url": {"fr": "https://us.knockofficial.com/", "en": "https://us.knockofficial.com/"}},
 ]
 
 
