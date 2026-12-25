@@ -1871,6 +1871,44 @@ MARQUES = [
      "adresse": "10635 Santa Monica Boulevard",
      "lat": 34.053613, "lon": -118.4305,
      "url": {"fr": "https://www.anastasiabeverlyhills.com/", "en": "https://www.anastasiabeverlyhills.com/"}},
+
+    {"id": "victoriabeckham", "n": "Victoria Beckham", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Victoria et David Beckham", "en": "Victoria and David Beckham"}], ["🇬🇧", "NEO Investment Partners"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "202 Hammersmith Road",
+     "lat": 51.493178, "lon": -0.222006,
+     "url": {"fr": "https://www.victoriabeckham.com/", "en": "https://www.victoriabeckham.com/"}},
+
+    # Siège et usine à Edison d'après la marque ; le 320 East 52nd Street à New York est le salon.
+    {"id": "mariobadescu", "n": "Mario Badescu", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Cabasso", "en": "Cabasso family"}]],
+     "iso": "USA", "v": {"fr": "Edison, près de New York", "en": "Edison, near New York"},
+     "adresse": "1150 King Georges Post Road",
+     "lat": 40.524169, "lon": -74.327713,
+     "url": {"fr": "https://www.mariobadescu.com/", "en": "https://www.mariobadescu.com/"}},
+
+    {"id": "icewatch", "n": "Ice-Watch", "cat": "montres", "d": "🇧🇪",
+     "proprio": [["🇧🇪", "Jean-Pierre Lutgen"]],
+     "iso": "BEL", "v": {"fr": "Bastogne", "en": "Bastogne"},
+     "adresse": "Place McAuliffe 34",
+     "lat": 50.000564, "lon": 5.714824,
+     "url": {"fr": "https://www.ice-watch.com/", "en": "https://www.ice-watch.com/en"}},
+
+    # Adresse officielle de la société : une simple boîte aux lettres (CX 75544).
+    {"id": "hotelmahfouf", "n": "Hôtel Mahfouf", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Léna Mahfouf (Léna Situations)"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "38 rue Servan",
+     "lat": 48.861942, "lon": 2.382473,
+     "url": {"fr": "https://hotelmahfouf.com/", "en": "https://hotelmahfouf.com/"}},
+
+    # Placée à la mairie exprès : l'adresse déclarée est peut-être un domicile.
+    {"id": "oni", "n": "ONI", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Louis Szajner (Louis-San)"]],
+     "iso": "FRA", "v": {"fr": "Saint-Maur-des-Fossés, près de Paris", "en": "Saint-Maur-des-Fossés, near Paris"},
+     "adresse": "",
+     "lat": 48.803125, "lon": 2.486099,
+     "url": {"fr": "https://oni-sama.fr/", "en": "https://oni-sama.fr/"}},
 ]
 
 
