@@ -2270,6 +2270,45 @@ MARQUES = [
      "adresse": "9 Nonhyeon-ro 133-gil, Gangnam-gu",
      "lat": 37.51500, "lon": 127.02920,
      "url": {"fr": "https://genosys-france.com/", "en": "https://dtsmg.com/"}},
+
+    # Siège donné par eastgarden.com (groupe Yige) ; point au centre du parc Yuanchuang.
+    {"id": "florasis", "n": "Florasis", "cat": "beaute", "d": "🇨🇳",
+     "proprio": [["🇨🇳", {"fr": "Yige Group (Wu Chenglong, fondateur)", "en": "Yige Group (Wu Chenglong, founder)"}]],
+     "iso": "CHN", "v": {"fr": "Hangzhou", "en": "Hangzhou"},
+     "adresse": "Building 1, Yuanchuang Park, Qiantang",
+     "lat": 30.307108, "lon": 120.361141,
+     "url": {"fr": "https://florasis.com/fr", "en": "https://florasis.com/"}},
+
+    # Sa gamme de produits s'appelait 3''' More Inches : une seule marque, choix d'Antonin.
+    {"id": "michaelvanclarke", "n": "Michael Van Clarke", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Michael Clarke"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "1 Beaumont Street",
+     "lat": 51.520383, "lon": -0.150233,
+     "url": {"fr": "https://www.vanclarke.com/", "en": "https://www.vanclarke.com/"}},
+
+    {"id": "redken", "n": "Redken", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "10 Hudson Yards",
+     "lat": 40.752686, "lon": -74.001546,
+     "url": {"fr": "https://www.redken.eu/fr/", "en": "https://www.redken.com/"}},
+
+    # Page « Privacy Policy » du 13/10/2026 : El Segundo (avant : 621 Sansome Street, San Francisco).
+    {"id": "k18", "n": "K18", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇬🇧", "Unilever"]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "2121 Park Place",
+     "lat": 33.905052, "lon": -118.387886,
+     "url": {"fr": "https://www.k18hair.com/", "en": "https://www.k18hair.com/"}},
+
+    # Rachetée par Henkel le 07/07/2026 ; adresse du dernier dossier SEC.
+    {"id": "olaplex", "n": "Olaplex", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇩🇪", "Henkel"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "432 Park Avenue South",
+     "lat": 40.744216, "lon": -73.983654,
+     "url": {"fr": "https://olaplex.com/", "en": "https://olaplex.com/"}},
 ]
 
 
