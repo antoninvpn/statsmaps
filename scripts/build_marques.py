@@ -1645,7 +1645,7 @@ MARQUES = [
      "url": {"fr": "https://www.celio.com/fr-fr", "en": "https://www.celio.com/fr-fr"}},
 
     {"id": "jules", "n": "Jules", "cat": "economique", "d": "🇫🇷",
-     "proprio": [["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
+     "proprio": [["🇫🇷", "Holtex Services"], ["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
      "iso": "FRA", "v": {"fr": "Roubaix, près de Lille", "en": "Roubaix, near Lille"},
      "adresse": "152 avenue Alfred Motte",
      "lat": 50.6733, "lon": 3.193168,
@@ -2019,11 +2019,19 @@ MARQUES = [
      "url": {"fr": "https://www.pimkie.fr/", "en": "https://www.pimkie.fr/"}},
 
     {"id": "tao", "n": "Tape à l'œil", "cat": "economique", "d": "🇫🇷",
-     "proprio": [["🇫🇷", {"fr": "famille Mulliez", "en": "Mulliez family"}]],
+     "proprio": [["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
      "iso": "FRA", "v": {"fr": "Wasquehal, près de Lille", "en": "Wasquehal, near Lille"},
      "adresse": "24 avenue du Grand Cottignies",
      "lat": 50.683163, "lon": 3.125007,
      "url": {"fr": "https://www.taokids.com/", "en": "https://www.taokids.com/"}},
+
+    # Adresse de contact donnée par leecooper.com (Red Diamond Holdings, filiale d'Iconix).
+    {"id": "leecooper", "n": "Lee Cooper", "cat": "economique", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "Iconix International"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "10 Slingsby Place",
+     "lat": 51.512729, "lon": -0.126136,
+     "url": {"fr": "https://www.leecooper.fr/", "en": "https://www.leecooper.com/"}},
 ]
 
 
