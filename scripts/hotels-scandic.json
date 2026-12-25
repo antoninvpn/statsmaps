@@ -1,0 +1,2299 @@
+{
+ "source": "scandichotels.com (25/12/2026), pages Destinations des 6 pays lues dans le navigateur : 267 hôtels avec position officielle (Honningsvåg : OpenStreetMap). Projets : page « New hotels », communiqués et rapport du 3e trimestre 2026. Années d'ouverture non cherchées. Pas ajoutés : Clayton et Maldron (Dalata, autres marques) et l'hôtel de l'aéroport de Copenhague avec Hilton (2029).",
+ "hotels": [
+  {
+   "n": "Scandic No. 53",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.334328,
+   "lon": 18.059095,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-no-53"
+  },
+  {
+   "n": "Scandic Kista",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.402145,
+   "lon": 17.948233,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kista"
+  },
+  {
+   "n": "Scandic Skärholmen",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.273182,
+   "lon": 17.908623,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-skarholmen"
+  },
+  {
+   "n": "Scandic Göteborg Central",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.713547,
+   "lon": 11.971248,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-goteborg-central"
+  },
+  {
+   "n": "Scandic Landvetter",
+   "ville": "Landvetter",
+   "pays": "SWE",
+   "lat": 57.669346,
+   "lon": 12.296903,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-landvetter"
+  },
+  {
+   "n": "Scandic Oceanhamnen",
+   "ville": "Helsingborg",
+   "pays": "SWE",
+   "lat": 56.042248,
+   "lon": 12.689982,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-oceanhamnen"
+  },
+  {
+   "n": "Scandic Kiruna",
+   "ville": "Kiruna",
+   "pays": "SWE",
+   "lat": 67.84853,
+   "lon": 20.3052,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kiruna"
+  },
+  {
+   "n": "Scandic Örebro Central",
+   "ville": "Örebro",
+   "pays": "SWE",
+   "lat": 59.28024,
+   "lon": 15.21461,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-orebro-central"
+  },
+  {
+   "n": "Scandic Arlandastad",
+   "ville": "Arlandastad",
+   "pays": "SWE",
+   "lat": 59.61056,
+   "lon": 17.895266,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-arlandastad"
+  },
+  {
+   "n": "Scandic Go, Kungsgatan 14",
+   "ville": "Jönköping",
+   "pays": "SWE",
+   "lat": 57.77908,
+   "lon": 14.156391,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-kungsgatan-14"
+  },
+  {
+   "n": "Scandic Go, Upplandsgatan 4",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.336445,
+   "lon": 18.05515,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-upplandsgatan-4"
+  },
+  {
+   "n": "Scandic Go, Sankt Eriksgatan 20",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.33133,
+   "lon": 18.03104,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-sankt-eriksgatan-20"
+  },
+  {
+   "n": "Scandic Go, Lilla Bommen 5",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.712273,
+   "lon": 11.967674,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-lilla-bommen-5"
+  },
+  {
+   "n": "Scandic Go, Västra Norrlandsgatan 13",
+   "ville": "Umeå",
+   "pays": "SWE",
+   "lat": 63.828564,
+   "lon": 20.263504,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-vastra-norrlandsgatan-13"
+  },
+  {
+   "n": "Scandic Go, Gasverksgatan 11",
+   "ville": "Helsingborg",
+   "pays": "SWE",
+   "lat": 56.04099,
+   "lon": 12.69986,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-gasverksgatan-11"
+  },
+  {
+   "n": "Scandic Crown",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.708042,
+   "lon": 11.977901,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-crown"
+  },
+  {
+   "n": "Scandic Victoria Tower",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.407173,
+   "lon": 17.957823,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-victoria-tower"
+  },
+  {
+   "n": "Scandic Infra City",
+   "ville": "Upplands Väsby",
+   "pays": "SWE",
+   "lat": 59.49893,
+   "lon": 17.927576,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-infra-city"
+  },
+  {
+   "n": "Scandic Södra Kajen",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.348747,
+   "lon": 18.113945,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sodra-kajen"
+  },
+  {
+   "n": "Scandic Europa",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.70829,
+   "lon": 11.971407,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-europa"
+  },
+  {
+   "n": "Scandic Klara",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.3339,
+   "lon": 18.0624,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-klara"
+  },
+  {
+   "n": "Scandic Grand Central",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.333866,
+   "lon": 18.056322,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-grand-central"
+  },
+  {
+   "n": "Scandic Anglais",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.337166,
+   "lon": 18.072765,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-anglais"
+  },
+  {
+   "n": "Scandic Continental",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.33099,
+   "lon": 18.05926,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-continental"
+  },
+  {
+   "n": "Scandic Malmen",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.31459,
+   "lon": 18.072992,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-malmen"
+  },
+  {
+   "n": "Scandic Park",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.34072,
+   "lon": 18.07562,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-park"
+  },
+  {
+   "n": "Scandic Sjöfartshotellet",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.318867,
+   "lon": 18.07567,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sjofartshotellet"
+  },
+  {
+   "n": "Scandic Opalen",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.701393,
+   "lon": 11.984903,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-opalen"
+  },
+  {
+   "n": "Scandic Rubinen",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.69971,
+   "lon": 11.976065,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-rubinen"
+  },
+  {
+   "n": "Scandic S:t Jörgen",
+   "ville": "Malmö",
+   "pays": "SWE",
+   "lat": 55.60362,
+   "lon": 13.002091,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-st-jorgen"
+  },
+  {
+   "n": "Scandic Gamla Stan",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.323063,
+   "lon": 18.069921,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-gamla-stan"
+  },
+  {
+   "n": "Scandic Skellefteå",
+   "ville": "Skellefteå",
+   "pays": "SWE",
+   "lat": 64.75125,
+   "lon": 20.963367,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-skelleftea"
+  },
+  {
+   "n": "Scandic Borlänge",
+   "ville": "Borlänge",
+   "pays": "SWE",
+   "lat": 60.48433,
+   "lon": 15.43516,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-borlange"
+  },
+  {
+   "n": "Scandic Talk",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.276997,
+   "lon": 18.01541,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-talk"
+  },
+  {
+   "n": "Scandic Strömmen",
+   "ville": "Norrköping",
+   "pays": "SWE",
+   "lat": 58.594887,
+   "lon": 16.185482,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-strommen"
+  },
+  {
+   "n": "Scandic Örnsköldsvik",
+   "ville": "Örnsköldsvik",
+   "pays": "SWE",
+   "lat": 63.303017,
+   "lon": 18.732712,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ornskoldsvik"
+  },
+  {
+   "n": "Scandic Stora Hotellet",
+   "ville": "Nyköping",
+   "pays": "SWE",
+   "lat": 58.7525,
+   "lon": 17.0047,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stora-hotellet"
+  },
+  {
+   "n": "Scandic Alvik",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.331387,
+   "lon": 17.982224,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-alvik"
+  },
+  {
+   "n": "Scandic Winn",
+   "ville": "Karlstad",
+   "pays": "SWE",
+   "lat": 59.38284,
+   "lon": 13.504901,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-winn"
+  },
+  {
+   "n": "Scandic Wallin",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.336624,
+   "lon": 18.055773,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-wallin"
+  },
+  {
+   "n": "Scandic Sundsvall City",
+   "ville": "Sundsvall",
+   "pays": "SWE",
+   "lat": 62.38957,
+   "lon": 17.30531,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sundsvall-city"
+  },
+  {
+   "n": "Scandic Grand Örebro",
+   "ville": "Örebro",
+   "pays": "SWE",
+   "lat": 59.26893,
+   "lon": 15.205851,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-grand-orebro"
+  },
+  {
+   "n": "Scandic Täby",
+   "ville": "Täby",
+   "pays": "SWE",
+   "lat": 59.4344,
+   "lon": 18.0651,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-taby"
+  },
+  {
+   "n": "Scandic Hallandia",
+   "ville": "Halmstad",
+   "pays": "SWE",
+   "lat": 56.672424,
+   "lon": 12.858087,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hallandia"
+  },
+  {
+   "n": "Scandic Plaza Borås",
+   "ville": "Borås",
+   "pays": "SWE",
+   "lat": 57.72406,
+   "lon": 12.939889,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-plaza-boras"
+  },
+  {
+   "n": "Scandic Mölndal",
+   "ville": "Mölndal",
+   "pays": "SWE",
+   "lat": 57.653744,
+   "lon": 12.013694,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-molndal"
+  },
+  {
+   "n": "Scandic Värnamo",
+   "ville": "Värnamo",
+   "pays": "SWE",
+   "lat": 57.185204,
+   "lon": 14.041042,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-varnamo"
+  },
+  {
+   "n": "Scandic Karlskrona",
+   "ville": "Karlskrona",
+   "pays": "SWE",
+   "lat": 56.16201,
+   "lon": 15.578369,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-karlskrona"
+  },
+  {
+   "n": "Scandic Lugnet Falun",
+   "ville": "Falun",
+   "pays": "SWE",
+   "lat": 60.613064,
+   "lon": 15.65553,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-lugnet-falun"
+  },
+  {
+   "n": "Scandic Arvika",
+   "ville": "Arvika",
+   "pays": "SWE",
+   "lat": 59.655663,
+   "lon": 12.592489,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-arvika"
+  },
+  {
+   "n": "Scandic Elmia",
+   "ville": "Jönköping",
+   "pays": "SWE",
+   "lat": 57.7871,
+   "lon": 14.229562,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-elmia"
+  },
+  {
+   "n": "Scandic Kalmar Väst",
+   "ville": "Kalmar",
+   "pays": "SWE",
+   "lat": 56.67363,
+   "lon": 16.319256,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kalmar-vast"
+  },
+  {
+   "n": "Scandic Klarälven",
+   "ville": "Karlstad",
+   "pays": "SWE",
+   "lat": 59.39127,
+   "lon": 13.495586,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-klaralven"
+  },
+  {
+   "n": "Scandic Segevång",
+   "ville": "Malmö",
+   "pays": "SWE",
+   "lat": 55.617195,
+   "lon": 13.063056,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-segevang"
+  },
+  {
+   "n": "Scandic Swania",
+   "ville": "Trollhättan",
+   "pays": "SWE",
+   "lat": 58.28458,
+   "lon": 12.285825,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-swania"
+  },
+  {
+   "n": "Scandic No 25",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.709675,
+   "lon": 11.981062,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-no-25"
+  },
+  {
+   "n": "Scandic Norrköping Nord",
+   "ville": "Norrköping",
+   "pays": "SWE",
+   "lat": 58.617435,
+   "lon": 16.162386,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-norrkoping-nord"
+  },
+  {
+   "n": "Scandic Sundsvall Nord",
+   "ville": "Sundsvall",
+   "pays": "SWE",
+   "lat": 62.413628,
+   "lon": 17.348272,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sundsvall-nord"
+  },
+  {
+   "n": "Scandic Södertälje",
+   "ville": "Södertälje",
+   "pays": "SWE",
+   "lat": 59.17438,
+   "lon": 17.64412,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sodertalje"
+  },
+  {
+   "n": "Scandic Helsingborg Nord",
+   "ville": "Helsingborg",
+   "pays": "SWE",
+   "lat": 56.077744,
+   "lon": 12.729295,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsingborg-nord"
+  },
+  {
+   "n": "Scandic Portalen",
+   "ville": "Jönköping",
+   "pays": "SWE",
+   "lat": 57.783154,
+   "lon": 14.163094,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-portalen"
+  },
+  {
+   "n": "Scandic Kungens Kurva",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.272694,
+   "lon": 17.917074,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kungens-kurva"
+  },
+  {
+   "n": "Scandic Star Lund",
+   "ville": "Lund",
+   "pays": "SWE",
+   "lat": 55.694733,
+   "lon": 13.224837,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-star-lund"
+  },
+  {
+   "n": "Scandic Östersund Syd",
+   "ville": "Östersund",
+   "pays": "SWE",
+   "lat": 63.15922,
+   "lon": 14.672493,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ostersund-syd"
+  },
+  {
+   "n": "Scandic Växjö",
+   "ville": "Växjö",
+   "pays": "SWE",
+   "lat": 56.884792,
+   "lon": 14.761273,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-vaxjo"
+  },
+  {
+   "n": "Scandic Uppsala Nord",
+   "ville": "Uppsala",
+   "pays": "SWE",
+   "lat": 59.875683,
+   "lon": 17.640682,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-uppsala-nord"
+  },
+  {
+   "n": "Scandic Linköping Väst",
+   "ville": "Linköping",
+   "pays": "SWE",
+   "lat": 58.405884,
+   "lon": 15.559624,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-linkoping-vast"
+  },
+  {
+   "n": "Scandic Triangeln",
+   "ville": "Malmö",
+   "pays": "SWE",
+   "lat": 55.596485,
+   "lon": 13.001522,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-triangeln"
+  },
+  {
+   "n": "Scandic Järva Krog",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.38013,
+   "lon": 18.008736,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-jarva-krog"
+  },
+  {
+   "n": "Scandic Västerås",
+   "ville": "Västerås",
+   "pays": "SWE",
+   "lat": 59.61489,
+   "lon": 16.569048,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-vasteras"
+  },
+  {
+   "n": "Scandic Backadal",
+   "ville": "Gothenburg",
+   "pays": "SWE",
+   "lat": 57.749104,
+   "lon": 11.988975,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-backadal"
+  },
+  {
+   "n": "Scandic Luleå",
+   "ville": "Luleå",
+   "pays": "SWE",
+   "lat": 65.60351,
+   "lon": 22.132322,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-lulea"
+  },
+  {
+   "n": "Scandic Örebro Väst",
+   "ville": "Örebro",
+   "pays": "SWE",
+   "lat": 59.274174,
+   "lon": 15.176955,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-orebro-vast"
+  },
+  {
+   "n": "Scandic Umeå Syd",
+   "ville": "Umeå",
+   "pays": "SWE",
+   "lat": 63.81595,
+   "lon": 20.251059,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-umea-syd"
+  },
+  {
+   "n": "Scandic Gävle Väst",
+   "ville": "Gävle",
+   "pays": "SWE",
+   "lat": 60.67116,
+   "lon": 17.0875,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-gavle-vast"
+  },
+  {
+   "n": "Scandic Linköping City",
+   "ville": "Linköping",
+   "pays": "SWE",
+   "lat": 58.41239,
+   "lon": 15.63274,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-linkoping-city"
+  },
+  {
+   "n": "Scandic Bollnäs",
+   "ville": "Bollnäs",
+   "pays": "SWE",
+   "lat": 61.350258,
+   "lon": 16.401857,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-bollnas"
+  },
+  {
+   "n": "Scandic Upplands Väsby",
+   "ville": "Upplands Väsby",
+   "pays": "SWE",
+   "lat": 59.51508,
+   "lon": 17.92133,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-upplands-vasby"
+  },
+  {
+   "n": "Scandic Karlstad City",
+   "ville": "Karlstad",
+   "pays": "SWE",
+   "lat": 59.379223,
+   "lon": 13.505974,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-karlstad-city"
+  },
+  {
+   "n": "Scandic Stortorget",
+   "ville": "Malmö",
+   "pays": "SWE",
+   "lat": 55.605774,
+   "lon": 12.999023,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stortorget"
+  },
+  {
+   "n": "Downtown Camper by Scandic",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.331303,
+   "lon": 18.065542,
+   "url": "https://www.scandichotels.com/en/hotels/downtown-camper-by-scandic"
+  },
+  {
+   "n": "Scandic Kramer",
+   "ville": "Malmö",
+   "pays": "SWE",
+   "lat": 55.606724,
+   "lon": 12.999501,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kramer"
+  },
+  {
+   "n": "Scandic Plaza Umeå",
+   "ville": "Umeå",
+   "pays": "SWE",
+   "lat": 63.825363,
+   "lon": 20.258446,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-plaza-umea"
+  },
+  {
+   "n": "Scandic CH",
+   "ville": "Gävle",
+   "pays": "SWE",
+   "lat": 60.677055,
+   "lon": 17.148554,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ch"
+  },
+  {
+   "n": "Scandic Uplandia",
+   "ville": "Uppsala",
+   "pays": "SWE",
+   "lat": 59.86039,
+   "lon": 17.63847,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-uplandia"
+  },
+  {
+   "n": "Scandic Star Sollentuna",
+   "ville": "Sollentuna",
+   "pays": "SWE",
+   "lat": 59.42647,
+   "lon": 17.951477,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-star-sollentuna"
+  },
+  {
+   "n": "Scandic Frimurarehotellet",
+   "ville": "Linköping",
+   "pays": "SWE",
+   "lat": 58.414043,
+   "lon": 15.623117,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-frimurarehotellet"
+  },
+  {
+   "n": "Scandic Laholmen",
+   "ville": "Strömstad",
+   "pays": "SWE",
+   "lat": 58.938396,
+   "lon": 11.168262,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-laholmen"
+  },
+  {
+   "n": "Scandic Billingen",
+   "ville": "Skövde",
+   "pays": "SWE",
+   "lat": 58.389618,
+   "lon": 13.849867,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-billingen"
+  },
+  {
+   "n": "Haymarket by Scandic",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.33469,
+   "lon": 18.061586,
+   "url": "https://www.scandichotels.com/en/hotels/haymarket-by-scandic"
+  },
+  {
+   "n": "Scandic Gällivare",
+   "ville": "Gällivare",
+   "pays": "SWE",
+   "lat": 67.13749,
+   "lon": 20.66633,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-gallivare"
+  },
+  {
+   "n": "Scandic Alta",
+   "ville": "Alta",
+   "pays": "NOR",
+   "lat": 69.96589,
+   "lon": 23.2683,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-alta"
+  },
+  {
+   "n": "Scandic Vadsø",
+   "ville": "Vadsø",
+   "pays": "NOR",
+   "lat": 70.07461,
+   "lon": 29.749731,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-vadso"
+  },
+  {
+   "n": "Scandic Bryggen",
+   "ville": "Honningsvåg",
+   "pays": "NOR",
+   "lat": 70.979324,
+   "lon": 25.97273,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-bryggen"
+  },
+  {
+   "n": "Scandic Honningsvåg",
+   "ville": "Honningsvåg",
+   "pays": "NOR",
+   "lat": 70.982662,
+   "lon": 25.969094,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-honningsvag",
+   "mail": "honningsvaag@scandichotels.com"
+  },
+  {
+   "n": "Scandic Karasjok",
+   "ville": "Karasjok",
+   "pays": "NOR",
+   "lat": 69.47374,
+   "lon": 25.510237,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-karasjok"
+  },
+  {
+   "n": "Scandic Kirkenes",
+   "ville": "Kirkenes",
+   "pays": "NOR",
+   "lat": 69.72646,
+   "lon": 30.044489,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kirkenes"
+  },
+  {
+   "n": "Scandic Hammerfest",
+   "ville": "Hammerfest",
+   "pays": "NOR",
+   "lat": 70.66314,
+   "lon": 23.677174,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hammerfest"
+  },
+  {
+   "n": "Scandic Nordkapp",
+   "ville": "Honningsvåg",
+   "pays": "NOR",
+   "lat": 71.028885,
+   "lon": 25.892036,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-nordkapp"
+  },
+  {
+   "n": "Scandic Ishavshotel",
+   "ville": "Tromsø",
+   "pays": "NOR",
+   "lat": 69.64955,
+   "lon": 18.962034,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ishavshotel"
+  },
+  {
+   "n": "Scandic Svolvaer",
+   "ville": "Svolvær",
+   "pays": "NOR",
+   "lat": 68.23286,
+   "lon": 14.570939,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-svolvaer"
+  },
+  {
+   "n": "Scandic Bodø",
+   "ville": "Bodø",
+   "pays": "NOR",
+   "lat": 67.285255,
+   "lon": 14.3827915,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-bodo"
+  },
+  {
+   "n": "Scandic Narvik",
+   "ville": "Narvik",
+   "pays": "NOR",
+   "lat": 68.4368,
+   "lon": 17.425985,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-narvik",
+   "mail": "narvik@scandichotels.com"
+  },
+  {
+   "n": "Scandic Havet",
+   "ville": "Bodø",
+   "pays": "NOR",
+   "lat": 67.28421,
+   "lon": 14.374967,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-havet"
+  },
+  {
+   "n": "Scandic Hell",
+   "ville": "Stjørdal",
+   "pays": "NOR",
+   "lat": 63.44904,
+   "lon": 10.912651,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hell"
+  },
+  {
+   "n": "Scandic Nidelven",
+   "ville": "Trondheim",
+   "pays": "NOR",
+   "lat": 63.435642,
+   "lon": 10.406156,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-nidelven"
+  },
+  {
+   "n": "Scandic Seilet",
+   "ville": "Molde",
+   "pays": "NOR",
+   "lat": 62.733208,
+   "lon": 7.144067,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-seilet"
+  },
+  {
+   "n": "Scandic Rock City",
+   "ville": "Namsos",
+   "pays": "NOR",
+   "lat": 64.46885,
+   "lon": 11.487186,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-rock-city"
+  },
+  {
+   "n": "Scandic Kristiansund",
+   "ville": "Kristiansund",
+   "pays": "NOR",
+   "lat": 63.10859,
+   "lon": 7.7287436,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kristiansund"
+  },
+  {
+   "n": "Scandic Bakklandet",
+   "ville": "Trondheim",
+   "pays": "NOR",
+   "lat": 63.432064,
+   "lon": 10.40695,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-bakklandet"
+  },
+  {
+   "n": "Scandic Sunnfjord Hotel & Spa",
+   "ville": "Førde",
+   "pays": "NOR",
+   "lat": 61.45274,
+   "lon": 5.8559575,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sunnfjord-hotel-spa"
+  },
+  {
+   "n": "Scandic Byparken",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.390255,
+   "lon": 5.3242116,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-byparken"
+  },
+  {
+   "n": "Scandic Stavanger Park",
+   "ville": "Stavanger",
+   "pays": "NOR",
+   "lat": 58.96572,
+   "lon": 5.731216,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stavanger-park"
+  },
+  {
+   "n": "Scandic Stavanger Airport",
+   "ville": "Sola",
+   "pays": "NOR",
+   "lat": 58.883846,
+   "lon": 5.627288,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stavanger-airport"
+  },
+  {
+   "n": "Scandic Ørnen",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.38821,
+   "lon": 5.33148,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ornen"
+  },
+  {
+   "n": "Scandic Park Sandefjord",
+   "ville": "Sandefjord",
+   "pays": "NOR",
+   "lat": 59.127377,
+   "lon": 10.22094,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-park-sandefjord"
+  },
+  {
+   "n": "Scandic Holmenkollen Park",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.962715,
+   "lon": 10.662815,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-holmenkollen-park"
+  },
+  {
+   "n": "Scandic Holberg",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.919605,
+   "lon": 10.734425,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-holberg"
+  },
+  {
+   "n": "Scandic Victoria Oslo",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.91247,
+   "lon": 10.73682,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-victoria-oslo"
+  },
+  {
+   "n": "Scandic Oslo City",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.911957,
+   "lon": 10.749289,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-oslo-city"
+  },
+  {
+   "n": "Scandic Helsfyr",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.91562,
+   "lon": 10.805057,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsfyr"
+  },
+  {
+   "n": "Olympiatoppen Sportshotel",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.96843,
+   "lon": 10.731732,
+   "url": "https://www.scandichotels.com/en/hotels/olympiatoppen-sportshotel"
+  },
+  {
+   "n": "Grand Hotel Oslo by Scandic",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.914165,
+   "lon": 10.739878,
+   "url": "https://www.scandichotels.com/en/hotels/grand-hotel-oslo-by-scandic"
+  },
+  {
+   "n": "Scandic Gardermoen",
+   "ville": "Gardermoen",
+   "pays": "NOR",
+   "lat": 60.16694,
+   "lon": 11.157667,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-gardermoen"
+  },
+  {
+   "n": "Scandic Victoria Lillehammer",
+   "ville": "Lillehammer",
+   "pays": "NOR",
+   "lat": 61.116806,
+   "lon": 10.464083,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-victoria-lillehammer"
+  },
+  {
+   "n": "Scandic Sarpsborg",
+   "ville": "Sarpsborg",
+   "pays": "NOR",
+   "lat": 59.28318,
+   "lon": 11.109455,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sarpsborg"
+  },
+  {
+   "n": "Scandic Sortland",
+   "ville": "Sortland",
+   "pays": "NOR",
+   "lat": 68.69748,
+   "lon": 15.418183,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sortland"
+  },
+  {
+   "n": "Scandic City",
+   "ville": "Fredrikstad",
+   "pays": "NOR",
+   "lat": 59.212852,
+   "lon": 10.939197,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-city"
+  },
+  {
+   "n": "Scandic Harstad",
+   "ville": "Harstad",
+   "pays": "NOR",
+   "lat": 68.800896,
+   "lon": 16.542273,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-harstad"
+  },
+  {
+   "n": "Scandic Syv Søstre",
+   "ville": "Sandnessjøen",
+   "pays": "NOR",
+   "lat": 66.02285,
+   "lon": 12.637091,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-syv-sostre"
+  },
+  {
+   "n": "Scandic Meyergården",
+   "ville": "Mo i Rana",
+   "pays": "NOR",
+   "lat": 66.31236,
+   "lon": 14.135641,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-meyergarden"
+  },
+  {
+   "n": "Scandic Parken",
+   "ville": "Ålesund",
+   "pays": "NOR",
+   "lat": 62.473774,
+   "lon": 6.158736,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-parken"
+  },
+  {
+   "n": "Scandic Fauske",
+   "ville": "Fauske",
+   "pays": "NOR",
+   "lat": 67.25925,
+   "lon": 15.398308,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-fauske"
+  },
+  {
+   "n": "Scandic Stiklestad",
+   "ville": "Verdal",
+   "pays": "NOR",
+   "lat": 63.79583,
+   "lon": 11.562773,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stiklestad"
+  },
+  {
+   "n": "Scandic Leknes Lofoten",
+   "ville": "Leknes",
+   "pays": "NOR",
+   "lat": 68.14594,
+   "lon": 13.612899,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-leknes-lofoten"
+  },
+  {
+   "n": "Scandic Brennemoen",
+   "ville": "Mysen",
+   "pays": "NOR",
+   "lat": 59.574017,
+   "lon": 11.288128,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-brennemoen"
+  },
+  {
+   "n": "Scandic Hønefoss",
+   "ville": "Hønefoss",
+   "pays": "NOR",
+   "lat": 60.166252,
+   "lon": 10.257285,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-honefoss"
+  },
+  {
+   "n": "Scandic Karl Johan",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.9142,
+   "lon": 10.740884,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-karl-johan"
+  },
+  {
+   "n": "Scandic Asker",
+   "ville": "Asker",
+   "pays": "NOR",
+   "lat": 59.834743,
+   "lon": 10.441217,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-asker"
+  },
+  {
+   "n": "Scandic Hamar",
+   "ville": "Hamar",
+   "pays": "NOR",
+   "lat": 60.79666,
+   "lon": 11.086535,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hamar"
+  },
+  {
+   "n": "Scandic Kokstad",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.28994,
+   "lon": 5.258052,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kokstad"
+  },
+  {
+   "n": "Scandic Solli",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.913914,
+   "lon": 10.721283,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-solli",
+   "mail": "solli@scandichotels.com"
+  },
+  {
+   "n": "Scandic Sjølyst",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.920155,
+   "lon": 10.682069,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sjolyst"
+  },
+  {
+   "n": "Scandic Lerkendal",
+   "ville": "Trondheim",
+   "pays": "NOR",
+   "lat": 63.411457,
+   "lon": 10.402594,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-lerkendal"
+  },
+  {
+   "n": "Scandic St. Olavs plass",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.918182,
+   "lon": 10.739994,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-st-olavs-plass"
+  },
+  {
+   "n": "Scandic Byporten",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.911816,
+   "lon": 10.752869,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-byporten"
+  },
+  {
+   "n": "Scandic Victoria Florø",
+   "ville": "Florø",
+   "pays": "NOR",
+   "lat": 61.599808,
+   "lon": 5.035612,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-victoria-floro"
+  },
+  {
+   "n": "Scandic Bergen City",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.39135,
+   "lon": 5.31739,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-bergen-city"
+  },
+  {
+   "n": "Scandic Solsiden",
+   "ville": "Trondheim",
+   "pays": "NOR",
+   "lat": 63.434513,
+   "lon": 10.413795,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-solsiden"
+  },
+  {
+   "n": "Scandic Haugesund",
+   "ville": "Haugesund",
+   "pays": "NOR",
+   "lat": 59.415157,
+   "lon": 5.2694025,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-haugesund"
+  },
+  {
+   "n": "Scandic Oslo Airport",
+   "ville": "Gardermoen",
+   "pays": "NOR",
+   "lat": 60.186344,
+   "lon": 11.067156,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-oslo-airport"
+  },
+  {
+   "n": "Scandic Vulkan",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.92274,
+   "lon": 10.75138,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-vulkan"
+  },
+  {
+   "n": "Scandic Stavanger Forus",
+   "ville": "Stavanger",
+   "pays": "NOR",
+   "lat": 58.89104,
+   "lon": 5.729548,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stavanger-forus"
+  },
+  {
+   "n": "Scandic Fornebu",
+   "ville": "Fornebu",
+   "pays": "NOR",
+   "lat": 59.893646,
+   "lon": 10.629174,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-fornebu"
+  },
+  {
+   "n": "Scandic Neptun",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.39447,
+   "lon": 5.320222,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-neptun"
+  },
+  {
+   "n": "Scandic Torget Bergen",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.3943,
+   "lon": 5.323993,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-torget-bergen"
+  },
+  {
+   "n": "Scandic Kristiansand Bystranda",
+   "ville": "Kristiansand",
+   "pays": "NOR",
+   "lat": 58.14686,
+   "lon": 8.00629,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kristiansand-bystranda"
+  },
+  {
+   "n": "Scandic Stavanger City",
+   "ville": "Stavanger",
+   "pays": "NOR",
+   "lat": 58.970615,
+   "lon": 5.743912,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stavanger-city"
+  },
+  {
+   "n": "Scandic Flesland Airport",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.28188,
+   "lon": 5.236411,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-flesland-airport"
+  },
+  {
+   "n": "Scandic Lillestrøm",
+   "ville": "Lillestrøm",
+   "pays": "NOR",
+   "lat": 59.952606,
+   "lon": 11.046131,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-lillestrom"
+  },
+  {
+   "n": "Hotel Norge by Scandic",
+   "ville": "Bergen",
+   "pays": "NOR",
+   "lat": 60.391315,
+   "lon": 5.323339,
+   "url": "https://www.scandichotels.com/en/hotels/hotel-norge-by-scandic"
+  },
+  {
+   "n": "Scandic Ambassadeur Drammen",
+   "ville": "Drammen",
+   "pays": "NOR",
+   "lat": 59.74019,
+   "lon": 10.201229,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ambassadeur-drammen"
+  },
+  {
+   "n": "Scandic Valdres",
+   "ville": "Fagernes",
+   "pays": "NOR",
+   "lat": 60.98498,
+   "lon": 9.238614,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-valdres"
+  },
+  {
+   "n": "Scandic Sørlandet",
+   "ville": "Kristiansand",
+   "pays": "NOR",
+   "lat": 58.1799,
+   "lon": 8.144898,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sorlandet"
+  },
+  {
+   "n": "Scandic Hafjell",
+   "ville": "Øyer",
+   "pays": "NOR",
+   "lat": 61.242004,
+   "lon": 10.438011,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hafjell"
+  },
+  {
+   "n": "Scandic Lillehammer Hotel",
+   "ville": "Lillehammer",
+   "pays": "NOR",
+   "lat": 61.1175,
+   "lon": 10.47697,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-lillehammer-hotel"
+  },
+  {
+   "n": "Scandic Vestfjord Lofoten",
+   "ville": "Svolvær",
+   "pays": "NOR",
+   "lat": 68.229385,
+   "lon": 14.565672,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-vestfjord-lofoten"
+  },
+  {
+   "n": "Scandic Voss",
+   "ville": "Voss",
+   "pays": "NOR",
+   "lat": 60.62926,
+   "lon": 6.412434,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-voss"
+  },
+  {
+   "n": "Scandic Alexandra Molde",
+   "ville": "Molde",
+   "pays": "NOR",
+   "lat": 62.734837,
+   "lon": 7.1543126,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-alexandra-molde"
+  },
+  {
+   "n": "Scandic Royal Stavanger",
+   "ville": "Stavanger",
+   "pays": "NOR",
+   "lat": 58.967823,
+   "lon": 5.727351,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-royal-stavanger"
+  },
+  {
+   "n": "The Dock 69°39 by Scandic",
+   "ville": "Tromsø",
+   "pays": "NOR",
+   "lat": 69.65379,
+   "lon": 18.96595,
+   "url": "https://www.scandichotels.com/en/hotels/the-dock-69-39-by-scandic"
+  },
+  {
+   "n": "Scandic Go, Grensen 20",
+   "ville": "Oslo",
+   "pays": "NOR",
+   "lat": 59.91445,
+   "lon": 10.74107,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-grensen-20"
+  },
+  {
+   "n": "Scandic Simonkenttä",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.16883,
+   "lon": 24.934866,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-simonkentta"
+  },
+  {
+   "n": "Scandic Grand Marina",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.165684,
+   "lon": 24.965057,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-grand-marina"
+  },
+  {
+   "n": "Marski by Scandic",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.16786,
+   "lon": 24.941582,
+   "url": "https://www.scandichotels.com/en/hotels/marski-by-scandic"
+  },
+  {
+   "n": "Scandic Rosendahl",
+   "ville": "Tampere",
+   "pays": "FIN",
+   "lat": 61.49422,
+   "lon": 23.730854,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-rosendahl"
+  },
+  {
+   "n": "Scandic Jyväskylä Station",
+   "ville": "Jyväskylä",
+   "pays": "FIN",
+   "lat": 62.244987,
+   "lon": 25.755129,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-jyvaskyla-station"
+  },
+  {
+   "n": "Scandic Kuopio",
+   "ville": "Kuopio",
+   "pays": "FIN",
+   "lat": 62.88755,
+   "lon": 27.694393,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kuopio"
+  },
+  {
+   "n": "Scandic Espoo",
+   "ville": "Espoo",
+   "pays": "FIN",
+   "lat": 60.207737,
+   "lon": 24.75284,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-espoo"
+  },
+  {
+   "n": "Scandic Patria",
+   "ville": "Lappeenranta",
+   "pays": "FIN",
+   "lat": 61.06103,
+   "lon": 28.184038,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-patria"
+  },
+  {
+   "n": "Scandic Tampere City",
+   "ville": "Tampere",
+   "pays": "FIN",
+   "lat": 61.498367,
+   "lon": 23.771217,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-tampere-city"
+  },
+  {
+   "n": "Scandic Julia",
+   "ville": "Turku",
+   "pays": "FIN",
+   "lat": 60.45234,
+   "lon": 22.271835,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-julia"
+  },
+  {
+   "n": "Scandic Park Helsinki",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.179558,
+   "lon": 24.927979,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-park-helsinki"
+  },
+  {
+   "n": "Scandic Oulu City",
+   "ville": "Oulu",
+   "pays": "FIN",
+   "lat": 65.0118,
+   "lon": 25.466063,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-oulu-city"
+  },
+  {
+   "n": "Scandic Rovaniemi City",
+   "ville": "Rovaniemi",
+   "pays": "FIN",
+   "lat": 66.503044,
+   "lon": 25.727291,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-rovaniemi-city"
+  },
+  {
+   "n": "Scandic Pori",
+   "ville": "Pori",
+   "pays": "FIN",
+   "lat": 61.482338,
+   "lon": 21.79415,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-pori"
+  },
+  {
+   "n": "Scandic Plaza Turku",
+   "ville": "Turku",
+   "pays": "FIN",
+   "lat": 60.450764,
+   "lon": 22.260618,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-plaza-turku"
+  },
+  {
+   "n": "Scandic Paasi",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.178562,
+   "lon": 24.94735,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-paasi"
+  },
+  {
+   "n": "Scandic Tampere Station",
+   "ville": "Tampere",
+   "pays": "FIN",
+   "lat": 61.49943,
+   "lon": 23.77456,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-tampere-station"
+  },
+  {
+   "n": "Scandic Vaasa",
+   "ville": "Vaasa",
+   "pays": "FIN",
+   "lat": 63.097847,
+   "lon": 21.619179,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-vaasa"
+  },
+  {
+   "n": "Scandic Helsinki Airport",
+   "ville": "Vantaa",
+   "pays": "FIN",
+   "lat": 60.316025,
+   "lon": 24.966429,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsinki-airport"
+  },
+  {
+   "n": "Scandic Grand Central Helsinki",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.17209,
+   "lon": 24.942945,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-grand-central-helsinki"
+  },
+  {
+   "n": "Scandic Hamburger Börs",
+   "ville": "Turku",
+   "pays": "FIN",
+   "lat": 60.45102,
+   "lon": 22.269104,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hamburger-bors"
+  },
+  {
+   "n": "Scandic Helsinki Station",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.172493,
+   "lon": 24.93997,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsinki-station"
+  },
+  {
+   "n": "Scandic Ruoholahti",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.16524,
+   "lon": 24.909815,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ruoholahti"
+  },
+  {
+   "n": "Scandic Veromies",
+   "ville": "Vantaa",
+   "pays": "FIN",
+   "lat": 60.29525,
+   "lon": 24.97112,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-veromies"
+  },
+  {
+   "n": "Scandic Postitalo",
+   "ville": "Tampere",
+   "pays": "FIN",
+   "lat": 61.50008,
+   "lon": 23.7724,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-postitalo"
+  },
+  {
+   "n": "Scandic Go, Eerikinkatu 30",
+   "ville": "Turku",
+   "pays": "FIN",
+   "lat": 60.4476,
+   "lon": 22.258072,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-eerikinkatu-30"
+  },
+  {
+   "n": "Scandic Go, Saaristonkatu 1",
+   "ville": "Oulu",
+   "pays": "FIN",
+   "lat": 65.012436,
+   "lon": 25.464338,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-go-saaristonkatu-1"
+  },
+  {
+   "n": "Scandic Hakaniemi",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.179127,
+   "lon": 24.949263,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hakaniemi"
+  },
+  {
+   "n": "Scandic Kaisaniemi",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.17172,
+   "lon": 24.948315,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kaisaniemi"
+  },
+  {
+   "n": "Scandic Kallio",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.18669,
+   "lon": 24.948133,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kallio"
+  },
+  {
+   "n": "Scandic Meilahti",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.190945,
+   "lon": 24.911556,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-meilahti"
+  },
+  {
+   "n": "Scandic Helsinki Aviapolis",
+   "ville": "Vantaa",
+   "pays": "FIN",
+   "lat": 60.297256,
+   "lon": 24.96173,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsinki-aviapolis"
+  },
+  {
+   "n": "Scandic Helsinki Aviacongress",
+   "ville": "Vantaa",
+   "pays": "FIN",
+   "lat": 60.296333,
+   "lon": 24.96271,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsinki-aviacongress"
+  },
+  {
+   "n": "Scandic Lahti City",
+   "ville": "Lahti",
+   "pays": "FIN",
+   "lat": 60.983807,
+   "lon": 25.66444,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-lahti-city"
+  },
+  {
+   "n": "Scandic Hyvinkää",
+   "ville": "Hyvinkää",
+   "pays": "FIN",
+   "lat": 60.63126,
+   "lon": 24.8602,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hyvinkaa"
+  },
+  {
+   "n": "Scandic Hämeenlinna City",
+   "ville": "Hämeenlinna",
+   "pays": "FIN",
+   "lat": 60.99555,
+   "lon": 24.461693,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hameenlinna-city"
+  },
+  {
+   "n": "Scandic Aulanko",
+   "ville": "Hämeenlinna",
+   "pays": "FIN",
+   "lat": 61.0235,
+   "lon": 24.44626,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-aulanko"
+  },
+  {
+   "n": "Scandic Kouvola",
+   "ville": "Kouvola",
+   "pays": "FIN",
+   "lat": 60.86784,
+   "lon": 26.704988,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kouvola"
+  },
+  {
+   "n": "Scandic Mikkeli",
+   "ville": "Mikkeli",
+   "pays": "FIN",
+   "lat": 61.689125,
+   "lon": 27.270159,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-mikkeli"
+  },
+  {
+   "n": "Scandic Jyväskylä City",
+   "ville": "Jyväskylä",
+   "pays": "FIN",
+   "lat": 62.242577,
+   "lon": 25.751905,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-jyvaskyla-city"
+  },
+  {
+   "n": "Scandic Laajavuori",
+   "ville": "Jyväskylä",
+   "pays": "FIN",
+   "lat": 62.259068,
+   "lon": 25.695864,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-laajavuori"
+  },
+  {
+   "n": "Scandic Tampere Hämeenpuisto",
+   "ville": "Tampere",
+   "pays": "FIN",
+   "lat": 61.49322,
+   "lon": 23.754042,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-tampere-hameenpuisto"
+  },
+  {
+   "n": "Scandic Tampere Koskipuisto",
+   "ville": "Tampere",
+   "pays": "FIN",
+   "lat": 61.49847,
+   "lon": 23.765825,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-tampere-koskipuisto"
+  },
+  {
+   "n": "Scandic Eden Nokia",
+   "ville": "Nokia",
+   "pays": "FIN",
+   "lat": 61.468063,
+   "lon": 23.530857,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-eden-nokia"
+  },
+  {
+   "n": "Scandic Rauma",
+   "ville": "Rauma",
+   "pays": "FIN",
+   "lat": 61.12588,
+   "lon": 21.500145,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-rauma"
+  },
+  {
+   "n": "Scandic Waskia",
+   "ville": "Vaasa",
+   "pays": "FIN",
+   "lat": 63.08838,
+   "lon": 21.58997,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-waskia"
+  },
+  {
+   "n": "Scandic Seinäjoki",
+   "ville": "Seinäjoki",
+   "pays": "FIN",
+   "lat": 62.789486,
+   "lon": 22.84224,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-seinajoki"
+  },
+  {
+   "n": "Scandic Joensuu",
+   "ville": "Joensuu",
+   "pays": "FIN",
+   "lat": 62.602287,
+   "lon": 29.760113,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-joensuu"
+  },
+  {
+   "n": "Scandic Atlas",
+   "ville": "Kuopio",
+   "pays": "FIN",
+   "lat": 62.892586,
+   "lon": 27.676271,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-atlas"
+  },
+  {
+   "n": "Scandic Rukahovi",
+   "ville": "Kuusamo",
+   "pays": "FIN",
+   "lat": 66.16773,
+   "lon": 29.13981,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-rukahovi"
+  },
+  {
+   "n": "Scandic Oulu Station",
+   "ville": "Oulu",
+   "pays": "FIN",
+   "lat": 65.01312,
+   "lon": 25.48059,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-oulu-station"
+  },
+  {
+   "n": "Scandic Kemi",
+   "ville": "Kemi",
+   "pays": "FIN",
+   "lat": 65.738,
+   "lon": 24.55796,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kemi"
+  },
+  {
+   "n": "Scandic Pohjanhovi",
+   "ville": "Rovaniemi",
+   "pays": "FIN",
+   "lat": 66.50215,
+   "lon": 25.73701,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-pohjanhovi"
+  },
+  {
+   "n": "Scandic Polar",
+   "ville": "Rovaniemi",
+   "pays": "FIN",
+   "lat": 66.50171,
+   "lon": 25.73318,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-polar"
+  },
+  {
+   "n": "Scandic Pasila",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.19922,
+   "lon": 24.92553,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-pasila"
+  },
+  {
+   "n": "Scandic Helsinki Hub",
+   "ville": "Helsinki",
+   "pays": "FIN",
+   "lat": 60.165897,
+   "lon": 24.937994,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-helsinki-hub"
+  },
+  {
+   "n": "Scandic Opus Horsens",
+   "ville": "Horsens",
+   "pays": "DNK",
+   "lat": 55.877026,
+   "lon": 9.842796,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-opus-horsens"
+  },
+  {
+   "n": "Scandic Nørreport",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.683807,
+   "lon": 12.571513,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-norreport"
+  },
+  {
+   "n": "Scandic CPH Strandpark",
+   "ville": "Kastrup",
+   "pays": "DNK",
+   "lat": 55.635857,
+   "lon": 12.653871,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-cph-strandpark"
+  },
+  {
+   "n": "Scandic Spectrum",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.67016,
+   "lon": 12.57327,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-spectrum"
+  },
+  {
+   "n": "Bassin Seven by Scandic",
+   "ville": "Aarhus",
+   "pays": "DNK",
+   "lat": 56.164406,
+   "lon": 10.224788,
+   "url": "https://www.scandichotels.com/en/hotels/bassin-seven-by-scandic",
+   "mail": "bassinseven@scandichotels.com",
+   "a": 2027,
+   "e": "chantier"
+  },
+  {
+   "n": "Scandic Sluseholmen",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.64367,
+   "lon": 12.544198,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sluseholmen"
+  },
+  {
+   "n": "Scandic Falkoner",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.679707,
+   "lon": 12.532876,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-falkoner"
+  },
+  {
+   "n": "Scandic Aalborg City",
+   "ville": "Aalborg",
+   "pays": "DNK",
+   "lat": 57.04392,
+   "lon": 9.912053,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-aalborg-city"
+  },
+  {
+   "n": "Scandic Kødbyen",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.668083,
+   "lon": 12.55893,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kodbyen"
+  },
+  {
+   "n": "Scandic Sydhavnen",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.655014,
+   "lon": 12.542417,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sydhavnen"
+  },
+  {
+   "n": "Scandic Palace Hotel",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.676136,
+   "lon": 12.570144,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-palace"
+  },
+  {
+   "n": "Scandic The Mayor",
+   "ville": "Aarhus",
+   "pays": "DNK",
+   "lat": 56.150913,
+   "lon": 10.202718,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-the-mayor"
+  },
+  {
+   "n": "Scandic Webers",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.673237,
+   "lon": 12.561163,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-webers"
+  },
+  {
+   "n": "Scandic Sønderborg",
+   "ville": "Sønderborg",
+   "pays": "DNK",
+   "lat": 54.929806,
+   "lon": 9.80607,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-sonderborg"
+  },
+  {
+   "n": "Scandic Hvidovre",
+   "ville": "Hvidovre",
+   "pays": "DNK",
+   "lat": 55.64649,
+   "lon": 12.45944,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hvidovre"
+  },
+  {
+   "n": "Scandic Olympic",
+   "ville": "Esbjerg",
+   "pays": "DNK",
+   "lat": 55.466953,
+   "lon": 8.442107,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-olympic"
+  },
+  {
+   "n": "Scandic Ringsted",
+   "ville": "Ringsted",
+   "pays": "DNK",
+   "lat": 55.450607,
+   "lon": 11.787129,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-ringsted"
+  },
+  {
+   "n": "Scandic Aalborg Øst",
+   "ville": "Aalborg",
+   "pays": "DNK",
+   "lat": 57.02102,
+   "lon": 9.963698,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-aalborg-ost"
+  },
+  {
+   "n": "Scandic Aarhus City",
+   "ville": "Aarhus",
+   "pays": "DNK",
+   "lat": 56.15418,
+   "lon": 10.20514,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-aarhus-city"
+  },
+  {
+   "n": "Scandic Kolding",
+   "ville": "Kolding",
+   "pays": "DNK",
+   "lat": 55.532097,
+   "lon": 9.470907,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-kolding"
+  },
+  {
+   "n": "Scandic Aarhus Vest",
+   "ville": "Aarhus",
+   "pays": "DNK",
+   "lat": 56.166405,
+   "lon": 10.150745,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-aarhus-vest"
+  },
+  {
+   "n": "Scandic Front",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.681263,
+   "lon": 12.593207,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-front",
+   "mail": "front@scandichotels.com",
+   "e": "reouverture"
+  },
+  {
+   "n": "Scandic Glostrup",
+   "ville": "Glostrup",
+   "pays": "DNK",
+   "lat": 55.668484,
+   "lon": 12.419142,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-glostrup"
+  },
+  {
+   "n": "Scandic Roskilde Park",
+   "ville": "Roskilde",
+   "pays": "DNK",
+   "lat": 55.632065,
+   "lon": 12.079854,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-roskilde-park"
+  },
+  {
+   "n": "Scandic Regina",
+   "ville": "Herning",
+   "pays": "DNK",
+   "lat": 56.13339,
+   "lon": 8.979028,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-regina"
+  },
+  {
+   "n": "Scandic Silkeborg",
+   "ville": "Silkeborg",
+   "pays": "DNK",
+   "lat": 56.17077,
+   "lon": 9.513806,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-silkeborg"
+  },
+  {
+   "n": "Scandic Odense",
+   "ville": "Odense",
+   "pays": "DNK",
+   "lat": 55.360344,
+   "lon": 10.341095,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-odense"
+  },
+  {
+   "n": "Scandic Copenhagen",
+   "ville": "Copenhagen",
+   "pays": "DNK",
+   "lat": 55.674644,
+   "lon": 12.559046,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-copenhagen"
+  },
+  {
+   "n": "Scandic Hamburg Emporio",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.55594,
+   "lon": 9.982013,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-hamburg-emporio"
+  },
+  {
+   "n": "Scandic Berlin Potsdamer Platz",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.505924,
+   "lon": 13.3753,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-berlin-potsdamer-platz"
+  },
+  {
+   "n": "Scandic Charlottenburg",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.499386,
+   "lon": 13.318989,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-charlottenburg"
+  },
+  {
+   "n": "Scandic Berlin Kurfürstendamm",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.500164,
+   "lon": 13.338112,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-berlin-kurfurstendamm"
+  },
+  {
+   "n": "Scandic Frankfurt Museumsufer",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.1053,
+   "lon": 8.668751,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-frankfurt-museumsufer"
+  },
+  {
+   "n": "Scandic Frankfurt Hafenpark",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.10961,
+   "lon": 8.707256,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-frankfurt-hafenpark"
+  },
+  {
+   "n": "Scandic München Macherei",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.12968,
+   "lon": 11.621613,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-munich-macherei"
+  },
+  {
+   "n": "Scandic Nürnberg Central",
+   "ville": "Nuremberg",
+   "pays": "DEU",
+   "lat": 49.44654,
+   "lon": 11.077976,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-nuernberg-central"
+  },
+  {
+   "n": "Scandic Stuttgart Europaviertel",
+   "ville": "Stuttgart",
+   "pays": "DEU",
+   "lat": 48.79334,
+   "lon": 9.179539,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-stuttgart-europaviertel"
+  },
+  {
+   "n": "Scandic Gdansk",
+   "ville": "Gdańsk",
+   "pays": "POL",
+   "lat": 54.35648,
+   "lon": 18.646524,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-gdansk"
+  },
+  {
+   "n": "Scandic Wroclaw",
+   "ville": "Wrocław",
+   "pays": "POL",
+   "lat": 51.101364,
+   "lon": 17.028078,
+   "url": "https://www.scandichotels.com/en/hotels/scandic-wroclaw"
+  },
+  {
+   "n": "Scandic Köping",
+   "ville": "Köping",
+   "pays": "SWE",
+   "lat": 59.5112158,
+   "lon": 15.9849971,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-expands-with-new-franchise-hotel-in-koping/",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Kysthotellet Grenaa",
+   "ville": "Grenaa",
+   "pays": "DNK",
+   "lat": 56.4044019,
+   "lon": 10.9130451,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-hotels-group-expands-in-denmark-with-new-franchise-hotel-in-grenaa/",
+   "a": 2027,
+   "e": "chantier"
+  },
+  {
+   "n": "Scandic Freiburg",
+   "ville": "Freiburg im Breisgau",
+   "pays": "DEU",
+   "lat": 47.9953381,
+   "lon": 7.8417027,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-enters-freiburg-and-strengthens-german-growth-journey",
+   "a": 2027,
+   "e": "chantier"
+  },
+  {
+   "n": "Scandic Sälen",
+   "ville": "Sälen",
+   "pays": "SWE",
+   "lat": 61.173325,
+   "lon": 12.991267,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2025/scandic-to-open-alpine-hotel-in-salen/",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Go Drottninggatan",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.3326531,
+   "lon": 18.0626317,
+   "url": "https://www.scandichotels.com/en/about/new-hotels",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Frankfurt Messe",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.1115781,
+   "lon": 8.6444501,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-opens-third-hotel-in-frankfurt",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Uppsala Södra City",
+   "ville": "Uppsala",
+   "pays": "SWE",
+   "lat": 59.8533124,
+   "lon": 17.645781,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2025/scandic-to-establish-new-hotel-in-uppsala",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Hamburg StadtKontor",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.5493317,
+   "lon": 10.0065194,
+   "url": "https://www.scandichotels.com/en/about/new-hotels",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Finnsnes",
+   "ville": "Finnsnes",
+   "pays": "NOR",
+   "lat": 69.2296016,
+   "lon": 17.9812966,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-strengthens-position-in-northern-norway-with-new-franchise-hotel/",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Go Tromsø",
+   "ville": "Tromsø",
+   "pays": "NOR",
+   "lat": 69.6489,
+   "lon": 18.9551,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-go-to-open-in-tromso/",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Go Stavanger",
+   "ville": "Stavanger",
+   "pays": "NOR",
+   "lat": 58.97,
+   "lon": 5.7331,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/new-scandic-go-in-stavanger/",
+   "a": 2028,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Globe area",
+   "ville": "Stockholm",
+   "pays": "SWE",
+   "lat": 59.2966553,
+   "lon": 18.0809799,
+   "url": "https://www.scandichotelsgroup.com/media/press-releases/2026/scandic-hotels-group-expands-in-stockholm-with-a-new-hotel-in-the-globe-area/",
+   "a": 2028,
+   "e": "chantier"
+  },
+  {
+   "n": "Scandic Ski",
+   "ville": "Ski",
+   "pays": "NOR",
+   "lat": 59.7190333,
+   "lon": 10.8342804,
+   "url": "https://www.scandichotels.com/en/about/new-hotels",
+   "a": 2029,
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Scandic Hamburg Heidenkampsweg",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.5510526,
+   "lon": 10.0257089,
+   "url": "https://www.scandichotels.com/en/about/new-hotels",
+   "a": 2030,
+   "e": "chantier"
+  }
+ ]
+}

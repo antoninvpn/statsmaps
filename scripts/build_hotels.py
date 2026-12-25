@@ -317,6 +317,8 @@ DOUBLETREE = os.path.join(RACINE, "scripts", "hotels-doubletree.json")
 MAMA_SHELTER = os.path.join(RACINE, "scripts", "hotels-mama-shelter.json")
 # THE HOXTON : thehoxton.com (23/12/2026).
 HOXTON = os.path.join(RACINE, "scripts", "hotels-hoxton.json")
+# SCANDIC : scandichotels.com (25/12/2026).
+SCANDIC = os.path.join(RACINE, "scripts", "hotels-scandic.json")
 # LES 8 MARQUES DE LOTTE : lottehotel.com (23/12/2026), un fichier par marque.
 LOTTE = [(m, os.path.join(RACINE, "scripts", "hotels-lotte-%s.json" % m))
          for m in ("signiel", "grandlotte", "lottehotel", "artvillas", "l7", "lottecity", "lotteresort", "breev")]
@@ -380,7 +382,7 @@ LUXURY_COLLECTION = os.path.join(RACINE, "scripts", "hotels-luxury-collection.js
 LISTES = [("ritz", RITZ_CARLTON), ("taj", TAJ), ("raffles", RAFFLES), ("clubmed", CLUB_MED),
           ("fourseasons", FOUR_SEASONS), ("dorchester", DORCHESTER), ("imperial", IMPERIAL),
           ("intercontinental", INTERCONTINENTAL), ("luxurycollection", LUXURY_COLLECTION),
-          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("oberoi", OBEROI), ("roccoforte", ROCCOFORTE), ("bbhotels", BBHOTELS), ("holidayinnexpress", HOLIDAYINNEXPRESS), ("maybourne", MAYBOURNE), ("thepig", THEPIG), ("exclusive", EXCLUSIVE), ("iconic", ICONIC), ("autograph", AUTOGRAPH), ("sofitel", SOFITEL), ("holidayinnclub", HOLIDAYINNCLUB), ("grandhyatt", GRANDHYATT), ("ibisstyles", IBISSTYLES), ("ibisbudget", IBISBUDGET), ("ibis", IBIS), ("lemeridien", LEMERIDIEN), ("westin", WESTIN), ("hastings", HASTINGS), ("wandareign", WANDAREIGN), ("jumeirah", JUMEIRAH), ("hotelf1", HOTELF1), ("nihi", NIHI), ("hilton", HILTON), ("canopy", CANOPY), ("hyattregency", HYATTREGENCY), ("bdhotels", BDHOTELS), ("jkhotels", JKHOTELS), ("nobu", NOBU), ("doubletree", DOUBLETREE), ("mamashelter", MAMA_SHELTER), ("hoxton", HOXTON), *LOTTE, ("independant", INDEPENDANTS)]
+          ("sixsenses", SIX_SENSES), ("rosewood", ROSEWOOD), ("shangrila", SHANGRI_LA), ("waldorf", WALDORF), ("mandarin", MANDARIN), ("corinthia", CORINTHIA), ("oetker", OETKER), ("chevalblanc", CHEVAL_BLANC), ("langham", LANGHAM), ("peninsula", PENINSULA), ("bvlgari", BVLGARI), ("fairmont", FAIRMONT), ("airelles", AIRELLES), ("redcarnation", RED_CARNATION), ("regent", REGENT), ("parkhyatt", PARK_HYATT), ("stregis", ST_REGIS), ("barriere", BARRIERE), ("jwmarriott", JW_MARRIOTT), ("kempinski", KEMPINSKI), ("kimpton", KIMPTON), ("w", W_HOTELS), ("conrad", CONRAD), ("dan", DAN), ("curio", CURIO), ("holidayinn", HOLIDAYINN), ("banyantree", BANYANTREE), ("oberoi", OBEROI), ("roccoforte", ROCCOFORTE), ("bbhotels", BBHOTELS), ("holidayinnexpress", HOLIDAYINNEXPRESS), ("maybourne", MAYBOURNE), ("thepig", THEPIG), ("exclusive", EXCLUSIVE), ("iconic", ICONIC), ("autograph", AUTOGRAPH), ("sofitel", SOFITEL), ("holidayinnclub", HOLIDAYINNCLUB), ("grandhyatt", GRANDHYATT), ("ibisstyles", IBISSTYLES), ("ibisbudget", IBISBUDGET), ("ibis", IBIS), ("lemeridien", LEMERIDIEN), ("westin", WESTIN), ("hastings", HASTINGS), ("wandareign", WANDAREIGN), ("jumeirah", JUMEIRAH), ("hotelf1", HOTELF1), ("nihi", NIHI), ("hilton", HILTON), ("canopy", CANOPY), ("hyattregency", HYATTREGENCY), ("bdhotels", BDHOTELS), ("jkhotels", JKHOTELS), ("nobu", NOBU), ("doubletree", DOUBLETREE), ("mamashelter", MAMA_SHELTER), ("hoxton", HOXTON), *LOTTE, ("scandic", SCANDIC), ("independant", INDEPENDANTS)]
 
 # Les villes de ritzcarlton.com (en anglais) qui s'écrivent autrement en
 # français.
@@ -430,7 +432,7 @@ VILLES_FR = {
     "Marrakesh": "Marrakech", "Euboea": "Eubée", "North Malé Atoll": "Atoll de Malé Nord",
     "St. Moritz": "Saint-Moritz", "Sainte-Anne Island": "Île Sainte-Anne", "Oman": "Oman",
     "Bucharest": "Bucarest", "Edinburgh": "Édimbourg", "Guatemala City": "Guatemala", "Panama City": "Panama", "Beirut": "Beyrouth", "Fujairah": "Fujaïrah", "Tashkent": "Tachkent", "Hanoi": "Hanoï", "Da Nang": "Đà Nẵng", "Raa Atoll": "Atoll Raa", "Ras Al Khaimah": "Ras el Khaïmah", "Lhasa": "Lhassa",
-    "Palermo": "Palerme",
+    "Palermo": "Palerme", "Copenhagen": "Copenhague", "Gothenburg": "Göteborg", "Freiburg im Breisgau": "Fribourg-en-Brisgau",
     "Florence": "Florence", "Milan": "Milan", "Venice": "Venise", "Prague": "Prague",
     "Lisbon": "Lisbonne", "Seville": "Séville", "Alexandria": "Alexandrie", "Medina": "Médine",
     "Kuwait City": "Koweït", "Athens": "Athènes", "Baa Atoll": "Atoll Baa",
