@@ -1817,6 +1817,60 @@ MARQUES = [
      "adresse": "10 impasse du Grand Jardin",
      "lat": 48.627735, "lon": -1.98763,
      "url": {"fr": "https://www.bonoboplanet.com/", "en": "https://www.bonoboplanet.com/"}},
+
+    # Vendue par Adidas en 2022.
+    {"id": "reebok", "n": "Reebok", "cat": "sport", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "USA", "v": {"fr": "Boston", "en": "Boston"},
+     "adresse": "25 Drydock Avenue",
+     "lat": 42.344461, "lon": -71.029525,
+     "url": {"fr": "https://www.reebok.eu/fr-fr", "en": "https://www.reebok.com/"}},
+
+    # Même ensemble de bureaux qu'Undiz : point placé côté Undiz pour que les deux logos se rangent l'un au-dessus de l'autre.
+    {"id": "etam", "n": "Etam", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "familles Milchior et Tarica", "en": "Milchior and Tarica families"}]],
+     "iso": "FRA", "v": {"fr": "Clichy, près de Paris", "en": "Clichy, near Paris"},
+     "adresse": "57 rue Henri Barbusse",
+     "lat": 48.8992, "lon": 2.30335,
+     "url": {"fr": "https://www.etam.com/", "en": "https://www.etam.com/"}},
+
+    # Adresse du siège d'Estée Lauder ; pas d'adresse propre trouvée pour la marque.
+    {"id": "lamer", "n": "La Mer", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "767 Fifth Avenue",
+     "lat": 40.763538, "lon": -73.972252,
+     "url": {"fr": "https://www.cremedelamer.fr/", "en": "https://www.cremedelamer.com/"}},
+
+    # Rachetée à Lafuma (Calida) en 2020.
+    {"id": "oxbow", "n": "Oxbow", "cat": "sport", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Emmanuel Debruères"], ["🇫🇷", "Jean-Christophe Chetail"], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "FRA", "v": {"fr": "Mérignac, près de Bordeaux", "en": "Mérignac, near Bordeaux"},
+     "adresse": "5 avenue Pythagore",
+     "lat": 44.829722, "lon": -0.685574,
+     "url": {"fr": "https://www.oxbowshop.com/fr/", "en": "https://www.oxbowshop.com/"}},
+
+    {"id": "makeupbymario", "n": "Makeup by Mario", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Mario Dedivanovic"], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "135 East 57th Street",
+     "lat": 40.761448, "lon": -73.9696,
+     "url": {"fr": "https://www.makeupbymario.com/", "en": "https://www.makeupbymario.com/"}},
+
+    {"id": "essence", "n": "essence", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", "cosnova"], ["🇩🇪", {"fr": "Christina Oster-Daum et Javier González", "en": "Christina Oster-Daum and Javier González"}]],
+     "iso": "DEU", "v": {"fr": "Sulzbach, près de Francfort", "en": "Sulzbach, near Frankfurt"},
+     "adresse": "Am Limespark 2",
+     "lat": 50.12883, "lon": 8.519603,
+     "url": {"fr": "https://www.essence.eu/fr-fr", "en": "https://www.essence.eu/"}},
+
+    # Anastasia Soare est redevenue majoritaire en décembre 2025 ; ses prêteurs et TPG (environ 6 %) ont le reste.
+    {"id": "anastasia", "n": "Anastasia Beverly Hills", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Anastasia Soare"], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "10635 Santa Monica Boulevard",
+     "lat": 34.053613, "lon": -118.4305,
+     "url": {"fr": "https://www.anastasiabeverlyhills.com/", "en": "https://www.anastasiabeverlyhills.com/"}},
 ]
 
 
