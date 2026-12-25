@@ -1909,6 +1909,52 @@ MARQUES = [
      "adresse": "",
      "lat": 48.803125, "lon": 2.486099,
      "url": {"fr": "https://oni-sama.fr/", "en": "https://oni-sama.fr/"}},
+
+    # Vendue par Kendo (LVMH) à Windsong en septembre 2025.
+    {"id": "kvd", "n": "KVD Beauty (Kat Von D)", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Windsong Global"]],
+     "iso": "USA", "v": {"fr": "Westport, près de New York", "en": "Westport, near New York"},
+     "adresse": "15 Riverside Avenue",
+     "lat": 41.122323, "lon": -73.370211,
+     "url": {"fr": "https://kvdbeauty.com/", "en": "https://kvdbeauty.com/"}},
+
+    # Société à part (VB Beauty US), adresse des conditions générales du site.
+    {"id": "vbbeauty", "n": "Victoria Beckham Beauty", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Victoria et David Beckham", "en": "Victoria and David Beckham"}], ["🇬🇧", "NEO Investment Partners"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "524 Broadway",
+     "lat": 40.722829, "lon": -73.998885,
+     "url": {"fr": "https://victoriabeckhambeauty.com/", "en": "https://victoriabeckhambeauty.com/"}},
+
+    {"id": "bioderma", "n": "Bioderma", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "NAOS"], ["🇫🇷", {"fr": "fonds de dotation Jean-Noël Thorel", "en": "Jean-Noël Thorel endowment fund"}]],
+     "iso": "FRA", "v": {"fr": "Aix-en-Provence", "en": "Aix-en-Provence"},
+     "adresse": "355 rue Pierre-Simon Laplace",
+     "lat": 43.476637, "lon": 5.378955,
+     "url": {"fr": "https://www.bioderma.fr/", "en": "https://www.bioderma.us/"}},
+
+    # Kenvue (Summit) a été racheté par Kimberly-Clark le 02/11/2026 ; à revérifier si les bureaux bougent.
+    {"id": "neutrogena", "n": "Neutrogena", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Kimberly-Clark"]],
+     "iso": "USA", "v": {"fr": "Summit, près de New York", "en": "Summit, near New York"},
+     "adresse": "1 Kenvue Way",
+     "lat": 40.709097, "lon": -74.342495,
+     "url": {"fr": "https://www.neutrogena.com/", "en": "https://www.neutrogena.com/"}},
+
+    # Entrée en bourse demandée en novembre 2026.
+    {"id": "beautyofjoseon", "n": "Beauty of Joseon", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "Goodai Global"], ["🇰🇷", "Cheun Ju-hyuk"]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "541 Eonju-ro",
+     "lat": 37.50623, "lon": 127.040498,
+     "url": {"fr": "https://beautyofjoseon.com/", "en": "https://beautyofjoseon.com/"}},
+
+    {"id": "klorane", "n": "Klorane", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Pierre Fabre"], ["🇫🇷", "Fondation Pierre Fabre"]],
+     "iso": "FRA", "v": {"fr": "Lavaur, près de Toulouse", "en": "Lavaur, near Toulouse"},
+     "adresse": "Les Cauquillous",
+     "lat": 43.724019, "lon": 1.748281,
+     "url": {"fr": "https://www.klorane.com/fr-fr", "en": "https://www.klorane.com/uk-en"}},
 ]
 
 
