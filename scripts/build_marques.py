@@ -2369,6 +2369,36 @@ MARQUES = [
      "adresse": "15 rue Pierre et Marie Curie",
      "lat": 48.54614, "lon": -2.798865,
      "url": {"fr": "https://lartisanbrossier.com/", "en": "https://lartisanbrossier.com/en"}},
+
+    # Marque de Kenvue, comme Neutrogena (mêmes coordonnées exprès) ; à revérifier si les bureaux bougent.
+    {"id": "ogx", "n": "OGX", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Kimberly-Clark"]],
+     "iso": "USA", "v": {"fr": "Summit, près de New York", "en": "Summit, near New York"},
+     "adresse": "1 Kenvue Way",
+     "lat": 40.709097, "lon": -74.342495,
+     "url": {"fr": "https://www.ogxbeauty.fr/", "en": "https://www.ogxbeauty.com/"}},
+
+    {"id": "amika", "n": "amika", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Bansk Group (majoritaire)", "en": "Bansk Group (majority)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "25 Kent Avenue, Brooklyn",
+     "lat": 40.722963, "lon": -73.957804,
+     "url": {"fr": "https://loveamika.com/", "en": "https://loveamika.com/"}},
+
+    {"id": "wetbrush", "n": "Wet Brush", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Beauty by Imagination"], ["🇺🇸", "ACON Investments"]],
+     "iso": "USA", "v": {"fr": "Hauppauge, près de New York", "en": "Hauppauge, near New York"},
+     "adresse": "5 Adams Avenue",
+     "lat": 40.822437, "lon": -73.255361,
+     "url": {"fr": "https://wetbrush.com/", "en": "https://wetbrush.com/"}},
+
+    # Placée à la mairie du 16e exprès : l'adresse déclarée est peut-être un domicile.
+    {"id": "iseelk", "n": "iSeelk", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Luxecom Distribution"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "",
+     "lat": 48.863643, "lon": 2.276383,
+     "url": {"fr": "https://iseelk.com/", "en": "https://iseelk.com/"}},
 ]
 
 
