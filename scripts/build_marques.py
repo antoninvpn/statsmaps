@@ -2309,6 +2309,66 @@ MARQUES = [
      "adresse": "432 Park Avenue South",
      "lat": 40.744216, "lon": -73.983654,
      "url": {"fr": "https://olaplex.com/", "en": "https://olaplex.com/"}},
+
+    # Bail signé en 2026 au 12 Farnsworth Street (avant : 1 Design Center Place).
+    {"id": "livingproof", "n": "Living Proof", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇬🇧", "Unilever"]],
+     "iso": "USA", "v": {"fr": "Boston", "en": "Boston"},
+     "adresse": "12 Farnsworth Street",
+     "lat": 42.35121, "lon": -71.048797,
+     "url": {"fr": "https://www.livingproof.com/", "en": "https://www.livingproof.com/"}},
+
+    # En bourse (Euronext Growth) depuis le 14/07/2026.
+    {"id": "leslipfrancais", "n": "Le Slip Français", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire", "en": "publicly listed, no majority shareholder"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "6 rue de Paradis",
+     "lat": 48.874562, "lon": 2.354691,
+     "url": {"fr": "https://www.leslipfrancais.fr/", "en": "https://www.leslipfrancais.fr/"}},
+
+    # Rachetée par L'Oréal en 2025.
+    {"id": "colorwow", "n": "Color Wow", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "Wilton, près de New York", "en": "Wilton, near New York"},
+     "adresse": "195 Danbury Road",
+     "lat": 41.184821, "lon": -73.42223,
+     "url": {"fr": "https://colorwowhair.com/", "en": "https://colorwowhair.com/"}},
+
+    # Division Produits Professionnels de L'Oréal, avec Garnier et Mixa (mêmes coordonnées exprès).
+    {"id": "lorealprofessionnel", "n": "L'Oréal Professionnel", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891366, "lon": 2.296421,
+     "url": {"fr": "https://www.lorealprofessionnel.fr/", "en": "https://www.lorealprofessionnel.com/"}},
+
+    {"id": "kerastase", "n": "Kérastase", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891366, "lon": 2.296421,
+     "url": {"fr": "https://www.kerastase.fr/", "en": "https://www.kerastase.com/"}},
+
+    {"id": "labonnebrosse", "n": "La Bonne Brosse", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Flore des Robert et Pauline Laurent (fondatrices)", "en": "Flore des Robert and Pauline Laurent (founders)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "60 rue Pierre Charron",
+     "lat": 48.869459, "lon": 2.303448,
+     "url": {"fr": "https://www.labonnebrosse.com/", "en": "https://www.labonnebrosse.com/"}},
+
+    {"id": "masonpearson", "n": "Mason Pearson", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Michael Pearson"]],
+     "iso": "GBR", "v": {"fr": "Rainham, près de Londres", "en": "Rainham, near London"},
+     "adresse": "7 Easter Park, Ferry Lane South",
+     "lat": 51.506382, "lon": 0.180813,
+     "url": {"fr": "https://masonpearson.com/", "en": "https://masonpearson.com/"}},
+
+    {"id": "lartisanbrossier", "n": "L'Artisan Brossier", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Vikim Diffusion (Thomas et Isabelle Villeneuve)", "en": "Vikim Diffusion (Thomas and Isabelle Villeneuve)"}]],
+     "iso": "FRA", "v": {"fr": "Plérin, près de Saint-Brieuc", "en": "Plérin, near Saint-Brieuc"},
+     "adresse": "15 rue Pierre et Marie Curie",
+     "lat": 48.54614, "lon": -2.798865,
+     "url": {"fr": "https://lartisanbrossier.com/", "en": "https://lartisanbrossier.com/en"}},
 ]
 
 
