@@ -1985,6 +1985,45 @@ MARQUES = [
      "adresse": "Georgstraße 3",
      "lat": 52.257502, "lon": 9.048463,
      "url": {"fr": "https://khadi.fr/", "en": "https://khadi.de/"}},
+
+    # Marque d'Auchan : adresse du siège d'Auchan.
+    {"id": "inextenso", "n": "Inextenso", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Auchan"], ["🇫🇷", {"fr": "Association familiale Mulliez", "en": "Mulliez Family Association"}]],
+     "iso": "FRA", "v": {"fr": "Villeneuve-d'Ascq, près de Lille", "en": "Villeneuve-d'Ascq, near Lille"},
+     "adresse": "200 rue de la Recherche",
+     "lat": 50.649844, "lon": 3.151211,
+     "url": {"fr": "https://www.auchan.fr/inextenso/ep-inextenso", "en": "https://www.auchan.fr/inextenso/ep-inextenso"}},
+
+    # APR est cotée en bourse ; part du fondateur au 30/06/2026.
+    {"id": "medicube", "n": "Medicube", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "APR"], ["🇰🇷", "Kim Byung-hoon", 31.9]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "300 Olympic-ro, Lotte World Tower",
+     "lat": 37.512554, "lon": 127.102679,
+     "url": {"fr": "https://medicube.us/", "en": "https://medicube.us/"}},
+
+    # Relancée en 2026 par LAP Groupe (qui a aussi Qiriness).
+    {"id": "barbaragould", "n": "Barbara Gould", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LAP Groupe"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "33 avenue de Wagram",
+     "lat": 48.876768, "lon": 2.296912,
+     "url": {"fr": "https://barbaragould.com/", "en": "https://barbaragould.com/"}},
+
+    # Vendue par la famille Mulliez en 2023.
+    {"id": "pimkie", "n": "Pimkie", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Amoniss"], ["🇫🇷", "Salih Halassi"]],
+     "iso": "FRA", "v": {"fr": "Villeneuve-d'Ascq, près de Lille", "en": "Villeneuve-d'Ascq, near Lille"},
+     "adresse": "18 rue Denis Papin",
+     "lat": 50.648188, "lon": 3.128489,
+     "url": {"fr": "https://www.pimkie.fr/", "en": "https://www.pimkie.fr/"}},
+
+    {"id": "tao", "n": "Tape à l'œil", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Mulliez", "en": "Mulliez family"}]],
+     "iso": "FRA", "v": {"fr": "Wasquehal, près de Lille", "en": "Wasquehal, near Lille"},
+     "adresse": "24 avenue du Grand Cottignies",
+     "lat": 50.683163, "lon": 3.125007,
+     "url": {"fr": "https://www.taokids.com/", "en": "https://www.taokids.com/"}},
 ]
 
 
