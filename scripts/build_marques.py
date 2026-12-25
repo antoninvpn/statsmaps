@@ -2032,6 +2032,30 @@ MARQUES = [
      "adresse": "10 Slingsby Place",
      "lat": 51.512729, "lon": -0.126136,
      "url": {"fr": "https://www.leecooper.fr/", "en": "https://www.leecooper.com/"}},
+
+    # Siège passé de San Francisco à Los Angeles en 2026 (offre d'emploi officielle du 16/12/2026 :
+    # « Los Angeles HQ in the Arts District ») ; rue non publiée, donc centre du quartier.
+    {"id": "everlane", "n": "Everlane", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇨🇳", {"fr": "Shein (majoritaire)", "en": "Shein (majority)"}]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "",
+     "lat": 34.041239, "lon": -118.23445,
+     "url": {"fr": "https://www.everlane.com/", "en": "https://www.everlane.com/"}},
+
+    {"id": "longchamp", "n": "Longchamp", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Cassegrain", "en": "Cassegrain family"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "43 rue Vineuse",
+     "lat": 48.861138, "lon": 2.28551,
+     "url": {"fr": "https://www.longchamp.com/fr/fr/", "en": "https://www.longchamp.com/"}},
+
+    {"id": "hairborist", "n": "Hairborist", "cat": "beaute", "d": "🇧🇪",
+     "proprio": [["🇧🇪", {"fr": "Frédéric Bodart et Bernadette De Coster (fondateurs)",
+                          "en": "Frédéric Bodart and Bernadette De Coster (founders)"}]],
+     "iso": "BEL", "v": {"fr": "Meulebeke, près de Courtrai", "en": "Meulebeke, near Kortrijk"},
+     "adresse": "Steenovenstraat 54",
+     "lat": 50.955962, "lon": 3.326329,
+     "url": {"fr": "https://hairborist.com/fr/", "en": "https://hairborist.com/en/"}},
 ]
 
 
