@@ -275,7 +275,7 @@ MARQUES = [
      "lat": 40.76388, "lon": -73.971616,
      "url": {"fr": "https://www.ralphlauren.fr/", "en": "https://www.ralphlauren.com/"}},
 
-    {"id": "zara", "n": "Zara", "depuis": 1975, "cat": "economique", "d": "🇪🇸",
+    {"id": "zara", "n": "Zara", "depuis": 1975, "cat": "fastfashion", "d": "🇪🇸",
      "proprio": [["🇪🇸", "Inditex"]],
      "iso": "ESP", "v": {"fr": "Arteixo, près de La Corogne", "en": "Arteixo, near A Coruña"},
      "adresse": "Avenida da Deputación, Sabón",
@@ -352,7 +352,7 @@ MARQUES = [
      "url": {"fr": "https://www.gucci.com/fr/fr/", "en": "https://www.gucci.com/"}},
 
     # Siège officiel à Yamaguchi ; grands bureaux à Tokyo (Ariake et Roppongi).
-    {"id": "uniqlo", "n": "Uniqlo", "cat": "economique", "d": "🇯🇵",
+    {"id": "uniqlo", "n": "Uniqlo", "cat": "fastfashion", "d": "🇯🇵",
      "proprio": [["🇯🇵", "Fast Retailing"]],
      "iso": "JPN", "v": {"fr": "Yamaguchi", "en": "Yamaguchi"},
      "adresse": "10717-1 Sayama",
@@ -709,7 +709,7 @@ MARQUES = [
      "url": {"fr": "https://www.celine.com/fr-fr/home", "en": "https://www.celine.com/"}},
 
     # Cotée en bourse ; part du capital au 31/08/2026 (environ 85 % des votes).
-    {"id": "hm", "n": "H&M", "cat": "economique", "d": "🇸🇪",
+    {"id": "hm", "n": "H&M", "cat": "fastfashion", "d": "🇸🇪",
      "proprio": [["🇸🇪", {"fr": "famille Persson", "en": "Persson family"}, 68.3]],
      "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
      "adresse": "Mäster Samuelsgatan 46A",
@@ -2245,6 +2245,31 @@ MARQUES = [
      "adresse": "La Croix des Archers",
      "lat": 47.773651, "lon": -2.133019,
      "url": {"fr": "https://www.yves-rocher.fr/", "en": "https://yvesrocherusa.com/"}},
+
+    # Une vente est à l'étude (Silvio Denz, 11/2026). Usine à Wingen-sur-Moder (Alsace).
+    {"id": "lalique", "n": "Lalique", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Lalique Group"], ["🇨🇭", {"fr": "Silvio Denz (majoritaire)", "en": "Silvio Denz (majority)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "30 rue de Prony",
+     "lat": 48.881538, "lon": 2.306325,
+     "url": {"fr": "https://fr.lalique.com/", "en": "https://us.lalique.com/"}},
+
+    # L'ancien siège du 325 rue Saint-Martin est vendu et fermé depuis le 31/12/2025 ;
+    # la société a été absorbée : adresse de Puig France, comme Rabanne.
+    {"id": "jeanpaulgaultier", "n": "Jean Paul Gaultier", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "65-67 avenue des Champs-Élysées",
+     "lat": 48.870505, "lon": 2.304197,
+     "url": {"fr": "https://www.jeanpaulgaultier.com/fr/fr/", "en": "https://www.jeanpaulgaultier.com/"}},
+
+    # genosys-france.com est le distributeur français ; siège donné par dtsmg.com.
+    {"id": "genosys", "n": "Genosys", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "DTS MG"]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "9 Nonhyeon-ro 133-gil, Gangnam-gu",
+     "lat": 37.51500, "lon": 127.02920,
+     "url": {"fr": "https://genosys-france.com/", "en": "https://dtsmg.com/"}},
 ]
 
 
