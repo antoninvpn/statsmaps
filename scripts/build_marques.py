@@ -2540,6 +2540,62 @@ MARQUES = [
      "adresse": "411 Seocho-daero, GT Tower",
      "lat": 37.498063, "lon": 127.025944,
      "url": {"fr": "https://us.knockofficial.com/", "en": "https://us.knockofficial.com/"}},
+
+    {"id": "nyx", "n": "NYX Professional Makeup", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "888 North Douglas Street",
+     "lat": 33.930271, "lon": -118.383053,
+     "url": {"fr": "https://www.nyxcosmetics.fr/", "en": "https://www.nyxcosmetics.com/"}},
+
+    {"id": "moira", "n": "Moira Cosmetics", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Christine Ko (fondatrice)", "en": "Christine Ko (founder)"}]],
+     "iso": "USA", "v": {"fr": "Commerce, près de Los Angeles", "en": "Commerce, near Los Angeles"},
+     "adresse": "6316 Chalet Drive",
+     "lat": 33.973804, "lon": -118.1359,
+     "url": {"fr": "https://www.moirabeauty.com/", "en": "https://www.moirabeauty.com/"}},
+
+    {"id": "wonderskin", "n": "Wonderskin", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["", {"fr": "ses fondateurs, dont Michael Malinsky", "en": "its founders, including Michael Malinsky"}], ["🇺🇸", {"fr": "Insight Partners (minoritaire)", "en": "Insight Partners (minority)"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "Vox Studios, 1-45 Durham Street",
+     "lat": 51.486244, "lon": -0.118901,
+     "url": {"fr": "https://eu.wonderskin.com/", "en": "https://wonderskin.com/"}},
+
+    {"id": "artdeco", "n": "Artdeco", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇮🇹", {"fr": "Sodalis (majoritaire)", "en": "Sodalis (majority)"}]],
+     "iso": "DEU", "v": {"fr": "Karlsfeld, près de Munich", "en": "Karlsfeld, near Munich"},
+     "adresse": "Gaußstraße 13",
+     "lat": 48.2217, "lon": 11.48204,
+     "url": {"fr": "https://artdeco.com/fr-fr", "en": "https://artdeco.com/"}},
+
+    {"id": "catrice", "n": "Catrice", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", "cosnova"], ["🇩🇪", {"fr": "Christina Oster-Daum et Javier González", "en": "Christina Oster-Daum and Javier González"}]],
+     "iso": "DEU", "v": {"fr": "Sulzbach, près de Francfort", "en": "Sulzbach, near Frankfurt"},
+     "adresse": "Am Limespark 2",
+     "lat": 50.12883, "lon": 8.519603,
+     "url": {"fr": "https://www.catrice.eu/fr-fr", "en": "https://www.catrice.eu/"}},
+
+    {"id": "yslbeauty", "n": "Yves Saint Laurent Beauty", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891366, "lon": 2.296421,
+     "url": {"fr": "https://www.yslbeauty.fr/", "en": "https://www.yslbeautyus.com/"}},
+
+    {"id": "haruharuwonder", "n": "Haruharu Wonder", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "DFS Company"]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "89 Seongsuil-ro",
+     "lat": 37.548385, "lon": 127.050765,
+     "url": {"fr": "https://haruharuwonder.com/", "en": "https://haruharuwonder.com/"}},
+
+    {"id": "moonshine", "n": "Moonshine", "cat": "beaute", "d": "🇧🇪",
+     "proprio": [["🇫🇷", {"fr": "Jordan Rondelli (fondateur)", "en": "Jordan Rondelli (founder)"}]],
+     "iso": "BEL", "v": {"fr": "Anderlecht, à Bruxelles", "en": "Anderlecht, in Brussels"},
+     "adresse": "61 rue du Sel",
+     "lat": 50.832986, "lon": 4.321396,
+     "url": {"fr": "https://moon-shine.fr/", "en": "https://moon-shine.fr/"}},
 ]
 
 
