@@ -2596,6 +2596,34 @@ MARQUES = [
      "adresse": "61 rue du Sel",
      "lat": 50.832986, "lon": 4.321396,
      "url": {"fr": "https://moon-shine.fr/", "en": "https://moon-shine.fr/"}},
+
+    {"id": "aromazone", "n": "Aroma-Zone", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇨🇭", {"fr": "Partners Group (majoritaire)", "en": "Partners Group (majority)"}], ["🇫🇷", {"fr": "Eurazeo (minoritaire)", "en": "Eurazeo (minority)"}], ["🇫🇷", {"fr": "famille Vausselin (minoritaire)", "en": "Vausselin family (minority)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "25 rue de l'École-de-Médecine",
+     "lat": 48.85156, "lon": 2.33997,
+     "url": {"fr": "https://www.aroma-zone.com/", "en": "https://www.aroma-zone.com/"}},
+
+    {"id": "thewhitecompany", "n": "The White Company", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Chrissie Rucker et Nick Wheeler", "en": "Chrissie Rucker and Nick Wheeler"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "2 Television Centre, 101 Wood Lane",
+     "lat": 51.510715, "lon": -0.225867,
+     "url": {"fr": "https://www.thewhitecompany.com/", "en": "https://www.thewhitecompany.com/"}},
+
+    {"id": "voluspa", "n": "Voluspa", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Traci et Troy Arntsen (fondateurs)", "en": "Traci and Troy Arntsen (founders)"}]],
+     "iso": "USA", "v": {"fr": "Irvine, près de Los Angeles", "en": "Irvine, near Los Angeles"},
+     "adresse": "2900 McCabe Way",
+     "lat": 33.678488, "lon": -117.843982,
+     "url": {"fr": "https://voluspa.com/", "en": "https://voluspa.com/"}},
+
+    {"id": "skandinavisk", "n": "Skandinavisk", "cat": "beaute", "d": "🇩🇰",
+     "proprio": [["", {"fr": "Shaun Russell (majoritaire)", "en": "Shaun Russell (majority)"}]],
+     "iso": "DNK", "v": {"fr": "Copenhague", "en": "Copenhagen"},
+     "adresse": "Ny Vestergade 7B",
+     "lat": 55.674025, "lon": 12.575913,
+     "url": {"fr": "https://www.skandinavisk.com/en-fr", "en": "https://www.skandinavisk.com/"}},
 ]
 
 
