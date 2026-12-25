@@ -2187,6 +2187,55 @@ MARQUES = [
      "adresse": "Havneholmen 17-19",
      "lat": 55.660651, "lon": 12.561623,
      "url": {"fr": "https://fr.pandora.net/", "en": "https://us.pandora.net/"}},
+
+    # Marque exploitée par la société Too Fashion (mentions légales de jerem.com).
+    {"id": "jerem", "n": "Jerem", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Skornik", "en": "Skornik family"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "91 boulevard Pereire",
+     "lat": 48.886396, "lon": 2.301198,
+     "url": {"fr": "https://jerem.com/", "en": "https://jerem.com/en"}},
+
+    # Société Chaussures de la Bièvre ; siège au magasin d'usine.
+    {"id": "hardrige", "n": "Hardrige", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Richard", "en": "Richard family"}]],
+     "iso": "FRA", "v": {"fr": "Sillans, près de Grenoble", "en": "Sillans, near Grenoble"},
+     "adresse": "207 rue Paul Dijon",
+     "lat": 45.338565, "lon": 5.386311,
+     "url": {"fr": "https://www.hardrige.com/", "en": "https://www.hardrige.com/"}},
+
+    # Siège déplacé de Minatojima à Sannomiya le 01/01/2025.
+    {"id": "asics", "n": "Asics", "cat": "sport", "d": "🇯🇵",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "JPN", "v": {"fr": "Kobe", "en": "Kobe"},
+     "adresse": "1-2-4 Sannomiya-cho, Chuo-ku",
+     "lat": 34.69038, "lon": 135.192932,
+     "url": {"fr": "https://www.asics.com/fr/fr-fr/", "en": "https://www.asics.com/us/en-us/"}},
+
+    # Redressement judiciaire en 02/2026, plan de continuation validé le 28/07/2026.
+    {"id": "okaidi", "n": "Okaïdi", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "IDKIDS"], ["🇫🇷", {"fr": "familles Duforest et Souflet", "en": "Duforest and Souflet families"}]],
+     "iso": "FRA", "v": {"fr": "Roubaix, près de Lille", "en": "Roubaix, near Lille"},
+     "adresse": "162 boulevard de Fourmies",
+     "lat": 50.674155, "lon": 3.184178,
+     "url": {"fr": "https://www.okaidi.fr/", "en": "https://www.okaidi.fr/"}},
+
+    # Même adresse que Vichy et Garnier (L'Oréal France).
+    {"id": "mixa", "n": "Mixa", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891366, "lon": 2.296421,
+     "url": {"fr": "https://www.mixa.fr/", "en": "https://www.mixa.fr/"}},
+
+    # Synalia : coopérative de bijoutiers indépendants.
+    {"id": "juliendorcel", "n": "Julien d'Orcel", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Synalia (coopérative de bijoutiers)", "en": "Synalia (jewellers' cooperative)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "42 rue d'Enghien",
+     "lat": 48.872332, "lon": 2.3491,
+     "url": {"fr": "https://www.juliendorcel.com/", "en": "https://www.juliendorcel.com/"}},
 ]
 
 
