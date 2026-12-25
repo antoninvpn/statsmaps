@@ -1773,6 +1773,50 @@ MARQUES = [
      "adresse": "Via Monte Baldo 20",
      "lat": 45.394534, "lon": 10.900561,
      "url": {"fr": "https://www.calzedonia.com/fr/", "en": "https://www.calzedonia.com/"}},
+
+    # Redwood est propriétaire depuis mars 2025 ; adresse d'après les conditions de vente du site (l'ancienne était Liebergerweg 28).
+    {"id": "hunkemoller", "n": "Hunkemöller", "cat": "economique", "d": "🇳🇱",
+     "proprio": [["🇺🇸", "Redwood Capital Management"]],
+     "iso": "NLD", "v": {"fr": "Hilversum, près d'Amsterdam", "en": "Hilversum, near Amsterdam"},
+     "adresse": "Koos Postemalaan 8",
+     "lat": 52.241559, "lon": 5.17082,
+     "url": {"fr": "https://www.hunkemoller.fr/", "en": "https://www.hunkemoller.com/"}},
+
+    {"id": "undiz", "n": "Undiz", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Groupe Etam", "en": "Etam Group"}], ["🇫🇷", {"fr": "familles Milchior et Tarica", "en": "Milchior and Tarica families"}]],
+     "iso": "FRA", "v": {"fr": "Clichy, près de Paris", "en": "Clichy, near Paris"},
+     "adresse": "6 rue Castérès",
+     "lat": 48.899069, "lon": 2.303388,
+     "url": {"fr": "https://www.undiz.com/", "en": "https://www.undiz.com/"}},
+
+    {"id": "diesel", "n": "Diesel", "cat": "premium", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "OTB"], ["🇮🇹", "Renzo Rosso"]],
+     "iso": "ITA", "v": {"fr": "Breganze, près de Vicence", "en": "Breganze, near Vicenza"},
+     "adresse": "Via dell'Industria 4-6",
+     "lat": 45.69245, "lon": 11.559808,
+     "url": {"fr": "https://www.diesel.com/fr-fr/", "en": "https://www.diesel.com/en-us/"}},
+
+    # Experienced Capital est majoritaire depuis 2019 ; les fondateurs, Monica Kylén et Mats Johansson, avaient gardé le reste. Position placée entre les numéros voisins (14 et 21).
+    {"id": "labruket", "n": "L:A Bruket", "cat": "beaute", "d": "🇸🇪",
+     "proprio": [["🇫🇷", "Experienced Capital"]],
+     "iso": "SWE", "v": {"fr": "Varberg, près de Göteborg", "en": "Varberg, near Gothenburg"},
+     "adresse": "Drottninggatan 18",
+     "lat": 57.10625, "lon": 12.25145,
+     "url": {"fr": "https://www.labruket.com/fr", "en": "https://www.labruket.com/"}},
+
+    {"id": "arket", "n": "ARKET", "cat": "premium", "d": "🇸🇪",
+     "proprio": [["🇸🇪", "H&M Group"]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Maria Skolgata 83",
+     "lat": 59.314858, "lon": 18.05413,
+     "url": {"fr": "https://www.arket.com/fr-fr/", "en": "https://www.arket.com/"}},
+
+    {"id": "bonobo", "n": "Bonobo", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Groupe Beaumanoir", "en": "Beaumanoir Group"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Malo", "en": "Saint-Malo"},
+     "adresse": "10 impasse du Grand Jardin",
+     "lat": 48.627735, "lon": -1.98763,
+     "url": {"fr": "https://www.bonoboplanet.com/", "en": "https://www.bonoboplanet.com/"}},
 ]
 
 
