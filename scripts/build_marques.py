@@ -2121,7 +2121,7 @@ MARQUES = [
      "proprio": [["🇫🇷", "L'Oréal Groupe"]],
      "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
      "adresse": "30 rue d'Alsace",
-     "lat": 48.891417, "lon": 2.29651,
+     "lat": 48.891366, "lon": 2.296421,
      "url": {"fr": "https://www.vichy.fr/", "en": "https://www.vichyusa.com/"}},
 
     # Même siège que Klorane (Pierre Fabre Dermo-Cosmétique) ; l'usine et les thermes sont à Avène.
@@ -2147,6 +2147,46 @@ MARQUES = [
      "adresse": "Alte Landstrasse 411",
      "lat": 47.24781, "lon": 8.707184,
      "url": {"fr": "https://www.swarovski.com/fr-FR/", "en": "https://www.swarovski.com/en-US/"}},
+
+    # Même adresse que Vichy (mentions légales de garnier.fr : « Garnier France », L'Oréal France).
+    {"id": "garnier", "n": "Garnier", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891366, "lon": 2.296421,
+     "url": {"fr": "https://www.garnier.fr/", "en": "https://www.garnierusa.com/"}},
+
+    # Famille Herz : 55,1 % de Beiersdorf par sa société maxingvest (12/2026).
+    {"id": "nivea", "n": "Nivea", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", "Beiersdorf"], ["🇩🇪", {"fr": "famille Herz (majoritaire)", "en": "Herz family (majority)"}]],
+     "iso": "DEU", "v": {"fr": "Hambourg", "en": "Hamburg"},
+     "adresse": "Beiersdorfstraße 1-9",
+     "lat": 53.582879, "lon": 9.95877,
+     "url": {"fr": "https://www.nivea.fr/", "en": "https://www.nivea.co.uk/"}},
+
+    # THOM : Altamir environ 55 %, le reste aux dirigeants, à Groupe Bertrand, etc.
+    {"id": "histoiredor", "n": "Histoire d'Or", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "THOM"], ["🇫🇷", {"fr": "Altamir (majoritaire)", "en": "Altamir (majority)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "55 rue d'Amsterdam",
+     "lat": 48.880384, "lon": 2.326964,
+     "url": {"fr": "https://www.histoiredor.com/", "en": "https://www.histoiredor.com/"}},
+
+    # Société Devinlec (Développement Innovation Leclerc).
+    {"id": "manegeabijoux", "n": "Le Manège à Bijoux", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "E.Leclerc"]],
+     "iso": "FRA", "v": {"fr": "Toulouse", "en": "Toulouse"},
+     "adresse": "21 rue Gaston Evrard",
+     "lat": 43.547533, "lon": 1.407298,
+     "url": {"fr": "https://lemanegeabijoux.leclerc/", "en": "https://lemanegeabijoux.leclerc/"}},
+
+    {"id": "pandora", "n": "Pandora", "cat": "joaillerie", "d": "🇩🇰",
+     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
+                       "en": "publicly listed, no majority shareholder"}]],
+     "iso": "DNK", "v": {"fr": "Copenhague", "en": "Copenhagen"},
+     "adresse": "Havneholmen 17-19",
+     "lat": 55.660651, "lon": 12.561623,
+     "url": {"fr": "https://fr.pandora.net/", "en": "https://us.pandora.net/"}},
 ]
 
 
