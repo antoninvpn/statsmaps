@@ -1955,6 +1955,36 @@ MARQUES = [
      "adresse": "Les Cauquillous",
      "lat": 43.724019, "lon": 1.748281,
      "url": {"fr": "https://www.klorane.com/fr-fr", "en": "https://www.klorane.com/uk-en"}},
+
+    # Née à Torquay ; siège d'après le site australien de la marque. Fabriquée sous licence selon les régions.
+    {"id": "quiksilver", "n": "Quiksilver", "cat": "sport", "d": "🇦🇺",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "AUS", "v": {"fr": "Gold Coast, près de Brisbane", "en": "Gold Coast, near Brisbane"},
+     "adresse": "1 Billabong Place",
+     "lat": -28.099716, "lon": 153.436706,
+     "url": {"fr": "https://www.quiksilver.fr/", "en": "https://www.quiksilver.com/"}},
+
+    {"id": "billabong", "n": "Billabong", "cat": "sport", "d": "🇦🇺",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "AUS", "v": {"fr": "Gold Coast, près de Brisbane", "en": "Gold Coast, near Brisbane"},
+     "adresse": "1 Billabong Place",
+     "lat": -28.099716, "lon": 153.436706,
+     "url": {"fr": "https://www.billabong.fr/", "en": "https://www.billabong.com/"}},
+
+    # Plus de siège propre depuis la fermeture de Huntington Beach : placée chez son propriétaire, adresse de ses conditions générales.
+    {"id": "roxy", "n": "Roxy", "cat": "sport", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "1411 Broadway",
+     "lat": 40.754211, "lon": -73.987565,
+     "url": {"fr": "https://www.roxy.fr/", "en": "https://www.roxy.com/"}},
+
+    {"id": "khadi", "n": "khadi", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", {"fr": "famille Polley", "en": "Polley family"}]],
+     "iso": "DEU", "v": {"fr": "Bückeburg, près de Hanovre", "en": "Bückeburg, near Hanover"},
+     "adresse": "Georgstraße 3",
+     "lat": 52.257502, "lon": 9.048463,
+     "url": {"fr": "https://khadi.fr/", "en": "https://khadi.de/"}},
 ]
 
 
