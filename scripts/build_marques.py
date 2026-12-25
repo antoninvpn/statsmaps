@@ -2101,6 +2101,13 @@ MARQUES = [
      "adresse": "34 boulevard des Italiens",
      "lat": 48.871304, "lon": 2.335102,
      "url": {"fr": "https://www.skinandout.fr/", "en": "https://www.skinandout.fr/"}},
+
+    {"id": "caudalie", "n": "Caudalie", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Mathilde et Bertrand Thomas (fondateurs)", "en": "Mathilde and Bertrand Thomas (founders)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "13 rue Pavée",
+     "lat": 48.856504, "lon": 2.360746,
+     "url": {"fr": "https://fr.caudalie.com/", "en": "https://us.caudalie.com/"}},
 ]
 
 
