@@ -667,14 +667,6 @@ MARQUES = [
      "lat": 43.63566, "lon": -79.42306,
      "url": {"fr": "https://theordinary.com/fr-fr", "en": "https://theordinary.com/"}},
 
-    # Estée Lauder n'a que la licence des parfums et de la beauté.
-    {"id": "aerin", "n": "Aerin", "cat": "luxe", "d": "🇺🇸",
-     "proprio": [["🇺🇸", "Aerin Lauder"]],
-     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
-     "adresse": "595 Madison Avenue",
-     "lat": 40.762442, "lon": -73.972068,
-     "url": {"fr": "https://www.aerin.com/", "en": "https://www.aerin.com/"}},
-
     # Marque suisse, avec une grande filiale allemande (Schwäbisch Gmünd). Les deux
     # actionnaires ont ensemble 77,1 % des votes et 34,2 % du capital (rapport 2025).
     {"id": "weleda", "n": "Weleda", "cat": "beaute", "d": "🇨🇭",
@@ -2236,6 +2228,23 @@ MARQUES = [
      "adresse": "42 rue d'Enghien",
      "lat": 48.872332, "lon": 2.3491,
      "url": {"fr": "https://www.juliendorcel.com/", "en": "https://www.juliendorcel.com/"}},
+
+    # Même siège que The Ordinary (DECIEM).
+    {"id": "niod", "n": "NIOD", "cat": "beaute", "d": "🇨🇦",
+     "proprio": [["🇨🇦", "DECIEM"], ["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "CAN", "v": {"fr": "Toronto", "en": "Toronto"},
+     "adresse": "15 Fraser Avenue",
+     "lat": 43.63566, "lon": -79.42306,
+     "url": {"fr": "https://niod.com/en-fr", "en": "https://niod.com/en-us"}},
+
+    # Siège historique (Laboratoires de Biologie Végétale Yves Rocher) ; la filiale
+    # des magasins français est à Rennes, la direction du groupe à Issy-les-Moulineaux.
+    {"id": "yvesrocher", "n": "Yves Rocher", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Groupe Rocher"], ["🇫🇷", {"fr": "famille Rocher", "en": "Rocher family"}]],
+     "iso": "FRA", "v": {"fr": "La Gacilly, près de Redon", "en": "La Gacilly, near Redon"},
+     "adresse": "La Croix des Archers",
+     "lat": 47.773651, "lon": -2.133019,
+     "url": {"fr": "https://www.yves-rocher.fr/", "en": "https://yvesrocherusa.com/"}},
 ]
 
 
