@@ -2399,6 +2399,21 @@ MARQUES = [
      "adresse": "",
      "lat": 48.863643, "lon": 2.276383,
      "url": {"fr": "https://iseelk.com/", "en": "https://iseelk.com/"}},
+
+    {"id": "leonorgreyl", "n": "Leonor Greyl", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Greyl", "en": "Greyl family"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "29 rue du Terrage",
+     "lat": 48.877587, "lon": 2.362121,
+     "url": {"fr": "https://www.leonorgreyl.com/", "en": "https://www.leonorgreyl.com/"}},
+
+    # Marque reprise fin 2023 par Alfaparf Milano ; Alfaparf France est à Clichy depuis 2026 (avant : Gennevilliers).
+    {"id": "eugeneperma", "n": "Eugène Perma", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇮🇹", "Alfaparf Milano"], ["🇮🇹", {"fr": "Roberto Franchina (majoritaire)", "en": "Roberto Franchina (majority)"}]],
+     "iso": "FRA", "v": {"fr": "Clichy, près de Paris", "en": "Clichy, near Paris"},
+     "adresse": "151 boulevard Victor-Hugo",
+     "lat": 48.903325, "lon": 2.319497,
+     "url": {"fr": "https://fr.eugeneperma-professionnel.com/", "en": "https://en.eugeneperma-professionnel.com/"}},
 ]
 
 
