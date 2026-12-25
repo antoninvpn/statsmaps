@@ -2056,6 +2056,51 @@ MARQUES = [
      "adresse": "Steenovenstraat 54",
      "lat": 50.955962, "lon": 3.326329,
      "url": {"fr": "https://hairborist.com/fr/", "en": "https://hairborist.com/en/"}},
+
+    {"id": "oliveclothing", "n": "Olive Clothing", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "famille Moore", "en": "Moore family"}]],
+     "iso": "GBR", "v": {"fr": "Cheltenham", "en": "Cheltenham"},
+     "adresse": "St George's Business Park, Alstone Lane",
+     "lat": 51.900968, "lon": -2.09721,
+     "url": {"fr": "https://www.oliveclothing.com/", "en": "https://www.oliveclothing.com/"}},
+
+    {"id": "bobbibrown", "n": "Bobbi Brown", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "575 Broadway",
+     "lat": 40.724619, "lon": -73.998064,
+     "url": {"fr": "https://www.bobbibrowncosmetics.fr/", "en": "https://www.bobbibrowncosmetics.com/"}},
+
+    # Quadrivio (Lifestyle Fund II) légèrement majoritaire depuis mars 2026, Kelly Massol reste à la tête.
+    {"id": "secretsdeloly", "n": "Les Secrets de Loly", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇮🇹", {"fr": "Quadrivio (majoritaire)", "en": "Quadrivio (majority)"}], ["🇫🇷", "Kelly Massol"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "56 rue Coriolis",
+     "lat": 48.838217, "lon": 2.388955,
+     "url": {"fr": "https://www.secretsdeloly.com/", "en": "https://www.secretsdeloly.com/"}},
+
+    # Même siège et même propriétaire que Bioderma.
+    {"id": "esthederm", "n": "Institut Esthederm", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "NAOS"], ["🇫🇷", {"fr": "fonds de dotation Jean-Noël Thorel", "en": "Jean-Noël Thorel endowment fund"}]],
+     "iso": "FRA", "v": {"fr": "Aix-en-Provence", "en": "Aix-en-Provence"},
+     "adresse": "355 rue Pierre-Simon Laplace",
+     "lat": 43.476637, "lon": 5.378955,
+     "url": {"fr": "https://www.esthederm.fr/", "en": "https://www.esthederm.com/"}},
+
+    {"id": "typology", "n": "Typology", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Ning Li (majoritaire)", "en": "Ning Li (majority)"}], ["", {"fr": "investisseurs", "en": "investors"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "18 avenue Parmentier",
+     "lat": 48.859926, "lon": 2.379158,
+     "url": {"fr": "https://www.typology.com/", "en": "https://us.typology.com/"}},
+
+    {"id": "skinandout", "n": "Skin & Out", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "sœurs Desazars (majoritaires)", "en": "Desazars sisters (majority)"}],
+                 ["🇫🇷", {"fr": "fondateurs de Caudalie", "en": "founders of Caudalie"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "34 boulevard des Italiens",
+     "lat": 48.871304, "lon": 2.335102,
+     "url": {"fr": "https://www.skinandout.fr/", "en": "https://www.skinandout.fr/"}},
 ]
 
 
