@@ -1,0 +1,900 @@
+# LES RAFFINERIES, une par ligne (voir build_raffineries.py) :
+#   identifiant;pays;nom (français/anglais si différent);propriétaires;état;année;latitude;longitude;approx;barils par jour
+# identifiant : w = liste de Wikipédia, c = ajoutée d'après Climate TRACE.
+# propriétaires : codes de raffineries-proprietaires.txt, avec leur part en %, séparés par « + ».
+# état : o = en service, f = fermée, c = en construction. année : celle de la fermeture.
+# « ~ » : position approximative (la ville, pas l'usine).
+w521;ABW;San Nicolas;valero;f;2012;12.431;-69.9082;;235000
+w95;AFG;Hairatan (Ghazanfar);ghazanfar;o;;37.2081;67.4083;;30000
+w96;AFG;Hairatan (Kam);kam;o;;37.21;67.41;~;11874
+w97;AFG;Hérat/Herat;ansar;o;;34.3419;62.2031;~;
+w9;AGO;Cabinda;gemcorp 90+sonangol 10;o;;-5.3915;12.2085;;60000
+w11;AGO;Lobito;sonangol;c;;-12.3293;13.6093;;200000
+w8;AGO;Luanda;sonangol;o;;-8.7798;13.2981;;65000
+w12;AGO;Malongo;chevron;o;;-5.39;12.19;~;15000
+w353;ALB;Ballsh;albanie;f;2019;40.6049;19.7559;;20000
+w355;ALB;Elbasan;bitex;o;;41.0863;20.0074;;4000
+w354;ALB;Fier;albanie;o;;40.701;19.5465;;10000
+w342;ARE;Abou Dabi (Umm Al-Nar)/Abu Dhabi (Umm Al-Nar);adnoc;o;;24.437;54.4926;;85000
+w344;ARE;Fujairah (Ecomar);ecomar;o;;25.1801;56.3443;;62000
+w345;ARE;Fujairah (Uniper);uniper;o;;25.1941;56.3558;;65000
+w343;ARE;Fujairah (VTTI);vitol;o;;25.1919;56.3537;;80000
+w347;ARE;Jebel Ali;enoc;o;;25.0076;55.0593;;210000
+w348;ARE;Ras el Khaïmah (Al Nakheel)/Ras Al Khaimah (Al Nakheel);anor;f;;25.7817;55.97;~;
+w346;ARE;Ruwais;adnoc 65+eni 20+omv 15;o;;24.1246;52.7199;;837000
+w747;ARG;Avellaneda;dapsa;o;;-34.6625;-58.3678;~;1300
+w746;ARG;Bahía Blanca;trafigura;o;;-38.7462;-62.2993;;31500
+w740;ARG;Buenos Aires (Dock Sud);mercuria;o;;-34.6561;-58.3271;;112000
+w742;ARG;Campana;pae;o;;-34.162;-58.9472;;100000
+w745;ARG;Campo Durán;refinor;o;;-22.206;-63.6625;;25200
+w739;ARG;La Plata;ypf;o;;-34.8831;-57.9127;;189000
+w741;ARG;Luján de Cuyo;ypf;o;;-33.0636;-68.9753;;106000
+w744;ARG;Plaza Huincul;ypf;o;;-38.9282;-69.1812;;25000
+w743;ARG;San Lorenzo;refisan;o;;-32.7274;-60.7429;;50000
+w730;AUS;Altona (Melbourne);exxon;f;2021;-37.8501;144.8504;;75000
+w732;AUS;Bulwer Island (Brisbane);bp;f;2015;-27.403;153.1394;;102000
+w727;AUS;Clyde (Sydney);shell;f;2012;-33.83;151.04;~;75000
+w734;AUS;Eromanga;ior;o;;-26.6676;143.2733;;1200
+w729;AUS;Geelong;viva;o;;-38.078;144.3818;;120000
+w726;AUS;Kurnell (Sydney);ampol;f;2014;-34.0173;151.2164;;124500
+w736;AUS;Kwinana;bp;f;2021;-32.2266;115.7639;;146000
+w733;AUS;Lytton (Brisbane);ampol;o;;-27.4131;153.1582;;109000
+w728;AUS;Matraville (Sydney);total;f;1985;-33.971;151.233;;45000
+w735;AUS;Port Stanvac;exxon;f;2003;-35.1102;138.4712;;100000
+w731;AUS;Westernport;bp;f;1984;-38.3487;145.2144;;35000
+w356;AUT;Schwechat;omv;o;;48.1444;16.4997;;204000
+w100;AZE;Bakou (Azerneftyag)/Baku (Azerneftyag);socar;f;2015;40.373;49.91;~;
+w99;AZE;Bakou (Heydar Aliyev)/Baku (Heydar Aliyev);socar;o;;40.4061;49.9218;;120000
+w362;BEL;Anvers (ATPC)/Antwerp (ATPC);vitol;f;2021;51.2508;4.3722;;35000
+w361;BEL;Anvers (ExxonMobil)/Antwerp (ExxonMobil);exxon;o;;51.2548;4.3404;;307000
+w363;BEL;Anvers (IBR)/Antwerp (IBR);gunvor;f;2020;51.3337;4.2904;;110000
+w360;BEL;Anvers (TotalEnergies)/Antwerp (TotalEnergies);total;o;;51.2656;4.3216;;338000
+w102;BGD;Chittagong;bpc;o;;22.2672;91.8027;;34000
+w104;BGD;Chittagong (Super Petrochemical);superpetro;o;;22.25;91.81;~;3000
+w105;BGD;Dacca (Bashundhara)/Dhaka (Bashundhara);bashundhara;o;;23.68;90.45;~;40000
+w103;BGD;Mongla (Petromax);petromaxbd;o;;22.5084;89.589;;2500
+w364;BGR;Bourgas/Burgas;lukoil;o;;42.5403;27.3269;;196000
+w101;BHR;Sitra;bapco;o;;26.1166;50.6046;;270000
+w522;BHS;Freeport (BORCO);borco;f;1985;26.52;-78.76;~;125000
+w357;BIH;Bosanski Brod;optima;f;2018;45.1305;17.9861;;24000
+w358;BLR;Mazyr;slavneft 42.6+belarus 42.8;o;;51.8913;29.322;;240000
+w359;BLR;Navapolatsk;naftan;o;;55.5234;28.5557;;240000
+w748;BOL;Cochabamba;ypfb;o;;-17.4533;-66.1238;;40500
+w752;BOL;Oro Negro;oronegro;o;;-17.9635;-62.9644;;2000
+w751;BOL;Reficruz;reficruz;o;;-17.78;-63.18;~;2000
+w749;BOL;Santa Cruz;ypfb;o;;-17.8748;-63.2024;;24000
+w750;BOL;Sucre;refisur;o;;-19.04;-65.24;~;3000
+w762;BRA;Araucária (REPAR);petrobras;o;;-25.5676;-49.3582;;208000
+w761;BRA;Betim (REGAP);petrobras;o;;-19.9739;-44.0962;;157000
+w769;BRA;Camaçari (Dax Oil);dax;o;;-12.70;-38.32;~;2100
+w753;BRA;Canoas (REFAP);petrobras;o;;-29.8735;-51.1591;;201000
+w757;BRA;Cubatão (RPBC);petrobras;o;;-23.8718;-46.4357;;170000
+w758;BRA;Duque de Caxias (REDUC);petrobras;o;;-22.7182;-43.267;;239000
+w760;BRA;Fortaleza (LUBNOR);petrobras;o;;-3.7164;-38.4723;;8000
+w764;BRA;Guamaré (Clara Camarão);brava;o;;-5.1323;-36.3844;;39600
+w765;BRA;Ipojuca (RNEST);petrobras;o;;-8.3794;-35.0179;;88000
+w766;BRA;Itaboraí (Boaventura);petrobras;c;;-22.6631;-42.8483;;
+w770;BRA;Itupeva (Univen);univen;o;;-23.15;-47.06;~;6900
+w759;BRA;Manaus (REAM);atem;o;;-3.146;-59.954;;46000
+w763;BRA;Mataripe (RLAM);acelen;o;;-12.7075;-38.5734;;333000
+w754;BRA;Mauá (RECAP);petrobras;o;;-23.6436;-46.4779;;57000
+w755;BRA;Paulínia (REPLAN);petrobras;o;;-22.7286;-47.1358;;434000
+w767;BRA;Rio Grande (Riograndense);petrobras 33.3+braskem 33.3+ultra 33.3;o;;-32.0471;-52.0889;;17000
+w768;BRA;Rio de Janeiro (Manguinhos);refit;o;;-22.8847;-43.2401;;15000
+w756;BRA;São José dos Campos (REVAP);petrobras;o;;-23.1908;-45.8208;;252000
+c54;BRN;Pulau Muara Besar;hengyi 70+brunei 30;o;;4.9983;115.1184;;175000
+c53;BRN;Seria;brunei 50+shell 50;o;;4.6197;114.3433;;8600
+w528;CAN;Burnaby;sunoco;o;;49.2936;-122.987;;55000
+w531;CAN;Come By Chance;braya;o;;47.7982;-53.9934;;18000
+w535;CAN;Corunna;shell;o;;42.9019;-82.4526;;85000
+w532;CAN;Dartmouth;imperial;f;2013;44.643;-63.5319;;82000
+w525;CAN;Edmonton;suncor;o;;53.5536;-113.3507;;146000
+w527;CAN;Lloydminster;cenovus;o;;53.263;-109.9461;;30000
+w541;CAN;Lévis (Jean-Gaulin);valero;o;;46.7594;-71.1937;;265000
+w536;CAN;Mississauga (Clarkson);hfs;o;;43.498;-79.6103;;16000
+w542;CAN;Montréal (Shell)/Montreal (Shell);shell;f;2010;45.63;-73.52;~;130000
+w540;CAN;Montréal (Suncor)/Montreal (Suncor);suncor;o;;45.6431;-73.5236;;137000
+w544;CAN;Moose Jaw;gibson;o;;50.3885;-105.5196;;22000
+w533;CAN;Nanticoke;imperial;o;;42.835;-80.0484;;112000
+w538;CAN;Oakville;petrocanada;f;2005;43.3949;-79.7346;;90000
+w529;CAN;Prince George;tidewater;o;;53.9275;-122.6984;;12000
+w543;CAN;Regina (Co-op);fcl;o;;50.4857;-104.5766;;145000
+w530;CAN;Saint-Jean (Nouveau-Brunswick)/Saint John (New Brunswick);irving;o;;45.2829;-66.0117;;320000
+w534;CAN;Sarnia (Imperial);imperial;o;;42.9519;-82.416;;121000
+w537;CAN;Sarnia (Suncor);suncor;o;;42.9312;-82.4427;;85000
+w524;CAN;Scotford;shell;o;;53.8014;-113.0899;;114000
+w523;CAN;Strathcona (Edmonton);imperial;o;;53.7284;-113.178;;200000
+w526;CAN;Sturgeon;cnrl 50+apmc 50;o;;53.8428;-113.1213;;80000
+w497;CHE;Collombey-Muraz;tamoilch;f;2015;46.2851;6.9517;;46000
+w496;CHE;Cressier;varopreem;o;;47.0415;7.0363;;68000
+w772;CHL;Concón (Aconcagua);enap;o;;-32.9285;-71.5011;;104000
+w773;CHL;Gregorio;enap;o;;-52.6238;-70.2029;;18000
+w771;CHL;Hualpén (Biobío);enap;o;;-36.7792;-73.1251;;116000
+c151;CHN;Anning (Yunnan);petrochina;o;;24.9137;102.3771;;260000
+w107;CHN;Anqing;sinopec;o;;30.5286;117.0196;;160000
+w135;CHN;Anshan;petrochina;f;2006;41.108;122.994;~;
+w112;CHN;Beihai;sinopec;o;;21.5;109.5159;;160000
+c77;CHN;Binzhou (CNOOC);cnooc;o;;37.3918;118.0613;;70350
+c113;CHN;Binzhou (Chambroad);cn-chambroad;o;;37.3871;118.061;;140000
+c162;CHN;Binzhou (Mingcheng);cn-mingcheng;o;;37.8172;117.4058;;4221
+c215;CHN;Binzhou (Xinyue);cn-xinyue;o;;38.0949;117.7692;;48240
+c156;CHN;Boxing (Yongxin);cn-yongxin;o;;37.1059;118.2269;;8040
+w113;CHN;Cangzhou;sinopec;o;;38.3389;116.8743;;170000
+c99;CHN;Cangzhou (Kaiyi);cn-kaiyi;o;;38.5236;117.3811;;60300
+c100;CHN;Cangzhou (Lunte);cn-lunte;o;;38.3007;117.7253;;30150
+c101;CHN;Cangzhou (Xinhai);cn-hebei-xinhai;o;;38.299;117.7012;;120600
+c102;CHN;Cangzhou (Xinqiyuan);cn-xinqiyuan;o;;38.4607;117.6174;;44220
+c84;CHN;Changchun (Nong’an);cn-xinda;o;;44.4364;125.1401;;30150
+c86;CHN;Chongqing (Longhai);cn-longhai;o;;29.6997;107.1329;;40200
+w122;CHN;Dalian;petrochina;f;2025;38.9767;121.6574;;400000
+h1;CHN;Dalian (Hengli);hengli;o;;39.5721;121.2535;;400000
+c87;CHN;Dalian (Jinyuan);cn-mingyuan-holdings;o;;39.41;121.7178;;44220
+w126;CHN;Dalian (WEPEC);petrochina;o;;39.03;121.87;~;200000
+w114;CHN;Daqing;petrochina;o;;46.5616;124.8272;;200000
+c94;CHN;Daqing (Longyou);cn-haiguo-longyou;o;;46.3244;124.7589;;60241
+c175;CHN;Daqing (Zhonglan);sinochem;o;;46.5351;125.0955;;44220
+c80;CHN;Dongfang (CNOOC);cnooc;o;;19.0685;108.6319;;40000
+c89;CHN;Dongying (Aoxing);cn-aoxing;o;;37.0099;118.3792;;40200
+c90;CHN;Dongying (Eastar);cn-eastar;o;;37.4068;118.8854;;60300
+c159;CHN;Dongying (Fuyu);cn-fuyu;o;;37.8886;118.4041;;56280
+c120;CHN;Dongying (Guangyuan);cn-guangyuan;o;;37.6761;118.3401;;3015
+c97;CHN;Dongying (Haike Ruilin);cn-haike;o;;38.0566;118.8696;;46230
+c96;CHN;Dongying (Haike);cn-haike;o;;37.4247;118.3665;;60300
+c160;CHN;Dongying (Haiyue);cn-haiyue;o;;37.9824;118.4564;;20100
+c161;CHN;Dongying (Hengrunde);cn-hengrunde;o;;37.0163;118.3843;;34170
+c106;CHN;Dongying (Hualian);cn-hualian;o;;37.8887;118.4121;;80400
+c88;CHN;Dongying (Hualong);cn-dongfang-hualong;o;;37.0765;118.3913;;60300
+c177;CHN;Dongying (Huaxing);sinochem;o;;38.0552;118.8679;;140000
+c114;CHN;Dongying (Kelida);cn-kelida;o;;37.0705;118.3455;;44220
+c115;CHN;Dongying (Kenli);cn-kenli;o;;37.5666;118.5407;;80400
+c117;CHN;Dongying (Lianhe);cn-lianhe;o;;38.0971;118.8849;;100500
+c119;CHN;Dongying (Lijin);cn-lihuayi;o;;37.5153;118.2348;;70350
+c163;CHN;Dongying (Mingyuan);cn-shandong-mingyuan;o;;37.4125;118.3559;;6030
+c152;CHN;Dongying (Qicheng);cn-qicheng;o;;37.1195;118.4412;;70350
+c155;CHN;Dongying (Qirun);cn-qirun;o;;37.2727;118.7152;;44220
+c164;CHN;Dongying (Red Sea);cn-red-sea-chemical;o;;37.9804;118.465;;36180
+c171;CHN;Dongying (Shenchi);cn-shenchi;o;;38.0975;118.8804;;52000
+c173;CHN;Dongying (Shengxing);cn-shengxing;o;;36.9997;118.5448;;44220
+c166;CHN;Dongying (Shtar);cn-shtar;o;;37.4729;118.5433;;52260
+c167;CHN;Dongying (Super Energy);cn-super-energy;o;;37.0759;118.3424;;53466
+c212;CHN;Dongying (Tianhong);cn-tianhong;o;;38.0857;118.8887;;100000
+c213;CHN;Dongying (Wantong);cn-wantong;o;;37.4205;118.3671;;130650
+c220;CHN;Dongying (Yatong);cn-yatong;o;;38.0876;118.8794;;70350
+c181;CHN;Dongying (Zhenghe);sinochem;o;;37.1319;118.4209;;100000
+c170;CHN;Dongying (Zhonghai);cn-zhonghai;o;;37.8937;118.6852;;70350
+w131;CHN;Dushanzi;petrochina;o;;44.364;84.8638;;200000
+w106;CHN;Fushun;petrochina;o;;41.8347;124.0389;;230000
+c93;CHN;Gaoqing;cn-hongyuan;o;;37.1787;117.9001;;14070
+w136;CHN;Golmud;petrochina;o;;36.3804;94.9576;;
+w152;CHN;Guangzhou;sinopec;o;;23.1243;113.4783;;260000
+w138;CHN;Harbin;petrochina;o;;45.757;126.7357;;
+c157;CHN;Heze (Dongming);cn-dongming;o;;35.3577;115.1341;;150750
+c168;CHN;Heze (Yuhuang);cn-yuhuang;o;;35.2474;115.5733;;60300
+w150;CHN;Hohhot;petrochina;o;;40.7387;111.7551;;100000
+c81;CHN;Huizhou;cnooc;o;;22.7522;114.5906;;440000
+w124;CHN;Huludao (Jinxi);petrochina;o;;40.739;120.816;;111300
+c132;CHN;Jieyang;petrochina;o;;22.9395;116.2272;;400000
+w121;CHN;Jilin;petrochina;o;;43.8684;126.6374;;200000
+w127;CHN;Jinan;sinopec;o;;36.7377;117.1772;;131000
+c110;CHN;Jinan (Changcheng);cn-changcheng;o;;36.6009;116.9464;;6030
+w116;CHN;Jingmen;sinopec;o;;31.0192;112.2168;;114000
+w125;CHN;Jinzhou;petrochina;o;;41.1381;121.087;;180000
+w120;CHN;Jiujiang;sinopec;o;;29.7389;116.0662;;160000
+c140;CHN;Karamay;petrochina;o;;45.5775;84.9935;;80000
+w134;CHN;Kuqa (Tahe);sinopec;o;;41.7104;83.0431;;100000
+w109;CHN;Lanzhou;petrochina;o;;36.1095;103.6457;;210000
+c172;CHN;Lianyungang (Shenghong);shenghong;o;;34.5592;119.5932;;320000
+c108;CHN;Lianyungang (Xinhai);cn-jiangsu-xinhai;o;;35.0955;119.2679;;60300
+c165;CHN;Liaocheng (Huaxiang);cn-huaxiang;o;;35.8336;115.3634;;40200
+w149;CHN;Liaoyang;petrochina;o;;41.2139;123.2154;;200000
+c125;CHN;Lingwu (Ruike);cn-ruike;o;;37.3601;106.5991;;40200
+c153;CHN;Linyi (Qingyishan);cn-qingyishan;o;;35.7174;118.5734;;60300
+w143;CHN;Linyuan;petrochina;o;;46.47;124.91;~;
+w115;CHN;Luoyang;sinopec;o;;34.9104;112.598;;200000
+c121;CHN;Luoyang (Hongxing);cn-hongxing;o;;34.8679;112.5148;;60300
+c78;CHN;Luzhou (CNOOC);cnooc;o;;28.8858;105.5344;;12060
+w144;CHN;Majiatan;petrochina;o;;37.77;106.77;~;
+w145;CHN;Maling;petrochina;o;;36.03;107.57;~;
+w111;CHN;Maoming;sinopec;o;;21.6783;110.8843;;360000
+w146;CHN;Nanchong;petrochina;o;;30.8372;106.1106;~;
+w119;CHN;Nankin (Jinling)/Nanjing (Jinling);sinopec;o;;32.1667;118.9215;;360000
+c204;CHN;Nankin (Yangzi)/Nanjing (Yangzi);sinopec;o;;32.2459;118.804;;250000
+c194;CHN;Nanyang;sinopec;o;;32.6728;112.5935;;11875
+c83;CHN;Ningbo (Daxie);cnooc;o;;29.9322;121.9478;;160000
+w133;CHN;Ningbo (Zhenhai);sinopec;o;;29.981;121.6668;;540000
+c126;CHN;Panjin (Haoye);cn-haoye;o;;41.3409;122.1651;;80400
+c118;CHN;Panjin (Huajin);norinco;o;;41.1959;121.9908;;120000
+c142;CHN;Panjin (Liaohe);petrochina;o;;41.1568;122.0914;;110000
+c127;CHN;Panjin (bitume)/Panjin (asphalt);cn-panjin-northern-asphalt;o;;41.1549;122.1123;;40000
+c147;CHN;Pengzhou;petrochina;o;;31.0657;103.8989;;200000
+c104;CHN;Puyang (Fengli);cn-fengli;o;;35.7505;115.3566;;52260
+c210;CHN;Puyang (Zhongyuan);sinopec;o;;35.7632;114.9798;;24000
+w108;CHN;Pékin (Yanshan)/Beijing (Yanshan);sinopec;o;;39.7307;115.9695;;200000
+c111;CHN;Qianjiang (Jinao);cn-jinao;o;;30.4599;112.8769;;100500
+c178;CHN;Qingdao (Anbang);sinochem;o;;36.3242;120.2974;;48240
+c196;CHN;Qingdao (Sinopec);sinopec;o;;36.2137;120.3642;;240000
+c145;CHN;Qingyang;petrochina;o;;35.6521;107.628;;74100
+w137;CHN;Qinzhou;petrochina;o;;21.7153;108.6117;;200000
+w151;CHN;Quanzhou (Fujian);fujianpetro 50+exxon 25+aramco 25;o;;25.1766;118.9341;;280000
+c179;CHN;Quanzhou (Sinochem);sinochem;o;;25.0493;118.8929;;301500
+w139;CHN;Renqiu (Huabei);petrochina;o;;38.7412;116.1374;;200000
+c85;CHN;Rizhao (China Overseas Energy);cn-china-overseas-energy;o;;35.1504;119.3693;;46230
+c98;CHN;Rizhao (Haiyou);cn-haiyou;o;;35.448;118.7141;;70350
+c116;CHN;Rizhao (Landbridge);cn-landbridge;o;;35.1402;119.357;;70350
+w129;CHN;Shanghai (Gaoqiao);sinopec;o;;31.3388;121.5567;;250000
+c198;CHN;Shanghai (Jinshan);sinopec;o;;30.7886;121.4548;;320000
+c174;CHN;Shenyang;cn-shenyang-paraffin-wax;o;;41.7879;123.2621;;24120
+w153;CHN;Shijiazhuang;sinopec;o;;37.9774;114.6736;;170000
+c122;CHN;Shouguang (Luqing);cn-luqing;o;;37.1999;118.8473;;60300
+c109;CHN;Songyuan;cn-songyuan;o;;45.2075;124.8471;;10050
+c82;CHN;Taizhou (CNOOC);cnooc;o;;32.3066;119.8598;;90000
+c202;CHN;Taizhou (Sinopec);sinopec;o;;32.5121;119.8796;;52000
+w130;CHN;Tianjin;sinopec;o;;38.829;117.4117;;250000
+c148;CHN;Tianjin (Dagang);petrochina;o;;38.943;117.7245;;100000
+c214;CHN;Weifang (Changsheng);cn-shida-changsheng;o;;37.0915;119.0631;;20100
+c180;CHN;Weifang (Changyi);sinochem;o;;36.8465;119.3606;;160000
+c95;CHN;Weifang (Haihua);cn-haihua;o;;37.1309;119.0334;;48240
+c176;CHN;Weifang (Hongrun);sinochem;o;;36.8114;118.5374;;114000
+w117;CHN;Wuhan;sinopec;o;;30.6523;114.429;;170000
+c146;CHN;Xianyang (Changqing);petrochina;o;;34.3614;108.767;;100000
+c124;CHN;Yanchi (Ninglu);cn-ninglu;o;;37.7426;107.4565;;30150
+c187;CHN;Yangpu (Hainan);sinopec;o;;19.8207;109.1962;;160000
+c221;CHN;Yantai (Yulong);nanshan 51+shandongenergy 46.1;o;;37.6077;120.2566;;400000
+c217;CHN;Yan’an;yanchang;o;;36.6854;109.8484;;100500
+w147;CHN;Yinchuan;petrochina;o;;38.4808;106.0599;;100000
+c123;CHN;Yinchuan (Baota);cn-baota;o;;38.4221;106.1168;;100000
+c79;CHN;Yingkou (CNOOC);cnooc;o;;40.1676;122.0301;;20100
+c219;CHN;Yongping;yanchang;o;;37.0035;109.8394;;90000
+c205;CHN;Yueyang (Baling);sinopec;o;;29.4745;113.3074;;70000
+w118;CHN;Yueyang (Changling);sinopec;o;;29.5403;113.3707;;200000
+c218;CHN;Yulin;yanchang;o;;37.6499;108.9119;;90450
+w148;CHN;Yumen;petrochina;o;;39.8305;97.5607;;84000
+c103;CHN;Zhangjiakou (Xinquan);cn-xinquan;o;;40.7604;114.9978;;30150
+c91;CHN;Zhangzhou (Fuhaichuang);cn-dragon-aromatics+fujianpetro;o;;23.7964;117.627;;116000
+c207;CHN;Zhanjiang (Dongxing);sinopec;o;;21.1635;110.3809;;100000
+c209;CHN;Zhanjiang (Zhongke);sinopec;o;;21.0508;110.4564;;200000
+c222;CHN;Zhoushan (ZPC);rongsheng 51;o;;30.319;121.9529;;800000
+c223;CHN;Zhuhai (Baota);cn-baota;o;;21.9982;113.2132;;50000
+c224;CHN;Zhuhai (Yulong);cn-zhuhai-yulong;o;;21.9968;113.2284;;150750
+c158;CHN;Zibo (Fangyu);cn-fangyu;o;;36.7793;118.1713;;60300
+c107;CHN;Zibo (Huifeng);cn-huifeng;o;;36.8964;118.1036;;116580
+c112;CHN;Zibo (Jincheng);cn-jincheng;o;;37.0511;117.8933;;118590
+w128;CHN;Zibo (Qilu);sinopec;o;;36.7885;118.2668;;260000
+c154;CHN;Zibo (Qingyuan);cn-qingyuan;o;;36.782;118.1847;;104000
+c199;CHN;Zibo (Shengli);sinopec;o;;36.7612;118.2611;;44000
+c216;CHN;Zibo (Xintai);cn-xintai;o;;36.9309;118.3044;;44220
+c169;CHN;Zibo (Zhonghai);cn-zhonghai;o;;36.8992;118.0937;;123000
+w132;CHN;Ürümqi;petrochina;o;;43.9637;87.7095;;170000
+w37;CIV;Abidjan;sir;o;;5.2598;-3.9924;;76000
+w38;CIV;Abidjan (bitume)/Abidjan (bitumen);smb;o;;5.262;-3.995;~;10500
+w14;CMR;Kribi;csto;c;;2.935;9.91;~;30000
+w13;CMR;Limbé;sonara;f;2019;4.0135;9.1273;;42000
+w18;COD;Muanda;socir;f;2000;-5.9683;12.4205;;15000
+w17;COG;Fouta;dingheng;c;;-4.83;11.90;~;110000
+w16;COG;Pointe-Noire;coraf;o;;-4.7337;11.8497;;21000
+w777;COL;Apiay;ecopetrol;o;;4.0786;-73.3768;;2500
+w774;COL;Barrancabermeja;ecopetrol;o;;7.072;-73.8782;;250000
+w775;COL;Carthagène (Colombie)/Cartagena (Colombia);ecopetrol;o;;10.3166;-75.5026;;210000
+w778;COL;Orito;ecopetrol;o;;0.6763;-76.8776;;2500
+w776;COL;Yopal (Hidrocasanare);hidrocasanare;o;;5.34;-72.39;~;7000
+w549;CRI;Puerto Limón;recope;f;2011;9.9917;-83.0924;;25000
+w547;CUB;Cienfuegos;cupet;o;;22.1911;-80.5204;;65000
+w545;CUB;La Havane (Ñico López)/Havana (Ñico López);cupet;o;;23.1365;-82.3219;;20000
+w546;CUB;Santiago de Cuba;cupet;o;;20.0058;-75.8727;;22000
+w548;CUW;Curaçao (Isla);rdk;f;2019;12.1342;-68.9334;;335000
+w368;CZE;Kralupy;orlen;o;;50.2577;14.3268;;66000
+w367;CZE;Litvínov;orlen;o;;50.5633;13.6123;;110000
+w369;CZE;Pardubice;orlen;f;2012;50.0282;15.7452;;15000
+w398;DEU;Burghausen;omv;o;;48.1925;12.842;;79000
+w392;DEU;Cologne (Godorf);shell;o;;50.8608;6.9866;;190000
+w388;DEU;Gelsenkirchen (Ruhr Oel);klesch;o;;51.5967;7.025;;265000
+w395;DEU;Hambourg (Holborn)/Hamburg (Holborn);tamoil;o;;53.4779;9.9507;;105000
+w399;DEU;Hambourg-Harbourg/Hamburg-Harburg;nynas;f;;53.4743;9.9585;;110000
+w396;DEU;Heide;klesch;o;;54.1578;9.0735;;90000
+w389;DEU;Ingolstadt (ERIAG);varopreem;f;2008;48.745;11.48;~;80000
+w394;DEU;Ingolstadt (Gunvor);gunvor;o;;48.7894;11.4725;;110000
+w387;DEU;Karlsruhe (MiRO);shell 32.25+rosneftde 24+p66 18.75;o;;49.059;8.3299;;313000
+w390;DEU;Leuna;total;o;;51.288;11.9932;;227000
+w397;DEU;Lingen;bp;o;;52.5609;7.3087;;97000
+w391;DEU;Schwedt (PCK);rosneftde 54.17+shell 37.5+eni 8.33;o;;53.0965;14.2352;;234000
+w400;DEU;Vohburg-Neustadt (Bayernoil);varopreem 51.43+rosneftde 28.57+eni 20;o;;48.7657;11.5953;;220000
+w393;DEU;Wesseling;shell;f;2025;50.8171;7.0069;;147000
+w386;DEU;Wilhelmshaven;hes;f;2010;53.6128;8.0962;;300000
+w371;DNK;Fredericia;crossbridge;o;;55.5933;9.7471;;68000
+w370;DNK;Kalundborg;klesch;o;;55.6562;11.0964;;110000
+w550;DOM;Haina;refidomsa;o;;18.4032;-70.031;;34000
+w2;DZA;Adrar;petrochina 70+sonatrach 30;o;;28.2072;-0.1563;;12082
+w3;DZA;Alger (Sidi Rezine)/Algiers (Sidi Rezine);sonatrach;o;;36.6753;3.1183;;73399
+w4;DZA;Arzew;sonatrach;o;;35.8299;-0.3243;;75513
+w5;DZA;Hassi Messaoud;sonatrach;o;;31.7922;6.0568;;22150
+w0;DZA;Skikda;sonatrach;o;;36.8731;6.9744;;332260
+w1;DZA;Skikda (condensat)/Skikda (condensate);sonatrach;o;;36.8631;6.9725;;100684
+w779;ECU;Esmeraldas;petroecuador;o;;0.9337;-79.6919;;110000
+w780;ECU;La Libertad (Équateur)/La Libertad (Ecuador);petroecuador;o;;-2.2255;-80.899;;45000
+w781;ECU;Shushufindi;petroecuador;o;;-0.2011;-76.6561;;20000
+w20;EGY;Alexandrie/Alexandria;egpc;o;;31.1428;29.8443;;117000
+w19;EGY;Amreya;egpc;o;;31.0051;29.8441;;80000
+w22;EGY;Assiout/Assiut;egpc;o;;27.211;31.1628;;90000
+w24;EGY;El-Nasr;egpc;o;;29.9586;32.5202;;155000
+w21;EGY;MIDOR;midor;o;;31.024;29.7597;;160000
+w23;EGY;Mostorod;erc;o;;30.1428;31.2988;;161000
+w25;EGY;Suez;egpc;o;;29.9606;32.5297;;68000
+w26;EGY;Tanta;egpc;o;;30.7934;30.9626;;40000
+w27;EGY;Wadi Feran;egpc;o;;28.6399;33.2205;;8550
+w29;ERI;Assab;erythree;f;1997;12.9867;42.7321;;18000
+w482;ESP;Bilbao (Muskiz);repsol;o;;43.3259;-3.1066;;220000
+w487;ESP;Carthagène/Cartagena;repsol;o;;37.5721;-0.9186;;220000
+w491;ESP;Castellón;bp;o;;39.9526;-0.0027;;110000
+w486;ESP;La Corogne/A Coruña;repsol;o;;43.3509;-8.4425;;120000
+w489;ESP;La Rábida (Huelva);moeve;o;;37.1841;-6.9039;;190000
+w483;ESP;Puertollano;repsol;o;;38.6755;-4.0571;;150000
+w490;ESP;San Roque (Gibraltar);moeve;o;;36.1857;-5.3972;;240000
+w485;ESP;Tarragone (bitume)/Tarragona (asphalt);asesa;o;;41.1054;1.2148;;30000
+w484;ESP;Tarragone/Tarragona;repsol;o;;41.1736;1.222;;186000
+w488;ESP;Tenerife;moeve;f;2013;28.4528;-16.2647;;90000
+w30;ETH;Godé/Gode;gcl;c;;5.9527;43.5516;~;70000
+w373;FIN;Naantali;neste;f;2021;60.4472;22.0914;;58000
+w372;FIN;Porvoo;neste;o;;60.3107;25.5355;;206000
+w383;FRA;Berre-l’Étang;lyondell;f;2011;43.4981;5.1848;;110000
+w376;FRA;Donges;total;o;;47.3143;-2.0721;;219000
+w379;FRA;Feyzin;total;o;;45.6701;4.8418;;109000
+w380;FRA;Flandres (Dunkerque)/Flanders (Dunkirk);total;f;2010;51.0205;2.2593;;156000
+w378;FRA;Fos-sur-Mer;rhone;o;;43.4503;4.9243;;133000
+w384;FRA;Grandpuits;total;f;2021;48.5906;2.9451;;99000
+w381;FRA;La Mède;total;f;2016;43.396;5.0992;;155000
+w377;FRA;Lavéra;ineos 50.1+petrochina 49.9;o;;43.3908;5.004;;210000
+w374;FRA;Normandie (Gonfreville)/Normandy (Gonfreville);total;o;;49.4862;0.2407;;253000
+w382;FRA;Petit-Couronne;petroplus;f;2013;49.3749;1.0251;;162000
+w375;FRA;Port-Jérôme-Gravenchon;northatlantic 82.89;o;;49.475;0.5508;;244000
+w385;FRA;Reichstett;petroplus;f;2011;48.6645;7.7695;;85000
+w31;GAB;Port-Gentil;sogara;o;;-0.6815;8.7761;;24000
+w505;GBR;Coryton;petroplus;f;2012;51.5135;0.5192;;220000
+w506;GBR;Fawley;exxon;o;;50.8332;-1.3668;;262000
+w515;GBR;Grangemouth;ineos 50.1+petrochina 49.9;f;2025;56.0168;-3.685;;150000
+w507;GBR;Harwich;haltermann;o;;51.9421;1.2378;;10000
+w508;GBR;Heysham;shell;f;1976;54.0242;-2.8869;;40000
+w509;GBR;Humber;p66;o;;53.6325;-0.2423;;221000
+w510;GBR;Kent (Isle of Grain);bp;f;1982;51.45;0.689;;80000
+w511;GBR;Lindsey;p66;f;2025;53.6471;-0.2569;;113000
+w516;GBR;Llandarcy;bp;f;1998;51.646;-3.863;;200000
+w517;GBR;Milford Haven (Esso);exxon;f;1983;51.7139;-5.0778;;90000
+w518;GBR;Milford Haven (Gulf);petroplus;f;1997;51.705;-4.992;;115000
+w519;GBR;Milford Haven (Murco);murco;f;2014;51.735;-5.0656;;135000
+w520;GBR;Pembroke;valero;o;;51.6857;-5.0271;;270000
+w513;GBR;Shell Haven;shell;f;1999;51.5052;0.4902;;
+w514;GBR;Stanlow;eet;o;;53.2738;-2.8449;;201000
+w512;GBR;Teesside;petroplus;f;2009;54.6338;-1.2189;;117000
+w35;GHA;Akwaaba;akwaaba;o;;5.6505;-0.0996;;6000
+w36;GHA;Platon;platon;o;;5.6717;0.0001;;2000
+w34;GHA;Sentuo (Tema);sentuo;o;;5.6578;0.0161;;40000
+w33;GHA;Tema;tor;o;;5.6674;0.0054;;45000
+w402;GRC;Aspropyrgos;helleniq;o;;38.0329;23.604;;148000
+w401;GRC;Corinthe/Corinth;motoroil;o;;37.9185;23.0752;;200000
+w404;GRC;Thessalonique/Thessaloniki;helleniq;o;;40.6801;22.8815;;90000
+w403;GRC;Éleusis/Elefsina;helleniq;o;;38.045;23.5078;;106000
+w553;GTM;La Libertad (Guatemala);perenco;o;;16.7673;-90.131;;5000
+w552;GTM;Puerto Barrios;texaco;f;;15.724;-88.587;;12500
+w554;HND;Puerto Cortés;texaco;f;;15.8519;-87.9414;~;16000
+w365;HRV;Rijeka;ina;o;;45.2829;14.5352;;90370
+w366;HRV;Sisak;ina;f;2020;45.4548;16.407;;60000
+w405;HUN;Százhalombatta;mol;o;;47.2864;18.898;;165000
+w181;IDN;Balikpapan;pertamina;o;;-1.2457;116.8206;;260000
+w182;IDN;Balongan;pertamina;o;;-6.3814;108.3934;;150000
+w180;IDN;Cilacap;pertamina;o;;-7.7002;108.9993;;348000
+w178;IDN;Dumai;pertamina;o;;1.6743;101.4712;;120000
+w186;IDN;Pangkalan Brandan;pertamina;f;2007;4.0167;98.2833;~;5000
+w179;IDN;Plaju;pertamina;o;;-2.9945;104.8301;;118000
+w183;IDN;Sorong (Kasim);pertamina;o;;-1.3182;131.0213;;10000
+c315;IDN;Sungai Pakning;pertamina;o;;1.3431;102.1525;;50000
+w184;IDN;Tuban;pertamina 55+rosneft 45;c;;-6.78;111.97;~;300000
+c316;IDN;Tuban (TPPI);pertamina;o;;-6.7674;111.9556;;50000
+w158;IND;Barauni;ioc;o;;25.4278;86.06;;120000
+w168;IND;Barmer;hpcl 74+rajasthan 26;o;;25.9572;72.1839;;180000
+w165;IND;Bathinda;hpcl 48.99+mittal 48.99;o;;29.9239;74.9533;;227000
+w164;IND;Bina;bpcl;o;;24.248;78.153;;157000
+w154;IND;Bongaigaon;ioc;o;;26.515;90.5329;;54000
+w175;IND;Chennai (Manali);cpcl;o;;13.1599;80.2777;;210000
+w155;IND;Digboi;ioc;o;;27.385;95.6199;;13000
+w160;IND;Gujarat (Vadodara);ioc;o;;22.3742;73.1195;;275000
+w156;IND;Guwahati;ioc;o;;26.1847;91.8072;;24000
+w166;IND;Haldia;ioc;o;;22.0458;88.1043;;161000
+w161;IND;Jamnagar;reliance;o;;22.3355;69.8545;;1369000
+w174;IND;Kochi;bpcl;o;;9.9722;76.378;;311000
+w163;IND;Mangalore;ongc 71.63+hpcl 16.96;o;;12.9869;74.8474;;301000
+w169;IND;Mathura;ioc;o;;27.3785;77.6866;;161000
+w171;IND;Mumbai (BPCL);bpcl;o;;19.0168;72.8941;;240000
+w170;IND;Mumbai (HPCL);hpcl;o;;19.0179;72.9032;;191000
+w177;IND;Nagapattinam;cpcl;f;2019;10.8275;79.811;;20000
+w157;IND;Numaligarh;oilindia;o;;26.5807;93.7891;;60000
+w162;IND;Panipat;ioc;o;;29.4731;76.8783;;301000
+w167;IND;Paradip;ioc;o;;20.2489;86.597;;301000
+w173;IND;Tatipaka;ongc;o;;16.5026;81.8954;;1325
+w159;IND;Vadinar;nayara;o;;22.3291;69.7474;;401000
+w172;IND;Visakhapatnam;hpcl;o;;17.7048;83.2446;;301000
+w406;IRL;Whitegate;irving;o;;51.8198;-8.2441;;75000
+w187;IRN;Abadan;nioc;o;;30.3498;48.278;;388000
+w199;IRN;Anahita (Kermanshah);nioc;c;;34.35;47.10;~;150000
+w189;IRN;Arak;nioc;o;;34.008;49.4768;;250000
+w200;IRN;Bahman Geno;nioc;c;;27.17;56.00;~;150000
+w197;IRN;Bandar Abbas;nioc;o;;27.1742;56.0731;;320000
+w193;IRN;Chiraz/Shiraz;nioc;o;;29.7343;52.6558;;55000
+w191;IRN;Ispahan/Isfahan;nioc;o;;32.7832;51.5034;;375000
+w196;IRN;Kermanshah;nioc;o;;34.3535;47.1039;;25000
+w194;IRN;Lavan;nioc;o;;26.7996;53.3511;;60000
+w198;IRN;Pars (Chiraz)/Pars (Shiraz);nioc;c;;29.73;52.65;~;150000
+w195;IRN;Persian Gulf Star;nioc;o;;27.1585;56.0515;;400000
+w192;IRN;Tabriz;nioc;o;;38.0592;46.1612;;115000
+w190;IRN;Téhéran/Tehran;nioc;o;;35.5389;51.428;;250000
+w202;IRQ;Bagdad (Daurah)/Baghdad (Daurah);irakien;o;;33.2749;44.4324;;210000
+w201;IRQ;Bassora/Basra;irakien;o;;30.4535;47.6642;;280000
+c363;IRQ;Bazian (Souleimaniye)/Bazian (Sulaymaniyah);qaiwan;o;;35.675;45.019;;40000
+w205;IRQ;Baïji/Baiji;irakien;o;;35.012;43.505;;310000
+c353;IRQ;Diwaniya;irakien;o;;31.5248;44.5603;;20000
+w212;IRQ;Erbil;kar;o;;36.3127;43.7519;;110000
+w208;IRQ;Haditha;irakien;o;;34.07;42.3608;;16000
+c356;IRQ;Kasak;irakien;o;;36.4588;42.6714;;10000
+w214;IRQ;Kerbala/Karbala;irakien;o;;32.3579;44.0901;;140000
+w206;IRQ;Khanaqin (Alwand);irakien;o;;34.3475;45.3919;~;10500
+w203;IRQ;Kirkouk/Kirkuk;irakien;o;;35.5333;44.3285;;56000
+c358;IRQ;Maysan;irakien;o;;31.9194;47.4338;;40000
+w209;IRQ;Muftiah (Bassora)/Muftiah (Basra);irakien;o;;30.52;47.85;~;4500
+c359;IRQ;Nassiriya;irakien;o;;30.9938;46.2237;;30000
+w211;IRQ;Qayyarah;irakien;o;;35.7899;43.2838;;4000
+w207;IRQ;Samawah;irakien;o;;31.2473;45.2531;;30000
+w215;ISR;Ashdod;paz;o;;31.8445;34.6828;;100000
+w216;ISR;Haïfa/Haifa;bazan;o;;32.7946;35.0561;;197000
+w411;ITA;Augusta;sonatrach;o;;37.2127;15.1716;;198000
+w416;ITA;Busalla;iplom;o;;44.5747;8.9476;;38000
+w420;ITA;Crémone/Cremona;tamoil;f;2011;45.1379;9.9903;;96000
+w414;ITA;Falconara Marittima;ip;o;;43.6387;13.3795;;85000
+w422;ITA;Gela;eni;f;2014;37.0517;14.2802;;100000
+w418;ITA;Livourne/Livorno;eni;f;2024;43.5874;10.3374;;88400
+w421;ITA;Mantoue/Mantua;mol;f;2014;45.1484;10.8217;;55000
+w409;ITA;Milazzo;eni 50+kpck 50;o;;38.2034;15.2727;;200000
+w419;ITA;Porto Marghera;eni;f;2014;45.4574;12.2685;;70000
+w412;ITA;Priolo (ISAB Nord)/Priolo (ISAB North);ludoil;o;;37.1754;15.1845;;160000
+w408;ITA;Priolo (ISAB Sud)/Priolo (ISAB South);ludoil;o;;37.1242;15.2155;;320000
+w423;ITA;Rome;total 49+erg 51;f;2012;41.8518;12.33;;86000
+w413;ITA;Sannazzaro de’ Burgondi;eni;o;;45.0999;8.8768;;180000
+w407;ITA;Sarroch;saras;o;;39.0773;9.0184;;300000
+w415;ITA;Tarente/Taranto;eni;o;;40.4895;17.1933;;88400
+w410;ITA;Trecate (SARPOM);ip;o;;45.4398;8.7874;;200000
+w417;ITA;Villasanta;lombarda;f;;45.61;9.30;~;18100
+w555;JAM;Kingston;petrojam;o;;17.9744;-76.8174;;35000
+w248;JOR;Zarqa;jopetrol;o;;32.1247;36.1122;;100000
+w245;JPN;Aichi;idemitsu;o;;34.975;136.8314;;170000
+w217;JPN;Chiba (Cosmo);cosmo;o;;35.543;140.0761;;177000
+w244;JPN;Chiba (Idemitsu);idemitsu;o;;35.4855;140.0296;;190000
+w230;JPN;Chiba (OIREC);eneos 51+petrochina 49;o;;35.5348;140.0634;;129000
+w243;JPN;Hokkaido;idemitsu;o;;42.6343;141.6541;;150000
+w239;JPN;Kashima;eneos;o;;35.9101;140.6895;;203100
+w231;JPN;Kawasaki;eneos;o;;35.5233;139.775;;249100
+w235;JPN;Kawasaki (Keihin);idemitsu;o;;35.5129;139.744;;70000
+w229;JPN;Kubiki;inpex;f;2013;37.23;138.35;~;4700
+w226;JPN;Marifu;eneos;o;;34.2075;132.2383;;128000
+w225;JPN;Mizushima;eneos;o;;34.499;133.754;;350200
+w221;JPN;Muroran;eneos;f;2014;42.3625;140.958;;180000
+w234;JPN;Nishihara;taiyo;f;2015;26.225;127.775;~;100000
+w227;JPN;Oita;eneos;o;;33.2718;131.6874;;136000
+w247;JPN;Okinawa;idemitsu;f;2003;26.345;127.88;~;100000
+w224;JPN;Osaka;eneos;f;2020;34.535;135.415;~;115000
+w219;JPN;Sakai (Cosmo);cosmo;o;;34.568;135.4351;;100000
+w233;JPN;Sakai (ENEOS);eneos;o;;34.5507;135.4377;;141000
+w220;JPN;Sakaide;cosmo;f;2013;34.345;133.845;~;110000
+w222;JPN;Sendai;eneos;o;;38.2793;141.0373;;145000
+w241;JPN;Shikoku;taiyo;o;;34.05;132.8599;;138000
+w238;JPN;Sodegaura;fujioil;o;;35.4728;140.0073;;143000
+w246;JPN;Tokuyama;idemitsu;f;2014;34.044;131.807;;120000
+w228;JPN;Toyama;eneos;f;2009;36.755;137.22;~;60000
+w232;JPN;Wakayama;eneos;f;2023;34.1036;135.1146;;170000
+w237;JPN;Yamaguchi;idemitsu;f;2024;33.985;131.19;~;120000
+w218;JPN;Yokkaichi (Cosmo);cosmo;o;;34.969;136.6416;;86000
+w236;JPN;Yokkaichi (Showa);idemitsu;o;;34.9530;136.6440;~;210000
+w223;JPN;Yokohama (Negishi);eneos;o;;35.4124;139.6527;;270000
+c400;KAZ;Aktaou/Aktau;citic 50+kmg 50;o;;43.6654;51.2811;;20000
+w249;KAZ;Atyraou/Atyrau;kmg;o;;47.0739;51.9241;;110000
+w251;KAZ;Chymkent/Shymkent;cnpc 50+kmg 50;o;;42.2613;69.6526;;120000
+w250;KAZ;Pavlodar;kmg;o;;52.3708;76.9126;;120000
+w41;KEN;Lamu;lapsset;c;;-2.2033;40.9158;~;700000
+w40;KEN;Mombasa;kpc;f;2013;-4.0394;39.6250;~;32000
+w259;KGZ;Djalal-Abad/Jalal-Abad;kirghiz;o;;40.93;73.0;~;1200
+w257;KGZ;Kant;kirghiz;o;;42.8833;74.85;~;6000
+w255;KGZ;Kara-Balta (Junda);junda;o;;42.795;73.8875;;16000
+w258;KGZ;Kotchkor-Ata/Kochkor-Ata;kyrgyz;o;;41.03;72.48;~;6000
+w256;KGZ;Tokmok;kirghiz;o;;42.8333;75.2833;~;9000
+w317;KOR;Daesan;hyundai;o;;37.0088;126.4032;;484000
+c406;KOR;Daesan (Hanwha TotalEnergies);hanwhatotal;o;;36.9988;126.3543;;167000
+w318;KOR;Incheon;sk;o;;37.5108;126.6598;;256000
+w316;KOR;Onsan;soil;o;;35.4456;129.3419;;519000
+w314;KOR;Ulsan;sk;o;;35.5009;129.3493;;781000
+w315;KOR;Yeosu;gs 50+chevron 50;o;;34.8504;127.7175;;744000
+w252;KWT;Al-Zour;kpck;o;;28.7169;48.3346;;615000
+w254;KWT;Mina Abdullah;knpc;o;;29.0054;48.1517;;454000
+w253;KWT;Mina Al-Ahmadi;knpc;o;;29.0666;48.1348;;346000
+c417;KWT;Shuaiba;knpc;f;2017;29.0346;48.1403;;200000
+c418;LAO;Vientiane;lao;o;;18.0215;102.7464;;20000
+w43;LBR;Monrovia;conex;o;;6.3491;-10.7925;;10000
+w46;LBY;Brega;noc;o;;30.4141;19.5793;;10000
+w50;LBY;Oubari/Ubari;noc;c;;26.59;12.78;~;30000
+w45;LBY;Ras Lanuf;noc;f;2013;30.477;18.5747;;220000
+w47;LBY;Sarir;noc;o;;27.6706;22.493;;10000
+w48;LBY;Tobrouk/Tobruk;noc;o;;32.0434;23.9721;;20000
+w44;LBY;Zawiya;noc;o;;32.7862;12.6966;;120000
+w313;LKA;Sapugaskanda;ceypetco;o;;6.9658;79.9581;;50000
+w424;LTU;Mažeikiai;orlen;o;;56.386;22.1746;;200000
+w53;MAR;Mohammédia/Mohammedia;samir;f;2015;33.6823;-7.4252;;200000
+w54;MAR;Sidi Kacem;samir;f;2009;34.2332;-5.7166;;25000
+w51;MDG;Toamasina;galana;f;1994;-18.1699;49.3949;;12000
+w559;MEX;Cadereyta;pemex;o;;25.5913;-99.9426;;275000
+w561;MEX;Ciudad Madero;pemex;o;;22.2664;-97.8047;;190000
+w563;MEX;Dos Bocas;pemex;o;;18.4226;-93.1932;;340000
+w558;MEX;Minatitlán;pemex;o;;17.975;-94.525;;285000
+w560;MEX;Salamanca;pemex;o;;20.5816;-101.1797;;245000
+w562;MEX;Salina Cruz;pemex;o;;16.2116;-95.1739;;330000
+w557;MEX;Tula;pemex;o;;20.0441;-99.2778;;315000
+w431;MKD;Skopje (OKTA);helleniq;o;;42.0264;21.4592;;50000
+w271;MMR;Thanlyin;mpe;o;;16.7333;96.25;~;20000
+w270;MNG;Sainshand;mongol;c;;45.0014;110.3485;;30000
+w52;MRT;Nouadhibou;snim;f;;20.831;-17.0464;;20000
+w556;MTQ;Fort-de-France;sara;o;;14.608;-61.032;;17000
+w268;MYS;Kemaman;tipco;o;;4.25;103.45;~;100000
+w264;MYS;Kerteh;petronas;o;;4.5715;103.4604;;124000
+w269;MYS;Lutong (Miri);shell;f;;4.4802;114.0018;;35000
+w261;MYS;Malacca;petronas;o;;2.2681;102.1342;;270000
+w260;MYS;Pengerang;petronas 50+aramco 50;o;;1.3624;104.1698;;300000
+w265;MYS;Port Dickson (Hengyuan);hengyuan 51;o;;2.5332;101.8125;;156000
+w266;MYS;Port Dickson (Petron);petron;o;;2.5312;101.824;;88000
+c444;MYS;Tanjung Bin;vitol;o;;1.346;103.5374;;32000
+w56;NER;Zinder;cnpc 60+sonidep 40;o;;14.1861;8.7849;;20000
+c449;NGA;Bénin City (Edo)/Benin City (Edo);edo;o;;6.0782;5.6683;;18000
+w62;NGA;Dangote;dangote 92.75+nnpc 7.25;o;;6.4548;3.9986;;650000
+c447;NGA;Egbokor;dmcl;o;;6.1245;6.0226;;2500
+w61;NGA;Ibigwe;waltersmith 70+ncdmb 30;o;;5.3138;6.878;;5000
+w58;NGA;Kaduna;nnpc;f;2018;10.4116;7.4906;;110000
+c452;NGA;Kwale (OPAC);opac;o;;5.6691;6.3929;;10000
+w64;NGA;Ogbele;aradel;o;;4.9275;6.6549;;1000
+w59;NGA;Port Harcourt;nnpc;f;2025;4.7638;7.1007;;210000
+w60;NGA;Warri;nnpc;f;2025;5.5679;5.7168;;125000
+w63;NGA;Yenagoa;azikel;c;;4.96;6.23;~;12000
+w564;NIC;Managua;puma;o;;12.1457;-86.3194;;20000
+w427;NLD;Botlek;exxon;o;;51.8762;4.29;;192000
+w429;NLD;Europoort (Gunvor);gunvor;f;2020;51.9324;4.168;;75000
+w428;NLD;Flessingue (Zeeland)/Vlissingen (Zeeland);total 55+lukoil 45;o;;51.4456;3.729;;155000
+w425;NLD;Pernis;shell;o;;51.8836;4.3681;;447000
+w426;NLD;Rotterdam (BP);bp;o;;51.9428;4.1082;;400000
+w430;NLD;Rotterdam (VPR);vitol;o;;51.9107;4.2184;;80000
+w433;NOR;Mongstad;equinor;o;;60.8102;5.0314;;226000
+w432;NOR;Slagen;exxon;f;2021;59.3142;10.5157;;110000
+w434;NOR;Sola;shell;f;2000;58.91;5.58;~;40000
+w737;NZL;Marsden Point;channel;f;2022;-35.8418;174.494;;135000
+w274;OMN;Duqm;oq 50+kpck 50;o;;19.7322;57.654;;230000
+w272;OMN;Mina Al-Fahal;oq;o;;23.6254;58.5147;;106000
+w273;OMN;Sohar;oq;o;;24.482;56.6199;;198000
+w278;PAK;Hub;cnergyico;o;;24.9164;66.7074;;156000
+w280;PAK;Karachi (Enar);enar;o;;25.03;67.13;~;3000
+w276;PAK;Karachi (NRL);attock;o;;24.846;67.1242;;64000
+w279;PAK;Karachi (PRL);pso;o;;24.8027;67.1169;;50000
+w282;PAK;Kohat (Al Motahedon);almotahedon;c;;33.58;71.44;~;50000
+w275;PAK;Kot Addu;paklib;o;;30.1678;70.9321;;120000
+w281;PAK;Kot Addu (Grace);grace;c;;30.47;70.97;~;120000
+w283;PAK;Kushalgarh;khyber;c;;33.47;71.90;~;20000
+w277;PAK;Rawalpindi;attock;o;;33.5536;73.073;;53400
+w786;PER;Conchán;petroperu;o;;-12.2532;-76.9219;;15500
+w788;PER;El Milagro;petroperu;o;;-5.6745;-78.6352;;1500
+w785;PER;Iquitos;petroperu;o;;-3.6327;-73.2061;;12000
+w783;PER;La Pampilla (Lima);repsol;o;;-11.9182;-77.1306;;117000
+w787;PER;Pucallpa;maple;o;;-8.3923;-74.5329;;3300
+w789;PER;Shiviyacu;pluspetrol;o;;-2.49;-76.09;~;2000
+w784;PER;Talara;petroperu;o;;-4.58;-81.2808;;95000
+w284;PHL;Bataan;petron;o;;14.5313;120.5994;;180000
+w285;PHL;Batangas (Tabangao);shell;f;2020;13.7235;121.0673;;110000
+w738;PNG;Port Moresby;puma;o;;-9.4555;147.115;;32500
+w437;POL;Czechowice;orlen;f;2006;49.9086;19.0157;;12000
+w436;POL;Gdańsk;orlen 70+aramco 30;o;;54.3484;18.7354;;210000
+w441;POL;Gorlice (Glimar);hudson;f;2005;49.6763;21.1763;;3400
+w439;POL;Jasło;orlen;f;2008;49.724;21.457;;3000
+w440;POL;Jedlicze;orlen;o;;49.7164;21.6456;~;2800
+w435;POL;Płock;orlen;o;;52.5881;19.6779;;330000
+w438;POL;Trzebinia;orlen;o;;50.1611;19.4488;;4000
+w724;PRI;Bayamón (Capeco);puma;f;2009;18.4164;-66.1332;;48000
+w723;PRI;Yabucoa;shell;f;2009;18.05;-65.84;~;77000
+w443;PRT;Porto (Matosinhos);galp;f;2021;41.2091;-8.7042;;110000
+w442;PRT;Sines;galp;o;;37.9613;-8.8114;;226000
+w782;PRY;Villa Elisa;petropar;o;;-25.3883;-57.6057;;7500
+w289;QAT;Mesaieed;qatarenergy;o;;24.9651;51.5451;;137000
+w290;QAT;Pearl GTL;qatarenergy+shell;o;;25.89;51.52;~;140000
+w287;QAT;Ras Laffan 1;qatarenergy 51+total 10+exxon 10+idemitsu 10+cosmo 10+mitsui 4.5+marubeni 4.5;o;;25.9208;51.5422;;160600
+w288;QAT;Ras Laffan 2;qatarenergy 84+total 10+cosmo 2+idemitsu 2+mitsui 1+marubeni 1;o;;25.9166;51.5405;;146000
+w450;ROU;Câmpina (Steaua Română);omnimpex;f;;45.13;25.7386;;15000
+w449;ROU;Onești (RAFO);calder;f;;46.2514;26.8312;;70000
+w445;ROU;Petrobrazi (Ploiești);petrom;o;;44.8728;26.0069;;90000
+w444;ROU;Petromidia (Năvodari);rompetrol;o;;44.3439;28.6541;;100000
+w446;ROU;Petrotel (Ploiești);lukoil;o;;44.945;26.0771;;54000
+w451;ROU;Pitești (Arpechim);petrom;f;2011;44.7983;24.9327;;70000
+w452;ROU;Ploiești (Astra);interagro;f;;44.919;26.025;;20000
+w448;ROU;Suplacu de Barcău;petrom;o;;47.2735;22.5432;;15000
+w447;ROU;Vega (Ploiești);rompetrol;o;;44.9623;26.0244;;8000
+w453;RUS;Afipski/Afipsky;safmar;o;;44.8837;38.8186;;120000
+w292;RUS;Angarsk;rosneft;o;;52.5345;103.9466;;220000
+c495;RUS;Astrakhan;gazprom;o;;46.7729;48.1143;;66000
+w291;RUS;Atchinsk/Achinsk;rosneft;o;;56.4462;90.5391;;150000
+w475;RUS;Iaroslavl/Yaroslavl;slavneft;o;;57.5575;39.7851;;301000
+w299;RUS;Iaïa/Yaya;nkhs;o;;56.1246;86.1415;;60000
+w454;RUS;Ilski/Ilsky;kngk;o;;44.8602;38.6126;;132000
+w294;RUS;Khabarovsk;nnk;o;;48.5013;135.0527;;90000
+w455;RUS;Kirichi/Kirishi;surgut;o;;59.4836;32.0708;;355000
+w295;RUS;Komsomolsk;rosneft;o;;50.6258;137.0666;;160000
+w456;RUS;Krasnodar;russneft;o;;44.9981;38.9665;;60000
+w461;RUS;Kstovo;lukoil;o;;56.0982;44.1622;;340000
+c507;RUS;Mari El;mariisky;o;;56.9818;47.7266;;90000
+c499;RUS;Moscou/Moscow;gazpromneft;o;;55.6518;37.8064;;243000
+w460;RUS;Nijnekamsk (TAIF)/Nizhnekamsk (TAIF);taif;o;;55.5913;51.9551;;146000
+w459;RUS;Nijnekamsk (TANECO)/Nizhnekamsk (TANECO);tatneft;o;;55.5713;51.9132;;324000
+w296;RUS;Nijnevartovsk/Nizhnevartovsk;rosneft;o;;60.9836;76.4485;;30000
+w463;RUS;Novochakhtinsk/Novoshakhtinsk;novoshakh;o;;47.8343;39.8554;;112000
+w458;RUS;Novokouïbychevsk/Novokuibyshevsk;rosneft;o;;53.0995;49.9048;;166000
+w297;RUS;Omsk;gazpromneft;o;;55.0772;73.2414;;440000
+w464;RUS;Orsk;safmar;o;;51.2595;58.5267;;114000
+w472;RUS;Oufa (Novoïl)/Ufa (Novoil);bashneft;o;;54.8614;56.0853;;148000
+w473;RUS;Oufa (Ufaneftekhim)/Ufa (Ufaneftekhim);bashneft;o;;54.9316;56.062;;132000
+w471;RUS;Oufa/Ufa;bashneft;o;;54.9232;56.0674;;190000
+w470;RUS;Oukhta/Ukhta;lukoil;o;;63.5754;53.7226;;78000
+c509;RUS;Oust-Louga/Ust-Luga;novatek;o;;59.7135;28.4339;;120000
+w465;RUS;Perm;lukoil;o;;57.9111;56.1517;;280000
+w466;RUS;Riazan/Ryazan;rosneft;o;;54.5625;39.7546;;342000
+w467;RUS;Salavat;gazprom;o;;53.4216;55.8907;;250000
+w457;RUS;Samara (Kouïbychev)/Samara (Kuibyshev);rosneft;o;;53.101;50.0573;;140000
+w476;RUS;Saratov;rosneft;o;;51.4509;45.9433;;140000
+c525;RUS;Slaviansk-na-Koubani/Slavyansk-na-Kubani;slavyansk;o;;45.2259;38.1342;;90000
+c498;RUS;Sourgout (condensat)/Surgut (condensate);gazprom;o;;61.2855;73.0011;;240000
+w468;RUS;Syzran;rosneft;o;;53.0893;48.3878;;178000
+w293;RUS;Tioumen (Antipinsky)/Tyumen (Antipinsky);rusinvest;o;;57.1003;65.7591;;150000
+w298;RUS;Tobolsk;sibur;o;;58.24;68.45;~;138000
+w469;RUS;Touapsé/Tuapse;rosneft;o;;44.1072;39.1012;;240000
+w474;RUS;Volgograd;lukoil;o;;48.505;44.6507;;314000
+w302;SAU;Djeddah/Jeddah;aramco;f;2017;21.4479;39.1859;;100000
+w308;SAU;Jazan;aramco;o;;17.286;42.3826;;400000
+w309;SAU;Jubail (SASREF);aramco;o;;27.0659;49.5983;;305000
+w306;SAU;Jubail (SATORP);aramco 62.5+total 37.5;o;;26.9623;49.5005;;460000
+w301;SAU;Rabigh;aramco 60+sumitomo 15;o;;22.7175;39.017;;400000
+w303;SAU;Ras Tanura;aramco;o;;26.7024;50.0921;;550000
+w300;SAU;Riyad/Riyadh;aramco;o;;24.5185;46.868;;130000
+w304;SAU;Yanbu (Aramco);aramco;o;;23.9561;38.2922;;230000
+w305;SAU;Yanbu (SAMREF);aramco 50+exxon 50;o;;23.9814;38.2328;;400000
+w307;SAU;Yanbu (YASREF);aramco 62.5+sinopec 37.5;o;;23.9604;38.2828;;400000
+w87;SDN;Abu Gabra;sudapet;f;;11.05;26.52;~;2000
+w83;SDN;El Obeid;sudapet;f;2023;13.2714;30.2362;;10000
+w84;SDN;Khartoum (al-Jaili);sudapet 50+cnpc 50;f;2023;16.1286;32.6883;;100000
+w85;SDN;Port-Soudan/Port Sudan;sudapet;f;;19.5983;37.2266;;21700
+w86;SDN;Shajirah;concorp;f;;15.50;32.52;~;10000
+w66;SEN;Dakar;sar;o;;14.741;-17.348;;30000
+w310;SGP;Jurong (ExxonMobil);exxon;o;;1.2799;103.7213;;592000
+w311;SGP;Jurong (SRC);chevron 50+spc 50;o;;1.2743;103.7009;;290000
+w312;SGP;Pulau Bukom;aster;o;;1.2339;103.7658;;237000
+w551;SLV;Acajutla;puma;f;2012;13.5672;-89.8277;;22000
+w68;SOM;Berbera;newsilk;c;;10.44;45.01;~;50000
+w69;SOM;Jasiira;somalie;f;1991;1.96;45.17;~;10000
+w478;SRB;Novi Sad;nis;f;;45.2773;19.8641;;52000
+w479;SRB;Novi Sad (Hemco);hemco;o;;45.27;19.86;~;
+w477;SRB;Pančevo;nis;o;;44.8308;20.6861;;96000
+w81;SSD;Bentiu;safinat 70+nilepet 30;c;;9.26;29.80;~;3000
+w790;SUR;Tout Lui Faut;staatsolie;o;;5.7642;-55.1491;;15000
+w480;SVK;Bratislava;slovnaft;o;;48.1213;17.1801;;124000
+w481;SVK;Dubová;petrochema;o;;48.82;19.42;~;
+w493;SWE;Göteborg (Preem)/Gothenburg (Preem);varopreem;o;;57.7083;11.8275;;132000
+w495;SWE;Göteborg (St1)/Gothenburg (St1);st1;o;;57.69;11.84;~;70000
+w492;SWE;Lysekil;varopreem;o;;58.3481;11.4167;;220000
+w494;SWE;Nynäshamn;nynas;o;;58.9218;17.9645;;90000
+w320;SYR;Baniyas;syrien;o;;35.219;35.9679;;95000
+w319;SYR;Homs;syrien;o;;34.7174;36.6389;;107000
+w15;TCD;Djarmaya;cnpc 60+sht 40;o;;12.4142;15.097;;20000
+w330;THA;Bangkok (Bangchak);bangchak;o;;13.684;100.5959;;120000
+w328;THA;Map Ta Phut (PTTGC);ptt;o;;12.7;101.147;;280000
+w329;THA;Map Ta Phut (SPRC);chevron 60.6;o;;12.7009;101.1564;;175000
+w327;THA;Rayong (IRPC);ptt;o;;12.6578;101.3048;;215000
+w331;THA;Sri Racha (Bangchak);bangchak;o;;13.1123;100.903;;174000
+w326;THA;Sri Racha (Thaioil);ptt;o;;13.1028;100.889;;275000
+w325;TJK;Danghara/Dangara;dangara;o;;38.10;69.34;~;24000
+w340;TKM;Seydi;turkmen;o;;39.4199;62.8438;;120000
+w341;TKM;Türkmenbaşy;turkmen;o;;40.0229;52.966;;116000
+w565;TTO;Pointe-à-Pierre;paria;f;2018;10.3159;-61.4468;;165000
+w90;TUN;Bizerte;stir;o;;37.2562;9.8896;;34242
+w333;TUR;Aliağa (STAR);socar;o;;38.8106;26.9372;;240000
+w336;TUR;Aliağa (Tüpraş);tupras;o;;38.8023;26.9382;;240000
+w337;TUR;Batman;tupras;o;;37.8797;41.135;;28000
+w338;TUR;Ceyhan;calik;c;;36.88;35.93;~;
+w335;TUR;Izmit;tupras;o;;40.7506;29.7704;;226000
+w334;TUR;Kırıkkale;tupras;o;;39.7433;33.4645;;108000
+w339;TUR;Mersin (ATAŞ);bp+shell;f;2004;36.83;34.70;~;
+w321;TWN;Dalin;cpc;o;;22.531;120.3472;;400000
+w322;TWN;Kaohsiung;cpc;f;2015;22.7044;120.3037;;270000
+w323;TWN;Mailiao;formosa;o;;23.8059;120.2084;;540000
+w324;TWN;Taoyuan;cpc;o;;25.0349;121.3095;;200000
+w88;TZA;Dar es Salaam;tiper;f;2000;-6.835;39.305;~;17000
+w498;UKR;Drohobytch/Drohobych;privat;f;2012;49.3413;23.4816;;40000
+w499;UKR;Kherson;kherson;f;2005;46.6749;32.5686;;36000
+w500;UKR;Krementchouk/Kremenchuk;naftogaz;f;2022;49.1603;33.4635;;368000
+w502;UKR;Lviv;naftogaz;f;2009;49.84;24.03;~;
+w501;UKR;Lyssytchansk/Lysychansk;rosneft;f;2012;48.8501;38.3078;;160000
+w503;UKR;Nadvirna;privat;f;;48.6278;24.5935;;39000
+w504;UKR;Odesa;naftogaz;f;2010;46.5217;30.7177;;56000
+w791;URY;Montevideo (La Teja);ancap;o;;-34.8759;-56.2286;;50000
+w634;USA;Alma (Leonard);leonard;f;1999;43.39;-84.65;~;55000
+w633;USA;Alma (Northern);total_na;f;1999;43.385;-84.655;~;
+w635;USA;Alma (Wolverine);wolverine;f;;43.3783;-84.6594;~;
+w711;USA;Anacortes (Marathon);marathon;o;;48.4944;-122.5625;;119000
+w710;USA;Anacortes (Puget Sound);hfs;o;;48.4707;-122.5562;;145000
+w662;USA;Ardmore;valero;o;;34.2044;-97.1018;;86000
+w653;USA;Artesia (Navajo);hfs;o;;32.8448;-104.391;;110000
+w566;USA;Atmore;goodway;o;;31.072;-87.363;;4100
+w577;USA;Bakersfield (GCEH);gceh;f;;35.383;-119.07;~;66000
+w578;USA;Bakersfield (Kern);kern;o;;35.2947;-118.918;;26000
+w579;USA;Bakersfield (San Joaquin);sanjoaquin;o;;35.3873;-119.0479;;15000
+w612;USA;Baton Rouge;exxon;o;;30.4863;-91.1698;;523500
+w673;USA;Baytown;exxon;o;;29.7614;-94.9768;;564500
+w675;USA;Beaumont;exxon;o;;30.0649;-94.0749;;612000
+w611;USA;Belle Chasse (Alliance);p66;f;2021;29.6848;-89.9765;;253600
+w580;USA;Benicia;valero;f;2026;38.072;-122.1383;;145000
+w674;USA;Big Spring;delek;o;;32.271;-101.4151;;73000
+w643;USA;Billings (Par Pacific);par;o;;45.8145;-108.4348;;61500
+w642;USA;Billings (Phillips 66);p66;o;;45.7806;-108.4901;;71000
+w654;USA;Bloomfield;western;f;2012;36.6969;-107.972;;16800
+w630;USA;Bloomingdale (Erie);erie;f;;42.3833;-85.9592;~;1400
+w631;USA;Bloomingdale (Fort-Dalo);fortdalo;f;;42.38;-85.955;~;1400
+w676;USA;Borger;p66;o;;35.6932;-101.3656;;149000
+w666;USA;Bradford;arg;o;;41.9667;-78.6294;;11000
+w658;USA;Canton;marathon;o;;40.7729;-81.4139;;100000
+w609;USA;Catlettsburg;marathon;o;;38.3766;-82.5964;;307000
+w613;USA;Chalmette;pbf;o;;29.9352;-89.9744;;190000
+w684;USA;Channelview;hartree;o;;29.7636;-95.1024;;45000
+w712;USA;Cherry Point;bp;o;;48.8846;-122.7348;;238500
+w717;USA;Cheyenne;hfs;f;2020;41.1283;-104.7891;;52000
+w606;USA;Coffeyville;cvr;o;;37.0495;-95.6058;;132000
+w596;USA;Commerce City;suncor;o;;39.8033;-104.9465;;103000
+w614;USA;Convent;shell;f;2020;30.1092;-90.8933;;240000
+w677;USA;Corpus Christi (Buckeye);buckeye;o;;27.8179;-97.5055;;60000
+w679;USA;Corpus Christi (Citgo);citgo;o;;27.8095;-97.4284;;165000
+w678;USA;Corpus Christi (Flint Hills);koch;o;;27.833;-97.526;;377500
+w692;USA;Corpus Christi (Oneok);oneok;o;;27.8069;-97.4391;;50000
+w680;USA;Corpus Christi (Valero);valero;o;;27.8168;-97.4845;;290000
+w615;USA;Cotton Valley;calumet;o;;32.7985;-93.4111;;13020
+w681;USA;Deer Park;pemex;o;;29.7314;-95.1268;;312500
+w597;USA;Delaware City;pbf;o;;39.5877;-75.6313;;171000
+w629;USA;Detroit;marathon;o;;42.2837;-83.1585;;146000
+w657;USA;Dickinson;marathon;f;2020;46.8558;-102.913;;19000
+w718;USA;Douglas;genesis;f;;42.76;-105.38;~;4500
+w575;USA;El Dorado (Arkansas);delek;o;;33.1997;-92.6738;;83000
+w607;USA;El Dorado (Kansas);hfs;o;;37.7975;-96.8727;;162000
+w682;USA;El Paso;marathon;o;;31.7675;-106.3956;;133000
+w581;USA;El Segundo;chevron;o;;33.9114;-118.411;;285000
+w646;USA;Ely (Eagle Springs);foreland;o;;38.6215;-115.6179;;2000
+w719;USA;Evanston;silvereagle;o;;41.2611;-110.8063;;3000
+w722;USA;Evansville (Casper);hfs;o;;42.8585;-106.2424;;31000
+w713;USA;Ferndale;p66;o;;48.8305;-122.6966;;105000
+w688;USA;Galena Park;kinder;o;;29.733;-95.2197;;105000
+w655;USA;Gallup (Ciniza);marathon;f;2020;35.4889;-108.426;;27000
+w702;USA;Galveston;titt;o;;29.3019;-94.8235;;45000
+w616;USA;Garyville;marathon;o;;30.0601;-90.596;;617000
+w644;USA;Great Falls;calumet;o;;47.5232;-111.2953;;15000
+w694;USA;Houston (Petromax);petromaxus;o;;29.7538;-95.1232;;25000
+w686;USA;Houston (Valero);valero;o;;29.7228;-95.2556;;205000
+w685;USA;Houston (ex-LyondellBasell);valero;f;2025;29.7016;-95.2518;;263776
+w601;USA;Joliet;exxon;o;;41.4147;-88.1833;;267000
+w599;USA;Kapolei;par;o;;21.3038;-158.0914;;93500
+w569;USA;Kenai;marathon;o;;60.6823;-151.3767;;68000
+w594;USA;Kern (Talley);talley;o;;35.1449;-119.4274;;1700
+w617;USA;Krotz Springs;delek;o;;30.5265;-91.748;;80000
+w573;USA;Kuparuk;conoco;o;;70.3248;-149.6041;;15000
+w618;USA;Lake Charles (Calcasieu);transworld;o;;30.1324;-93.3201;;135500
+w619;USA;Lake Charles (Citgo);citgo;o;;30.1812;-93.3326;;471200
+w620;USA;Lake Charles (Pelican);pelican;f;;30.12;-93.32;~;150000
+w621;USA;Lake Charles (Phillips 66);p66;o;;30.2412;-93.2711;;263700
+w645;USA;Laurel;chs;o;;45.6584;-108.7681;;62500
+w600;USA;Lemont;citgo;o;;41.6556;-88.0465;;188023
+w659;USA;Lima;cenovus;o;;40.716;-84.1246;;183000
+w647;USA;Linden (Bayway);p66;o;;40.6359;-74.2224;;275000
+w582;USA;Los Angeles (Carson-Wilmington);marathon;o;;33.8186;-118.2367;;365000
+w583;USA;Los Angeles (Phillips 66);p66;f;2025;33.8109;-118.2435;;139000
+w656;USA;Mandan;marathon;o;;46.8498;-100.8838;;72000
+w667;USA;Marcus Hook;sunocoold;f;2011;39.81;-75.42;~;178000
+w584;USA;Martinez (Marathon);marathon;f;2020;38.0261;-122.0641;;166000
+w585;USA;Martinez (PBF);pbf;o;;38.02;-122.111;;156400
+w671;USA;McClintocksville (Wamsutta);wamsutta;f;;41.45;-79.69;~;
+w608;USA;McPherson;chs;o;;38.3416;-97.6777;;119000
+w672;USA;Memphis;valero;o;;35.0847;-90.0826;;180000
+w622;USA;Meraux;valero;o;;29.9338;-89.9412;;125000
+w605;USA;Mount Vernon;countrymark;o;;37.906;-87.9289;;36700
+w720;USA;Newcastle;par;o;;43.8485;-104.2139;;18000
+w715;USA;Newell;ergon;o;;40.6108;-80.6294;;22300
+w690;USA;Nixon;bluedolphin;o;;29.2616;-97.7872;;14000
+w623;USA;Norco;shell;o;;30.0017;-90.4041;;231153
+w571;USA;North Pole (Flint Hills);koch;f;2014;64.7375;-147.3539;;127459
+w570;USA;North Pole (Petro Star);asrc;o;;64.7318;-147.3498;;25000
+w704;USA;North Salt Lake;bigwest;o;;40.8386;-111.9207;;31664
+w586;USA;Paramount;worldenergy;f;2021;33.8988;-118.1471;;50000
+w693;USA;Pasadena;chevron;o;;29.7214;-95.2068;;118750
+w638;USA;Pascagoula;chevron;o;;30.3447;-88.4899;;356440
+w650;USA;Paulsboro;pbf;o;;39.8403;-75.2578;;160000
+w649;USA;Paulsboro (bitume)/Paulsboro (asphalt);pbf;o;;39.8422;-75.228;;32000
+w651;USA;Perth Amboy;chevron;f;2012;40.535;-74.266;;80000
+w668;USA;Philadelphie/Philadelphia;pes;f;2019;39.917;-75.1989;;335000
+w636;USA;Pine Bend;koch;o;;44.7633;-93.0391;;335000
+w663;USA;Ponca City;p66;o;;36.6759;-97.0793;;228000
+w624;USA;Port Allen;placid;o;;30.4774;-91.2108;;75000
+w696;USA;Port Arthur (Motiva);motiva;o;;29.8849;-93.9607;;656400
+w695;USA;Port Arthur (TotalEnergies);total;o;;29.9605;-93.8885;;238000
+w697;USA;Port Arthur (Valero);valero;o;;29.8574;-93.9625;;385000
+w652;USA;Port Reading;hess;f;2013;40.564;-74.249;;70000
+w625;USA;Princeton;calumet;o;;32.5911;-93.5119;;8300
+w572;USA;Prudhoe Bay;hilcorp;o;;70.2536;-148.3781;;6500
+w587;USA;Richmond;chevron;o;;37.9498;-122.3987;;245271
+w602;USA;Robinson;marathon;o;;38.9973;-87.7159;;253000
+w588;USA;Rodeo (San Francisco);p66;f;2024;38.0435;-122.2556;;89200
+w705;USA;Salt Lake City (Chevron);chevron;o;;40.8247;-111.9239;;54720
+w706;USA;Salt Lake City (Marathon);marathon;o;;40.7923;-111.9055;;70000
+w698;USA;San Antonio;starlight;o;;29.3476;-98.46;;20000
+w640;USA;Sandersville;hunt;o;;31.8149;-89.0092;;11000
+w595;USA;Santa Fe Springs (Cenco);cenco;f;1995;33.94;-118.07;~;50000
+w589;USA;Santa Maria;greka;f;;34.86;-120.37;~;9500
+w567;USA;Saraland (Mobile);vertex;o;;30.7886;-88.0562;;88000
+w598;USA;Savannah;nustar;f;;32.085;-81.14;~;28000
+w626;USA;Shreveport;calumet;o;;32.4676;-93.7926;;57000
+w721;USA;Sinclair (Parco);hfs;o;;41.7802;-107.1095;;75000
+w576;USA;Smackover;martin;o;;33.3632;-92.7121;;7500
+w610;USA;Somerset;continental;f;;37.0707;-84.6105;;5500
+w590;USA;South Gate;worldoil;o;;33.9464;-118.1666;;8500
+w627;USA;St. Charles;valero;o;;30.0024;-90.4232;;215000
+w637;USA;St. Paul Park;marathon;o;;44.851;-92.9943;;105000
+w628;USA;St. Rose;shell;f;;29.95;-90.32;~;45000
+w689;USA;Sunray (McKee);valero;o;;35.9556;-101.881;;195000
+w716;USA;Superior;cenovus;o;;46.6906;-92.0673;;49547
+w699;USA;Sweeny;p66;o;;29.0779;-95.7475;;277000
+w714;USA;Tacoma;par;o;;47.2558;-122.3971;;40700
+w683;USA;Texas City (Galveston Bay);marathon;o;;29.3747;-94.9335;;631000
+w701;USA;Texas City (Valero);valero;o;;29.3781;-94.8953;;225000
+w700;USA;Three Rivers;valero;o;;28.4592;-98.1883;;89000
+w660;USA;Toledo (Cenovus);cenovus;o;;41.68;-83.454;;150800
+w661;USA;Toledo (PBF);pbf;o;;41.6289;-83.5049;;172800
+w591;USA;Torrance;pbf;o;;33.8532;-118.3323;;160000
+w669;USA;Trainer;delta;o;;39.8191;-75.4039;;190000
+w664;USA;Tulsa;hfs;o;;36.1167;-95.9999;;155300
+w568;USA;Tuscaloosa;hunt;o;;33.2005;-87.611;;50000
+w703;USA;Tyler;delek;o;;32.3604;-95.282;;74000
+w574;USA;Valdez;asrc;o;;61.0819;-146.3818;;62500
+w639;USA;Vicksburg;ergon;o;;32.386;-90.9078;;26500
+w670;USA;Warren;unitedref;o;;41.8322;-79.128;;67000
+w648;USA;Westville (Eagle Point);sunocoold;f;2010;39.8705;-75.149;;145000
+w604;USA;Whiting;bp;o;;41.6681;-87.4803;;435000
+w593;USA;Wilmington (Valero);valero;o;;33.7791;-118.2337;;85000
+w592;USA;Wilmington (bitume)/Wilmington (asphalt);valero;o;;33.7983;-118.2369;;6300
+w603;USA;Wood River;p66;o;;38.8459;-90.0673;;345000
+w707;USA;Woods Cross (HF Sinclair);hfs;o;;40.8866;-111.9048;;41705
+w708;USA;Woods Cross (Silver Eagle);silvereagle;o;;40.8675;-111.9106;;15000
+w665;USA;Wynnewood;cvr;o;;34.6329;-97.1678;;74500
+w709;USA;Yorktown;western;f;2010;37.2127;-76.4477;;70000
+c715;UZB;Boukhara/Bukhara;uzbekneftegaz;o;;39.4982;64.7041;;50000
+c713;UZB;Ferghana/Fergana;saneg;o;;40.4475;71.782;;120000
+c714;UZB;Oltiariq/Oltiariq;uzbekneftegaz;o;;40.4296;71.5126;;66000
+w793;VEN;Amuay;pdvsa;o;;11.7429;-70.1948;;645000
+w795;VEN;Bajo Grande;pdvsa;o;;10.51;-71.63;~;16000
+w794;VEN;Cardón;pdvsa;o;;11.6298;-70.2241;;310000
+w797;VEN;El Palito;pdvsa;o;;10.4816;-68.1194;;146000
+w800;VEN;José (Petro San Félix);pdvsa;o;;10.075;-64.865;~;140000
+w802;VEN;José (Petrocedeño);pdvsa;o;;10.065;-64.835;~;180000
+w803;VEN;José (Petromonagas);pdvsa 60+roszaru 40;o;;10.060;-64.820;~;120000
+w801;VEN;José (Petropiar);pdvsa 70+chevron 30;o;;10.070;-64.850;~;190000
+w796;VEN;Puerto La Cruz;pdvsa;o;;10.2207;-64.6191;;187000
+w798;VEN;San Roque (Anaco);pdvsa;o;;9.43;-64.47;~;5200
+w725;VIR;Sainte-Croix/St. Croix;porthamilton;f;2021;17.7053;-64.7545;;350000
+w349;VNM;Dung Quat;petrovietnam;o;;15.3515;108.8286;;148000
+w350;VNM;Nghi Son;kpck 35.1+idemitsu 35.1+petrovietnam 25.1+mitsuichem 4.7;o;;19.3571;105.7708;;200000
+w351;YEM;Aden;yemen;o;;12.7513;44.8817;;110000
+w352;YEM;Marib;yemen;o;;15.5691;45.7949;;10000
+w73;ZAF;Durban (Engen);vivo;f;2020;-29.9494;30.984;;120000
+w74;ZAF;Durban (SAPREF);cef;f;2022;-29.9734;31.0347;;180000
+w72;ZAF;Le Cap (Milnerton)/Cape Town (Milnerton);astron;o;;-33.8411;18.5302;;100000
+w77;ZAF;Mossel Bay;petrosa;f;2020;-34.1676;21.9852;;45000
+w76;ZAF;Sasolburg (Natref);sasol 63.64+prax 36.36;o;;-26.8063;27.8559;;108500
+w75;ZAF;Secunda;sasol;o;;-26.5537;29.1657;;150000
+w93;ZMB;Ndola (Indeni);indeni;f;2022;-13.0393;28.68;;25000
+w94;ZMB;Ndola II;xiangxin;c;;-12.98;28.64;~;60000

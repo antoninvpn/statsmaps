@@ -96,6 +96,7 @@ CARTES = [
     ("population",              "👥", None,               None,      True),
     ("metro",                   "🚇", None,               None,      True),
     ("autoroutes",              "🛣️", None,               None,      True),
+    ("raffineries",             "🛢️", None,               None,      True),
     ("hotels",                  "🏨", None,               None,      True),
     ("restauration",            "🍽️", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
@@ -121,10 +122,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques"}
+SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -134,6 +135,7 @@ SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autorout
 MOTEURS = {
     "metro": "metro.js",
     "autoroutes": "autoroutes.js",
+    "raffineries": "raffineries.js",
     "hotels": "hotels.js",
     "restauration": "restauration.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
@@ -149,6 +151,7 @@ MOTEURS = {
 PRECHARGES = {
     "metro": "data/metro/monde.json",
     "autoroutes": "data/autoroutes/monde.json",
+    "raffineries": "data/raffineries/raffineries.json",
     "hotels": "data/hotels/hotels.json",
     "restauration": "data/restauration/restaurants.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
@@ -174,6 +177,8 @@ CATEGORIES = [
     ("demographie", "👥", ["population"]),
     # Autoroutes : ajoutée le 22/12/2026 (Antonin), d'après OpenStreetMap.
     ("infrastructure", "🏗️", ["metro", "autoroutes"]),
+    # Industrie : ouverte le 26/12/2026 avec la carte des raffineries (Antonin).
+    ("industrie", "🏭", ["raffineries"]),
     # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
     # passent depuis Infrastructure.
     # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly, Beauvais et Nice le 22/12/2026.
@@ -341,6 +346,13 @@ LANGUES.append({
             "h1": "Le shopping, en cartes.",
             "intro": "Les grandes marques du monde : où se trouve leur siège et à qui elles appartiennent.",
         },
+        "industrie": {
+            "slug": "industrie",
+            "nom": "Industrie",
+            "texte": "Les raffineries de pétrole du monde et leurs propriétaires.",
+            "h1": "L’industrie mondiale, en cartes.",
+            "intro": "Où se trouvent les raffineries de pétrole du monde, en service, fermées ou en construction, et à qui elles appartiennent.",
+        },
         "politique": {
             "slug": "politique",
             "nom": "Politique",
@@ -434,6 +446,16 @@ LANGUES.append({
         # La carte des métros ne parle pas de pays mais de villes : ni le titre
         # type (« …, par pays »), ni la description type (« 197 pays, de 1980 à
         # 2031, données du FMI ») ne lui vont. Elle écrit donc les siens.
+        "raffineries": {
+            "slug": "raffineries",
+            "nom": "Raffineries de pétrole",
+            "nav": "Raffineries",
+            "nav_court": "Raffineries",
+            "texte": "Toutes les raffineries de pétrole du monde, même fermées, et leur propriétaire.",
+            "h1": "Carte des raffineries de pétrole dans le monde",
+            "titre": "Carte des raffineries de pétrole dans le monde et de leurs propriétaires",
+            "description": "La carte des raffineries de pétrole du monde : en service, fermées ou en construction, avec le propriétaire de chacune et sa capacité en barils par jour.",
+        },
         "hotels": {
             "slug": "hotels",
             "nom": "Hôtels",
@@ -579,6 +601,13 @@ LANGUES.append({
             "h1": "Shopping, mapped.",
             "intro": "The world’s great brands: where their headquarters are and who owns them.",
         },
+        "industrie": {
+            "slug": "industry",
+            "nom": "Industry",
+            "texte": "The world’s oil refineries and who owns them.",
+            "h1": "World industry, in maps.",
+            "intro": "Where the world’s oil refineries are, whether operating, closed or under construction, and who owns them.",
+        },
         "politique": {
             "slug": "politics",
             "nom": "Politics",
@@ -684,6 +713,16 @@ LANGUES.append({
             "h1": "Map of airline routes",
             "titre": "Map of airline routes — every destination from Paris (Charles de Gaulle, Orly, Beauvais) and Nice, and the airlines that fly there | StatsMaps",
             "description": "A map of airline routes from Paris Charles de Gaulle (Roissy), Paris Orly, Paris Beauvais and Nice Côte d’Azur: every destination, the airlines that fly there with their logo and terminal, and new routes coming soon. Based on the airports’ official websites.",
+        },
+        "raffineries": {
+            "slug": "oil-refineries",
+            "nom": "Oil refineries",
+            "nav": "Refineries",
+            "nav_court": "Refineries",
+            "texte": "Every oil refinery in the world, even closed ones, and who owns it.",
+            "h1": "Map of the world’s oil refineries",
+            "titre": "Map of the world’s oil refineries and their owners",
+            "description": "A map of the world’s oil refineries: operating, closed or under construction, with the owner of each one and its capacity in barrels per day.",
         },
         "hotels": {
             "slug": "hotels",
@@ -1008,6 +1047,7 @@ MOTS_RECHERCHE = {
         "population": "habitants démographie nombre de personnes gens",
         "metro": "métropolitain transports stations lignes train souterrain RATP subway",
         "autoroutes": "routes péage voiture conduire",
+        "raffineries": "pétrole raffinerie essence carburant gazole diesel usine énergie compagnies pétrolières TotalEnergies Shell Esso ExxonMobil BP propriétaire",
         "hotels": "hébergement dormir réserver chambre luxe palace vacances",
         "restauration": "mcdonald's mcdonalds mcdo macdo buffalo grill steak grillades in-n-out in n out burger fast-food restaurants manger dîner déjeuner cuisine brasserie table réserver chaînes horaires",
         "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
@@ -1029,6 +1069,7 @@ MOTS_RECHERCHE = {
         "population": "inhabitants people demographics",
         "metro": "subway underground tube transit stations lines train",
         "autoroutes": "highways freeways roads toll car driving",
+        "raffineries": "petroleum refinery petrol gasoline fuel diesel plant energy oil companies TotalEnergies Shell Esso ExxonMobil BP owner",
         "hotels": "accommodation stay book room luxury palace holiday",
         "restauration": "mcdonald's mcdonalds buffalo grill steakhouse in-n-out in n out burger fast food eat dining dinner lunch food brasserie table book chains opening hours",
         "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
@@ -1092,7 +1133,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries"}
 
 
 def chiffres_presents(id_carte):

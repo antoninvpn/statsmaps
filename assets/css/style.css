@@ -2326,3 +2326,19 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
   height: 4px;
   border-radius: 2px;
 }
+
+/* --- La carte des raffineries (26/12/2026) : elle reprend le style de la carte
+   des hôtels ; s'y ajoutent le rouge des raffineries fermées et les trois
+   cases « En service / Fermées / En construction », qui servent de légende. */
+.choix-raffineries__etats { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; }
+.choix-raffineries__pastille { width: 10px; height: 10px; border-radius: 3px; background: #16191d; box-shadow: 0 0 0 1px #fff; }
+.choix-raffineries__pastille.est-fermee { background: #D3202E; }
+.choix-raffineries__pastille.est-chantier { background: #E8833A; }
+.ligne-hotel__logo.est-fermee { box-shadow: 0 0 0 1.5px #D3202E; }
+.classement .ligne-hotel .valeur.est-fermee,
+.bulle-hotel__etat.est-fermee { color: #ff8a8f; font-weight: 600; }
+[data-theme="light"] .classement .ligne-hotel .valeur.est-fermee,
+[data-theme="light"] .bulle-hotel__etat.est-fermee { color: #c21826; }
+.bulle-raffinerie .bulle-hotel__logo { height: 38px; padding: 4px; }
+body[data-indicateur="raffineries"] .ligne-hotel__logo, .choix-raffineries .ligne-hotel__logo { height: 24px; padding: 2px 3px; }
+.ligne-hotel__logo.est-sans-logo { display: inline-flex; align-items: center; justify-content: center; }

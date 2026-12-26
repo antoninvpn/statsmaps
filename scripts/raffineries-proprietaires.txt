@@ -1,0 +1,436 @@
+# Les propriétaires des raffineries, un par ligne :
+#   code | drapeau (2 lettres, ou plusieurs séparées par /) | nom | à qui il appartient
+# « S:XX » = l'État du pays XX ; « XX Nom » = une autre société ou une personne ;
+# vide = coté en bourse sans actionnaire dominant, ou inconnu.
+sonatrach|DZ|Sonatrach|S:DZ
+petrochina|CN|PetroChina|CN CNPC;S:CN
+cnpc|CN|CNPC|S:CN
+sinopec|CN|Sinopec|S:CN
+cnooc|CN|CNOOC|S:CN
+sinochem|CN|Sinochem|S:CN
+sonangol|AO|Sonangol|S:AO
+gemcorp|GB|Gemcorp|
+chevron|US|Chevron|
+sonara|CM|SONARA|S:CM
+csto|CM|CSTAR|
+sht|TD|Société des Hydrocarbures du Tchad|S:TD
+coraf|CG|CORAF|CG SNPC;S:CG
+dingheng|CN|Beijing Fortune Dingheng|
+socir|CD|SOCIR|S:CD
+egpc|EG|EGPC|S:EG
+midor|EG|MIDOR|EG EGPC;S:EG
+erc|EG|Egyptian Refining Company|EG EGPC;EG Qalaa Holdings
+erythree|ER|{État érythréen/Eritrean state}|
+gcl|CN|Golden Concord Group|
+sogara|GA|SOGARA|S:GA
+tor|GH|Tema Oil Refinery|S:GH
+sentuo|CN|Sentuo Group|
+akwaaba|GH|Akwaaba Link|
+platon|GH|Platon Gas Oil|
+sir|CI|SIR|CI Petroci;S:CI
+smb|CI|SMB|CI Petroci;S:CI
+kpc|KE|Kenya Pipeline Company|S:KE
+lapsset|KE|{Propriétaire non annoncé/Owner not announced}|
+conex|LR|Conex Group|
+noc|LY|National Oil Corporation|S:LY
+galana|MG|Galana|
+snim|MR|SOMIR|S:MR
+samir|MA|SAMIR|{SE Corral Petroleum (en liquidation)/SE Corral Petroleum (in liquidation)}
+sonidep|NE|SONIDEP|S:NE
+nnpc|NG|NNPC|S:NG
+waltersmith|NG|Waltersmith|
+ncdmb|NG|NCDMB|S:NG
+dangote|NG|Dangote Group|NG Aliko Dangote
+azikel|NG|Azikel Group|
+aradel|NG|Aradel Holdings|
+opac|NG|OPAC Refineries|
+edo|NG|Edo Refinery|
+dmcl|NG|Duport Midstream|
+sar|SN|SAR|SN Petrosen;S:SN
+newsilk|SG|New Silk Somaliland Energy|
+somalie|SO|{État somalien/Somali state}|
+astron|ZA|Astron Energy|CH Glencore
+vivo|GB|Vivo Energy|CH Vitol
+cef|ZA|Central Energy Fund|S:ZA
+sasol|ZA|Sasol|
+prax|GB|Prax Group|{en faillite/insolvent}
+petrosa|ZA|PetroSA|S:ZA
+nilepet|SS|Nilepet|S:SS
+safinat|RU|Safinat|
+sudapet|SD|Sudapet|S:SD
+concorp|SD|Concorp|
+tiper|TZ|TIPER|S:TZ;CH Oryx Energies
+stir|TN|STIR|S:TN
+indeni|ZM|Indeni|S:ZM
+xiangxin|CN|Fujian Xiang Xin|
+ghazanfar|AF|Ghazanfar Group|
+kam|AF|Kam Group|
+ansar|AF|Ansar|
+socar|AZ|SOCAR|S:AZ
+bapco|BH|Bapco Energies|S:BH
+bpc|BD|Bangladesh Petroleum Corporation|S:BD
+petromaxbd|BD|Petromax Refinery|
+superpetro|BD|Super Petrochemical|
+bashundhara|BD|Bashundhara Group|
+ioc|IN|Indian Oil|S:IN
+oilindia|IN|Oil India|S:IN
+nayara|IN|Nayara Energy|{RU Rosneft (49,13 %)/RU Rosneft (49.13%)}
+reliance|IN|Reliance Industries|IN Mukesh Ambani
+ongc|IN|ONGC|S:IN
+bpcl|IN|Bharat Petroleum|S:IN
+hpcl|IN|Hindustan Petroleum|IN ONGC;S:IN
+mittal|LU|Mittal Energy|{IN Lakshmi Mittal/IN Lakshmi Mittal}
+rajasthan|IN|{État du Rajasthan/State of Rajasthan}|
+cpcl|IN|Chennai Petroleum|IN Indian Oil;S:IN
+pertamina|ID|Pertamina|S:ID
+rosneft|RU|Rosneft|S:RU
+nioc|IR|NIORDC|S:IR
+abadan|IR|NIORDC|S:IR
+irakien|IQ|{État irakien/Iraqi state}|
+kar|IQ|KAR Group|
+qaiwan|IQ|Qaiwan Group|
+paz|IL|Ashdod Refinery|
+bazan|IL|Bazan Group|
+cosmo|JP|Cosmo Oil|
+eneos|JP|ENEOS|
+idemitsu|JP|Idemitsu Kosan|
+inpex|JP|Inpex|
+taiyo|JP|Taiyo Oil|
+fujioil|JP|Fuji Oil|JP Idemitsu Kosan
+jopetrol|JO|Jordan Petroleum Refinery|
+kmg|KZ|KazMunayGas|S:KZ
+citic|CN|CITIC|S:CN
+knpc|KW|KNPC|KW Kuwait Petroleum Corporation;S:KW
+kpck|KW|Kuwait Petroleum|S:KW
+junda|CN|Junda China Petrol|
+kyrgyz|KG|Kyrgyz Petroleum|
+kirghiz|KG|{Propriétaire non trouvé/Owner not found}|
+petronas|MY|Petronas|S:MY
+hengyuan|CN|Shandong Hengyuan|
+petron|PH|Petron|PH San Miguel
+shell|GB|Shell|
+tipco|TH|Tipco Asphalt|
+vitol|CH|Vitol|
+mongol|MN|Mongol Refinery|S:MN
+mpe|MM|Myanma Petrochemical Enterprise|S:MM
+oq|OM|OQ|S:OM
+paklib|PK|PARCO|S:PK;AE Mubadala
+attock|PK|Attock Oil Company|LB Pharaon
+cnergyico|PK|Cnergyico|
+pso|PK|Pakistan Refinery|PK Pakistan State Oil;S:PK
+enar|PK|ENAR Petroleum|
+grace|PK|Grace Refinery|
+almotahedon|PK|Al Motahedon|
+khyber|PK|Khyber Refinery|
+qatarenergy|QA|QatarEnergy|S:QA
+exxon|US|ExxonMobil|
+total|FR|TotalEnergies|
+mitsui|JP|Mitsui|
+marubeni|JP|Marubeni|
+rusinvest|RU|Rusinvest|
+nnk|RU|NNK|
+gazpromneft|RU|Gazprom Neft|RU Gazprom;S:RU
+gazprom|RU|Gazprom|S:RU
+novatek|RU|Novatek|
+sibur|RU|Sibur|
+nkhs|RU|NefteKhimServis|
+aramco|SA|Saudi Aramco|S:SA
+sumitomo|JP|Sumitomo Chemical|
+spc|SG|Singapore Petroleum Company|CN PetroChina;S:CN
+aster|SG|Aster|ID Chandra Asri;CH Glencore
+ceypetco|LK|Ceylon Petroleum|S:LK
+sk|KR|SK Innovation|KR SK Group
+gs|KR|GS Energy|KR GS Group
+hyundai|KR|HD Hyundai Oilbank|KR HD Hyundai
+soil|KR|S-Oil|SA Saudi Aramco;S:SA
+syrien|SY|{État syrien/Syrian state}|
+cpc|TW|CPC Corporation|{TW État taïwanais/TW Taiwanese state}
+formosa|TW|Formosa Petrochemical|TW Formosa Plastics
+dangara|CN|Dong Ying Heli|
+ptt|TH|PTT|S:TH
+bangchak|TH|Bangchak|
+tupras|TR|Tüpraş|TR Koç
+calik|TR|Çalık Holding|
+bp|GB|BP|
+turkmen|TM|{État turkmène/Turkmen state}|
+adnoc|AE|ADNOC|{AE Émirat d’Abou Dabi/AE Emirate of Abu Dhabi}
+eni|IT|Eni|{IT État italien (minoritaire)/IT Italian state (minority)}
+omv|AT|OMV|{AT État autrichien, AE ADNOC/AT Austrian state, AE ADNOC}
+ecomar|AE|Ecomar|
+uniper|DE|Uniper|S:DE
+enoc|AE|ENOC|{AE Émirat de Dubaï/AE Emirate of Dubai}
+anor|AE|Al Nakheel|
+petrovietnam|VN|Petrovietnam|S:VN
+mitsuichem|JP|Mitsui Chemicals|
+yemen|YE|{État yéménite/Yemeni state}|
+albanie|AL|ARMO|
+bitex|AL|Bitex|
+optima|BA|Optima Grupa|{RU Zarubezhneft/RU Zarubezhneft}
+slavneft|RU|Slavneft|RU Rosneft;RU Gazprom Neft
+belarus|BY|{État bélarusse/Belarusian state}|
+naftan|BY|Naftan|S:BY
+gunvor|CH|Gunvor|
+lukoil|RU|Lukoil|
+ina|HR|INA|{HU MOL, HR État croate/HU MOL, HR Croatian state}
+orlen|PL|Orlen|S:PL
+klesch|GB|Klesch Group|GB Gary Klesch
+crossbridge|DK|Crossbridge Energy|{US Postlane Partners/US Postlane Partners}
+neste|FI|Neste|{FI État finlandais (minoritaire)/FI Finnish state (minority)}
+northatlantic|CA|North Atlantic|
+ineos|GB|Ineos|GB Jim Ratcliffe
+rhone|FR|Rhône Énergies|US Entara;CH Trafigura
+petroplus|CH|Petroplus|{en faillite/insolvent}
+lyondell|NL|LyondellBasell|
+hes|NL|HES International|
+varopreem|SE|VAROPreem|{CH Vitol, US Carlyle/CH Vitol, US Carlyle}
+rosneftde|RU|Rosneft Deutschland|{sous tutelle de l’État allemand/under German state trusteeship}
+p66|US|Phillips 66|
+tamoil|NL|Oilinvest (Tamoil)|S:LY
+nynas|SE|Nynas|
+motoroil|GR|Motor Oil Hellas|{GR famille Vardinoyannis/GR Vardinoyannis family}
+helleniq|GR|Helleniq Energy|{GR Paneuropean Oil (famille Latsis), GR État grec/GR Paneuropean Oil (Latsis family), GR Greek state}
+mol|HU|MOL|
+irving|CA|Irving Oil|{CA famille Irving/CA Irving family}
+saras|IT|Saras|CH Vitol
+ludoil|IT|Ludoil|{IT famille Ammaturo/IT Ammaturo family}
+ip|IT|Italiana Petroli|AZ SOCAR;S:AZ
+iplom|IT|Iplom|{IT famille Profumo/IT Profumo family}
+lombarda|IT|Lombarda Petroli|
+erg|IT|ERG|
+equinor|NO|Equinor|S:NO
+rotterdamvpr|CH|Vitol|
+hudson|US|Hudson Oil|
+galp|PT|Galp|{PT Amorim Energia/PT Amorim Energia}
+rompetrol|RO|Rompetrol|KZ KazMunayGas;S:KZ
+petrom|RO|OMV Petrom|{AT OMV, RO État roumain/AT OMV, RO Romanian state}
+calder|NL|Calder A|
+omnimpex|RO|Omnimpex Chemicals|
+interagro|RO|Interagro|
+safmar|RU|Safmar|{RU famille Goutseriev/RU Gutseriev family}
+kngk|RU|KNGK|
+surgut|RU|Surgutneftegas|
+russneft|RU|Russneft|
+tatneft|RU|Tatneft|
+taif|RU|TAIF|RU Tatneft
+novoshakh|RU|NZNP|
+bashneft|RU|Bashneft|RU Rosneft;S:RU
+nis|RS|NIS|{RU Gazprom Neft (vente à HU MOL en cours), RS État serbe/RU Gazprom Neft (sale to HU MOL pending), RS Serbian state}
+hemco|RS|Hemco|
+slovnaft|SK|Slovnaft|HU MOL
+petrochema|SK|Petrochema|
+repsol|ES|Repsol|
+asesa|ES|ASESA|{ES Repsol, ES Moeve/ES Repsol, ES Moeve}
+moeve|ES|Moeve (Cepsa)|{AE Mubadala, US Carlyle/AE Mubadala, US Carlyle}
+st1|FI|St1|
+tamoilch|CH|Tamoil Suisse|{NL Oilinvest/NL Oilinvest}
+privat|UA|Privat|{UA Ihor Kolomoïsky/UA Ihor Kolomoisky}
+kherson|UA|Allianz Oil|
+naftogaz|UA|{État ukrainien/Ukrainian state}|
+haltermann|GB|Haltermann Carless|
+eet|GB|EET Fuels|IN Essar
+murco|US|Murphy Oil|
+valero|US|Valero Energy|
+gulf|US|Gulf Oil|
+borco|BS|BORCO|
+cnrl|CA|Canadian Natural Resources|
+suncor|CA|Suncor Energy|
+apmc|CA|{Province de l’Alberta/Province of Alberta}|
+cenovus|CA|Cenovus Energy|
+sunoco|US|Sunoco LP|US Energy Transfer
+tidewater|CA|Tidewater|
+imperial|CA|Imperial Oil|US ExxonMobil
+braya|CA|Braya Renewable Fuels|US Cresta
+hfs|US|HF Sinclair|
+petrocanada|CA|Petro-Canada|CA Suncor Energy
+fcl|CA|Federated Co-operatives|
+gibson|CA|Gibson Energy|
+cupet|CU|Cupet|S:CU
+rdk|CW|Refineria di Kòrsou|{CW État de Curaçao/CW Government of Curaçao}
+recope|CR|Recope|S:CR
+refidomsa|DO|REFIDOMSA|S:DO
+puma|CH|Puma Energy|CH Trafigura
+texaco|US|Texaco|US Chevron
+perenco|FR|Perenco|{FR famille Perrodo/FR Perrodo family}
+petrojam|JM|Petrojam|S:JM
+sara|FR|SARA|{BM Rubis et Sol/BM Rubis and Sol}
+pemex|MX|Pemex|S:MX
+paria|TT|Paria Fuel|S:TT
+goodway|US|Goodway Refining|
+vertex|US|Vertex Energy|
+hunt|US|Hunt Consolidated|{US famille Hunt/US Hunt family}
+marathon|US|Marathon Petroleum|
+asrc|US|Arctic Slope Regional Corporation|
+koch|US|Flint Hills Resources|US Koch
+hilcorp|US|Hilcorp|
+conoco|US|ConocoPhillips|
+delek|US|Delek US|
+martin|US|Martin Resource Management|
+gceh|US|Global Clean Energy|
+kern|US|Kern Oil & Refining|
+sanjoaquin|US|San Joaquin Refining|
+pbf|US|PBF Energy|
+worldenergy|US|World Energy|
+greka|US|Greka Energy|
+worldoil|US|World Oil|
+talley|US|Talley Asphalt|
+cenco|US|Cenco|
+nustar|US|NuStar Energy|US Sunoco LP
+par|US|Par Pacific|
+citgo|US|Citgo|{VE PDVSA (vente à US Amber Energy en attente)/VE PDVSA (sale to US Amber Energy pending)}
+countrymark|US|CountryMark|
+cvr|US|CVR Energy|US Carl Icahn
+chs|US|CHS|
+continental|US|Continental Refining|
+calumet|US|Calumet|
+transworld|US|Transworld Oil USA|
+pelican|US|Pelican Refining|
+placid|US|Placid Oil|
+erie|US|Erie Refining|
+fortdalo|US|Fort-Dalo Oil|
+leonard|US|Leonard Refineries|
+total_na|US|Total Petroleum North America|FR TotalEnergies
+wolverine|US|Wolverine Refinery|
+ergon|US|Ergon|
+foreland|US|Foreland Refining|
+sunocoold|US|Sunoco|
+hess|US|Hess|US Chevron
+western|US|Western Refining|US Marathon Petroleum
+arg|US|American Refining Group|
+pes|US|Philadelphia Energy Solutions|US Carlyle
+delta|US|Monroe Energy|US Delta Air Lines
+unitedref|US|United Refining|US John Catsimatidis
+wamsutta|US|Wamsutta|
+buckeye|US|Buckeye Partners|AU IFM Investors
+bluedolphin|US|Blue Dolphin Energy|
+hartree|US|Hartree Partners|
+kinder|US|Kinder Morgan|
+oneok|US|Oneok|
+petromaxus|US|Petromax Refining|
+motiva|US|Motiva|SA Saudi Aramco;S:SA
+starlight|US|Starlight Relativity|
+titt|US|Texas International Terminals|
+bigwest|US|Big West Oil|US FJ Management
+silvereagle|US|Silver Eagle Refining|
+genesis|US|Genesis Energy|
+porthamilton|US|Port Hamilton Refining|
+ampol|AU|Ampol|
+viva|AU|Viva Energy|{CH Vitol (minoritaire)/CH Vitol (minority)}
+ior|AU|IOR|
+channel|NZ|Channel Infrastructure|
+ypf|AR|YPF|S:AR
+mercuria|CH|Mercuria|
+pae|AR|Pan American Energy|{GB BP, AR famille Bulgheroni, CN CNOOC/GB BP, AR Bulgheroni family, CN CNOOC}
+refisan|AR|Refinería San Lorenzo|
+refinor|AR|Refinor|
+trafigura|CH|Trafigura|
+dapsa|AR|DAPSA|
+ypfb|BO|YPFB|S:BO
+refisur|BO|Refisur|
+reficruz|BO|Reficruz|
+oronegro|BO|Oro Negro|
+petrobras|BR|Petrobras|S:BR
+acelen|BR|Acelen|{AE Mubadala, AE Émirat d’Abou Dabi/AE Mubadala, AE Emirate of Abu Dhabi}
+atem|BR|Atem|
+brava|BR|Brava Energia|
+braskem|BR|Braskem|
+ultra|BR|Ultrapar|
+refit|BR|Refit|BR Ricardo Magro
+dax|BR|Dax Oil|
+univen|BR|Univen|
+enap|CL|ENAP|S:CL
+ecopetrol|CO|Ecopetrol|S:CO
+hidrocasanare|CO|Hidrocasanare|
+petroecuador|EC|Petroecuador|S:EC
+petropar|PY|Petropar|S:PY
+petroperu|PE|Petroperú|S:PE
+maple|PE|Petróleos de la Selva|
+pluspetrol|AR|Pluspetrol|
+staatsolie|SR|Staatsolie|S:SR
+ancap|UY|ANCAP|S:UY
+pdvsa|VE|PDVSA|S:VE
+roszaru|RU|Roszarubezhneft|S:RU
+brunei|BN|{État du Brunei/Government of Brunei}|
+hengyi|CN|Zhejiang Hengyi|
+lao|LA|Laopec|{CN Yunnan Overseas Investment, LA État laotien/CN Yunnan Overseas Investment, LA Lao state}
+slavyansk|RU|Slavyansk ECO|
+mariisky|RU|Mariisky NPZ|
+saneg|UZ|Saneg|
+uzbekneftegaz|UZ|Uzbekneftegaz|S:UZ
+norinco|CN|Huajin Chemical|CN Norinco;S:CN
+yanchang|CN|Yanchang Petroleum|{CN Province du Shaanxi/CN Shaanxi Province}
+rongsheng|CN|Rongsheng Petrochemical|{SA Saudi Aramco (10 %)/SA Saudi Aramco (10%)}
+hengli|CN|Hengli Petrochemical|
+shenghong|CN|Shenghong|
+nanshan|CN|Nanshan Group|
+shandongenergy|CN|Shandong Energy|{CN Province du Shandong/CN Shandong Province}
+fujianpetro|CN|Fujian Petrochemical|CN Sinopec
+hanwhatotal|KR|Hanwha TotalEnergies|{KR Hanwha (50 %), FR TotalEnergies (50 %)/KR Hanwha (50%), FR TotalEnergies (50%)}
+# Les raffineurs chinois indépendants (« teapots »)
+cn-aoxing|CN|Aoxing|
+cn-baota|CN|Baota|
+cn-chambroad|CN|Chambroad|
+cn-changcheng|CN|Changcheng|
+cn-china-overseas-energy|CN|China Overseas Energy|
+cn-dongfang-hualong|CN|Dongfang Hualong|
+cn-dongming|CN|Dongming|
+cn-dragon-aromatics|CN|Dragon Aromatics|
+cn-eastar|CN|Eastar|
+cn-fangyu|CN|Fangyu|
+cn-fengli|CN|Fengli|
+cn-fuyu|CN|Fuyu|
+cn-guangyuan|CN|Guangyuan|
+cn-haiguo-longyou|CN|Haiguo Longyou|
+cn-haihua|CN|Haihua|
+cn-haike|CN|Haike|
+cn-haiyou|CN|Haiyou|
+cn-haiyue|CN|Haiyue|
+cn-haoye|CN|Haoye|
+cn-hebei-xinhai|CN|Hebei Xinhai|
+cn-hengrunde|CN|Hengrunde|
+cn-hongxing|CN|Hongxing|
+cn-hongyuan|CN|Hongyuan|
+cn-hualian|CN|Hualian|
+cn-huaxiang|CN|Huaxiang|
+cn-huifeng|CN|Huifeng|
+cn-jiangsu-xinhai|CN|Jiangsu Xinhai|
+cn-jinao|CN|Jinao|
+cn-jincheng|CN|Jincheng|
+cn-kaiyi|CN|Kaiyi|
+cn-kelida|CN|Kelida|
+cn-kenli|CN|Kenli|
+cn-landbridge|CN|Landbridge|
+cn-lianhe|CN|Lianhe|
+cn-lihuayi|CN|Lihuayi|
+cn-longhai|CN|Longhai|
+cn-lunte|CN|Lunte|
+cn-luqing|CN|Luqing|
+cn-mingcheng|CN|Mingcheng|
+cn-mingyuan-holdings|CN|Mingyuan Holdings|
+cn-ninglu|CN|Ninglu|
+cn-panjin-northern-asphalt|CN|Panjin Northern Asphalt|
+cn-qicheng|CN|Qicheng|
+cn-qingyishan|CN|Qingyishan|
+cn-qingyuan|CN|Qingyuan|
+cn-qirun|CN|Qirun|
+cn-red-sea-chemical|CN|Red Sea Chemical|
+cn-ruike|CN|Ruike|
+cn-shandong-mingyuan|CN|Shandong Mingyuan|
+cn-shenchi|CN|Shenchi|
+cn-shengxing|CN|Shengxing|
+cn-shenyang-paraffin-wax|CN|Shenyang Paraffin-Wax|
+cn-shida-changsheng|CN|Shida Changsheng|
+cn-shtar|CN|Shtar|
+cn-songyuan|CN|Songyuan|
+cn-super-energy|CN|Super Energy|
+cn-tianhong|CN|Tianhong|
+cn-wantong|CN|Wantong|
+cn-xinda|CN|Xinda|
+cn-xinqiyuan|CN|Xinqiyuan|
+cn-xinquan|CN|Xinquan|
+cn-xintai|CN|Xintai|
+cn-xinyue|CN|Xinyue|
+cn-yatong|CN|Yatong|
+cn-yongxin|CN|Yongxin|
+cn-yuhuang|CN|Yuhuang|
+cn-zhonghai|CN|Zhonghai|
+cn-zhuhai-yulong|CN|Zhuhai Yulong|

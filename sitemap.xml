@@ -58,6 +58,20 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/industrie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/industrie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/industry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/industrie/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/industry/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/industrie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/industry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/industrie/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/voyage/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/voyage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/travel/"/>
@@ -265,6 +279,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/autoroutes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/motorways/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/autoroutes/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/raffineries/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/raffineries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/oil-refineries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/raffineries/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/oil-refineries/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/raffineries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/oil-refineries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/raffineries/"/>
     <priority>0.8</priority>
   </url>
   <url>
