@@ -903,3 +903,6 @@ w94;ZMB;Ndola II;xiangxin;c;;-12.98;28.64;~;60000
 c718;USA;Everett (Beacon Oil, Boston);exxon;f;1965;42.3943;-71.0597;;15000
 c719;LBN;Tripoli (Beddawi);liban;f;1992;34.45801;35.87698;;21000
 c720;LBN;Zahrani (Saïda)/Zahrani (Sidon);liban;f;1989;33.4915;35.3377;;17500
+c721;BGR;Pleven (Plama);plama;f;1999;43.39804;24.49832;;24000
+c722;BGR;Dolni Dabnik;ogep;o;;43.412;24.4858;;900
+c723;BGR;Roussé (Bimas)/Ruse (Bimas);bimas;f;;43.8679;25.9874;;2000

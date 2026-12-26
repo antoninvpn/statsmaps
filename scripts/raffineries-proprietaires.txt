@@ -25,6 +25,9 @@ midor|EG|MIDOR|EG EGPC;S:EG
 erc|EG|Egyptian Refining Company|EG EGPC;EG Qalaa Holdings|M
 erythree|ER|{État érythréen/Eritrean state}||E
 liban|LB|{État libanais/Lebanese state}||E
+plama|BG|Nova Plama|CY Plama Consortium
+ogep|BG|Oil and Gas Exploration and Production|BG Chimimport
+bimas|BG|Bimas|{BG AKB Corporation, BG État bulgare (10 %)/BG AKB Corporation, BG Bulgarian state (10%)}|M
 gcl|CN|Golden Concord Group|
 sogara|GA|SOGARA|{GA État gabonais (minoritaire)/GA Gabonese state (minority)}|M
 tor|GH|Tema Oil Refinery|S:GH
