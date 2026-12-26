@@ -33,7 +33,7 @@ w744;ARG;Plaza Huincul;ypf;o;;-38.9282;-69.1812;;25000
 w743;ARG;San Lorenzo;refisan;o;;-32.7274;-60.7429;;50000
 w730;AUS;Altona (Melbourne);exxon;f;2021;-37.8501;144.8504;;75000
 w732;AUS;Bulwer Island (Brisbane);bp;f;2015;-27.403;153.1394;;102000
-w727;AUS;Clyde (Sydney);shell;f;2012;-33.83;151.04;~;75000
+w727;AUS;Clyde (Sydney);shell;f;2012;-33.8274;151.0375;;75000
 w734;AUS;Eromanga;ior;o;;-26.6676;143.2733;;1200
 w729;AUS;Geelong;viva;o;;-38.078;144.3818;;120000
 w726;AUS;Kurnell (Sydney);ampol;f;2014;-34.0173;151.2164;;124500
