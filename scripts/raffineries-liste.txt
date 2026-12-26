@@ -677,7 +677,7 @@ w551;SLV;Acajutla;puma;f;2012;13.5672;-89.8277;;22000
 w68;SOM;Berbera;newsilk;c;;10.44;45.01;~;50000
 w69;SOM;Jasiira;somalie;f;1991;1.96;45.17;~;10000
 w478;SRB;Novi Sad;nis;f;;45.2773;19.8641;;52000
-w479;SRB;Novi Sad (Hemco);hemco;o;;45.27;19.86;~;
+w479;SRB;Krnješevci (Hemco);hemco;o;;44.87942;20.13141;;
 w477;SRB;Pančevo;nis;o;;44.8308;20.6861;;96000
 w81;SSD;Bentiu;safinat 70+nilepet 30;c;;9.26;29.80;~;3000
 w790;SUR;Tout Lui Faut;staatsolie;o;;5.7642;-55.1491;;15000
