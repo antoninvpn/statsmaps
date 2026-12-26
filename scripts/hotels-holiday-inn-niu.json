@@ -1,0 +1,457 @@
+{
+ "source": "ihg.com/holiday-inn-the-niu, 26/12/2026 : page « Locations » (45 hôtels) et plan du site (sitemap.holidayinntheniu.en-us.hoteldetail.xml, 5 de plus) ; nom, position et e-mail lus sur la fiche de chaque hôtel. 49 ouverts, 1 annoncé : Aachen Main Station (« Opening Soon », 30/04/2027 d'après sa fiche). Pas d'années pour les ouverts.",
+ "hotels": [
+  {
+   "n": "Holiday Inn - the niu, Air Frankfurt Messe",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.113933,
+   "lon": 8.619436,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/frankfurt-am-main/fraif/hoteldetail",
+   "mail": "air@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Aixley Aachen Main Station",
+   "ville": "Aachen",
+   "pays": "DEU",
+   "lat": 50.767048,
+   "lon": 6.087734,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/aachen/aahau/hoteldetail",
+   "mail": "aixley@the.niu.de",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "Holiday Inn - the niu, Amity Potsdam",
+   "ville": "Potsdam",
+   "pays": "DEU",
+   "lat": 52.390858,
+   "lon": 13.062997,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/potsdam/xxppa/hoteldetail",
+   "mail": "amity@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Belt Frankfurt Eschborn",
+   "ville": "Eschborn",
+   "pays": "DEU",
+   "lat": 50.134327,
+   "lon": 8.565409,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/eschborn/frabe/hoteldetail",
+   "mail": "belt@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Blade Solingen",
+   "ville": "Solingen",
+   "pays": "DEU",
+   "lat": 51.179392,
+   "lon": 7.080005,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/solingen/ziozl/hoteldetail",
+   "mail": "blade@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Brass Munich Olympiapark",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.186102,
+   "lon": 11.559675,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/munich/mucbm/hoteldetail",
+   "mail": "brass@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Bricks Hamburg Eppendorf",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.597711,
+   "lon": 9.976051,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/hamburg/hambh/hoteldetail",
+   "mail": "bricks@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Charly Frankfurt City",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.109247,
+   "lon": 8.662618,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/frankfurt-am-main/frafc/hoteldetail",
+   "mail": "charly@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Clink Hamburg Barmbek",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.575093,
+   "lon": 10.039154,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/hamburg/hamck/hoteldetail",
+   "mail": "clink@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Cobbles Essen",
+   "ville": "Essen",
+   "pays": "DEU",
+   "lat": 51.448017,
+   "lon": 7.001785,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/essen/essce/hoteldetail",
+   "mail": "cobbles@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Coin Frankfurt Ostend",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.110359,
+   "lon": 8.711515,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/frankfurt-am-main/fracf/hoteldetail",
+   "mail": "coin@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Crusoe Bremen Airport",
+   "ville": "Bremen",
+   "pays": "DEU",
+   "lat": 53.054186,
+   "lon": 8.780769,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/bremen/brecb/hoteldetail",
+   "mail": "crusoe@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Cure Erlangen",
+   "ville": "Erlangen",
+   "pays": "DEU",
+   "lat": 49.580002,
+   "lon": 11.00378,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/erlangen/zczce/hoteldetail",
+   "mail": "cure@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Dairy Haarlem",
+   "ville": "Haarlem",
+   "pays": "NLD",
+   "lat": 52.383227,
+   "lon": 4.628865,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/haarlem/amsdh/hoteldetail",
+   "mail": "dairy@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Dwarf Berlin Schöneberg",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.478121,
+   "lon": 13.353401,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/berlin/berdb/hoteldetail",
+   "mail": "dwarf@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Fender Amsterdam",
+   "ville": "Amsterdam",
+   "pays": "NLD",
+   "lat": 52.368967,
+   "lon": 4.946342,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/amsterdam/amsfa/hoteldetail",
+   "mail": "fender@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Flash Berlin Charlottenburg",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.519702,
+   "lon": 13.326386,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/berlin/berfb/hoteldetail",
+   "mail": "flash@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Flower Konstanz",
+   "ville": "Konstanz",
+   "pays": "DEU",
+   "lat": 47.673163,
+   "lon": 9.155759,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/constance/strfc/hoteldetail",
+   "mail": "flower@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Flux Passau",
+   "ville": "Passau",
+   "pays": "DEU",
+   "lat": 48.573151,
+   "lon": 13.421172,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/passau/zpffx/hoteldetail",
+   "mail": "flux@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Form Stuttgart Feuerbach",
+   "ville": "Stuttgart",
+   "pays": "DEU",
+   "lat": 48.811734,
+   "lon": 9.179207,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/stuttgart/strfs/hoteldetail",
+   "mail": "form@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Franz Vienna",
+   "ville": "Vienna",
+   "pays": "AUT",
+   "lat": 48.231171,
+   "lon": 16.38648,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/vienna/viefa/hoteldetail",
+   "mail": "franz@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Fury Aschheim Messe",
+   "ville": "Aschheim",
+   "pays": "DEU",
+   "lat": 48.147896,
+   "lon": 11.684246,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/aschheim/mucfa/hoteldetail",
+   "mail": "fury@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Fusion Hamburg St. Georg",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.5546,
+   "lon": 10.015,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/hamburg/hamfh/hoteldetail",
+   "mail": "fusion@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Hide Berlin Friedrichshain",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.514307,
+   "lon": 13.475953,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/berlin/berhb/hoteldetail",
+   "mail": "hide@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Hop Forchheim",
+   "ville": "Forchheim",
+   "pays": "DEU",
+   "lat": 49.716587,
+   "lon": 11.069345,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/forchheim/xhihf/hoteldetail",
+   "mail": "hop@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Hub Dusseldorf Messe",
+   "ville": "Dusseldorf",
+   "pays": "DEU",
+   "lat": 51.260266,
+   "lon": 6.794725,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/dusseldorf/dushd/hoteldetail",
+   "mail": "hub@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Keg Hamburg Ost",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.573303,
+   "lon": 10.05995,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/hamburg/hamkh/hoteldetail",
+   "mail": "keg@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Kettle Stuttgart Vaihingen",
+   "ville": "Stuttgart",
+   "pays": "DEU",
+   "lat": 48.727796,
+   "lon": 9.118839,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/stuttgart/strks/hoteldetail",
+   "mail": "kettle@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Leo Nuremberg",
+   "ville": "Nuremberg",
+   "pays": "DEU",
+   "lat": 49.442611,
+   "lon": 11.056303,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/nuremberg/nueln/hoteldetail",
+   "mail": "leo@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Loco Munich North",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.185836,
+   "lon": 11.607034,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/munich/muclm/hoteldetail",
+   "mail": "loco@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Loom Manchester North",
+   "ville": "Manchester",
+   "pays": "GBR",
+   "lat": 53.501057,
+   "lon": -2.230146,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/manchester/manlm/hoteldetail",
+   "mail": "loom@novum-hospitality.com"
+  },
+  {
+   "n": "Holiday Inn - the niu, Mesh Stuttgart Messe",
+   "ville": "Stuttgart",
+   "pays": "DEU",
+   "lat": 48.708383,
+   "lon": 9.167695,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/stuttgart/strms/hoteldetail",
+   "mail": "mesh@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Mill Cologne Mülheim",
+   "ville": "Cologne",
+   "pays": "DEU",
+   "lat": 50.96277,
+   "lon": 7.006482,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/cologne/cgnmc/hoteldetail",
+   "mail": "mill@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Mood Mainz",
+   "ville": "Mainz",
+   "pays": "DEU",
+   "lat": 50.005794,
+   "lon": 8.25192,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/mainz/qmzmm/hoteldetail",
+   "mail": "mood@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Muse Munich City West",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.151881,
+   "lon": 11.537702,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/munchen/mucnb/hoteldetail",
+   "mail": "muse@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Pax Berlin Airport",
+   "ville": "Schönefeld",
+   "pays": "DEU",
+   "lat": 52.389333,
+   "lon": 13.497643,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/schoenefeld/berpx/hoteldetail",
+   "mail": "pax@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Quay Hamburg Harburg",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.46725,
+   "lon": 9.981111,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/hamburg/hamqy/hoteldetail",
+   "mail": "quay@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Ridge Halle Central Station",
+   "ville": "Halle",
+   "pays": "DEU",
+   "lat": 51.479277,
+   "lon": 11.98213,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/halle/zhzrh/hoteldetail",
+   "mail": "ridge@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Rig Lübeck",
+   "ville": "Lübeck",
+   "pays": "DEU",
+   "lat": 53.866653,
+   "lon": 10.670719,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/lubeck/lbcrl/hoteldetail",
+   "mail": "rig@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Saddle Fürth",
+   "ville": "Fürth",
+   "pays": "DEU",
+   "lat": 49.469193,
+   "lon": 10.995293,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/fuerth/frasf/hoteldetail",
+   "mail": "saddle@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Seven Dusseldorf Ost",
+   "ville": "Dusseldorf",
+   "pays": "DEU",
+   "lat": 51.221161,
+   "lon": 6.866457,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/dusseldorf/dussd/hoteldetail",
+   "mail": "seven@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Sparrow Regensburg",
+   "ville": "Regensburg",
+   "pays": "DEU",
+   "lat": 49.010401,
+   "lon": 12.086356,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/regensburg/zpmsr/hoteldetail",
+   "mail": "sparrow@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Square Mannheim",
+   "ville": "Mannheim",
+   "pays": "DEU",
+   "lat": 49.476761,
+   "lon": 8.490865,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/mannheim/mhgsm/hoteldetail",
+   "mail": "square@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Star Sindelfingen",
+   "ville": "Sindelfingen",
+   "pays": "DEU",
+   "lat": 48.70587,
+   "lon": 9.015636,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/sindelfingen/zpzss/hoteldetail",
+   "mail": "star@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Stream Mönchengladbach",
+   "ville": "Mönchengladbach",
+   "pays": "DEU",
+   "lat": 51.193413,
+   "lon": 6.424607,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/monchengladbach/mglsm/hoteldetail",
+   "mail": "stream@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Tab Dusseldorf Main Station",
+   "ville": "Dusseldorf",
+   "pays": "DEU",
+   "lat": 51.2213,
+   "lon": 6.802484,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/dusseldorf/dustd/hoteldetail",
+   "mail": "tab@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Timber Esslingen",
+   "ville": "Esslingen am Neckar",
+   "pays": "DEU",
+   "lat": 48.733198,
+   "lon": 9.322288,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/esslingen-am-neckar/zeben/hoteldetail",
+   "mail": "timber@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Wave Karlsruhe Oststadt",
+   "ville": "Karlsruhe",
+   "pays": "DEU",
+   "lat": 49.010295,
+   "lon": 8.439269,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/karlsruhe/fkbwk/hoteldetail",
+   "mail": "wave@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Welly Kiel",
+   "ville": "Kiel",
+   "pays": "DEU",
+   "lat": 54.320692,
+   "lon": 10.135513,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/kiel/kelwk/hoteldetail",
+   "mail": "welly@the.niu.de"
+  },
+  {
+   "n": "Holiday Inn - the niu, Yen Hamburg City",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.549924,
+   "lon": 10.022773,
+   "url": "https://www.ihg.com/holiday-inn-the-niu/hotels/fr/fr/hamburg/hamyh/hoteldetail",
+   "mail": "yen@the.niu.de"
+  }
+ ]
+}
