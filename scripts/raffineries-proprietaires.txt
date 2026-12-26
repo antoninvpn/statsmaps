@@ -146,6 +146,7 @@ sk|KR|SK Innovation|KR SK Group
 gs|KR|GS Energy|KR GS Group
 hyundai|KR|HD Hyundai Oilbank|KR HD Hyundai
 soil|KR|S-Oil|SA Saudi Aramco;S:SA
+coreenord|KP|{État nord-coréen/North Korean state}||E
 syrien|SY|{État syrien/Syrian state}||E
 cpc|TW|CPC Corporation|{TW État taïwanais/TW Taiwanese state}|E
 formosa|TW|Formosa Petrochemical|TW Formosa Plastics

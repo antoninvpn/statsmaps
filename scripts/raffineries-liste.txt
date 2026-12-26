@@ -533,7 +533,7 @@ w560;MEX;Salamanca;pemex;o;;20.5816;-101.1797;;245000
 w562;MEX;Salina Cruz;pemex;o;;16.2116;-95.1739;;330000
 w557;MEX;Tula;pemex;o;;20.0441;-99.2778;;315000
 w431;MKD;Skopje (OKTA);helleniq;o;;42.0264;21.4592;;50000
-w271;MMR;Thanlyin;mpe;o;;16.7333;96.25;~;20000
+w271;MMR;Thanlyin;mpe;o;;16.76071;96.23014;;20000
 w270;MNG;Sainshand;mongol;c;;45.0014;110.3485;;30000
 w52;MRT;Nouadhibou;snim;f;;20.831;-17.0464;;20000
 w556;MTQ;Fort-de-France;sara;o;;14.608;-61.032;;17000
@@ -598,6 +598,8 @@ w435;POL;Płock;orlen;o;;52.5881;19.6779;;330000
 w438;POL;Trzebinia;orlen;o;;50.1611;19.4488;;4000
 w724;PRI;Bayamón (Capeco);puma;f;2009;18.4164;-66.1332;;48000
 w723;PRI;Yabucoa;shell;f;2009;18.05;-65.84;~;77000
+c716;PRK;Sinuiju (Ponghwa);coreenord;o;;40.07194;124.5506;;
+c717;PRK;Sonbong (Sŭngri);coreenord;f;1994;42.30884;130.34316;;
 w443;PRT;Porto (Matosinhos);galp;f;2021;41.2091;-8.7042;;110000
 w442;PRT;Sines;galp;o;;37.9613;-8.8114;;226000
 w782;PRY;Villa Elisa;petropar;o;;-25.3883;-57.6057;;7500
