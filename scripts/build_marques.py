@@ -2638,6 +2638,46 @@ MARQUES = [
      "adresse": "104 avenue Charles de Gaulle",
      "lat": 48.882459, "lon": 2.268794,
      "url": {"fr": "https://www.franckprovost.com/", "en": "https://www.franckprovost.com/"}},
+
+    # Siège donné par kering.com.
+    {"id": "alexandermcqueen", "n": "Alexander McQueen", "cat": "luxe", "d": "🇬🇧",
+     "proprio": KERING,
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "1-7 Aylesbury Street",
+     "lat": 51.523523, "lon": -0.103017,
+     "url": {"fr": "https://www.alexandermcqueen.com/fr-fr", "en": "https://www.alexandermcqueen.com/en-gb"}},
+
+    # Demandée sous le nom « Arancia ». Adresse donnée par arencia.co.kr ; actionnaires non publiés.
+    {"id": "arencia", "n": "Arencia (아렌시아)", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "Arencia Inc."]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "20 Eonju-ro 133-gil, Gangnam-gu",
+     "lat": 37.51632, "lon": 127.0335,
+     "url": {"fr": "https://arencia.com/", "en": "https://arencia.com/"}},
+
+    # Les deux fondateurs ont 100 % de l'entreprise à eux deux (presse, octobre 2025).
+    {"id": "anua", "n": "Anua (아누아)", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "The Founders"], ["🇰🇷", {"fr": "Lee Seon-hyeong et Lee Chang-ju (fondateurs)", "en": "Lee Seon-hyeong and Lee Chang-ju (founders)"}]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "521 Teheran-ro, Parnas Tower",
+     "lat": 37.509482, "lon": 127.061264,
+     "url": {"fr": "https://anua.com/", "en": "https://anua.com/"}},
+
+    # Cosmétiques coréens, mais entreprise allemande (mentions légales de yepoda.de).
+    {"id": "yepoda", "n": "Yepoda", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇩🇪", {"fr": "Sander van Bladel et Veronika Strotmann (fondateurs, majoritaires)", "en": "Sander van Bladel and Veronika Strotmann (founders, majority)"}], ["🇧🇪", {"fr": "Verlinvest (minoritaire)", "en": "Verlinvest (minority)"}]],
+     "iso": "DEU", "v": {"fr": "Berlin", "en": "Berlin"},
+     "adresse": "Schwedter Straße 36A",
+     "lat": 52.537774, "lon": 13.406543,
+     "url": {"fr": "https://yepoda.fr/", "en": "https://yepoda.com/"}},
+
+    # Part au 31/03/2026 (rapport trimestriel d'Amorepacific Holdings).
+    {"id": "cosrx", "n": "COSRX (코스알엑스)", "cat": "beaute", "d": "🇰🇷",
+     "proprio": [["🇰🇷", "Amorepacific", 90.3], ["🇰🇷", "Amorepacific Holdings"]],
+     "iso": "KOR", "v": {"fr": "Séoul", "en": "Seoul"},
+     "adresse": "231 Teheran-ro, Centerfield West Tower",
+     "lat": 37.50292, "lon": 127.041335,
+     "url": {"fr": "https://www.cosrx.com/", "en": "https://www.cosrx.com/"}},
 ]
 
 
