@@ -104,17 +104,17 @@ AUTRES = {
 
 PAYS_EN_PLUS = dict(PAYS_HOTELS)
 PAYS_EN_PLUS.update({
-    "REU": {"fr": "La Réunion", "en": "Réunion", "d": "🇫🇷"},
-    "GUF": {"fr": "Guyane", "en": "French Guiana", "d": "🇫🇷"},
-    "NCL": {"fr": "Nouvelle-Calédonie", "en": "New Caledonia", "d": "🇫🇷"},
-    "GUM": {"fr": "Guam", "en": "Guam", "d": "🇺🇸"},
-    "ASM": {"fr": "Samoa américaines", "en": "American Samoa", "d": "🇺🇸"},
-    "MNP": {"fr": "Îles Mariannes du Nord", "en": "Northern Mariana Islands", "d": "🇺🇸"},
-    "CUW": {"fr": "Curaçao", "en": "Curaçao", "d": "🇳🇱"},
-    "SXM": {"fr": "Sint Maarten", "en": "Sint Maarten", "d": "🇳🇱"},
-    "GIB": {"fr": "Gibraltar", "en": "Gibraltar", "d": "🇬🇧"},
-    "JEY": {"fr": "Jersey", "en": "Jersey", "d": "🇬🇧"},
-    "IMN": {"fr": "Île de Man", "en": "Isle of Man", "d": "🇬🇧"},
+    "REU": {"fr": "La Réunion", "en": "Réunion", "d": "🇫🇷🇷🇪"},
+    "GUF": {"fr": "Guyane", "en": "French Guiana", "d": "🇫🇷🇬🇫"},
+    "NCL": {"fr": "Nouvelle-Calédonie", "en": "New Caledonia", "d": "🇫🇷🇳🇨"},
+    "GUM": {"fr": "Guam", "en": "Guam", "d": "🇺🇸🇬🇺"},
+    "ASM": {"fr": "Samoa américaines", "en": "American Samoa", "d": "🇺🇸🇦🇸"},
+    "MNP": {"fr": "Îles Mariannes du Nord", "en": "Northern Mariana Islands", "d": "🇺🇸🇲🇵"},
+    "CUW": {"fr": "Curaçao", "en": "Curaçao", "d": "🇳🇱🇨🇼"},
+    "SXM": {"fr": "Sint Maarten", "en": "Sint Maarten", "d": "🇳🇱🇸🇽"},
+    "GIB": {"fr": "Gibraltar", "en": "Gibraltar", "d": "🇬🇧🇬🇮"},
+    "JEY": {"fr": "Jersey", "en": "Jersey", "d": "🇬🇧🇯🇪"},
+    "IMN": {"fr": "Île de Man", "en": "Isle of Man", "d": "🇬🇧🇮🇲"},
 })
 
 # Noms de Wikipédia que Natural Earth écrit autrement.

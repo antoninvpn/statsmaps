@@ -736,7 +736,12 @@
         Object.keys(donnees.pays || {}).forEach(function (iso) {
           if (!paysParIso[iso]) paysParIso[iso] = donnees.pays[iso];
         });
-        Object.keys(paysParIso).forEach(function (iso) { paysParDrapeau[paysParIso[iso].d] = iso; });
+        Object.keys(paysParIso).forEach(function (iso) {
+          var d = paysParIso[iso].d || "";
+          paysParDrapeau[d] = iso;
+          /* Un territoire a deux drapeaux : le second est le sien. */
+          if (Array.from(d).length === 4) paysParDrapeau[Array.from(d).slice(2).join("")] = iso;
+        });
         geoFrontieres = r[3] || r[1];
         donnees.raffineries.forEach(function (x) {
           parId[x.id] = x;

@@ -12,7 +12,8 @@
    la suite (🇨🇳🇭🇰 pour Hong Kong) : on dessine alors les deux drapeaux.
 
    Les dessins viennent de « flag-icons » (licence MIT, gratuite et libre :
-   voir assets/drapeaux/LICENCE.txt), recopiés sur le site : rien n'est
+   voir assets/drapeaux/LICENCE.txt ; La Réunion, Mayotte, la Guyane, la
+   Guadeloupe et Saint-Barthélemy : Wikimedia Commons), recopiés sur le site : rien n'est
    demandé à un autre serveur.
    ========================================================================== */
 
@@ -23,7 +24,8 @@
    4 = le drapeau français aux bandes exactes de flag-icons 7.6.0.
    5 = le même, sans le liseré clair que la 4 avait ramené dans Safari.
    6 = des images PNG à la place des SVG (voir scripts/build_drapeaux.py) :
-       plus de liseré au bord, dans aucun navigateur, à aucun zoom. */
+       plus de liseré au bord, dans aucun navigateur, à aucun zoom.
+   Le 26/12/2026 : les drapeaux de 24 territoires ajoutés (rien de retouché). */
 var VERSION_DRAPEAUX = 6;
 
 window.StatsMapsDrapeau = function (emoji) {

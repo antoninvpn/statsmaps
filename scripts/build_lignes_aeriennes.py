@@ -147,18 +147,18 @@ TOPONYMES_FR = {
 
 # Les territoires qui ne sont pas dans data/pays.json : nom et drapeau.
 TERRITOIRES = {
-    "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷"},
-    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷"},
-    "GUF": {"fr": "Guyane", "en": "French Guiana", "d": "🇫🇷"},
-    "MYT": {"fr": "Mayotte", "en": "Mayotte", "d": "🇫🇷"},
-    "REU": {"fr": "La Réunion", "en": "Réunion", "d": "🇫🇷"},
-    "NCL": {"fr": "Nouvelle-Calédonie", "en": "New Caledonia", "d": "🇫🇷"},
-    "PYF": {"fr": "Polynésie française", "en": "French Polynesia", "d": "🇫🇷"},
-    "SXM": {"fr": "Saint-Martin (partie néerlandaise)", "en": "Sint Maarten", "d": "🇳🇱"},
-    "FRO": {"fr": "Îles Féroé", "en": "Faroe Islands", "d": "🇩🇰"},
-    "GRL": {"fr": "Groenland", "en": "Greenland", "d": "🇩🇰"},
-    "GGY": {"fr": "Guernesey", "en": "Guernsey", "d": "🇬🇧"},
-    "JEY": {"fr": "Jersey", "en": "Jersey", "d": "🇬🇧"},
+    "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷🇬🇵"},
+    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷🇲🇶"},
+    "GUF": {"fr": "Guyane", "en": "French Guiana", "d": "🇫🇷🇬🇫"},
+    "MYT": {"fr": "Mayotte", "en": "Mayotte", "d": "🇫🇷🇾🇹"},
+    "REU": {"fr": "La Réunion", "en": "Réunion", "d": "🇫🇷🇷🇪"},
+    "NCL": {"fr": "Nouvelle-Calédonie", "en": "New Caledonia", "d": "🇫🇷🇳🇨"},
+    "PYF": {"fr": "Polynésie française", "en": "French Polynesia", "d": "🇫🇷🇵🇫"},
+    "SXM": {"fr": "Saint-Martin (partie néerlandaise)", "en": "Sint Maarten", "d": "🇳🇱🇸🇽"},
+    "FRO": {"fr": "Îles Féroé", "en": "Faroe Islands", "d": "🇩🇰🇫🇴"},
+    "GRL": {"fr": "Groenland", "en": "Greenland", "d": "🇩🇰🇬🇱"},
+    "GGY": {"fr": "Guernesey", "en": "Guernsey", "d": "🇬🇧🇬🇬"},
+    "JEY": {"fr": "Jersey", "en": "Jersey", "d": "🇬🇧🇯🇪"},
     "SJM": {"fr": "Svalbard", "en": "Svalbard", "d": "🇳🇴"},
 }
 # Code à deux lettres d'ADP -> code du site, pour les territoires.

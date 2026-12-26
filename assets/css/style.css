@@ -1899,6 +1899,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 /* Les pays de la liste sont des titres : on n'y clique pas. */
 .classement .classement__pays--titre { cursor: default; font-weight: 600; }
 .classement .classement__pays--titre:hover { background: none; }
+/* Les deux drapeaux d'un territoire (Aruba, Martinique…) côte à côte. */
+.classement .classement__pays--titre .drapeau { flex: 0 0 auto; white-space: nowrap; }
 .classement .classement__pays--titre .valeur { color: var(--texte-tres-doux); font-weight: 400; }
 
 .classement .ligne-hotel { padding-left: 18px; gap: 10px; }

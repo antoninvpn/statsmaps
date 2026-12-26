@@ -32,13 +32,14 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.dirname(ICI)
 DOSSIER = os.path.join(RACINE, "data", "raffineries")
 
-# Les territoires qui ne sont pas dans data/pays.json.
+# Les territoires qui ne sont pas dans data/pays.json. Curaçao et la Martinique
+# ont deux drapeaux, comme Aruba : leur État puis le leur (Antonin, 26/12/2026).
 PAYS_EN_PLUS = {
     "ABW": {"fr": "Aruba", "en": "Aruba", "d": "🇦🇼"},
-    "CUW": {"fr": "Curaçao", "en": "Curaçao", "d": "🇨🇼"},
-    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷"},
+    "CUW": {"fr": "Curaçao", "en": "Curaçao", "d": "🇳🇱🇨🇼"},
+    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷🇲🇶"},
     "PRI": {"fr": "Porto Rico", "en": "Puerto Rico", "d": "🇵🇷"},
-    "VIR": {"fr": "Îles Vierges des États-Unis", "en": "United States Virgin Islands", "d": "🇺🇸"},
+    "VIR": {"fr": "Îles Vierges des États-Unis", "en": "United States Virgin Islands", "d": "🇺🇸🇻🇮"},
 }
 
 

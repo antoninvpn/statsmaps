@@ -148,18 +148,18 @@ HOTELS = [
 # Les pays que data/pays.json ne connaît pas (territoires sans fond de carte à
 # eux) : leur nom et leur drapeau, écrits ici.
 PAYS_EN_PLUS = {
-    "GGY": {"fr": "Guernesey", "en": "Guernsey", "d": "🇬🇧"},
-    "BLM": {"fr": "Saint-Barthélemy", "en": "Saint Barthélemy", "d": "🇫🇷"},
-    "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧"},
-    "AIA": {"fr": "Anguilla", "en": "Anguilla", "d": "🇬🇧"},
+    "GGY": {"fr": "Guernesey", "en": "Guernsey", "d": "🇬🇧🇬🇬"},
+    "BLM": {"fr": "Saint-Barthélemy", "en": "Saint Barthélemy", "d": "🇫🇷🇧🇱"},
+    "TCA": {"fr": "Îles Turques-et-Caïques", "en": "Turks and Caicos Islands", "d": "🇬🇧🇹🇨"},
+    "AIA": {"fr": "Anguilla", "en": "Anguilla", "d": "🇬🇧🇦🇮"},
     "MAF": {"fr": "Saint-Martin", "en": "Saint Martin", "d": "🇫🇷"},
-    "VIR": {"fr": "Îles Vierges des États-Unis", "en": "United States Virgin Islands", "d": "🇺🇸"},
-    "CYM": {"fr": "Îles Caïmans", "en": "Cayman Islands", "d": "🇬🇧"},
-    "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷"},
-    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷"},
-    "PYF": {"fr": "Polynésie française", "en": "French Polynesia", "d": "🇫🇷"},
-    "VGB": {"fr": "Îles Vierges britanniques", "en": "British Virgin Islands", "d": "🇬🇧"},
-    "BMU": {"fr": "Bermudes", "en": "Bermuda", "d": "🇬🇧"},
+    "VIR": {"fr": "Îles Vierges des États-Unis", "en": "United States Virgin Islands", "d": "🇺🇸🇻🇮"},
+    "CYM": {"fr": "Îles Caïmans", "en": "Cayman Islands", "d": "🇬🇧🇰🇾"},
+    "GLP": {"fr": "Guadeloupe", "en": "Guadeloupe", "d": "🇫🇷🇬🇵"},
+    "MTQ": {"fr": "Martinique", "en": "Martinique", "d": "🇫🇷🇲🇶"},
+    "PYF": {"fr": "Polynésie française", "en": "French Polynesia", "d": "🇫🇷🇵🇫"},
+    "VGB": {"fr": "Îles Vierges britanniques", "en": "British Virgin Islands", "d": "🇬🇧🇻🇬"},
+    "BMU": {"fr": "Bermudes", "en": "Bermuda", "d": "🇬🇧🇧🇲"},
 }
 
 # THE RITZ-CARLTON (ajouté le 17/12/2026) : ses 124 adresses, avec leur
