@@ -97,6 +97,7 @@ CARTES = [
     ("metro",                   "🚇", None,               None,      True),
     ("autoroutes",              "🛣️", None,               None,      True),
     ("hotels",                  "🏨", None,               None,      True),
+    ("restauration",            "🍽️", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
     ("marques",                 "🛍️", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
@@ -120,10 +121,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "lignes-aeriennes", "autoroutes", "marques"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "lignes-aeriennes", "autoroutes", "marques"}
+SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -134,6 +135,7 @@ MOTEURS = {
     "metro": "metro.js",
     "autoroutes": "autoroutes.js",
     "hotels": "hotels.js",
+    "restauration": "restauration.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
     "marques": "marques.js",
     "entreprises": "bourse.js",
@@ -148,6 +150,7 @@ PRECHARGES = {
     "metro": "data/metro/monde.json",
     "autoroutes": "data/autoroutes/monde.json",
     "hotels": "data/hotels/hotels.json",
+    "restauration": "data/restauration/restaurants.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
     "marques": "data/marques/marques.json",
     "entreprises": "data/bourse/entreprises.json",
@@ -174,7 +177,8 @@ CATEGORIES = [
     # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
     # passent depuis Infrastructure.
     # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly, Beauvais et Nice le 22/12/2026.
-    ("voyage", "🧳", ["hotels", "lignes-aeriennes"]),
+    # Restauration : ajoutée le 26/12/2026 (Antonin), The Ivy d'abord.
+    ("voyage", "🧳", ["hotels", "restauration", "lignes-aeriennes"]),
     # Shopping : ouverte le 23/12/2026 avec la carte des marques (Antonin).
     ("shopping", "🛍️", ["marques"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
@@ -326,9 +330,9 @@ LANGUES.append({
         "voyage": {
             "slug": "voyage",
             "nom": "Voyage",
-            "texte": "Où dormir dans le monde, comment réserver, et où l’on peut aller en avion.",
+            "texte": "Où dormir et où manger dans le monde, comment réserver, et où l’on peut aller en avion.",
             "h1": "Le voyage, en cartes.",
-            "intro": "Les hôtels du monde, ouverts et en construction, avec leur site officiel et les sites où les réserver ; et les lignes aériennes, aéroport par aéroport et compagnie par compagnie.",
+            "intro": "Les hôtels du monde, ouverts et en construction, avec leur site officiel et les sites où les réserver ; les restaurants, avec leurs horaires et leur cuisine ; et les lignes aériennes, aéroport par aéroport et compagnie par compagnie.",
         },
         "shopping": {
             "slug": "shopping",
@@ -438,6 +442,15 @@ LANGUES.append({
             "h1": "Carte des hôtels du monde",
             "titre": "Carte des hôtels du monde — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI, Hilton, Canopy, Hyatt Regency, BD Hotels, JK Hotel Group, Nobu, DoubleTree, Mama Shelter, The Hoxton, Signiel, The Grand Lotte, Lotte Hotels, Art Villas, L7 Hotels, Lotte City Hotels, Lotte Resort, Breev et Scandic Hotels, ouverts et en construction | StatsMaps",
             "description": "La carte des hôtels Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI, Hilton, Canopy, Hyatt Regency, BD Hotels, JK Hotel Group, Nobu, DoubleTree, Mama Shelter, The Hoxton, Signiel, The Grand Lotte, Lotte Hotels, Art Villas, L7 Hotels, Lotte City Hotels, Lotte Resort, Breev et Scandic Hotels dans le monde, plus le Ritz Paris et le Ritz London, ouverts et en construction : pour chacun, son site officiel, son e-mail et les liens pour réserver sur Agoda, Booking.com, Expedia, Hotels.com et Trip.com.",
+        },
+        "restauration": {
+            "slug": "restauration",
+            "nom": "Restauration",
+            "nav": "Restauration", "nav_court": "Restauration",
+            "texte": "Les restaurants, chaîne par chaîne, avec leurs horaires et de quoi réserver.",
+            "h1": "Carte des restaurants du monde",
+            "titre": "Carte des restaurants — The Ivy, adresses, horaires et réservation | StatsMaps",
+            "description": "La carte des restaurants The Ivy au Royaume-Uni et en Irlande : adresse, horaires, téléphone, cuisine, propriétaire, site officiel et réservation de chaque restaurant.",
         },
         "lignes-aeriennes": {
             "slug": "lignes-aeriennes",
@@ -555,9 +568,9 @@ LANGUES.append({
         "voyage": {
             "slug": "travel",
             "nom": "Travel",
-            "texte": "Where to stay around the world, how to book, and where you can fly.",
+            "texte": "Where to stay and eat around the world, how to book, and where you can fly.",
             "h1": "Travel, mapped.",
-            "intro": "The world’s hotels, open and under construction, with their official website and the sites where you can book them; and airline routes, airport by airport and airline by airline.",
+            "intro": "The world’s hotels, open and under construction, with their official website and the sites where you can book them; restaurants, with their opening hours and cuisine; and airline routes, airport by airport and airline by airline.",
         },
         "shopping": {
             "slug": "shopping",
@@ -653,6 +666,15 @@ LANGUES.append({
             "nav": "Combat aircraft", "nav_court": "Aircraft",
             "texte": "How many fighters, multirole and attack aircraft each country has in service.",
             "description": "The number of combat aircraft in each country: fighters, multirole and attack aircraft in service with the air force and navy, from Wikipedia and Flight Global’s World Air Forces. World ranking.",
+        },
+        "restauration": {
+            "slug": "restaurants",
+            "nom": "Restaurants",
+            "nav": "Restaurants", "nav_court": "Restaurants",
+            "texte": "Restaurants, chain by chain, with opening hours and booking links.",
+            "h1": "Map of the world’s restaurants",
+            "titre": "Restaurant map — The Ivy, addresses, opening hours and booking | StatsMaps",
+            "description": "A map of The Ivy restaurants in the United Kingdom and Ireland: address, opening hours, phone number, cuisine, owner, official website and booking for each restaurant.",
         },
         "lignes-aeriennes": {
             "slug": "airline-routes",
@@ -987,6 +1009,7 @@ MOTS_RECHERCHE = {
         "metro": "métropolitain transports stations lignes train souterrain RATP subway",
         "autoroutes": "routes péage voiture conduire",
         "hotels": "hébergement dormir réserver chambre luxe palace vacances",
+        "restauration": "restaurants manger dîner déjeuner cuisine brasserie table réserver chaînes horaires",
         "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
         "marques": "magasins boutiques vêtements mode luxe beauté cosmétiques chaussures montres bijoux siège propriétaire",
         "entreprises": "bourse actions sociétés sièges capitalisation",
@@ -1007,6 +1030,7 @@ MOTS_RECHERCHE = {
         "metro": "subway underground tube transit stations lines train",
         "autoroutes": "highways freeways roads toll car driving",
         "hotels": "accommodation stay book room luxury palace holiday",
+        "restauration": "eat dining dinner lunch food brasserie table book chains opening hours",
         "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
         "marques": "shops stores clothing fashion luxury beauty cosmetics shoes watches jewellery headquarters owner",
         "entreprises": "stock exchange market shares corporations headquarters capitalisation",
@@ -1068,7 +1092,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "lignes-aeriennes", "autoroutes", "marques"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques"}
 
 
 def chiffres_presents(id_carte):

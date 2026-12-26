@@ -282,6 +282,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/restauration/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/restauration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/restauration/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/restauration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/restauration/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/lignes-aeriennes/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/lignes-aeriennes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/airline-routes/"/>

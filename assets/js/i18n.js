@@ -221,6 +221,24 @@ window.StatsMapsTextes = {
     marques_cat_joaillerie: "Joaillerie",
     marques_cat_montres: "Montres",
 
+    /* --- La carte des restaurants (assets/js/restauration.js) -------------- */
+    restos_titre: "Restaurants",
+    restos_recherche: "Rechercher un restaurant, une ville, un pays…",
+    restos_rien_trouve: "Aucun restaurant trouvé.",
+    restos_cuisines: "Cuisines",
+    restos_chaines: "Chaînes",
+    restos_chaine: "Chaîne :",
+    restos_cuisine: "Cuisine :",
+    restos_adresse: "Adresse :",
+    restos_tel: "Téléphone :",
+    restos_horaires: "Horaires",
+    restos_horaires_note: "Horaires habituels : à vérifier les jours fériés.",
+    restos_site_officiel: "Site officiel et réservation",
+    restos_reserver_sur: "Réserver aussi sur",
+    restos_compteur: "{n} restaurants",
+    restos_compteur_un: "{n} restaurant",
+    restos_cuisine_britannique: "Britannique",
+
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
     vols_titre: "Lignes aériennes",
     vols_recherche: "Rechercher une ville, un pays, une compagnie…",
@@ -535,6 +553,24 @@ window.StatsMapsTextes = {
     marques_cat_beaute: "Beauty",
     marques_cat_joaillerie: "Jewellery",
     marques_cat_montres: "Watches",
+
+    /* --- Restaurant map ---------------------------------------------------- */
+    restos_titre: "Restaurants",
+    restos_recherche: "Search for a restaurant, city or country…",
+    restos_rien_trouve: "No restaurant found.",
+    restos_cuisines: "Cuisines",
+    restos_chaines: "Chains",
+    restos_chaine: "Chain:",
+    restos_cuisine: "Cuisine:",
+    restos_adresse: "Address:",
+    restos_tel: "Phone:",
+    restos_horaires: "Opening hours",
+    restos_horaires_note: "Usual hours: check on public holidays.",
+    restos_site_officiel: "Official website and booking",
+    restos_reserver_sur: "Also book on",
+    restos_compteur: "{n} restaurants",
+    restos_compteur_un: "{n} restaurant",
+    restos_cuisine_britannique: "British",
 
     /* --- Airline routes map ----------------------------------------------- */
     vols_titre: "Airline routes",

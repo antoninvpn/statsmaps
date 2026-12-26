@@ -2152,6 +2152,12 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .classement .ligne-marque__logo { flex-basis: 46px; width: 46px; height: 22px; padding: 2px 3px; }
 .bulle-marque__logo { width: 72px; flex-basis: 72px; height: 40px; padding: 5px; }
 .bulle-marque__officiel { margin-top: 9px; }
+/* La carte des restaurants (assets/js/restauration.js) : les mêmes styles, plus
+   le petit tableau des horaires. */
+.bulle-resto__horaires { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+.bulle-resto__horaires th { padding: 1px 14px 1px 0; font-weight: 400; text-align: start; color: var(--texte-doux); }
+.bulle-resto__horaires td { padding: 1px 0; }
+.bulle-resto__note { margin-top: 2px; font-size: 11px; color: var(--texte-doux); }
 /* La case « Chaînes » (à la place des onglets de marques, 17/12/2026). */
 .choix-chaines { margin: 9px 0 0; padding: 3px; background: var(--fond-doux); border-radius: 9px; }
 .choix-chaines__bouton {

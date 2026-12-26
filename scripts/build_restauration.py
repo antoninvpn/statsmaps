@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""
+LA CARTE DES RESTAURANTS (rubrique Voyage)
+==========================================
+
+Demande d'Antonin (26/12/2026) : un point par restaurant, chaîne par chaîne,
+en commençant par The Ivy.
+
+Ce script réunit les chaînes ci-dessous et leurs restaurants (un fichier
+scripts/restauration-<chaîne>.json par chaîne) dans un seul fichier que la
+carte lit : data/restauration/restaurants.json.
+
+Pour ajouter une chaîne :
+  1. une ligne dans CHAINES ci-dessous ;
+  2. son logo dans data/restauration/logos/<id>.svg ;
+  3. ses restaurants dans scripts/restauration-<fichier>.json ;
+  4. si sa cuisine est nouvelle, le mot « restos_cuisine_… » dans i18n.js ;
+puis relancer ce script, et scripts/build_pages.py.
+
+Un restaurant :
+  n        son nom                 v         sa ville, en français et en anglais
+  iso      son pays                adresse   son adresse
+  lat/lon  sa position             tel       son téléphone
+  h        ses horaires : [premier jour, dernier jour, ouverture, fermeture],
+           lundi = 0, dimanche = 6
+  url      sa page officielle      opentable sa page de réservation, s'il y en a une
+
+SOURCES DE THE IVY (relevé du 26/12/2026)
+  Liste, adresses, téléphones et horaires : ivycollection.com, page par page.
+  Positions : OpenStreetMap (celles du site sont parfois fausses).
+  Granary Square Brasserie n'a pas « Ivy » dans son nom mais fait partie de la
+  chaîne d'après son site. The Ivy Asia est une autre marque : pas ici.
+"""
+
+import json
+import os
+
+ICI = os.path.dirname(os.path.abspath(__file__))
+DOSSIER = os.path.join(os.path.dirname(ICI), "data", "restauration")
+
+CHAINES = [
+    # Majorité vendue en avril 2026 par Richard Caring à DIAFA, société liée à
+    # International Holding Company (Abou Dabi). Pourcentage non publié.
+    {"id": "theivy", "n": "The Ivy", "d": "🇬🇧", "cuisine": "britannique",
+     "proprio": [["🇦🇪", {"fr": "DIAFA (majoritaire)", "en": "DIAFA (majority)"}],
+                 ["🇦🇪", "International Holding Company"]],
+     "fichier": "restauration-the-ivy.json"},
+]
+
+
+def main():
+    chaines, restaurants, vus = [], [], set()
+    for c in CHAINES:
+        logo = os.path.join(DOSSIER, "logos", c["id"] + ".svg")
+        if not os.path.exists(logo):
+            raise SystemExit("ERREUR : il manque le logo %s" % logo)
+        with open(os.path.join(ICI, c["fichier"]), encoding="utf-8") as f:
+            liste = json.load(f)
+        for r in liste:
+            if r["id"] in vus:
+                raise SystemExit("ERREUR : deux restaurants s'appellent « %s »" % r["id"])
+            vus.add(r["id"])
+            restaurants.append(dict(r, c=c["id"]))
+        chaines.append({k: v for k, v in c.items() if k != "fichier"})
+        print("%s : %d restaurants" % (c["n"], len(liste)))
+    with open(os.path.join(DOSSIER, "restaurants.json"), "w", encoding="utf-8") as f:
+        json.dump({"chaines": chaines, "restaurants": restaurants}, f,
+                  ensure_ascii=False, separators=(",", ":"))
+        f.write("\n")
+    print("%d restaurants écrits dans data/restauration/restaurants.json" % len(restaurants))
+
+
+if __name__ == "__main__":
+    main()
