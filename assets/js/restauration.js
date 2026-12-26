@@ -323,7 +323,7 @@
     return {
       type: "FeatureCollection",
       features: restaurants.filter(montre).map(function (r) {
-        return { type: "Feature", properties: { id: r.id, c: r.c, g: chaineDe(r).points ? 1 : 0,
+        return { type: "Feature", properties: { id: r.id, c: r.c, g: chaineDe(r).couleur ? 1 : 0,
                                                o: [0, decalages[r.id] || 0] },
                  geometry: { type: "Point", coordinates: [r.lon, r.lat] } };
       }),
