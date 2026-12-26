@@ -2701,6 +2701,46 @@ MARQUES = [
      "adresse": "7 boulevard Louis Schmidt",
      "lat": 50.826369, "lon": 4.398999,
      "url": {"fr": "https://www.delvaux.com/fr", "en": "https://www.delvaux.com/en"}},
+
+    # Le site officiel ne donne que la ville : point au centre de Monasterevin.
+    {"id": "arancrafts", "n": "Aran Crafts", "cat": "premium", "d": "🇮🇪",
+     "proprio": [["🇮🇪", {"fr": "famille Cullen", "en": "Cullen family"}]],
+     "iso": "IRL", "v": {"fr": "Monasterevin, près de Kildare", "en": "Monasterevin, near Kildare"},
+     "adresse": "",
+     "lat": 53.138251, "lon": -7.062916,
+     "url": {"fr": "https://arancrafts.com/", "en": "https://arancrafts.com/"}},
+
+    # Adresse donnée par glossier.com ; parts des actionnaires non publiées.
+    {"id": "glossier", "n": "Glossier", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Emily Weiss (fondatrice)", "en": "Emily Weiss (founder)"}], ["🇺🇸", {"fr": "fonds d'investissement (Sequoia Capital, Lone Pine Capital, Thrive Capital…)", "en": "investment funds (Sequoia Capital, Lone Pine Capital, Thrive Capital…)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "233 Spring Street",
+     "lat": 40.725709, "lon": -74.004837,
+     "url": {"fr": "https://www.glossier.com/", "en": "https://www.glossier.com/"}},
+
+    # Adresse donnée par les conditions d'utilisation de hourglasscosmetics.com.
+    {"id": "hourglass", "n": "Hourglass", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇬🇧", "Unilever"]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "1241 Electric Avenue, Venice",
+     "lat": 33.991886, "lon": -118.46901,
+     "url": {"fr": "https://www.hourglasscosmetics.com/", "en": "https://www.hourglasscosmetics.com/"}},
+
+    # Chaîne de parfumeries, qui a aussi ses propres produits. Rachetée en juillet 2025.
+    {"id": "spacenk", "n": "Space NK", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "Ulta Beauty"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "Shropshire House, 11-20 Capper Street",
+     "lat": 51.522519, "lon": -0.135157,
+     "url": {"fr": "https://www.spacenk.com/uk/home", "en": "https://www.spacenk.com/uk/home"}},
+
+    # Même siège que Revlon, passé à ses anciens créanciers en 2023.
+    {"id": "elizabetharden", "n": "Elizabeth Arden", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Revlon"], ["🇺🇸", {"fr": "ses anciens créanciers (Glendon Capital, King Street, Oak Hill Advisors…)", "en": "its former lenders (Glendon Capital, King Street, Oak Hill Advisors…)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "55 Water Street",
+     "lat": 40.703226, "lon": -74.009067,
+     "url": {"fr": "https://www.elizabetharden.com/", "en": "https://www.elizabetharden.com/"}},
 ]
 
 
