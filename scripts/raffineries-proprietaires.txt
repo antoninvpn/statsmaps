@@ -24,6 +24,7 @@ egpc|EG|EGPC|S:EG
 midor|EG|MIDOR|EG EGPC;S:EG
 erc|EG|Egyptian Refining Company|EG EGPC;EG Qalaa Holdings|M
 erythree|ER|{État érythréen/Eritrean state}||E
+liban|LB|{État libanais/Lebanese state}||E
 gcl|CN|Golden Concord Group|
 sogara|GA|SOGARA|{GA État gabonais (minoritaire)/GA Gabonese state (minority)}|M
 tor|GH|Tema Oil Refinery|S:GH

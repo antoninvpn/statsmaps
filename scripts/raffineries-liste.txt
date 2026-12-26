@@ -338,7 +338,7 @@ w372;FIN;Porvoo;neste;o;;60.3107;25.5355;;206000
 w383;FRA;Berre-l’Étang;lyondell;f;2011;43.4981;5.1848;;110000
 w376;FRA;Donges;total;o;;47.3143;-2.0721;;219000
 w379;FRA;Feyzin;total;o;;45.6701;4.8418;;109000
-w380;FRA;Flandres (Dunkerque)/Flanders (Dunkirk);total;f;2010;51.0205;2.2593;;156000
+w380;FRA;Flandres (Dunkerque)/Flanders (Dunkirk);total;f;2009;51.0205;2.2593;;156000
 w378;FRA;Fos-sur-Mer;rhone;o;;43.4503;4.9243;;133000
 w384;FRA;Grandpuits;total;f;2021;48.5906;2.9451;;99000
 w381;FRA;La Mède;total;f;2016;43.396;5.0992;;155000
@@ -901,3 +901,5 @@ w75;ZAF;Secunda;sasol;o;;-26.5537;29.1657;;150000
 w93;ZMB;Ndola (Indeni);indeni;f;2022;-13.0393;28.68;;25000
 w94;ZMB;Ndola II;xiangxin;c;;-12.98;28.64;~;60000
 c718;USA;Everett (Beacon Oil, Boston);exxon;f;1965;42.3943;-71.0597;;15000
+c719;LBN;Tripoli (Beddawi);liban;f;1992;34.45801;35.87698;;21000
+c720;LBN;Zahrani (Saïda)/Zahrani (Sidon);liban;f;1989;33.4915;35.3377;;17500
