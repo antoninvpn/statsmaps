@@ -29,7 +29,13 @@ SOURCES DE THE IVY (relevé du 26/12/2026)
   Liste, adresses, téléphones et horaires : ivycollection.com, page par page.
   Positions : OpenStreetMap (celles du site sont parfois fausses).
   Granary Square Brasserie n'a pas « Ivy » dans son nom mais fait partie de la
-  chaîne d'après son site. The Ivy Asia est une autre marque : pas ici.
+  chaîne d'après son site.
+
+SOURCES DE THE IVY ASIA (relevé du 26/12/2026)
+  theivyasia.com, page par page (peu de téléphones y sont publiés) ; positions :
+  OpenStreetMap, ou le lien « carte » de chaque page.
+  Newcastle : le site répète les horaires de la brasserie voisine (8 h 30) ;
+  horaires pris sur OpenTable et SquareMeal, qui concordent.
 """
 
 import json
@@ -38,13 +44,19 @@ import os
 ICI = os.path.dirname(os.path.abspath(__file__))
 DOSSIER = os.path.join(os.path.dirname(ICI), "data", "restauration")
 
+# The Ivy et The Ivy Asia : le même groupe.
+# Majorité vendue en avril 2026 par Richard Caring à DIAFA, société liée à
+# International Holding Company (Abou Dabi). Pourcentage non publié.
+GROUPE_IVY = [["🇦🇪", {"fr": "DIAFA (majoritaire)", "en": "DIAFA (majority)"}],
+              ["🇦🇪", "International Holding Company"]]
+
 CHAINES = [
-    # Majorité vendue en avril 2026 par Richard Caring à DIAFA, société liée à
-    # International Holding Company (Abou Dabi). Pourcentage non publié.
     {"id": "theivy", "n": "The Ivy", "d": "🇬🇧", "cuisine": "britannique",
-     "proprio": [["🇦🇪", {"fr": "DIAFA (majoritaire)", "en": "DIAFA (majority)"}],
-                 ["🇦🇪", "International Holding Company"]],
+     "proprio": GROUPE_IVY,
      "fichier": "restauration-the-ivy.json"},
+    {"id": "theivyasia", "n": "The Ivy Asia", "d": "🇬🇧", "cuisine": "asiatique",
+     "proprio": GROUPE_IVY,
+     "fichier": "restauration-the-ivy-asia.json"},
 ]
 
 

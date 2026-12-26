@@ -269,13 +269,13 @@
     return paliers[paliers.length - 1][1];
   }
 
-  /* Deux restaurants dans le même bâtiment (à Manchester, The Ivy
-     Spinningfields et The Ivy on the Roof) sont rangés l'un au-dessus de
-     l'autre, sinon un seul se verrait. */
+  /* Les restaurants d'un même bâtiment ou voisins de porte (The Ivy et The
+     Ivy Asia le sont souvent) sont rangés l'un au-dessus de l'autre, sinon un
+     seul se verrait. */
   var decalages = {};
   function memeBatiment(a, b) {
     var dx = (a.lon - b.lon) * Math.cos(a.lat * Math.PI / 180), dy = a.lat - b.lat;
-    return Math.sqrt(dx * dx + dy * dy) * 111000 < 20;   /* mètres */
+    return Math.sqrt(dx * dx + dy * dy) * 111000 < 40;   /* mètres */
   }
 
   function calculerDecalages() {

@@ -449,8 +449,8 @@ LANGUES.append({
             "nav": "Restauration", "nav_court": "Restauration",
             "texte": "Les restaurants, chaîne par chaîne, avec leurs horaires et de quoi réserver.",
             "h1": "Carte des restaurants du monde",
-            "titre": "Carte des restaurants — The Ivy, adresses, horaires et réservation | StatsMaps",
-            "description": "La carte des restaurants The Ivy au Royaume-Uni et en Irlande : adresse, horaires, téléphone, cuisine, propriétaire, site officiel et réservation de chaque restaurant.",
+            "titre": "Carte des restaurants — The Ivy, The Ivy Asia, adresses, horaires et réservation | StatsMaps",
+            "description": "La carte des restaurants The Ivy et The Ivy Asia au Royaume-Uni et en Irlande : adresse, horaires, téléphone, cuisine, propriétaire, site officiel et réservation de chaque restaurant.",
         },
         "lignes-aeriennes": {
             "slug": "lignes-aeriennes",
@@ -673,8 +673,8 @@ LANGUES.append({
             "nav": "Restaurants", "nav_court": "Restaurants",
             "texte": "Restaurants, chain by chain, with opening hours and booking links.",
             "h1": "Map of the world’s restaurants",
-            "titre": "Restaurant map — The Ivy, addresses, opening hours and booking | StatsMaps",
-            "description": "A map of The Ivy restaurants in the United Kingdom and Ireland: address, opening hours, phone number, cuisine, owner, official website and booking for each restaurant.",
+            "titre": "Restaurant map — The Ivy, The Ivy Asia, addresses, opening hours and booking | StatsMaps",
+            "description": "A map of The Ivy and The Ivy Asia restaurants in the United Kingdom and Ireland: address, opening hours, phone number, cuisine, owner, official website and booking for each restaurant.",
         },
         "lignes-aeriennes": {
             "slug": "airline-routes",

@@ -238,6 +238,7 @@ window.StatsMapsTextes = {
     restos_compteur: "{n} restaurants",
     restos_compteur_un: "{n} restaurant",
     restos_cuisine_britannique: "Britannique",
+    restos_cuisine_asiatique: "Asiatique",
 
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
     vols_titre: "Lignes aériennes",
@@ -571,6 +572,7 @@ window.StatsMapsTextes = {
     restos_compteur: "{n} restaurants",
     restos_compteur_un: "{n} restaurant",
     restos_cuisine_britannique: "British",
+    restos_cuisine_asiatique: "Asian",
 
     /* --- Airline routes map ----------------------------------------------- */
     vols_titre: "Airline routes",
