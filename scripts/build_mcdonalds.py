@@ -127,6 +127,24 @@ ISO_WIKI = {
 # Choix de villes d'Antonin, valables dans les deux langues.
 TOPONYMES = {"Kiev": "Kyiv", "Odessa": "Odesa", "Bombay": "Mumbai", "Madras": "Chennai",
              "Calcutta": "Kolkata", "Cochin": "Kochi", "Pusan": "Busan", "Canton": "Guangzhou"}
+# Restaurants au bord d'une frontière, que Natural Earth (trop grossier) met du
+# mauvais côté. Antonin a signalé celui de Saint-Martin (26/12/2026) ; les 187
+# restaurants à moins de 2 km d'une frontière ont alors été contrôlés un par un
+# avec OpenStreetMap (Nominatim).
+FRONTALIERS = [
+    (-63.04146, 18.05329, "SXM"),      # Lower Prince's Quarter, côté néerlandais
+    (-116.62556, 32.57194, "MEX"),     # Tecate
+    (-122.73371, 48.99368, "USA"),     # Blaine
+    (-67.28319, 45.18413, "USA"),      # Calais (Maine)
+    (6.36356, 49.54668, "LUX"),        # Remich
+    (5.88709, 49.63909, "BEL"),        # Sterpenich
+    (5.95533, 49.47633, "FRA"),        # Audun-le-Tiche
+    (5.80547, 49.54734, "FRA"),        # Mont-Saint-Martin
+    (3.65919, 50.40029, "FRA"),        # Quiévrechain
+    (34.96551, 29.55375, "ISR"),       # Eilat
+    (55.78194, 24.22249, "ARE"),       # Al Ain
+    (55.77851, 24.27434, "ARE"),       # Al Ain, Al Hili
+]
 # Les villes que les sources écrivent dans la langue du pays : (français, anglais).
 DEUX_LANGUES = {
     "Beograd": ("Belgrade", "Belgrade"), "Wien": ("Vienne", "Vienna"), "München": ("Munich", "Munich"),
@@ -226,12 +244,15 @@ class Pays:
                         b1 = math.floor(min(s[1], s[3]) / self.PAS)
                         for b in range(b1, math.floor(max(s[1], s[3]) / self.PAS) + 1):
                             self.bandes[b][a].append(s)
-        self.iso2.update({"FR": "FRA", "NO": "NOR", "GB": "GBR", "NL": "NLD", "TW": "TWN", "RS": "SRB", "CN": "CHN", "GE": "GEO", "PT": "PRT"})
+        self.iso2.update({"FR": "FRA", "NO": "NOR", "GB": "GBR", "NL": "NLD", "TW": "TWN", "RS": "SRB", "CN": "CHN", "BE": "BEL", "GE": "GEO", "PT": "PRT"})
         self.noms.update(ISO_WIKI)
 
     def trouver(self, x, y):
         if -5.37 < x < -5.335 and 36.1 < y < 36.1545:       # trop petit pour Natural Earth
             return "GIB"
+        for lon, lat, iso in FRONTALIERS:
+            if abs(y - lat) < 0.003 and distance((x, y), (lon, lat)) < 250:
+                return iso
         b = math.floor(y / self.PAS)
         for a, segments in self.bandes[b].items():
             dedans = False
