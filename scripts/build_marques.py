@@ -2624,6 +2624,20 @@ MARQUES = [
      "adresse": "Ny Vestergade 7B",
      "lat": 55.674025, "lon": 12.575913,
      "url": {"fr": "https://www.skandinavisk.com/en-fr", "en": "https://www.skandinavisk.com/"}},
+
+    {"id": "svr", "n": "SVR", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Didier Tabary"]],
+     "iso": "FRA", "v": {"fr": "Le Plessis-Pâté, près de Paris", "en": "Le Plessis-Pâté, near Paris"},
+     "adresse": "2 rue de la Mare à Blot",
+     "lat": 48.604073, "lon": 2.35279,
+     "url": {"fr": "https://fr.svr.com/", "en": "https://us.svr.com/"}},
+
+    {"id": "franckprovost", "n": "Franck Provost", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Provalliance"], ["🇧🇪", {"fr": "Core Equity (majoritaire)", "en": "Core Equity (majority)"}], ["🇫🇷", {"fr": "famille Provost (minoritaire)", "en": "Provost family (minority)"}]],
+     "iso": "FRA", "v": {"fr": "Neuilly-sur-Seine, près de Paris", "en": "Neuilly-sur-Seine, near Paris"},
+     "adresse": "104 avenue Charles de Gaulle",
+     "lat": 48.882459, "lon": 2.268794,
+     "url": {"fr": "https://www.franckprovost.com/", "en": "https://www.franckprovost.com/"}},
 ]
 
 
