@@ -22,7 +22,10 @@ Un restaurant :
   iso      son pays                adresse   son adresse
   lat/lon  sa position             tel       son téléphone
   h        ses horaires : [premier jour, dernier jour, ouverture, fermeture],
-           lundi = 0, dimanche = 6
+           lundi = 0, dimanche = 6 ; avec l'ouverture et la fermeture du
+           soir à la suite s'il ferme l'après-midi
+  ferme    fermé provisoirement (facultatif)
+  zenchef  sa page de réservation Zenchef, s'il y en a une
   url      sa page officielle      opentable sa page de réservation, s'il y en a une
 
 CAS PARTICULIER : McDONALD'S (39 000 restaurants)
@@ -35,6 +38,7 @@ CAS PARTICULIER : McDONALD'S (39 000 restaurants)
 couleur vue de loin, et en logos de près.
 
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
+SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
 
 SOURCES DE THE IVY (relevé du 26/12/2026)
   Liste, adresses, téléphones et horaires : ivycollection.com, page par page.
@@ -80,6 +84,13 @@ CHAINES = [
      "proprio": [["🇺🇸", "Lynsi Snyder"]],
      "couleur": "#E02A27", "sansReservation": True,
      "fichier": "restauration-in-n-out.json"},
+    # Restaurants : scripts/build_buffalo_grill.py. Buffalo Grill Holdings (nom du
+    # registre des entreprises, SIREN 834364911), puis TDR Capital depuis 2018.
+    {"id": "buffalogrill", "n": "Buffalo Grill", "d": "🇫🇷", "cuisine": "grill",
+     "surnoms": ["Buffalo"],
+     "proprio": [["🇫🇷", "Buffalo Grill Holdings"], ["🇬🇧", "TDR Capital"]],
+     "couleur": "#8E1B3A",
+     "fichier": "restauration-buffalo-grill.json"},
 ]
 
 

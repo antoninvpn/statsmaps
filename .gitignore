@@ -28,3 +28,4 @@ __pycache__/
 
 # Ce que build_mcdonalds.py a téléchargé (OpenStreetMap, All The Places…).
 scripts/.cache-mcdonalds/
+scripts/.cache-buffalo-grill/

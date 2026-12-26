@@ -510,7 +510,8 @@
   }
 
   /* Les horaires sont écrits [premier jour, dernier jour, ouverture, fermeture],
-     lundi = 0. Les noms des jours viennent du navigateur, dans sa langue. */
+     lundi = 0, avec l'ouverture et la fermeture du soir à la suite si le
+     restaurant ferme l'après-midi. Les noms des jours viennent du navigateur, dans sa langue. */
   function nomDuJour(j) {
     /* Le 1er janvier 2024 était un lundi. */
     return new Date(Date.UTC(2024, 0, 1 + j))
@@ -524,7 +525,7 @@
         var jours = nomDuJour(x[0]) + (x[1] !== x[0] ? " – " + nomDuJour(x[1]) : "");
         return '<tr><th scope="row">' + echapper(jours) + '</th><td>' +
           echapper(x[2] === "00:00" && x[3] === "24:00" ? t("restos_jour_et_nuit")
-                                                        : x[2] + " – " + x[3]) + '</td></tr>';
+                                                        : x[2] + " – " + x[3] + (x[4] ? ", " + x[4] + " – " + x[5] : "")) + '</td></tr>';
       }).join("") + '</table>' +
       '<div class="bulle-resto__note">' + echapper(t("restos_horaires_note")) + '</div>';
   }
@@ -544,6 +545,7 @@
       (r.adresse ? ligneDeBulle("restos_adresse", '<span dir="auto">' + echapper(r.adresse) + '</span>') : "") +
       (r.tel ? ligneDeBulle("restos_tel", '<a href="tel:' + echapper(r.tel.replace(/\s/g, "")) + '">' +
         echapper(r.tel) + '</a>') : "") +
+      (r.ferme ? '<div class="bulle-resto__note">' + echapper(t("restos_ferme")) + '</div>' : "") +
       horaires(r) +
       (r.approche ? '<div class="bulle-resto__note">' + echapper(t("restos_approche")) + '</div>' : "") +
       (r.lot && r.complet && !r.adresse && !r.h ? '<div class="bulle-resto__note">' +
@@ -555,6 +557,10 @@
         '<div class="bulle-hotel__sites"><a href="' + echapper(r.opentable) +
         '" target="_blank" rel="noopener">' + drapeau("🇺🇸") + 'OpenTable' +
         '<span class="bulle-hotel__groupe">(' + drapeau("🇺🇸") + 'Booking Holdings)</span></a></div>' : "") +
+      /* Zenchef : le service de réservation que Buffalo Grill utilise. */
+      (r.zenchef ? '<div class="bulle-hotel__titre">' + echapper(t("restos_reserver_table")) + '</div>' +
+        '<div class="bulle-hotel__sites"><a href="' + echapper(r.zenchef) +
+        '" target="_blank" rel="noopener">' + drapeau("🇫🇷") + 'Zenchef</a></div>' : "") +
       '</div>';
   }
 
