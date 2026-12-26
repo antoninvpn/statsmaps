@@ -55,7 +55,8 @@
 
   function sansAccents(texte) {
     return String(texte || "").normalize("NFD")
-      .replace(/[̀-ͯ]/g, "").toLowerCase();
+      .replace(/[̀-ͯ]/g, "").toLowerCase()
+      .replace(/[‘’´`]/g, "'");   /* « McDonald’s » et « McDonald's » */
   }
 
   function couleurCSS(nom) {
@@ -672,6 +673,7 @@
     return restaurants.filter(garder).length;
   }
 
+  var filtreChaine = "";       /* ce qui est écrit dans la case « Chaînes » */
   var caseOuverte = "";        /* "cat" (cuisines), "chaines" ou rien */
 
   function changer() {
@@ -691,6 +693,7 @@
       '" aria-hidden="true">▾</span>';
     b.addEventListener("click", function () {
       caseOuverte = caseOuverte === nom ? "" : nom;
+      filtreChaine = "";
       fabriquerFiltres();
     });
     return b;
@@ -749,6 +752,48 @@
       tout.appendChild(b);
     });
     o.appendChild(tout);
+
+    /* Une ligne pour écrire la chaîne cherchée, comme sur la carte des hôtels
+       (Antonin, 26/12/2026) : la liste se réduit à mesure ; « seule » (ou
+       Entrée) n'affiche que celle-là. */
+    var champ = document.createElement("input");
+    champ.type = "search";
+    champ.className = "panneau__recherche choix-chaines__cherche";
+    champ.placeholder = t("hotels_chercher_chaine");
+    champ.value = filtreChaine;
+    champ.setAttribute("aria-label", t("hotels_chercher_chaine"));
+    o.appendChild(champ);
+
+    function seulement(liste) {
+      chaines.forEach(function (c) { chainesCachees[c.id] = liste.indexOf(c.id) < 0; });
+      filtreChaine = "";
+      changer();
+    }
+    /* Sans les espaces ni les apostrophes : « mcdonalds » trouve McDonald’s. */
+    function simple(texte) { return sansAccents(texte).replace(/[\s'.&-]/g, ""); }
+    function trouvees() {
+      var cherche = simple(filtreChaine);
+      return chaines.filter(function (c) {
+        return !cherche || [c.n].concat(c.surnoms || []).some(function (n) {
+          return simple(n).indexOf(cherche) >= 0;
+        });
+      }).map(function (c) { return c.id; });
+    }
+    function filtrer() {
+      var ok = trouvees();
+      ul.className = "choix-chaines__liste" + (filtreChaine.trim() ? " est-filtre" : "");
+      Array.prototype.forEach.call(ul.children, function (li) {
+        li.hidden = ok.indexOf(li.getAttribute("data-c")) < 0;
+      });
+    }
+    champ.addEventListener("input", function () { filtreChaine = champ.value; filtrer(); });
+    champ.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      var ok = trouvees();
+      if (ok.length && filtreChaine.trim()) seulement(ok);
+    });
+
     chaines.slice().sort(function (a, b) { return a.n.localeCompare(b.n, langue); })
       .forEach(function (c) {
         var li = ligneDeCase(!chainesCachees[c.id],
@@ -757,19 +802,19 @@
           '<span class="choix-chaines__nb">' +
             nombre(function (r) { return r.c === c.id; }).toLocaleString(langue) + '</span>',
           function (oui) { chainesCachees[c.id] = !oui; });
+        li.setAttribute("data-c", c.id);
         if (cuisinesCachees[c.cuisine]) li.className = "est-hors-categorie";
         var seule = document.createElement("button");
         seule.type = "button";
         seule.className = "choix-chaines__seule";
         seule.textContent = t("hotels_seulement");
-        seule.addEventListener("click", function () {
-          chaines.forEach(function (x) { chainesCachees[x.id] = x.id !== c.id; });
-          changer();
-        });
+        seule.addEventListener("click", function () { seulement([c.id]); });
         li.appendChild(seule);
         ul.appendChild(li);
       });
     o.appendChild(ul);
+    filtrer();
+    if (filtreChaine) { champ.focus(); champ.setSelectionRange(champ.value.length, champ.value.length); }
   }
 
   /* Tout ce que la recherche regarde : nom, chaîne, propriétaires, adresse… */
@@ -780,7 +825,7 @@
 
   function ecrireMots(r) {
     var c = chaineDe(r), p = paysParIso[r.iso] || {};
-    return sansAccents([r.n, c.n, c.proprio.map(function (x) { return traduit(x[1]); }).join(" "),
+    return sansAccents([r.n, c.n, (c.surnoms || []).join(" "), c.proprio.map(function (x) { return traduit(x[1]); }).join(" "),
       t("restos_cuisine_" + c.cuisine), traduit(r.v), r.v.en, r.rue || r.adresse,
       nomDuPays(r.iso), p.en].join(" "));
   }

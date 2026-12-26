@@ -65,6 +65,8 @@ CHAINES = [
      "fichier": "restauration-the-ivy-asia.json"},
     # De loin, un point de la couleur de la chaîne ; de près, son logo.
     {"id": "mcdonalds", "n": "McDonald’s", "d": "🇺🇸", "cuisine": "burgers",
+     # Ce que les gens tapent dans la recherche.
+     "surnoms": ["McDo", "MacDo", "McDonalds", "MacDonald"],
      "proprio": [["🇺🇸", "McDonald’s Corporation"]],
      "points": "mcdonalds", "couleur": "#FFC20E", "sansReservation": True},
 ]
