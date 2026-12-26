@@ -233,6 +233,7 @@ st1|FI|St1|
 tamoilch|CH|Tamoil Suisse|{NL Oilinvest/NL Oilinvest}|E
 privat|UA|Privat|{UA Ihor Kolomoïsky/UA Ihor Kolomoisky}
 kherson|UA|Allianz Oil|
+lviv|UA|Lviv Oil Research & Refinery||?
 naftogaz|UA|{État ukrainien/Ukrainian state}||E
 haltermann|GB|Haltermann Carless|
 eet|GB|EET Fuels|IN Essar

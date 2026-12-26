@@ -716,7 +716,7 @@ w88;TZA;Dar es Salaam;tiper;f;2000;-6.835;39.305;~;17000
 w498;UKR;Drohobytch/Drohobych;privat;f;2012;49.3413;23.4816;;40000
 w499;UKR;Kherson;kherson;f;2005;46.6749;32.5686;;36000
 w500;UKR;Krementchouk/Kremenchuk;naftogaz;f;2022;49.1603;33.4635;;368000
-w502;UKR;Lviv;naftogaz;f;2009;49.84;24.03;~;
+w502;UKR;Lviv;lviv;f;2009;49.86072;24.04744;;
 w501;UKR;Lyssytchansk/Lysychansk;rosneft;f;2012;48.8501;38.3078;;160000
 w503;UKR;Nadvirna;privat;f;;48.6278;24.5935;;39000
 w504;UKR;Odesa;naftogaz;f;2010;46.5217;30.7177;;56000
