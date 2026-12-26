@@ -98,7 +98,7 @@ GRATUIT, PEAGE, CHANTIER, PROJET = 0, 1, 2, 3
 # carrés de 30 degrés, dans un cache à part (fichiers p_…).
 PAS_PROJETS = 30
 
-RATTACHES = {"HKG": "CHN", "MAC": "CHN"}
+RATTACHES = {"HKG": "CHN", "MAC": "CHN", "PRI": "USA", "ABW": "NLD"}
 
 # Monaco n'a pas d'autoroute : l'A8 et le tunnel de l'A500 passent juste
 # au-dessus, en France, mais le contour simplifié de Monaco dans pays.json

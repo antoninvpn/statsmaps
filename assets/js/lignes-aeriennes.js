@@ -87,6 +87,8 @@
     var p = paysParIso[iso] || {};
     return p[langue] || p.en || iso;
   }
+  /* La Réunion, Hong Kong… : rangés dans leur pays (voir territoires.js). */
+  var TERRITOIRES = window.StatsMapsTerritoires;
   function drapeauDuPays(iso) {
     return drapeauImage((paysParIso[iso] || {}).d);
   }
@@ -455,7 +457,7 @@
     var html = '<div class="bulle-vol">' +
       '<div class="bulle-vol__ville">' + echapper(dansLaLangue(d.v)) + '</div>' +
       '<div class="bulle-vol__lieu"><span class="drapeau" aria-hidden="true">' +
-        drapeauDuPays(d.iso) + '</span> ' + echapper(nomDuPays(d.iso)) + '</div>' +
+        drapeauDuPays(d.iso) + drapeauImage(TERRITOIRES.drapeau(d.terr)) + '</span> ' + echapper(nomDuPays(d.iso)) + '</div>' +
       '<div class="bulle-vol__aeroport">' + echapper(dansLaLangue(d.a)) +
         ' <span class="bulle-vol__code">' + echapper(d.id) + '</span></div>' +
       '<div class="bulle-vol__titre">' + echapper(t("vols_depuis").replace("{a}", dansLaLangue(o.n))) + '</div>';
@@ -667,7 +669,7 @@
 
     toutes.forEach(function (x) {
       var code = x[0];
-      var pays = (donnees.compagnies[code] || {}).iso;
+      var pays = TERRITOIRES.pays((donnees.compagnies[code] || {}).iso);
       var li = document.createElement("li");
       li.setAttribute("data-c", code);
       li.innerHTML = '<label><input type="checkbox"' + (compagniesCachees[code] ? "" : " checked") + '>' +
@@ -694,7 +696,7 @@
       if (!cherche) return true;
       var noms = lignesOuvertes(d).map(function (l) { return nomCompagnie(l[0]) + " " + l[0]; });
       return sansAccents([d.id, d.v.fr, d.v.en, d.a.fr, d.a.en, nomDuPays(d.iso),
-                          (paysParIso[d.iso] || {}).en].concat(noms).join(" ")).indexOf(cherche) >= 0;
+                          (paysParIso[d.iso] || {}).en, TERRITOIRES.noms(d.terr)].concat(noms).join(" ")).indexOf(cherche) >= 0;
     });
 
     var parPays = {};
@@ -782,11 +784,11 @@
                  charger("data/frontieres.json").catch(function () { return null; })])
       .then(function (r) {
         donnees = r[0];
-        donnees.destinations.forEach(function (d) { destParId[d.id] = d; });
-        r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
-        Object.keys(donnees.pays || {}).forEach(function (iso) {
-          if (!paysParIso[iso]) paysParIso[iso] = donnees.pays[iso];
+        donnees.destinations.forEach(function (d) {
+          destParId[d.id] = d;
+          TERRITOIRES.ranger(d, "iso", d.lon, d.lat);
         });
+        r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
         geoFrontieres = r[3] || r[1];
 
         panneau.retour.hidden = true;

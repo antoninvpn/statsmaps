@@ -1546,7 +1546,7 @@ SELECT ?ville ?nom ?langue WHERE {
 # propre code ISO. Le classement par pays de StatsMaps les compte pourtant
 # avec la Chine — c'était déjà le choix de la version précédente. La ville,
 # elle, garde son nom : la carte écrit « Hong Kong » et non « Chine ».
-RATTACHES = {"HKG": "CHN", "MAC": "CHN"}
+RATTACHES = {"HKG": "CHN", "MAC": "CHN", "PRI": "USA", "ABW": "NLD"}
 
 
 def charger_pays():

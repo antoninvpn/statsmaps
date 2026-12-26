@@ -209,6 +209,9 @@
        plus il y en a, plus c'est vert. Les écarts vont de quelques centaines
        (Moldavie) à 24 millions (États-Unis) : des tranches très étalées. */
     millionnaires: {
+      /* Seulement les 197 pays (Antonin, 26/12/2026) : Hong Kong est compté
+         avec la Chine et Aruba avec les Pays-Bas (build_millionnaires.py). */
+      rattacher: true,
       ecart: "ratio",
       tranches: [1000, 10000, 50000, 200000, 1000000, 3000000],
       clair: PALETTE_CLAIR,
@@ -898,13 +901,22 @@
     return texte.trim() + " (" + valeurLisible(futur[iso], donnees).trim() + ")";
   }
 
+  /* Sur les cartes qui ne viennent pas du FMI : le drapeau du territoire où
+     l'on a cliqué (Porto Rico, la Martinique…), après celui de son pays. */
+  function drapeauDuTerritoire(iso) {
+    if (!reglagesBase.rattacher || !positionInfobulle) return "";
+    var ici = maplibregl.LngLat.convert(positionInfobulle).wrap(), T = window.StatsMapsTerritoires;
+    return window.StatsMapsDrapeau(T.drapeau(T.trouver(iso, ici.lng, ici.lat)));
+  }
+
   function contenuInfobulle(iso) {
     var ligne = ligneDuClassement(iso);
     var nom = nomsParIso[iso] || iso;
     var emoji = drapeauxParIso[iso] || "";
     var contenu =
       '<div class="popup__nom">' +
-      (emoji ? '<span class="drapeau" aria-hidden="true">' + window.StatsMapsDrapeau(emoji) + "</span>" : "") +
+      (emoji ? '<span class="drapeau" aria-hidden="true">' + window.StatsMapsDrapeau(emoji) +
+        drapeauDuTerritoire(iso) + "</span>" : "") +
       echapper(nom) +
       "</div>";
 

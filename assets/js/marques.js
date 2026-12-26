@@ -86,6 +86,9 @@
     return emoji && window.StatsMapsDrapeau ? window.StatsMapsDrapeau(emoji) : "";
   }
 
+  /* Hong Kong, Porto Rico… : rangés dans leur pays (voir territoires.js). */
+  var TERRITOIRES = window.StatsMapsTerritoires;
+
   function nomDuPays(iso) {
     var p = paysParIso[iso] || {};
     return p[langue] || p.en || iso;
@@ -459,7 +462,7 @@
         '<img class="bulle-hotel__logo bulle-marque__logo" src="' + fichierDuLogo(m) + '" alt="">' +
         '<div class="bulle-hotel__nom">' + echapper(nomEtDate(m)) + '</div>' +
       '</div>' +
-      ligneDeBulle("marques_siege", drapeau(drapeauDuSiege(m)) +
+      ligneDeBulle("marques_siege", drapeau(drapeauDuSiege(m)) + drapeau(TERRITOIRES.drapeau(m.terr)) +
         echapper(traduit(m.v) + ", " + nomDuPays(m.iso))) +
       ligneDeBulle("marques_proprietaire", proprietaires(m)) +
       ligneDeBulle("marques_categorie", echapper(t("marques_cat_" + m.cat))) +
@@ -636,7 +639,7 @@
     var cherche = sansAccents(panneau.recherche.value.trim());
     var liste = marques.filter(function (m) {
       return montre(m) && (!cherche || sansAccents([m.n, m.proprio.map(function (p) { return traduit(p[1]); }).join(" "), traduit(m.v), m.v.en, nomDuPays(m.iso),
-        (paysParIso[m.iso] || {}).en].join(" ")).indexOf(cherche) >= 0);
+        (paysParIso[m.iso] || {}).en, TERRITOIRES.noms(m.terr)].join(" ")).indexOf(cherche) >= 0);
     });
     /* Par pays du siège (ordre alphabétique de la langue), puis par nom. */
     var parPays = {};
@@ -717,6 +720,7 @@
     ])
       .then(function (r) {
         r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
+        marques.forEach(function (m) { TERRITOIRES.ranger(m, "iso", m.lon, m.lat); });
         geoFrontieres = r[3] || r[1];
 
         panneau.retour.hidden = true;

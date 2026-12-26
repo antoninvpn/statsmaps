@@ -100,6 +100,9 @@
     return emoji && window.StatsMapsDrapeau ? window.StatsMapsDrapeau(emoji) : "";
   }
 
+  /* Aruba, Porto Rico… : rangés dans leur pays (voir territoires.js). */
+  var TERRITOIRES = window.StatsMapsTerritoires;
+
   function nomDuPays(iso) {
     var p = paysParIso[iso] || {};
     return p[langue] || p.en || iso;
@@ -536,7 +539,7 @@
       '<div class="bulle-hotel__entete">' +
         '<img class="bulle-hotel__logo bulle-marque__logo" src="' + fichierDuLogo(c) + '" alt="">' +
         '<div><div class="bulle-hotel__nom">' + echapper(r.n) + '</div>' +
-        '<div class="bulle-hotel__lieu">' + drapeau((paysParIso[r.iso] || {}).d) + " " +
+        '<div class="bulle-hotel__lieu">' + drapeau((paysParIso[r.iso] || {}).d) + drapeau(TERRITOIRES.drapeau(r.terr)) + " " +
           echapper(traduit(r.v) + ", " + nomDuPays(r.iso)) + '</div></div>' +
       '</div>' +
       ligneDeBulle("restos_chaine", drapeau(c.d) + echapper(c.n) +
@@ -606,15 +609,13 @@
   /* Les points d'une grande chaîne (fichier de build_mcdonalds.py) deviennent
      des restaurants comme les autres. */
   function ajouterGrandeChaine(c, d) {
-    Object.keys(d.pays).forEach(function (iso) {
-      if (!paysParIso[iso]) paysParIso[iso] = d.pays[iso];
-    });
     var villes = d.villes.map(function (v) {
       return typeof v === "string" ? { fr: v, en: v } : { fr: v[0], en: v[1] };
     });
     Object.keys(d.points).forEach(function (iso) {
       d.points[iso].forEach(function (p, i) {
-        restaurants.push({ id: c.id + "-" + iso + "-" + i, c: c.id, n: c.n, iso: iso,
+        restaurants.push({ id: c.id + "-" + iso + "-" + i, c: c.id, n: c.n,
+          iso: TERRITOIRES.pays(iso), terr: TERRITOIRES.trouver(iso),
           lon: p[0], lat: p[1], v: villes[p[2]], rue: p[3],
           lot: c.points + "/" + iso + "-" + Math.floor(i / d.paquet), place: i % d.paquet });
       });
@@ -846,7 +847,7 @@
     var c = chaineDe(r), p = paysParIso[r.iso] || {};
     return sansAccents([r.n, c.n, (c.surnoms || []).join(" "), c.proprio.map(function (x) { return traduit(x[1]); }).join(" "),
       t("restos_cuisine_" + c.cuisine), traduit(r.v), r.v.en, r.rue || r.adresse,
-      nomDuPays(r.iso), p.en].join(" "));
+      nomDuPays(r.iso), p.en, TERRITOIRES.noms(r.terr)].join(" "));
   }
 
   var paysOuverts = {};        /* les pays dépliés d'une longue liste */

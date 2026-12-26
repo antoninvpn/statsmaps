@@ -97,6 +97,13 @@ def main():
         for nom, nombre in lignes.items():
             poser(nom, annee, nombre)
 
+    # Seulement les 197 pays (Antonin, 26/12/2026) : les rapports comptent Hong
+    # Kong et Aruba à part, la carte les ajoute à la Chine et aux Pays-Bas.
+    for territoire, hote in (("HKG", "CHN"), ("ABW", "NLD")):
+        for annee, nombre in valeurs.pop(territoire, {}).items():
+            if annee in valeurs.get(hote, {}):
+                valeurs[hote][annee] += nombre
+
     annees = sorted({int(a) for v in valeurs.values() for a in v})
     tous_fr = {"fr": "", "en": ""}
     contenu = {
@@ -112,8 +119,8 @@ def main():
         "annees": annees,
         "derniere_annee_reelle": annees[-1],
         # La source propre à cette carte (les autres cartes citent le FMI).
-        "source": {"fr": "Credit Suisse (2011-2021) et UBS (2023-2025), Global Wealth Report",
-                   "en": "Credit Suisse (2011-2021) and UBS (2023-2025), Global Wealth Report"},
+        "source": {"fr": "Credit Suisse (2011-2021) et UBS (2023-2025), Global Wealth Report ; Hong Kong ajouté à la Chine",
+                   "en": "Credit Suisse (2011-2021) and UBS (2023-2025), Global Wealth Report; Hong Kong added to China"},
         "source_url": "https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html",
         "valeurs": {iso: dict(sorted(v.items())) for iso, v in sorted(valeurs.items())},
     }

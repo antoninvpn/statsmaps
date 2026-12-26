@@ -249,7 +249,7 @@ petrocanada|CA|Petro-Canada|CA Suncor Energy
 fcl|CA|Federated Co-operatives|
 gibson|CA|Gibson Energy|
 cupet|CU|Cupet|S:CU
-rdk|CW|Refineria di Kòrsou|{CW État de Curaçao/CW Government of Curaçao}|E
+rdk|CW|Refineria di Kòrsou|{CW gouvernement de Curaçao/CW Government of Curaçao}|E
 recope|CR|Recope|S:CR
 refidomsa|DO|REFIDOMSA|S:DO
 puma|CH|Puma Energy|CH Trafigura

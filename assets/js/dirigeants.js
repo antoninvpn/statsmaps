@@ -126,6 +126,20 @@
     return (d && c[valeurDe(d)]) || couleurCSS("--pays-sans-donnee");
   }
   var nomsDesPays = {};   /* carte des régions : « IND » -> « Inde » */
+  /* Les deux drapeaux d'un territoire (voir territoires.js). Carte des
+     régions : « FR-MQ » donne la France puis la Martinique, dans la liste comme
+     dans la bulle. Carte des pays : le territoire où l'on a cliqué. */
+  function drapeauDuTerritoire(iso, clic) {
+    var T = window.StatsMapsTerritoires, code = "";
+    if (REGIONS) {
+      var deux = String(iso).split("-");
+      if (deux.length === 2 && /^[A-Z]{2}$/.test(deux[1])) {
+        code = T.duDrapeau(String.fromCodePoint(0x1f1a5 + deux[1].charCodeAt(0), 0x1f1a5 + deux[1].charCodeAt(1)));
+        if (T.pays(code) !== (paysParIso[iso] || {}).pays) code = "";
+      }
+    } else if (clic) code = T.trouver(iso, clic.lng, clic.lat);
+    return window.StatsMapsDrapeau(T.drapeau(code));
+  }
   function nomDuPays(iso) { return (paysParIso[iso] || {})[langue] || iso; }
   /* Le pays d'une région, pour la recherche et la bulle. */
   function paysDe(iso) {
@@ -416,7 +430,7 @@
       var a = monde(c.b[0], c.b[3]), z = monde(c.b[2], c.b[1]);
       carte.fitBounds([a, z], { padding: Object.assign(marges(), { top: 190 }), maxZoom: 6, duration: 900 });
     }
-    if (place) ouvrirBulle(iso, place);
+    if (place) ouvrirBulle(iso, place, ou);
     marquer();
     var boite = document.getElementById("panneau");
     if (voler && window.innerWidth <= 860) basculerTiroir(false);
@@ -449,7 +463,7 @@
       html += '<li class="dirigeant" data-iso="' + iso + '" style="--couleur-pays:' + couleurDe(d) + '">' +
         '<span class="rang">' + (d.depuis ? n + 1 : "–") + "</span>" +
         '<span class="drapeau" aria-hidden="true">' +
-          window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + "</span>" +
+          window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + drapeauDuTerritoire(iso) + "</span>" +
         '<span class="nom"><b>' + echapper(nom(d)) + "</b><i>" + echapper(nomDuPays(iso)) + "</i><i>" + echapper(duree(d.depuis)) + "</i></span>" +
         '<span class="valeur">' + echapper(dateEcrite(d.depuis)) + "</span></li>";
     });
@@ -523,7 +537,7 @@
 
   /* --- 6. La bulle --------------------------------------------------------- */
 
-  function ouvrirBulle(iso, place) {
+  function ouvrirBulle(iso, place, clic) {
     var d = dirigeants[iso];
     var sansPhoto = d.photo && d.photo.calligraphie;
     var nonLibre = d.photo && d.photo.nonlibre;   /* droits inconnus : on le dit */
@@ -553,7 +567,7 @@
         '<div class="dirigeant__titre">' + echapper(d.titre[langue] || d.titre.en) +
           (d.parti ? " · " + echapper(t("reg_parti_" + d.parti)) : "") + "</div>" +
         '<div class="dirigeant__pays"><span class="drapeau">' +
-          window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + "</span> " + echapper(nomDuPays(iso)) +
+          window.StatsMapsDrapeau((paysParIso[iso] || {}).d) + drapeauDuTerritoire(iso, clic) + "</span> " + echapper(nomDuPays(iso)) +
           (REGIONS && paysDe(iso) ? ", " + echapper(paysDe(iso)) : "") + "</div>" +
         '<div class="popup__detail">' + (d.depuis
           ? echapper(t("dir_depuis").replace("{d}", dateEcrite(d.depuis))) + "<br>" + echapper(duree(d.depuis))

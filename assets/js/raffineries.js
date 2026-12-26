@@ -91,6 +91,17 @@
   function drapeauImage(emoji) {
     return emoji && window.StatsMapsDrapeau ? window.StatsMapsDrapeau(emoji) : "";
   }
+  /* Aruba, Porto Rico… : rangés dans leur pays (voir territoires.js). */
+  var TERRITOIRES = window.StatsMapsTerritoires;
+  /* Un propriétaire de Curaçao : dans la liste, le drapeau des Pays-Bas ;
+     dans la bulle, les deux. */
+  function drapeauDuPaysDe(emoji) {
+    var code = TERRITOIRES.duDrapeau(emoji);
+    return code ? (paysParIso[TERRITOIRES.pays(code)] || {}).d : emoji;
+  }
+  function drapeauComplet(emoji) {
+    return drapeauImage(TERRITOIRES.duDrapeau(emoji) ? drapeauDuPaysDe(emoji) + emoji : emoji);
+  }
   function drapeauDuPays(iso) { return drapeauImage((paysParIso[iso] || {}).d); }
   function nomDe(r) { return dansLaLangue(r.n); }
   function nomDuProprio(code) { return dansLaLangue(proprios[code].n); }
@@ -443,9 +454,9 @@
   function ligneProprio(q) {
     var p = proprios[q[0]];
     var part = q[1] ? " " + q[1].toLocaleString(langue) + (langue === "fr" ? "\u00a0%" : "%") : "";
-    return drapeauImage(p.d) + echapper(dansLaLangue(p.n)) + part +
+    return drapeauComplet(p.d) + echapper(dansLaLangue(p.n)) + part +
       (p.p ? ' <span class="bulle-hotel__groupe">(' + p.p.map(function (x) {
-        return drapeauImage(x[0]) + echapper(dansLaLangue(x[1]));
+        return drapeauComplet(x[0]) + echapper(dansLaLangue(x[1]));
       }).join(", ") + ")</span>" : "");
   }
 
@@ -453,7 +464,7 @@
     return proprios[code].l
       ? '<img class="' + classe + '" src="' + fichierDuLogo(code) + '" alt="">'
       /* Sans logo : le drapeau de son pays. */
-      : '<span class="' + classe + ' est-sans-logo" aria-hidden="true">' + drapeauImage(proprios[code].d) + '</span>';
+      : '<span class="' + classe + ' est-sans-logo" aria-hidden="true">' + drapeauImage(drapeauDuPaysDe(proprios[code].d)) + '</span>';
   }
 
   function contenuDeLaBulle(r) {
@@ -463,7 +474,7 @@
         (proprios[r.q[0][0]].l ? vignette(r.q[0][0], "bulle-hotel__logo") : "") +
         '<div><div class="bulle-hotel__nom">' + echapper(nomDe(r)) + '</div>' +
         '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
-          drapeauDuPays(r.iso) + '</span> ' + echapper(nomDuPays(r.iso)) + '</div></div>' +
+          drapeauDuPays(r.iso) + drapeauImage(TERRITOIRES.drapeau(r.terr)) + '</span> ' + echapper(nomDuPays(r.iso)) + '</div></div>' +
       '</div>' +
       '<div class="bulle-hotel__etat' + CLASSES[r.e] + '">' + echapper(etatDe(r)) + '</div>' +
       '<div class="bulle-hotel__titre">' + echapper(t(titre)) + '</div>' +
@@ -514,10 +525,10 @@
   var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇩🇪", "🇨🇭", "🇫🇷", "🇮🇹", "🇲🇹", "🇸🇪", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇸🇬"];
   function rangerProprios() {
     function rang(code) {
-      var i = ORDRE_PAYS.indexOf(proprios[code].d);
+      var i = ORDRE_PAYS.indexOf(drapeauDuPaysDe(proprios[code].d));
       return i < 0 ? 900 : i;
     }
-    function pays(code) { return nomDuPays(paysParDrapeau[proprios[code].d] || ""); }
+    function pays(code) { return nomDuPays(paysParDrapeau[drapeauDuPaysDe(proprios[code].d)] || ""); }
     codes = Object.keys(proprios).sort(function (a, b) {
       return rang(a) - rang(b) || pays(a).localeCompare(pays(b), langue) ||
              nomDuProprio(a).localeCompare(nomDuProprio(b), langue);
@@ -617,7 +628,7 @@
     function trouves() {
       var c = sansAccents(filtre.trim());
       return codes.filter(function (m) {
-        return !c || sansAccents(nomDuProprio(m) + " " + nomDuPays(paysParDrapeau[proprios[m].d] || "")).indexOf(c) >= 0;
+        return !c || sansAccents(nomDuProprio(m) + " " + nomDuPays(paysParDrapeau[drapeauDuPaysDe(proprios[m].d)] || "")).indexOf(c) >= 0;
       });
     }
     var ul = document.createElement("ul");
@@ -636,7 +647,7 @@
       var li = document.createElement("li");
       li.innerHTML = '<label><input type="checkbox"' + (caches[m] ? "" : " checked") + '>' +
         vignette(m, "ligne-hotel__logo") +
-        '<span class="choix-chaines__nom">' + drapeauImage(proprios[m].d) + echapper(nomDuProprio(m)) + '</span>' +
+        '<span class="choix-chaines__nom">' + drapeauImage(drapeauDuPaysDe(proprios[m].d)) + echapper(nomDuProprio(m)) + '</span>' +
         '<span class="choix-chaines__nb">' + nombreDe[m] + '</span></label>' +
         '<button type="button" class="choix-chaines__seule">' + echapper(t("raff_seulement")) + '</button>';
       li.setAttribute("data-m", m);
@@ -733,22 +744,15 @@
                  charger("data/frontieres.json").catch(function () { return null; })])
       .then(function (r) {
         r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
-        Object.keys(donnees.pays || {}).forEach(function (iso) {
-          if (!paysParIso[iso]) paysParIso[iso] = donnees.pays[iso];
-        });
-        Object.keys(paysParIso).forEach(function (iso) {
-          var d = paysParIso[iso].d || "";
-          paysParDrapeau[d] = iso;
-          /* Un territoire a deux drapeaux : le second est le sien. */
-          if (Array.from(d).length === 4) paysParDrapeau[Array.from(d).slice(2).join("")] = iso;
-        });
+        Object.keys(paysParIso).forEach(function (iso) { paysParDrapeau[paysParIso[iso].d] = iso; });
         geoFrontieres = r[3] || r[1];
         donnees.raffineries.forEach(function (x) {
           parId[x.id] = x;
+          TERRITOIRES.ranger(x, "iso", x.lon, x.lat);
           x.q.forEach(function (q) { nombreDe[q[0]] = (nombreDe[q[0]] || 0) + 1; });
           /* Ce que la barre de recherche regarde : nom, pays, propriétaires. */
           var p = paysParIso[x.iso] || {};
-          x.cherche = sansAccents([].concat(x.n.fr || x.n, x.n.en || "", p.fr, p.en, x.q.map(function (q) {
+          x.cherche = sansAccents([].concat(x.n.fr || x.n, x.n.en || "", p.fr, p.en, TERRITOIRES.noms(x.terr), x.q.map(function (q) {
             var o = proprios[q[0]];
             return [o].concat((o.p || []).map(function (y) { return { n: y[1] }; }))
               .map(function (y) { return dansLaLangue(y.n); }).join(" ");

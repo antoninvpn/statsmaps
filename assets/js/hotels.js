@@ -292,6 +292,8 @@
     return p[langue] || p.en || iso;
   }
 
+  /* Aruba, Porto Rico… : rangés dans leur pays (voir territoires.js). */
+  var TERRITOIRES = window.StatsMapsTerritoires;
   function drapeauDuPays(iso) {
     return window.StatsMapsDrapeau ? window.StatsMapsDrapeau((paysParIso[iso] || {}).d) : "";
   }
@@ -653,7 +655,7 @@
           '" alt="' + echapper(h.l ? h.n : CHAINES[h.m].nom) + '">' +
         '<div><div class="bulle-hotel__nom">' + echapper(h.n) + '</div>' +
         '<div class="bulle-hotel__lieu"><span class="drapeau" aria-hidden="true">' +
-          drapeauDuPays(h.iso) + '</span> ' + echapper(lieu) + '</div></div>' +
+          drapeauDuPays(h.iso) + drapeauImage(TERRITOIRES.drapeau(h.terr)) + '</span> ' + echapper(lieu) + '</div></div>' +
       '</div>' +
       /* La chaîne, suisse (siège à Baar), et son propriétaire entre
          parenthèses, comme Booking Holdings plus bas (Antonin, 17/12/2026). */
@@ -952,7 +954,7 @@
       if (!montre(h)) return false;
       if (!cherche) return true;
       return sansAccents([h.n, villeDe(h), h.v && h.v.en, nomDuPays(h.iso),
-                          (paysParIso[h.iso] || {}).en].join(" ")).indexOf(cherche) >= 0;
+                          (paysParIso[h.iso] || {}).en, TERRITOIRES.noms(h.terr)].join(" ")).indexOf(cherche) >= 0;
     });
 
     /* Par pays (dans l'ordre alphabétique de la langue), puis par nom. */
@@ -1036,11 +1038,11 @@
                  chargerLogo("aman"), chargerLogo("janu"), chargerLogo("belmond"), chargerLogo("ritz"), chargerLogo("taj"), chargerLogo("raffles"), chargerLogo("clubmed"), chargerLogo("fourseasons"), chargerLogo("dorchester"), chargerLogo("imperial"), chargerLogo("intercontinental"), chargerLogo("luxurycollection"), chargerLogo("sixsenses"), chargerLogo("rosewood"), chargerLogo("shangrila"), chargerLogo("waldorf"), chargerLogo("mandarin"), chargerLogo("corinthia"), chargerLogo("oetker"), chargerLogo("chevalblanc"), chargerLogo("langham"), chargerLogo("peninsula"), chargerLogo("bvlgari"), chargerLogo("fairmont"), chargerLogo("airelles"), chargerLogo("redcarnation"), chargerLogo("regent"), chargerLogo("parkhyatt"), chargerLogo("stregis"), chargerLogo("barriere"), chargerLogo("jwmarriott"), chargerLogo("kempinski"), chargerLogo("kimpton"), chargerLogo("w"), chargerLogo("conrad"), chargerLogo("dan"), chargerLogo("curio"), chargerLogo("holidayinn"), chargerLogo("banyantree"), chargerLogo("oberoi"), chargerLogo("roccoforte"), chargerLogo("bbhotels"), chargerLogo("holidayinnexpress"), chargerLogo("maybourne"), chargerLogo("thepig"), chargerLogo("exclusive"), chargerLogo("iconic"), chargerLogo("autograph"), chargerLogo("sofitel"), chargerLogo("holidayinnclub"), chargerLogo("grandhyatt"), chargerLogo("ibisstyles"), chargerLogo("ibisbudget"), chargerLogo("ibis"), chargerLogo("lemeridien"), chargerLogo("westin"), chargerLogo("hastings"), chargerLogo("wandareign"), chargerLogo("jumeirah"), chargerLogo("hotelf1"), chargerLogo("nihi"), chargerLogo("hilton"), chargerLogo("canopy"), chargerLogo("hyattregency"), chargerLogo("bdhotels"), chargerLogo("bowery"), chargerLogo("ludlow"), chargerLogo("marlton"), chargerLogo("chelsea"), chargerLogo("maritime"), chargerLogo("mercer"), chargerLogo("greenwich"), chargerLogo("pod"), chargerLogo("jkhotels"), chargerLogo("sunsettower"), chargerLogo("hotel850"), chargerLogo("nobu"), chargerLogo("doubletree"), chargerLogo("mamashelter"), chargerLogo("hoxton"), chargerLogo("signiel"), chargerLogo("grandlotte"), chargerLogo("lottehotel"), chargerLogo("artvillas"), chargerLogo("l7"), chargerLogo("lottecity"), chargerLogo("lotteresort"), chargerLogo("breev"), chargerLogo("scandic"), chargerLogo("estelle"), chargerLogo("eurohostel"), chargerLogo("ritzparis"), chargerLogo("ritzlondon"), chargerLogo("summerpalace"), chargerLogo("shebara"), chargerLogo("desertrock")])
       .then(function (r) {
         donnees = r[0];
-        donnees.hotels.forEach(function (h) { hotelParId[h.id] = h; });
-        r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
-        Object.keys(donnees.pays || {}).forEach(function (iso) {
-          if (!paysParIso[iso]) paysParIso[iso] = donnees.pays[iso];
+        donnees.hotels.forEach(function (h) {
+          hotelParId[h.id] = h;
+          TERRITOIRES.ranger(h, "iso", h.lon, h.lat);
         });
+        r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
         geoFrontieres = r[3] || r[1];
 
         panneau.retour.hidden = true;

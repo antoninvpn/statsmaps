@@ -1272,7 +1272,8 @@
   function dessinerFicheVille(v) {
     panneau.titre.textContent = nomTraduit(v.n);
     panneau.soustitre.innerHTML =
-      '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(v.iso) + "</span> " +
+      '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(v.iso) +
+      window.StatsMapsDrapeau(window.StatsMapsTerritoires.drapeau(v.terr)) + "</span> " +
       echapper(nomDuPays(v.iso));
     panneau.recherche.hidden = true;
     panneau.onglets.hidden = true;
@@ -1641,7 +1642,11 @@
                  charger("data/frontieres.json").catch(function () { return null; })])
       .then(function (r) {
         monde = r[0];
-        r[0].villes.forEach(function (v) { villeParSlug[v.s] = v; });
+        r[0].villes.forEach(function (v) {
+          villeParSlug[v.s] = v;
+          /* San Juan, Hong Kong, Macao : rangés dans leur pays. */
+          window.StatsMapsTerritoires.ranger(v, "iso", v.lon, v.lat);
+        });
         r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
 
         panneau.titre.textContent = panneau.titreDeLaPage;

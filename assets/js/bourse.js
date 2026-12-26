@@ -768,7 +768,8 @@
   function dessinerFiche(e) {
     panneau.titre.textContent = e.n;
     panneau.soustitre.innerHTML = e.i
-      ? '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(e.i) + "</span> " +
+      ? '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(e.i) +
+        window.StatsMapsDrapeau(window.StatsMapsTerritoires.drapeau(e.terr)) + "</span> " +
         echapper(nomDuPays(e.i))
       : "";
     panneau.retour.hidden = false;
@@ -924,7 +925,11 @@
         } else {
           donnees.entreprises.forEach(function (e) { if (e.ne) e.na = e.ne; });
         }
-        donnees.entreprises.forEach(function (e) { parQid[e.q] = e; });
+        donnees.entreprises.forEach(function (e) {
+          parQid[e.q] = e;
+          /* Porto Rico, Jersey, Hong Kong… : rangés dans leur pays. */
+          window.StatsMapsTerritoires.ranger(e, "i", e.x, e.y);
+        });
         r[1].features.forEach(function (f) { paysParIso[f.properties.iso] = f.properties; });
         compterParPays();
 

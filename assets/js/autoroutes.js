@@ -555,7 +555,7 @@
         carte.queryRenderedFeatures(e.point, { layers: ["detail-clic"] }).length;
       var pays = carte.queryRenderedFeatures(e.point, { layers: ["pays-clic"] });
       carte.getCanvas().style.cursor =
-        dessus || (pays.length && chiffresParIso[pays[0].properties.iso]) ? "pointer" : "";
+        dessus || (pays.length && chiffresParIso[TERRITOIRES.pays(pays[0].properties.iso)]) ? "pointer" : "";
     });
     carte.on("click", function (e) {
       if (carte.getZoom() >= ZOOM_CLIC) {
@@ -568,17 +568,21 @@
       if (bulle) { bulle.remove(); bulle = null; }
       var pays = carte.queryRenderedFeatures(e.point, { layers: ["pays-clic"] });
       var iso = pays.length && pays[0].properties.iso;
-      iso = RATTACHES[iso] || iso;
+      /* Hong Kong, Porto Rico, Martinique… : la fiche du pays, avec aussi le
+         drapeau du territoire où l'on a cliqué (voir territoires.js). */
+      var ici = e.lngLat.wrap();
+      var terr = TERRITOIRES.trouver(iso, ici.lng, ici.lat);
+      iso = TERRITOIRES.pays(iso);
       if (iso && chiffresParIso[iso]) {
-        if (iso !== paysChoisi) ouvrirPays(iso, false);
+        if (iso !== paysChoisi || terr !== terrChoisi) ouvrirPays(iso, false, terr);
       } else if (paysChoisi) {
         fermerPays();
       }
     });
   }
 
-  /* Hong Kong et Macao comptent avec la Chine (comme pour les métros). */
-  var RATTACHES = { HKG: "CHN", MAC: "CHN" };
+  var TERRITOIRES = window.StatsMapsTerritoires;
+  var terrChoisi = "";   /* le territoire où l'on a cliqué, ou rien */
 
   /* La petite bulle d'une autoroute : son numéro et son état. */
   function ouvrirBulle(p, ou) {
@@ -690,10 +694,11 @@
 
   /* --- 6. La fiche d'un pays ----------------------------------------------- */
 
-  function ouvrirPays(iso, voler) {
+  function ouvrirPays(iso, voler, terr) {
     var p = chiffresParIso[iso];
     if (!p) return;
     paysChoisi = iso;
+    terrChoisi = terr || "";
     if (voler) volerVersPays(iso);
     dessinerFichePays(p);
     var boite = document.getElementById("panneau");
@@ -722,7 +727,8 @@
   function dessinerFichePays(p) {
     panneau.titre.textContent = nomDuPays(p.iso);
     panneau.soustitre.innerHTML =
-      '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(p.iso) + "</span>";
+      '<span class="drapeau" aria-hidden="true">' + drapeauDuPays(p.iso) +
+      window.StatsMapsDrapeau(TERRITOIRES.drapeau(terrChoisi)) + "</span>";
     panneau.recherche.hidden = true;
     panneau.onglets.hidden = true;
     panneau.retour.hidden = false;

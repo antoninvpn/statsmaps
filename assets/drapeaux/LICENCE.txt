@@ -34,3 +34,6 @@ gf.svg (Guyane) et gp.svg (Guadeloupe) : même origine, domaine public :
 bl.svg (Saint-Barthélemy) : « Flag of Saint Barthélemy (local).svg », Wikimedia
 Commons, armoiries dessinées par Manassas, licence CC BY 2.5
 (https://creativecommons.org/licenses/by/2.5), ramené au format 4:3.
+mf.svg (Saint-Martin, partie française) : « Flag of the Collectivity of Saint
+Martin (proposed).svg », Wikimedia Commons, domaine public (dessin de Juliyancka,
+gagnante du concours de 2026), ramené au format 4:3.
