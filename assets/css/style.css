@@ -2157,6 +2157,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-resto__horaires { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
 .bulle-resto__horaires th { padding: 1px 14px 1px 0; font-weight: 400; text-align: start; color: var(--texte-doux); }
 .bulle-resto__horaires td { padding: 1px 0; }
+.classement .est-repliable { cursor: pointer; }
 .bulle-resto__note { margin-top: 2px; font-size: 11px; color: var(--texte-doux); }
 /* La case « Chaînes » (à la place des onglets de marques, 17/12/2026). */
 .choix-chaines { margin: 9px 0 0; padding: 3px; background: var(--fond-doux); border-radius: 9px; }

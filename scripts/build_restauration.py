@@ -25,6 +25,12 @@ Un restaurant :
            lundi = 0, dimanche = 6
   url      sa page officielle      opentable sa page de réservation, s'il y en a une
 
+CAS PARTICULIER : McDONALD'S (39 000 restaurants)
+  Trop nombreux pour ce fichier : ses points et ses fiches sont écrits par
+  scripts/build_mcdonalds.py dans data/restauration/mcdonalds.json et
+  data/restauration/mcdonalds/. Ici, sa ligne dans CHAINES a « points » (le
+  fichier que la carte doit lire) à la place de « fichier ».
+
 SOURCES DE THE IVY (relevé du 26/12/2026)
   Liste, adresses, téléphones et horaires : ivycollection.com, page par page.
   Positions : OpenStreetMap (celles du site sont parfois fausses).
@@ -57,6 +63,10 @@ CHAINES = [
     {"id": "theivyasia", "n": "The Ivy Asia", "d": "🇬🇧", "cuisine": "asiatique",
      "proprio": GROUPE_IVY,
      "fichier": "restauration-the-ivy-asia.json"},
+    # De loin, un point de la couleur de la chaîne ; de près, son logo.
+    {"id": "mcdonalds", "n": "McDonald’s", "d": "🇺🇸", "cuisine": "burgers",
+     "proprio": [["🇺🇸", "McDonald’s Corporation"]],
+     "points": "mcdonalds", "couleur": "#FFC20E", "sansReservation": True},
 ]
 
 
@@ -66,6 +76,10 @@ def main():
         logo = os.path.join(DOSSIER, "logos", c["id"] + ".svg")
         if not os.path.exists(logo):
             raise SystemExit("ERREUR : il manque le logo %s" % logo)
+        if "points" in c:
+            chaines.append(c)
+            print("%s : voir build_mcdonalds.py" % c["n"])
+            continue
         with open(os.path.join(ICI, c["fichier"]), encoding="utf-8") as f:
             liste = json.load(f)
         for r in liste:

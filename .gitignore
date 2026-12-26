@@ -25,3 +25,6 @@ scripts/.cle-openfigi
 # (build_dirigeants_regions.py lit build_dirigeants.py). Le robot l'avait
 # publié par erreur le 13 décembre 2026.
 __pycache__/
+
+# Ce que build_mcdonalds.py a téléchargé (OpenStreetMap, All The Places…).
+scripts/.cache-mcdonalds/

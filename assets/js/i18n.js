@@ -239,6 +239,11 @@ window.StatsMapsTextes = {
     restos_compteur_un: "{n} restaurant",
     restos_cuisine_britannique: "Britannique",
     restos_cuisine_asiatique: "Asiatique",
+    restos_cuisine_burgers: "Burgers",
+    restos_site_seul: "Site officiel",
+    restos_jour_et_nuit: "24 h sur 24",
+    restos_position_seule: "Adresse et horaires non publiés pour ce restaurant.",
+    restos_encore: "Et {n} autres : tape une ville dans la recherche.",
 
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
     vols_titre: "Lignes aériennes",
@@ -573,6 +578,11 @@ window.StatsMapsTextes = {
     restos_compteur_un: "{n} restaurant",
     restos_cuisine_britannique: "British",
     restos_cuisine_asiatique: "Asian",
+    restos_cuisine_burgers: "Burgers",
+    restos_site_seul: "Official website",
+    restos_jour_et_nuit: "24 hours",
+    restos_position_seule: "Address and opening hours not published for this restaurant.",
+    restos_encore: "And {n} more: type a city in the search box.",
 
     /* --- Airline routes map ----------------------------------------------- */
     vols_titre: "Airline routes",

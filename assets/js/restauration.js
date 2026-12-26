@@ -8,6 +8,11 @@
    Un clic ouvre une bulle : adresse, chaîne et propriétaire, cuisine,
    horaires, téléphone, site officiel et réservation.
 
+   Les très grandes chaînes (McDonald's, 39 000 restaurants) ont leur propre
+   fichier de points, et leurs fiches arrivent au clic, par paquets : voir
+   scripts/build_mcdonalds.py. De loin, elles sont en points de couleur ; le
+   logo apparaît en s'approchant.
+
    Même présentation que les cartes des marques et des hôtels. Tout ce qui
    concerne une chaîne ou un restaurant est dans le fichier de données : pour
    en ajouter, rien à changer ici.
@@ -27,6 +32,9 @@
   /* --- 1. Réglages et petits outils ---------------------------------------- */
 
   var HAUTEUR_TUILE = 72;      /* en pixels d'écran Retina : 36 à l'affichage */
+  var ZOOM_LOGOS = 10;         /* grandes chaînes : des points avant, le logo après */
+  var LONGUE_LISTE = 400;      /* au-delà, les pays de la liste sont repliés */
+  var LIGNES_PAR_PAYS = 200;   /* et un pays déplié montre au plus tant de lignes */
   var ZOOM_RESTAURANT = 15;    /* le zoom auquel on arrive sur un restaurant */
 
   var corps = document.body;
@@ -273,6 +281,26 @@
      Ivy Asia le sont souvent) sont rangés l'un au-dessus de l'autre, sinon un
      seul se verrait. */
   var decalages = {};
+  /* Les voisins possibles d'un restaurant : ceux des cases d'à côté (un
+     millième de degré, 110 m), et pas les 39 000. */
+  function rangerParCase(liste) {
+    var cases = {};
+    liste.forEach(function (r) {
+      var cle = Math.floor(r.lon * 1000) + "/" + Math.floor(r.lat * 1000);
+      (cases[cle] = cases[cle] || []).push(r);
+    });
+    return function (r) {
+      var x = Math.floor(r.lon * 1000), y = Math.floor(r.lat * 1000), autour = [];
+      for (var i = x - 2; i <= x + 2; i++) {
+        for (var j = y - 1; j <= y + 1; j++) {
+          var ici = cases[i + "/" + j];
+          if (ici) autour = autour.concat(ici);
+        }
+      }
+      return autour.sort(function (a, b) { return a.rang - b.rang; });
+    };
+  }
+
   function memeBatiment(a, b) {
     var dx = (a.lon - b.lon) * Math.cos(a.lat * Math.PI / 180), dy = a.lat - b.lat;
     return Math.sqrt(dx * dx + dy * dy) * 111000 < 40;   /* mètres */
@@ -281,8 +309,9 @@
   function calculerDecalages() {
     decalages = {};
     var visibles = restaurants.filter(montre);
+    var autour = rangerParCase(visibles);
     visibles.forEach(function (r) {
-      var voisins = visibles.filter(function (v) { return memeBatiment(r, v); });
+      var voisins = autour(r).filter(function (v) { return memeBatiment(r, v); });
       if (voisins.length < 2) return;
       decalages[r.id] = (voisins.indexOf(r) - (voisins.length - 1) / 2) * 37;
     });
@@ -293,7 +322,8 @@
     return {
       type: "FeatureCollection",
       features: restaurants.filter(montre).map(function (r) {
-        return { type: "Feature", properties: { id: r.id, c: r.c, o: [0, decalages[r.id] || 0] },
+        return { type: "Feature", properties: { id: r.id, c: r.c, g: chaineDe(r).points ? 1 : 0,
+                                               o: [0, decalages[r.id] || 0] },
                  geometry: { type: "Point", coordinates: [r.lon, r.lat] } };
       }),
     };
@@ -318,8 +348,33 @@
       });
     }
     carte.addSource("restaurants", { type: "geojson", data: restaurantsGeoJSON() });
+    /* Les grandes chaînes vues de loin : un point par restaurant. */
+    var couleurs = ["match", ["get", "c"]];
+    chaines.forEach(function (c) { if (c.couleur) couleurs.push(c.id, c.couleur); });
+    couleurs.push("#ffffff");
+    carte.addLayer({
+      id: "restaurants-points", type: "circle", source: "restaurants", maxzoom: ZOOM_LOGOS,
+      filter: ["==", ["get", "g"], 1],
+      paint: {
+        "circle-color": couleurs.length > 3 ? couleurs : "#ffffff",
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 1.3, 4, 2.2, 7, 4, 10, 7],
+        "circle-stroke-color": "#3a2a00",
+        "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 1, 0.15, 4, 0.5, 8, 1],
+      },
+    });
+    carte.addLayer({
+      id: "restaurants-grandes", type: "symbol", source: "restaurants", minzoom: ZOOM_LOGOS,
+      filter: ["==", ["get", "g"], 1],
+      layout: {
+        "icon-image": ["concat", "chaine-", ["get", "c"]],
+        "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.65, 14, 1],
+        "icon-offset": ["array", "number", 2, ["get", "o"]],
+        "icon-allow-overlap": true,
+      },
+    });
     carte.addLayer({
       id: "restaurants", type: "symbol", source: "restaurants",
+      filter: ["==", ["get", "g"], 0],
       layout: {
         "icon-image": ["concat", "chaine-", ["get", "c"]],
         "icon-size": ["interpolate", ["linear"], ["zoom"]].concat(
@@ -329,7 +384,7 @@
       },
     });
     if (window.StatsMapsFrontieres && fondActuel && geoFrontieres) {
-      window.StatsMapsFrontieres.poser(carte, "restaurants");
+      window.StatsMapsFrontieres.poser(carte, "restaurants-points");
     }
   }
 
@@ -340,8 +395,10 @@
     if (choisi && !montre(restaurantParId[choisi]) && bulle) bulle.remove();
   }
 
-  /* Au départ, la carte montre la région où il y a le plus de restaurants. */
+  /* Au départ, le monde s'il y a une chaîne mondiale ; sinon la région où il
+     y a le plus de restaurants. */
   function cadre() {
+    if (chaines.some(function (c) { return c.points; })) return [[-125, -42], [155, 64]];
     var ici = [];
     restaurants.forEach(function (centre) {
       var autour = restaurants.filter(function (r) {
@@ -380,7 +437,9 @@
       compact: true,
       customAttribution:
         '<a href="https://www.naturalearthdata.com/">Natural Earth</a> · ' +
-        '<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+        '<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
+        '<a href="https://www.alltheplaces.xyz/">All The Places</a> · ' +
+        '<a href="https://www.geonames.org/">GeoNames</a>',
     }), "bottom-right");
 
     carte.on("error", function (e) {
@@ -398,10 +457,27 @@
       ajouterCouches();
     });
 
-    carte.on("mouseenter", "restaurants", function () { carte.getCanvas().style.cursor = "pointer"; });
-    carte.on("mouseleave", "restaurants", function () { carte.getCanvas().style.cursor = ""; });
-    carte.on("click", "restaurants", function (e) {
-      var f = e.features && e.features[0];
+    var COUCHES = ["restaurants", "restaurants-grandes", "restaurants-points"];
+    COUCHES.forEach(function (couche) {
+      carte.on("mouseenter", couche, function () { carte.getCanvas().style.cursor = "pointer"; });
+      carte.on("mouseleave", couche, function () { carte.getCanvas().style.cursor = ""; });
+    });
+    /* Un seul écouteur pour les trois couches : celle du dessus l'emporte. */
+    carte.on("click", function (e) {
+      var couches = COUCHES.filter(function (c) { return carte.getLayer(c); });
+      if (!couches.length) return;
+      var f = carte.queryRenderedFeatures(e.point, { layers: couches })[0];
+      if (!f) {
+        /* De loin, les points sont minuscules : on prend le plus proche du
+           clic, à 9 pixels au plus. */
+        var x = e.point.x, y = e.point.y, dmin = Infinity;
+        carte.queryRenderedFeatures([[x - 9, y - 9], [x + 9, y + 9]], { layers: couches })
+          .forEach(function (g) {
+            var p = carte.project(g.geometry.coordinates);
+            var d = Math.pow(p.x - x, 2) + Math.pow(p.y - y, 2);
+            if (d < dmin) { dmin = d; f = g; }
+          });
+      }
       if (f) ouvrirRestaurant(f.properties.id, false);
     });
     carte.on("zoom", placerLaBulle);
@@ -446,7 +522,8 @@
       '<table class="bulle-resto__horaires">' + r.h.map(function (x) {
         var jours = nomDuJour(x[0]) + (x[1] !== x[0] ? " – " + nomDuJour(x[1]) : "");
         return '<tr><th scope="row">' + echapper(jours) + '</th><td>' +
-          echapper(x[2] + " – " + x[3]) + '</td></tr>';
+          echapper(x[2] === "00:00" && x[3] === "24:00" ? t("restos_jour_et_nuit")
+                                                        : x[2] + " – " + x[3]) + '</td></tr>';
       }).join("") + '</table>' +
       '<div class="bulle-resto__note">' + echapper(t("restos_horaires_note")) + '</div>';
   }
@@ -463,12 +540,14 @@
       ligneDeBulle("restos_chaine", drapeau(c.d) + echapper(c.n) +
         ' <span class="bulle-hotel__groupe">(' + proprietaires(c) + ')</span>') +
       ligneDeBulle("restos_cuisine", echapper(t("restos_cuisine_" + c.cuisine))) +
-      ligneDeBulle("restos_adresse", echapper(r.adresse)) +
+      (r.adresse ? ligneDeBulle("restos_adresse", '<span dir="auto">' + echapper(r.adresse) + '</span>') : "") +
       (r.tel ? ligneDeBulle("restos_tel", '<a href="tel:' + echapper(r.tel.replace(/\s/g, "")) + '">' +
         echapper(r.tel) + '</a>') : "") +
       horaires(r) +
-      '<a class="bulle-hotel__officiel bulle-marque__officiel" href="' + echapper(r.url) +
-        '" target="_blank" rel="noopener">' + echapper(t("restos_site_officiel")) + ' ↗</a>' +
+      (r.lot && r.complet && !r.adresse && !r.h ? '<div class="bulle-resto__note">' +
+        echapper(t("restos_position_seule")) + '</div>' : "") +
+      (!r.url ? "" : '<a class="bulle-hotel__officiel bulle-marque__officiel" href="' + echapper(r.url) +
+        '" target="_blank" rel="noopener">' + echapper(t(c.sansReservation ? "restos_site_seul" : "restos_site_officiel")) + ' ↗</a>') +
       /* OpenTable appartient à Booking Holdings, comme Booking.com et Agoda. */
       (r.opentable ? '<div class="bulle-hotel__titre">' + echapper(t("restos_reserver_sur")) + '</div>' +
         '<div class="bulle-hotel__sites"><a href="' + echapper(r.opentable) +
@@ -500,6 +579,40 @@
     if (dx || dy) carte.panBy([dx, dy], { duration: 300 });
   }
 
+  /* La fiche d'un restaurant d'une grande chaîne : lue au premier clic, avec
+     celles de son paquet. */
+  var paquets = {};
+  function completer(r) {
+    if (!r.lot || r.complet) return Promise.resolve(r);
+    if (!paquets[r.lot]) {
+      paquets[r.lot] = charger("data/restauration/" + r.lot + ".json");
+      paquets[r.lot].catch(function () { delete paquets[r.lot]; });
+    }
+    return paquets[r.lot].then(function (fiches) {
+      var f = fiches[r.place];
+      r.adresse = f[0]; r.tel = f[1]; r.h = f[2]; r.url = f[3]; r.complet = true;
+      return r;
+    });
+  }
+
+  /* Les points d'une grande chaîne (fichier de build_mcdonalds.py) deviennent
+     des restaurants comme les autres. */
+  function ajouterGrandeChaine(c, d) {
+    Object.keys(d.pays).forEach(function (iso) {
+      if (!paysParIso[iso]) paysParIso[iso] = d.pays[iso];
+    });
+    var villes = d.villes.map(function (v) {
+      return typeof v === "string" ? { fr: v, en: v } : { fr: v[0], en: v[1] };
+    });
+    Object.keys(d.points).forEach(function (iso) {
+      d.points[iso].forEach(function (p, i) {
+        restaurants.push({ id: c.id + "-" + iso + "-" + i, c: c.id, n: c.n, iso: iso,
+          lon: p[0], lat: p[1], v: villes[p[2]], rue: p[3],
+          lot: c.points + "/" + iso + "-" + Math.floor(i / d.paquet), place: i % d.paquet });
+      });
+    });
+  }
+
   function ouvrirRestaurant(id, voler) {
     var r = restaurantParId[id];
     if (!r || !carte) return;
@@ -510,6 +623,13 @@
       .setHTML(contenuDeLaBulle(r))
       .addTo(carte);
     placerLaBulle();
+    if (r.lot && !r.complet) {
+      completer(r).then(function () {
+        if (choisi !== id || !bulle) return;
+        bulle.setHTML(contenuDeLaBulle(r));
+        if (!voler) montrerTouteLaBulle();
+      }).catch(function (e) { console.error("[StatsMaps] fiche :", e); });
+    }
     bulle.on("close", function () {
       if (choisi === id) { choisi = null; dessinerListe(); }
     });
@@ -536,6 +656,9 @@
     source: document.getElementById("source"),
     retour: document.getElementById("retour"),
   };
+
+  /* Bien plus rapide que localeCompare sur des milliers de lignes. */
+  var comparer = new Intl.Collator(langue).compare;
 
   /* Les types de cuisine présents sur la carte, dans l'ordre du fichier. */
   function cuisines() {
@@ -605,7 +728,7 @@
         ul.appendChild(ligneDeCase(!cuisinesCachees[c],
           '<span class="choix-chaines__nom">' + echapper(t("restos_cuisine_" + c)) + '</span>' +
           '<span class="choix-chaines__nb">' +
-            nombre(function (r) { return chaineDe(r).cuisine === c; }) + '</span>',
+            nombre(function (r) { return chaineDe(r).cuisine === c; }).toLocaleString(langue) + '</span>',
           function (oui) { cuisinesCachees[c] = !oui; }));
       });
       o.appendChild(ul);
@@ -631,7 +754,7 @@
           '<img class="ligne-hotel__logo" src="' + fichierDuLogo(c) + '" alt="">' +
           '<span class="choix-chaines__nom">' + drapeau(c.d) + echapper(c.n) + '</span>' +
           '<span class="choix-chaines__nb">' +
-            nombre(function (r) { return r.c === c.id; }) + '</span>',
+            nombre(function (r) { return r.c === c.id; }).toLocaleString(langue) + '</span>',
           function (oui) { chainesCachees[c.id] = !oui; });
         if (cuisinesCachees[c.cuisine]) li.className = "est-hors-categorie";
         var seule = document.createElement("button");
@@ -650,11 +773,18 @@
 
   /* Tout ce que la recherche regarde : nom, chaîne, propriétaires, adresse… */
   function motsDe(r) {
+    if (!r.mots) r.mots = ecrireMots(r);
+    return r.mots;
+  }
+
+  function ecrireMots(r) {
     var c = chaineDe(r), p = paysParIso[r.iso] || {};
     return sansAccents([r.n, c.n, c.proprio.map(function (x) { return traduit(x[1]); }).join(" "),
-      t("restos_cuisine_" + c.cuisine), traduit(r.v), r.v.en, r.adresse,
+      t("restos_cuisine_" + c.cuisine), traduit(r.v), r.v.en, r.rue || r.adresse,
       nomDuPays(r.iso), p.en].join(" "));
   }
+
+  var paysOuverts = {};        /* les pays dépliés d'une longue liste */
 
   function dessinerListe() {
     var cherche = sansAccents(panneau.recherche.value.trim());
@@ -665,6 +795,7 @@
     var parPays = {};
     liste.forEach(function (r) { (parPays[r.iso] = parPays[r.iso] || []).push(r); });
 
+    var longue = liste.length > LONGUE_LISTE;
     panneau.liste.innerHTML = "";
     if (!liste.length) {
       var vide = document.createElement("li");
@@ -680,16 +811,38 @@
       li.innerHTML = '<span class="drapeau" aria-hidden="true">' +
         drapeau((paysParIso[iso] || {}).d) + '</span>' +
         '<span class="nom">' + echapper(nomDuPays(iso)) + '</span>' +
-        '<span class="valeur">' + parPays[iso].length + '</span>';
+        '<span class="valeur">' + parPays[iso].length.toLocaleString(langue) +
+          (longue ? (paysOuverts[iso] ? " ▴" : " ▾") : "") + '</span>';
       panneau.liste.appendChild(li);
+      if (longue) {
+        li.className += " est-repliable";
+        li.setAttribute("role", "button");
+        li.setAttribute("tabindex", "0");
+        li.setAttribute("aria-expanded", paysOuverts[iso] ? "true" : "false");
+        var basculer = function () { paysOuverts[iso] = !paysOuverts[iso]; dessinerListe(); };
+        li.addEventListener("click", basculer);
+        li.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); basculer(); }
+        });
+        if (!paysOuverts[iso]) return;
+      }
+      var reste = longue ? parPays[iso].length - LIGNES_PAR_PAYS : 0;
       parPays[iso].sort(function (a, b) {
-        return traduit(a.v).localeCompare(traduit(b.v), langue) || a.n.localeCompare(b.n, langue);
-      }).forEach(function (r) { panneau.liste.appendChild(ligneRestaurant(r)); });
+        return comparer(traduit(a.v), traduit(b.v)) || comparer(a.n, b.n) ||
+          comparer(a.rue || "", b.rue || "");
+      }).slice(0, longue ? LIGNES_PAR_PAYS : undefined)
+        .forEach(function (r) { panneau.liste.appendChild(ligneRestaurant(r)); });
+      if (reste > 0) {
+        var encore = document.createElement("li");
+        encore.className = "classement__vide";
+        encore.textContent = t("restos_encore").replace("{n}", reste.toLocaleString(langue));
+        panneau.liste.appendChild(encore);
+      }
     });
 
     var n = nombre(montre);
     panneau.soustitre.textContent =
-      t(n > 1 ? "restos_compteur" : "restos_compteur_un").replace("{n}", n);
+      t(n > 1 ? "restos_compteur" : "restos_compteur_un").replace("{n}", n.toLocaleString(langue));
   }
 
   function ligneRestaurant(r) {
@@ -697,7 +850,8 @@
     li.className = "classement__ville ligne-hotel" + (choisi === r.id ? " est-choisi" : "");
     li.innerHTML =
       '<img class="ligne-hotel__logo ligne-marque__logo" src="' + fichierDuLogo(chaineDe(r)) + '" alt="">' +
-      '<span class="nom">' + echapper(r.n) + '<small>' + echapper(traduit(r.v)) + '</small></span>';
+      '<span class="nom">' + echapper(r.n) + '<small dir="auto">' +
+        echapper(traduit(r.v) + (r.rue ? " · " + r.rue : "")) + '</small></span>';
     li.addEventListener("click", function () { ouvrirRestaurant(r.id, true); });
     return li;
   }
@@ -734,8 +888,13 @@
         chaines = d.chaines;
         restaurants = d.restaurants;
         chaines.forEach(function (c) { chaineParId[c.id] = c; });
-        restaurants.forEach(function (r) { restaurantParId[r.id] = r; });
-        return Promise.all(chaines.map(chargerLogo));
+        return Promise.all(chaines.map(chargerLogo).concat(
+          chaines.filter(function (c) { return c.points; }).map(function (c) {
+            return charger("data/restauration/" + c.points + ".json")
+              .then(function (points) { ajouterGrandeChaine(c, points); });
+          })));
+      }).then(function () {
+        restaurants.forEach(function (r, i) { r.rang = i; restaurantParId[r.id] = r; });
       }),
       charger("data/pays.json"),
       telechargerFond(),
