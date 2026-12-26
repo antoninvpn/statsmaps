@@ -243,6 +243,7 @@ window.StatsMapsTextes = {
     restos_site_seul: "Site officiel",
     restos_jour_et_nuit: "24 h sur 24",
     restos_position_seule: "Adresse et horaires non publiés pour ce restaurant.",
+    restos_approche: "Position approximative : se fier à l’adresse.",
     restos_encore: "Et {n} autres : tape une ville dans la recherche.",
 
     /* --- La carte des lignes aériennes (assets/js/lignes-aeriennes.js) ----- */
@@ -582,6 +583,7 @@ window.StatsMapsTextes = {
     restos_site_seul: "Official website",
     restos_jour_et_nuit: "24 hours",
     restos_position_seule: "Address and opening hours not published for this restaurant.",
+    restos_approche: "Approximate location: rely on the address.",
     restos_encore: "And {n} more: type a city in the search box.",
 
     /* --- Airline routes map ----------------------------------------------- */

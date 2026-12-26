@@ -10,16 +10,28 @@ SOURCES
   - OpenStreetMap (licence ODbL) : positions, et parfois adresse et horaires ;
   - All The Places (licence CC0) : relevé hebdomadaire des sites officiels de
     McDonald's (adresse, téléphone, horaires, page du restaurant) ;
-  - restaurants.mcdonalds.ua et mcdonalds.co.id : listes officielles de
-    l'Ukraine et de l'Indonésie ;
+  - sites officiels lus directement : Ukraine, Indonésie, Géorgie, Honduras,
+    Salvador, Nicaragua, Rép. dominicaine, Maurice ; et, recopiés à la main dans
+    restauration-mcdonalds-complements.json, Moldavie, Fidji,
+    Nouvelle-Calédonie ;
+  - anciens relevés d'All The Places (ANCIENS) pour les pays dont le relevé du
+    moment est vide ou incomplet (Afrique du Sud, Vietnam, Serbie…) ;
+  - Photon (moteur d'adresses libre, données OpenStreetMap) : position des
+    adresses d'Afrique du Sud et du Maroc, dont les listes officielles n'ont
+    pas de coordonnées. Résultat gardé dans restauration-mcdonalds-positions.json ;
+    ces points sont marqués « position approximative » ;
   - Wikipédia : la liste des pays et le nombre attendu dans chacun, qui sert
     à choisir la meilleure source pays par pays et à contrôler le résultat ;
   - GeoNames (CC BY 4.0) : le nom de la ville quand l'adresse n'en donne pas ;
   - Natural Earth : dans quel pays tombe chaque point.
 
-Les sites de McDonald's Chine, Inde, Afrique du Sud et Arabie saoudite
-refusent les relevés automatiques : on s'en tient à OpenStreetMap (et All The
-Places), donc ces pays sont incomplets.
+Vérifié le 26/12/2026, tous les liens de l'article Wikipédia : beaucoup de
+sites refusent les lectures automatiques (erreur 403 : Arabie saoudite, Koweït,
+Norvège, Pakistan, Roumanie, Paraguay, La Réunion, Azerbaïdjan…) ou les
+interdisent pour leur recherche de restaurants (Chine, Inde). On ne contourne
+pas : OpenStreetMap et All The Places seulement, ces pays restent incomplets.
+ATTENTION : mcdonaldsantilles.com (lien de Wikipédia) n'est plus à McDonald's,
+c'est un blog allemand. Ne pas l'utiliser.
 
 CE QUI EST LAISSÉ DE CÔTÉ : les pays quittés par McDonald's (Russie, Bélarus,
 Kazakhstan, Sri Lanka…), les kiosques à glaces d'Amérique latine et les coins
@@ -62,6 +74,12 @@ ATP = "https://alltheplaces-data.openaddresses.io/runs/%s/output/%s.geojson"
 ROBOTS_ATP = ["mcdonalds"] + ["mcdonalds_" + c for c in (
     "at be bg cy cz ee eg es fr gr gt hk il it jp kr latin_america lt lu lv ma mt my ph pl pt "
     "sk th tr us").split()]
+# Relevés plus anciens, pour les pays mal servis par les deux derniers.
+ANCIENS = [("mcdonalds", "2026-04-04-13-32-38"), ("mcdonalds_au", "2026-01-03-13-32-38"),
+           ("mcdonalds_nz", "2026-04-04-13-32-38"), ("mcdonalds_pt", "2026-10-31-13-32-34"),
+           ("mcdonalds_rs", "2026-07-04-13-32-25"), ("mcdonalds_si", "2026-07-04-13-32-25"),
+           ("mcdonalds_za", "2026-07-04-13-32-25"), ("mcdonalds_vn", "2026-12-19-13-33-01"),
+           ("mcdonalds_ma", "2026-12-19-13-33-01")]
 OVERPASS = "https://overpass-api.de/api/interpreter"
 NOMS = ["麦当劳", "McDonald's", "McDonald’s", "McDonalds", "Mc Donald's", "McDonald", "ماكدونالدز"]
 REQUETES = {
@@ -74,6 +92,12 @@ AUTRES = {
     "wiki.txt": "https://en.wikipedia.org/w/index.php?title=List_of_countries_with_McDonald%27s_restaurants&action=raw",
     "ukraine.html": "https://restaurants.mcdonalds.ua/",
     "indonesie.html": "https://www.mcdonalds.co.id/location",
+    "site-HND2.html": "https://www.mcdonalds.com.hn/restaurantes",
+    "site-SLV2.html": "https://www.mcdonalds.com.sv/restaurantes",
+    "site-NIC2.html": "https://www.mcdonalds.com.ni/restaurantes",
+    "site-DOM2.html": "https://www.mcdonaldsrd.com/",
+    "site-MUS.html": "https://www.mcdonalds.mu/our-location/",
+    "site-GEO.json": "https://mcdonalds.ge/api/locations?limit=100",
     "ne.json": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_map_units.geojson",
     "cities1000.zip": "https://download.geonames.org/export/dump/cities1000.zip",
 }
@@ -103,6 +127,31 @@ ISO_WIKI = {
 # Choix de villes d'Antonin, valables dans les deux langues.
 TOPONYMES = {"Kiev": "Kyiv", "Odessa": "Odesa", "Bombay": "Mumbai", "Madras": "Chennai",
              "Calcutta": "Kolkata", "Cochin": "Kochi", "Pusan": "Busan", "Canton": "Guangzhou"}
+# Les villes que les sources écrivent dans la langue du pays : (français, anglais).
+DEUX_LANGUES = {
+    "Beograd": ("Belgrade", "Belgrade"), "Wien": ("Vienne", "Vienna"), "München": ("Munich", "Munich"),
+    "Köln": ("Cologne", "Cologne"), "Nürnberg": ("Nuremberg", "Nuremberg"), "Hamburg": ("Hambourg", "Hamburg"),
+    "Hannover": ("Hanovre", "Hanover"), "Dresden": ("Dresde", "Dresden"), "Mainz": ("Mayence", "Mainz"),
+    "Aachen": ("Aix-la-Chapelle", "Aachen"), "Regensburg": ("Ratisbonne", "Regensburg"),
+    "Trier": ("Trèves", "Trier"), "Bremen": ("Brême", "Bremen"), "Braunschweig": ("Brunswick", "Brunswick"),
+    "Roma": ("Rome", "Rome"), "Milano": ("Milan", "Milan"), "Napoli": ("Naples", "Naples"),
+    "Torino": ("Turin", "Turin"), "Firenze": ("Florence", "Florence"), "Venezia": ("Venise", "Venice"),
+    "Genova": ("Gênes", "Genoa"), "Bologna": ("Bologne", "Bologna"), "Padova": ("Padoue", "Padua"),
+    "Verona": ("Vérone", "Verona"), "Palermo": ("Palerme", "Palermo"), "Mantova": ("Mantoue", "Mantua"),
+    "Siracusa": ("Syracuse", "Syracuse"), "Catania": ("Catane", "Catania"),
+    "Warszawa": ("Varsovie", "Warsaw"), "Kraków": ("Cracovie", "Kraków"), "Gdańsk": ("Gdansk", "Gdańsk"),
+    "Praha": ("Prague", "Prague"), "București": ("Bucarest", "Bucharest"), "Lisboa": ("Lisbonne", "Lisbon"),
+    "Sevilla": ("Séville", "Seville"), "Zaragoza": ("Saragosse", "Zaragoza"), "Barcelona": ("Barcelone", "Barcelona"),
+    "Valencia": ("Valence", "Valencia"), "Córdoba": ("Cordoue", "Córdoba"), "Granada": ("Grenade", "Granada"),
+    "København": ("Copenhague", "Copenhagen"), "Göteborg": ("Göteborg", "Gothenburg"),
+    "Bruxelles": ("Bruxelles", "Brussels"), "Antwerpen": ("Anvers", "Antwerp"), "Gent": ("Gand", "Ghent"),
+    "Brugge": ("Bruges", "Bruges"), "Den Haag": ("La Haye", "The Hague"), "Genève": ("Genève", "Geneva"),
+    "Zürich": ("Zurich", "Zurich"), "Luzern": ("Lucerne", "Lucerne"), "Basel": ("Bâle", "Basel"),
+    "Bern": ("Berne", "Bern"), "Helsinki": ("Helsinki", "Helsinki"), "Athina": ("Athènes", "Athens"),
+}
+# Ailleurs, ces noms sont ceux d'autres villes (Granada au Nicaragua…).
+PAYS_DEUX_LANGUES = {"SRB", "AUT", "DEU", "ITA", "POL", "CZE", "ROU", "PRT", "ESP", "DNK", "SWE",
+                     "BEL", "NLD", "CHE", "GRC", "FIN"}
 NUMERO_AVANT = {"USA", "CAN", "GBR", "IRL", "FRA", "AUS", "NZL", "ZAF", "IND", "PHL", "SGP", "MYS",
                 "HKG", "THA", "LUX", "MCO", "REU", "GLP", "MTQ", "GUF", "PRI", "GUM", "MAR", "EGY",
                 "PAK", "JEY", "IMN", "GIB", "MLT", "ISR", "NCL", "PYF", "MAF", "VIR"}
@@ -120,10 +169,11 @@ def telecharger(adresse, fichier, donnees=None):
     os.makedirs(os.path.dirname(chemin), exist_ok=True)
     if os.path.exists(chemin) and not ("--telecharger" in sys.argv and
                                        (fichier in REQUETES or fichier in
-                                        ("wiki.txt", "ukraine.html", "indonesie.html"))):
+                                        ("wiki.txt", "ukraine.html", "indonesie.html")
+                                        or fichier.startswith("site-"))):
         return
     print("Téléchargement :", fichier)
-    r = urllib.request.Request(adresse, donnees, {"User-Agent": "Mozilla/5.0 (compatible; StatsMaps-build)"})
+    r = urllib.request.Request(adresse, donnees, {"User-Agent": "Mozilla/5.0 (compatible; map-data-script)"})
     with urllib.request.urlopen(r, timeout=300) as f, open(chemin + ".tmp", "wb") as s:
         shutil.copyfileobj(f, s)
     os.replace(chemin + ".tmp", chemin)
@@ -138,6 +188,8 @@ def tout_telecharger():
     for dossier, releve in RELEVES:
         for r in ROBOTS_ATP:
             telecharger(ATP % (releve, r), dossier + "/" + r + ".geojson")
+    for r, releve in ANCIENS:
+        telecharger(ATP % (releve, r), "anciens/%s@%s.geojson" % (r, releve))
 
 
 def lire(fichier):
@@ -384,28 +436,137 @@ def features(chemin):
 
 
 def all_the_places(pays):
+    """Plusieurs relevés peuvent couvrir le même pays : on garde le plus
+    complet ; à 3 % près, le plus récent (l'ordre de la liste)."""
+    with open(os.path.join(ICI, "restauration-mcdonalds-positions.json"), encoding="utf-8") as f:
+        positions = json.load(f)
+    releves = [(r, d + "/" + r + ".geojson") for d, _ in RELEVES for r in ROBOTS_ATP]
+    releves += [(r, "anciens/%s@%s.geojson" % (r, d)) for r, d in ANCIENS]
+    meilleurs = {}
+    for r, fichier in releves:
+        par_pays = collections.defaultdict(list)
+        for x in features(fichier):
+            f = lire_atp(x, pays, positions)
+            if f:
+                par_pays[f["iso"]].append(f)
+        for iso, liste in par_pays.items():
+            if len(liste) > 1.03 * len(meilleurs.get(iso, ())):
+                meilleurs[iso] = liste
+    return [f for liste in meilleurs.values() for f in liste]
+
+
+def lire_atp(x, pays, positions):
+    t, g = x["properties"], x.get("geometry")
+    if t.get("amenity") == "cafe":
+        return None
+    approche = False
+    if g:
+        p = tuple(g["coordinates"][:2])
+    else:
+        p, precision = positions.get("%s|%s" % (t.get("addr:country"), t.get("addr:full", "")), (None, None))
+        if not p:
+            return None
+        p, approche = tuple(p), precision != "plus code"      # un « plus code » est exact
+    annonce = pays.iso2.get(t.get("addr:country"))
+    iso = pays.trouver(*p)
+    # Position absurde (en mer, dans un autre pays) : on l'écarte. Les
+    # territoires (Guadeloupe, Monaco…) priment sur le pays annoncé.
+    if iso is None or (annonce and iso != annonce and iso not in
+                       ("GLP", "MTQ", "GUF", "REU", "MCO", "LIE", "AND", "JEY", "IMN", "PRI", "GUM", "VIR", "MAF")):
+        return None
+    if iso in LATINS and KIOSQUE.search(t.get("name", "")):
+        return None
+    f = dict(fiche(t, iso), p=p, approche=approche)
+    if iso in LATINS and not f["rue"]:
+        f["rue"] = re.sub(r"\s*[-–]+\s*\w{2,4}\s*$|^\w{3}\s*[-–]\s*", "", propre(t.get("name"))).title()
+    if iso == "ZAF":                    # « McDonald's Jabulani Mall »
+        f["rue"] = re.sub(r"^McDonald.?s\s*", "", propre(t.get("name")))
+        f["adresse"] = re.sub(r", South Africa$", "", f["adresse"])
+    return f
+
+
+def officiel(iso, p, rue, adresse, tel, h, url, ville=""):
+    return {"iso": iso, "p": p, "ville": ville, "rue": propre(rue), "adresse": propre(adresse),
+            "tel": propre(tel), "h": h, "url": url}
+
+
+def nombre_abime(v):
+    """« 12134547249498200 » pour 12.134547249498200 (site du Nicaragua)."""
+    v = str(v).strip()
+    if "." not in v and len(v) > 6:
+        n = 3 if v.startswith("-") else 2
+        v = v[:n] + "." + v[n:]
+    return float(v)
+
+
+def amerique_centrale(iso, fichier, indicatif, url):
+    JOURS_ES = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
+    page = json.loads(html.unescape(re.search(r'data-page="([^"]+)"', lire(fichier)).group(1)))
     liste = []
-    for r in ROBOTS_ATP:
-        recent, avant = [features(d + "/" + r + ".geojson") for d, _ in RELEVES]
-        for x in recent if len(recent) >= 0.95 * len(avant) else avant:
-            t, g = x["properties"], x.get("geometry")
-            if t.get("amenity") == "cafe" or not g:
-                continue
-            p = tuple(g["coordinates"][:2])
-            annonce = pays.iso2.get(t.get("addr:country"))
-            iso = pays.trouver(*p)
-            # Position absurde (en mer, dans un autre pays) : on l'écarte. Les
-            # territoires (Guadeloupe, Monaco…) priment sur le pays annoncé.
-            if iso is None or (annonce and iso != annonce and iso not in
-                               ("GLP", "MTQ", "GUF", "REU", "MCO", "LIE", "AND", "JEY", "IMN", "PRI", "GUM", "VIR", "MAF")):
-                continue
-            if iso in LATINS and KIOSQUE.search(t.get("name", "")):
-                continue
-            f = dict(fiche(t, iso), p=p)
-            if iso in LATINS and not f["rue"]:
-                f["rue"] = re.sub(r"\s*[-–]+\s*\w{2,4}\s*$|^\w{3}\s*[-–]\s*", "", propre(t.get("name"))).title()
-            liste.append(f)
+    for r in page["props"]["restaurants"]:
+        semaine = [[] for _ in range(7)]
+        for bloc in r["horarios"]:
+            if bloc["name"] == "Restaurante":
+                for x in bloc["horarios"]:
+                    j = sans_accents(x["description"]).strip()
+                    if j in JOURS_ES and x["active"] and x["start_time"] and x["end_time"]:
+                        semaine[JOURS_ES.index(j)] = [(x["start_time"][:5], x["end_time"][:5])]
+        nom = re.sub(r"^McDonald.?s\s*", "", r["name"])
+        liste.append(officiel(iso, (nombre_abime(r["longitude"]), nombre_abime(r["latitude"])), nom,
+                              r["address"], "%s %s" % (indicatif, r["phone"]) if r["phone"] else "",
+                              grouper(semaine), url))
     return liste
+
+
+def georgie():
+    liste = []
+    for x in json.loads(lire("site-GEO.json"))["items"]:
+        p = x["location"]["coordinates"]
+        if len(p) == 2:                    # un restaurant (Batoumi) n'a pas de position
+            liste.append(officiel("GEO", tuple(p), x["address"]["en"], x["address"]["en"],
+                                  "+995 " + x["phoneNumber"].strip(), None, "https://mcdonalds.ge/"))
+    return liste
+
+
+def republique_dominicaine():
+    """Le site donne un lien Google Maps par restaurant, avec sa position. Les
+    « Centros de postres » (comptoirs à glaces), à la fin, sont laissés de côté."""
+    liste = []
+    page = lire("site-DOM2.html")
+    for lien, nom in re.findall(r'<a [^>]*href="([^"]*maps[^"]*)"[^>]*>(.*?)</a>', page, re.S):
+        nom = propre(re.sub(r"<[^>]+>", "", nom)).strip("| ")
+        if "maps/search" in lien:           # le premier comptoir à glaces
+            break
+        q = re.search(r"!3d(-?[\d.]+)!4d(-?[\d.]+)", lien)
+        if q:
+            liste.append(officiel("DOM", (float(q[2]), float(q[1])), nom, "", "", None, "https://www.mcdonaldsrd.com/"))
+    return liste
+
+
+def maurice():
+    page = lire("site-MUS.html")
+    texte = re.sub(r"(?s)<(script|style|svg).*?</\1>", " ", page)
+    texte = propre(re.sub(r"<[^>]+>", " ", texte)).replace("’", "'")
+    liste = []
+    for m in re.finditer(r'"title":\s*(?:&quot;|")(.*?)(?:&quot;|"),\s*"item_type".*?'
+                         r'"marker_latitude":\s*"(-?[\d.]+)",\s*"marker_longitude":\s*"(-?[\d.]+)"', page, re.S):
+        nom = propre(m[1]).replace("\\u2019", "'").replace("’", "'")
+        bloc = re.search(re.escape(nom) + r"[^:]{0,60}?, Mauritius\s*([\d ]*?)\s*\|?\s*Opening Hours(.{0,420})", texte)
+        h, tel = None, ""
+        if bloc:
+            tel = bloc[1].strip()
+            jours = re.findall(r"(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day (\d\d:\d\d) . (\d\d:\d\d)", bloc[2])[:7]
+            h = grouper([[j] for j in jours]) if len(jours) == 7 else None
+        rue = re.sub(r"^McDonald's\s*", "", nom)
+        liste.append(officiel("MUS", (float(m[3]), float(m[2])), rue, rue + ", Mauritius",
+                              "+230 " + tel if tel else "", h, "https://www.mcdonalds.mu/our-location/"))
+    return liste
+
+
+def complements():
+    with open(os.path.join(ICI, "restauration-mcdonalds-complements.json"), encoding="utf-8") as f:
+        return [officiel(r["iso"], tuple(r["p"]), r["rue"], r["adresse"], r["tel"], lire_horaires(r["oh"]),
+                         r["url"], r["ville"]) for r in json.load(f)]
 
 
 def ukraine():
@@ -476,13 +637,29 @@ def marier(officiels, o):
     """Apparie les deux listes (moins de 250 m). Position d'OpenStreetMap,
     renseignements du site officiel, complétés par OpenStreetMap."""
     g, pris, maries, seuls = Grille(o), set(), [], []
+    # Positions approximatives : la paire la plus proche d'abord. Au-delà d'un
+    # kilomètre, c'est sans doute le même restaurant mais ce n'est pas sûr : on
+    # garde le point d'OpenStreetMap sans lui donner l'adresse officielle.
+    flous = [r for r in officiels if r.get("approche")]
+    paires = sorted(((distance(r["p"], v["p"]), i, id(v), r, v) for i, r in enumerate(flous)
+                     for v in g.voisins(r["p"], 2500)), key=lambda q: q[:3])
+    faits = set()
+    for d, i, _, r, v in paires:
+        if i in faits or id(v) in pris:
+            continue
+        faits.add(i)
+        pris.add(id(v))
+        maries.append(dict({k: r[k] or v[k] for k in v}, p=v["p"]) if d < 1000 else v)
+    seuls = [r for i, r in enumerate(flous) if i not in faits]
     for r in officiels:
+        if r.get("approche"):
+            continue
         v = next((x for x in g.voisins(r["p"], 250) if id(x) not in pris), None)
         if v is None:
             seuls.append(r)
             continue
         pris.add(id(v))
-        m = {k: r[k] or v[k] for k in r}
+        m = {k: r[k] or v[k] for k in v}
         m["p"] = v["p"]
         maries.append(m)
     return maries, seuls, [x for x in o if id(x) not in pris]
@@ -545,6 +722,8 @@ class Villes:
                            lambda m: m.group(1).lower(), v)
         if r["iso"] in ARABES:              # Ḩalwān -> Halwan
             v = "".join(c for c in unicodedata.normalize("NFD", v) if not unicodedata.combining(c))
+        if r["iso"] in PAYS_DEUX_LANGUES and v in DEUX_LANGUES:
+            return DEUX_LANGUES[v]
         v = TOPONYMES.get(v, v)
         fr = TOPONYMES.get(ville_fr(v, r["iso"]), ville_fr(v, r["iso"]))
         return (fr, v)
@@ -567,7 +746,13 @@ def main():
     for r in all_the_places(pays):
         if r["iso"] in attendu:
             a[r["iso"]].append(r)
-    a["UKR"], a["IDN"] = ukraine(), indonesie(pays)
+    a["UKR"], a["IDN"], a["GEO"] = ukraine(), indonesie(pays), georgie()
+    a["DOM"], a["MUS"] = republique_dominicaine(), maurice()
+    a["HND"] = amerique_centrale("HND", "site-HND2.html", "+504", "https://www.mcdonalds.com.hn/restaurantes")
+    a["SLV"] = amerique_centrale("SLV", "site-SLV2.html", "+503", "https://www.mcdonalds.com.sv/restaurantes")
+    a["NIC"] = amerique_centrale("NIC", "site-NIC2.html", "+505", "https://www.mcdonalds.com.ni/restaurantes")
+    for r in complements():
+        a[r["iso"]].append(r)
     print("Laissés de côté (pas dans la liste) :", dict(ecartes))
 
     villes = Villes(pays)
@@ -604,7 +789,8 @@ def main():
             points[iso].append([round(r["p"][0], 5), round(r["p"][1], 5), rang[r["v"]], rue])
         for k in range(0, n, PAQUET):
             ecrire(os.path.join(dossier, "%s-%d.json" % (iso, k // PAQUET)),
-                   [[r["adresse"], r["tel"], r["h"] or 0, r["url"]] for r in liste[k:k + PAQUET]])
+                   [[r["adresse"], r["tel"], r["h"] or 0, r["url"]] + ([1] if r.get("approche") else [])
+                    for r in liste[k:k + PAQUET]])
         total += n
     ecrire(os.path.join(SORTIE, "mcdonalds.json"),
            {"paquet": PAQUET, "pays": PAYS_EN_PLUS, "villes": noms, "points": points})

@@ -544,6 +544,7 @@
       (r.tel ? ligneDeBulle("restos_tel", '<a href="tel:' + echapper(r.tel.replace(/\s/g, "")) + '">' +
         echapper(r.tel) + '</a>') : "") +
       horaires(r) +
+      (r.approche ? '<div class="bulle-resto__note">' + echapper(t("restos_approche")) + '</div>' : "") +
       (r.lot && r.complet && !r.adresse && !r.h ? '<div class="bulle-resto__note">' +
         echapper(t("restos_position_seule")) + '</div>' : "") +
       (!r.url ? "" : '<a class="bulle-hotel__officiel bulle-marque__officiel" href="' + echapper(r.url) +
@@ -590,7 +591,7 @@
     }
     return paquets[r.lot].then(function (fiches) {
       var f = fiches[r.place];
-      r.adresse = f[0]; r.tel = f[1]; r.h = f[2]; r.url = f[3]; r.complet = true;
+      r.adresse = f[0]; r.tel = f[1]; r.h = f[2]; r.url = f[3]; r.approche = !!f[4]; r.complet = true;
       return r;
     });
   }
