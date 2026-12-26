@@ -675,6 +675,19 @@
     });
   }
 
+  /* Les chaînes sont rangées par pays, dans l'ordre voulu par Antonin (le même
+     que sur la carte des marques, voir ORDRE_PAYS dans marques.js), puis par nom. */
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇳🇱", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇵🇹", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇦🇺", "🇧🇷"];
+  function ordreDesChaines() {
+    function rang(c) {
+      var i = ORDRE_PAYS.indexOf(c.d.slice(0, 4));
+      return i < 0 ? 900 : i;
+    }
+    return chaines.slice().sort(function (a, b) {
+      return rang(a) - rang(b) || a.n.localeCompare(b.n, langue);
+    });
+  }
+
   function nombre(garder) {
     return restaurants.filter(garder).length;
   }
@@ -800,7 +813,7 @@
       if (ok.length && filtreChaine.trim()) seulement(ok);
     });
 
-    chaines.slice().sort(function (a, b) { return a.n.localeCompare(b.n, langue); })
+    ordreDesChaines()
       .forEach(function (c) {
         var li = ligneDeCase(!chainesCachees[c.id],
           '<img class="ligne-hotel__logo" src="' + fichierDuLogo(c) + '" alt="">' +
