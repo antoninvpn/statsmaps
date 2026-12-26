@@ -2678,6 +2678,29 @@ MARQUES = [
      "adresse": "231 Teheran-ro, Centerfield West Tower",
      "lat": 37.50292, "lon": 127.041335,
      "url": {"fr": "https://www.cosrx.com/", "en": "https://www.cosrx.com/"}},
+
+    # Adresse donnée par comme-des-garcons.com ; parts non publiées.
+    {"id": "commedesgarcons", "n": "Comme des Garçons", "cat": "luxe", "d": "🇯🇵",
+     "proprio": [["🇯🇵", {"fr": "Rei Kawakubo (fondatrice et présidente)", "en": "Rei Kawakubo (founder and president)"}]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "5-11-5 Minami-Aoyama",
+     "lat": 35.661888, "lon": 139.71199,
+     "url": {"fr": "https://www.comme-des-garcons.com/", "en": "https://www.comme-des-garcons.com/"}},
+
+    # A racheté les 49 % de LVMH en janvier 2025. Siège : Companies House.
+    {"id": "stellamccartney", "n": "Stella McCartney", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Stella McCartney (fondatrice)", "en": "Stella McCartney (founder)"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "3 Olaf Street",
+     "lat": 51.509946, "lon": -0.217716,
+     "url": {"fr": "https://www.stellamccartney.com/fr/fr/", "en": "https://www.stellamccartney.com/gb/en/"}},
+
+    {"id": "delvaux", "n": "Delvaux", "cat": "luxe", "d": "🇧🇪",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "BEL", "v": {"fr": "Bruxelles", "en": "Brussels"},
+     "adresse": "7 boulevard Louis Schmidt",
+     "lat": 50.826369, "lon": 4.398999,
+     "url": {"fr": "https://www.delvaux.com/fr", "en": "https://www.delvaux.com/en"}},
 ]
 
 
