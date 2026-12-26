@@ -900,3 +900,4 @@ w76;ZAF;Sasolburg (Natref);sasol 63.64+prax 36.36;o;;-26.8063;27.8559;;108500
 w75;ZAF;Secunda;sasol;o;;-26.5537;29.1657;;150000
 w93;ZMB;Ndola (Indeni);indeni;f;2022;-13.0393;28.68;;25000
 w94;ZMB;Ndola II;xiangxin;c;;-12.98;28.64;~;60000
+c718;USA;Everett (Beacon Oil, Boston);exxon;f;1965;42.3943;-71.0597;;15000
