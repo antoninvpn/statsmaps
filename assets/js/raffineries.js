@@ -29,6 +29,10 @@
      choisies par Antonin (26/12/2026). */
   var ETATS = ["o", "f", "c"];
   var COULEURS = { o: "#16191d", f: "#D3202E", c: "#E8833A" };
+  /* À qui est la raffinerie (demande d'Antonin, 26/12/2026) : à un État, en
+     partie, privée, ou non connu. Calculé par build_raffineries.py. */
+  var PROPRIETES = ["e", "m", "p", "?"];
+  var CLEFS_PROPRIETE = { e: "raff_etat_oui", m: "raff_etat_partie", p: "raff_etat_non", "?": "raff_etat_inconnu" };
   var CLASSES = { o: "", f: " est-fermee", c: " est-chantier" };
   var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
   var ZOOM_RAFFINERIE = 13;
@@ -75,6 +79,7 @@
   var nombreDe = {};           /* "total" -> 12 raffineries */
   var caches = {};             /* les propriétaires décochés */
   var etatsVus = { o: true, f: true, c: true };
+  var proprietesVues = { e: true, m: true, p: true, "?": true };
   var bulle = null;
   var choisie = null;
   var geoFrontieres = null;
@@ -93,7 +98,7 @@
   /* Une raffinerie se montre si son état est coché, et au moins un de ses
      propriétaires. */
   function montre(r) {
-    return etatsVus[r.e] && r.q.some(function (q) { return !caches[q[0]]; });
+    return etatsVus[r.e] && proprietesVues[r.g] && r.q.some(function (q) { return !caches[q[0]]; });
   }
 
   /* --- 2. Le fond de carte (mêmes règles que metro.js) --------------------- */
@@ -465,6 +470,8 @@
       r.q.map(function (q) {
         return '<div class="bulle-hotel__chaine">' + ligneProprio(q) + '</div>';
       }).join("") +
+      '<div class="bulle-hotel__titre">' + echapper(t("raff_etat_titre")) + '</div>' +
+      '<div class="bulle-hotel__chaine">' + echapper(t(CLEFS_PROPRIETE[r.g] + "_fiche")) + '</div>' +
       (r.c ? '<div class="bulle-hotel__titre">' + echapper(t(r.e === "f" ? "raff_capacite_f" : r.e === "c" ? "raff_capacite_c" : "raff_capacite")) + '</div>' +
         '<div class="bulle-hotel__chaine">' + echapper(t("raff_barils").replace("{n}", r.c.toLocaleString(langue))) + '</div>' : "") +
       (r.approx ? '<div class="bulle-hotel__note">' + echapper(t("raff_approx")) + '</div>' : "") +
@@ -522,6 +529,36 @@
     if (carte && carte.getSource("raffineries")) carte.getSource("raffineries").setData(raffineriesGeoJSON());
   }
 
+  /* Les cases, comme celles de la carte des autoroutes (Antonin, 26/12/2026) :
+     à gauche l'état de la raffinerie, avec sa couleur (c'est aussi la
+     légende) ; à droite, si elle appartient à un État. */
+  function fabriquerCases() {
+    var boite = document.createElement("div");
+    boite.className = "cases-raffineries";
+    function colonne(titre, valeurs, vues, texte, couleurs) {
+      var col = document.createElement("div");
+      col.className = "cases-autoroutes";
+      col.setAttribute("role", "group");
+      col.setAttribute("aria-label", t(titre));
+      valeurs.forEach(function (v) {
+        var l = document.createElement("label");
+        l.className = "cases-autoroutes__case";
+        l.innerHTML = '<input type="checkbox"' + (vues[v] ? " checked" : "") + '>' +
+          (couleurs ? '<span class="cases-autoroutes__trait" style="background:' + couleurs[v] + '"></span>' : "") +
+          '<span>' + echapper(t(texte(v))) + '</span>';
+        l.querySelector("input").addEventListener("change", function (e) {
+          vues[v] = e.target.checked;
+          rafraichir();
+        });
+        col.appendChild(l);
+      });
+      boite.appendChild(col);
+    }
+    colonne("legende", ETATS, etatsVus, function (e) { return "raff_case_" + e; }, COULEURS);
+    colonne("raff_etat_titre", PROPRIETES, proprietesVues, function (g) { return CLEFS_PROPRIETE[g]; });
+    panneau.soustitre.parentNode.insertBefore(boite, panneau.soustitre.nextSibling);
+  }
+
   var ouvert = false;
   var filtre = "";
   function fabriquerOnglets() {
@@ -547,21 +584,6 @@
     ligne.appendChild(bouton);
     o.appendChild(ligne);
 
-    /* Les trois états, chacun avec sa couleur : c'est aussi la légende. */
-    var etats = document.createElement("div");
-    etats.className = "choix-raffineries__etats";
-    ETATS.forEach(function (e) {
-      var label = document.createElement("label");
-      label.className = "choix-chaines__chantiers";
-      label.innerHTML = '<input type="checkbox"' + (etatsVus[e] ? " checked" : "") + '>' +
-        '<i class="choix-raffineries__pastille' + CLASSES[e] + '"></i>' + echapper(t("raff_case_" + e));
-      label.querySelector("input").addEventListener("change", function (ev) {
-        etatsVus[e] = ev.target.checked;
-        rafraichir();
-      });
-      etats.appendChild(label);
-    });
-    o.appendChild(etats);
     if (!ouvert) return;
 
     function changer() { fabriquerOnglets(); rafraichir(); }
@@ -734,6 +756,7 @@
         panneau.recherche.addEventListener("input", dessinerListe);
         panneau.source.hidden = true;
 
+        fabriquerCases();
         fabriquerOnglets();
         dessinerListe();
         brancherTiroir();

@@ -2329,11 +2329,12 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 
 /* --- La carte des raffineries (26/12/2026) : elle reprend le style de la carte
    des hôtels ; s'y ajoutent le rouge des raffineries fermées et les trois
-   cases « En service / Fermées / En construction », qui servent de légende. */
-.choix-raffineries__etats { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; }
-.choix-raffineries__pastille { width: 10px; height: 10px; border-radius: 3px; background: #16191d; box-shadow: 0 0 0 1px #fff; }
-.choix-raffineries__pastille.est-fermee { background: #D3202E; }
-.choix-raffineries__pastille.est-chantier { background: #E8833A; }
+   cases d'état et de propriété, dans le style de celles des autoroutes. */
+.cases-raffineries { display: flex; gap: 18px; margin: 8px 0 10px; }
+.cases-raffineries .cases-autoroutes { margin: 0; }
+/* Le trait noir (« En service ») se perdait sur le panneau sombre. */
+.cases-raffineries .cases-autoroutes__trait { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75); }
+[data-theme="light"] .cases-raffineries .cases-autoroutes__trait { box-shadow: none; }
 .ligne-hotel__logo.est-fermee { box-shadow: 0 0 0 1.5px #D3202E; }
 .classement .ligne-hotel .valeur.est-fermee,
 .bulle-hotel__etat.est-fermee { color: #ff8a8f; font-weight: 600; }

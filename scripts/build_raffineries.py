@@ -155,6 +155,24 @@ def parents(texte):
     return r
 
 
+# Qui contrôle chaque propriétaire : « E » un État, « M » un État en partie,
+# « ? » non connu, « » privé (la dernière colonne de la table).
+CONTROLE = {}
+
+
+def a_l_etat(q):
+    """À qui est la raffinerie : « e » à un État (plus de la moitié), « m » en
+    partie, « p » privée, « ? » non connu. Sans parts écrites, on suppose des
+    parts égales ; la part qui manque compte comme privée."""
+    seul = 100 / len(q)
+    publics = sum((x[1] if len(q) > 1 and len(x) > 1 else seul) for x in q if CONTROLE[x[0]] == "E")
+    if publics > 50:
+        return "e"
+    if publics or any(CONTROLE[x[0]] == "M" for x in q):
+        return "m"
+    return "?" if any(CONTROLE[x[0]] == "?" for x in q) else "p"
+
+
 def main():
     monde = pays_du_monde()
     logos = {}
@@ -163,13 +181,14 @@ def main():
 
     proprios = {}
     for l in lignes("raffineries-proprietaires.txt"):
-        code, d, nom, parent = l.split("|", 3)
+        code, d, nom, parent, etat = (l.split("|") + [""])[:5]
         if code in proprios:
             raise SystemExit("propriétaire en double : " + code)
         p = {"n": deux_langues(nom.strip("{}")), "d": drapeau(d)}
         pp = parents(parent)
         if pp:
             p["p"] = pp
+        CONTROLE[code] = etat or ("E" if "S:" in parent else "")
         if code in logos:
             p["l"] = logos[code]
         proprios[code] = p
@@ -188,7 +207,7 @@ def main():
             if code not in proprios:
                 raise SystemExit("propriétaire inconnu : " + l)
             q.append([code, float(part)] if part else [code])
-        r = {"id": i, "n": deux_langues(nom), "iso": iso, "q": q, "e": etat,
+        r = {"id": i, "n": deux_langues(nom), "iso": iso, "q": q, "e": etat, "g": a_l_etat(q),
              "lat": round(float(lat), 4), "lon": round(float(lon), 4)}
         if annee:
             r["a"] = int(annee)
@@ -208,6 +227,8 @@ def main():
           "%d propriétaires, dont %d avec logo"
           % (len(raffineries), n["o"], n["f"], n["c"], len(proprios),
              sum("l" in p for p in proprios.values())))
+    print("À un État : %d, en partie : %d, privées : %d, non connu : %d"
+          % tuple(sum(r["g"] == g for r in raffineries) for g in "emp?"))
 
 
 if __name__ == "__main__":
