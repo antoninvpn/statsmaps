@@ -2944,6 +2944,30 @@ MARQUES = [
      "adresse": "257a Pavilion Road",
      "lat": 51.493104, "lon": -0.15857,
      "url": {"fr": "https://www.smythson.com/", "en": "https://www.smythson.com/"}},
+
+    # Siège donné par le site. Présidée par Richard Nguyen Van Nuoï, fondée par Meggi Partouche Junier ; actionnaires non publiés.
+    {"id": "skinoffice", "n": "Skin Office Paris", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "39 rue Sainte-Croix de la Bretonnerie",
+     "lat": 48.858773, "lon": 2.354201,
+     "url": {"fr": "https://www.skinofficeparis.com/", "en": "https://www.skinofficeparis.com/"}},
+
+    # Respire Holding préside la société depuis août 2026, à la place de la fondatrice Justine Hutteau.
+    {"id": "respire", "n": "Respire", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Respire Holding (actionnaires non communiqués)", "en": "Respire Holding (shareholders not disclosed)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "24 rue Louis Blanc",
+     "lat": 48.880598, "lon": 2.366228,
+     "url": {"fr": "https://respire.co/", "en": "https://respire.co/"}},
+
+    # Bureaux de Starlinke vus dans ses offres d'emploi ; l'adresse légale (Qianhai) est une domiciliation.
+    {"id": "vivaia", "n": "Vivaia", "cat": "premium", "d": "🇨🇳",
+     "proprio": [["🇨🇳", "Starlinke"]],
+     "iso": "CHN", "v": {"fr": "Shenzhen", "en": "Shenzhen"},
+     "adresse": "CCIC Building, Nanshan",
+     "lat": 22.538957, "lon": 113.951548,
+     "url": {"fr": "https://www.vivaia.com/", "en": "https://www.vivaia.com/"}},
 ]
 
 
