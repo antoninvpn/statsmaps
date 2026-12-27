@@ -2741,6 +2741,46 @@ MARQUES = [
      "adresse": "55 Water Street",
      "lat": 40.703226, "lon": -74.009067,
      "url": {"fr": "https://www.elizabetharden.com/", "en": "https://www.elizabetharden.com/"}},
+
+    # Même immeuble qu'Elizabeth Arden, qui lui appartient.
+    {"id": "revlon", "n": "Revlon", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "ses anciens créanciers (Glendon Capital, King Street, Oak Hill Advisors…)", "en": "its former lenders (Glendon Capital, King Street, Oak Hill Advisors…)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "55 Water Street",
+     "lat": 40.703226, "lon": -74.009067,
+     "url": {"fr": "https://www.revlon.com/", "en": "https://www.revlon.com/"}},
+
+    # Adresse d'annuaires.
+    {"id": "timberland", "n": "Timberland", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "VF Corporation"]],
+     "iso": "USA", "v": {"fr": "Stratham, près de Boston", "en": "Stratham, near Boston"},
+     "adresse": "200 Domain Drive",
+     "lat": 42.974807, "lon": -70.898037,
+     "url": {"fr": "https://www.timberland.fr/", "en": "https://www.timberland.com/"}},
+
+    # Adresse d'annuaires (le site n'en donne pas).
+    {"id": "patrickta", "n": "Patrick Ta", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Patrick Ta, Rima Minasyan et Avo Minasyan (fondateurs, majoritaires)", "en": "Patrick Ta, Rima Minasyan and Avo Minasyan (founders, majority)"}], ["🇺🇸", {"fr": "Stride Consumer Partners (minoritaire)", "en": "Stride Consumer Partners (minority)"}]],
+     "iso": "USA", "v": {"fr": "Los Angeles", "en": "Los Angeles"},
+     "adresse": "8560 West Sunset Boulevard, West Hollywood",
+     "lat": 34.093028, "lon": -118.378051,
+     "url": {"fr": "https://patrickta.com/", "en": "https://patrickta.com/"}},
+
+    # Vente à l'étude (octobre 2026), rien de signé trouvé. Bureaux d'après LinkedIn ; point dans la rue.
+    {"id": "farmrio", "n": "Farm Rio", "cat": "premium", "d": "🇧🇷",
+     "proprio": [["🇧🇷", "Azzas 2154"]],
+     "iso": "BRA", "v": {"fr": "Rio de Janeiro", "en": "Rio de Janeiro"},
+     "adresse": "Rua General Bruce, 551",
+     "lat": -22.894897, "lon": -43.221706,
+     "url": {"fr": "https://farmrio.com/", "en": "https://farmrio.com/"}},
+
+    # Adresse donnée par onesizebeauty.com.
+    {"id": "onesize", "n": "ONE/SIZE by Patrick Starrr", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Luxury Brand Partners"]],
+     "iso": "USA", "v": {"fr": "Miami", "en": "Miami"},
+     "adresse": "3800 NE 1st Avenue",
+     "lat": 25.811956, "lon": -80.193532,
+     "url": {"fr": "https://www.onesizebeauty.com/", "en": "https://www.onesizebeauty.com/"}},
 ]
 
 
