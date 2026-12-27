@@ -2968,6 +2968,30 @@ MARQUES = [
      "adresse": "CCIC Building, Nanshan",
      "lat": 22.538957, "lon": 113.951548,
      "url": {"fr": "https://www.vivaia.com/", "en": "https://www.vivaia.com/"}},
+
+    # Adresse donnée par le site, point au code postal. 75 % ou plus à la fondatrice, Companies House.
+    {"id": "hollandcooper", "n": "Holland Cooper", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Jade Holland Cooper (fondatrice)", "en": "Jade Holland Cooper (founder)"}]],
+     "iso": "GBR", "v": {"fr": "Cheltenham", "en": "Cheltenham"},
+     "adresse": "The Barlands, London Road",
+     "lat": 51.880439, "lon": -2.034099,
+     "url": {"fr": "https://www.hollandcooper.com/", "en": "https://www.hollandcooper.com/"}},
+
+    # Le site confirme Byron Bay ; la rue vient d'annuaires d'entreprises.
+    {"id": "zuluandzephyr", "n": "Zulu & Zephyr", "cat": "premium", "d": "🇦🇺",
+     "proprio": [["🇦🇺", {"fr": "Candice et Karla Rose (fondatrices)", "en": "Candice and Karla Rose (founders)"}]],
+     "iso": "AUS", "v": {"fr": "Byron Bay", "en": "Byron Bay"},
+     "adresse": "11 Banksia Drive",
+     "lat": -28.634883, "lon": 153.585618,
+     "url": {"fr": "https://us.zuluandzephyr.com/", "en": "https://us.zuluandzephyr.com/"}},
+
+    # Vendue par Gildan (Hanes) le 26 octobre 2026 à BBFIT Investments, société liée à BB Retail Capital.
+    {"id": "bonds", "n": "Bonds", "cat": "economique", "d": "🇦🇺",
+     "proprio": [["🇦🇺", "Brett Blundy (BB Retail Capital)"]],
+     "iso": "AUS", "v": {"fr": "Melbourne", "en": "Melbourne"},
+     "adresse": "115 Cotham Road, Kew",
+     "lat": -37.807699, "lon": 145.039434,
+     "url": {"fr": "https://www.bonds.com.au/", "en": "https://www.bonds.com.au/"}},
 ]
 
 
