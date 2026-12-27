@@ -3065,6 +3065,40 @@ MARQUES = [
      "adresse": "Stiftsbergstraße 1",
      "lat": 49.183494, "lon": 9.236749,
      "url": {"fr": "https://www.lidl.fr/q/search?q=cien", "en": "https://www.lidl.co.uk/q/search?q=cien"}},
+
+    # Adresse des mentions légales (Parfétique SAS). La boutique connue est au
+    # 4 rue de Castiglione. François Hénin préside ; parts non publiées.
+    {"id": "jovoy", "n": "Jovoy", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "François Hénin (dirigeant)", "en": "François Hénin (head of the company)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "2 rue Villaret-de-Joyeuse",
+     "lat": 48.876231, "lon": 2.289484,
+     "url": {"fr": "https://www.jovoyparis.com/", "en": "https://www.jovoyparis.com/en/"}},
+
+    # Pas de siège propre : bureaux de Luxottica à Milan.
+    {"id": "rayban", "n": "Ray-Ban", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "EssilorLuxottica"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Piazzale Luigi Cadorna 3",
+     "lat": 45.467314, "lon": 9.177494,
+     "url": {"fr": "https://www.ray-ban.com/france", "en": "https://www.ray-ban.com/"}},
+
+    # Équipes Eastpak à Anvers (The Link, bureaux de VF Europe). VF étudie une
+    # vente de ses marques de sacs : à suivre.
+    {"id": "eastpak", "n": "Eastpak", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "VF Corporation"]],
+     "iso": "BEL", "v": {"fr": "Anvers", "en": "Antwerp"},
+     "adresse": "Posthofbrug 2-4, Berchem",
+     "lat": 51.192784, "lon": 4.436882,
+     "url": {"fr": "https://www.eastpak.com/fr-fr", "en": "https://www.eastpak.com/"}},
+
+    # 51 % / 49 % : chiffres de 2016, rien de plus récent trouvé.
+    {"id": "isabelmarant", "n": "Isabel Marant", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Montefiore Investment (majoritaire)", "en": "Montefiore Investment (majority)"}], ["🇫🇷", {"fr": "Isabel Marant et ses associées", "en": "Isabel Marant and her partners"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "50 rue Croix-des-Petits-Champs",
+     "lat": 48.865073, "lon": 2.340824,
+     "url": {"fr": "https://isabelmarant.com/", "en": "https://isabelmarant.com/en"}},
 ]
 
 
