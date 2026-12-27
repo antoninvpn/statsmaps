@@ -24,7 +24,7 @@ SOURCES (relevé du 27/12/2026)
   Dates : Wikipédia ; LVMH (Le Bon Marché, 1852) ; presse du 24/12/2026 (BHV).
   Propriétaires : communiqué de PIF (Selfridges, 2024) ; registre britannique
   Companies House (Liberty) ; presse et Wikipédia pour les autres.
-  Positions : OpenStreetMap. Logos : Wikipédia.
+  Positions : OpenStreetMap. Logos : Wikipédia ; samaritaine.com.
 
 À SURVEILLER : la liquidation du BHV Marais doit être jugée le 11/01/2027.
 """
@@ -99,17 +99,24 @@ LIEUX = [
               "en": "1852 is the date given by LVMH. A first shop of the same name had existed since 1838."},
      "url": "https://www.lebonmarche.com/"},
 
-    {"id": "printemps", "n": "Printemps Haussmann", "type": "g", "etat": "o",
+    {"id": "printemps", "n": "Printemps", "type": "g", "etat": "o",
      "iso": "FRA", "v": PARIS, "adresse": "64 boulevard Haussmann",
      "lat": 48.87389, "lon": 2.32905, "ouvert": "1865-11-03", "qui": [["disa"]],
      "url": "https://www.printemps.com/"},
 
-    {"id": "galerieslafayette", "n": "Galeries Lafayette Haussmann", "type": "g", "etat": "o",
+    {"id": "galerieslafayette", "n": "Galeries Lafayette", "type": "g", "etat": "o",
      "iso": "FRA", "v": PARIS, "adresse": "40 boulevard Haussmann",
      "lat": 48.87365, "lon": 2.33213, "ouvert": "1894-01", "qui": [["motier"]],
      "note": {"fr": "1894 : petite boutique rue La Fayette. Le grand magasin à la coupole a été inauguré en octobre 1912.",
               "en": "1894: small shop on rue La Fayette. The domed department store was inaugurated in October 1912."},
      "url": "https://haussmann.galerieslafayette.com/"},
+
+    {"id": "samaritaine", "n": "La Samaritaine", "type": "g", "etat": "o",
+     "iso": "FRA", "v": PARIS, "adresse": "9 rue de la Monnaie",
+     "lat": 48.85934, "lon": 2.34240, "ouvert": "1870", "qui": [["lvmh"]],
+     "note": {"fr": "Fermée pour travaux du 15 juin 2005 au 23 juin 2021.",
+              "en": "Closed for renovation from 15 June 2005 to 23 June 2021."},
+     "url": "https://www.samaritaine.com/"},
 
     # Fermé le soir du 27/12/2026 ; liquidation à juger le 11/01/2027.
     {"id": "bhv", "n": "Le BHV Marais", "type": "g", "etat": "f",
