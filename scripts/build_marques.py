@@ -2896,6 +2896,22 @@ MARQUES = [
      "adresse": "Via Enrico Mattei 10",
      "lat": 44.494681, "lon": 11.39677,
      "url": {"fr": "https://www.laperla.com/", "en": "https://www.laperla.com/"}},
+
+    # Relancée par l'arrière-petite-fille du fondateur, qui préside la société ; parts non publiées.
+    {"id": "godet", "n": "Parfums Godet", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Godet", "en": "Godet family"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Paul-de-Vence", "en": "Saint-Paul-de-Vence"},
+     "adresse": "98 rue Grande",
+     "lat": 43.695347, "lon": 7.123097,
+     "url": {"fr": "https://parfumsgodet.com/", "en": "https://parfumsgodet.com/en"}},
+
+    # Adresse de la boutique, donnée par le site ; le siège légal, ailleurs dans le 7e, peut être un domicile.
+    {"id": "stephaniedebruijn", "n": "Stéphanie de Bruijn", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["", {"fr": "Stéphanie de Bruijn (fondatrice)", "en": "Stéphanie de Bruijn (founder)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "52 rue de l'Université",
+     "lat": 48.85806, "lon": 2.327218,
+     "url": {"fr": "https://www.stephaniedebruijn.com/", "en": "https://www.stephaniedebruijn.com/en"}},
 ]
 
 
