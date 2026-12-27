@@ -2912,6 +2912,38 @@ MARQUES = [
      "adresse": "52 rue de l'Université",
      "lat": 48.85806, "lon": 2.327218,
      "url": {"fr": "https://www.stephaniedebruijn.com/", "en": "https://www.stephaniedebruijn.com/en"}},
+
+    # Plus de siège propre depuis la faillite de 2025 : placée chez son propriétaire, comme Roxy et Juicy Couture.
+    {"id": "forever21", "n": "Forever 21", "cat": "fastfashion", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "1411 Broadway",
+     "lat": 40.754211, "lon": -73.987565,
+     "url": {"fr": "https://www.forever21.com/", "en": "https://www.forever21.com/"}},
+
+    # Née à Paris ; adresse du site officiel : Centric Brands, qui exploite la marque sous licence.
+    {"id": "herveleger", "n": "Hervé Léger", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "350 5th Avenue (Empire State Building)",
+     "lat": 40.748442, "lon": -73.985659,
+     "url": {"fr": "https://herveleger.com/", "en": "https://herveleger.com/"}},
+
+    # Siège donné par le site ; Belgrano = Compagnie Chargeurs Invest, renommée en octobre 2026 (75 % ou plus).
+    {"id": "cambridgesatchel", "n": "Cambridge Satchel", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇫🇷", {"fr": "Belgrano (ex-Chargeurs)", "en": "Belgrano (formerly Chargeurs)"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "1A Avery Row",
+     "lat": 51.512409, "lon": -0.145253,
+     "url": {"fr": "https://eu.cambridgesatchel.com/", "en": "https://www.cambridgesatchel.com/"}},
+
+    # Siège donné par le site. Rachetée à Tivoli en juillet 2025.
+    {"id": "smythson", "n": "Smythson", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Oakley Capital"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "257a Pavilion Road",
+     "lat": 51.493104, "lon": -0.15857,
+     "url": {"fr": "https://www.smythson.com/", "en": "https://www.smythson.com/"}},
 ]
 
 
