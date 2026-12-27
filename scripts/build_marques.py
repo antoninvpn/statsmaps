@@ -2726,13 +2726,14 @@ MARQUES = [
      "lat": 33.991886, "lon": -118.46901,
      "url": {"fr": "https://www.hourglasscosmetics.com/", "en": "https://www.hourglasscosmetics.com/"}},
 
-    # Chaîne de parfumeries, qui a aussi ses propres produits. Rachetée en juillet 2025.
+    # La marque propre (bain, corps, bougies, trousses), pas les magasins : précision d'Antonin.
+    # La chaîne a été rachetée par Ulta Beauty en juillet 2025.
     {"id": "spacenk", "n": "Space NK", "cat": "beaute", "d": "🇬🇧",
-     "proprio": [["🇺🇸", "Ulta Beauty"]],
+     "proprio": [["🇬🇧", {"fr": "les magasins Space NK", "en": "the Space NK stores"}], ["🇺🇸", "Ulta Beauty"]],
      "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
      "adresse": "Shropshire House, 11-20 Capper Street",
      "lat": 51.522519, "lon": -0.135157,
-     "url": {"fr": "https://www.spacenk.com/uk/home", "en": "https://www.spacenk.com/uk/home"}},
+     "url": {"fr": "https://www.spacenk.com/uk/brands/s/space-nk", "en": "https://www.spacenk.com/uk/brands/s/space-nk"}},
 
     # Même siège que Revlon, passé à ses anciens créanciers en 2023.
     {"id": "elizabetharden", "n": "Elizabeth Arden", "cat": "beaute", "d": "🇺🇸",
