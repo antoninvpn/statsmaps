@@ -1990,6 +1990,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--hoxton { height: 22px; padding: 6px 2px; }
 .ligne-hotel__logo--scandic { height: 22px; padding: 5px 2px; }
 .ligne-hotel__logo--holidayinnniu { height: 22px; padding: 2px; }
+.ligne-hotel__logo--faena { height: 22px; padding: 5px 2px; }
 .ligne-hotel__logo--signiel { height: 22px; padding: 6px 2px; }
 .ligne-hotel__logo--grandlotte { height: 22px; padding: 4px 2px; }
 .ligne-hotel__logo--lottehotel { height: 22px; padding: 4px 2px; }
@@ -2087,6 +2088,7 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--hoxton { height: 36px; padding: 10px 3px; }
 .bulle-hotel__logo--scandic { height: 36px; padding: 9px 3px; }
 .bulle-hotel__logo--holidayinnniu { height: 36px; padding: 3px; }
+.bulle-hotel__logo--faena { height: 36px; padding: 9px 3px; }
 .bulle-hotel__logo--signiel { height: 36px; padding: 10px 3px; }
 .bulle-hotel__logo--grandlotte { height: 36px; padding: 6px 3px; }
 .bulle-hotel__logo--lottehotel { height: 36px; padding: 6px 3px; }

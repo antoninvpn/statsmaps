@@ -1,0 +1,85 @@
+{
+ "source": "faena.com (27/12/2026) : 5 hôtels ouverts et 3 projets (São Paulo et Tulum « Coming Soon », Wadi Safar). Positions OpenStreetMap ; São Paulo : Rua Diogo Moreira 222. Approchées : The Red Sea (centre de l'île Shura ; l'hôtel est sur un îlot relié par un pont), Tulum, Wadi Safar. Années : presse et Wikipédia ; Casa Faena et Tulum sans année fiable. Pas ajoutées : les résidences seules (Miami River…).",
+ "hotels": [
+  {
+   "n": "Faena Buenos Aires",
+   "ville": "Buenos Aires",
+   "pays": "ARG",
+   "lat": -34.614075,
+   "lon": -58.361733,
+   "url": "https://www.faena.com/buenos-aires",
+   "a": 2004,
+   "mail": "reservations@faenahotels.com"
+  },
+  {
+   "n": "Faena Miami Beach",
+   "ville": "Miami Beach",
+   "pays": "USA",
+   "lat": 25.807379,
+   "lon": -80.123139,
+   "url": "https://www.faena.com/miami-beach",
+   "a": 2015,
+   "mail": "reservations-miamibeach@faena.com"
+  },
+  {
+   "n": "Casa Faena",
+   "ville": "Miami Beach",
+   "pays": "USA",
+   "lat": 25.809251,
+   "lon": -80.123911,
+   "url": "https://www.faena.com/casa-faena",
+   "mail": "reservations-miamibeach@faena.com"
+  },
+  {
+   "n": "Faena New York",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.74472,
+   "lon": -74.00735,
+   "url": "https://www.faena.com/new-york",
+   "a": 2025,
+   "mail": "reservations-newyork@faena.com"
+  },
+  {
+   "n": "Faena The Red Sea",
+   "ville": "Shura Island",
+   "pays": "SAU",
+   "lat": 25.50417,
+   "lon": 36.9575,
+   "url": "https://www.faena.com/the-red-sea",
+   "a": 2026,
+   "approx": true
+  },
+  {
+   "n": "Faena São Paulo",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.570406,
+   "lon": -46.693413,
+   "url": "https://www.faena.com/destinations",
+   "a": 2029,
+   "e": "chantier"
+  },
+  {
+   "n": "Faena Tulum",
+   "ville": "Tulum",
+   "pays": "MEX",
+   "lat": 20.2,
+   "lon": -87.45,
+   "url": "https://www.faena.com/residences/tulum",
+   "e": "chantier",
+   "approx": true
+  },
+  {
+   "n": "Faena Wadi Safar",
+   "ville": "Diriyah",
+   "pays": "SAU",
+   "lat": 24.705,
+   "lon": 46.455,
+   "url": "https://www.faena.com/wadi-safar-0",
+   "a": 2027,
+   "e": "chantier",
+   "approx": true
+  }
+ ]
+}
