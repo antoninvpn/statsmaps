@@ -3205,6 +3205,46 @@ MARQUES = [
      "adresse": "1180 Madison Avenue",
      "lat": 40.78128, "lon": -73.958689,
      "url": {"fr": "https://www.brooksbrothers.eu/fr-fr/", "en": "https://www.brooksbrothers.com/"}},
+
+    # Ferragamo Finanziaria : 54,28 % du capital (rapport de gouvernance 2025).
+    {"id": "ferragamo", "n": "Ferragamo", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Ferragamo", "en": "Ferragamo family"}, 54.3]],
+     "iso": "ITA", "v": {"fr": "Florence", "en": "Florence"},
+     "adresse": "Palazzo Spini Feroni, Via Tornabuoni 2",
+     "lat": 43.769697, "lon": 11.251017,
+     "url": {"fr": "https://www.ferragamo.com/shop/fra/fr", "en": "https://www.ferragamo.com/shop/us/en"}},
+
+    # Née en France en 1952. Casa Moncler, siège depuis octobre 2025. Double R : 18,2 % au 30 juin 2026 ; LVMH est actionnaire de Double R, pas de Moncler directement.
+    {"id": "moncler", "n": "Moncler", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇮🇹", {"fr": "Remo Ruffini (Double R)", "en": "Remo Ruffini (Double R)"}, 18.2]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Casa Moncler, Viale Ortles 38",
+     "lat": 45.438101, "lon": 9.204354,
+     "url": {"fr": "https://www.moncler.com/fr-fr/", "en": "https://www.moncler.com/"}},
+
+    # Retirée de la Bourse en 2024.
+    {"id": "tods", "n": "Tod's", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Della Valle", "en": "Della Valle family"}, 54], ["🇺🇸", "L Catterton", 36], ["🇫🇷", "LVMH", 10]],
+     "iso": "ITA", "v": {"fr": "Sant'Elpidio a Mare, près de Fermo", "en": "Sant'Elpidio a Mare, near Fermo"},
+     "adresse": "Via Filippo Della Valle 1",
+     "lat": 43.269009, "lon": 13.658538,
+     "url": {"fr": "https://www.tods.com/fr-fr/home/", "en": "https://www.tods.com/"}},
+
+    # Société Dernamaria, adresse affichée sur le site ; parts exactes non publiées. Numéro 169 absent d'OpenStreetMap : point dans la zone industrielle de la rue.
+    {"id": "ermannoscervino", "n": "Ermanno Scervino", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "Toni Scervino"]],
+     "iso": "ITA", "v": {"fr": "Bagno a Ripoli, près de Florence", "en": "Bagno a Ripoli, near Florence"},
+     "adresse": "Via di Tizzano 169",
+     "lat": 43.7065, "lon": 11.3045,
+     "url": {"fr": "https://ermannoscervino.com/", "en": "https://ermannoscervino.com/"}},
+
+    # Siège historique à Liverpool ; siège légal à Londres (23 Old Bond Street, une boutique) depuis octobre 2026.
+    {"id": "boodles", "n": "Boodles", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "famille Wainwright", "en": "Wainwright family"}]],
+     "iso": "GBR", "v": {"fr": "Liverpool", "en": "Liverpool"},
+     "adresse": "Boodles House, 35 Lord Street",
+     "lat": 53.405458, "lon": -2.98844,
+     "url": {"fr": "https://www.boodles.com/", "en": "https://www.boodles.com/"}},
 ]
 
 
