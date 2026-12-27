@@ -1,0 +1,137 @@
+{
+ "source": "warnerhotels.co.uk/locations (27/12/2026) : 16 hôtels, réservés aux adultes. Positions OpenStreetMap, recoupées avec le code postal ; Heythrop Park : lien Google Maps de sa fiche ; Alvaston Hall et Lakeside : centre du code postal. Les 4 « Warner Comfort » (Corton, Gunton Hall, Lakeside, Norton Grange) sont en Essentiel, les 12 autres en Premium. Pas d'années ni d'e-mails.",
+ "hotels": [
+  {
+   "n": "Thoresby Hall",
+   "ville": "Ollerton",
+   "pays": "GBR",
+   "lat": 53.233621,
+   "lon": -1.045166,
+   "url": "https://www.warnerhotels.co.uk/hotels/thoresby-hall-hotel"
+  },
+  {
+   "n": "The Runnymede on Thames",
+   "ville": "Egham",
+   "pays": "GBR",
+   "lat": 51.437775,
+   "lon": -0.537427,
+   "url": "https://www.warnerhotels.co.uk/hotels/the-runnymede-on-thames"
+  },
+  {
+   "n": "Heythrop Park",
+   "ville": "Chipping Norton",
+   "pays": "GBR",
+   "lat": 51.935145,
+   "lon": -1.471934,
+   "url": "https://www.warnerhotels.co.uk/hotels/heythrop-park-hotel"
+  },
+  {
+   "n": "Alvaston Hall",
+   "ville": "Nantwich",
+   "pays": "GBR",
+   "lat": 53.085311,
+   "lon": -2.502827,
+   "url": "https://www.warnerhotels.co.uk/hotels/alvaston-hall-hotel"
+  },
+  {
+   "n": "Bembridge Coast",
+   "ville": "Bembridge",
+   "pays": "GBR",
+   "lat": 50.685534,
+   "lon": -1.070843,
+   "url": "https://www.warnerhotels.co.uk/hotels/bembridge-coast-hotel"
+  },
+  {
+   "n": "Bodelwyddan Castle",
+   "ville": "Bodelwyddan",
+   "pays": "GBR",
+   "lat": 53.260937,
+   "lon": -3.501521,
+   "url": "https://www.warnerhotels.co.uk/hotels/bodelwyddan-castle-hotel"
+  },
+  {
+   "n": "Cricket St. Thomas",
+   "ville": "Chard",
+   "pays": "GBR",
+   "lat": 50.873842,
+   "lon": -2.892226,
+   "url": "https://www.warnerhotels.co.uk/hotels/cricket-st-thomas-hotel"
+  },
+  {
+   "n": "Holme Lacy House",
+   "ville": "Holme Lacy",
+   "pays": "GBR",
+   "lat": 52.011274,
+   "lon": -2.650607,
+   "url": "https://www.warnerhotels.co.uk/hotels/holme-lacy-house-hotel"
+  },
+  {
+   "n": "Littlecote House",
+   "ville": "Hungerford",
+   "pays": "GBR",
+   "lat": 51.431329,
+   "lon": -1.561539,
+   "url": "https://www.warnerhotels.co.uk/hotels/littlecote-house-hotel"
+  },
+  {
+   "n": "Nidd Hall",
+   "ville": "Harrogate",
+   "pays": "GBR",
+   "lat": 54.042489,
+   "lon": -1.540287,
+   "url": "https://www.warnerhotels.co.uk/hotels/nidd-hall-hotel"
+  },
+  {
+   "n": "Sinah Warren",
+   "ville": "Hayling Island",
+   "pays": "GBR",
+   "lat": 50.792812,
+   "lon": -1.012719,
+   "url": "https://www.warnerhotels.co.uk/hotels/sinah-warren-hotel"
+  },
+  {
+   "n": "Studley Castle",
+   "ville": "Studley",
+   "pays": "GBR",
+   "lat": 52.274799,
+   "lon": -1.87216,
+   "url": "https://www.warnerhotels.co.uk/hotels/studley-castle-hotel"
+  },
+  {
+   "n": "Corton",
+   "ville": "Corton",
+   "pays": "GBR",
+   "lat": 52.513378,
+   "lon": 1.748685,
+   "url": "https://www.warnerhotels.co.uk/hotels/corton",
+   "cat": "essentiel"
+  },
+  {
+   "n": "Gunton Hall",
+   "ville": "Lowestoft",
+   "pays": "GBR",
+   "lat": 52.505266,
+   "lon": 1.737586,
+   "url": "https://www.warnerhotels.co.uk/hotels/gunton-hall-holiday-village",
+   "cat": "essentiel"
+  },
+  {
+   "n": "Lakeside",
+   "ville": "Hayling Island",
+   "pays": "GBR",
+   "lat": 50.783805,
+   "lon": -0.961426,
+   "url": "https://www.warnerhotels.co.uk/hotels/lakeside-holiday-village",
+   "cat": "essentiel"
+  },
+  {
+   "n": "Norton Grange",
+   "ville": "Yarmouth",
+   "pays": "GBR",
+   "lat": 50.705877,
+   "lon": -1.512784,
+   "url": "https://www.warnerhotels.co.uk/hotels/norton-grange-holiday-village",
+   "cat": "essentiel"
+  }
+ ]
+}
