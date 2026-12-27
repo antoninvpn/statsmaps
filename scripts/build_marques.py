@@ -2813,6 +2813,40 @@ MARQUES = [
      "adresse": "65-67 avenue des Champs-Élysées",
      "lat": 48.870505, "lon": 2.304197,
      "url": {"fr": "https://www.ninaricci.com/fr-fr", "en": "https://www.ninaricci.com/"}},
+
+    # Siège du groupe Beaumanoir, comme Bonobo.
+    {"id": "cachecache", "n": "Cache Cache", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Groupe Beaumanoir", "en": "Beaumanoir Group"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Malo", "en": "Saint-Malo"},
+     "adresse": "10 impasse du Grand Jardin",
+     "lat": 48.627735, "lon": -1.98763,
+     "url": {"fr": "https://www.cache-cache.fr/", "en": "https://www.cache-cache.fr/"}},
+
+    # Née à Houston ; adresse new-yorkaise donnée par drunkelephant.com (bureaux de Shiseido).
+    {"id": "drunkelephant", "n": "Drunk Elephant", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇯🇵", "Shiseido"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "390 Madison Avenue",
+     "lat": 40.75582, "lon": -73.977757,
+     "url": {"fr": "https://www.drunkelephant.com/", "en": "https://www.drunkelephant.com/"}},
+
+    # Née en France, turque depuis 1997 ; parts publiées par la société (12/2026).
+    {"id": "lcwaikiki", "n": "LC Waikiki", "cat": "economique", "d": "🇫🇷",
+     "proprio": [["🇹🇷", {"fr": "famille Küçük", "en": "Küçük family"}, 47.5],
+                 ["🇹🇷", {"fr": "famille Dizdar", "en": "Dizdar family"}, 35],
+                 ["🇹🇷", {"fr": "famille Kısacık", "en": "Kısacık family"}, 7.2]],
+     "iso": "TUR", "v": {"fr": "Istanbul", "en": "Istanbul"},
+     "adresse": "Gülbahar Caddesi 41, Bağcılar",
+     "lat": 41.038704, "lon": 28.811831,
+     "url": {"fr": "https://www.lcw.com/", "en": "https://www.lcw.com/"}},
+
+    # Marque américaine gérée par THG Beauty : siège de THG, près de l'aéroport de Manchester.
+    {"id": "perriconemd", "n": "Perricone MD", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇬🇧", "THG"]],
+     "iso": "GBR", "v": {"fr": "Manchester", "en": "Manchester"},
+     "adresse": "Icon 1, 7-9 Sunbank Lane",
+     "lat": 53.356319, "lon": -2.294752,
+     "url": {"fr": "https://www.perriconemd.co.uk/", "en": "https://www.perriconemd.com/"}},
 ]
 
 
