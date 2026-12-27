@@ -2848,6 +2848,54 @@ MARQUES = [
      "adresse": "Icon 1, 7-9 Sunbank Lane",
      "lat": 53.356319, "lon": -2.294752,
      "url": {"fr": "https://www.perriconemd.co.uk/", "en": "https://www.perriconemd.com/"}},
+
+    # D'inspiration brésilienne, mais née et installée à Londres (bureaux donnés par le site). Brantly : 25 à 50 %, Companies House.
+    {"id": "frescobolcarioca", "n": "Frescobol Carioca", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Harry Brantly (fondateur)", "en": "Harry Brantly (founder)"}], ["🇬🇧", "YFM Equity Partners"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "Westbourne Studios, 242 Acklam Road",
+     "lat": 51.521306, "lon": -0.202666,
+     "url": {"fr": "https://www.frescobolcarioca.com/", "en": "https://www.frescobolcarioca.com/"}},
+
+    # Née à Rio ; adresse donnée par carnan.com.br.
+    {"id": "carnan", "n": "Carnan", "cat": "premium", "d": "🇧🇷",
+     "proprio": [["🇧🇷", {"fr": "Paulo Henrique Carneiro et Breno Fernandes (fondateurs)", "en": "Paulo Henrique Carneiro and Breno Fernandes (founders)"}]],
+     "iso": "BRA", "v": {"fr": "São Paulo", "en": "São Paulo"},
+     "adresse": "Rua Cônego Eugênio Leite 932",
+     "lat": -23.561065, "lon": -46.682537,
+     "url": {"fr": "https://carnan.com.br/", "en": "https://carnan.com.br/"}},
+
+    # Née à Rio ; entièrement à Shoulder depuis fin 2025, adresse donnée par haightglobal.com.
+    {"id": "haight", "n": "Haight", "cat": "premium", "d": "🇧🇷",
+     "proprio": [["🇧🇷", "Shoulder"]],
+     "iso": "BRA", "v": {"fr": "São Paulo", "en": "São Paulo"},
+     "adresse": "Rua Anhaia 411",
+     "lat": -23.526559, "lon": -46.643822,
+     "url": {"fr": "https://www.haightglobal.com/en/collections", "en": "https://www.haightglobal.com/en/collections"}},
+
+    # Point placé dans la rue : numéro absent d'OpenStreetMap.
+    {"id": "lennyniemeyer", "n": "Lenny Niemeyer", "cat": "premium", "d": "🇧🇷",
+     "proprio": [["🇧🇷", {"fr": "famille Niemeyer", "en": "Niemeyer family"}]],
+     "iso": "BRA", "v": {"fr": "Rio de Janeiro", "en": "Rio de Janeiro"},
+     "adresse": "Rua Major Fonseca 21",
+     "lat": -22.898287, "lon": -43.229239,
+     "url": {"fr": "https://www.lennyniemeyer.com.br/", "en": "https://www.lennyniemeyer.com.br/"}},
+
+    # Succession disputée depuis 2020 : pas de parts affichées.
+    {"id": "pierrecardin", "n": "Pierre Cardin", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["", {"fr": "les héritiers de Pierre Cardin (succession disputée)", "en": "Pierre Cardin’s heirs (disputed estate)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "59 rue du Faubourg Saint-Honoré",
+     "lat": 48.871173, "lon": 2.315964,
+     "url": {"fr": "https://pierrecardin.com/", "en": "https://pierrecardin.com/"}},
+
+    # Rachetée en 2025 ; atelier de Bologne (siège légal à Modène).
+    {"id": "laperla", "n": "La Perla", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇺🇸", "Peter Kern (Luxury Holding)"]],
+     "iso": "ITA", "v": {"fr": "Bologne", "en": "Bologna"},
+     "adresse": "Via Enrico Mattei 10",
+     "lat": 44.494681, "lon": 11.39677,
+     "url": {"fr": "https://www.laperla.com/", "en": "https://www.laperla.com/"}},
 ]
 
 
