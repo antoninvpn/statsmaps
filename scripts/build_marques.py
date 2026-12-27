@@ -3133,6 +3133,78 @@ MARQUES = [
      "adresse": "579 Fifth Avenue",
      "lat": 40.756625, "lon": -73.978011,
      "url": {"fr": "https://www.bareminerals.com/", "en": "https://www.bareminerals.com/"}},
+
+    # Adresse des mentions légales.
+    {"id": "schiaparelli", "n": "Schiaparelli", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇮🇹", "Diego Della Valle"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "21 place Vendôme",
+     "lat": 48.868196, "lon": 2.329495,
+     "url": {"fr": "https://www.schiaparelli.com/fr", "en": "https://www.schiaparelli.com/en"}},
+
+    # Siège de MM Styles d'après le registre (Tofler) ; point au 18A dans OpenStreetMap.
+    {"id": "manishmalhotra", "n": "Manish Malhotra", "cat": "luxe", "d": "🇮🇳",
+     "proprio": [["🇮🇳", {"fr": "Manish Malhotra (majoritaire)", "en": "Manish Malhotra (majority)"}], ["🇮🇳", {"fr": "Reliance (famille Ambani)", "en": "Reliance (Ambani family)"}, 40]],
+     "iso": "IND", "v": {"fr": "Mumbai", "en": "Mumbai"},
+     "adresse": "18A Gurunanak Road, Bandra West",
+     "lat": 19.058035, "lon": 72.838636,
+     "url": {"fr": "https://manishmalhotra.in/", "en": "https://manishmalhotra.in/"}},
+
+    # Siège d'après le registre (Tofler) ; point dans la rue. 51 % : annonce d'avril 2022.
+    {"id": "abujani", "n": "Abu Jani Sandeep Khosla", "cat": "luxe", "d": "🇮🇳",
+     "proprio": [["🇮🇳", {"fr": "Reliance (famille Ambani)", "en": "Reliance (Ambani family)"}, 51], ["🇮🇳", {"fr": "Abu Jani et Sandeep Khosla", "en": "Abu Jani and Sandeep Khosla"}]],
+     "iso": "IND", "v": {"fr": "Mumbai", "en": "Mumbai"},
+     "adresse": "Ghanshyam Industrial Estate, Veera Desai Road, Andheri West",
+     "lat": 19.13614, "lon": 72.837566,
+     "url": {"fr": "https://www.abujanisandeepkhosla.com/", "en": "https://www.abujanisandeepkhosla.com/"}},
+
+    # Marque de Reliance Retail, sans siège propre connu : siège légal de Reliance Retail. Le site azorte.ajio.com refuse l'accès depuis la France : lien vers la marque sur AJIO.
+    {"id": "azorte", "n": "Azorte", "cat": "fastfashion", "d": "🇮🇳",
+     "proprio": [["🇮🇳", {"fr": "Reliance (famille Ambani)", "en": "Reliance (Ambani family)"}]],
+     "iso": "IND", "v": {"fr": "Mumbai", "en": "Mumbai"},
+     "adresse": "Court House, Lokmanya Tilak Marg, Dhobi Talao",
+     "lat": 18.943416, "lon": 72.829013,
+     "url": {"fr": "https://www.ajio.com/search/?text=azorte", "en": "https://www.ajio.com/search/?text=azorte"}},
+
+    # Siège légal affiché sur le site. Ex-Future Group.
+    {"id": "coverstory", "n": "Cover Story", "cat": "fastfashion", "d": "🇮🇳",
+     "proprio": [["🇮🇳", {"fr": "Reliance (famille Ambani)", "en": "Reliance (Ambani family)"}]],
+     "iso": "IND", "v": {"fr": "New Delhi", "en": "New Delhi"},
+     "adresse": "A-69, Okhla Industrial Area Phase II",
+     "lat": 28.536614, "lon": 77.27562,
+     "url": {"fr": "https://coverstory.co.in/", "en": "https://coverstory.co.in/"}},
+
+    # Boutique en ligne. Bureaux à Bangalore d'après LinkedIn ; siège légal de Reliance Retail à Mumbai. Point au quartier.
+    {"id": "ajio", "n": "AJIO", "cat": "economique", "d": "🇮🇳",
+     "proprio": [["🇮🇳", {"fr": "Reliance (famille Ambani)", "en": "Reliance (Ambani family)"}]],
+     "iso": "IND", "v": {"fr": "Bangalore", "en": "Bengaluru"},
+     "adresse": "BTM Layout",
+     "lat": 12.919, "lon": 77.611291,
+     "url": {"fr": "https://www.ajio.com/", "en": "https://www.ajio.com/"}},
+
+    # Transformation en société Sabyasachi India Limited annoncée en août 2026, toujours environ 51 % pour ABFRL.
+    {"id": "sabyasachi", "n": "Sabyasachi", "cat": "luxe", "d": "🇮🇳",
+     "proprio": [["🇮🇳", "Aditya Birla Fashion and Retail", 51], ["🇮🇳", "Sabyasachi Mukherjee", 49]],
+     "iso": "IND", "v": {"fr": "Kolkata", "en": "Kolkata"},
+     "adresse": "80/2 Topsia Road South",
+     "lat": 22.53951, "lon": 88.378832,
+     "url": {"fr": "https://www.sabyasachi.com/", "en": "https://www.sabyasachi.com/"}},
+
+    # Siège historique à Trivero (rapport annuel). Part de Monterubello au 6 mars 2026.
+    {"id": "zegna", "n": "Ermenegildo Zegna", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Zegna", "en": "Zegna family"}, 56.9], ["🇸🇬", "Temasek", 10]],
+     "iso": "ITA", "v": {"fr": "Trivero, près de Biella", "en": "Trivero, near Biella"},
+     "adresse": "Viale Roma 99/100",
+     "lat": 45.669007, "lon": 8.161088,
+     "url": {"fr": "https://www.zegna.com/fr-fr/", "en": "https://www.zegna.com/"}},
+
+    # Authentic possède la marque, Catalyst Brands l'exploite. Adresse de Wikipédia (c'est aussi une boutique).
+    {"id": "brooksbrothers", "n": "Brooks Brothers", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Authentic Brands Group"], ["🇺🇸", {"fr": "Catalyst Brands (exploitant)", "en": "Catalyst Brands (operator)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "1180 Madison Avenue",
+     "lat": 40.78128, "lon": -73.958689,
+     "url": {"fr": "https://www.brooksbrothers.eu/fr-fr/", "en": "https://www.brooksbrothers.com/"}},
 ]
 
 
