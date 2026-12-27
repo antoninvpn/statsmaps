@@ -101,6 +101,7 @@ CARTES = [
     ("restauration",            "🍽️", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
     ("marques",                 "🛍️", None,               None,      True),
+    ("grands-magasins",         "🏬", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
@@ -122,10 +123,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries"}
+SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -140,6 +141,7 @@ MOTEURS = {
     "restauration": "restauration.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
     "marques": "marques.js",
+    "grands-magasins": "grands-magasins.js",
     "entreprises": "bourse.js",
     "dirigeants": "dirigeants.js",
     "dirigeants-regions": "dirigeants.js",
@@ -156,6 +158,7 @@ PRECHARGES = {
     "restauration": "data/restauration/restaurants.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
     "marques": "data/marques/marques.json",
+    "grands-magasins": "data/grands-magasins/grands-magasins.json",
     "entreprises": "data/bourse/entreprises.json",
     "dirigeants": "data/dirigeants.json",
     "dirigeants-regions": "data/regions.json",
@@ -185,7 +188,8 @@ CATEGORIES = [
     # Restauration : ajoutée le 26/12/2026 (Antonin), The Ivy d'abord.
     ("voyage", "🧳", ["hotels", "restauration", "lignes-aeriennes"]),
     # Shopping : ouverte le 23/12/2026 avec la carte des marques (Antonin).
-    ("shopping", "🛍️", ["marques"]),
+    # Grands magasins, centres commerciaux et outlets : ajoutée le 27/12/2026 (Antonin).
+    ("shopping", "🛍️", ["marques", "grands-magasins"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     # Armée : ouverte le 22/12/2026 avec les avions de combat (Antonin).
     ("armee", "🛡️", ["avions-de-combat"]),
@@ -342,9 +346,9 @@ LANGUES.append({
         "shopping": {
             "slug": "shopping",
             "nom": "Shopping",
-            "texte": "Les grandes marques, et l’endroit d’où elles sont dirigées.",
+            "texte": "Les grandes marques, les grands magasins et les centres commerciaux.",
             "h1": "Le shopping, en cartes.",
-            "intro": "Les grandes marques du monde : où se trouve leur siège et à qui elles appartiennent.",
+            "intro": "Les grandes marques du monde, avec leur siège et leur propriétaire ; et les grands magasins, centres commerciaux et outlets, ouverts et fermés.",
         },
         "industrie": {
             "slug": "industrie",
@@ -483,6 +487,16 @@ LANGUES.append({
             "titre": "Carte des lignes aériennes — toutes les destinations de Paris (Charles de Gaulle, Orly, Beauvais) et de Nice, et les compagnies qui y vont | StatsMaps",
             "description": "La carte des lignes aériennes au départ de Paris-Charles de Gaulle (Roissy), Paris-Orly, Paris-Beauvais et Nice Côte d’Azur : chaque destination, les compagnies qui y vont avec leur logo et leur terminal, et les nouvelles lignes à venir. D’après les sites officiels des aéroports.",
         },
+        "grands-magasins": {
+            "slug": "grands-magasins",
+            "nom": "Grands magasins, centres commerciaux et outlets",
+            "nav": "Grands magasins",
+            "nav_court": "Grands magasins",
+            "texte": "Les grands magasins, centres commerciaux et outlets, ouverts et fermés, et leur propriétaire.",
+            "h1": "Carte des grands magasins, centres commerciaux et outlets",
+            "titre": "Carte des grands magasins, centres commerciaux et outlets du monde | StatsMaps",
+            "description": "La carte des grands magasins, centres commerciaux et outlets : KaDeWe à Berlin, Harrods, Selfridges, Liberty et Fortnum & Mason à Londres, Le Bon Marché, Printemps, Galeries Lafayette et Le BHV Marais à Paris. Dates d’ouverture et de fermeture, propriétaire et site officiel.",
+        },
         "marques": {
             "slug": "marques",
             "nom": "Marques",
@@ -597,9 +611,9 @@ LANGUES.append({
         "shopping": {
             "slug": "shopping",
             "nom": "Shopping",
-            "texte": "The great brands, and where they are run from.",
+            "texte": "The great brands, department stores and shopping centres.",
             "h1": "Shopping, mapped.",
-            "intro": "The world’s great brands: where their headquarters are and who owns them.",
+            "intro": "The world’s great brands, with their headquarters and owners; and department stores, shopping centres and outlets, open and closed.",
         },
         "industrie": {
             "slug": "industry",
@@ -732,6 +746,16 @@ LANGUES.append({
             "h1": "Map of the world’s hotels",
             "titre": "Map of the world’s hotels — Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker Hotels, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI, Hilton, Canopy, Hyatt Regency, BD Hotels, JK Hotel Group, Nobu, DoubleTree, Mama Shelter, The Hoxton, Signiel, The Grand Lotte, Lotte Hotels, Art Villas, L7 Hotels, Lotte City Hotels, Lotte Resort, Breev, Scandic Hotels and Holiday Inn - the niu, open and under construction | StatsMaps",
             "description": "A map of Aman, Janu, Belmond, Ritz-Carlton, Taj, Raffles, Club Med, Four Seasons, Dorchester Collection, Imperial Hotel, InterContinental, The Luxury Collection, Six Senses, Rosewood, Shangri-La, Waldorf Astoria, Mandarin Oriental, Corinthia, Oetker, Cheval Blanc, The Langham, The Peninsula, Bvlgari, Fairmont, Airelles, Red Carnation, Regent, Park Hyatt, St. Regis, Barrière, JW Marriott, Kempinski, Kimpton, W Hotels, Conrad, Dan Hotels, Curio Collection, Holiday Inn, Banyan Tree, Oberoi, Rocco Forte, B&B Hotels, Holiday Inn Express, Maybourne, The Pig, Exclusive Collection, Iconic Hotels, Autograph Collection, Sofitel, Holiday Inn Club Vacations, Grand Hyatt, ibis Styles, ibis budget, ibis, Le Méridien, Westin, Hastings Hotels, Wanda Reign, Jumeirah, hotelF1, NIHI, Hilton, Canopy, Hyatt Regency, BD Hotels, JK Hotel Group, Nobu, DoubleTree, Mama Shelter, The Hoxton, Signiel, The Grand Lotte, Lotte Hotels, Art Villas, L7 Hotels, Lotte City Hotels, Lotte Resort, Breev, Scandic Hotels and Holiday Inn - the niu hotels around the world, plus the Ritz Paris and the Ritz London, open and under construction: for each one, its official website, its email address and links to book on Agoda, Booking.com, Expedia, Hotels.com and Trip.com.",
+        },
+        "grands-magasins": {
+            "slug": "department-stores",
+            "nom": "Department stores, shopping centres and outlets",
+            "nav": "Department stores",
+            "nav_court": "Department stores",
+            "texte": "Department stores, shopping centres and outlets, open and closed, and who owns them.",
+            "h1": "Map of department stores, shopping centres and outlets",
+            "titre": "Map of the world’s department stores, shopping centres and outlets | StatsMaps",
+            "description": "A map of department stores, shopping centres and outlets: KaDeWe in Berlin, Harrods, Selfridges, Liberty and Fortnum & Mason in London, Le Bon Marché, Printemps, Galeries Lafayette and Le BHV Marais in Paris. Opening and closing dates, owner and official website.",
         },
         "marques": {
             "slug": "brands",
@@ -1053,6 +1077,7 @@ MOTS_RECHERCHE = {
         "hotels": "hébergement dormir réserver chambre luxe palace vacances",
         "restauration": "mcdonald's mcdonalds mcdo macdo buffalo grill steak grillades in-n-out in n out burger fast-food restaurants manger dîner déjeuner cuisine brasserie table réserver chaînes horaires",
         "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
+        "grands-magasins": "shopping boutiques mall galerie marchande outlet village de marques magasins d'usine Kaufhaus des Westens KaDeWe Fortnum Mason Harrods Selfridges Liberty Bon Marché Printemps Haussmann Galeries Lafayette BHV Marais Bazar de l'Hôtel de Ville Paris Londres Berlin",
         "marques": "magasins boutiques vêtements mode luxe beauté cosmétiques chaussures montres bijoux siège propriétaire",
         "entreprises": "bourse actions sociétés sièges capitalisation",
         "dirigeants": "présidents premiers ministres rois chefs d'État gouvernement politique",
@@ -1075,6 +1100,7 @@ MOTS_RECHERCHE = {
         "hotels": "accommodation stay book room luxury palace holiday",
         "restauration": "mcdonald's mcdonalds buffalo grill steakhouse in-n-out in n out burger fast food eat dining dinner lunch food brasserie table book chains opening hours",
         "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
+        "grands-magasins": "shopping mall stores outlet village factory outlet Kaufhaus des Westens KaDeWe Fortnum Mason Harrods Selfridges Liberty Bon Marché Printemps Haussmann Galeries Lafayette BHV Marais Paris London Berlin",
         "marques": "shops stores clothing fashion luxury beauty cosmetics shoes watches jewellery headquarters owner",
         "entreprises": "stock exchange market shares corporations headquarters capitalisation",
         "dirigeants": "presidents prime ministers kings heads of state government politics",
@@ -1135,7 +1161,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins"}
 
 
 def chiffres_presents(id_carte):

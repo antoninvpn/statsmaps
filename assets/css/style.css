@@ -2346,5 +2346,5 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 [data-theme="light"] .classement .ligne-hotel .valeur.est-fermee,
 [data-theme="light"] .bulle-hotel__etat.est-fermee { color: #c21826; }
 .bulle-raffinerie .bulle-hotel__logo { height: 38px; padding: 4px; }
-body[data-indicateur="raffineries"] .ligne-hotel__logo, .choix-raffineries .ligne-hotel__logo { height: 24px; padding: 2px 3px; }
+body[data-indicateur="raffineries"] .ligne-hotel__logo, body[data-indicateur="grands-magasins"] .ligne-hotel__logo, .choix-raffineries .ligne-hotel__logo { height: 24px; padding: 2px 3px; }
 .ligne-hotel__logo.est-sans-logo { display: inline-flex; align-items: center; justify-content: center; }

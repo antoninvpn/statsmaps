@@ -283,8 +283,10 @@
      la langue de la page quand OpenStreetMap le connaît (« Allemagne »). */
   function nomDansLaLangue(expression) {
     if (Array.isArray(expression)) {
-      if (expression[0] === "get" && expression[1] === "name:latin") {
-        var nom = ["coalesce", ["get", "name:" + langue], ["get", "name:latin"]];
+      /* « name_en » aussi : c'est lui que le fond emploie pour les noms en
+         lettres latines (sinon « Germany » sur la carte française). */
+      if (expression[0] === "get" && (expression[1] === "name:latin" || expression[1] === "name_en")) {
+        var nom = ["coalesce", ["get", "name:" + langue], ["get", expression[1]]];
         var corriges = NOMS_CORRIGES[langue];
         if (!corriges) return nom;
         /* Reconnus par leur nom anglais : Odessa, au Texas, s'appelle
