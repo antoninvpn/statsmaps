@@ -3099,6 +3099,40 @@ MARQUES = [
      "adresse": "50 rue Croix-des-Petits-Champs",
      "lat": 48.865073, "lon": 2.340824,
      "url": {"fr": "https://isabelmarant.com/", "en": "https://isabelmarant.com/en"}},
+
+    # Skincycles Limited, siège au registre britannique (le site affiche encore un
+    # ancien code postal). Alice Henshaw : 75 % ou plus.
+    {"id": "skincycles", "n": "SkinCycles", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇳🇿", {"fr": "Alice Henshaw (fondatrice)", "en": "Alice Henshaw (founder)"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "106 Harley Street",
+     "lat": 51.521393, "lon": -0.147744,
+     "url": {"fr": "https://www.skincycles.com/", "en": "https://www.skincycles.com/"}},
+
+    # Uncover Skincare B.V. ; adresse « Headquarters » du site.
+    {"id": "jetskeultee", "n": "Dr. Jetske Ultee", "cat": "beaute", "d": "🇳🇱",
+     "proprio": [["🇳🇱", {"fr": "Jetske Ultee (fondatrice)", "en": "Jetske Ultee (founder)"}]],
+     "iso": "NLD", "v": {"fr": "Rotterdam", "en": "Rotterdam"},
+     "adresse": "Koningin Emmaplein 7",
+     "lat": 51.909973, "lon": 4.475676,
+     "url": {"fr": "https://www.dr-jetskeultee.com/", "en": "https://www.dr-jetskeultee.com/"}},
+
+    # Point à l'adresse de contact du site (la clinique). Le siège légal est à la
+    # campagne, dans le Kent, peut-être un logement : ne pas l'utiliser.
+    {"id": "drsams", "n": "Dr Sam's", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Sam Bunting (fondatrice)", "en": "Sam Bunting (founder)"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "41 Harley Street",
+     "lat": 51.518307, "lon": -0.146957,
+     "url": {"fr": "https://drsambunting.com/en-eu", "en": "https://drsambunting.com/"}},
+
+    # Même maison et même adresse que Laura Mercier.
+    {"id": "bareminerals", "n": "bareMinerals", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Orveon"], ["🇺🇸", "Advent International"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "579 Fifth Avenue",
+     "lat": 40.756625, "lon": -73.978011,
+     "url": {"fr": "https://www.bareminerals.com/", "en": "https://www.bareminerals.com/"}},
 ]
 
 
