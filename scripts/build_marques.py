@@ -3033,6 +3033,38 @@ MARQUES = [
      "adresse": "Ib Spang Olsens Gade 12",
      "lat": 56.216767, "lon": 10.148986,
      "url": {"fr": "https://rains.com/", "en": "https://rains.com/"}},
+
+    # Siège social à Weymouth ; création et site web à Londres. Vente étudiée depuis 2025 (Rothschild) : propriétaires à revoir.
+    {"id": "newlook", "n": "New Look", "cat": "economique", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Alcentra"], ["🇿🇦", "Brait"]],
+     "iso": "GBR", "v": {"fr": "Weymouth", "en": "Weymouth"},
+     "adresse": "New Look House, Mercery Road",
+     "lat": 50.633643, "lon": -2.460716,
+     "url": {"fr": "https://www.newlook.com/uk", "en": "https://www.newlook.com/uk"}},
+
+    # Même maison et même siège que Nivea.
+    {"id": "eucerin", "n": "Eucerin", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", "Beiersdorf"], ["🇩🇪", {"fr": "famille Herz (majoritaire)", "en": "Herz family (majority)"}]],
+     "iso": "DEU", "v": {"fr": "Hambourg", "en": "Hamburg"},
+     "adresse": "Beiersdorfstraße 1-9",
+     "lat": 53.582879, "lon": 9.95877,
+     "url": {"fr": "https://www.eucerin.fr/", "en": "https://www.eucerin.co.uk/"}},
+
+    # Société PLMB ; parts non publiées.
+    {"id": "mahoganycachemire", "n": "Mahogany Cachemire", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Vanessa Romain (fondatrice)", "en": "Vanessa Romain (founder)"}]],
+     "iso": "FRA", "v": {"fr": "Angers", "en": "Angers"},
+     "adresse": "32 rue des Prévoyants de l'Avenir",
+     "lat": 47.454661, "lon": -0.564039,
+     "url": {"fr": "https://www.mahogany-cachemire.fr/", "en": "https://www.mahogany-cashmere.com/"}},
+
+    # Marque de Lidl, sans site à elle : point au siège de Lidl, lien vers ses produits.
+    {"id": "cien", "n": "Cien", "cat": "beaute", "d": "🇩🇪",
+     "proprio": [["🇩🇪", "Lidl"], ["🇩🇪", {"fr": "Groupe Schwarz", "en": "Schwarz Group"}]],
+     "iso": "DEU", "v": {"fr": "Neckarsulm", "en": "Neckarsulm"},
+     "adresse": "Stiftsbergstraße 1",
+     "lat": 49.183494, "lon": 9.236749,
+     "url": {"fr": "https://www.lidl.fr/q/search?q=cien", "en": "https://www.lidl.co.uk/q/search?q=cien"}},
 ]
 
 
