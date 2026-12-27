@@ -2781,6 +2781,38 @@ MARQUES = [
      "adresse": "3800 NE 1st Avenue",
      "lat": 25.811956, "lon": -80.193532,
      "url": {"fr": "https://www.onesizebeauty.com/", "en": "https://www.onesizebeauty.com/"}},
+
+    # Bureaux donnés par elizabethscarlett.com (siège légal : Potters Bar) ; parts de 25 à 50 % chacun, Companies House.
+    {"id": "elizabethscarlett", "n": "Elizabeth Scarlett", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Elizabeth Scarlett Petrides (fondatrice)", "en": "Elizabeth Scarlett Petrides (founder)"}], ["🇬🇧", "Alexander Petrides"], ["🇬🇧", "Mishpocha Properties"]],
+     "iso": "GBR", "v": {"fr": "Brookmans Park, près de Londres", "en": "Brookmans Park, near London"},
+     "adresse": "The Transmitting House, Great North Road",
+     "lat": 51.728938, "lon": -0.177468,
+     "url": {"fr": "https://www.elizabethscarlett.com/en-eu", "en": "https://www.elizabethscarlett.com/"}},
+
+    # Parts de 25 à 50 % chacune, Companies House.
+    {"id": "refy", "n": "Refy", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Jenna Meek et Jess Hunt (fondatrices)", "en": "Jenna Meek and Jess Hunt (founders)"}]],
+     "iso": "GBR", "v": {"fr": "Manchester", "en": "Manchester"},
+     "adresse": "128 Fairfield Street",
+     "lat": 53.475408, "lon": -2.220426,
+     "url": {"fr": "https://refybeauty.com/", "en": "https://refybeauty.com/"}},
+
+    # Adresse donnée par tower28beauty.com ; parts non publiées.
+    {"id": "tower28", "n": "Tower 28", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Amy Liu (fondatrice)", "en": "Amy Liu (founder)"}], ["🇺🇸", "Prelude Growth Partners"]],
+     "iso": "USA", "v": {"fr": "Santa Monica, près de Los Angeles", "en": "Santa Monica, near Los Angeles"},
+     "adresse": "2633 Lincoln Boulevard",
+     "lat": 34.006551, "lon": -118.47467,
+     "url": {"fr": "https://www.tower28beauty.com/", "en": "https://www.tower28beauty.com/"}},
+
+    # Société absorbée par Puig France (janvier 2026) : même adresse que Rabanne et Jean Paul Gaultier.
+    {"id": "ninaricci", "n": "Nina Ricci", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "65-67 avenue des Champs-Élysées",
+     "lat": 48.870505, "lon": 2.304197,
+     "url": {"fr": "https://www.ninaricci.com/fr-fr", "en": "https://www.ninaricci.com/"}},
 ]
 
 
