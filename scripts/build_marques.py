@@ -2992,6 +2992,47 @@ MARQUES = [
      "adresse": "115 Cotham Road, Kew",
      "lat": -37.807699, "lon": 145.039434,
      "url": {"fr": "https://www.bonds.com.au/", "en": "https://www.bonds.com.au/"}},
+
+    # Atelier familial à Kyiv, adresse non publiée ; point au showroom annoncé par le site. Ne pas utiliser
+    # l'adresse légale (rue Honoré-de-Balzac) : sans doute un logement.
+    {"id": "leonchenko", "n": "Leonchenko", "cat": "premium", "d": "🇺🇦",
+     "proprio": [["🇺🇦", {"fr": "famille Leonchenko", "en": "Leonchenko family"}]],
+     "iso": "UKR", "v": {"fr": "Kyiv", "en": "Kyiv"},
+     "adresse": "44 Olesia Honchara Street",
+     "lat": 50.450681, "lon": 30.50399,
+     "url": {"fr": "https://leonchenko.com.ua/", "en": "https://leonchenko.com.ua/en/"}},
+
+    {"id": "goyard", "n": "Goyard", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Signoles", "en": "Signoles family"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "16 place Vendôme",
+     "lat": 48.86731, "lon": 2.330294,
+     "url": {"fr": "https://www.goyard.com/eu_fr/", "en": "https://www.goyard.com/"}},
+
+    # 83 % achetés par L'Occitane en 2021 ; rachat du reste prévu entre 2026 et 2028.
+    {"id": "soldejaneiro", "n": "Sol de Janeiro", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇱🇺", {"fr": "Groupe L'Occitane", "en": "L'Occitane Group"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "60 East 42nd Street",
+     "lat": 40.752108, "lon": -73.978746,
+     "url": {"fr": "https://soldejaneiro.com/", "en": "https://soldejaneiro.com/"}},
+
+    # Rachat par Unilever cité par des annuaires, jamais confirmé.
+    {"id": "sundayriley", "n": "Sunday Riley", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Sunday Riley (fondatrice)", "en": "Sunday Riley (founder)"}]],
+     "iso": "USA", "v": {"fr": "Houston", "en": "Houston"},
+     "adresse": "4444 Westheimer Road",
+     "lat": 29.743518, "lon": -95.453098,
+     "url": {"fr": "https://sundayriley.com/", "en": "https://sundayriley.com/"}},
+
+    # Registre danois : Hesselager 50 à 67 %, Lotko 25 %.
+    {"id": "rains", "n": "Rains", "cat": "premium", "d": "🇩🇰",
+     "proprio": [["🇩🇰", {"fr": "Daniel Brix Hesselager (cofondateur, majoritaire)", "en": "Daniel Brix Hesselager (co-founder, majority)"}],
+                 ["🇩🇰", {"fr": "Philip Lotko (cofondateur)", "en": "Philip Lotko (co-founder)"}]],
+     "iso": "DNK", "v": {"fr": "Aarhus", "en": "Aarhus"},
+     "adresse": "Ib Spang Olsens Gade 12",
+     "lat": 56.216767, "lon": 10.148986,
+     "url": {"fr": "https://rains.com/", "en": "https://rains.com/"}},
 ]
 
 
