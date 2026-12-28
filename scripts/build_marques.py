@@ -3565,6 +3565,38 @@ MARQUES = [
      "adresse": "98 rue de l'Université",
      "lat": 48.859824, "lon": 2.322308,
      "url": {"fr": "https://www.rogervivier.com/fr-fr/home/", "en": "https://www.rogervivier.com/"}},
+    # Même siège que Klorane et Avène (Pierre Fabre Dermo-Cosmétique), affiché sur le site.
+    {"id": "ducray", "n": "Ducray", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Pierre Fabre"], ["🇫🇷", "Fondation Pierre Fabre"]],
+     "iso": "FRA", "v": {"fr": "Lavaur, près de Toulouse", "en": "Lavaur, near Toulouse"},
+     "adresse": "Les Cauquillous",
+     "lat": 43.724019, "lon": 1.748281,
+     "url": {"fr": "https://www.ducray.com/fr-fr", "en": "https://www.ducray.com/"}},
+
+    # Née à Londres ; dirigée par Kao USA. Kao est cotée sans actionnaire majoritaire.
+    {"id": "johnfrieda", "n": "John Frieda", "cat": "beaute", "d": "🇬🇧",
+     "proprio": [["🇯🇵", "Kao Corporation"]],
+     "iso": "USA", "v": {"fr": "Cincinnati", "en": "Cincinnati"},
+     "adresse": "2535 Spring Grove Avenue",
+     "lat": 39.127958, "lon": -84.536301,
+     "url": {"fr": "https://www.johnfrieda.com/fr-fr/accueil/", "en": "https://us.johnfrieda.com/"}},
+
+    # Le fonds Ficus détient 20 % en 2026 et doit devenir majoritaire à terme.
+    {"id": "leanature", "n": "Léa Nature", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Kloboukoff (majoritaire)", "en": "Kloboukoff family (majority)"}], ["🇫🇷", {"fr": "fonds de dotation Ficus", "en": "Ficus endowment fund"}, 20]],
+     "iso": "FRA", "v": {"fr": "Périgny, près de La Rochelle", "en": "Périgny, near La Rochelle"},
+     "adresse": "23 avenue Paul Langevin",
+     "lat": 46.162276, "lon": -1.092857,
+     "url": {"fr": "https://www.leanature.com/", "en": "https://www.leanature.com/"}},
+
+    # Bureaux de la marque ; la boutique d'origine est au 109 Third Avenue.
+    {"id": "kiehls", "n": "Kiehl's", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "435 Hudson Street",
+     "lat": 40.73051, "lon": -74.007194,
+     "url": {"fr": "https://www.kiehls.fr/", "en": "https://www.kiehls.com/"}},
+
 ]
 
 
