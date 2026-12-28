@@ -3293,6 +3293,70 @@ MARQUES = [
      "adresse": "68 rue Pierre Charron",
      "lat": 48.869961, "lon": 2.304415,
      "url": {"fr": "https://www.manceraparfums.com/fr/", "en": "https://www.manceraparfums.com/en/"}},
+
+    # Adresse de la politique de confidentialité du site (Carolina Herrera Ltd).
+    {"id": "carolinaherrera", "n": "Carolina Herrera", "cat": "luxe", "d": "🇺🇸",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "501 Seventh Avenue",
+     "lat": 40.753016, "lon": -73.988927,
+     "url": {"fr": "https://www.carolinaherrera.com/fr/fr", "en": "https://www.carolinaherrera.com/us/en"}},
+
+    # Siège légal affiché sur le site ; point sur l'immeuble du Business Park le plus proche de la position donnée par une agence. Séparée de Huda Beauty en 2025 ; parts non publiées officiellement.
+    {"id": "kayali", "n": "Kayali", "cat": "beaute", "d": "🇦🇪",
+     "proprio": [["🇺🇸", "General Atlantic"], ["🇺🇸", {"fr": "Mona Kattan (fondatrice)", "en": "Mona Kattan (founder)"}]],
+     "iso": "ARE", "v": {"fr": "Dubaï", "en": "Dubai"},
+     "adresse": "Business Park, Building A1, Dubai South",
+     "lat": 24.909754, "lon": 55.118044,
+     "url": {"fr": "https://kayali.com/", "en": "https://kayali.com/"}},
+
+    # Siège légal affiché sur le site. Puig majoritaire depuis 2018.
+    {"id": "driesvannoten", "n": "Dries Van Noten", "cat": "luxe", "d": "🇧🇪",
+     "proprio": [["🇪🇸", {"fr": "Puig (majoritaire)", "en": "Puig (majority)"}], ["🇧🇪", {"fr": "Dries Van Noten (minoritaire)", "en": "Dries Van Noten (minority)"}]],
+     "iso": "BEL", "v": {"fr": "Anvers", "en": "Antwerp"},
+     "adresse": "Godefriduskaai 36",
+     "lat": 51.227875, "lon": 4.408648,
+     "url": {"fr": "https://www.driesvannoten.com/", "en": "https://www.driesvannoten.com/"}},
+
+    # Le site ne dit que « Dubaï » ; quartier Business Bay d'après un annuaire : point au milieu du quartier.
+    {"id": "emiratespride", "n": "Emirates Pride", "cat": "beaute", "d": "🇦🇪",
+     "proprio": [["🇦🇪", {"fr": "Mohammed Ibrahim (fondateur)", "en": "Mohammed Ibrahim (founder)"}]],
+     "iso": "ARE", "v": {"fr": "Dubaï", "en": "Dubai"},
+     "adresse": "Business Bay",
+     "lat": 25.179456, "lon": 55.268371,
+     "url": {"fr": "https://emiratespride.com/", "en": "https://emiratespride.com/"}},
+
+    # Mentions légales de bykilian.fr : ELCO SAS (Estée Lauder France), même immeuble que Darphin.
+    {"id": "kilian", "n": "Kilian Paris", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "48 rue Cambon",
+     "lat": 48.868962, "lon": 2.328356,
+     "url": {"fr": "https://www.bykilian.fr/", "en": "https://www.bykilian.com/"}},
+
+    # Siège d'après le registre.
+    {"id": "franciskurkdjian", "n": "Maison Francis Kurkdjian", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "35 boulevard des Capucines",
+     "lat": 48.869947, "lon": 2.329862,
+     "url": {"fr": "https://www.franciskurkdjian.com/eu-fr", "en": "https://www.franciskurkdjian.com/"}},
+
+    # Marque de Création Réalisation Marketing Paris (conditions du site) ; actionnaires non publiés.
+    {"id": "alexandrej", "n": "Alexandre.J", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Création Réalisation Marketing Paris (actionnaires non communiqués)", "en": "Création Réalisation Marketing Paris (shareholders not disclosed)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "32 avenue de l'Opéra",
+     "lat": 48.868325, "lon": 2.333515,
+     "url": {"fr": "https://www.alexandre-j.com/", "en": "https://www.alexandre-j.com/"}},
+
+    # Siège social des mentions légales (immeuble de bureaux, sans doute une domiciliation).
+    {"id": "coelia", "n": "Coelia", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Billel Fathallah (fondateur)", "en": "Billel Fathallah (founder)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "59 rue de Ponthieu",
+     "lat": 48.872152, "lon": 2.304933,
+     "url": {"fr": "https://coeliaparfums.com/", "en": "https://coeliaparfums.com/en"}},
 ]
 
 
