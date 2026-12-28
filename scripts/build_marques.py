@@ -3613,6 +3613,51 @@ MARQUES = [
      "lat": 43.657494, "lon": 6.922178,
      "url": {"fr": "https://www.fragonard.com/fr-fr/", "en": "https://www.fragonard.com/en-int/"}},
 
+    # Siège des bureaux ; Capri Holdings est cotée, sans actionnaire majoritaire (Versace vendue à Prada en 2025).
+    {"id": "michaelkors", "n": "Michael Kors", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Capri Holdings"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "11 West 42nd Street",
+     "lat": 40.75428, "lon": -73.981856,
+     "url": {"fr": "https://www.michaelkors.fr/", "en": "https://www.michaelkors.com/"}},
+
+    {"id": "boucheron", "n": "Boucheron", "cat": "joaillerie", "d": "🇫🇷",
+     "proprio": KERING,
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "26 place Vendôme",
+     "lat": 48.867898, "lon": 2.330198,
+     "url": {"fr": "https://www.boucheron.com/fr_fr/", "en": "https://www.boucheron.com/"}},
+
+    # Siège affiché sur le site ; point estimé d'après les numéros 99 et 101 de la rue. Actionnaires non publiés.
+    {"id": "browns", "n": "Browns", "cat": "joaillerie", "d": "🇿🇦",
+     "proprio": [["🇿🇦", {"fr": "famille Brown", "en": "Brown family"}]],
+     "iso": "ZAF", "v": {"fr": "Randburg, près de Johannesburg", "en": "Randburg, near Johannesburg"},
+     "adresse": "105 Conrad Drive, Blairgowrie",
+     "lat": -26.11395, "lon": 28.01885,
+     "url": {"fr": "https://brownsjewellers.com/", "en": "https://brownsjewellers.com/"}},
+
+    {"id": "buccellati", "n": "Buccellati", "cat": "joaillerie", "d": "🇮🇹",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Brisa 5",
+     "lat": 45.464667, "lon": 9.180271,
+     "url": {"fr": "https://www.buccellati.com/fr_fr/", "en": "https://www.buccellati.com/en_us/"}},
+
+    # Née à Beyrouth en 1860, installée à Genève depuis 1983.
+    {"id": "chatila", "n": "Chatila", "cat": "joaillerie", "d": "🇱🇧",
+     "proprio": [["🇨🇭", {"fr": "famille Chatila", "en": "Chatila family"}]],
+     "iso": "CHE", "v": {"fr": "Genève", "en": "Geneva"},
+     "adresse": "29 rue du Rhône",
+     "lat": 46.204221, "lon": 6.147565,
+     "url": {"fr": "https://www.chatila.com/", "en": "https://www.chatila.com/"}},
+
+    {"id": "montblanc", "n": "Montblanc", "cat": "luxe", "d": "🇩🇪",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "DEU", "v": {"fr": "Hambourg", "en": "Hamburg"},
+     "adresse": "Hellgrundweg 100",
+     "lat": 53.594464, "lon": 9.899852,
+     "url": {"fr": "https://www.montblanc.com/fr-fr", "en": "https://www.montblanc.com/"}},
+
 ]
 
 
