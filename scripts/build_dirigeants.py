@@ -165,6 +165,14 @@ TITRES = {
                                            "Présidente du gouvernement par intérim"),
     "Caretaker President of the Government": ("Président du gouvernement chargé des affaires courantes",
                                               "Présidente du gouvernement chargée des affaires courantes"),
+    "President of the Council of Ministers":
+        ("Président du Conseil des ministres", "Présidente du Conseil des ministres"),
+    "Acting President of the Council of Ministers":
+        ("Président du Conseil des ministres par intérim",
+         "Présidente du Conseil des ministres par intérim"),
+    "Caretaker President of the Council of Ministers":
+        ("Président du Conseil des ministres chargé des affaires courantes",
+         "Présidente du Conseil des ministres chargée des affaires courantes"),
     "Chancellor": ("Chancelier", "Chancelière"),
     "Federal Chancellor": ("Chancelier fédéral", "Chancelière fédérale"),
     "King": ("Roi", "Reine"), "Queen": ("Roi", "Reine"), "Emir": ("Émir", "Émir"),
@@ -572,6 +580,9 @@ def telecharger_photo(adresse, chemin):
 # Government » : la nuance (par intérim, affaires courantes) est gardée.
 NOMS_DE_FONCTION = {
     "ESP": ("Prime Minister", "President of the Government"),
+    # « Presidente del Consiglio dei ministri » (demandé par Antonin le
+    # 28 décembre 2026).
+    "ITA": ("Prime Minister", "President of the Council of Ministers"),
 }
 
 
