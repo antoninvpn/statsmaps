@@ -3541,6 +3541,30 @@ MARQUES = [
      "adresse": "Bellerivestrasse 36",
      "lat": 47.357516, "lon": 8.549631,
      "url": {"fr": "https://www.laprairie.com/fr-fr", "en": "https://www.laprairie.com/en-int"}},
+
+    # Établissement d'ELCO (Estée Lauder France) à l'enseigne Frédéric Malle, ouvert au registre.
+    {"id": "fredericmalle", "n": "Frédéric Malle", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "21 rue du Mont Thabor",
+     "lat": 48.866475, "lon": 2.326015,
+     "url": {"fr": "https://www.fredericmalle.com/", "en": "https://www.fredericmalle.com/"}},
+
+    # Cotée sans actionnaire majoritaire (règle d'Antonin : nom de la société). Numéro absent d'OpenStreetMap : point sur un bâtiment du site de Limited Parkway.
+    {"id": "victoriassecret", "n": "Victoria's Secret", "cat": "economique", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Victoria's Secret & Co."]],
+     "iso": "USA", "v": {"fr": "Reynoldsburg, près de Columbus", "en": "Reynoldsburg, near Columbus"},
+     "adresse": "4 Limited Parkway East",
+     "lat": 39.984017, "lon": -82.770347,
+     "url": {"fr": "https://fr.victoriassecret.com/fr/", "en": "https://www.victoriassecret.com/"}},
+
+    # Siège « Maison Vivier » depuis octobre 2025 ; la société mère juridique est celle de Tod's (Italie).
+    {"id": "rogervivier", "n": "Roger Vivier", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇮🇹", "Tod's"], ["🇮🇹", {"fr": "famille Della Valle (majoritaire)", "en": "Della Valle family (majority)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "98 rue de l'Université",
+     "lat": 48.859824, "lon": 2.322308,
+     "url": {"fr": "https://www.rogervivier.com/fr-fr/home/", "en": "https://www.rogervivier.com/"}},
 ]
 
 
