@@ -3245,6 +3245,54 @@ MARQUES = [
      "adresse": "Boodles House, 35 Lord Street",
      "lat": 53.405458, "lon": -2.98844,
      "url": {"fr": "https://www.boodles.com/", "en": "https://www.boodles.com/"}},
+
+    # Mentions légales : C.I.R., Olivier Blondeau président ; parts non publiées.
+    {"id": "trudon", "n": "Trudon", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "C.I.R. (dirigée par Olivier Blondeau)", "en": "C.I.R. (headed by Olivier Blondeau)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "23 rue d'Anjou",
+     "lat": 48.870962, "lon": 2.321448,
+     "url": {"fr": "https://trudon.com/eu_fr/", "en": "https://trudon.com/eu_en/"}},
+
+    # Siège légal affiché sur le site ; adresse partagée avec d'autres sociétés (sans doute une domiciliation). Parts non publiées.
+    {"id": "focusskincare", "n": "Focus Skincare", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Léonard Mazzara (fondateur)", "en": "Léonard Mazzara (founder)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "40 rue Alexandre Dumas",
+     "lat": 48.853611, "lon": 2.393233,
+     "url": {"fr": "https://www.focusskincare.fr/", "en": "https://www.focusskincare.fr/"}},
+
+    # Rue tirée d'un annuaire (Hornsgatan 15) ; d'autres donnent Kocksgatan 52 ou Fiskargatan 8, même quartier.
+    {"id": "byredo", "n": "Byredo", "cat": "beaute", "d": "🇸🇪",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Hornsgatan 15",
+     "lat": 59.31897, "lon": 18.068569,
+     "url": {"fr": "https://www.byredo.com/eu_fr", "en": "https://www.byredo.com/"}},
+
+    # Société Les Salons du Palais Royal Shiseido.
+    {"id": "sergelutens", "n": "Serge Lutens", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇯🇵", "Shiseido"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "25 rue de Valois",
+     "lat": 48.864914, "lon": 2.338619,
+     "url": {"fr": "https://sergelutens.fr/", "en": "https://sergelutens.com/"}},
+
+    # Née à Paris ; siège légal à Chartres (site de Puig), d'après les mentions légales.
+    {"id": "artisanparfumeur", "n": "L'Artisan Parfumeur", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇪🇸", "Puig"]],
+     "iso": "FRA", "v": {"fr": "Chartres", "en": "Chartres"},
+     "adresse": "1 rue Charles Tellier",
+     "lat": 48.433434, "lon": 1.5131,
+     "url": {"fr": "https://www.artisanparfumeur.com/fr/fr/", "en": "https://www.artisanparfumeur.com/"}},
+
+    # Fondée par Pierre Montale. Société CLD (Création Luxe Design), actionnaires non publiés.
+    {"id": "mancera", "n": "Mancera", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Création Luxe Design (actionnaires non communiqués)", "en": "Création Luxe Design (shareholders not disclosed)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "68 rue Pierre Charron",
+     "lat": 48.869961, "lon": 2.304415,
+     "url": {"fr": "https://www.manceraparfums.com/fr/", "en": "https://www.manceraparfums.com/en/"}},
 ]
 
 
