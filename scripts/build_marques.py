@@ -3357,6 +3357,70 @@ MARQUES = [
      "adresse": "59 rue de Ponthieu",
      "lat": 48.872152, "lon": 2.304933,
      "url": {"fr": "https://coeliaparfums.com/", "en": "https://coeliaparfums.com/en"}},
+
+    # Siège des conditions de vente du site (maison installée là depuis 2023) ; le registre donne 14 rue Royale, siège de L'Oréal.
+    {"id": "mugler", "n": "Mugler", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "32 rue Notre-Dame-des-Victoires",
+     "lat": 48.868275, "lon": 2.341877,
+     "url": {"fr": "https://fashion.mugler.com/", "en": "https://fashion.mugler.com/"}},
+
+    # Née à Paris (Sonia Constant) ; les mentions légales donnent Scent Design SA à Genève. Actionnaires non publiés.
+    {"id": "ellak", "n": "Ella K", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇨🇭", {"fr": "Scent Design SA (actionnaires non communiqués)", "en": "Scent Design SA (shareholders not disclosed)"}]],
+     "iso": "CHE", "v": {"fr": "Genève", "en": "Geneva"},
+     "adresse": "3 boulevard des Philosophes",
+     "lat": 46.197642, "lon": 6.143786,
+     "url": {"fr": "https://www.ellakparfums.com/", "en": "https://www.ellakparfums.com/en"}},
+
+    # Société Le Parfumeur SAS. Levée de 2,5 M€ auprès d'investisseurs privés non nommés.
+    {"id": "bonparfumeur", "n": "Bon Parfumeur", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Ludovic Bonneton (fondateur) et investisseurs privés", "en": "Ludovic Bonneton (founder) and private investors"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "68 rue du Faubourg Poissonnière",
+     "lat": 48.875936, "lon": 2.348547,
+     "url": {"fr": "https://www.bonparfumeur.com/", "en": "https://www.bonparfumeur.com/"}},
+
+    # À SUIVRE : Puig doit racheter 75 % (annonce du 27/11/2026, conclusion prévue au 2e trimestre 2027), Julien Sprecher gardant 25 %. Pas encore conclu.
+    {"id": "parfumsdemarly", "n": "Parfums de Marly", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇺🇸", {"fr": "Advent International (majoritaire)", "en": "Advent International (majority)"}], ["🇫🇷", {"fr": "Julien Sprecher (fondateur)", "en": "Julien Sprecher (founder)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "17 rue de la Paix",
+     "lat": 48.869749, "lon": 2.331523,
+     "url": {"fr": "https://parfums-de-marly.com/", "en": "https://parfums-de-marly.com/"}},
+
+    # Adresse d'après Wikipédia ; parts minoritaires de 2024 sans pourcentage publié.
+    {"id": "therow", "n": "The Row", "cat": "luxe", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "Mary-Kate et Ashley Olsen (majoritaires)", "en": "Mary-Kate and Ashley Olsen (majority)"}], ["🇫🇷", {"fr": "familles Wertheimer et Bettencourt Meyers (minoritaires)", "en": "Wertheimer and Bettencourt Meyers families (minority)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "609 Greenwich Street",
+     "lat": 40.730077, "lon": -74.008136,
+     "url": {"fr": "https://www.therow.com/", "en": "https://www.therow.com/"}},
+
+    # Même adresse que Mixa (L'Oréal). Le site cadum.fr n'existe plus (28/12/2026) : lien vers L'Oréal.
+    {"id": "cadum", "n": "Cadum", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Levallois-Perret, près de Paris", "en": "Levallois-Perret, near Paris"},
+     "adresse": "30 rue d'Alsace",
+     "lat": 48.891366, "lon": 2.296421,
+     "url": {"fr": "https://www.loreal.com/fr/consumer-products-division/", "en": "https://www.loreal.com/en/consumer-products-division/"}},
+
+    # Société Mononoke ; siège des mentions légales et du registre, aussi la boutique.
+    {"id": "louisgabrielnouchi", "n": "Louis Gabriel Nouchi", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Louis Gabriel Nouchi (fondateur) et Pauline Duval", "en": "Louis Gabriel Nouchi (founder) and Pauline Duval"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "4 rue Oberkampf",
+     "lat": 48.862723, "lon": 2.367641,
+     "url": {"fr": "https://www.louisgabrielnouchi.com/", "en": "https://www.louisgabrielnouchi.com/en"}},
+
+    # Siège des mentions légales et du registre. Levée d'1 M€, investisseurs non nommés.
+    {"id": "ateliermateri", "n": "Atelier Materi", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Véronique Le Bihan (fondatrice) et investisseurs", "en": "Véronique Le Bihan (founder) and investors"}]],
+     "iso": "FRA", "v": {"fr": "Bordeaux", "en": "Bordeaux"},
+     "adresse": "45 cours de Verdun",
+     "lat": 44.850673, "lon": -0.574715,
+     "url": {"fr": "https://atelier-materi.com/", "en": "https://atelier-materi.com/"}},
 ]
 
 
