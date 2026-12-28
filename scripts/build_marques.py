@@ -73,8 +73,7 @@ MARQUES = [
 
     # Cotée à Londres, sans propriétaire principal.
     {"id": "burberry", "n": "Burberry", "cat": "luxe", "d": "🇬🇧",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇬🇧", "Burberry Group plc"]],
      "iso": "GBR", "v": LONDRES, "adresse": "Horseferry House, Horseferry Road",
      "lat": 51.4943821, "lon": -0.1264842,
      "url": {"fr": "https://fr.burberry.com/", "en": "https://www.burberry.com/"}},
@@ -549,8 +548,7 @@ MARQUES = [
     # --- 23/12/2026, suite ---
 
     {"id": "shiseido", "n": "Shiseido", "cat": "beaute", "d": "🇯🇵",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇯🇵", "Shiseido Company, Limited"]],
      "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
      "adresse": "7-5-5 Ginza",
      "lat": 35.669964, "lon": 139.761597,
@@ -732,8 +730,7 @@ MARQUES = [
      "url": {"fr": "https://www.aspinaloflondon.com/", "en": "https://www.aspinaloflondon.com/"}},
 
     {"id": "abercrombie", "n": "Abercrombie & Fitch", "cat": "premium", "d": "🇺🇸",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇺🇸", "Abercrombie & Fitch Co."]],
      "iso": "USA", "v": {"fr": "New Albany (Ohio)", "en": "New Albany (Ohio)"},
      "adresse": "6301 Fitch Path",
      "lat": 40.092652, "lon": -82.775594,
@@ -1033,8 +1030,7 @@ MARQUES = [
 
     # Jay Schottenstein (PDG) et son épouse : 9,61 % au 05/05/2026.
     {"id": "americaneagle", "n": "American Eagle Outfitters", "cat": "economique", "d": "🇺🇸",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇺🇸", "American Eagle Outfitters, Inc."]],
      "iso": "USA", "v": {"fr": "Pittsburgh", "en": "Pittsburgh"},
      "adresse": "77 Hot Metal Street",
      "lat": 40.426805, "lon": -79.963465,
@@ -1073,8 +1069,7 @@ MARQUES = [
      "url": {"fr": "https://www.salomon.com/", "en": "https://www.salomon.com/"}},
 
     {"id": "crocs", "n": "Crocs", "cat": "economique", "d": "🇺🇸",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇺🇸", "Crocs, Inc."]],
      "iso": "USA", "v": {"fr": "Broomfield, près de Denver", "en": "Broomfield, near Denver"},
      "adresse": "500 Eldorado Boulevard",
      "lat": 39.92292, "lon": -105.129229,
@@ -1160,8 +1155,7 @@ MARQUES = [
      "url": {"fr": "https://eu.puma.com/fr/fr/home", "en": "https://us.puma.com/us/en"}},
 
     {"id": "adidas", "n": "Adidas", "cat": "sport", "d": "🇩🇪",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇩🇪", "Adidas AG"]],
      "iso": "DEU", "v": {"fr": "Herzogenaurach, près de Nuremberg", "en": "Herzogenaurach, near Nuremberg"},
      "adresse": "Adi-Dassler-Straße 1",
      "lat": 49.579679, "lon": 10.916726,
@@ -1583,7 +1577,7 @@ MARQUES = [
 
     # Cotée à New York ; propriétaire de Rhode.
     {"id": "elf", "n": "e.l.f. Beauty", "cat": "beaute", "d": "🇺🇸",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire", "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇺🇸", "e.l.f. Beauty, Inc."]],
      "iso": "USA", "v": {"fr": "Oakland, près de San Francisco", "en": "Oakland, near San Francisco"},
      "adresse": "601 12th Street",
      "lat": 37.804287, "lon": -122.276373,
@@ -2173,8 +2167,7 @@ MARQUES = [
      "url": {"fr": "https://lemanegeabijoux.leclerc/", "en": "https://lemanegeabijoux.leclerc/"}},
 
     {"id": "pandora", "n": "Pandora", "cat": "joaillerie", "d": "🇩🇰",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇩🇰", "Pandora A/S"]],
      "iso": "DNK", "v": {"fr": "Copenhague", "en": "Copenhagen"},
      "adresse": "Havneholmen 17-19",
      "lat": 55.660651, "lon": 12.561623,
@@ -2198,8 +2191,7 @@ MARQUES = [
 
     # Siège déplacé de Minatojima à Sannomiya le 01/01/2025.
     {"id": "asics", "n": "Asics", "cat": "sport", "d": "🇯🇵",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire",
-                       "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇯🇵", "Asics Corporation"]],
      "iso": "JPN", "v": {"fr": "Kobe", "en": "Kobe"},
      "adresse": "1-2-4 Sannomiya-cho, Chuo-ku",
      "lat": 34.69038, "lon": 135.192932,
@@ -2320,7 +2312,7 @@ MARQUES = [
 
     # En bourse (Euronext Growth) depuis le 14/07/2026.
     {"id": "leslipfrancais", "n": "Le Slip Français", "cat": "premium", "d": "🇫🇷",
-     "proprio": [["", {"fr": "cotée en bourse, sans actionnaire majoritaire", "en": "publicly listed, no majority shareholder"}]],
+     "proprio": [["🇫🇷", "Le Slip Français SA"]],
      "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
      "adresse": "6 rue de Paradis",
      "lat": 48.874562, "lon": 2.354691,
