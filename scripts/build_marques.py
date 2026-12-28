@@ -3517,6 +3517,30 @@ MARQUES = [
      "adresse": "16 place Vendôme",
      "lat": 48.867291, "lon": 2.330291,
      "url": {"fr": "https://www.azzaro.com/fr/parfums", "en": "https://www.azzaro.com/en/fragrances"}},
+
+    # Fabrique et bureaux d'Al Mawaleh (OpenStreetMap) ; le site ne donne qu'une boîte postale à Mascate. L'Oréal minoritaire depuis 2025, part non publiée.
+    {"id": "amouage", "n": "Amouage", "cat": "beaute", "d": "🇴🇲",
+     "proprio": [["🇴🇲", {"fr": "SABCO (majoritaire)", "en": "SABCO (majority)"}], ["🇫🇷", {"fr": "L'Oréal Groupe (minoritaire)", "en": "L'Oréal Groupe (minority)"}]],
+     "iso": "OMN", "v": {"fr": "Mascate", "en": "Muscat"},
+     "adresse": "Al Mawaleh",
+     "lat": 23.591264, "lon": 58.23804,
+     "url": {"fr": "https://amouage.com/en-eu", "en": "https://amouage.com/"}},
+
+    # Même catégorie que Trudon et Voluspa.
+    {"id": "yankeecandle", "n": "Yankee Candle", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Newell Brands"]],
+     "iso": "USA", "v": {"fr": "South Deerfield (Massachusetts)", "en": "South Deerfield (Massachusetts)"},
+     "adresse": "16 Yankee Candle Way",
+     "lat": 42.496338, "lon": -72.612162,
+     "url": {"fr": "https://www.yankeecandle.com/", "en": "https://www.yankeecandle.com/"}},
+
+    # Siège des mentions légales. Beiersdorf : voir Nivea.
+    {"id": "laprairie", "n": "La Prairie", "cat": "beaute", "d": "🇨🇭",
+     "proprio": [["🇩🇪", "Beiersdorf"], ["🇩🇪", {"fr": "famille Herz (majoritaire)", "en": "Herz family (majority)"}]],
+     "iso": "CHE", "v": {"fr": "Zurich", "en": "Zurich"},
+     "adresse": "Bellerivestrasse 36",
+     "lat": 47.357516, "lon": 8.549631,
+     "url": {"fr": "https://www.laprairie.com/fr-fr", "en": "https://www.laprairie.com/en-int"}},
 ]
 
 
