@@ -50,9 +50,10 @@
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  /* L'apostrophe du clavier (') et celle du texte (’) comptent pareil : « macy's ». */
   function sansAccents(texte) {
     return String(texte || "").normalize("NFD")
-      .replace(/[̀-ͯ]/g, "").toLowerCase();
+      .replace(/[̀-ͯ]/g, "").replace(/’/g, "'").toLowerCase();
   }
 
   function couleurCSS(nom) {

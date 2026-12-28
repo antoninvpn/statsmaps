@@ -37,6 +37,7 @@ DOSSIER = os.path.join(RACINE, "data", "grands-magasins")
 
 PARIS = {"fr": "Paris", "en": "Paris"}
 LONDRES = {"fr": "Londres", "en": "London"}
+NEW_YORK = {"fr": "New York", "en": "New York"}
 
 # n = le nom ; d = le drapeau ; p = à qui il appartient lui-même.
 PROPRIETAIRES = {
@@ -57,6 +58,10 @@ PROPRIETAIRES = {
     "motier": {"n": {"fr": "Groupe Galeries Lafayette", "en": "Galeries Lafayette Group"}, "d": "🇫🇷",
                "p": [["🇫🇷", "Motier"],
                      ["🇫🇷", {"fr": "famille Moulin-Houzé", "en": "Moulin-Houzé family"}]]},
+    # Ex-Saks Global, sortie de faillite fin juin 2026 : ses deux grands créanciers la contrôlent.
+    "exemplar": {"n": "Exemplar Luxury Group", "d": "🇺🇸",
+                 "p": [["🇺🇸", "Pentwater Capital"], ["🇺🇸", "Bracebridge Capital"]]},
+    "macysinc": {"n": "Macy’s, Inc.", "d": "🇺🇸"},
     "cottendin": {"n": {"fr": "Équipe de direction menée par Karl-Stéphane Cottendin",
                         "en": "Management team led by Karl-Stéphane Cottendin"}, "d": "🇫🇷"},
 }
@@ -124,6 +129,18 @@ LIEUX = [
      "lat": 48.85747, "lon": 2.35335, "ouvert": "1856", "ferme": "2026-12-27", "qui": [["cottendin"]],
      "note": {"fr": "L’immeuble appartient au fonds canadien Brookfield.",
               "en": "The building belongs to the Canadian fund Brookfield."}},
+
+    {"id": "saks", "n": "Saks Fifth Avenue", "type": "g", "etat": "o",
+     "iso": "USA", "v": NEW_YORK, "adresse": "611 Fifth Avenue",
+     "lat": 40.75802, "lon": -73.97695, "ouvert": "1924-09-15", "qui": [["exemplar"]],
+     "url": "https://www.saksfifthavenue.com/"},
+
+    {"id": "macys", "n": "Macy’s", "type": "g", "etat": "o",
+     "iso": "USA", "v": NEW_YORK, "adresse": "151 West 34th Street",
+     "lat": 40.75089, "lon": -73.98926, "ouvert": "1902-11-08", "qui": [["macysinc"]],
+     "note": {"fr": "Le premier Macy’s de New York a ouvert en 1858, plus au sud. Macy’s, Inc. est cotée en bourse, sans actionnaire majoritaire.",
+              "en": "The first Macy’s in New York opened in 1858, further south. Macy’s, Inc. is publicly listed, with no majority shareholder."},
+     "url": "https://www.macys.com/"},
 ]
 
 
@@ -143,7 +160,7 @@ def main():
             x["l"] = logos[x["id"]]
     servis = {q[0] for x in LIEUX for q in x["qui"]}
     with open(os.path.join(DOSSIER, "grands-magasins.json"), "w", encoding="utf-8") as f:
-        json.dump({"maj": "2026-12-27",
+        json.dump({"maj": "2026-12-28",
                    "proprietaires": {k: v for k, v in PROPRIETAIRES.items() if k in servis},
                    "lieux": LIEUX}, f, ensure_ascii=False, separators=(",", ":"))
     print("%d lieux, dont %d avec logo ; %d fermé(s)"
