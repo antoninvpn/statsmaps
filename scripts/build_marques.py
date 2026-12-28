@@ -3658,6 +3658,45 @@ MARQUES = [
      "lat": 53.594464, "lon": 9.899852,
      "url": {"fr": "https://www.montblanc.com/fr-fr", "en": "https://www.montblanc.com/"}},
 
+    # Adresse des conditions de vente du site (Flintholm House), plus récente que celle de Wikipédia. Fiskars est cotée sans actionnaire majoritaire.
+    {"id": "georgjensen", "n": "Georg Jensen", "cat": "joaillerie", "d": "🇩🇰",
+     "proprio": [["🇫🇮", "Fiskars Group"]],
+     "iso": "DNK", "v": {"fr": "Frederiksberg, près de Copenhague", "en": "Frederiksberg, near Copenhagen"},
+     "adresse": "Dirch Passers Allé 76",
+     "lat": 55.685144, "lon": 12.501005,
+     "url": {"fr": "https://www.georgjensen.com/", "en": "https://www.georgjensen.com/"}},
+
+    # Bracelets de montre. Détenue par les sociétés familiales CERVO.
+    {"id": "hirsch", "n": "Hirsch", "cat": "montres", "d": "🇦🇹",
+     "proprio": [["🇦🇹", {"fr": "famille Hirsch", "en": "Hirsch family"}]],
+     "iso": "AUT", "v": {"fr": "Klagenfurt", "en": "Klagenfurt"},
+     "adresse": "Hirschstraße 5",
+     "lat": 46.602425, "lon": 14.314318,
+     "url": {"fr": "https://www.hirschthebracelet.com/", "en": "https://www.hirschthebracelet.com/"}},
+
+    {"id": "chopard", "n": "Chopard", "cat": "joaillerie", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "famille Scheufele", "en": "Scheufele family"}]],
+     "iso": "CHE", "v": {"fr": "Meyrin, près de Genève", "en": "Meyrin, near Geneva"},
+     "adresse": "Rue de Veyrot 8",
+     "lat": 46.226518, "lon": 6.061535,
+     "url": {"fr": "https://www.chopard.com/fr-fr", "en": "https://www.chopard.com/en-gb"}},
+
+    # Siège au registre des entreprises depuis janvier 2025 ; l'ancien était au 7 rue de Moussy.
+    {"id": "alaia", "n": "Alaïa", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "14 rue Boissy d'Anglas",
+     "lat": 48.868586, "lon": 2.321793,
+     "url": {"fr": "https://www.maison-alaia.com/fr-fr", "en": "https://www.maison-alaia.com/"}},
+
+    # Même siège et même groupe qu'Urban Outfitters ; née à Wayne, en Pennsylvanie, en 1992.
+    {"id": "anthropologie", "n": "Anthropologie", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Urban Outfitters, Inc. (URBN)"], ["🇺🇸", "Richard Hayne", 11.8]],
+     "iso": "USA", "v": {"fr": "Philadelphie", "en": "Philadelphia"},
+     "adresse": "5000 South Broad Street",
+     "lat": 39.889979, "lon": -75.17594,
+     "url": {"fr": "https://www.anthropologie.com/", "en": "https://www.anthropologie.com/"}},
+
 ]
 
 
