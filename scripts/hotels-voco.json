@@ -1,0 +1,1671 @@
+{
+ "source": "ihg.com/voco (28/12/2026) : page « Destination » (150) et plan du site (sitemap.voco.en-us.hoteldetail.xml) réunis, 187 fiches lues : 173 ouverts, 12 pas encore ouverts (mention « Opening Soon », prévente ou annonce sur la fiche). Écartés : Székesfehérvár et Pomona (fiches qui renvoient ailleurs). Chine continentale : positions IHG converties GCJ-02 → WGS84, ou OpenStreetMap pour 6 hôtels. Aruba : position OpenStreetMap (IHG à 977 m). Cleveland (code clehb) : ex-InterContinental Suites, retiré de la liste InterContinental. E-mails nominatifs retirés. Pas d'années pour les ouverts.",
+ "hotels": [
+  {
+   "n": "voco Al Khobar",
+   "ville": "Al Khobar",
+   "pays": "SAU",
+   "lat": 26.286398,
+   "lon": 50.186531,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/al-khobar/dhako/hoteldetail",
+   "mail": "reservations.vocoalkhobar@ihg.com"
+  },
+  {
+   "n": "voco Amritsar",
+   "ville": "Amritsar",
+   "pays": "IND",
+   "lat": 31.700336,
+   "lon": 74.82197,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/amritsar/atqaa/hoteldetail",
+   "mail": "info@vocoamritsar.com"
+  },
+  {
+   "n": "voco Anji Treasure Island Park",
+   "ville": "Anji",
+   "pays": "CHN",
+   "lat": 30.617133,
+   "lon": 119.722624,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/huzhou/hghtr/hoteldetail",
+   "mail": "anji-voco@voco-jyd.com"
+  },
+  {
+   "n": "voco Antalya - Konyaalti",
+   "ville": "Antalya",
+   "pays": "TUR",
+   "lat": 36.875541,
+   "lon": 30.649536,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/antalya/aytak/hoteldetail",
+   "mail": "info@vcantalya.com"
+  },
+  {
+   "n": "voco Ardez Hotel Sunnyvale",
+   "ville": "Sunnyvale",
+   "pays": "USA",
+   "lat": 37.406691,
+   "lon": -121.995454,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/san-jose/sjcsy/hoteldetail",
+   "mail": "ardez@staycal.com"
+  },
+  {
+   "n": "voco Astoria",
+   "ville": "Astoria",
+   "pays": "USA",
+   "lat": 40.766203,
+   "lon": -73.921576,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/astoria/nycas/hoteldetail",
+   "mail": "reservations@vocoastoria.com"
+  },
+  {
+   "n": "voco Auckland City Centre",
+   "ville": "Auckland",
+   "pays": "NZL",
+   "lat": -36.846691,
+   "lon": 174.764663,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/auckland/aklcn/hoteldetail",
+   "mail": "info.aklcn@connecthospitality.com"
+  },
+  {
+   "n": "voco Ba Na Hills",
+   "ville": "Da Nang",
+   "pays": "VNM",
+   "lat": 15.998176,
+   "lon": 107.987808,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/da-nang-city/dadhn/hoteldetail",
+   "mail": "vocobanahills@ihg.com",
+   "e": "chantier"
+  },
+  {
+   "n": "voco Bali Seminyak",
+   "ville": "Bali",
+   "pays": "IDN",
+   "lat": -8.68145,
+   "lon": 115.164217,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/bali/dpssy/hoteldetail",
+   "mail": "reservation.dpssy@ihg.com"
+  },
+  {
+   "n": "voco Bandung Setiabudi",
+   "ville": "Bandung",
+   "pays": "IDN",
+   "lat": -6.866733,
+   "lon": 107.59282,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/bandung/bdobs/hoteldetail",
+   "mail": "info.bdobs@ihg.com"
+  },
+  {
+   "n": "voco Bangkok Surawong",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.729632,
+   "lon": 100.529905,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/bangkok/bkkaa/hoteldetail",
+   "mail": "vocobkksurawong@ihg.com"
+  },
+  {
+   "n": "voco Beaune – Cité des Vins",
+   "ville": "Beaune",
+   "pays": "FRA",
+   "lat": 47.009093,
+   "lon": 4.847766,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/beaune/xbvbf/hoteldetail",
+   "mail": "reservation@vbeaune.com"
+  },
+  {
+   "n": "voco Beijing Temple of Heaven",
+   "ville": "Beijing",
+   "pays": "CHN",
+   "lat": 39.854351,
+   "lon": 116.428071,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/beijing/bjstp/hoteldetail"
+  },
+  {
+   "n": "voco Beirut Central District",
+   "ville": "Beirut",
+   "pays": "LBN",
+   "lat": 33.90034,
+   "lon": 35.496142,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/beirut/beydt/hoteldetail",
+   "mail": "info@vocobeirut.com"
+  },
+  {
+   "n": "voco Belfast",
+   "ville": "Belfast",
+   "pays": "GBR",
+   "lat": 54.59175,
+   "lon": -5.92291,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/belfast/bfsvc/hoteldetail",
+   "mail": "info@vcbelfast.com"
+  },
+  {
+   "n": "voco Bilbao - City",
+   "ville": "Bilbao",
+   "pays": "ESP",
+   "lat": 43.25534,
+   "lon": -2.93525,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/bilbao/biokk/hoteldetail",
+   "mail": "res@vobilbao.com"
+  },
+  {
+   "n": "voco Bonnington Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.067636,
+   "lon": 55.143636,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dubai/dxbjl/hoteldetail",
+   "mail": "stay@vocobonnington.com"
+  },
+  {
+   "n": "voco Brisbane City Centre",
+   "ville": "Brisbane",
+   "pays": "AUS",
+   "lat": -27.469822,
+   "lon": 153.021008,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/brisbane/bnecr/hoteldetail",
+   "mail": "res.bnecr@vistahospitalitygroup.com"
+  },
+  {
+   "n": "voco Brussels City North",
+   "ville": "Vilvoorde",
+   "pays": "BEL",
+   "lat": 50.90907,
+   "lon": 4.38601,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/vilvoorde/bruvc/hoteldetail",
+   "mail": "info@vcbrussels.com"
+  },
+  {
+   "n": "voco Budapest D8",
+   "ville": "Budapest",
+   "pays": "HUN",
+   "lat": 47.497887,
+   "lon": 19.048954,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/budapest/budvc/hoteldetail",
+   "mail": "hotel@d8hotel.hu"
+  },
+  {
+   "n": "voco Cairo Arabella Plaza",
+   "ville": "New Cairo City",
+   "pays": "EGY",
+   "lat": 29.991077,
+   "lon": 31.433478,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/new-cairo-city/caiap/hoteldetail",
+   "mail": "Info.Vocoarabellaplaza@ihg.com"
+  },
+  {
+   "n": "voco Cancún Zona Hotelera",
+   "ville": "Cancún",
+   "pays": "MEX",
+   "lat": 21.091167,
+   "lon": -86.771478,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/cancun/cuncn/hoteldetail",
+   "mail": "ventas.CUNCN@aimbridge.com"
+  },
+  {
+   "n": "voco Changsha Airport",
+   "ville": "Changsha",
+   "pays": "CHN",
+   "lat": 28.197016,
+   "lon": 113.209043,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/changsha/csxca/hoteldetail",
+   "mail": "hotel@vococsairport.com"
+  },
+  {
+   "n": "voco Changshu Yushan",
+   "ville": "Changshu",
+   "pays": "CHN",
+   "lat": 31.645141,
+   "lon": 120.735448,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/suzhou/szvcy/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Changzhou Fudu",
+   "ville": "Changzhou",
+   "pays": "CHN",
+   "lat": 31.831238,
+   "lon": 119.972393,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/changzhou/czxfd/hoteldetail",
+   "mail": "reservation@vocochangzhou.com"
+  },
+  {
+   "n": "voco Chengdu Chunxi Road",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.658581,
+   "lon": 104.069188,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chengdu/ctucu/hoteldetail",
+   "mail": "fo@vocochengdu.com"
+  },
+  {
+   "n": "voco Chengdu High-Tech Zone",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.560242,
+   "lon": 104.056014,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chengdu/ctutc/hoteldetail",
+   "mail": "booking@voco-hightechcenter.com"
+  },
+  {
+   "n": "voco Chengdu Jiuyanqiao",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.640438,
+   "lon": 104.080702,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chengdu/ctujq/hoteldetail"
+  },
+  {
+   "n": "voco Chengdu Movie Metropolis",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.811032,
+   "lon": 103.964811,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chengdu/ctumm/hoteldetail",
+   "mail": "information@vocohotel.com.cn",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Chiayi",
+   "ville": "Chiayi",
+   "pays": "TWN",
+   "lat": 23.486594,
+   "lon": 120.425435,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chiayi/cyiyi/hoteldetail",
+   "mail": "cy@fullon-hotels.com.tw"
+  },
+  {
+   "n": "voco Chicago Downtown - Riverwalk",
+   "ville": "Chicago",
+   "pays": "USA",
+   "lat": 41.888155,
+   "lon": -87.637555,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chicago/chiwp/hoteldetail",
+   "mail": "hivocoinfo@firsthospitality.com"
+  },
+  {
+   "n": "voco Chongqing Chaotianmen",
+   "ville": "Chongqing",
+   "pays": "CHN",
+   "lat": 29.566401,
+   "lon": 106.582143,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/chongqing/ckgct/hoteldetail",
+   "mail": "guest@voco.cq.cn"
+  },
+  {
+   "n": "voco Ciudad de Mexico Reforma",
+   "ville": "Mexico City",
+   "pays": "MEX",
+   "lat": 19.425476,
+   "lon": -99.163367,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/ciudad-de-mexico/mexvc/hoteldetail",
+   "mail": "frontdesk@vreforma.com"
+  },
+  {
+   "n": "voco Ciudad Juárez",
+   "ville": "Ciudad Juárez",
+   "pays": "MEX",
+   "lat": 31.691225,
+   "lon": -106.422642,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/ciudad-juarez/cjsjz/hoteldetail",
+   "mail": "recepcion.CJSJZ@aimbridgelatam.com"
+  },
+  {
+   "n": "voco College Station Aggieland",
+   "ville": "College Station",
+   "pays": "USA",
+   "lat": 30.616059,
+   "lon": -96.321732,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/college-station/cllcs/hoteldetail",
+   "mail": "info@aggielandhotel.com"
+  },
+  {
+   "n": "voco Corby Kettering",
+   "ville": "Corby",
+   "pays": "GBR",
+   "lat": 52.508511,
+   "lon": -0.713838,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/corby/emacb/hoteldetail",
+   "mail": "reception@vxcorby.co.uk"
+  },
+  {
+   "n": "voco Darwin Suites",
+   "ville": "Darwin",
+   "pays": "AUS",
+   "lat": -12.461019,
+   "lon": 130.837627,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/darwin/drwds/hoteldetail",
+   "mail": "reservations@vcdarwin.com.au"
+  },
+  {
+   "n": "voco Doha West Bay Suites",
+   "ville": "Doha",
+   "pays": "QAT",
+   "lat": 25.325126,
+   "lon": 51.522189,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/doha/dohvo/hoteldetail",
+   "mail": "info.vocodoha@ihg.com"
+  },
+  {
+   "n": "voco Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.223341,
+   "lon": 55.282668,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dubai/dxbsz/hoteldetail",
+   "mail": "info.vocodubai@ihg.com"
+  },
+  {
+   "n": "voco Dubai Monaco Heart of Europe",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.230477,
+   "lon": 55.159824,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dubai/dxbca/hoteldetail",
+   "mail": "info.voco@thoe-hotels.com"
+  },
+  {
+   "n": "voco Dubai Nice The Heart of Europe",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.230415,
+   "lon": 55.15955,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dubai/dxbnh/hoteldetail",
+   "mail": "Reception.voco@thoe-hotels.com"
+  },
+  {
+   "n": "voco Dubai The Palm",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.106985,
+   "lon": 55.143337,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dubai/dxbpj/hoteldetail",
+   "mail": "info.vocodubaithepalm@ihg.com"
+  },
+  {
+   "n": "voco Dusseldorf Seestern",
+   "ville": "Dusseldorf",
+   "pays": "DEU",
+   "lat": 51.240694,
+   "lon": 6.737307,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dusseldorf/dusds/hoteldetail",
+   "mail": "info.duesseldorf2@hotelite-group.com"
+  },
+  {
+   "n": "voco Edinburgh - Haymarket",
+   "ville": "Edinburgh",
+   "pays": "GBR",
+   "lat": 55.946918,
+   "lon": -3.211631,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/edinburgh/edits/hoteldetail",
+   "mail": "reception@voedinburghhaymarket.co.uk"
+  },
+  {
+   "n": "voco Edinburgh - Royal Terrace",
+   "ville": "Edinburgh",
+   "pays": "GBR",
+   "lat": 55.956937,
+   "lon": -3.178311,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/edinburgh/edite/hoteldetail",
+   "mail": "reception@royalterracehotel.co.uk"
+  },
+  {
+   "n": "voco Fareham - Solent",
+   "ville": "Fareham",
+   "pays": "GBR",
+   "lat": 50.855316,
+   "lon": -1.242184,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/fareham/soafa/hoteldetail",
+   "mail": "frontoffice@hifareham.com"
+  },
+  {
+   "n": "voco Fiorello - LaGuardia Airport",
+   "ville": "Flushing",
+   "pays": "USA",
+   "lat": 40.781287,
+   "lon": -73.840987,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/flushing/nyclf/hoteldetail",
+   "mail": "fd.fiorellohotel@gmail.com"
+  },
+  {
+   "n": "voco Flagstaff",
+   "ville": "Flagstaff",
+   "pays": "USA",
+   "lat": 35.175135,
+   "lon": -111.667727,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/flagstaff/flgwv/hoteldetail",
+   "mail": "voco.flagstaff@gmail.com"
+  },
+  {
+   "n": "voco Fuzhou Jinhui",
+   "ville": "Fuzhou",
+   "pays": "CHN",
+   "lat": 26.114733,
+   "lon": 119.313519,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/fuzhou/focfj/hoteldetail",
+   "mail": "reservations@fzjhv-hotel.com"
+  },
+  {
+   "n": "voco Gent",
+   "ville": "Sint-Denijs-Westrem",
+   "pays": "BEL",
+   "lat": 51.02538,
+   "lon": 3.68824,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/sint-denijs-westrem/gntep/hoteldetail",
+   "mail": "info@gent.vocohotels.com"
+  },
+  {
+   "n": "voco Gold Coast",
+   "ville": "Surfers Paradise",
+   "pays": "AUS",
+   "lat": -28.006361,
+   "lon": 153.42858,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/surfers-paradise/sfppb/hoteldetail",
+   "mail": "reservations.vocogc@ihg.com"
+  },
+  {
+   "n": "voco Gosford",
+   "ville": "Gosford",
+   "pays": "AUS",
+   "lat": -33.42668,
+   "lon": 151.3413,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/gosford/gosgf/hoteldetail",
+   "mail": "stay@vocogosford.com.au"
+  },
+  {
+   "n": "voco Grand Central Glasgow",
+   "ville": "Glasgow",
+   "pays": "GBR",
+   "lat": 55.860491,
+   "lon": -4.258441,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/glasgow/glags/hoteldetail",
+   "mail": "reservationsgrandcentral@ihg.com"
+  },
+  {
+   "n": "voco GranTree Bozeman",
+   "ville": "Bozeman",
+   "pays": "USA",
+   "lat": 45.694135,
+   "lon": -111.048431,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/bozeman/bznvo/hoteldetail",
+   "mail": "grantreeadmin@grantreeinn.com"
+  },
+  {
+   "n": "voco Guadalajara Expo",
+   "ville": "Guadalajara",
+   "pays": "MEX",
+   "lat": 20.655609,
+   "lon": -103.391226,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/guadalajara/gdlea/hoteldetail",
+   "mail": "reservaciones.gdlea@aimbridgelatam.com"
+  },
+  {
+   "n": "voco Guadalajara Neruda",
+   "ville": "Guadalajara",
+   "pays": "MEX",
+   "lat": 20.69813,
+   "lon": -103.383685,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/guadalajara/gdlvo/hoteldetail",
+   "mail": "reservaciones@vcgdl.com"
+  },
+  {
+   "n": "voco Guangzhou Shifu",
+   "ville": "Guangzhou",
+   "pays": "CHN",
+   "lat": 23.115812,
+   "lon": 113.240128,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/guangzhou/canvc/hoteldetail",
+   "mail": "info@vocogz.com"
+  },
+  {
+   "n": "voco Guilin Yangshuo",
+   "ville": "Guilin",
+   "pays": "CHN",
+   "lat": 24.727742,
+   "lon": 110.491314,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/yangshuo/kwlyn/hoteldetail",
+   "mail": "dosm@yangshuo-voco.com"
+  },
+  {
+   "n": "voco Hangzhou Binjiang Minghao",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.205167,
+   "lon": 120.19866,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/hangzhou/hghbm/hoteldetail"
+  },
+  {
+   "n": "voco Hefei Binhu",
+   "ville": "Hefei",
+   "pays": "CHN",
+   "lat": 31.707487,
+   "lon": 117.271006,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/hefei/hfebh/hoteldetail",
+   "mail": "vocohf@thesandalwood.cn"
+  },
+  {
+   "n": "voco Hermosillo",
+   "ville": "Hermosillo",
+   "pays": "MEX",
+   "lat": 29.096692,
+   "lon": -110.938772,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/hermosillo/hermx/hoteldetail"
+  },
+  {
+   "n": "voco Hotel Napoleon Memphis",
+   "ville": "Memphis",
+   "pays": "USA",
+   "lat": 35.144222,
+   "lon": -90.050243,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/memphis/memhn/hoteldetail",
+   "mail": "Guestservices@hotelnapoleonmemphis.com"
+  },
+  {
+   "n": "voco James Newbury Hudson Valley",
+   "ville": "Coxsackie",
+   "pays": "USA",
+   "lat": 42.350717,
+   "lon": -73.794785,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/coxsackie/albco/hoteldetail",
+   "mail": "frontdesk@jamesnewburyhotel.com"
+  },
+  {
+   "n": "voco Jeddah Gate",
+   "ville": "Jeddah",
+   "pays": "SAU",
+   "lat": 21.50583,
+   "lon": 39.20639,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/jeddah/jedvc/hoteldetail",
+   "mail": "voco.jeddahgate@ihg.com"
+  },
+  {
+   "n": "voco Jim Corbett",
+   "ville": "Ramnagar",
+   "pays": "IND",
+   "lat": 29.466394,
+   "lon": 79.149366,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/ramnagar/pghjc/hoteldetail",
+   "mail": "reservation@vocojimcorbett.com"
+  },
+  {
+   "n": "voco Jincheng Danhe",
+   "ville": "Jincheng",
+   "pays": "CHN",
+   "lat": 35.535792,
+   "lon": 112.944918,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/jincheng/cgojd/hoteldetail",
+   "mail": "reservation@vocojincheng.com"
+  },
+  {
+   "n": "voco Kashgar Ancient Town",
+   "ville": "Kashgar",
+   "pays": "CHN",
+   "lat": 39.46376,
+   "lon": 75.996654,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/kashgar/khgst/hoteldetail",
+   "mail": "info@vocokashi.com",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Katowice",
+   "ville": "Katowice",
+   "pays": "POL",
+   "lat": 50.262161,
+   "lon": 19.023711,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/katowice/ktwkp/hoteldetail",
+   "mail": "hotel@vokatowice.pl"
+  },
+  {
+   "n": "voco Kirkton Park Hunter Valley",
+   "ville": "Pokolbin",
+   "pays": "AUS",
+   "lat": -32.808626,
+   "lon": 151.305421,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/pokolbin/ceshv/hoteldetail",
+   "mail": "reservations.kirktonpark@ihg.com"
+  },
+  {
+   "n": "voco Kissimmee Orlando",
+   "ville": "Kissimmee",
+   "pays": "USA",
+   "lat": 28.342287,
+   "lon": -81.601964,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/kissimmee/orlcs/hoteldetail",
+   "mail": "frontdeskvko@aimbridge.com"
+  },
+  {
+   "n": "voco Kuching",
+   "ville": "Kuching",
+   "pays": "MYS",
+   "lat": 1.502472,
+   "lon": 110.35025,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/kuching/kchkj/hoteldetail",
+   "mail": "vocokuching@ihg.com"
+  },
+  {
+   "n": "voco Laguna Hills",
+   "ville": "Laguna Hills",
+   "pays": "USA",
+   "lat": 33.597772,
+   "lon": -117.678516,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/laguna-hills/snalh/hoteldetail",
+   "mail": "reservations@thelagunahillshotel.com"
+  },
+  {
+   "n": "voco Lake Nicaragua - Granada",
+   "ville": "Granada",
+   "pays": "NIC",
+   "lat": 11.93078,
+   "lon": -85.95456,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/granada/mgagd/hoteldetail",
+   "mail": "reservaciones@hotellakenicaragua.com"
+  },
+  {
+   "n": "voco Le Touquet",
+   "ville": "Le Touquet",
+   "pays": "FRA",
+   "lat": 50.516293,
+   "lon": 1.595961,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/le-touquet/ltqfr/hoteldetail",
+   "mail": "reservations@vo-letouquet.com"
+  },
+  {
+   "n": "voco Leicester",
+   "ville": "Leicester",
+   "pays": "GBR",
+   "lat": 52.625371,
+   "lon": -1.132693,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/leicester/qewlc/hoteldetail",
+   "mail": "reservations@vcleicester.co.uk"
+  },
+  {
+   "n": "voco Letchworth Hall",
+   "ville": "Letchworth Garden City",
+   "pays": "GBR",
+   "lat": 51.96217,
+   "lon": -0.22984,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/letchworth-garden-city/ltnlh/hoteldetail",
+   "mail": "fo@lhhotel.co.uk"
+  },
+  {
+   "n": "voco Lhasa Chengguan",
+   "ville": "Lhasa",
+   "pays": "CHN",
+   "lat": 29.651542,
+   "lon": 91.183662,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/lasah/lxalc/hoteldetail",
+   "mail": "rsvn.gsc@vocolasa.com"
+  },
+  {
+   "n": "voco Lianyungang Haizhou Bay",
+   "ville": "Lianyungang",
+   "pays": "CHN",
+   "lat": 34.752883,
+   "lon": 119.366883,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/lianyungang/lyghb/hoteldetail",
+   "mail": "reservation@vocolianyungang.com"
+  },
+  {
+   "n": "voco Lianyungang Star of HaizhouBay",
+   "ville": "Lianyungang",
+   "pays": "CHN",
+   "lat": 34.762602,
+   "lon": 119.375593,
+   "url": "https://www.ihg.com/voco/hotels/us/en/lianyungang/lygsh/hoteldetail",
+   "mail": "butler@vocolygsh.com"
+  },
+  {
+   "n": "voco London - Bloomsbury",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.521187,
+   "lon": -0.123173,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/london/lonwh/hoteldetail",
+   "mail": "res@bloomsburysr.com"
+  },
+  {
+   "n": "voco London - Marylebone",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.518673,
+   "lon": -0.166116,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/london/lonvc/hoteldetail",
+   "mail": "reception@vcmarylebone.com"
+  },
+  {
+   "n": "voco London Camden Lock",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.540428,
+   "lon": -0.145918,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/london/loncl/hoteldetail",
+   "mail": "info@vccamdenlock.co.uk"
+  },
+  {
+   "n": "voco Lythe Hill Hotel & Spa",
+   "ville": "Haslemere",
+   "pays": "GBR",
+   "lat": 51.084222,
+   "lon": -0.681944,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/haslemere/lonhm/hoteldetail",
+   "mail": "reception@lythehill.com"
+  },
+  {
+   "n": "voco Ma Belle Danang",
+   "ville": "Da Nang",
+   "pays": "VNM",
+   "lat": 16.07434,
+   "lon": 108.24473,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/da-nang-city/dadmb/hoteldetail",
+   "mail": "res.mabelledanang@ihg.com"
+  },
+  {
+   "n": "voco Madrid - Las Tablas",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.513424,
+   "lon": -3.673618,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/madrid/madhi/hoteldetail",
+   "mail": "info@vomadrid.com"
+  },
+  {
+   "n": "voco Madrid - Retiro",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.413483,
+   "lon": -3.667669,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/madrid/madvo/hoteldetail",
+   "mail": "reservations@vocomadridretiro.com"
+  },
+  {
+   "n": "voco Makkah",
+   "ville": "Mecca",
+   "pays": "SAU",
+   "lat": 21.408902,
+   "lon": 39.817261,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/makkah/qcaks/hoteldetail",
+   "mail": "vocomakkah@ihg.com"
+  },
+  {
+   "n": "voco Malta",
+   "ville": "St Julian's",
+   "pays": "MLT",
+   "lat": 35.923767,
+   "lon": 14.487373,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/malta/mlamt/hoteldetail",
+   "mail": "mlamt@ihg.com"
+  },
+  {
+   "n": "voco Manchester - City Centre",
+   "ville": "Manchester",
+   "pays": "GBR",
+   "lat": 53.477798,
+   "lon": -2.239506,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/manchester/manmc/hoteldetail",
+   "mail": "reservations@vcmanchester.co.uk"
+  },
+  {
+   "n": "voco Melbourne Central",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.81236,
+   "lon": 144.96124,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/melbourne/melct/hoteldetail",
+   "mail": "hosts@melbourne.vocohotels.com"
+  },
+  {
+   "n": "voco Milan - Fiere",
+   "ville": "Milan",
+   "pays": "ITA",
+   "lat": 45.51142,
+   "lon": 9.1244,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/milan/milfe/hoteldetail",
+   "mail": "info@milanfierehotel.com"
+  },
+  {
+   "n": "voco Moab",
+   "ville": "Moab",
+   "pays": "USA",
+   "lat": 38.551698,
+   "lon": -109.527744,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/moab/cnymo/hoteldetail",
+   "mail": "info@vocomoab.com"
+  },
+  {
+   "n": "voco Muar",
+   "ville": "Muar",
+   "pays": "MYS",
+   "lat": 2.048694,
+   "lon": 102.600821,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/muar/mkzmu/hoteldetail",
+   "mail": "info@vocomuar.com"
+  },
+  {
+   "n": "voco Mumbai Hotel & Convention",
+   "ville": "Mumbai",
+   "pays": "IND",
+   "lat": 19.136039,
+   "lon": 72.898786,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/mumbai/bomvo/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Muscat Al Mouj",
+   "ville": "Muscat",
+   "pays": "OMN",
+   "lat": 23.630153,
+   "lon": 58.272765,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/muscat/mctal/hoteldetail",
+   "mail": "vocomuscatalmouj@ihg.com"
+  },
+  {
+   "n": "voco Nairobi Airport Suites",
+   "ville": "Nairobi",
+   "pays": "KEN",
+   "lat": -1.352483,
+   "lon": 36.905563,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/nairobi/nboap/hoteldetail",
+   "mail": "info@vcnbosuites.ke"
+  },
+  {
+   "n": "voco Nanjing Garden Expo",
+   "ville": "Nanjing",
+   "pays": "CHN",
+   "lat": 32.083165,
+   "lon": 119.005902,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/nanjing/nkgvo/hoteldetail",
+   "mail": "hotel.info@vocoexponj.com"
+  },
+  {
+   "n": "voco Nanjing Oriental Pearl",
+   "ville": "Nanjing",
+   "pays": "CHN",
+   "lat": 32.051019,
+   "lon": 118.790129,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/nanjing/nkgop/hoteldetail",
+   "mail": "Orientalpearl@voconanjing.com"
+  },
+  {
+   "n": "voco Niagara Falls - The Cadence",
+   "ville": "Niagara Falls",
+   "pays": "USA",
+   "lat": 43.084436,
+   "lon": -79.059969,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/niagara-falls/iagrb/hoteldetail",
+   "mail": "info@cadenceniagara.com"
+  },
+  {
+   "n": "voco Ningbo Dongqian Lake",
+   "ville": "Ningbo",
+   "pays": "CHN",
+   "lat": 29.784087,
+   "lon": 121.690471,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/ningbo/ngbdo/hoteldetail",
+   "mail": "songboyuanvoco@163.com"
+  },
+  {
+   "n": "voco Ningbo Yinzhou",
+   "ville": "Ningbo",
+   "pays": "CHN",
+   "lat": 29.836561,
+   "lon": 121.539652,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/ningbo/ngbyz/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Nola - Naples Vulcano Buono",
+   "ville": "Nola",
+   "pays": "ITA",
+   "lat": 40.94833,
+   "lon": 14.48716,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/nola/napvb/hoteldetail",
+   "mail": "reservation@hotelvulcanobuono.it"
+  },
+  {
+   "n": "voco Orange County - Airport",
+   "ville": "Santa Ana",
+   "pays": "USA",
+   "lat": 33.696989,
+   "lon": -117.864876,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/santa-ana/snaoc/hoteldetail",
+   "mail": "oc.reservations@aimbridge.com"
+  },
+  {
+   "n": "voco Orchard Singapore",
+   "ville": "Singapore",
+   "pays": "SGP",
+   "lat": 1.30588,
+   "lon": 103.829308,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/singapore/sinor/hoteldetail",
+   "mail": "sinor.resvn@ihg.com"
+  },
+  {
+   "n": "voco Orlando - Lake Buena Vista",
+   "ville": "Orlando",
+   "pays": "USA",
+   "lat": 28.389084,
+   "lon": -81.496627,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/orlando/mcoms/hoteldetail"
+  },
+  {
+   "n": "voco Osaka Central",
+   "ville": "Osaka",
+   "pays": "JPN",
+   "lat": 34.68798,
+   "lon": 135.496532,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/osaka/osakn/hoteldetail",
+   "mail": "voco.osaka@ihg.com"
+  },
+  {
+   "n": "voco Oxford Spires",
+   "ville": "Oxford",
+   "pays": "GBR",
+   "lat": 51.740994,
+   "lon": -1.251829,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/oxford/oxfar/hoteldetail",
+   "mail": "spires.reception@ihg.com"
+  },
+  {
+   "n": "voco Oxford Thames",
+   "ville": "Oxford",
+   "pays": "GBR",
+   "lat": 51.713182,
+   "lon": -1.231343,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/oxford/oxfdt/hoteldetail",
+   "mail": "oxfordthames.reception@ihg.com"
+  },
+  {
+   "n": "voco Paris - Porte de Clichy",
+   "ville": "Clichy",
+   "pays": "FRA",
+   "lat": 48.898,
+   "lon": 2.3101,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/clichy/parpc/hoteldetail",
+   "mail": "reception@voparisclichy.com"
+  },
+  {
+   "n": "voco Paris Montparnasse",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.839221,
+   "lon": 2.322642,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/paris/pargm/hoteldetail",
+   "mail": "montparnasse@groupecentaurus.com"
+  },
+  {
+   "n": "voco Parma & Congressi",
+   "ville": "Parma",
+   "pays": "ITA",
+   "lat": 44.818895,
+   "lon": 10.248442,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/parma/pmfpc/hoteldetail",
+   "mail": "info@hotelparmaecongressi.com"
+  },
+  {
+   "n": "voco Podgorica",
+   "ville": "Podgorica",
+   "pays": "MNE",
+   "lat": 42.417394,
+   "lon": 19.200711,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/podgorica/tgdpa/hoteldetail",
+   "mail": "info@vcpodgorica.com"
+  },
+  {
+   "n": "voco Qingdao Licang",
+   "ville": "Qingdao",
+   "pays": "CHN",
+   "lat": 36.177715,
+   "lon": 120.479696,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/qingdao/taovc/hoteldetail"
+  },
+  {
+   "n": "voco Qingdao West Coast",
+   "ville": "Qingdao",
+   "pays": "CHN",
+   "lat": 35.930523,
+   "lon": 120.165027,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/qingdao/taowq/hoteldetail"
+  },
+  {
+   "n": "voco Quang Binh Resort",
+   "ville": "Dong Hoi",
+   "pays": "VNM",
+   "lat": 17.459654,
+   "lon": 106.644706,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/dong-hoi/vdhbq/hoteldetail",
+   "mail": "reservations.vocoqb@ihg.com"
+  },
+  {
+   "n": "voco Queenstown",
+   "ville": "Queenstown",
+   "pays": "NZL",
+   "lat": -45.032962,
+   "lon": 168.666085,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/queenstown/zqnqt/hoteldetail",
+   "mail": "info.zqnqt@connecthospitality.com"
+  },
+  {
+   "n": "voco Reading",
+   "ville": "Reading",
+   "pays": "GBR",
+   "lat": 51.422517,
+   "lon": -0.984636,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/reading/xrerd/hoteldetail",
+   "mail": "reservations@vocoreading.com"
+  },
+  {
+   "n": "voco Riyadh",
+   "ville": "Riyadh",
+   "pays": "SAU",
+   "lat": 24.666184,
+   "lon": 46.696358,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/riyadh/ruhsd/hoteldetail",
+   "mail": "vocoriyadh.reservation@ihg.com"
+  },
+  {
+   "n": "voco Rome Villa Borghese",
+   "ville": "Rome",
+   "pays": "ITA",
+   "lat": 41.915418,
+   "lon": 12.498423,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/rome/romvb/hoteldetail",
+   "mail": "reservation.rom@albanihotels.com"
+  },
+  {
+   "n": "voco Royalty Puebla Downtown",
+   "ville": "Puebla",
+   "pays": "MEX",
+   "lat": 19.043233,
+   "lon": -98.191643,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/puebla/pbcpl/hoteldetail",
+   "mail": "contacto@royaltypuebla.com"
+  },
+  {
+   "n": "voco Saltillo Suites",
+   "ville": "Saltillo",
+   "pays": "MEX",
+   "lat": 25.496045,
+   "lon": -100.964295,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/saltillo/slwvc/hoteldetail",
+   "mail": "reservaciones.vocosaltillo@ahg.com.mx"
+  },
+  {
+   "n": "voco Sandpiper All-Inclusive Resort",
+   "ville": "Port St. Lucie",
+   "pays": "USA",
+   "lat": 27.244476,
+   "lon": -80.310195,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/port-st-lucie/pslsb/hoteldetail",
+   "mail": "info@vocosandpiper.com"
+  },
+  {
+   "n": "voco Sanya Bay",
+   "ville": "Sanya",
+   "pays": "CHN",
+   "lat": 18.290251,
+   "lon": 109.433679,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/sanya/syxvo/hoteldetail",
+   "mail": "gsc@vocosanyabay.cn"
+  },
+  {
+   "n": "voco Sanya Dadonghai",
+   "ville": "Sanya",
+   "pays": "CHN",
+   "lat": 18.222861,
+   "lon": 109.509629,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/sanya/syxda/hoteldetail",
+   "mail": "reservation@vocodadonghai.com"
+  },
+  {
+   "n": "voco Saranac Lake NY - Waterfront",
+   "ville": "Saranac Lake",
+   "pays": "USA",
+   "lat": 44.321932,
+   "lon": -74.123736,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/saranac-lake/slkvo/hoteldetail",
+   "mail": "info@vocosaranaclake.com"
+  },
+  {
+   "n": "voco Sarasota",
+   "ville": "Sarasota",
+   "pays": "USA",
+   "lat": 27.341251,
+   "lon": -82.546324,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/sarasota/srqfl/hoteldetail",
+   "mail": "VocoSarasotaFL@immhotels.com"
+  },
+  {
+   "n": "voco Scenia Bay Nha Trang",
+   "ville": "Nha Trang",
+   "pays": "VNM",
+   "lat": 12.280844,
+   "lon": 109.201955,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/nha-trang/nhasb/hoteldetail",
+   "mail": "reservations.voconhatrang@ihg.com"
+  },
+  {
+   "n": "voco Seoul Gangnam",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.51788,
+   "lon": 127.024655,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/seoul/seovc/hoteldetail",
+   "mail": "rsvn@voseoulgangnam.com"
+  },
+  {
+   "n": "voco Seoul Myeongdong",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.558454,
+   "lon": 126.978647,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/seoul/selvo/hoteldetail",
+   "mail": "voco.myeongdong@ihg.com"
+  },
+  {
+   "n": "voco Shanghai Hongqiao Hub",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.2435,
+   "lon": 121.324758,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/shanghai/shajj/hoteldetail",
+   "mail": "res@jsvoco.co"
+  },
+  {
+   "n": "voco Shanghai Zhangjiang",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.198705,
+   "lon": 121.660415,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/shanghai/shazj/hoteldetail",
+   "mail": "reservation@vocoshanghai.com"
+  },
+  {
+   "n": "voco Sharjah",
+   "ville": "Sharjah",
+   "pays": "ARE",
+   "lat": 25.331939,
+   "lon": 55.471705,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/sharjah/shjvc/hoteldetail"
+  },
+  {
+   "n": "voco Sheffield",
+   "ville": "Sheffield",
+   "pays": "GBR",
+   "lat": 53.3802,
+   "lon": -1.4685,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/sheffield/dsasp/hoteldetail",
+   "mail": "Reception@vcsheffield.co.uk"
+  },
+  {
+   "n": "voco Shenyang Golden Corridor",
+   "ville": "Shenyang",
+   "pays": "CHN",
+   "lat": 41.765193,
+   "lon": 123.428128,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/shenyang/shesg/hoteldetail"
+  },
+  {
+   "n": "voco Solana Beach - Del Mar",
+   "ville": "Solana Beach",
+   "pays": "USA",
+   "lat": 32.984071,
+   "lon": -117.269931,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/solana-beach/solca/hoteldetail",
+   "mail": "fd.solanabeach@pacificahost.com"
+  },
+  {
+   "n": "voco South Tampa - Tahitian Inn",
+   "ville": "Tampa",
+   "pays": "USA",
+   "lat": 27.93913,
+   "lon": -82.506448,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/tampa/tpavo/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Southampton",
+   "ville": "Southampton",
+   "pays": "GBR",
+   "lat": 50.8985,
+   "lon": -1.4086,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/southampton/soahp/hoteldetail",
+   "mail": "reservations@vcsouthampton.com"
+  },
+  {
+   "n": "voco St. Augustine - Historic Area",
+   "ville": "St. Augustine",
+   "pays": "USA",
+   "lat": 29.891369,
+   "lon": -81.299896,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/st-augustine/ustan/hoteldetail",
+   "mail": "frontdeskstaug@gmail.com"
+  },
+  {
+   "n": "voco St. David's Cardiff",
+   "ville": "Cardiff",
+   "pays": "GBR",
+   "lat": 51.46066,
+   "lon": -3.167326,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/cardiff/cwlcd/hoteldetail",
+   "mail": "stdavidsenquiries@ihg.com"
+  },
+  {
+   "n": "voco St. James Hotel",
+   "ville": "New Orleans",
+   "pays": "USA",
+   "lat": 29.949779,
+   "lon": -90.067706,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/new-orleans/msysj/hoteldetail",
+   "mail": "sjguestservices@nolahotelgroup.com"
+  },
+  {
+   "n": "voco St. John's Solihull",
+   "ville": "Solihull",
+   "pays": "GBR",
+   "lat": 52.416881,
+   "lon": -1.780531,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/solihull/bhxss/hoteldetail",
+   "mail": "conference.enquiries@stjohnssolihull.co.uk"
+  },
+  {
+   "n": "voco Stockholm - Kista",
+   "ville": "Kista",
+   "pays": "SWE",
+   "lat": 59.40694,
+   "lon": 17.95212,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/kista/stokt/hoteldetail",
+   "mail": "info@stockholmkistahotel.com"
+  },
+  {
+   "n": "voco Strasbourg Centre - The Garden",
+   "ville": "Strasbourg",
+   "pays": "FRA",
+   "lat": 48.589685,
+   "lon": 7.739508,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/strasbourg/sxbtg/hoteldetail",
+   "mail": "info.voco@strasbourgthegarden.com"
+  },
+  {
+   "n": "voco Suites Hotel Cleveland",
+   "ville": "Cleveland",
+   "pays": "USA",
+   "lat": 41.5034,
+   "lon": -81.6247,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/cleveland/clehb/hoteldetail",
+   "mail": "clevelandsuiteshotel@ihg.com"
+  },
+  {
+   "n": "voco Suites Shanghai Hongqiao CBD",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.199557,
+   "lon": 121.298335,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/shanghai/shavo/hoteldetail",
+   "mail": "gsm@shvoco-even.com"
+  },
+  {
+   "n": "voco Suites Shenzhen Huanggang",
+   "ville": "Shenzhen",
+   "pays": "CHN",
+   "lat": 22.533959,
+   "lon": 114.058814,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/shenzhen/szxsh/hoteldetail",
+   "mail": "rsvn@vocohg.com"
+  },
+  {
+   "n": "voco Surfside Aruba",
+   "ville": "Oranjestad",
+   "pays": "ABW",
+   "lat": 12.509639,
+   "lon": -70.028104,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/aruba/aualb/hoteldetail"
+  },
+  {
+   "n": "voco Suzhou Guanqian Street",
+   "ville": "Suzhou",
+   "pays": "CHN",
+   "lat": 31.314109,
+   "lon": 120.619476,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/suzhou/szvgq/hoteldetail",
+   "mail": "reservation@vocogq.com"
+  },
+  {
+   "n": "voco Taipei Shihlin",
+   "ville": "Taipei",
+   "pays": "TWN",
+   "lat": 25.092765,
+   "lon": 121.526858,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/taipei-city/tpets/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Tashkent",
+   "ville": "Tashkent",
+   "pays": "UZB",
+   "lat": 41.279984,
+   "lon": 69.261129,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/tashkent/tastn/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Telford - Ironbridge",
+   "ville": "Telford",
+   "pays": "GBR",
+   "lat": 52.6709,
+   "lon": -2.4435,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/telford/teluk/hoteldetail",
+   "mail": "vh.reception1@southwatereventgroup.com"
+  },
+  {
+   "n": "voco Thatchers Leatherhead",
+   "ville": "Leatherhead",
+   "pays": "GBR",
+   "lat": 51.26184,
+   "lon": -0.430009,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/leatherhead/lonth/hoteldetail",
+   "mail": "reception@thatchershotel.co.uk"
+  },
+  {
+   "n": "voco The 7 - Lisbon",
+   "ville": "Lisbon",
+   "pays": "PRT",
+   "lat": 38.710276,
+   "lon": -9.138581,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/lisbon/lissv/hoteldetail",
+   "mail": "reservations@vxlisbonthe7.com"
+  },
+  {
+   "n": "voco The Clair Cincinnati Downtown",
+   "ville": "Cincinnati",
+   "pays": "USA",
+   "lat": 39.104712,
+   "lon": -84.507069,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/cincinnati/cvghs/hoteldetail",
+   "mail": "vococincireservations@gmail.com"
+  },
+  {
+   "n": "voco The Clifton Folkestone",
+   "ville": "Folkestone",
+   "pays": "GBR",
+   "lat": 51.07641,
+   "lon": 1.17209,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/folkestone/lyxcf/hoteldetail",
+   "mail": "reservations@thecliftonhotel.com"
+  },
+  {
+   "n": "voco The Club - Dublin Gateway",
+   "ville": "Kill",
+   "pays": "IRL",
+   "lat": 53.245333,
+   "lon": -6.608556,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/kill-co-kildare/dubdg/hoteldetail",
+   "mail": "stay@clubhotel.ie"
+  },
+  {
+   "n": "voco The Darwin - Atlanta Midtown",
+   "ville": "Atlanta",
+   "pays": "USA",
+   "lat": 33.770241,
+   "lon": -84.372071,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/atlanta/atldw/hoteldetail",
+   "mail": "frontdesk@thedarwinhotel.com"
+  },
+  {
+   "n": "voco The Franklin New York",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.77974,
+   "lon": -73.954539,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/new-york/nycvo/hoteldetail",
+   "mail": "fd.franklinhotel@gmail.com"
+  },
+  {
+   "n": "voco The Hague",
+   "ville": "The Hague",
+   "pays": "NLD",
+   "lat": 52.080708,
+   "lon": 4.308614,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/den-haag/hagdh/hoteldetail",
+   "mail": "vocothehague@ihg.com"
+  },
+  {
+   "n": "voco The Queens Bournemouth",
+   "ville": "Bournemouth",
+   "pays": "GBR",
+   "lat": 50.719715,
+   "lon": -1.865289,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/bournemouth/bohqh/hoteldetail"
+  },
+  {
+   "n": "voco The Shelby - Myrtle Beach",
+   "ville": "Myrtle Beach",
+   "pays": "USA",
+   "lat": 33.69877,
+   "lon": -78.872242,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/myrtle-beach/myroc/hoteldetail",
+   "mail": "info@theshelbymyrtlebeach.com"
+  },
+  {
+   "n": "voco The Tiger Hotel, Columbia, MO",
+   "ville": "Columbia",
+   "pays": "USA",
+   "lat": 38.950864,
+   "lon": -92.328914,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/columbia/couvo/hoteldetail",
+   "mail": "frontdesk@thetigerhotel.com"
+  },
+  {
+   "n": "voco The Tuxon",
+   "ville": "Tucson",
+   "pays": "USA",
+   "lat": 32.210319,
+   "lon": -110.980521,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/tucson/tusvo/hoteldetail",
+   "mail": "info@tuxontucson.com"
+  },
+  {
+   "n": "voco Thousand Island Lake",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 29.624068,
+   "lon": 119.027572,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/hangzhou/hghth/hoteldetail",
+   "mail": "rsvn@vocoqdh.com"
+  },
+  {
+   "n": "voco Times Square - Broadway",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.759526,
+   "lon": -73.983843,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/new-york/nycxv/hoteldetail",
+   "mail": "info@voconyc.com"
+  },
+  {
+   "n": "voco Times Square South New York",
+   "ville": "New York",
+   "pays": "USA",
+   "lat": 40.754275,
+   "lon": -73.99417,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/new-york/nycvm/hoteldetail",
+   "mail": "reservations@hotelnycvm.com"
+  },
+  {
+   "n": "voco Valladolid",
+   "ville": "Valladolid",
+   "pays": "ESP",
+   "lat": 41.65715,
+   "lon": -4.73691,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/valladolid/vlldl/hoteldetail",
+   "mail": "gm@vovalladolid.com",
+   "e": "chantier"
+  },
+  {
+   "n": "voco Venice Mestre - The Quid",
+   "ville": "Venice",
+   "pays": "ITA",
+   "lat": 45.51212,
+   "lon": 12.23512,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/venice/vcevm/hoteldetail",
+   "mail": "info@quidhotelvenice.com"
+  },
+  {
+   "n": "voco Vienna Prater",
+   "ville": "Vienna",
+   "pays": "AUT",
+   "lat": 48.227444,
+   "lon": 16.400168,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/vienna/viept/hoteldetail",
+   "mail": "info@vo-vienna-prater.com"
+  },
+  {
+   "n": "voco Vieux-Montréal",
+   "ville": "Montreal",
+   "pays": "CAN",
+   "lat": 45.511071,
+   "lon": -73.554094,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/montreal/yulvc/hoteldetail",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "voco Villach",
+   "ville": "Villach",
+   "pays": "AUT",
+   "lat": 46.61559,
+   "lon": 13.84929,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/villach/kluat/hoteldetail",
+   "mail": "info@villach.vocohotels.com"
+  },
+  {
+   "n": "voco White Sands Waikiki",
+   "ville": "Honolulu",
+   "pays": "USA",
+   "lat": 21.28009,
+   "lon": -157.82553,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/honolulu/hnlws/hoteldetail",
+   "mail": "talktous@whitesandshotel.com"
+  },
+  {
+   "n": "voco Winchester Hotel & Spa",
+   "ville": "Winchester",
+   "pays": "GBR",
+   "lat": 51.06065,
+   "lon": -1.2649,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/winchester/soawc/hoteldetail",
+   "mail": "info@winchester.vocohotels.com"
+  },
+  {
+   "n": "voco Wugong Mountain Jiangxi",
+   "ville": "Pingxiang",
+   "pays": "CHN",
+   "lat": 27.497166,
+   "lon": 114.130293,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/pingxiang/pxgwu/hoteldetail",
+   "mail": "reservation@vocowg.com"
+  },
+  {
+   "n": "voco Wuhan Xinhua",
+   "ville": "Wuhan",
+   "pays": "CHN",
+   "lat": 30.596094,
+   "lon": 114.263348,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/wuhan/wuhvc/hoteldetail",
+   "mail": "info@vocowuhan.com"
+  },
+  {
+   "n": "voco Xi'an ETDZ",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.350144,
+   "lon": 108.943362,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/xian/siavc/hoteldetail",
+   "mail": "hotel@vocoxian.com"
+  },
+  {
+   "n": "voco Xi'an Qindu Legend",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.284353,
+   "lon": 108.893234,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/xian/siaql/hoteldetail",
+   "mail": "rd@qdcqvoco.com"
+  },
+  {
+   "n": "voco Xiamen SM City",
+   "ville": "Xiamen",
+   "pays": "CHN",
+   "lat": 24.503531,
+   "lon": 118.119191,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/xiamen/xmnsm/hoteldetail",
+   "mail": "GSM@vocosmxmn.com"
+  },
+  {
+   "n": "voco Xiong'An",
+   "ville": "Baoding",
+   "pays": "CHN",
+   "lat": 39.047486,
+   "lon": 115.917248,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/baoding/bvnxa/hoteldetail"
+  },
+  {
+   "n": "voco Xishuangbanna Gaozhuang",
+   "ville": "Xishuangbanna",
+   "pays": "CHN",
+   "lat": 22.01213,
+   "lon": 100.816818,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/xishuangbanna/jhggz/hoteldetail",
+   "mail": "info@voco-xsbn.com"
+  },
+  {
+   "n": "voco Xishuangbanna Menglun",
+   "ville": "Xishuangbanna",
+   "pays": "CHN",
+   "lat": 21.936709,
+   "lon": 101.243394,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/xishuangbanna/lnjbg/hoteldetail",
+   "e": "chantier"
+  },
+  {
+   "n": "voco Xitang",
+   "ville": "Jiaxing",
+   "pays": "CHN",
+   "lat": 30.946451,
+   "lon": 120.885297,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/jiaxing/jxsxt/hoteldetail",
+   "mail": "frontdesk@vocoxitang.com"
+  },
+  {
+   "n": "voco Zeal Exeter Science Park",
+   "ville": "Exeter",
+   "pays": "GBR",
+   "lat": 50.730536,
+   "lon": -3.456128,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/exeter/extes/hoteldetail",
+   "mail": "Info@vczealexeter.com"
+  },
+  {
+   "n": "voco Zhengzhou Garden Expo",
+   "ville": "Zhengzhou",
+   "pays": "CHN",
+   "lat": 34.457786,
+   "lon": 113.864665,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/zhengzhou/cgoge/hoteldetail",
+   "mail": "gsm@vocozhengzhou.com"
+  },
+  {
+   "n": "voco Zhoushan Putuo",
+   "ville": "Zhoushan",
+   "pays": "CHN",
+   "lat": 29.982076,
+   "lon": 122.32206,
+   "url": "https://www.ihg.com/voco/hotels/fr/fr/zhoushan/hsnpt/hoteldetail",
+   "mail": "FOM@vocoZhouShanpt.com"
+  }
+ ]
+}
