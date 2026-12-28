@@ -3469,6 +3469,62 @@ MARQUES = [
      "adresse": "Mosebacke torg 18",
      "lat": 59.317605, "lon": 18.07488,
      "url": {"fr": "https://www.sandqvist.com/", "en": "https://www.sandqvist.com/"}},
+
+    # Division de Tecnica Group S.p.A. ; siège du pied de page du site.
+    {"id": "moonboot", "n": "Moon Boot", "cat": "pleinair", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "Tecnica Group"]],
+     "iso": "ITA", "v": {"fr": "Giavera del Montello, près de Trévise", "en": "Giavera del Montello, near Treviso"},
+     "adresse": "Via Fante d'Italia 56",
+     "lat": 45.789595, "lon": 12.179946,
+     "url": {"fr": "https://www.moonboot.com/fr-eu", "en": "https://www.moonboot.com/"}},
+
+    # Siège des mentions légales et du registre ; reprise par Création Beauté International le 28/05/2025.
+    {"id": "lecouvent", "n": "Le Couvent", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Création Beauté International"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "10 rue Singer",
+     "lat": 48.855479, "lon": 2.278962,
+     "url": {"fr": "https://fr.lecouventparfums.com/", "en": "https://www.lecouventparfums.com/"}},
+
+    # Siège du registre norvégien ; les conditions du site donnent encore Billingstad, adresse de la maison mère.
+    {"id": "sprekenhus", "n": "Sprekenhus", "cat": "beaute", "d": "🇳🇴",
+     "proprio": [["🇳🇴", "Dermanordic"]],
+     "iso": "NOR", "v": {"fr": "Oslo", "en": "Oslo"},
+     "adresse": "Oscars gate 32",
+     "lat": 59.920744, "lon": 10.724515,
+     "url": {"fr": "https://sprekenhus.com/", "en": "https://sprekenhus.com/"}},
+
+    # Quitte Irvine (Californie), fermé entre le 30/09 et le 31/12/2026, pour les bureaux d'Estée Lauder à New York ; mêmes coordonnées que MAC.
+    {"id": "toofaced", "n": "Too Faced", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "767 Fifth Avenue",
+     "lat": 40.763538, "lon": -73.972252,
+     "url": {"fr": "https://www.toofaced.com/", "en": "https://www.toofaced.com/"}},
+
+    # Même site que NYX (siège ouest de L'Oréal USA, depuis 2022 ; avant : Newport Beach).
+    {"id": "urbandecay", "n": "Urban Decay", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "888 North Douglas Street",
+     "lat": 33.930271, "lon": -118.383053,
+     "url": {"fr": "https://www.urbandecay.com/", "en": "https://www.urbandecay.com/"}},
+
+    # LVMH a vendu ses 70 % à Dilesh Mehta le 31/07/2026. Adresse de la maison affichée sur le site ; siège juridique encore 24-32 rue Jean Goujon.
+    {"id": "patou", "n": "Patou", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇬🇧", {"fr": "Dilesh Mehta (Nirvana Investments)", "en": "Dilesh Mehta (Nirvana Investments)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "8 quai du Marché Neuf",
+     "lat": 48.854257, "lon": 2.345445,
+     "url": {"fr": "https://www.patou.com/", "en": "https://www.patou.com/"}},
+
+    # Parfums (L'Oréal) ; siège des mentions légales du site. La société de couture Loris Azzaro a fermé le 30/06/2025.
+    {"id": "azzaro", "n": "Azzaro", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "L'Oréal Groupe"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "16 place Vendôme",
+     "lat": 48.867291, "lon": 2.330291,
+     "url": {"fr": "https://www.azzaro.com/fr/parfums", "en": "https://www.azzaro.com/en/fragrances"}},
 ]
 
 
