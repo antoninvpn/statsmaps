@@ -3421,6 +3421,54 @@ MARQUES = [
      "adresse": "45 cours de Verdun",
      "lat": 44.850673, "lon": -0.574715,
      "url": {"fr": "https://atelier-materi.com/", "en": "https://atelier-materi.com/"}},
+
+    # Siège des conditions du site et du registre ; présidée par Nichebox UK Limited (rachat 2018).
+    {"id": "liquidesimaginaires", "n": "Liquides Imaginaires", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇬🇧", "Nichebox"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "91 rue du Faubourg Saint-Honoré",
+     "lat": 48.871856, "lon": 2.312879,
+     "url": {"fr": "https://www.liquidesimaginaires.com/", "en": "https://www.liquidesimaginaires.com/"}},
+
+    # Société Les Influenceurs, présidée par Olivier Cresp ; siège des conditions du site et du registre. Parts non publiées.
+    {"id": "akro", "n": "Akro", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "Olivier et Anaïs Cresp (fondateurs)", "en": "Olivier and Anaïs Cresp (founders)"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "5 rue de Montenotte",
+     "lat": 48.877819, "lon": 2.295415,
+     "url": {"fr": "https://akrofragrances.com/", "en": "https://akrofragrances.com/"}},
+
+    # Siège affiché sur le site (34 b2) ; point sur le numéro 36, voisin. Parts non publiées.
+    {"id": "nobile1942", "n": "Nobile 1942", "cat": "beaute", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "Massimo Nobile et Stefania Giannino (fondateurs)", "en": "Massimo Nobile and Stefania Giannino (founders)"}]],
+     "iso": "ITA", "v": {"fr": "Gênes", "en": "Genoa"},
+     "adresse": "Via Evandro Ferri 34",
+     "lat": 44.444584, "lon": 8.888965,
+     "url": {"fr": "https://www.nobile1942.it/en", "en": "https://www.nobile1942.it/en"}},
+
+    # Mentions légales : Interparfums. Mode arrêtée en 2025, restent les parfums.
+    {"id": "rochas", "n": "Rochas", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Interparfums"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "10 rue de Solférino",
+     "lat": 48.859753, "lon": 2.323033,
+     "url": {"fr": "https://www.rochas.com/fr/", "en": "https://www.rochas.com/en"}},
+
+    # Antonin avait écrit « Weekly » : aucune marque suédoise de ce nom, compris comme Weekday. Siège publié par H&M Group.
+    {"id": "weekday", "n": "Weekday", "cat": "fastfashion", "d": "🇸🇪",
+     "proprio": [["🇸🇪", "H&M Group"]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Åsögatan 115",
+     "lat": 59.313339, "lon": 18.074898,
+     "url": {"fr": "https://www.weekday.com/fr-fr/", "en": "https://www.weekday.com/"}},
+
+    # Siège des conditions du site ; les trois fondateurs ont chacun 25 à 50 % (Bolagsfakta).
+    {"id": "sandqvist", "n": "Sandqvist", "cat": "premium", "d": "🇸🇪",
+     "proprio": [["🇸🇪", {"fr": "Anton Sandqvist, Daniel Sandqvist et Sebastian Westin (fondateurs)", "en": "Anton Sandqvist, Daniel Sandqvist and Sebastian Westin (founders)"}]],
+     "iso": "SWE", "v": {"fr": "Stockholm", "en": "Stockholm"},
+     "adresse": "Mosebacke torg 18",
+     "lat": 59.317605, "lon": 18.07488,
+     "url": {"fr": "https://www.sandqvist.com/", "en": "https://www.sandqvist.com/"}},
 ]
 
 
