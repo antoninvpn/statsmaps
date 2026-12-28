@@ -3597,6 +3597,22 @@ MARQUES = [
      "lat": 40.73051, "lon": -74.007194,
      "url": {"fr": "https://www.kiehls.fr/", "en": "https://www.kiehls.com/"}},
 
+    # Siège au registre des entreprises depuis août 2026 ; le PDF du site (mars 2025) donne encore l'ancien, 65 avenue Kléber.
+    {"id": "christianlacroix", "n": "Christian Lacroix", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇪🇸", "Sociedad Textil Lonia"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "10 rue de Castiglione",
+     "lat": 48.865996, "lon": 2.328236,
+     "url": {"fr": "https://www.christian-lacroix.com/", "en": "https://www.christian-lacroix.com/"}},
+
+    # Usine historique et siège ; détenue par la Compagnie financière Costa (descendantes du fondateur).
+    {"id": "fragonard", "n": "Fragonard", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Costa", "en": "Costa family"}]],
+     "iso": "FRA", "v": {"fr": "Grasse", "en": "Grasse"},
+     "adresse": "20 boulevard Fragonard",
+     "lat": 43.657494, "lon": 6.922178,
+     "url": {"fr": "https://www.fragonard.com/fr-fr/", "en": "https://www.fragonard.com/en-int/"}},
+
 ]
 
 
