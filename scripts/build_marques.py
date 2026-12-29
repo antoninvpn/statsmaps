@@ -3926,6 +3926,114 @@ MARQUES = [
      "lat": 47.143954, "lon": 7.261475,
      "url": {"fr": "https://www.swatch.com/", "en": "https://www.swatch.com/"}},
 
+    # Yucaipa, le fonds de Ron Burkle (registre britannique, via Garrard Holdings et Delltrade).
+    {"id": "garrard", "n": "Garrard", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "Yucaipa Companies"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "24 Albemarle Street",
+     "lat": 51.509893, "lon": -0.143161,
+     "url": {"fr": "https://www.garrard.com/", "en": "https://www.garrard.com/"}},
+
+    # « Collins » pour Antonin : joaillier de la Couronne de 2007 à 2012, après Garrard. Josh Collins : 75 % ou plus des votes.
+    {"id": "gcollins", "n": "G. Collins & Sons", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "famille Collins", "en": "Collins family"}]],
+     "iso": "GBR", "v": {"fr": "Royal Tunbridge Wells, près de Londres", "en": "Royal Tunbridge Wells, near London"},
+     "adresse": "76-78 High Street",
+     "lat": 51.12769, "lon": 0.260837,
+     "url": {"fr": "https://gcollinsandsons.com/", "en": "https://gcollinsandsons.com/"}},
+
+    {"id": "jimmychoo", "n": "Jimmy Choo", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "Capri Holdings"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "10 Howick Place",
+     "lat": 51.4968, "lon": -0.138059,
+     "url": {"fr": "https://row.jimmychoo.com/fr_FR/home", "en": "https://www.jimmychoo.com/"}},
+
+    # Edgardo Osorio, fondateur colombien, en est l'unique propriétaire.
+    {"id": "aquazzura", "n": "Aquazzura", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇨🇴", "Edgardo Osorio"]],
+     "iso": "ITA", "v": {"fr": "Florence", "en": "Florence"},
+     "adresse": "Lungarno Corsini 8",
+     "lat": 43.77018, "lon": 11.249304,
+     "url": {"fr": "https://www.aquazzura.com/fr_fr", "en": "https://www.aquazzura.com/"}},
+
+    # Née à Florence. Siège à Meyrin (Genève), manufacture à Neuchâtel, société italienne à Milan.
+    {"id": "panerai", "n": "Panerai", "cat": "montres", "d": "🇮🇹",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "CHE", "v": {"fr": "Meyrin, près de Genève", "en": "Meyrin, near Geneva"},
+     "adresse": "Rue André-de-Garrini 2",
+     "lat": 46.223278, "lon": 6.06572,
+     "url": {"fr": "https://www.panerai.com/", "en": "https://www.panerai.com/"}},
+
+    {"id": "pomellato", "n": "Pomellato", "cat": "joaillerie", "d": "🇮🇹",
+     "proprio": KERING,
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Neera 37",
+     "lat": 45.433235, "lon": 9.181373,
+     "url": {"fr": "https://www.pomellato.com/", "en": "https://www.pomellato.com/"}},
+
+    # Fondée à Lyon. Le n° 12 est inconnu des cartes : point sur la rue.
+    {"id": "zilli", "n": "Zilli", "cat": "luxe", "d": "🇫🇷",
+     "proprio": [["🇦🇪", "Negma Group"]],
+     "iso": "FRA", "v": {"fr": "Dardilly, près de Lyon", "en": "Dardilly, near Lyon"},
+     "adresse": "12 chemin des Gorges",
+     "lat": 45.808142, "lon": 4.766261,
+     "url": {"fr": "https://www.zilli.com/", "en": "https://www.zilli.com/"}},
+
+    {"id": "iwc", "n": "IWC Schaffhausen", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "CHE", "v": {"fr": "Schaffhouse", "en": "Schaffhausen"},
+     "adresse": "Baumgartenstrasse 15",
+     "lat": 47.694519, "lon": 8.636891,
+     "url": {"fr": "https://www.iwc.com/", "en": "https://www.iwc.com/"}},
+
+    # Cotée à Milan. Foro delle Arti (trust familial) : 65,99 % des votes (Consob, 05/2026).
+    {"id": "cucinelli", "n": "Brunello Cucinelli", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Cucinelli (66 % des droits de vote)", "en": "Cucinelli family (66% of voting rights)"}]],
+     "iso": "ITA", "v": {"fr": "Solomeo, près de Pérouse", "en": "Solomeo, near Perugia"},
+     "adresse": "Viale Parco dell'Industria 5",
+     "lat": 43.0871, "lon": 12.276983,
+     "url": {"fr": "https://www.brunellocucinelli.com/fr/", "en": "https://www.brunellocucinelli.com/en/"}},
+
+    # Née à Hambourg.
+    {"id": "jilsander", "n": "Jil Sander", "cat": "luxe", "d": "🇩🇪",
+     "proprio": [["🇮🇹", "OTB"], ["🇮🇹", "Renzo Rosso"]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Foro Buonaparte 71",
+     "lat": 45.468041, "lon": 9.181489,
+     "url": {"fr": "https://www.jilsander.com/fr-fr/", "en": "https://www.jilsander.com/"}},
+
+    # Même groupe que Prada.
+    {"id": "churchs", "n": "Church's", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇮🇹", "1913 Group"]],
+     "iso": "GBR", "v": {"fr": "Northampton", "en": "Northampton"},
+     "adresse": "St James Road",
+     "lat": 52.237303, "lon": -0.913403,
+     "url": {"fr": "https://www.church-footwear.com/fr/fr.html", "en": "https://www.church-footwear.com/"}},
+
+    # CVC reste minoritaire (environ 20 %).
+    {"id": "breitling", "n": "Breitling", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "Partners Group (majoritaire)", "en": "Partners Group (majority)"}]],
+     "iso": "CHE", "v": {"fr": "Granges, près de Soleure", "en": "Grenchen, near Solothurn"},
+     "adresse": "Léon Breitling-Strasse 2",
+     "lat": 47.188141, "lon": 7.396751,
+     "url": {"fr": "https://www.breitling.com/fr-fr/", "en": "https://www.breitling.com/"}},
+
+    # Ex-Swaine Adeney Brigg. Siège social chez ses avocats : point à l'adresse de contact.
+    {"id": "swaine", "n": "Swaine", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇫🇷", "Compagnie Chargeurs Invest"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "18-19 Burlington Arcade",
+     "lat": 51.508984, "lon": -0.140258,
+     "url": {"fr": "https://swaine.london/", "en": "https://swaine.london/"}},
+
+    {"id": "canali", "n": "Canali", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Canali", "en": "Canali family"}]],
+     "iso": "ITA", "v": {"fr": "Sovico, près de Monza", "en": "Sovico, near Monza"},
+     "adresse": "Via Lombardia 17/19",
+     "lat": 45.651637, "lon": 9.258247,
+     "url": {"fr": "https://fr.canali.com/", "en": "https://www.canali.com/"}},
+
 ]
 
 
