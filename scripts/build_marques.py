@@ -3759,6 +3759,44 @@ MARQUES = [
      "lat": 46.165956, "lon": 6.099974,
      "url": {"fr": "https://www.vacheron-constantin.com/", "en": "https://www.vacheron-constantin.com/"}},
 
+    {"id": "alangesohne", "n": "A. Lange & Söhne", "cat": "montres", "d": "🇩🇪",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "DEU", "v": {"fr": "Glashütte, près de Dresde", "en": "Glashütte, near Dresden"},
+     "adresse": "Ferdinand-Adolph-Lange-Platz 1",
+     "lat": 50.851498, "lon": 13.781242,
+     "url": {"fr": "https://www.alange-soehne.com/", "en": "https://www.alange-soehne.com/"}},
+
+    # Pas de document public sur les parts ; maison décrite comme familiale par la presse joaillière.
+    {"id": "jahan", "n": "Jahan", "cat": "joaillerie", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "famille Jahan", "en": "Jahan family"}]],
+     "iso": "CHE", "v": {"fr": "Genève", "en": "Geneva"},
+     "adresse": "23 rue du Rhône",
+     "lat": 46.204372, "lon": 6.146873,
+     "url": {"fr": "https://jahan.ch/", "en": "https://jahan.ch/"}},
+
+    {"id": "stefanoricci", "n": "Stefano Ricci", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Ricci", "en": "Ricci family"}]],
+     "iso": "ITA", "v": {"fr": "Fiesole, près de Florence", "en": "Fiesole, near Florence"},
+     "adresse": "Via Faentina 171",
+     "lat": 43.82911, "lon": 11.305596,
+     "url": {"fr": "https://www.stefanoricci.com/", "en": "https://www.stefanoricci.com/"}},
+
+    # Née à Lancaster (Pennsylvanie) en 1892, siège à Bienne depuis 2003.
+    {"id": "hamilton", "n": "Hamilton", "cat": "montres", "d": "🇺🇸",
+     "proprio": [["🇨🇭", "Swatch Group"]],
+     "iso": "CHE", "v": {"fr": "Bienne", "en": "Biel/Bienne"},
+     "adresse": "Länggasse 85",
+     "lat": 47.150587, "lon": 7.277818,
+     "url": {"fr": "https://www.hamiltonwatch.com/", "en": "https://www.hamiltonwatch.com/"}},
+
+    # FLWG Holdings : société mère (comptes déposés, Irish Times 2022 et 2024), associés non publiés. Point : magasin d'usine derrière les bureaux.
+    {"id": "dubarry", "n": "Dubarry of Ireland", "cat": "pleinair", "d": "🇮🇪",
+     "proprio": [["🇮🇪", "FLWG Holdings"]],
+     "iso": "IRL", "v": {"fr": "Ballinasloe, comté de Galway", "en": "Ballinasloe, County Galway"},
+     "adresse": "Glentaun",
+     "lat": 53.329691, "lon": -8.190388,
+     "url": {"fr": "https://www.dubarry.com/", "en": "https://www.dubarry.com/"}},
+
 ]
 
 
