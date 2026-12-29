@@ -3797,6 +3797,67 @@ MARQUES = [
      "lat": 53.329691, "lon": -8.190388,
      "url": {"fr": "https://www.dubarry.com/", "en": "https://www.dubarry.com/"}},
 
+    # Adresse de Revlon (même bâtiment, points superposés) ; le site d'American Crew affiche encore l'ancienne, One New York Plaza.
+    {"id": "americancrew", "n": "American Crew", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Revlon"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "55 Water Street",
+     "lat": 40.703226, "lon": -74.009067,
+     "url": {"fr": "https://www.americancrew.com/", "en": "https://www.americancrew.com/"}},
+
+    # Parts non publiées ; descendants des familles fondatrices.
+    {"id": "audemarspiguet", "n": "Audemars Piguet", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "familles Audemars et Piguet", "en": "Audemars and Piguet families"}]],
+     "iso": "CHE", "v": {"fr": "Le Brassus, dans la vallée de Joux", "en": "Le Brassus, in the Vallée de Joux"},
+     "adresse": "Route de France 16",
+     "lat": 46.580409, "lon": 6.208331,
+     "url": {"fr": "https://www.audemarspiguet.com/", "en": "https://www.audemarspiguet.com/"}},
+
+    # Siège légal au registre britannique (08/2025) ; Sankyo Seiko 75 % ou plus.
+    {"id": "daks", "n": "DAKS", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇯🇵", "Sankyo Seiko"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "9 Dallington Street",
+     "lat": 51.524531, "lon": -0.10081,
+     "url": {"fr": "https://daks.com/", "en": "https://daks.com/"}},
+
+    {"id": "omega", "n": "OMEGA", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Swatch Group"]],
+     "iso": "CHE", "v": {"fr": "Bienne", "en": "Biel/Bienne"},
+     "adresse": "Jakob-Stämpfli-Strasse 96",
+     "lat": 47.143624, "lon": 7.259995,
+     "url": {"fr": "https://www.omegawatches.com/fr-fr/", "en": "https://www.omegawatches.com/"}},
+
+    {"id": "jaegerlecoultre", "n": "Jaeger-LeCoultre", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "CHE", "v": {"fr": "Le Sentier, dans la vallée de Joux", "en": "Le Sentier, in the Vallée de Joux"},
+     "adresse": "Rue de la Golisse 8",
+     "lat": 46.61273, "lon": 6.237127,
+     "url": {"fr": "https://www.jaeger-lecoultre.com/", "en": "https://www.jaeger-lecoultre.com/"}},
+
+    # Pas de parts publiées.
+    {"id": "herno", "n": "Herno", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Marenzi", "en": "Marenzi family"}]],
+     "iso": "ITA", "v": {"fr": "Lesa, au bord du lac Majeur", "en": "Lesa, on Lake Maggiore"},
+     "adresse": "Via Opifici 100",
+     "lat": 45.824897, "lon": 8.553112,
+     "url": {"fr": "https://www.herno.com/", "en": "https://www.herno.com/"}},
+
+    {"id": "akris", "n": "Akris", "cat": "luxe", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "famille Kriemler", "en": "Kriemler family"}]],
+     "iso": "CHE", "v": {"fr": "Saint-Gall", "en": "St. Gallen"},
+     "adresse": "Felsenstrasse 40",
+     "lat": 47.42068, "lon": 9.374244,
+     "url": {"fr": "https://akris.com/", "en": "https://akris.com/"}},
+
+    # Jeremy Morris, fils du fondateur : 75 % ou plus (registre britannique).
+    {"id": "davidmorris", "n": "David Morris", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Jeremy Morris"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "180 New Bond Street",
+     "lat": 51.509534, "lon": -0.141644,
+     "url": {"fr": "https://www.davidmorris.com/", "en": "https://www.davidmorris.com/"}},
+
 ]
 
 
