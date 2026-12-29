@@ -3666,14 +3666,6 @@ MARQUES = [
      "lat": 55.685144, "lon": 12.501005,
      "url": {"fr": "https://www.georgjensen.com/", "en": "https://www.georgjensen.com/"}},
 
-    # Bracelets de montre. Détenue par les sociétés familiales CERVO.
-    {"id": "hirsch", "n": "Hirsch", "cat": "montres", "d": "🇦🇹",
-     "proprio": [["🇦🇹", {"fr": "famille Hirsch", "en": "Hirsch family"}]],
-     "iso": "AUT", "v": {"fr": "Klagenfurt", "en": "Klagenfurt"},
-     "adresse": "Hirschstraße 5",
-     "lat": 46.602425, "lon": 14.314318,
-     "url": {"fr": "https://www.hirschthebracelet.com/", "en": "https://www.hirschthebracelet.com/"}},
-
     {"id": "chopard", "n": "Chopard", "cat": "joaillerie", "d": "🇨🇭",
      "proprio": [["🇨🇭", {"fr": "famille Scheufele", "en": "Scheufele family"}]],
      "iso": "CHE", "v": {"fr": "Meyrin, près de Genève", "en": "Meyrin, near Geneva"},
@@ -3857,6 +3849,82 @@ MARQUES = [
      "adresse": "180 New Bond Street",
      "lat": 51.509534, "lon": -0.141644,
      "url": {"fr": "https://www.davidmorris.com/", "en": "https://www.davidmorris.com/"}},
+
+    # Actionnaires non publiés (société non cotée).
+    {"id": "mikimoto", "n": "Mikimoto", "cat": "joaillerie", "d": "🇯🇵",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "4-5-5 Ginza",
+     "lat": 35.671916, "lon": 139.764851,
+     "url": {"fr": "https://www.mikimoto.com/", "en": "https://www.mikimoto.com/"}},
+
+    # Parts non publiées ; entreprise décrite comme familiale.
+    {"id": "graff", "n": "Graff", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "famille Graff", "en": "Graff family"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "29 Albemarle Street",
+     "lat": 51.509378, "lon": -0.14248,
+     "url": {"fr": "https://www.graff.com/", "en": "https://www.graff.com/"}},
+
+    # Alisa Moussaieff : 75 % ou plus (registre britannique).
+    {"id": "moussaieff", "n": "Moussaieff", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Alisa Moussaieff"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "172 New Bond Street",
+     "lat": 51.50984, "lon": -0.142048,
+     "url": {"fr": "https://www.moussaieff-jewellers.com/", "en": "https://www.moussaieff-jewellers.com/"}},
+
+    {"id": "harrywinston", "n": "Harry Winston", "cat": "joaillerie", "d": "🇺🇸",
+     "proprio": [["🇨🇭", "Swatch Group"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "718 Fifth Avenue",
+     "lat": 40.762246, "lon": -73.974732,
+     "url": {"fr": "https://www.harrywinston.com/fr", "en": "https://www.harrywinston.com/"}},
+
+    # Fonds propriétaires depuis 11/2024 (page IR du site). Siège à Kobe, bureau à Tokyo.
+    {"id": "tasaki", "n": "TASAKI", "cat": "joaillerie", "d": "🇯🇵",
+     "proprio": [["🇭🇰", "FountainVest Partners"], ["🇯🇵", "Unison Capital"]],
+     "iso": "JPN", "v": {"fr": "Kobe", "en": "Kobe"},
+     "adresse": "7-3-1 Minatojima Nakamachi",
+     "lat": 34.668053, "lon": 135.217514,
+     "url": {"fr": "https://www.tasaki-global.com/", "en": "https://www.tasaki-global.com/"}},
+
+    {"id": "breguet", "n": "Breguet", "cat": "montres", "d": "🇫🇷",
+     "proprio": [["🇨🇭", "Swatch Group"]],
+     "iso": "CHE", "v": {"fr": "L'Abbaye, dans la vallée de Joux", "en": "L'Abbaye, in the Vallée de Joux"},
+     "adresse": "Place de la Tour 23",
+     "lat": 46.6491, "lon": 6.317407,
+     "url": {"fr": "https://www.breguet.com/", "en": "https://www.breguet.com/"}},
+
+    {"id": "blancpain", "n": "Blancpain", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Swatch Group"]],
+     "iso": "CHE", "v": {"fr": "Le Brassus, dans la vallée de Joux", "en": "Le Brassus, in the Vallée de Joux"},
+     "adresse": "Le Rocher 12",
+     "lat": 46.579798, "lon": 6.213119,
+     "url": {"fr": "https://www.blancpain.com/", "en": "https://www.blancpain.com/"}},
+
+    # Point : bâtiment Hublot connu d'OpenStreetMap (le n° 21 n'y figure pas, même rue).
+    {"id": "hublot", "n": "Hublot", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "CHE", "v": {"fr": "Nyon, au bord du Léman", "en": "Nyon, on Lake Geneva"},
+     "adresse": "Chemin de la Vuarpillière 21",
+     "lat": 46.399302, "lon": 6.215906,
+     "url": {"fr": "https://www.hublot.com/", "en": "https://www.hublot.com/"}},
+
+    # Sophia Hirsh : 75 % ou plus (registre britannique).
+    {"id": "hirshlondon", "n": "Hirsh London", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Sophia Hirsh"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "46 Conduit Street",
+     "lat": 51.511862, "lon": -0.141935,
+     "url": {"fr": "https://www.hirshlondon.com/", "en": "https://www.hirshlondon.com/"}},
+
+    {"id": "swatch", "n": "Swatch", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Swatch Group"]],
+     "iso": "CHE", "v": {"fr": "Bienne", "en": "Biel/Bienne"},
+     "adresse": "Nicolas-G.-Hayek-Strasse 1",
+     "lat": 47.143954, "lon": 7.261475,
+     "url": {"fr": "https://www.swatch.com/", "en": "https://www.swatch.com/"}},
 
 ]
 
