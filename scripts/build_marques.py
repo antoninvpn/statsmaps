@@ -3993,7 +3993,7 @@ MARQUES = [
      "iso": "ITA", "v": {"fr": "Solomeo, près de Pérouse", "en": "Solomeo, near Perugia"},
      "adresse": "Viale Parco dell'Industria 5",
      "lat": 43.0871, "lon": 12.276983,
-     "url": {"fr": "https://www.brunellocucinelli.com/fr/", "en": "https://www.brunellocucinelli.com/en/"}},
+     "url": {"fr": "https://shop.brunellocucinelli.com/fr-fr/", "en": "https://shop.brunellocucinelli.com/"}},
 
     # Née à Hambourg.
     {"id": "jilsander", "n": "Jil Sander", "cat": "luxe", "d": "🇩🇪",
@@ -4033,6 +4033,37 @@ MARQUES = [
      "adresse": "Via Lombardia 17/19",
      "lat": 45.651637, "lon": 9.258247,
      "url": {"fr": "https://fr.canali.com/", "en": "https://www.canali.com/"}},
+
+    # Forall Confezioni, contrôlée à 100 % par Mayhoola. Point sur la rue (n° 34 inconnu des cartes).
+    {"id": "palzileri", "n": "Pal Zileri", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇶🇦", "Mayhoola"]],
+     "iso": "ITA", "v": {"fr": "Quinto Vicentino, près de Vicence", "en": "Quinto Vicentino, near Vicenza"},
+     "adresse": "Via Fabio Filzi 34",
+     "lat": 45.576651, "lon": 11.629422,
+     "url": {"fr": "https://www.palzileri.com/", "en": "https://www.palzileri.com/"}},
+
+    # Investisseur privé resté anonyme. delcore.com était en panne le 29/12/2026 : lien vers l'Instagram officiel en attendant.
+    {"id": "delcore", "n": "Del Core", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Gaetano Donizetti 30",
+     "lat": 45.465193, "lon": 9.205004,
+     "url": {"fr": "https://www.instagram.com/delcoreofficial/", "en": "https://www.instagram.com/delcoreofficial/"}},
+
+    # Chaussures ; vue par Antonin au 118 New Bond Street. Siège du groupe Al Jaroodi.
+    {"id": "nicoli", "n": "Nicoli", "cat": "luxe", "d": "🇦🇪",
+     "proprio": [["🇦🇪", "Al Jaroodi Group"]],
+     "iso": "ARE", "v": {"fr": "Dubaï", "en": "Dubai"},
+     "adresse": "Al Quoz Industrial Area 4, Street 10",
+     "lat": 25.11346, "lon": 55.22548,
+     "url": {"fr": "https://nicolishoes.com/", "en": "https://nicolishoes.com/"}},
+
+    {"id": "isseymiyake", "n": "Issey Miyake", "cat": "luxe", "d": "🇯🇵",
+     "proprio": [["🇯🇵", "Miyake Design Studio"]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "1-12-10 Tomigaya, Shibuya",
+     "lat": 35.66729, "lon": 139.69162,
+     "url": {"fr": "https://eu.isseymiyake.com/", "en": "https://www.isseymiyake.com/"}},
 
 ]
 
