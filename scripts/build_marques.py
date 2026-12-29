@@ -3697,6 +3697,68 @@ MARQUES = [
      "lat": 39.889979, "lon": -75.17594,
      "url": {"fr": "https://www.anthropologie.com/", "en": "https://www.anthropologie.com/"}},
 
+    # Siège légal et bureaux du groupe, affiché en bas du site ; la boutique principale est à Londres. Groupe coté sans actionnaire majoritaire.
+    {"id": "mappinwebb", "n": "Mappin & Webb", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Watches of Switzerland Group PLC"]],
+     "iso": "GBR", "v": {"fr": "Leicester", "en": "Leicester"},
+     "adresse": "Aurum House, 2 Elland Road",
+     "lat": 52.632129, "lon": -1.208988,
+     "url": {"fr": "https://www.mappinandwebb.com/", "en": "https://www.mappinandwebb.com/"}},
+
+    # Vêtements et accessoires (boutique de Bond Street). Parts au 04/02/2026, page des actionnaires.
+    {"id": "ferrari", "n": "Ferrari", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇳🇱", "Exor", 21.3], ["🇮🇹", "Piero Ferrari", 10.7]],
+     "iso": "ITA", "v": {"fr": "Maranello, près de Modène", "en": "Maranello, near Modena"},
+     "adresse": "Via Abetone Inferiore 4",
+     "lat": 44.532575, "lon": 10.864192,
+     "url": {"fr": "https://store.ferrari.com/", "en": "https://store.ferrari.com/"}},
+
+    # Parts du bilan 2025 (Ines, Umberto et héritiers de Giulia Cazzola additionnés) ; point estimé entre numéros voisins.
+    {"id": "fope", "n": "FOPE", "cat": "joaillerie", "d": "🇮🇹",
+     "proprio": [["🇮🇹", {"fr": "famille Cazzola", "en": "Cazzola family"}, 68.6]],
+     "iso": "ITA", "v": {"fr": "Vicence", "en": "Vicenza"},
+     "adresse": "Via Giuseppe Zampieri 31",
+     "lat": 45.5427, "lon": 11.5221,
+     "url": {"fr": "https://www.fope.com/", "en": "https://www.fope.com/en/"}},
+
+    # Anglo American négocie la vente de ses 85 % (consortium Global Diamond, Botswana à 30 %) : pas conclue au 29/12/2026.
+    {"id": "debeers", "n": "De Beers", "cat": "joaillerie", "d": "🇿🇦",
+     "proprio": [["🇬🇧", "Anglo American", 85], ["🇧🇼", "Botswana", 15]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "17 Charterhouse Street",
+     "lat": 51.518595, "lon": -0.106172,
+     "url": {"fr": "https://www.debeers.com/", "en": "https://www.debeers.com/"}},
+
+    # Boutique et atelier de la marque ; l'adresse légale n'est qu'une domiciliation.
+    {"id": "jenniferchamandi", "n": "Jennifer Chamandi", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Jennifer Chamandi"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "15B Clifford Street",
+     "lat": 51.510725, "lon": -0.142045,
+     "url": {"fr": "https://www.jenniferchamandi.com/", "en": "https://www.jenniferchamandi.com/"}},
+
+    # Turlen Holding : société mère du groupe, actionnaires non publiés.
+    {"id": "richardmille", "n": "Richard Mille", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Turlen Holding"]],
+     "iso": "CHE", "v": {"fr": "Les Breuleux, dans le Jura", "en": "Les Breuleux, in the Jura"},
+     "adresse": "Rue du Jura 11",
+     "lat": 47.211303, "lon": 7.001148,
+     "url": {"fr": "https://www.richardmille.com/", "en": "https://www.richardmille.com/"}},
+
+    {"id": "boghossian", "n": "Boghossian", "cat": "joaillerie", "d": "🇨🇭",
+     "proprio": [["🇨🇭", {"fr": "famille Boghossian", "en": "Boghossian family"}]],
+     "iso": "CHE", "v": {"fr": "Genève", "en": "Geneva"},
+     "adresse": "1 place des Bergues",
+     "lat": 46.206675, "lon": 6.146196,
+     "url": {"fr": "https://www.boghossianjewels.com/", "en": "https://www.boghossianjewels.com/"}},
+
+    {"id": "vacheronconstantin", "n": "Vacheron Constantin", "cat": "montres", "d": "🇨🇭",
+     "proprio": [["🇨🇭", "Richemont"]],
+     "iso": "CHE", "v": {"fr": "Plan-les-Ouates, près de Genève", "en": "Plan-les-Ouates, near Geneva"},
+     "adresse": "Chemin du Tourbillon 10",
+     "lat": 46.165956, "lon": 6.099974,
+     "url": {"fr": "https://www.vacheron-constantin.com/", "en": "https://www.vacheron-constantin.com/"}},
+
 ]
 
 
