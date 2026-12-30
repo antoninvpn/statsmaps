@@ -1014,6 +1014,37 @@ AVIONS = {
             ("Hawk 208", 12, 12),
         ],
     },
+    # Azerbaïdjan. Lu le 30/12/2026. À venir : 31 JF-17 Block 3 (40 commandés,
+    # 9 livrés). Les M-346 ne sont qu'un accord préliminaire de 2020 : non
+    # comptés. Aucun retrait écrit.
+    "AZE": {
+        "source": "https://en.wikipedia.org/wiki/Azerbaijani_Air_Forces",
+        "avions": [
+            ("JF-17 Block 3", 9, 9 + 31),
+            ("MiG-29A/UB", 11 + 3, 11 + 3),
+            ("Su-25ML/UB", 20 + 1, 20 + 1),
+        ],
+    },
+    # Vietnam. Lu le 30/12/2026. Aucun avion de combat dans la partie
+    # « Future ». Les 10 Yak-130 sont dans « Trainer » : non comptés.
+    "VNM": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Vietnam_People's_Air_Force",
+        "avions": [
+            ("Su-22M4/UM3K", 16 + 9, 16 + 9),
+            ("Su-27SK/UBK", 5 + 5, 5 + 5),
+            ("Su-30MK2", 35, 35),
+        ],
+    },
+    # Philippines. Lues le 30/12/2026. À venir : 12 FA-50PH et 6 A-29B
+    # commandés. Les 3 AS-211 et 14 SF-260 sont dans « Trainer Aircraft » :
+    # non comptés.
+    "PHL": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Philippine_Air_Force",
+        "avions": [
+            ("FA-50PH", 11, 11 + 12),
+            ("A-29B Super Tucano", 6, 6 + 6),
+        ],
+    },
 }
 
 
