@@ -47,7 +47,7 @@
   }
 
   function sansAccents(texte) {
-    return String(texte || "").normalize("NFD")
+    return String(texte || "").replace(/ı/g, "i").normalize("NFD")
       .replace(/[̀-ͯ]/g, "").toLowerCase();
   }
 

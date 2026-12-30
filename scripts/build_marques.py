@@ -4065,6 +4065,45 @@ MARQUES = [
      "lat": 35.66729, "lon": 139.69162,
      "url": {"fr": "https://eu.isseymiyake.com/", "en": "https://www.isseymiyake.com/"}},
 
+    # FSI 73 % et Katjes 27 % depuis mai 2026 ; la famille Missoni est sortie.
+    {"id": "missoni", "n": "Missoni", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇮🇹", "FSI", {"fr": "73 %", "en": "73%"}], ["🇩🇪", "Katjes International", {"fr": "27 %", "en": "27%"}]],
+     "iso": "ITA", "v": {"fr": "Sumirago, près de Varèse", "en": "Sumirago, near Varese"},
+     "adresse": "Via Luigi Rossi 52",
+     "lat": 45.745249, "lon": 8.779611,
+     "url": {"fr": "https://www.missoni.com/fr-fr/", "en": "https://www.missoni.com/"}},
+
+    # Proya à 51 % depuis mai 2026. Adresse déclarée de la société de Hangzhou ; point sur la rue.
+    {"id": "flowerknows", "n": "Flower Knows", "cat": "beaute", "d": "🇨🇳",
+     "proprio": [["🇨🇳", "Proya", {"fr": "51 %", "en": "51%"}]],
+     "iso": "CHN", "v": {"fr": "Hangzhou", "en": "Hangzhou"},
+     "adresse": "65 Kejiyuan Road, Qiantang",
+     "lat": 30.311615, "lon": 120.366958,
+     "url": {"fr": "https://flowerknows.co/", "en": "https://flowerknows.co/"}},
+
+    # Fondée et dirigée par Milka Karaağaçlı İnce ; actionnaires non publiés. Point sur la rue.
+    {"id": "kismetbymilka", "n": "Kısmet by Milka", "cat": "joaillerie", "d": "🇹🇷",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "TUR", "v": {"fr": "Istanbul", "en": "Istanbul"},
+     "adresse": "Matbuat Sokak 10, Esentepe, Şişli",
+     "lat": 41.069378, "lon": 29.008143,
+     "url": {"fr": "https://kismetbymilka.fr/", "en": "https://kismetbymilka.com/"}},
+
+    # Société The Future of Diamonds Limited ; Jamie Patel a 75 % ou plus (registre britannique).
+    {"id": "thediamondlab", "n": "The Diamond Lab", "cat": "joaillerie", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Jamie Patel", {"fr": "majorité", "en": "majority"}]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "109 New Bond Street",
+     "lat": 51.51334, "lon": -0.145757,
+     "url": {"fr": "https://www.diamondlabeditions.com/", "en": "https://www.diamondlabeditions.com/"}},
+
+    {"id": "dsquared2", "n": "Dsquared2", "cat": "luxe", "d": "🇮🇹",
+     "proprio": [["🇨🇦", {"fr": "Dean et Dan Caten", "en": "Dean and Dan Caten"}]],
+     "iso": "ITA", "v": {"fr": "Milan", "en": "Milan"},
+     "adresse": "Via Ceresio 9",
+     "lat": 45.483826, "lon": 9.1801,
+     "url": {"fr": "https://www.dsquared2.com/fr/", "en": "https://www.dsquared2.com/"}},
+
 ]
 
 
