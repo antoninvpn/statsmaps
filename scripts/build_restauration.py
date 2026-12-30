@@ -28,10 +28,11 @@ Un restaurant :
   zenchef  sa page de réservation Zenchef, s'il y en a une
   url      sa page officielle      opentable sa page de réservation, s'il y en a une
 
-CAS PARTICULIER : McDONALD'S (39 000 restaurants)
+CAS PARTICULIER : McDONALD'S (39 000 restaurants) ET STARBUCKS (40 000)
   Trop nombreux pour ce fichier : ses points et ses fiches sont écrits par
   scripts/build_mcdonalds.py dans data/restauration/mcdonalds.json et
-  data/restauration/mcdonalds/. Ici, sa ligne dans CHAINES a « points » (le
+  data/restauration/mcdonalds/ (pour Starbucks : build_starbucks.py, starbucks.json
+  et starbucks/). Ici, sa ligne dans CHAINES a « points » (le
   fichier que la carte doit lire) à la place de « fichier ».
 
 « couleur » : la chaîne a beaucoup de restaurants, elle est en points de cette
@@ -78,6 +79,11 @@ CHAINES = [
      "surnoms": ["McDo", "MacDo", "McDonalds", "MacDonald"],
      "proprio": [["🇺🇸", "McDonald’s Corporation"]],
      "points": "mcdonalds", "couleur": "#FFC20E", "sansReservation": True},
+    # Cafés : scripts/build_starbucks.py. Cotée en bourse, sans actionnaire majoritaire.
+    {"id": "starbucks", "n": "Starbucks", "d": "🇺🇸", "cuisine": "cafe",
+     "surnoms": ["Starbuck", "Starbucks Coffee", "Starbucks Reserve"],
+     "proprio": [["🇺🇸", "Starbucks Corporation"]],
+     "points": "starbucks", "couleur": "#00A862", "sansReservation": True},
     # Restaurants : scripts/build_innout.py. Snyder : la famille fondatrice.
     {"id": "innout", "n": "In-N-Out Burger", "d": "🇺🇸", "cuisine": "burgers",
      "surnoms": ["In and Out", "InNOut", "In N Out"],
@@ -102,7 +108,7 @@ def main():
             raise SystemExit("ERREUR : il manque le logo %s" % logo)
         if "points" in c:
             chaines.append(c)
-            print("%s : voir build_mcdonalds.py" % c["n"])
+            print("%s : voir build_%s.py" % (c["n"], c["points"]))
             continue
         with open(os.path.join(ICI, c["fichier"]), encoding="utf-8") as f:
             liste = json.load(f)

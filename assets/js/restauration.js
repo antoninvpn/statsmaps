@@ -8,9 +8,9 @@
    Un clic ouvre une bulle : adresse, chaîne et propriétaire, cuisine,
    horaires, téléphone, site officiel et réservation.
 
-   Les très grandes chaînes (McDonald's, 39 000 restaurants) ont leur propre
+   Les très grandes chaînes (McDonald's, Starbucks : 40 000 chacune) ont leur propre
    fichier de points, et leurs fiches arrivent au clic, par paquets : voir
-   scripts/build_mcdonalds.py. De loin, elles sont en points de couleur ; le
+   scripts/build_mcdonalds.py et build_starbucks.py. De loin, elles sont en points de couleur ; le
    logo apparaît en s'approchant.
 
    Même présentation que les cartes des marques et des hôtels. Tout ce qui
@@ -327,6 +327,8 @@
       type: "FeatureCollection",
       features: restaurants.filter(montre).map(function (r) {
         return { type: "Feature", properties: { id: r.id, c: r.c, g: chaineDe(r).couleur ? 1 : 0,
+                                               /* m : pour mêler les points des chaînes */
+                                               m: (r.rang * 7919) % 1009,
                                                o: [0, decalages[r.id] || 0] },
                  geometry: { type: "Point", coordinates: [r.lon, r.lat] } };
       }),
@@ -359,6 +361,8 @@
     carte.addLayer({
       id: "restaurants-points", type: "circle", source: "restaurants", maxzoom: ZOOM_LOGOS,
       filter: ["==", ["get", "g"], 1],
+      /* Mêlés : sinon la dernière chaîne lue cacherait toutes les autres. */
+      layout: { "circle-sort-key": ["get", "m"] },
       paint: {
         "circle-color": couleurs.length > 3 ? couleurs : "#ffffff",
         "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 1.3, 4, 2.2, 7, 4, 10, 7],
@@ -850,12 +854,27 @@
       nomDuPays(r.iso), p.en, TERRITOIRES.noms(r.terr)].join(" "));
   }
 
+  /* « starbucks nice » : une chaîne et une ville ensemble (Antonin, 30/12/2026).
+     Chaque mot écrit doit commencer un mot du restaurant, dans n'importe quel
+     ordre ; ainsi « nice » ne trouve pas « Venice ». */
+  function enMots(texte) {
+    return " " + texte.replace(/[\s'(),.;:\/·-]+/g, " ").trim();
+  }
+
+  function correspond(r, cherche, mots) {
+    if (motsDe(r).indexOf(cherche) >= 0) return true;
+    if (mots.length < 2) return false;
+    if (!r.enMots) r.enMots = enMots(motsDe(r));
+    return mots.every(function (m) { return r.enMots.indexOf(" " + m) >= 0; });
+  }
+
   var paysOuverts = {};        /* les pays dépliés d'une longue liste */
 
   function dessinerListe() {
     var cherche = sansAccents(panneau.recherche.value.trim());
+    var mots = enMots(cherche).trim().split(" ");
     var liste = restaurants.filter(function (r) {
-      return montre(r) && (!cherche || motsDe(r).indexOf(cherche) >= 0);
+      return montre(r) && (!cherche || correspond(r, cherche, mots));
     });
     /* Par pays (ordre alphabétique de la langue), puis par ville et par nom. */
     var parPays = {};
