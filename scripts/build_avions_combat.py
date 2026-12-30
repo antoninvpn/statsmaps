@@ -866,6 +866,21 @@ AVIONS = {
             ("F-15QA", 48, 48),
         ],
     },
+    # Égypte. Lue le 30/12/2026. À venir : le 54e et dernier Rafale (« 1 more
+    # to be delivered by end of 2026 »). Aucun retrait écrit. Les 220 F-16
+    # sont le chiffre du tableau, mais l'article dit ailleurs que 220 est le
+    # total REÇU depuis 1982, dont 18 perdus : sans doute un peu trop haut.
+    # Rangés dans « Trainer aircraft », donc non comptés : 53 Alpha Jet et
+    # 12 AT-802U. F-15, Su-35, MiG-35 et Kaan : aucune commande ferme.
+    "EGY": {
+        "source": "https://en.wikipedia.org/wiki/Egyptian_Air_Force",
+        "avions": [
+            ("Rafale DM/EM", 53, 53 + 1),
+            ("F-16C/D Block 40/52", 220, 220),
+            ("MiG-29M/M2", 45, 45),
+            ("Mirage 2000", 18, 18),
+        ],
+    },
 }
 
 
