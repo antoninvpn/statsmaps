@@ -915,6 +915,59 @@ AVIONS = {
             ("AT-6TH Wolverine", 7, 7),
         ],
     },
+    # Algérie. Lue le 30/12/2026. Su-24 et Su-34 comptés comme en Russie, y
+    # compris les 3 Su-24 de reconnaissance, rangés dans « Combat aircraft ».
+    # Les 14 Su-34 et les Su-35/Su-57 viennent en partie de fuites et de
+    # photos satellite : chiffres fragiles. À venir : 6 Su-35 et 4 Su-57
+    # « on order ». Les 40 J-10C ne sont PAS comptés : le tableau écrit « on
+    # order », mais la note dit « is finalizing deal », donc rien de signé.
+    # Non comptés : Yak-130, L-39 et 2 MiG-29 rangés dans « Trainer aircraft ».
+    "DZA": {
+        "source": "https://en.wikipedia.org/wiki/Algerian_Air_Force",
+        "avions": [
+            ("MiG-29C/M/M2", 46, 46),
+            ("Su-24MK2", 39, 39),
+            ("Su-24MRK2 (reconnaissance)", 3, 3),
+            ("Su-30MKA", 72, 72),
+            ("Su-34", 14, 14),
+            ("Su-35", 9, 9 + 6),
+            ("Su-57E", 2, 2 + 4),
+        ],
+    },
+    # Maroc. Lu le 30/12/2026. À venir : 25 F-16V commandés (les 23 F-16
+    # actuels sont modernisés, pas remplacés). Aucun retrait écrit pour les
+    # F-5 et les Mirage F1. Les 19 Alpha Jet sont dans « Trainer aircraft » :
+    # non comptés.
+    "MAR": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Moroccan_Air_Force",
+        "avions": [
+            ("F-16C/D", 23, 23 + 25),
+            ("F-5E/F", 22, 22),
+            ("Mirage F1", 25, 25),
+        ],
+    },
+    # Indonésie. Lue le 30/12/2026. Parties « Combat aircraft » et « Light
+    # combat aircraft » (d'où les T-50i, comptés comme les FA-50 coréens).
+    # L'armée de terre et la marine (page « List of aircraft of the
+    # Indonesian National Armed Forces ») n'ont aucun avion de combat.
+    # À venir : 36 Rafale, 48 Kaan, 12 M-346F et 1 KF-21 (prototype) « on
+    # order ». Non comptés : J-10CE (« no known contract ») et les 11 Su-35
+    # de 2018, bloqués et absents du tableau.
+    "IDN": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Indonesian_Air_Force",
+        "avions": [
+            ("Rafale EI/DI", 2 + 4, 2 + 4 + 24 + 12),
+            ("F-16AM/BM/C/D", 7 + 3 + 18 + 5, 7 + 3 + 18 + 5),
+            ("Su-27SK/SKM", 2 + 3, 2 + 3),
+            ("Su-30MK/MK2", 2 + 9, 2 + 9),
+            ("Hawk 209", 21, 21),
+            ("T-50i", 19, 19),
+            ("EMB 314 Super Tucano", 13, 13),
+            ("KF-21", 0, 1),
+            ("Kaan", 0, 48),
+            ("M-346F", 0, 12),
+        ],
+    },
 }
 
 
