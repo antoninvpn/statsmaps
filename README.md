@@ -545,6 +545,7 @@ sur « octobre 2026 » dès le 15 octobre. Il n'y a rien à modifier à la main.
   | **Chypre du Nord** est fondue dans Chypre | Reconnue par la seule Turquie |
   | Le **Somaliland** est fondu dans la Somalie | Reconnu par aucun État |
   | Le **Sahara occidental** est fondu dans le Maroc | **Choix éditorial**, et non application du droit : l'ONU le classe « territoire non autonome » et ne reconnaît pas la souveraineté marocaine |
+  | Le **glacier de Siachen** est fondu dans l'Inde | **Choix éditorial** : l'Inde le tient depuis 1984, le Pakistan le revendique aussi |
   | L'**Antarctique** est retiré | Ce n'est pas un pays et il n'a aucune donnée |
 
   Trois opérations différentes, toutes vérifiées par un calcul de surface et
@@ -554,7 +555,7 @@ sur « octobre 2026 » dès le 15 octobre. Il n'y a rien à modifier à la main.
   - **découper** un territoire dessiné à l'intérieur d'un pays (Golan), puis le
     souder au voisin — c'est la fonction `detacher()` ;
   - **fondre** un territoire dans un pays (Chypre du Nord, Somaliland, Sahara
-    occidental) — c'est `fusionner()`, via la liste `FUSIONS`.
+    occidental, glacier de Siachen) — c'est `fusionner()`, via la liste `FUSIONS`.
 
   Le contour du Golan vient d'un second fichier de Natural Earth, celui des
   territoires disputés : le fichier principal le dessine à l'intérieur d'Israël.

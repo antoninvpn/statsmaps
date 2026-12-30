@@ -57,10 +57,16 @@ PAYS_EXCLUS = {"ATA"}
 # et ne reconnaît pas la souveraineté marocaine ; contrairement aux deux autres
 # lignes ci-dessous, cette fusion-là est donc un choix éditorial de StatsMaps et
 # non l'application du droit international. Il est assumé et volontaire.
+#
+# Même chose pour le glacier de Siachen (demande d'Antonin, 30/12/2026) : tenu
+# par l'Inde depuis 1984, revendiqué aussi par le Pakistan, il n'a pas de statut
+# tranché. Natural Earth en fait un morceau à part ; ici, il est indien.
+# (Carte des régions : dans le Ladakh, voir TERRITOIRES de build_regions.py.)
 FUSIONS = [
     ("CYN", "CYP", "Chypre du Nord, reconnue par la seule Turquie, fondue dans Chypre"),
     ("SOL", "SOM", "le Somaliland, reconnu par aucun État, fondu dans la Somalie"),
     ("SAH", "MAR", "le Sahara occidental fondu dans le Maroc"),
+    ("KAS", "IND", "le glacier de Siachen fondu dans l'Inde"),
 ]
 
 # --- Qui figure dans le classement ? -------------------------------------

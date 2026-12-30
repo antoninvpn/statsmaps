@@ -1149,7 +1149,7 @@
            mais ne prennent pas de numéro et ne sont pas comptés : ce ne sont
            pas des États souverains.
        Tout le reste du fond de carte — Groenland, Nouvelle-Calédonie, îles
-       Caïmans, glacier de Siachen... — n'a rien à faire dans un classement
+       Caïmans... — n'a rien à faire dans un classement
        de pays et reste simplement dessiné sur la carte.                    */
     var avecChiffre = [];
     var sansChiffre = [];

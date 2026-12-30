@@ -93,6 +93,8 @@ TERRITOIRES = {
     "NFK": ("AU-NF", "AUS", "Île Norfolk", "Norfolk Island"),
     "HMD": ("AU-HM", "AUS", "Îles Heard-et-MacDonald", "Heard Island and McDonald Islands"),
     "ATC": ("AU-AC", "AUS", "Îles Ashmore-et-Cartier", "Ashmore and Cartier Islands"),
+    # Le glacier de Siachen, fondu dans le Ladakh (Antonin, 30/12/2026).
+    "KAS": ("IN-LA", "IND", "Ladakh", "Ladakh"),
 }
 
 # Des morceaux que Natural Earth range à part, mais qui appartiennent à un État.
