@@ -38,6 +38,11 @@
     MYT: ["FRA", "🇾🇹", "Mayotte", "Mayotte", [45, -13.05, 45.35, -12.6]],
     NCL: ["FRA", "🇳🇨", "Nouvelle-Calédonie", "New Caledonia", [163.5, -22.8, 168.2, -19.5]],
     PYF: ["FRA", "🇵🇫", "Polynésie française", "French Polynesia", [-155, -28, -134, -7]],
+    WLF: ["FRA", "🇼🇫", "Wallis-et-Futuna", "Wallis and Futuna", [-178.4, -14.6, -176, -13]],
+    SPM: ["FRA", "🇵🇲", "Saint-Pierre-et-Miquelon", "Saint Pierre and Miquelon", [-56.6, 46.6, -56, 47.3]],
+    /* Terres australes, îles Éparses comprises : un grand cadre, qui contient
+       aussi La Réunion et Mayotte. Il doit donc rester APRÈS elles. */
+    ATF: ["FRA", "🇹🇫", "Terres australes et antarctiques françaises", "French Southern and Antarctic Lands", [39, -50.5, 78.5, -11]],
     BLM: ["FRA", "🇧🇱", "Saint-Barthélemy", "Saint Barthélemy", [-62.95, 17.86, -62.78, 17.97]],
     MAF: ["FRA", "🇲🇫", "Saint-Martin", "Saint Martin", [-63.17, 18.045, -62.96, 18.14]],
     GGY: ["GBR", "🇬🇬", "Guernesey", "Guernsey", [-2.7, 49.4, -2.1, 49.75]],

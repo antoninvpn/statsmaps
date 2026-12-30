@@ -67,6 +67,8 @@ SITES = {"KOR": "https://www.starbucks.co.kr/store/store_map.do", "CHN": "https:
          "SGP": "https://www.starbucks.com.sg/", "IND": "https://www.starbucks.in/", "MEX": "https://www.starbucks.com.mx/stores",
          "BRA": "https://starbucks.com.br/lojas", "NZL": "https://www.starbucks.co.nz/store-locations",
          "URY": "https://www.starbucks.com.uy/stores"}
+# Positions fausses sur le site officiel, corrigées à la main (numéro du café -> lon, lat).
+CORRIGES = {"22033-217150": (1.8123018, 50.9351832)}  # Coquelles, donnée par Antonin (31/12/2026)
 TERRITOIRES = {"GLP", "MTQ", "GUF", "REU", "MCO", "JEY", "GGY", "IMN", "PRI", "GUM", "VIR", "MNP", "GIB", "HKG", "MAC"}
 JOURS = {"Mo": 0, "Tu": 1, "We": 2, "Th": 3, "Fr": 4, "Sa": 5, "Su": 6}
 
@@ -271,6 +273,9 @@ def main():
         source, liste = reunir(m.sans_doubles(a.get(iso, []), 15), c.get(iso, []), m.sans_doubles(o.get(iso, []), 15))
         print("%-4s %7d %7d %7d  %s" % (iso, len(a.get(iso, [])), len(o.get(iso, [])), len(liste), source))
         for r in liste:
+            for numero, p in CORRIGES.items():
+                if "/%s/" % numero in r["url"]:
+                    r["p"] = p
             r["v"] = villes.nom(r)
             if iso in ("FRA", "MCO"):                 # la même page, en français
                 r["url"] = r["url"].replace("starbucks.co.uk/", "starbucks.fr/")

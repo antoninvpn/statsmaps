@@ -13,8 +13,8 @@
 
    Les dessins viennent de « flag-icons » (licence MIT, gratuite et libre :
    voir assets/drapeaux/LICENCE.txt ; La Réunion, Mayotte, la Guyane, la
-   Guadeloupe, Saint-Barthélemy et Saint-Martin : Wikimedia Commons), recopiés sur le site : rien n'est
-   demandé à un autre serveur.
+   Guadeloupe, Saint-Barthélemy, Saint-Martin, Wallis-et-Futuna,
+   Saint-Pierre-et-Miquelon et les Terres australes : Wikimedia Commons), recopiés sur le site : rien n'est demandé à un autre serveur.
    ========================================================================== */
 
 /* À augmenter de 1 chaque fois qu'on retouche les fichiers de drapeaux : les
@@ -25,7 +25,9 @@
    5 = le même, sans le liseré clair que la 4 avait ramené dans Safari.
    6 = des images PNG à la place des SVG (voir scripts/build_drapeaux.py) :
        plus de liseré au bord, dans aucun navigateur, à aucun zoom.
-   Le 26/12/2026 : les drapeaux de 25 territoires ajoutés (rien de retouché). */
+   Le 26/12/2026 : les drapeaux de 25 territoires ajoutés (rien de retouché).
+   Le 31/12/2026 : Wallis-et-Futuna, Saint-Pierre-et-Miquelon et Terres
+   australes ajoutés (rien de retouché). */
 var VERSION_DRAPEAUX = 6;
 
 window.StatsMapsDrapeau = function (emoji) {
