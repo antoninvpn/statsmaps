@@ -41,7 +41,8 @@ POUR AJOUTER UN PAYS
   Une entrée dans AVIONS : son code à trois lettres (celui de data/pays.json),
   l'adresse de la page lue, et la liste de ses avions :
       (modèle, nombre aujourd'hui, nombre une fois commandes et retraits faits)
-  Un pays sans aucun avion de combat s'écrit avec une liste vide : il apparaît
+  Un pays sans aucun avion de combat s'écrit avec une liste vide, ou dans
+  SANS_AVION : il apparaît
   alors avec « 0 » (et non en gris, qui veut dire « pas de donnée »).
 """
 
@@ -1071,6 +1072,461 @@ AVIONS = {
             ("J-10CE", 0, 20),
         ],
     },
+    # Venezuela. F-16 : 3 dans le tableau, mais la page dit qu'il n'en reste
+    # peut-être aucun en état. Les avions de transport qui suivent sans titre
+    # dans la même partie ne sont pas comptés ; le F-16B et les K-8W sont dans «
+    # Trainer ». Lu le 30/12/2026.
+    "VEN": {
+        "source": "https://en.wikipedia.org/wiki/Bolivarian_Military_Aviation_of_Venezuela",
+        "avions": [
+            ("F-16A/B", 3, 3),
+            ("Su-30MK2", 14, 14),
+        ],
+    },
+    # Pérou. À venir : 24 F-16 Block 70 commandés ; aucun retrait n'est écrit.
+    # Lu le 30/12/2026.
+    "PER": {
+        "source": "https://en.wikipedia.org/wiki/Peruvian_Air_Force",
+        "avions": [
+            ("F-16C/D Block 70", 0, 24),
+            ("Mirage 2000P/DP", 11, 11),
+            ("MiG-29SMP/UBP", 6, 6),
+            ("Su-25K", 2, 2),
+        ],
+    },
+    # Afghanistan. Lu le 30/12/2026.
+    "AFG": {
+        "source": "https://en.wikipedia.org/wiki/Afghan_Air_Force",
+        "avions": [
+            ("EMB 314 Super Tucano", 1, 1),
+        ],
+    },
+    # Burkina Faso. Lu le 30/12/2026.
+    "BFA": {
+        "source": "https://en.wikipedia.org/wiki/Burkina_Faso_Armed_Forces",
+        "avions": [
+            ("EMB 314 Super Tucano", 3, 3),
+        ],
+    },
+    # Belize. Un petit avion de patrouille armé, que la page range en « Light
+    # attack / COIN aircraft ». Lu le 30/12/2026.
+    "BLZ": {
+        "source": "https://en.wikipedia.org/wiki/Belize_Defence_Force_Air_Wing",
+        "avions": [
+            ("BN-2B Defender", 1, 1),
+        ],
+    },
+    # Botswana. Lu le 30/12/2026.
+    "BWA": {
+        "source": "https://en.wikipedia.org/wiki/Air_Arm_Command_(Botswana)",
+        "avions": [
+            ("CF-5A", 15, 15),
+        ],
+    },
+    # Chili. F-35 « under consideration » : non comptés. Les 22 A-29 Super
+    # Tucano sont dans « Trainer » : non comptés. Lu le 30/12/2026.
+    "CHL": {
+        "source": "https://en.wikipedia.org/wiki/Chilean_Air_Force",
+        "avions": [
+            ("F-5E/F", 11, 11),
+            ("F-16C/D et A/B MLU", 46, 46),
+        ],
+    },
+    # Côte d'Ivoire. Les K-8 sont rangés dans la partie « Attack ». Lu le
+    # 30/12/2026.
+    "CIV": {
+        "source": "https://en.wikipedia.org/wiki/Armed_Forces_of_the_Republic_of_Ivory_Coast",
+        "avions": [
+            ("K-8 Karakorum", 3, 3),
+        ],
+    },
+    # Rép. dém. du Congo. L'accident du 17/06/2026 est signalé en note. Les 6
+    # Mwari commandés sont en « Reconnaissance ». Lu le 30/12/2026.
+    "COD": {
+        "source": "https://en.wikipedia.org/wiki/Air_Force_of_the_Democratic_Republic_of_the_Congo",
+        "avions": [
+            ("Su-25", 5, 5),
+        ],
+    },
+    # Rép. dominicaine. Lu le 30/12/2026.
+    "DOM": {
+        "source": "https://en.wikipedia.org/wiki/Dominican_Air_Force",
+        "avions": [
+            ("A-29B Super Tucano", 8, 8),
+        ],
+    },
+    # Équateur. Lu le 30/12/2026.
+    "ECU": {
+        "source": "https://en.wikipedia.org/wiki/Ecuadorian_Air_Force",
+        "avions": [
+            ("EMB 314 Super Tucano", 17, 17),
+        ],
+    },
+    # Érythrée. Le Su-27UB est dans « Trainer ». Lu le 30/12/2026.
+    "ERI": {
+        "source": "https://en.wikipedia.org/wiki/Eritrean_Air_Force",
+        "avions": [
+            ("Su-27SK", 1, 1),
+        ],
+    },
+    # Éthiopie. À venir : « 6+ on order » pour le Su-35, compté 6. Lu le
+    # 30/12/2026.
+    "ETH": {
+        "source": "https://en.wikipedia.org/wiki/Ethiopian_Air_Force",
+        "avions": [
+            ("MiG-23BN", 9, 9),
+            ("Su-25UB", 3, 3),
+            ("Su-27SK", 16, 16),
+            ("Su-30K", 6, 6),
+            ("Su-35", 12, 18),
+        ],
+    },
+    # Gabon. Lu le 30/12/2026.
+    "GAB": {
+        "source": "https://en.wikipedia.org/wiki/Gabonese_Air_Force",
+        "avions": [
+            ("Mirage F1", 6, 6),
+        ],
+    },
+    # Guinée équatoriale. 2 autres Su-25 et 2 L-39 sont dans « Trainer ». Lu le
+    # 30/12/2026.
+    "GNQ": {
+        "source": "https://en.wikipedia.org/wiki/Armed_Forces_of_Equatorial_Guinea",
+        "avions": [
+            ("Su-25", 2, 2),
+        ],
+    },
+    # Guatemala. Lu le 30/12/2026.
+    "GTM": {
+        "source": "https://en.wikipedia.org/wiki/Guatemalan_Air_Force",
+        "avions": [
+            ("PC-7", 2, 2),
+            ("A-37 Dragonfly", 3, 3),
+        ],
+    },
+    # Honduras. Les 2 F-5F sont dans « Trainer ». Lu le 30/12/2026.
+    "HND": {
+        "source": "https://en.wikipedia.org/wiki/Honduran_Air_Force",
+        "avions": [
+            ("F-5E", 1, 1),
+        ],
+    },
+    # Irak. Les 14 Rafale sont une commande seulement « possible » : non
+    # comptés. Les T-50IQ et les AC-208 sont dans « Combat aircraft ». Lu le
+    # 30/12/2026.
+    "IRQ": {
+        "source": "https://en.wikipedia.org/wiki/Iraqi_Air_Force",
+        "avions": [
+            ("F-16C/D IQ", 34, 34),
+            ("L-159A", 14, 14),
+            ("Su-25", 19, 19),
+            ("T-50IQ", 24, 24),
+            ("AC-208", 2, 2),
+        ],
+    },
+    # Jordanie. À venir : 12 F-16 Block 70. Les AC-235 et AT-802 sont en «
+    # Special Mission » : non comptés. Lu le 30/12/2026.
+    "JOR": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Jordanian_Air_Force",
+        "avions": [
+            ("F-16AM/BM", 62, 62),
+            ("F-16C/D Block 70", 0, 12),
+        ],
+    },
+    # Kenya. Lu le 30/12/2026.
+    "KEN": {
+        "source": "https://en.wikipedia.org/wiki/Kenya_Air_Force",
+        "avions": [
+            ("F-5EM/FM", 23, 23),
+        ],
+    },
+    # Koweït. Les 7 F/A-18D, et les 6 F/A-18F à venir, sont dans « Trainer ».
+    # Aucun retrait des vieux Hornet n'est écrit. Lu le 30/12/2026.
+    "KWT": {
+        "source": "https://en.wikipedia.org/wiki/Kuwait_Air_Force",
+        "avions": [
+            ("F/A-18C Hornet", 27, 27),
+            ("F/A-18E Super Hornet", 0, 22),
+            ("Eurofighter Typhoon", 20, 28),
+        ],
+    },
+    # Libye : les DEUX armées de l'air (gouvernement de Tripoli : 29 ; camp
+    # Haftar : 15, dont 4 MiG-21 et 5 MiG-29 « not in combat ready »). Mirage F1
+    # et Su-22 du second, en nombre inconnu : non comptés. « 10+ » compté 10. À
+    # venir : 16 JF-17. Lu le 30/12/2026.
+    "LBY": {
+        "source": "https://en.wikipedia.org/wiki/Libyan_Air_Force",
+        "avions": [
+            ("MiG-23", 6, 6),
+            ("Mirage F1", 2, 2),
+            ("Su-24", 4, 4),
+            ("J-21 Jastreb", 1, 1),
+            ("Hürkuş-C", 12, 12),
+            ("L-39 Tamenhant", 10, 10),
+            ("MiG-21", 4, 4),
+            ("MiG-29", 5, 5),
+            ("JF-17 Block 3", 0, 16),
+        ],
+    },
+    # Mali. Les 9 MiG-21 du tableau sont « out of operation for many years » :
+    # non comptés. Les 3 Super Tucano sont dans « Trainer ». Lu le 30/12/2026.
+    "MLI": {
+        "source": "https://en.wikipedia.org/wiki/Malian_Air_Force",
+        "avions": [
+            ("L-39C", 12, 12),
+        ],
+    },
+    # Mozambique. Lu le 30/12/2026.
+    "MOZ": {
+        "source": "https://en.wikipedia.org/wiki/Mozambique_Air_Force",
+        "avions": [
+            ("MiG-21", 8, 8),
+        ],
+    },
+    # Mauritanie. Lu le 30/12/2026.
+    "MRT": {
+        "source": "https://en.wikipedia.org/wiki/Mauritania_Islamic_Air_Force",
+        "avions": [
+            ("EMB 314 Super Tucano", 4, 4),
+        ],
+    },
+    # Namibie. Les 2 FT-7 sont dans « Trainer ». Lu le 30/12/2026.
+    "NAM": {
+        "source": "https://en.wikipedia.org/wiki/Namibian_Air_Force",
+        "avions": [
+            ("F-7NM", 9, 9),
+        ],
+    },
+    # Niger. Lu le 30/12/2026.
+    "NER": {
+        "source": "https://en.wikipedia.org/wiki/Niger_Armed_Forces",
+        "avions": [
+            ("Su-25", 2, 2),
+        ],
+    },
+    # Nigeria. À venir : 24 M-346FA (version de combat). Les 12 L-39ZA sont dans
+    # « Trainer ». Lu le 30/12/2026.
+    "NGA": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Nigerian_Air_Force",
+        "avions": [
+            ("JF-17 Block II", 3, 3),
+            ("F-7Ni/FT-7Ni", 6, 6),
+            ("Alpha Jet", 13, 13),
+            ("M-346FA", 0, 24),
+            ("A-29B Super Tucano", 12, 12),
+        ],
+    },
+    # Oman. Les 6 F-16D et les 8 Hawk 166 sont dans « Trainer ». Lu le
+    # 30/12/2026.
+    "OMN": {
+        "source": "https://en.wikipedia.org/wiki/Royal_Air_Force_of_Oman",
+        "avions": [
+            ("Eurofighter Typhoon", 12, 12),
+            ("F-16C", 17, 17),
+            ("Hawk 203", 10, 10),
+        ],
+    },
+    # Panama. Rien aujourd'hui, 4 Super Tucano commandés. Lu le 30/12/2026.
+    "PAN": {
+        "source": "https://en.wikipedia.org/wiki/National_Aeronaval_Service",
+        "avions": [
+            ("EMB 314 Super Tucano", 0, 4),
+        ],
+    },
+    # Paraguay. À venir : 15 AT-3 donnés par Taïwan à partir de 2027. Lu le
+    # 30/12/2026.
+    "PRY": {
+        "source": "https://en.wikipedia.org/wiki/Paraguayan_Air_Force",
+        "avions": [
+            ("EMB 314 Super Tucano", 6, 6),
+            ("EMB 312 Tucano", 6, 6),
+            ("AT-3", 0, 15),
+        ],
+    },
+    # Soudan. Chiffres du tableau, malgré la guerre ; les MiG-21 qui «
+    # pourraient » revenir en service ne sont pas comptés. Lu le 30/12/2026.
+    "SDN": {
+        "source": "https://en.wikipedia.org/wiki/Sudanese_Air_Force",
+        "avions": [
+            ("MiG-29SE", 10, 10),
+            ("MiG-23MS", 4, 4),
+            ("MiG-21M", 4, 4),
+            ("Su-25K", 12, 12),
+            ("Su-24M", 7, 7),
+            ("A-5C", 20, 20),
+            ("F-7M", 12, 12),
+            ("F-6C", 8, 8),
+        ],
+    },
+    # Salvador. Lu le 30/12/2026.
+    "SLV": {
+        "source": "https://en.wikipedia.org/wiki/Salvadoran_Air_Force",
+        "avions": [
+            ("A-37B", 15, 15),
+        ],
+    },
+    # Somalie. Rien aujourd'hui ; contrat de 24 JF-17 signé en avril 2026. Lu le
+    # 30/12/2026.
+    "SOM": {
+        "source": "https://en.wikipedia.org/wiki/Somali_Air_Force",
+        "avions": [
+            ("JF-17 Block 3", 0, 24),
+        ],
+    },
+    # Tchad. Les 2 Su-25UB et les 3 Hürkuş sont dans « Trainer ». Lu le
+    # 30/12/2026.
+    "TCD": {
+        "source": "https://en.wikipedia.org/wiki/Chadian_Air_Force",
+        "avions": [
+            ("Su-25", 7, 7),
+        ],
+    },
+    # Turkménistan. Les biplaces (7 Su-25UB, 2 MiG-29UB, 2 M-346FT) sont dans «
+    # Trainers ». Lu le 30/12/2026.
+    "TKM": {
+        "source": "https://en.wikipedia.org/wiki/Turkmen_Air_Force",
+        "avions": [
+            ("A-29B Super Tucano", 5, 5),
+            ("M-346FA", 4, 4),
+            ("MiG-29", 22, 22),
+            ("Su-25", 18, 18),
+        ],
+    },
+    # Tunisie. À venir : 4 AT-6. Les 3 F-5F sont dans « Trainer ». Lu le
+    # 30/12/2026.
+    "TUN": {
+        "source": "https://en.wikipedia.org/wiki/Tunisian_Air_Force",
+        "avions": [
+            ("F-5E", 10, 10),
+            ("AT-6 Texan II", 0, 4),
+        ],
+    },
+    # Tanzanie. Les 2 FT-7 sont dans « Trainer ». Lu le 30/12/2026.
+    "TZA": {
+        "source": "https://en.wikipedia.org/wiki/Tanzania_Air_Force_Command",
+        "avions": [
+            ("F-7", 11, 11),
+        ],
+    },
+    # Ouganda. Les 12 L-39ZA sont dans « Trainer ». Lu le 30/12/2026.
+    "UGA": {
+        "source": "https://en.wikipedia.org/wiki/Uganda_Air_Force",
+        "avions": [
+            ("Su-30", 6, 6),
+        ],
+    },
+    # Uruguay. Lu le 30/12/2026.
+    "URY": {
+        "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force",
+        "avions": [
+            ("A-29 Super Tucano", 2, 6),
+        ],
+    },
+    # Afrique du Sud. Les Hawk Mk.120 sont rangés dans « Combat Aircraft ». Lu
+    # le 30/12/2026.
+    "ZAF": {
+        "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_South_African_Air_Force",
+        "avions": [
+            ("Gripen C/D", 25, 25),
+            ("Hawk Mk.120", 22, 22),
+        ],
+    },
+    # Zimbabwe. 2 FT-7, 6 SF.260 et 4 Hawk sont dans « Trainer ». Lu le
+    # 30/12/2026.
+    "ZWE": {
+        "source": "https://en.wikipedia.org/wiki/Air_Force_of_Zimbabwe",
+        "avions": [
+            ("F-7", 9, 9),
+            ("SF.260", 9, 9),
+        ],
+    },
+}
+
+
+# LES PAYS SANS AUCUN AVION DE COMBAT, lus le 30/12/2026 (demande d'Antonin :
+# « tous les pays restants », à partir de « List of air forces »). Leur page ne
+# donne que des avions de transport, d'école ou de surveillance, des
+# hélicoptères ou des drones ; ou bien ils n'ont pas d'aviation militaire et ne
+# sont pas dans la liste (page = « List_of_air_forces »).
+# Le BURUNDI y est par décision d'Antonin (30/12/2026) : sa page cite des SF-260
+# d'attaque légère, sans nombre, mais ce sont de petits avions d'école.
+SANS_AVION = {
+    "AND": "List_of_air_forces",
+    "ATG": "Antigua_and_Barbuda_Defence_Force_Air_Wing",
+    "BDI": "Burundi_National_Defence_Force",  # SF-260, sans nombre
+    "BEN": "Benin_Air_Force",
+    "BHS": "Royal_Bahamas_Defence_Force",
+    "BIH": "Air_Force_and_Anti-Aircraft_Defence_of_Bosnia_and_Herzegovina",
+    "BOL": "Bolivian_Air_Force",  # 4 K-8 d'école
+    "BRB": "Barbados_Defence_Force",
+    "BRN": "Royal_Brunei_Air_Force",
+    "BTN": "Royal_Bhutan_Army",
+    "CAF": "Central_African_Republic_Air_Force",  # 6 à 8 L-39 d'école
+    "CMR": "Cameroon_Air_Force",  # 6 Alpha Jet dans « Trainer »
+    "COG": "Congolese_Air_Force",  # 2 Mirage F1 retirés en 2026
+    "COM": "Army_of_National_Development",
+    "CPV": "Cape_Verdean_Armed_Forces",
+    "CRI": "Air_Vigilance_Service",
+    "CYP": "Cyprus_Air_Command",
+    "DJI": "Djibouti_Air_Force",
+    "DMA": "List_of_air_forces",
+    "FJI": "Republic_of_Fiji_Military_Forces",
+    "FSM": "List_of_air_forces",
+    "GHA": "Ghana_Air_Force",  # 4 K-8 d'école
+    "GIN": "Republic_of_Guinea_Armed_Forces",
+    "GMB": "Gambia_Armed_Forces",  # un seul Su-25, plus en service
+    "GNB": "Guinea-Bissau_Air_Force",
+    "GRD": "List_of_air_forces",
+    "GUY": "Guyana_Defence_Force",
+    "HTI": "Haitian_Aviation_Corps",
+    "JAM": "Jamaica_Defence_Force",
+    "KGZ": "Kyrgyz_Air_Force",
+    "KHM": "Royal_Cambodian_Air_Force",  # « All fighter planes are no longer operational »
+    "KIR": "List_of_air_forces",
+    "KNA": "List_of_air_forces",
+    "LAO": "Lao_People's_Army_Air_Force",  # 3 Yak-130 et 4 K-8, avions d'école armés
+    "LBR": "Armed_Forces_of_Liberia",
+    "LCA": "List_of_air_forces",
+    "LIE": "List_of_air_forces",
+    "LSO": "Lesotho_Defence_Force",
+    "LUX": "Luxembourg_Armed_Forces",
+    "MCO": "List_of_air_forces",
+    "MDG": "Malagasy_Air_Force",
+    "MDV": "MNDF_Air_Corps",
+    "MHL": "List_of_air_forces",
+    "MKD": "North_Macedonia_Air_Brigade",
+    "MNE": "Montenegrin_Air_Force",
+    "MUS": "Mauritius_Police_Force",
+    "MWI": "Malawian_Defence_Force",
+    "NIC": "Nicaraguan_Air_Force",
+    "NPL": "Nepalese_Army_Air_Service",
+    "NRU": "List_of_air_forces",
+    "PLW": "List_of_air_forces",
+    "PNG": "Papua_New_Guinea_Defence_Force",
+    "RWA": "Rwandan_Air_Force",
+    "SEN": "Senegalese_Air_Force",
+    "SLB": "List_of_air_forces",
+    "SLE": "Republic_of_Sierra_Leone_Armed_Forces",
+    "SMR": "List_of_air_forces",
+    "SSD": "South_Sudan_Air_Force",
+    "STP": "List_of_air_forces",
+    "SUR": "Suriname_Air_Force",
+    "SWZ": "Umbutfo_Eswatini_Defence_Force",
+    "SYC": "Seychelles_People's_Defence_Force",
+    "TGO": "Togolese_Armed_Forces",  # Alpha Jet et MB-326 d'école, stockés
+    "TJK": "Tajik_Air_Force",  # 4 L-39 dans « Trainer »
+    "TLS": "Timor-Leste_Defence_Force",
+    "TON": "Tongan_Air_Wing",
+    "TTO": "Trinidad_and_Tobago_Defence_Force",
+    "TUV": "List_of_air_forces",
+    "UVK": "Kosovo_Security_Force",
+    "VAT": "List_of_air_forces",
+    "VCT": "List_of_air_forces",
+    "VUT": "Vanuatu_Police_Force",
+    "WBG": "List_of_air_forces",
+    "WSM": "Military_of_Samoa",
+    "YEM": "Yemeni_Air_Force",  # plus aucun avion dans l'annuaire 2027, ses chasseurs sont dans « Retired »
+    "ZMB": "Zambian_Air_Force",  # 6 L-15 et 15 K-8 dans « Trainer »
 }
 
 
@@ -1091,6 +1547,9 @@ def main():
         valeurs[iso] = {str(ANNEE): aujourdhui}
         if demain != aujourdhui:
             futur[iso] = demain
+    for iso in SANS_AVION:
+        assert iso not in AVIONS, iso
+        valeurs[iso] = {str(ANNEE): 0}
 
     vide = {"fr": "", "en": ""}
     contenu = {
@@ -1125,10 +1584,10 @@ def main():
         json.dump(contenu, f, ensure_ascii=False, separators=(",", ":"))
 
     print("Carte des avions de combat (%d)" % ANNEE)
-    for iso in sorted(AVIONS, key=lambda i: -valeurs[i][str(ANNEE)]):
+    for iso in sorted([*AVIONS, *SANS_AVION], key=lambda i: -valeurs[i][str(ANNEE)]):
         print("  %s : %d%s" % (iso, valeurs[iso][str(ANNEE)],
                                " (%d)" % futur[iso] if iso in futur else ""))
-    print("  %d pays en tout, dont %d sans chiffre" % (len(valeurs), len(valeurs) - len(AVIONS)))
+    print("  %d pays en tout, dont %d sans chiffre" % (len(valeurs), sum(1 for v in valeurs.values() if not v)))
     print("  Écrit dans data/avions-de-combat.json")
 
 
