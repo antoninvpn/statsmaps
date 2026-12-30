@@ -445,7 +445,7 @@ LANGUES.append({
             "nav": "Avions de combat", "nav_court": "Avions",
             "texte": "Le nombre de chasseurs, d’avions multirôles et d’attaque en service dans chaque pays.",
             # Pas des données du FMI : sa propre description.
-            "description": "Le nombre d’avions de combat par pays : chasseurs, avions multirôles et d’attaque en service dans l’armée de l’air et la marine, d’après Wikipédia et le World Air Forces de Flight Global. Classement mondial.",
+            "description": "Le nombre d’avions de combat par pays : chasseurs, avions multirôles et d’attaque en service dans l’armée de l’air et la marine, d’après Wikipédia. Classement mondial.",
         },
         # La carte des métros ne parle pas de pays mais de villes : ni le titre
         # type (« …, par pays »), ni la description type (« 197 pays, de 1980 à
@@ -708,7 +708,7 @@ LANGUES.append({
             "par": "number of combat aircraft",
             "nav": "Combat aircraft", "nav_court": "Aircraft",
             "texte": "How many fighters, multirole and attack aircraft each country has in service.",
-            "description": "The number of combat aircraft in each country: fighters, multirole and attack aircraft in service with the air force and navy, from Wikipedia and Flight Global’s World Air Forces. World ranking.",
+            "description": "The number of combat aircraft in each country: fighters, multirole and attack aircraft in service with the air force and navy, from Wikipedia. World ranking.",
         },
         "restauration": {
             "slug": "restaurants",

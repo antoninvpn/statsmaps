@@ -881,6 +881,40 @@ AVIONS = {
             ("Mirage 2000", 18, 18),
         ],
     },
+    # Liban. Lu le 30/12/2026. Pas de chasseurs : seulement des avions
+    # d'attaque légers à hélice, rangés dans « Combat aircraft », donc comptés
+    # comme les Super Tucano brésiliens. Ni commande ni retrait.
+    "LBN": {
+        "source": "https://en.wikipedia.org/wiki/Lebanese_Air_Force",
+        "avions": [
+            ("AC-208 Caravan", 3, 3),
+            ("A-29B Super Tucano", 6, 6),
+        ],
+    },
+    # Islande. Lu le 30/12/2026. « Iceland does not have an air force » : ce
+    # sont ses alliés de l'OTAN qui viennent surveiller son ciel à tour de
+    # rôle. Leurs avions sont comptés dans leur propre pays.
+    "ISL": {
+        "source": "https://en.wikipedia.org/wiki/Icelandic_Air_Policing",
+        "avions": [],
+    },
+    # Thaïlande. Lue le 30/12/2026. À venir : 4 Gripen E/F commandés (les 12
+    # du tableau « Future » sont le plan complet, pas la commande) ; les F-5
+    # et les Alpha Jet sont « expected to retire within 2031 » : retirés dans
+    # le chiffre futur. Les Alpha Jet sont ici rangés dans « Combat aircraft »
+    # (attaque légère) : comptés. Les 6 FA-50TH et 8 T-50TH sont dans
+    # « Trainer aircraft » : non comptés. La marine n'a plus d'avion de combat.
+    "THA": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Royal_Thai_Air_Force",
+        "avions": [
+            ("JAS 39C/D Gripen", 7 + 4, 7 + 4),
+            ("JAS 39E/F Gripen", 0, 3 + 1),
+            ("F-16A/B", 42, 42),
+            ("F-5TH", 13, 0),
+            ("Alpha Jet TH", 14, 0),
+            ("AT-6TH Wolverine", 7, 7),
+        ],
+    },
 }
 
 
@@ -916,9 +950,10 @@ def main():
         "annees": [ANNEE],
         "derniere_annee_reelle": ANNEE,
         # La source propre à cette carte (les autres cartes citent le FMI).
-        "source": {"fr": "Wikipédia, d’après Flight Global (World Air Forces 2026)",
-                   "en": "Wikipedia, from Flight Global (World Air Forces 2026)"},
-        "source_url": "https://www.flightglobal.com/defence/world-air-forces",
+        # « Wikipédia » tout court : demande d'Antonin du 30/12/2026.
+        "source": {"fr": "Wikipédia",
+                   "en": "Wikipedia"},
+        "source_url": "https://en.wikipedia.org/wiki/List_of_air_forces",
         "valeurs": dict(sorted(valeurs.items())),
         # La ligne de la légende pour les pays à zéro, coloriés en noir
         # ("zero" dans assets/js/carte.js).
