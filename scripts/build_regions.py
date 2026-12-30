@@ -33,7 +33,7 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_geojson import recoller_le_180e_meridien  # noqa: E402
+from build_geojson import corriger_demchok, recoller_le_180e_meridien  # noqa: E402
 from build_centres import centres_de  # noqa: E402
 
 RACINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -241,6 +241,8 @@ def main():
         if not geo:
             continue
         a3 = p["adm0_a3"]
+        if p["iso_3166_2"] == "IN-LA" and corriger_demchok(geo) != 1:
+            raise RuntimeError("ligne de Demchok introuvable (Ladakh)")
         if a3 == "FRA":
             code, fr, en = REGIONS_FRANCAISES[p["region"]]
             ajouter(code, "FRA", fr, en, None, geo)

@@ -49,6 +49,11 @@ EN_TETES = {"User-Agent": "StatsMaps/1.0 (+https://statsmaps.com)"}
 PAVE = 10          # degrés : la taille des morceaux demandés à OpenStreetMap
 CARREAU = 5        # degrés : la taille des fichiers écrits
 VOISIN_KM = 6.0    # « tout près » : l'erreur de Natural Earth, avec de la marge
+# Au Cachemire et au Ladakh, Natural Earth s'écarte davantage : à 6 km, la ligne
+# avait de petits trous (30/12/2026). (lon min, lat min, lon max, lat max, km)
+ZONE_LARGE = (72.5, 31.0, 80.5, 37.6, 10.0)
+# Et OpenStreetMap s'arrête de part et d'autre du lac Pangong : on relie.
+RACCORDS = [[[78.656517, 34.0318296], [78.6611056, 34.0840534]]]
 TOLERANCE_M = 15.0 # précision gardée
 
 
@@ -141,7 +146,10 @@ class Voisinage:
     def case(p):
         return (int(math.floor(p[0] * 5)), int(math.floor(p[1] * 10)))
 
-    def pres(self, p, limite=VOISIN_KM):
+    def pres(self, p, limite=None):
+        if limite is None:
+            o, s, e, n, large = ZONE_LARGE
+            limite = large if o <= p[0] <= e and s <= p[1] <= n else VOISIN_KM
         cx, cy = self.case(p)
         # Une case fait 0,2° × 0,1° ; plus on monte vers le pôle, plus il faut
         # regarder de cases en largeur.
@@ -247,7 +255,7 @@ if __name__ == "__main__":
                  else e["geometry"]["coordinates"])]
     os.makedirs(CACHE, exist_ok=True)
     dit("→ OpenStreetMap : les frontières")
-    osm = [t for t in moissonner(site) if len(t) > 1]
+    osm = [t for t in moissonner(site) if len(t) > 1] + RACCORDS
     dit("→ Tri : celles que le site reconnaît")
     gardes = garder_les_voisins(osm, Voisinage(site))
     restes = garder_les_voisins(site, Voisinage(gardes), garder=False)

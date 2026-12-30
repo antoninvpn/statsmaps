@@ -260,6 +260,33 @@ KOURILES_BOITE = (145.0, 43.0, 149.0, 45.6)
 # contour israélien, puis souder le morceau obtenu à la Syrie.
 NOM_GOLAN = "Golan Heights"
 
+# --- Le Cachemire et le Ladakh : le contrôle réel ------------------------
+# Choix d'Antonin (30/12/2026) : dans cette région, on dessine qui contrôle
+# quoi sur le terrain. Inde : Jammu-et-Cachemire, Ladakh, glacier de Siachen ;
+# Pakistan : Azad Cachemire et Gilgit-Baltistan ; Chine : Aksai Chin et vallée
+# de Shaksgam. Natural Earth le fait déjà, sauf autour de Demchok, au sud-est
+# du Ladakh : son 1:10m donne 10 à 20 km de trop à l'Inde, son 1:50m autant de
+# trop à la Chine. On y met la ligne de contrôle réelle d'OpenStreetMap,
+# allégée. Les deux bouts sont des points communs aux fichiers de Natural Earth.
+DEMCHOK_NORD = (78.917, 33.387)
+DEMCHOK_SUD = (79.217, 32.508)
+LIGNE_DEMCHOK = [
+    (78.936, 33.387), (78.954, 33.371), (78.95, 33.364), (78.963, 33.339), (78.982, 33.327),
+    (79.004, 33.327), (79.027, 33.32), (79.029, 33.308), (79.038, 33.305), (79.032, 33.294),
+    (79.039, 33.286), (79.035, 33.273), (79.045, 33.261), (79.052, 33.262), (79.08, 33.245),
+    (79.067, 33.237), (79.072, 33.224), (79.107, 33.2), (79.131, 33.2), (79.165, 33.171),
+    (79.153, 33.161), (79.16, 33.136), (79.143, 33.106), (79.161, 33.015), (79.169, 33.01),
+    (79.175, 32.986), (79.189, 32.987), (79.201, 32.981), (79.203, 32.967), (79.215, 32.961),
+    (79.235, 32.975), (79.244, 32.962), (79.261, 32.967), (79.284, 32.953), (79.286, 32.936),
+    (79.308, 32.927), (79.302, 32.912), (79.314, 32.9), (79.302, 32.887), (79.321, 32.883),
+    (79.323, 32.87), (79.361, 32.841), (79.389, 32.794), (79.407, 32.785), (79.424, 32.743),
+    (79.416, 32.742), (79.415, 32.736), (79.44, 32.728), (79.461, 32.71), (79.456, 32.699),
+    (79.433, 32.68), (79.414, 32.64), (79.416, 32.633), (79.4, 32.61), (79.399, 32.567),
+    (79.418, 32.534), (79.413, 32.52), (79.367, 32.532), (79.352, 32.528), (79.334, 32.543),
+    (79.34, 32.554), (79.331, 32.565), (79.311, 32.56), (79.294, 32.539), (79.276, 32.556),
+    (79.267, 32.539), (79.256, 32.536), (79.248, 32.517), (79.223, 32.525), (79.22, 32.51),
+]
+
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Le fichier porte l'extension .json et non .geojson : c'est le même contenu,
 # mais GitHub ne compresse de façon garantie que les types qu'il reconnaît.
@@ -279,6 +306,37 @@ def telecharger(url):
     requete = urllib.request.Request(url, headers={"User-Agent": "StatsMaps/1.0"})
     with urllib.request.urlopen(requete, timeout=120) as reponse:
         return json.loads(reponse.read().decode("utf-8"))
+
+
+def corriger_demchok(geometrie):
+    """Remplace, dans les contours qui y passent (Inde, Ladakh, Chine), le
+    tracé de Natural Earth autour de Demchok par LIGNE_DEMCHOK. À appeler AVANT
+    l'arrondi. Renvoie le nombre de contours corrigés."""
+    def plus_proche(anneau, but):
+        i = min(range(len(anneau)), key=lambda k: (anneau[k][0] - but[0]) ** 2
+                + (anneau[k][1] - but[1]) ** 2)
+        ecart = max(abs(anneau[i][0] - but[0]), abs(anneau[i][1] - but[1]))
+        return i if ecart < 0.01 else None
+
+    corriges = 0
+    polygones = ([geometrie["coordinates"]] if geometrie["type"] == "Polygon"
+                 else geometrie["coordinates"])
+    for polygone in polygones:
+        for n, anneau in enumerate(polygone):
+            nord, sud = plus_proche(anneau, DEMCHOK_NORD), plus_proche(anneau, DEMCHOK_SUD)
+            if nord is None or sud is None:
+                continue
+            tour = anneau[:-1]                      # sans le point répété
+            tour = tour[nord % len(tour):] + tour[:nord % len(tour)]
+            j = plus_proche(tour, DEMCHOK_SUD)
+            ligne = [list(p) for p in LIGNE_DEMCHOK]
+            if j < len(tour) - j:                   # du nord vers le sud
+                tour = [tour[0]] + ligne + tour[j:]
+            else:                                   # du sud vers le nord
+                tour = tour[:j + 1] + ligne[::-1]
+            polygone[n] = tour + [tour[0]]
+            corriges += 1
+    return corriges
 
 
 def contour_dispute(fichier_disputes, nom):
@@ -837,6 +895,8 @@ def frontieres_precises(brut, disputes):
     lon_min, lat_min, lon_max, lat_max = CRIMEE_BOITE
     for element in brut["features"]:
         code = element["properties"].get("ADM0_A3")
+        if code in ("IND", "CHN") and corriger_demchok(element["geometry"]) != 1:
+            raise RuntimeError("ligne de Demchok introuvable (%s)" % code)
         if not code or code == "-99" or code in PAYS_EXCLUS:
             continue
         code = CORRECTIONS_CODES.get(code, code)
@@ -982,6 +1042,9 @@ def main():
         if not code or code == "-99" or code in PAYS_EXCLUS:
             ignores.append(props.get("NAME", "?"))
             continue
+
+        if code in ("IND", "CHN") and corriger_demchok(element["geometry"]) != 1:
+            raise RuntimeError("ligne de Demchok introuvable (%s)" % code)
 
         # On applique la correction de code si nécessaire.
         code = CORRECTIONS_CODES.get(code, code)

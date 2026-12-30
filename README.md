@@ -545,7 +545,8 @@ sur « octobre 2026 » dès le 15 octobre. Il n'y a rien à modifier à la main.
   | **Chypre du Nord** est fondue dans Chypre | Reconnue par la seule Turquie |
   | Le **Somaliland** est fondu dans la Somalie | Reconnu par aucun État |
   | Le **Sahara occidental** est fondu dans le Maroc | **Choix éditorial**, et non application du droit : l'ONU le classe « territoire non autonome » et ne reconnaît pas la souveraineté marocaine |
-  | Le **glacier de Siachen** est fondu dans l'Inde | **Choix éditorial** : l'Inde le tient depuis 1984, le Pakistan le revendique aussi |
+  | Le **glacier de Siachen** est fondu dans l'Inde | Contrôle réel : l'Inde le tient depuis 1984, le Pakistan le revendique aussi |
+  | Le **Cachemire et le Ladakh** suivent le contrôle réel | **Choix éditorial** : Aksai Chin et vallée de Shaksgam à la Chine, Gilgit-Baltistan et Azad Cachemire au Pakistan, le reste à l'Inde. Seul le tracé autour de Demchok est corrigé, d'après OpenStreetMap |
   | L'**Antarctique** est retiré | Ce n'est pas un pays et il n'a aucune donnée |
 
   Trois opérations différentes, toutes vérifiées par un calcul de surface et
