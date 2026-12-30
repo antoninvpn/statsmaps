@@ -1045,6 +1045,19 @@ AVIONS = {
             ("A-29B Super Tucano", 6, 6 + 6),
         ],
     },
+    # Mongolie. Lue le 30/12/2026, dans trois langues qui se contredisent :
+    # - anglais : 6 MiG-29UB, rangés en « Conversion trainer », rien d'autre ;
+    # - français : 2 MiG-29UB et 4 Su-30SM ; mongol : 6 MiG-29UB et 4 Su-30SM.
+    # Les Su-30SM ne sont pas crédibles : ajoutés sans source en 2026 dans ces
+    # deux pages, ils viennent d'un seul article d'avril 2019, alors que
+    # Jane's (cité par « Mongolian Armed Forces ») dit des MiG-29 donnés en
+    # novembre 2019 qu'ils sont les seuls chasseurs du pays.
+    # Les MiG-29UB (biplaces d'école) ne sont pas dans une partie « Combat
+    # aircraft » : non comptés, comme les 2 MiG-29 d'école algériens. D'où 0.
+    "MNG": {
+        "source": "https://en.wikipedia.org/wiki/Mongolian_Air_Force",
+        "avions": [],
+    },
 }
 
 
