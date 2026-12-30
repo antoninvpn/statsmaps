@@ -1058,6 +1058,19 @@ AVIONS = {
         "source": "https://en.wikipedia.org/wiki/Mongolian_Air_Force",
         "avions": [],
     },
+    # Bangladesh. Lu le 30/12/2026. À venir : 20 J-10CE, contrat signé le
+    # 24/12/2026, livrés à partir de 2027. Ils doivent remplacer de vieux
+    # avions, mais aucun retrait n'est écrit : rien n'est déduit. Les 12 Yak-130
+    # et les 15 K-8W sont dans « Trainer », même s'ils servent aussi à
+    # l'attaque : non comptés.
+    "BGD": {
+        "source": "https://en.wikipedia.org/wiki/Bangladesh_Air_Force",
+        "avions": [
+            ("F-7BG/BG1, FT-7", 30, 30),
+            ("MiG-29B/BM/UB/UBM", 8, 8),
+            ("J-10CE", 0, 20),
+        ],
+    },
 }
 
 
