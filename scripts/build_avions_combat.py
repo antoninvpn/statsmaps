@@ -974,6 +974,46 @@ AVIONS = {
             ("M-346F", 0, 12),
         ],
     },
+    # Kazakhstan. Lu le 30/12/2026. Biplaces de conversion (4 Su-27UB, 2
+    # Su-25UBM) comptés. Ni commande ni retrait d'avion de combat.
+    "KAZ": {
+        "source": "https://en.wikipedia.org/wiki/Kazakh_Air_Defense_Forces",
+        "avions": [
+            ("Su-27/Su-27UB", 20 + 4, 20 + 4),
+            ("Su-30SM", 36, 36),
+            ("Su-25SM/UBM", 12 + 2, 12 + 2),
+        ],
+    },
+    # Myanmar. Lu le 30/12/2026. « 11+ » et « 36+ » : le bas de la
+    # fourchette. MiG-29 : 38 dans le tableau, mais sa propre note n'en
+    # détaille que 32 (et l'article en cite 32 achetés, au moins 2 perdus) :
+    # sans doute un peu trop haut. À venir : 5 JF-17 commandés. Les 12
+    # FTC-2000G (60 commandés) sont dans « Trainer aircraft » : non comptés,
+    # comme les Yak-130 et K-8.
+    "MMR": {
+        "source": "https://en.wikipedia.org/wiki/Myanmar_Air_Force",
+        "avions": [
+            ("Su-30SME", 6, 6),
+            ("JF-17 Block II", 11, 11 + 5),
+            ("MiG-29", 38, 38),
+            ("F-7M/FT-7", 36, 36),
+            ("A-5C", 24, 24),
+        ],
+    },
+    # Malaisie. Lue le 30/12/2026. F/A-18D : 7, l'accident du 21/08/2025 est
+    # déjà déduit. À venir : 16 FA-50M commandés. Les 4 Hawk 108 sont dans
+    # « Trainer aircraft » : non comptés. L'armée de terre et la marine (page
+    # « List of aircraft of the Malaysian Armed Forces ») n'ont que des
+    # hélicoptères et des drones.
+    "MYS": {
+        "source": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Royal_Malaysian_Air_Force",
+        "avions": [
+            ("F/A-18D Hornet", 7, 7),
+            ("Su-30MKM", 18, 18),
+            ("FA-50M", 2, 2 + 16),
+            ("Hawk 208", 12, 12),
+        ],
+    },
 }
 
 
