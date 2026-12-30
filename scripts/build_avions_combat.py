@@ -611,17 +611,22 @@ AVIONS = {
         "source": "https://en.wikipedia.org/wiki/Air_Wing_of_the_Armed_Forces_of_Malta",
         "avions": [],
     },
-    # Iran (armée de l'air seulement, comme la page : les Gardiens de la
-    # révolution ont leur propre liste). Lu le 22/12/2026. Les 12 Su-30SM2
-    # d'occasion ont été livrés en décembre 2026.
-    # Pertes de la guerre de 2026 (demande d'Antonin) : tableau « Total
-    # aircraft losses » de « List of aviation shootdowns and accidents during
-    # the 2026 Iran war ». Déjà déduites dans la liste pour les F-14 (40 en
-    # 2018 - 5 en 2025 - 3 en 2026 = 32) et les Su-24 (« after recent war
-    # losses, 18 remain »). À déduire ici : 10 J-7, 1 F-4 (+ 1 F-4 écrasé le
-    # 19/02/2026, chiffre de 2014), 2 F-5.
+    # Iran : armée de l'air ET Gardiens de la révolution (page « Islamic
+    # Revolutionary Guard Corps Aerospace Force », donnée par Antonin). Lu le
+    # 22/12/2026, revérifié le 30/12/2026 (pertes de 2025 et 2026). Les 12
+    # Su-30SM2 d'occasion ont été livrés en décembre 2026.
+    # Pertes lues dans « List of aviation shootdowns and accidents during »
+    # « the Twelve-Day War » (2025) et « the 2026 Iran war » :
+    # - déjà déduites dans les tableaux : Su-24 (« after recent war losses, 18
+    #   remain ») et Su-22 des Gardiens (9 - 2 = 7) ;
+    # - F-14 : 32 est un chiffre de novembre 2026, donc d'après les pertes (5
+    #   en 2025, puis 3 vus par satellite ou 8 selon GlobalMilitary en 2026).
+    #   Si les 5 de 2025 n'y sont pas déduits, il en resterait 27 ;
+    # - à déduire ici : 10 J-7 ; 1 F-4 (+ 1 écrasé le 19/02/2026 ; les 60 sont
+    #   un chiffre de 2014) ; F-5 : 2 en 2025 (selon Israël) et 2 en 2026.
     # Saegheh, Kowsar et Azarakhsh (dérivés iraniens du F-5) sont rangés
-    # parmi les chasseurs : comptés.
+    # parmi les chasseurs : comptés. Les 15 Tucano des Gardiens sont dans
+    # « Trainers » : non comptés.
     "IRN": {
         "source": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Iranian_Air_Force",
         "avions": [
@@ -634,8 +639,9 @@ AVIONS = {
             ("J-7", 12 - 10, 12 - 10),
             ("Mirage F1", 17, 17),
             ("F-4D/E", 60 - 2, 60 - 2),
-            ("F-5E/F", 48 - 2, 48 - 2),
+            ("F-5E/F", 48 - 2 - 2, 48 - 2 - 2),
             ("Su-24MK", 18, 18),
+            ("Su-22 (Gardiens de la révolution)", 7, 7),
         ],
     },
     # Russie : armée de l'air ET aviation navale. Lu le 22/12/2026 dans
