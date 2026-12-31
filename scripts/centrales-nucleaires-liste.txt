@@ -94,7 +94,7 @@ almaraz;ESP;Almaraz;iberdrola 53+endesa 36+naturgy 11;o;;1983;39.8081;-5.6969;;2
 asco;ESP;Ascó;endesa+iberdrola;o;;1984;41.2;0.5694;;2/0/0/0;1992;;;
 cofrentes;ESP;Cofrentes;iberdrola;o;;1985;39.2167;-1.05;;1/0/0/0;1064;;;
 jose-cabrera;ESP;José Cabrera;enresa;f;2006;1969;40.3492;-2.8844;;0/0/1/0;141;;;
-santa-maria-de-garona;ESP;Santa María de Garoña;enresa;f;2013;1975;42.7753;-3.2073;;0/0/1/0;446;;;
+santa-maria-de-garona;ESP;Santa María de Garoña;enresa;f;2017;1971;42.7753;-3.2073;;0/0/1/0;446;;;
 trillo;ESP;Trillo;iberdrola 48+naturgy 34.5+edp 15.5+nuclenor 2;o;;1988;40.7011;-2.6219;;1/0/0/0;1003;;;
 vandellos;ESP;Vandellòs;endesa 72+iberdrola 28;o;;1972;40.9514;0.8667;;1/0/1/0;1045;;;
 loviisa;FIN;Loviisa;fortum;o;;1977;60.3722;26.3472;;2/0/0/0;1014;;;
@@ -212,7 +212,7 @@ forsmark;SWE;Forsmark;vattenfall 66+mkg 25.5+uniper 8.5;o;;1980;60.4033;18.1667;
 oskarshamn;SWE;Oskarshamn;uniper 54.5+fortum 45.5;o;;1972;57.4156;16.6711;;1/0/2/0;1450;;;
 ringhals;SWE;Ringhals;vattenfall 70.4+uniper 29.6;o;;1975;57.2597;12.1108;;2/0/2/0;2166;;;
 akkuyu;TUR;Akkuyu;rosatom;c;;;36.1444;33.5411;;0/0/0/4;4456;;;
-jinshan;TWN;Jinshan;taipower;f;2018;1978;25.2858;121.5861;;0/0/2/0;1272;;;
+jinshan;TWN;Jinshan;taipower;f;2019;1978;25.2858;121.5861;;0/0/2/0;1272;;;
 kuosheng;TWN;Kuosheng;taipower;f;2023;1981;25.2028;121.6625;;0/0/2/0;1970;;;
 maanshan;TWN;Maanshan;taipower;f;2025;1984;21.9583;120.7514;;0/0/2/0;1902;;;
 chernobyl;UKR;Chornobyl;tchernobyl;f;2000;1978;51.3892;30.0994;;0/0/4/0;3515;;;
