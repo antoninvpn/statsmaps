@@ -4104,6 +4104,54 @@ MARQUES = [
      "lat": 45.483826, "lon": 9.1801,
      "url": {"fr": "https://www.dsquared2.com/fr/", "en": "https://www.dsquared2.com/"}},
 
+    # Parfums. Présidente et fondatrice : Eun Young Oh ; associé unique non publié. Boutique au 50 rue des Saints-Pères.
+    {"id": "pouchard", "n": "Pouchard", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "10 avenue George V",
+     "lat": 48.865761, "lon": 2.301677,
+     "url": {"fr": "https://www.pouchardparis.com/", "en": "https://www.pouchardparis.com/"}},
+
+    # Société CPH Parfums, présidée par la société personnelle du fondateur.
+    {"id": "marcantoinebarrois", "n": "Marc-Antoine Barrois", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Marc-Antoine Barrois"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "14 rue du Faubourg Saint-Honoré",
+     "lat": 48.868744, "lon": 2.322373,
+     "url": {"fr": "https://marcantoinebarrois.com/", "en": "https://marcantoinebarrois.com/en"}},
+
+    # Ellaness Holdings contrôle la société depuis janvier 2021 (registre britannique).
+    {"id": "lylescott", "n": "Lyle & Scott", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Ellaness Holdings"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "37 Kentish Town Road",
+     "lat": 51.541398, "lon": -0.142552,
+     "url": {"fr": "https://www.lyleandscott.com/fr", "en": "https://www.lyleandscott.com/"}},
+
+    # Rachetée à Ineos en août 2025.
+    {"id": "belstaff", "n": "Belstaff", "cat": "luxe", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Castore"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "Truman Brewery, Brick Lane",
+     "lat": 51.521423, "lon": -0.072605,
+     "url": {"fr": "https://belstaff.com/fr-fr", "en": "https://belstaff.com/"}},
+
+    # Siège du propriétaire G-III. En Amérique du Nord, la marque est exploitée sous licence par Aldo (Montréal) depuis 2025.
+    {"id": "ghbass", "n": "G.H. Bass", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "G-III Apparel Group"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "512 7th Avenue",
+     "lat": 40.753472, "lon": -73.989262,
+     "url": {"fr": "https://www.ghbass-eu.com/en-fr", "en": "https://www.ghbass.com/"}},
+
+    # Même siège que Hoka.
+    {"id": "ugg", "n": "UGG", "cat": "premium", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Deckers Brands"]],
+     "iso": "USA", "v": {"fr": "Goleta, près de Santa Barbara", "en": "Goleta, near Santa Barbara"},
+     "adresse": "250 Coromar Drive",
+     "lat": 34.428702, "lon": -119.862892,
+     "url": {"fr": "https://www.ugg.com/eu/fr/fr/?locale=fr_FR", "en": "https://www.ugg.com/"}},
+
 ]
 
 
