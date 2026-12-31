@@ -1,0 +1,169 @@
+# Les propriétaires des centrales nucléaires, un par ligne (mêmes règles que
+# raffineries-proprietaires.txt) :
+#   code | drapeau (2 lettres) | nom | à qui il appartient | État ou privé (facultatif)
+# « S:XX » = l'État du pays XX ; « XX Nom » = une autre société ;
+# vide = coté en bourse sans actionnaire dominant, ou inconnu.
+# État ou privé : E = un État (ou une région, une ville) le contrôle ;
+# M = un État en possède une partie ; ? = non connu ;
+# rien = privé, sauf si la colonne d'avant contient « S:XX », qui veut dire E.
+edf|FR|EDF|S:FR
+cea|FR|CEA|S:FR
+engie|FR|Engie||M
+etatbe|BE|{État belge/Belgian state}||E
+luminus|BE|Luminus|FR EDF;S:FR
+sckcen|BE|SCK CEN|S:BE
+rosatom|RU|Rosatom|S:RU
+energoatom|UA|Energoatom|S:UA
+tchernobyl|UA|{État ukrainien/Ukrainian state}||E
+belenergo|BY|Belenergo|S:BY
+haek|AM|{Centrale nucléaire arménienne (HAEK)/Armenian NPP (HAEK)}|S:AM
+inpp|LT|{Centrale d’Ignalina (INPP)/Ignalina NPP (INPP)}|S:LT
+kazakhstan|KZ|{État kazakh/Kazakh state}||E
+uzatom|UZ|Uzatom|S:UZ
+kozloduy|BG|Kozloduy NPP|BG Bulgarian Energy Holding;S:BG
+nuclearelectrica|RO|Nuclearelectrica|S:RO
+mvm|HU|MVM|S:HU
+cez|CZ|ČEZ|S:CZ
+se|SK|Slovenské elektrárne|{CZ EPH (66 %), SK État slovaque (34 %)/CZ EPH (66%), SK Slovak state (34%)}|M
+gen|SI|GEN energija|S:SI
+hep|HR|HEP|S:HR
+evn|AT|EVN|{AT Land de Basse-Autriche/AT State of Lower Austria}|E
+axpo|CH|Axpo|{CH Cantons suisses/CH Swiss cantons}|E
+alpiq|CH|Alpiq||M
+bkw|CH|BKW|{CH Canton de Berne/CH Canton of Bern}|E
+aew|CH|AEW|{CH Canton d’Argovie/CH Canton of Aargau}|E
+zurich|CH|{Ville de Zurich/City of Zurich}||E
+ewb|CH|Energie Wasser Bern|{CH Ville de Berne/CH City of Bern}|E
+nga|CH|{Société nationale pour l’encouragement de la technique atomique industrielle/National Society for the Promotion of Industrial Atomic Technology}||?
+rwe|DE|RWE|
+eon|DE|PreussenElektra|DE E.ON
+vattenfall|SE|Vattenfall|S:SE
+swb|DE|Stadtwerke Bielefeld|{DE Ville de Bielefeld/DE City of Bielefeld}|E
+swm|DE|Stadtwerke München|{DE Ville de Munich/DE City of Munich}|E
+enbw|DE|EnBW|{DE Land de Bade-Wurtemberg, DE OEW (communes)/DE State of Baden-Württemberg, DE OEW (municipalities)}|E
+ewn|DE|EWN|S:DE
+kit|DE|KIT|{DE État allemand, DE Land de Bade-Wurtemberg/DE German state, DE State of Baden-Württemberg}|E
+hkg|DE|HKG||?
+uniper|DE|Uniper|S:DE
+fortum|FI|Fortum|S:FI
+tvo|FI|TVO|FI Pohjolan Voima;FI Fortum|M
+mkg|SE|Mellansvensk Kraftgrupp||M
+epz|NL|EPZ|{NL État néerlandais (70 %), DE RWE (30 %)/NL Dutch state (70%), DE RWE (30%)}|E
+gkn|NL|GKN||?
+nda|GB|Nuclear Decommissioning Authority|S:GB
+etatgb|GB|{État britannique/UK government}||E
+centrica|GB|Centrica|
+cdpq|CA|La Caisse|{CA Québec/CA Quebec}|E
+amber|GB|Amber Infrastructure|
+iberdrola|ES|Iberdrola|
+endesa|ES|Endesa|IT Enel|M
+naturgy|ES|Naturgy|
+edp|PT|EDP|CN China Three Gorges|M
+nuclenor|ES|Nuclenor|ES Iberdrola;ES Endesa
+enresa|ES|Enresa|S:ES
+sogin|IT|Sogin|S:IT
+npcil|IN|NPCIL|S:IN
+bhavini|IN|BHAVINI|S:IN
+paec|PK|PAEC|S:PK
+baec|BD|{Commission de l’énergie atomique du Bangladesh/Bangladesh Atomic Energy Commission}|S:BD
+aeoi|IR|{Organisation de l’énergie atomique d’Iran/Atomic Energy Organization of Iran}|S:IR
+enec|AE|ENEC|{AE Abou Dabi/AE Abu Dhabi}|E
+kepco|KR|KEPCO|S:KR
+khnp|KR|KHNP|KR KEPCO;S:KR
+nppa|EG|NPPA|S:EG
+eskom|ZA|Eskom|S:ZA
+taipower|TW|Taipower|S:TW
+cnnc|CN|CNNC|S:CN
+cgn|CN|CGN|S:CN
+spic|CN|SPIC|S:CN
+huaneng|CN|China Huaneng|S:CN
+datang|CN|China Datang|S:CN
+huadian|CN|China Huadian|S:CN
+chnenergy|CN|CHN Energy|S:CN
+clp|HK|CLP|
+gdenergy|CN|Guangdong Energy|{CN Province du Guangdong/CN Guangdong province}|E
+gxinvest|CN|Guangxi Investment|{CN Région du Guangxi/CN Guangxi region}|E
+fjinvest|CN|Fujian Investment|{CN Province du Fujian/CN Fujian province}|E
+dalian|CN|Dalian Construction Investment|{CN Ville de Dalian/CN City of Dalian}|E
+guoxin|CN|Jiangsu Guoxin|{CN Province du Jiangsu/CN Jiangsu province}|E
+tepco|JP|TEPCO|S:JP
+kansai|JP|Kansai Electric Power|
+kyushu|JP|Kyushu Electric Power|
+chubu|JP|Chubu Electric Power|
+tohoku|JP|Tohoku Electric Power|
+hokkaido|JP|Hokkaido Electric Power|
+hokuriku|JP|Hokuriku Electric Power|
+chugoku|JP|Chugoku Electric Power|
+shikoku|JP|Shikoku Electric Power|
+japc|JP|Japan Atomic Power Company|{JP Compagnies d’électricité japonaises/JP Japanese electric utilities}|M
+jpower|JP|J-Power|
+jaea|JP|JAEA|S:JP
+nasa|AR|Nucleoeléctrica Argentina|S:AR
+cnea|AR|CNEA|S:AR
+eletronuclear|BR|Eletronuclear|S:BR
+cfe|MX|CFE|S:MX
+opg|CA|Ontario Power Generation|{CA Ontario/CA Ontario}|E
+aecl|CA|{EACL/AECL}|S:CA
+hydroquebec|CA|Hydro-Québec|{CA Québec/CA Quebec}|E
+nbpower|CA|{Énergie NB/NB Power}|{CA Nouveau-Brunswick/CA New Brunswick}|E
+constellation|US|Constellation|
+vistra|US|Vistra|
+duke|US|Duke Energy|
+dominion|US|Dominion Energy|
+southern|US|Southern Company|
+nextera|US|NextEra Energy|
+entergy|US|Entergy|
+xcel|US|Xcel Energy|
+ameren|US|Ameren|
+dte|US|DTE Energy|
+pge|US|PG&E|
+aep|US|American Electric Power|
+pseg|US|PSEG|
+talen|US|Talen Energy|
+evergy|US|Evergy|
+tva|US|Tennessee Valley Authority|S:US
+doe|US|{Département de l’Énergie des États-Unis/US Department of Energy}|S:US
+midamerican|US|MidAmerican Energy|US Berkshire Hathaway
+aps|US|Arizona Public Service|US Pinnacle West
+srp|US|Salt River Project||E
+elpaso|US|El Paso Electric|
+sce|US|Southern California Edison|US Edison International
+pnm|US|PNM|
+scppa|US|SCPPA||E
+ladwp|US|LADWP|{US Ville de Los Angeles/US City of Los Angeles}|E
+sdge|US|San Diego Gas & Electric|US Sempra
+riverside|US|{Ville de Riverside/City of Riverside}||E
+oglethorpe|US|Oglethorpe Power|
+meag|US|MEAG Power||E
+dalton|US|Dalton Utilities||E
+ncmpa|US|NC Municipal Power Agency||E
+ncemc|US|North Carolina Electric Membership|
+piedmont|US|Piedmont Municipal Power Agency||E
+energynw|US|Energy Northwest||E
+nppd|US|Nebraska Public Power District|{US Nebraska/US Nebraska}|E
+oppd|US|Omaha Public Power District|{US Nebraska/US Nebraska}|E
+smud|US|SMUD||E
+lipa|US|Long Island Power Authority|{US État de New York/US State of New York}|E
+coopenergy|US|Cooperative Energy|
+odec|US|Old Dominion Electric Cooperative|
+allegheny|US|Allegheny Electric Cooperative|
+kepcoks|US|Kansas Electric Power Cooperative|
+santee|US|Santee Cooper|{US Caroline du Sud/US South Carolina}|E
+cps|US|CPS Energy|{US Ville de San Antonio/US City of San Antonio}|E
+austin|US|Austin Energy|{US Ville d’Austin/US City of Austin}|E
+mmwec|US|{Services publics du Massachusetts/Massachusetts municipal utilities}||E
+portland|US|Portland General Electric|
+eweb|US|Eugene Water & Electric Board|{US Ville d’Eugene/US City of Eugene}|E
+pacificorp|US|PacifiCorp|US Berkshire Hathaway
+holtec|US|Holtec|
+energysolutions|US|EnergySolutions|
+northstar|US|NorthStar|
+gevernova|US|GE Vernova|
+firstenergy|US|FirstEnergy|
+dairyland|US|Dairyland Power Cooperative|
+greatriver|US|Great River Energy|
+yankee|US|Yankee Atomic Electric|
+cyankee|US|Connecticut Yankee Atomic Power|
+myankee|US|Maine Yankee Atomic Power|
+cvnpa|US|Carolinas-Virginia Nuclear Power Associates|
+terrapower|US|TerraPower|

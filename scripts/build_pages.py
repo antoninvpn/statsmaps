@@ -97,6 +97,7 @@ CARTES = [
     ("metro",                   "🚇", None,               None,      True),
     ("autoroutes",              "🛣️", None,               None,      True),
     ("raffineries",             "🛢️", None,               None,      True),
+    ("centrales-nucleaires",    "☢️", None,               None,      True),
     ("hotels",                  "🏨", None,               None,      True),
     ("restauration",            "🍽️", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
@@ -124,10 +125,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins", "banques"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins", "banques"}
+SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -138,6 +139,7 @@ MOTEURS = {
     "metro": "metro.js",
     "autoroutes": "autoroutes.js",
     "raffineries": "raffineries.js",
+    "centrales-nucleaires": "centrales-nucleaires.js",
     "hotels": "hotels.js",
     "restauration": "restauration.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
@@ -156,6 +158,7 @@ PRECHARGES = {
     "metro": "data/metro/monde.json",
     "autoroutes": "data/autoroutes/monde.json",
     "raffineries": "data/raffineries/raffineries.json",
+    "centrales-nucleaires": "data/centrales-nucleaires/centrales.json",
     "hotels": "data/hotels/hotels.json",
     "restauration": "data/restauration/restaurants.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
@@ -185,7 +188,8 @@ CATEGORIES = [
     # Autoroutes : ajoutée le 22/12/2026 (Antonin), d'après OpenStreetMap.
     ("infrastructure", "🏗️", ["metro", "autoroutes"]),
     # Industrie : ouverte le 26/12/2026 avec la carte des raffineries (Antonin).
-    ("industrie", "🏭", ["raffineries"]),
+    # Centrales nucléaires : ajoutée le 31/12/2026 (Antonin).
+    ("industrie", "🏭", ["raffineries", "centrales-nucleaires"]),
     # Voyage : rubrique créée le 17/12/2026 (demande d'Antonin), les hôtels y
     # passent depuis Infrastructure.
     # Lignes aériennes : ajoutée le 21/12/2026 (Antonin), Paris-CDG d'abord, Orly, Beauvais et Nice le 22/12/2026.
@@ -357,9 +361,9 @@ LANGUES.append({
         "industrie": {
             "slug": "industrie",
             "nom": "Industrie",
-            "texte": "Les raffineries de pétrole du monde et leurs propriétaires.",
+            "texte": "Les raffineries de pétrole et les centrales nucléaires du monde, et leurs propriétaires.",
             "h1": "L’industrie mondiale, en cartes.",
-            "intro": "Où se trouvent les raffineries de pétrole du monde, en service, fermées ou en construction, et à qui elles appartiennent.",
+            "intro": "Où se trouvent les raffineries de pétrole et les centrales nucléaires du monde, en service, fermées ou en construction, et à qui elles appartiennent.",
         },
         "politique": {
             "slug": "politique",
@@ -463,6 +467,16 @@ LANGUES.append({
             "h1": "Carte des raffineries de pétrole dans le monde",
             "titre": "Carte des raffineries de pétrole dans le monde et de leurs propriétaires",
             "description": "La carte des raffineries de pétrole du monde : en service, fermées ou en construction, avec le propriétaire de chacune et sa capacité en barils par jour.",
+        },
+        "centrales-nucleaires": {
+            "slug": "centrales-nucleaires",
+            "nom": "Centrales nucléaires",
+            "nav": "Centrales nucléaires",
+            "nav_court": "Nucléaire",
+            "texte": "Toutes les centrales nucléaires du monde, même fermées, et leur propriétaire.",
+            "h1": "Carte des centrales nucléaires dans le monde",
+            "titre": "Carte des centrales nucléaires dans le monde et de leurs propriétaires",
+            "description": "La carte des centrales nucléaires du monde : en service, fermées ou en construction, avec le propriétaire de chacune, ses réacteurs et sa puissance.",
         },
         "hotels": {
             "slug": "hotels",
@@ -631,9 +645,9 @@ LANGUES.append({
         "industrie": {
             "slug": "industry",
             "nom": "Industry",
-            "texte": "The world’s oil refineries and who owns them.",
+            "texte": "The world’s oil refineries and nuclear power plants, and who owns them.",
             "h1": "World industry, in maps.",
-            "intro": "Where the world’s oil refineries are, whether operating, closed or under construction, and who owns them.",
+            "intro": "Where the world’s oil refineries and nuclear power plants are, whether operating, closed or under construction, and who owns them.",
         },
         "politique": {
             "slug": "politics",
@@ -750,6 +764,16 @@ LANGUES.append({
             "h1": "Map of the world’s oil refineries",
             "titre": "Map of the world’s oil refineries and their owners",
             "description": "A map of the world’s oil refineries: operating, closed or under construction, with the owner of each one and its capacity in barrels per day.",
+        },
+        "centrales-nucleaires": {
+            "slug": "nuclear-power-plants",
+            "nom": "Nuclear power plants",
+            "nav": "Nuclear power plants",
+            "nav_court": "Nuclear",
+            "texte": "Every nuclear power plant in the world, even closed ones, and who owns it.",
+            "h1": "Map of the world’s nuclear power plants",
+            "titre": "Map of the world’s nuclear power plants and their owners",
+            "description": "A map of the world’s nuclear power plants: operating, closed or under construction, with the owner of each one, its reactors and its capacity.",
         },
         "hotels": {
             "slug": "hotels",
@@ -1096,6 +1120,7 @@ MOTS_RECHERCHE = {
         "metro": "métropolitain transports stations lignes train souterrain RATP subway",
         "autoroutes": "routes péage voiture conduire",
         "raffineries": "pétrole raffinerie essence carburant gazole diesel usine énergie compagnies pétrolières TotalEnergies Shell Esso ExxonMobil BP propriétaire",
+        "centrales-nucleaires": "nucléaire atome atomique réacteur uranium électricité énergie EPR EDF Tchernobyl Fukushima Flamanville Fessenheim Three Mile Island Zaporijjia Rosatom AIEA propriétaire",
         "hotels": "hébergement dormir réserver chambre luxe palace vacances",
         "restauration": "mcdonald's mcdonalds mcdo macdo starbucks café coffee buffalo grill steak grillades in-n-out in n out burger fast-food restaurants manger dîner déjeuner cuisine brasserie table réserver chaînes horaires",
         "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
@@ -1120,6 +1145,7 @@ MOTS_RECHERCHE = {
         "metro": "subway underground tube transit stations lines train",
         "autoroutes": "highways freeways roads toll car driving",
         "raffineries": "petroleum refinery petrol gasoline fuel diesel plant energy oil companies TotalEnergies Shell Esso ExxonMobil BP owner",
+        "centrales-nucleaires": "nuclear atomic reactor uranium electricity energy power station EPR EDF Chernobyl Fukushima Three Mile Island Zaporizhzhia Rosatom IAEA owner",
         "hotels": "accommodation stay book room luxury palace holiday",
         "restauration": "mcdonald's mcdonalds starbucks coffee cafe buffalo grill steakhouse in-n-out in n out burger fast food eat dining dinner lunch food brasserie table book chains opening hours",
         "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
@@ -1185,7 +1211,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins", "banques"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
 
 
 def chiffres_presents(id_carte):

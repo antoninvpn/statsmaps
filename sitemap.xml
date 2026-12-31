@@ -296,6 +296,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/centrales-nucleaires/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/centrales-nucleaires/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/nuclear-power-plants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/centrales-nucleaires/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/nuclear-power-plants/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/centrales-nucleaires/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/nuclear-power-plants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/centrales-nucleaires/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/hotels/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/hotels/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/hotels/"/>
