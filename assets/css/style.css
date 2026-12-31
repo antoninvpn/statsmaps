@@ -2344,7 +2344,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .cases-raffineries { display: flex; gap: 18px; margin: 8px 0 10px; }
 .cases-raffineries .cases-autoroutes { margin: 0; }
 /* Le trait noir (« En service ») se perdait sur le panneau sombre. */
-.cases-raffineries .cases-autoroutes__trait { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75); }
+/* Des ronds, pas des traits : ici ce sont des points, pas des routes (Antonin, 31/12/2026). */
+.cases-raffineries .cases-autoroutes__trait { flex: 0 0 11px; width: 11px; height: 11px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75); }
 [data-theme="light"] .cases-raffineries .cases-autoroutes__trait { box-shadow: none; }
 .ligne-hotel__logo.est-arret { box-shadow: 0 0 0 1.5px #7b8494; }
 .bulle-hotel__etat.est-arret { font-weight: 600; }
