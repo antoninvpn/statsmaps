@@ -32,6 +32,10 @@ SOURCES (relevé du 31/12/2026)
   filiale). Banques russes, sans aucun site russe : registre mondial GLEIF
   (noms, adresses), Wikipédia (Sberbank), IntelliNews (VTB, 25/12/2026),
   Reuters (T-Technologies), Financial Times de février 2025 (Alfa-Bank).
+  UBS : rapport annuel 2024 (chiffres de fin 2024). Raiffeisen : rapport 2025.
+  Banco do Brasil : comptes du 30/06/2026 (2 865 417 084 actions sur
+  5 730 834 040). Itaú : formulaire de référence, tableau du 19/05/2026.
+  Bradesco : page « Ownership structure » de la banque, 30/09/2026.
   Logos : Wikipédia et Wikimedia Commons ; sites officiels pour Optima et PrivatBank.
 
 À SURVEILLER : vente possible d'une part de PrivatBank (7 % aux citoyens, ou
@@ -66,6 +70,15 @@ PROPRIETAIRES = {
              "p": [["🇪🇸", {"fr": "État espagnol", "en": "Spanish state"}]]},
     "ireon": {"n": "Ireon Investments", "d": "🇨🇾",
               "p": [["🇬🇷", "Motor Oil Hellas"]]},
+    "raiffeisenbanken": {"n": {"fr": "Les 212 banques Raiffeisen locales", "en": "The 212 local Raiffeisen banks"}, "d": "🇨🇭"},
+    "bresil": {"n": {"fr": "État brésilien", "en": "Brazilian state"}, "d": "🇧🇷"},
+    "iupar": {"n": "IUPAR", "d": "🇧🇷",
+              "p": [["🇧🇷", {"fr": "Itaúsa et la famille Moreira Salles", "en": "Itaúsa and the Moreira Salles family"}]]},
+    "itausa": {"n": "Itaúsa", "d": "🇧🇷",
+               "p": [["🇧🇷", {"fr": "familles Setubal et Villela", "en": "Setubal and Villela families"}]]},
+    "cidadededeus": {"n": "Cidade de Deus Participações", "d": "🇧🇷"},
+    "fundacaobradesco": {"n": {"fr": "Fondation Bradesco", "en": "Bradesco Foundation"}, "d": "🇧🇷"},
+    "ncf": {"n": "NCF Participações", "d": "🇧🇷"},
     "erstestiftung": {"n": {"fr": "Fondation ERSTE", "en": "ERSTE Foundation"}, "d": "🇦🇹"},
     "russie": {"n": {"fr": "État russe", "en": "Russian state"}, "d": "🇷🇺"},
     "ttechnologies": {"n": "T-Technologies", "d": "🇷🇺",
@@ -205,6 +218,48 @@ BANQUES = [
      "note": {"fr": "Selon le Financial Times, Mikhaïl Fridman et Piotr Aven lui ont vendu leurs 45 %. Sa part exacte n’est pas confirmée.",
               "en": "According to the Financial Times, Mikhail Fridman and Petr Aven sold him their 45%. His exact stake is not confirmed."},
      "url": "https://alfabank.ru/"},
+
+    {"id": "ubs", "n": "UBS", "o": "UBS Group AG",
+     "iso": "CHE", "v": {"fr": "Zurich", "en": "Zurich"}, "adresse": "Bahnhofstrasse 45",
+     "lat": 47.37194, "lon": 8.53822, "etat": "p", "bourse": "Zurich, New York/Zurich, New York",
+     "qui": [["blackrock", 5, 1], ["norvege", 5, 1]], "quand": "2024-12",
+     "note": {"fr": "La banque a aussi un siège à Bâle. Elle a racheté sa rivale Credit Suisse en 2023.",
+              "en": "The bank also has a head office in Basel. It took over its rival Credit Suisse in 2023."},
+     "url": "https://www.ubs.com/"},
+
+    # À ne pas confondre avec Raiffeisen Bank International (Autriche).
+    {"id": "raiffeisen", "n": "Raiffeisen", "o": "Raiffeisen Schweiz Genossenschaft",
+     "iso": "CHE", "v": {"fr": "Saint-Gall", "en": "St. Gallen"}, "adresse": "Raiffeisenplatz 4",
+     "lat": 47.42172, "lon": 9.37311, "etat": "p",
+     "qui": [["raiffeisenbanken", 100]],
+     "note": {"fr": "C’est une coopérative : les banques locales appartiennent à leurs plus de 2 millions de sociétaires. Sans lien avec la Raiffeisen autrichienne.",
+              "en": "It is a cooperative: the local banks belong to their more than 2 million members. Not linked to Austria’s Raiffeisen."},
+     "url": "https://www.raiffeisen.ch/"},
+
+    {"id": "bancodobrasil", "n": "Banco do Brasil", "o": "Banco do Brasil S.A.",
+     "iso": "BRA", "v": {"fr": "Brasilia", "en": "Brasília"}, "adresse": "SAUN Quadra 5, Edifício Banco do Brasil",
+     "lat": -15.78455, "lon": -47.87638, "etat": "e", "bourse": "São Paulo/São Paulo",
+     "qui": [["bresil", 50]], "quand": "2026-06",
+     "note": {"fr": "L’État a tout juste plus de la moitié des actions, donc la majorité.",
+              "en": "The state owns just over half of the shares, a majority."},
+     "url": "https://www.bb.com.br/"},
+
+    # Parts du capital total, et non des seules actions avec droit de vote.
+    {"id": "itau", "n": "Itaú Unibanco", "o": "Itaú Unibanco Holding S.A.",
+     "iso": "BRA", "v": {"fr": "São Paulo", "en": "São Paulo"}, "adresse": "Praça Alfredo Egydio de Souza Aranha 100",
+     "lat": -23.63631, "lon": -46.64191, "etat": "p", "bourse": "São Paulo, New York/São Paulo, New York",
+     "qui": [["iupar", 26.3], ["itausa", 20]], "quand": "2026-05",
+     "note": {"fr": "Ces deux actionnaires ont ensemble 91 % des droits de vote : ils contrôlent la banque.",
+              "en": "Together these two shareholders hold 91% of the voting rights: they control the bank."},
+     "url": "https://www.itau.com.br/"},
+
+    {"id": "bradesco", "n": "Bradesco", "o": "Banco Bradesco S.A.",
+     "iso": "BRA", "v": {"fr": "Osasco", "en": "Osasco"}, "adresse": "Núcleo Cidade de Deus, Vila Yara",
+     "lat": -23.54752, "lon": -46.76998, "etat": "p", "bourse": "São Paulo, New York/São Paulo, New York",
+     "qui": [["cidadededeus", 23.1], ["fundacaobradesco", 8.7], ["ncf", 5.4]], "quand": "2026-09",
+     "note": {"fr": "Ces trois actionnaires, liés entre eux, ont ensemble 72 % des droits de vote : ils contrôlent la banque.",
+              "en": "These three linked shareholders together hold 72% of the voting rights: they control the bank."},
+     "url": "https://banco.bradesco/"},
 ]
 
 

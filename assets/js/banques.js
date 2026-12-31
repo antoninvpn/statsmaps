@@ -406,7 +406,7 @@
       customAttribution:
         '<a href="https://www.naturalearthdata.com/">Natural Earth</a> · ' +
         '<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
-        '<a href="https://fr.wikipedia.org/wiki/Grand_magasin">Wikipedia</a>',
+        '<a href="https://fr.wikipedia.org/wiki/Banque">Wikipedia</a>',
     }), "bottom-right");
 
     carte.on("error", function (e) {
