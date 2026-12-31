@@ -6,9 +6,11 @@ LA CARTE DES CENTRALES NUCLÉAIRES (rubrique Industrie)
 Demande d'Antonin (31/12/2026) : les centrales nucléaires du monde sur le
 modèle de la carte des raffineries, les fermées en rouge.
 
-Ce script lit deux tables faites à la main, faciles à corriger :
+Ce script lit trois tables faites à la main, faciles à corriger :
   scripts/centrales-nucleaires-liste.txt          les centrales
   scripts/centrales-nucleaires-proprietaires.txt  les propriétaires
+  scripts/centrales-nucleaires-constructeurs.txt  les constructeurs qui ne
+                                                  possèdent aucune centrale
 et écrit le fichier que la carte lit :
   data/centrales-nucleaires/centrales.json.
 
@@ -78,6 +80,17 @@ def main():
             p["l"] = logos[code]
         proprios[code] = p
 
+    # Les constructeurs : ceux de leur table, et les propriétaires qui en ont
+    # aussi construit (Rosatom, CNNC, EDF…).
+    batisseurs = {}
+    for l in lignes("centrales-nucleaires-constructeurs.txt"):
+        code, d, nom = l.split("|")
+        if code in batisseurs or code in proprios:
+            raise SystemExit("constructeur en double : " + code)
+        batisseurs[code] = {"n": deux_langues(nom.strip("{}")), "d": drapeau(d)}
+    for code, p in proprios.items():
+        batisseurs[code] = {k: v for k, v in p.items() if k != "l"}
+
     centrales, vus = [], set()
     for l in lignes("centrales-nucleaires-liste.txt"):
         i, iso, nom, qui, etat, annee, debut, lat, lon, approx, reacteurs, cap, note, par = l.split(";")
@@ -104,20 +117,22 @@ def main():
             r["d"] = int(debut)
         if note:
             r["note"] = note
-        if par:
-            if par not in proprios:
-                raise SystemExit("constructeur inconnu : " + l)
-            r["par"] = par
+        r["par"] = par.split("+")
+        if not all(x in batisseurs for x in r["par"]):
+            raise SystemExit("constructeur inconnu : " + l)
         if approx:
             r["approx"] = 1
         if cap:
             r["c"] = int(cap)
         centrales.append(r)
 
-    servis = {q[0] for r in centrales for q in r["q"]} | {r["par"] for r in centrales if "par" in r}
+    servis = {q[0] for r in centrales for q in r["q"]}
     proprios = {k: v for k, v in proprios.items() if k in servis}
+    servis = {x for r in centrales for x in r["par"]}
+    batisseurs = {k: v for k, v in batisseurs.items() if k in servis}
     with open(os.path.join(DOSSIER, "centrales.json"), "w", encoding="utf-8") as f:
         json.dump({"maj": "2026-12-31", "proprietaires": proprios,
+                   "constructeurs": batisseurs,
                    "centrales": centrales}, f, ensure_ascii=False, separators=(",", ":"))
     n = {e: sum(r["e"] == e for r in centrales) for e in "osfc"}
     print("%d centrales : %d en service, %d à l'arrêt, %d fermées, %d en construction ; "

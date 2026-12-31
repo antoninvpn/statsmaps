@@ -1,0 +1,44 @@
+# Les constructeurs des centrales nucléaires (l'entreprise qui a fourni les
+# réacteurs), un par ligne : code | drapeau (2 lettres) | nom
+# Ceux qui possèdent aussi une centrale (Rosatom, CNNC, EDF…) sont dans
+# centrales-nucleaires-proprietaires.txt. Nom de l'époque du chantier.
+# Source : l'article Wikipédia de chaque centrale (31/12/2026).
+westinghouse|US|Westinghouse
+ge|US|General Electric
+bw|US|Babcock & Wilcox
+ce|US|Combustion Engineering
+ga|US|General Atomics
+ai|US|Atomics International
+allis|US|Allis-Chalmers
+acf|US|ACF Industries
+apda|US|Atomic Power Development Associates
+cge|CA|Canadian General Electric
+framatome|FR|Framatome
+novatome|FR|Novatome
+gaaa|FR|GAAA (Groupement atomique alsacienne atlantique)
+siemens|DE|Siemens
+kwu|DE|Kraftwerk Union (Siemens)
+aeg|DE|AEG
+interatom|DE|Interatom
+bbk|DE|{Brown Boveri et Krupp/Brown Boveri and Krupp}
+bbr|DE|Babcock-Brown Boveri Reaktor (BBR)
+hrb|DE|Hochtemperatur-Reaktorbau (HRB)
+acec|BE|ACEC
+cockerill|BE|Cockerill
+thermatom|CH|Therm-Atom
+asea|SE|ASEA-Atom
+skoda|CZ|Škoda
+ansaldo|IT|Ansaldo
+tnpg|GB|The Nuclear Power Group (TNPG)
+apc|GB|Atomic Power Constructions (APC)
+bndc|GB|{English Electric, Babcock & Wilcox et Taylor Woodrow/English Electric, Babcock & Wilcox and Taylor Woodrow}
+nnc|GB|National Nuclear Corporation (NNC)
+gec|GB|General Electric Company (GEC)
+ukaea|GB|UKAEA
+toshiba|JP|Toshiba
+hitachi|JP|Hitachi
+mhi|JP|Mitsubishi Heavy Industries
+fuji|JP|Fuji Electric
+tsinghua|CN|{Université Tsinghua/Tsinghua University}
+urss||{Union soviétique/Soviet Union}
+inconnu||{Non confirmé/Not confirmed}

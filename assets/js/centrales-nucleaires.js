@@ -469,8 +469,8 @@
 
   /* « 🇫🇷 TotalEnergies 62,5 % (🇸🇦 État saoudien) » : le propriétaire, sa
      part, puis à qui il appartient lui-même. */
-  function ligneProprio(q) {
-    var p = proprios[q[0]];
+  function ligneProprio(q, table) {
+    var p = (table || proprios)[q[0]];
     var part = q[1] ? " " + q[1].toLocaleString(langue) + (langue === "fr" ? "\u00a0%" : "%") : "";
     return drapeauComplet(p.d) + echapper(dansLaLangue(p.n)) + part +
       (p.p ? ' <span class="bulle-hotel__groupe">(' + p.p.map(function (x) {
@@ -499,8 +499,11 @@
       r.q.map(function (q) {
         return '<div class="bulle-hotel__chaine">' + ligneProprio(q) + '</div>';
       }).join("") +
-      (r.par ? '<div class="bulle-hotel__titre">' + echapper(t("cn_par")) + '</div>' +
-        '<div class="bulle-hotel__chaine">' + ligneProprio([r.par]) + '</div>' : "") +
+      /* Qui a fourni les réacteurs, pour toutes les centrales (Antonin, 31/12/2026). */
+      '<div class="bulle-hotel__titre">' + echapper(t("cn_par")) + '</div>' +
+      r.par.map(function (c) {
+        return '<div class="bulle-hotel__chaine">' + ligneProprio([c], donnees.constructeurs) + '</div>';
+      }).join("") +
       '<div class="bulle-hotel__titre">' + echapper(t("cn_etat_titre")) + '</div>' +
       '<div class="bulle-hotel__chaine">' + echapper(t(CLEFS_PROPRIETE[r.g] + "_fiche")) + '</div>' +
       (reacteursDe(r) ? '<div class="bulle-hotel__titre">' + echapper(t("cn_reacteurs")) + '</div>' +
@@ -528,6 +531,8 @@
     });
     if (voler) {
       carte.flyTo({ center: [r.lon, r.lat], zoom: Math.max(carte.getZoom(), r.approx ? 10 : ZOOM_CENTRALE),
+                    /* La centrale un peu plus haut : la fiche, dessous, tient à l'écran. */
+                    offset: [0, -Math.round(bulle.getElement().offsetHeight / 2)],
                     padding: margesDuCadrage(), speed: 1.2 });
       if (window.innerWidth <= 860) fermerTiroir();
     }
@@ -784,7 +789,7 @@
           var p = paysParIso[x.iso] || {};
           /* « Chornobyl » (choix d'Antonin) se trouve aussi sous ses anciens noms. */
           x.cherche = sansAccents([].concat(x.n.fr || x.n, x.n.en || "", x.id === "chernobyl" ? "Tchernobyl Chernobyl" : "",
-            x.par ? nomDuProprio(x.par) : "", p.fr, p.en, TERRITOIRES.noms(x.terr), x.q.map(function (q) {
+            x.par.map(function (c) { return dansLaLangue(donnees.constructeurs[c].n); }).join(" "), p.fr, p.en, TERRITOIRES.noms(x.terr), x.q.map(function (q) {
             var o = proprios[q[0]];
             return [o].concat((o.p || []).map(function (y) { return { n: y[1] }; }))
               .map(function (y) { return dansLaLangue(y.n); }).join(" ");
