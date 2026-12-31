@@ -380,6 +380,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/banques/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/banques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/banks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/banques/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/banks/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/banques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/banks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/banques/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/dirigeants/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/dirigeants/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/leaders/"/>

@@ -103,6 +103,7 @@ CARTES = [
     ("marques",                 "🛍️", None,               None,      True),
     ("grands-magasins",         "🏬", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
+    ("banques",                 "🏦", None,               None,      True),
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
     ("avions-de-combat",        "🛩️", None,               None,      True),
@@ -123,10 +124,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins", "banques"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins"}
+SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins", "banques"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -143,6 +144,7 @@ MOTEURS = {
     "marques": "marques.js",
     "grands-magasins": "grands-magasins.js",
     "entreprises": "bourse.js",
+    "banques": "banques.js",
     "dirigeants": "dirigeants.js",
     "dirigeants-regions": "dirigeants.js",
 }
@@ -160,6 +162,7 @@ PRECHARGES = {
     "marques": "data/marques/marques.json",
     "grands-magasins": "data/grands-magasins/grands-magasins.json",
     "entreprises": "data/bourse/entreprises.json",
+    "banques": "data/banques/banques.json",
     "dirigeants": "data/dirigeants.json",
     "dirigeants-regions": "data/regions.json",
 }
@@ -176,7 +179,8 @@ PRECHARGES = {
 CATEGORIES = [
     ("economie", "💶", ["pib-nominal", "pib-par-habitant", "croissance", "inflation", "dette-publique",
                         "millionnaires",
-                        "entreprises"]),
+                        # Banques : ajoutée le 31/12/2026 (Antonin).
+                        "entreprises", "banques"]),
     ("demographie", "👥", ["population"]),
     # Autoroutes : ajoutée le 22/12/2026 (Antonin), d'après OpenStreetMap.
     ("infrastructure", "🏗️", ["metro", "autoroutes"]),
@@ -320,7 +324,7 @@ LANGUES.append({
             "nom": "Économie",
             "texte": "Le PIB, la richesse par habitant, la croissance et l’inflation.",
             "h1": "L’économie mondiale, en cartes.",
-            "intro": "Quatre cartes tirées du World Economic Outlook du Fonds monétaire international — 197 pays, de 1980 à 2031, projections comprises — et la carte des entreprises cotées en bourse, chacune à l’adresse de son siège.",
+            "intro": "Quatre cartes tirées du World Economic Outlook du Fonds monétaire international — 197 pays, de 1980 à 2031, projections comprises — et la carte des entreprises cotées en bourse, chacune à l’adresse de son siège. S’y ajoute la carte des banques et de leurs propriétaires.",
         },
         "demographie": {
             "slug": "demographie",
@@ -544,6 +548,15 @@ LANGUES.append({
             "titre": "Carte des dirigeants des régions — gouverneurs, premiers ministres, présidents de région | StatsMaps",
             "description": "Qui dirige chaque État américain, brésilien, indien et australien, province canadienne et région française : le visage, la fonction et la date d’arrivée au pouvoir, du plus ancien au plus récent.",
         },
+        "banques": {
+            "slug": "banques",
+            "nom": "Banques",
+            "nav": "Banques", "nav_court": "Banques",
+            "texte": "Chaque banque à l’adresse de son siège, avec son logo et ses propriétaires.",
+            "h1": "Carte des banques dans le monde",
+            "titre": "Carte des banques et de leurs propriétaires | StatsMaps",
+            "description": "La carte des grandes banques : leur siège, leur nom officiel, leurs principaux actionnaires, et si elles appartiennent à un État. Santander, BBVA, Nordea, Commonwealth Bank, PrivatBank…",
+        },
         "entreprises": {
             "slug": "entreprises-cotees",
             "nom": "Entreprises cotées en bourse",
@@ -585,7 +598,7 @@ LANGUES.append({
             "nom": "Economy",
             "texte": "GDP, wealth per person, growth and inflation.",
             "h1": "The world economy, mapped.",
-            "intro": "Four maps drawn from the International Monetary Fund’s World Economic Outlook — 197 countries, from 1980 to 2031, projections included — and the map of listed companies, each one at the address of its headquarters.",
+            "intro": "Four maps drawn from the International Monetary Fund’s World Economic Outlook — 197 countries, from 1980 to 2031, projections included — and the map of listed companies, each one at the address of its headquarters. There is also a map of banks and their owners.",
         },
         "demographie": {
             "slug": "demographics",
@@ -801,6 +814,15 @@ LANGUES.append({
             "h1": "Map of regional leaders",
             "titre": "Map of regional leaders — governors, premiers, chief ministers, regional presidents | StatsMaps",
             "description": "Who leads each US, Brazilian, Indian and Australian state, Canadian province and French region: the face, the office and the date of accession, from the longest-serving to the most recent.",
+        },
+        "banques": {
+            "slug": "banks",
+            "nom": "Banks",
+            "nav": "Banks", "nav_court": "Banks",
+            "texte": "Each bank at the address of its headquarters, with its logo and its owners.",
+            "h1": "Map of banks around the world",
+            "titre": "Map of banks and their owners | StatsMaps",
+            "description": "A map of major banks: their headquarters, official name, main shareholders, and whether they belong to a state. Santander, BBVA, Nordea, Commonwealth Bank, PrivatBank…",
         },
         "entreprises": {
             "slug": "listed-companies",
@@ -1079,6 +1101,7 @@ MOTS_RECHERCHE = {
         "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
         "grands-magasins": "shopping boutiques mall galerie marchande outlet village de marques magasins d'usine Kaufhaus des Westens KaDeWe Fortnum Mason Harrods Selfridges Liberty Bon Marché Samaritaine Printemps Haussmann Galeries Lafayette BHV Marais Bazar de l'Hôtel de Ville Saks Fifth Avenue Macy's Macys Paris Londres Berlin New York",
         "marques": "magasins boutiques vêtements mode luxe beauté cosmétiques chaussures montres bijoux siège propriétaire",
+        "banques": "banque argent finance crédit compte sièges actionnaires propriétaire État Commonwealth Bank of Australia CommBank CBA Westpac Macquarie ANZ National Australia Bank NAB Nordea DNB Danske Bank CaixaBank La Caixa BBVA Banco Bilbao Vizcaya Argentaria Banco Santander Optima bank PrivatBank ПриватБанк BlackRock State Street",
         "entreprises": "bourse actions sociétés sièges capitalisation",
         "dirigeants": "présidents premiers ministres rois chefs d'État gouvernement politique",
         "dirigeants-regions": "gouverneurs provinces États présidents de région Inde Canada Australie États-Unis France",
@@ -1102,6 +1125,7 @@ MOTS_RECHERCHE = {
         "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
         "grands-magasins": "shopping mall stores outlet village factory outlet Kaufhaus des Westens KaDeWe Fortnum Mason Harrods Selfridges Liberty Bon Marché Samaritaine Printemps Haussmann Galeries Lafayette BHV Marais Saks Fifth Avenue Macy's Macys Paris London Berlin New York",
         "marques": "shops stores clothing fashion luxury beauty cosmetics shoes watches jewellery headquarters owner",
+        "banques": "bank money finance credit account headquarters shareholders owner state Commonwealth Bank of Australia CommBank CBA Westpac Macquarie ANZ National Australia Bank NAB Nordea DNB Danske Bank CaixaBank La Caixa BBVA Banco Bilbao Vizcaya Argentaria Banco Santander Optima bank PrivatBank ПриватБанк BlackRock State Street",
         "entreprises": "stock exchange market shares corporations headquarters capitalisation",
         "dirigeants": "presidents prime ministers kings heads of state government politics",
         "dirigeants-regions": "governors provinces states India Canada Australia United States France",
@@ -1161,7 +1185,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "grands-magasins", "banques"}
 
 
 def chiffres_presents(id_carte):
