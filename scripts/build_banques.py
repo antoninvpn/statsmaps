@@ -28,6 +28,10 @@ SOURCES (relevé du 31/12/2026)
   Macquarie ; Investing.com et Market Index pour les autres banques
   australiennes et Santander ; Wikipédia pour Optima (8,9 %, sans date) ;
   sites danois pour la part d'A.P. Møller dans Danske Bank (environ 21 %).
+  Erste : rapport financier 2025 (fondation : 6 % en direct + 12,59 % par une
+  filiale). Banques russes, sans aucun site russe : registre mondial GLEIF
+  (noms, adresses), Wikipédia (Sberbank), IntelliNews (VTB, 25/12/2026),
+  Reuters (T-Technologies), Financial Times de février 2025 (Alfa-Bank).
   Logos : Wikipédia et Wikimedia Commons ; sites officiels pour Optima et PrivatBank.
 
 À SURVEILLER : vente possible d'une part de PrivatBank (7 % aux citoyens, ou
@@ -42,6 +46,7 @@ DOSSIER = os.path.join(RACINE, "data", "banques")
 
 SYDNEY = {"fr": "Sydney", "en": "Sydney"}
 MELBOURNE = {"fr": "Melbourne", "en": "Melbourne"}
+MOSCOU = {"fr": "Moscou", "en": "Moscow"}
 
 # n = le nom ; d = le drapeau ; p = à qui il appartient lui-même.
 PROPRIETAIRES = {
@@ -61,6 +66,12 @@ PROPRIETAIRES = {
              "p": [["🇪🇸", {"fr": "État espagnol", "en": "Spanish state"}]]},
     "ireon": {"n": "Ireon Investments", "d": "🇨🇾",
               "p": [["🇬🇷", "Motor Oil Hellas"]]},
+    "erstestiftung": {"n": {"fr": "Fondation ERSTE", "en": "ERSTE Foundation"}, "d": "🇦🇹"},
+    "russie": {"n": {"fr": "État russe", "en": "Russian state"}, "d": "🇷🇺"},
+    "ttechnologies": {"n": "T-Technologies", "d": "🇷🇺",
+                      "p": [["🇷🇺", {"fr": "Interros, de Vladimir Potanine, environ 41\u00a0%",
+                                    "en": "Interros, owned by Vladimir Potanin, about 41%"}]]},
+    "kosogov": {"n": {"fr": "Andreï Kossogov", "en": "Andrei Kosogov"}, "d": "🇷🇺"},
     "ukraine": {"n": {"fr": "État ukrainien", "en": "Ukrainian state"}, "d": "🇺🇦"},
 }
 
@@ -143,12 +154,57 @@ BANQUES = [
      "lat": 38.03635, "lon": 23.80061, "etat": "p", "bourse": "Athènes/Athens",
      "qui": [["ireon", 8.9, 1]], "url": "https://www.optimabank.gr/"},
 
+    # Placée là où la banque travaille, à Dnipro, et non à son adresse officielle
+    # de Kyiv (décision d'Antonin, 31/12/2026).
     {"id": "privatbank", "n": "PrivatBank", "o": "JSC CB “PrivatBank” (АТ КБ «ПриватБанк»)",
-     "iso": "UKR", "v": {"fr": "Kyiv", "en": "Kyiv"}, "adresse": "1D Hrushevskoho Street",
-     "lat": 50.4518, "lon": 30.5297, "approx": True, "etat": "e",
+     "iso": "UKR", "v": {"fr": "Dnipro", "en": "Dnipro"}, "adresse": "30 Naberezhna Peremohy Street",
+     "lat": 48.44799, "lon": 35.07383, "etat": "e",
      "qui": [["ukraine", 100]],
-     "note": {"fr": "Nationalisée en décembre 2016.", "en": "Nationalised in December 2016."},
+     "note": {"fr": "Adresse officielle à Kyiv depuis 2017 : 1D Hrushevskoho Street. La banque a été nationalisée en décembre 2016.",
+              "en": "Registered address in Kyiv since 2017: 1D Hrushevskoho Street. The bank was nationalised in December 2016."},
      "url": "https://privatbank.ua/"},
+
+    # Erste Group Bank AG est la société de tête ; Erste Bank, sa banque autrichienne.
+    {"id": "erste", "n": "Erste Bank", "o": "Erste Group Bank AG",
+     "iso": "AUT", "v": {"fr": "Vienne", "en": "Vienna"}, "adresse": "Am Belvedere 1",
+     "lat": 48.18704, "lon": 16.3812, "etat": "p", "bourse": "Vienne, Prague, Bucarest/Vienna, Prague, Bucharest",
+     "qui": [["erstestiftung", 18.6], ["blackrock", 5.4, 1]], "quand": "2025-12",
+     "note": {"fr": "Erste Group Bank est la société de tête. Sa banque en Autriche s’appelle Erste Bank der oesterreichischen Sparkassen AG.",
+              "en": "Erste Group Bank is the parent company. Its bank in Austria is called Erste Bank der oesterreichischen Sparkassen AG."},
+     "url": "https://www.erstegroup.com/"},
+
+    {"id": "sberbank", "n": "Sberbank", "o": "Sberbank of Russia (ПАО Сбербанк)",
+     "iso": "RUS", "v": MOSCOU, "adresse": "19 Vavilova Street",
+     "lat": 55.69994, "lon": 37.5802, "etat": "e", "bourse": "Moscou/Moscow",
+     "qui": [["russie", 50]], "quand": "2026-08",
+     "note": {"fr": "L’État a 50 % des actions plus une, donc la majorité, par son Fonds national de richesse.",
+              "en": "The state owns 50% of the shares plus one, a majority, through its National Wealth Fund."},
+     "url": "https://www.sberbank.ru/"},
+
+    {"id": "vtb", "n": "VTB", "o": "VTB Bank (Банк ВТБ, ПАО)",
+     "iso": "RUS", "v": {"fr": "Saint-Pétersbourg", "en": "Saint Petersburg"}, "adresse": "11 Degtyarny Lane",
+     "lat": 59.93933, "lon": 30.38509, "etat": "e", "bourse": "Moscou/Moscow",
+     "qui": [["russie", 55.8]], "quand": "2026-12",
+     "note": {"fr": "Siège officiel. La direction travaille à Moscou.",
+              "en": "Registered office. The management works in Moscow."},
+     "url": "https://www.vtb.ru/"},
+
+    {"id": "tbank", "n": "T-Bank", "o": "TBank JSC (АО «ТБанк»)",
+     "iso": "RUS", "v": MOSCOU, "adresse": "38A 2nd Khutorskaya Street",
+     "lat": 55.80505, "lon": 37.56801, "etat": "p",
+     "qui": [["ttechnologies"]],
+     "note": {"fr": "Anciennement Tinkoff Bank, jusqu’en 2024. C’est sa société mère, T-Technologies, qui est cotée, à Moscou.",
+              "en": "Formerly Tinkoff Bank, until 2024. Its parent company, T-Technologies, is the one listed, in Moscow."},
+     "url": "https://www.tbank.ru/"},
+
+    # Part exacte non confirmée : environ 41 % en 2022, puis les 45 % rachetés.
+    {"id": "alfabank", "n": "Alfa-Bank", "o": "Alfa-Bank JSC (АО «Альфа-Банк»)",
+     "iso": "RUS", "v": MOSCOU, "adresse": "27 Kalanchyovskaya Street",
+     "lat": 55.7749, "lon": 37.64976, "etat": "p",
+     "qui": [["kosogov"]],
+     "note": {"fr": "Selon le Financial Times, Mikhaïl Fridman et Piotr Aven lui ont vendu leurs 45 %. Sa part exacte n’est pas confirmée.",
+              "en": "According to the Financial Times, Mikhail Fridman and Petr Aven sold him their 45%. His exact stake is not confirmed."},
+     "url": "https://alfabank.ru/"},
 ]
 
 
