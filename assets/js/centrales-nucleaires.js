@@ -503,7 +503,7 @@
       r.q.map(function (q) {
         return '<div class="bulle-hotel__chaine">' + ligneProprio(q) + '</div>';
       }).join("") +
-      (r.par ? '<div class="bulle-hotel__titre">' + echapper(t("cn_par")) + '</div>' +
+      (r.par ? '<div class="bulle-hotel__titre">' + echapper(t(agrandie(r) ? "cn_par_nouveaux" : "cn_par")) + '</div>' +
         '<div class="bulle-hotel__chaine">' + ligneProprio([r.par]) + '</div>' : "") +
       '<div class="bulle-hotel__titre">' + echapper(t("cn_etat_titre")) + '</div>' +
       '<div class="bulle-hotel__chaine">' + echapper(t(CLEFS_PROPRIETE[r.g] + "_fiche")) + '</div>' +

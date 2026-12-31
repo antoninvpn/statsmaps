@@ -7,7 +7,8 @@
 # mégawatts : puissance nette des réacteurs qui font l'état de la centrale.
 # note : arret, occupee, redemarrage, suspendu, jamais (textes dans i18n.js, cn_note_…).
 # mégawatts en chantier : les réacteurs en construction d'une centrale déjà en service.
-# constructeur : quand ce n'est pas le propriétaire (code d'un propriétaire).
+# constructeur : quand ce n'est pas le propriétaire (code d'un propriétaire) ; pour une centrale
+#   déjà en service, c'est celui de ses nouveaux réacteurs.
 # Laissés de côté : projets non commencés, chantiers abandonnés (sauf Zwentendorf,
 # terminée et citée par Wikipédia), réacteur de Yongbyon (Corée du Nord, militaire),
 # centrales flottantes russes encore au chantier naval.
@@ -54,7 +55,7 @@ sanmen;CHN;Sanmen;cnnc;o;;2018;29.1011;121.6419;;2/0/0/2;2314;;2326;
 shidaowan;CHN;Shidaowan;huaneng+spic;o;;2023;36.9722;122.5289;;3/0/0/2;3100;;2268;
 taipingling;CHN;Taipingling;cgn;o;;2026;22.6944;114.9833;;2/0/0/2;2232;;2232;
 taishan;CHN;Taishan;cgn 51+edf 30+gdenergy 19;o;;2018;21.9178;112.9819;;2/0/0/1;3320;;1116;
-tianwan;CHN;Tianwan;cnnc 50+spic 30+guoxin 20;o;;2007;34.6869;119.4597;;7/0/0/1;7401;;1150;
+tianwan;CHN;Tianwan;cnnc 50+spic 30+guoxin 20;o;;2007;34.6869;119.4597;;7/0/0/1;7401;;1150;rosatom
 xiapu;CHN;Xiapu;cnnc;c;;;26.8036;120.155;;0/0/0/2;1284;;;
 xudabao;CHN;Xudabao;cnnc;c;;;40.3514;120.5458;;0/0/0/4;4650;;;
 xuwei;CHN;Xuwei;cnnc;c;;;34.6251;119.5083;;0/0/0/3;3076;;;
@@ -143,16 +144,16 @@ torness;GBR;Torness;edf 80+centrica 20;o;;1988;55.968;-2.4091;;2/0/0/0;1190;;;
 trawsfynydd;GBR;Trawsfynydd;nda;f;1991;1965;52.9249;-3.9484;;0/0/2/0;390;;;
 winfrith;GBR;Winfrith;nda;f;1990;1968;50.682;-2.261;;0/0/1/0;92;;;
 wylfa;GBR;Wylfa;nda;f;2015;1971;53.417;-4.483;;0/0/2/0;980;;;
-paks;HUN;Paks;mvm;o;;1983;46.5725;18.8542;;4/0/0/1;1887;;1114;
+paks;HUN;Paks;mvm;o;;1983;46.5725;18.8542;;4/0/0/1;1887;;1114;rosatom
 gorakhpur;IND;Gorakhpur;npcil;c;;;29.4414;75.6322;;0/0/0/2;1260;;;
 kaiga;IND;Kaiga;npcil;o;;2000;14.8653;74.4396;;4/0/0/2;808;;1260;
 kakrapar;IND;Kakrapar;npcil;o;;1993;21.2386;73.35;;4/0/0/0;1664;;;
-kudankulam;IND;Kudankulam;npcil;o;;2014;8.1689;77.7125;;2/0/0/4;1864;;3728;
+kudankulam;IND;Kudankulam;npcil;o;;2014;8.1689;77.7125;;2/0/0/4;1864;;3728;rosatom
 madras;IND;Kalpakkam (Madras);npcil+bhavini;o;;1984;12.5575;80.175;;3/0/0/0;900;;;
 narora;IND;Narora;npcil;o;;1991;28.1581;78.4094;;2/0/0/0;404;;;
 rajasthan;IND;Rajasthan;npcil;o;;1973;24.8722;75.6139;;6/0/1/1;1625;;630;
 tarapur;IND;Tarapur;npcil;o;;1969;19.829;72.6612;;4/0/0/0;1280;;;
-bushehr;IRN;Bouchehr/Bushehr;aeoi;o;;2013;28.8296;50.886;;1/0/0/1;915;;915;
+bushehr;IRN;Bouchehr/Bushehr;aeoi;o;;2013;28.8296;50.886;;1/0/0/1;915;;915;rosatom
 caorso;ITA;Caorso;sogin;f;1990;1981;45.0721;9.8721;;0/0/1/0;860;;;
 enrico-fermi;ITA;Trino (Enrico Fermi);sogin;f;1990;1965;45.1841;8.2776;;0/0/1/0;260;;;
 garigliano;ITA;Garigliano;sogin;f;1982;1964;41.2585;13.8349;;0/0/1/0;150;;;
@@ -187,7 +188,7 @@ ignalina;LTU;Ignalina;inpp;f;2009;1983;55.6044;26.56;;0/0/2/0;2370;;;
 laguna-verde;MEX;Laguna Verde;cfe;o;;1990;19.7208;-96.4064;;2/0/0/0;1604;;;
 borssele;NLD;Borssele;epz;o;;1973;51.4319;3.7167;;1/0/0/0;482;;;
 dodewaard;NLD;Dodewaard;gkn;f;1997;1969;51.8994;5.6861;;0/0/1/0;55;;;
-chashma;PAK;Chashma;paec;o;;2000;32.3903;71.4625;;4/0/0/1;1228;;1100;
+chashma;PAK;Chashma;paec;o;;2000;32.3903;71.4625;;4/0/0/1;1228;;1100;cnnc
 karachi;PAK;Karachi;paec;o;;1972;24.8486;66.7819;;2/0/1/0;2028;;;
 cernavoda;ROU;Cernavodă;nuclearelectrica;o;;1996;44.3222;28.0572;;2/0/0/0;1300;;;
 akademik-lomonosov;RUS;Pevek (Akademik Lomonossov)/Pevek (Akademik Lomonosov);rosatom;o;;2019;69.7097;170.3061;;2/0/0/0;64;;;
