@@ -107,8 +107,10 @@
 
   /* Une centrale se montre si son état est coché, et au moins un de ses
      propriétaires. */
+  /* Une centrale déjà en service, avec d'autres réacteurs en construction. */
+  function agrandie(r) { return r.e === "o" && r.r[3] > 0; }
   function montre(r) {
-    return etatsVus[r.e] && proprietesVues[r.g] && r.q.some(function (q) { return !caches[q[0]]; });
+    return (etatsVus[r.e] || (agrandie(r) && etatsVus.c)) && proprietesVues[r.g] && r.q.some(function (q) { return !caches[q[0]]; });
   }
 
   /* --- 2. Le fond de carte (mêmes règles que metro.js) --------------------- */
@@ -121,7 +123,7 @@
   /* Les toponymes choisis par Antonin (voir metro.js). */
   var NOMS_CORRIGES = {
     fr: {
-      "Kyiv": "Kyiv", "Odesa": "Odesa", "Mumbai": "Mumbai", "Chennai": "Chennai",
+      "Kyiv": "Kyiv", "Odesa": "Odesa", "Chernobyl": "Chornobyl", "Chornobyl": "Chornobyl", "Mumbai": "Mumbai", "Chennai": "Chennai",
       "Kolkata": "Kolkata", "Kochi": "Kochi", "Cochin": "Kochi", "Busan": "Busan",
       "Guangzhou": "Guangzhou", "Belarus": "Bélarus", "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",
@@ -329,22 +331,33 @@
     return c.getImageData(0, 0, L, H);
   }
 
-  function nomDeLImage(r) { return "cn-" + r.q[0][0] + "-" + r.e; }
+  function nomDeLImage(r, etat) { return "cn-" + r.q[0][0] + "-" + etat; }
   function ajouterImages() {
     donnees.centrales.forEach(function (r) {
-      var id = nomDeLImage(r);
-      if (!carte.hasImage(id)) carte.addImage(id, dessinerTuile(r.q[0][0], r.e), { pixelRatio: 2 });
+      (agrandie(r) ? [r.e, "c"] : [r.e]).forEach(function (etat) {
+        var id = nomDeLImage(r, etat);
+        if (!carte.hasImage(id)) carte.addImage(id, dessinerTuile(r.q[0][0], etat), { pixelRatio: 2 });
+      });
     });
   }
 
   /* Les fermées dessous, les chantiers dessus ; à état égal, les plus grandes
-     centrales par-dessus les petites. */
+     centrales par-dessus les petites. Une centrale en service qui s'agrandit
+     (Angra, au Brésil) a DEUX tuiles : la noire, et l'orange juste dessous
+     pour ses réacteurs en construction (Antonin, 31/12/2026). */
   function centralesGeoJSON() {
     var rang = { f: 0, o: 10, c: 20 };
-    return { type: "FeatureCollection", features: donnees.centrales.filter(montre).map(function (r) {
-      return { type: "Feature", geometry: { type: "Point", coordinates: [r.lon, r.lat] },
-        properties: { id: r.id, image: nomDeLImage(r), ordre: rang[r.e] + Math.min(9, (r.c || 0) / 1e3) } };
-    }) };
+    var points = [];
+    function tuile(r, etat, dessous) {
+      points.push({ type: "Feature", geometry: { type: "Point", coordinates: [r.lon, r.lat] },
+        properties: { id: r.id, image: nomDeLImage(r, etat), dessous: dessous,
+                      ordre: rang[etat] + Math.min(9, (r.c || 0) / 1e3) } });
+    }
+    donnees.centrales.filter(montre).forEach(function (r) {
+      if (etatsVus[r.e]) tuile(r, r.e, 0);
+      if (agrandie(r) && etatsVus.c) tuile(r, "c", etatsVus[r.e] ? 1 : 0);
+    });
+    return { type: "FeatureCollection", features: points };
   }
 
   function ajouterCouches() {
@@ -371,6 +384,7 @@
         "icon-size": ["interpolate", ["linear"], ["zoom"], 0.5, 0.42, 4, 0.7, 8, 1],
         /* Toutes visibles, à tous les zooms (choix d'Antonin). */
         "icon-allow-overlap": true,
+        "icon-offset": ["case", ["==", ["get", "dessous"], 1], ["literal", [0, 32]], ["literal", [0, 0]]],
         "symbol-sort-key": ["get", "ordre"],
       },
     });
@@ -489,6 +503,8 @@
       r.q.map(function (q) {
         return '<div class="bulle-hotel__chaine">' + ligneProprio(q) + '</div>';
       }).join("") +
+      (r.par ? '<div class="bulle-hotel__titre">' + echapper(t("cn_par")) + '</div>' +
+        '<div class="bulle-hotel__chaine">' + ligneProprio([r.par]) + '</div>' : "") +
       '<div class="bulle-hotel__titre">' + echapper(t("cn_etat_titre")) + '</div>' +
       '<div class="bulle-hotel__chaine">' + echapper(t(CLEFS_PROPRIETE[r.g] + "_fiche")) + '</div>' +
       (reacteursDe(r) ? '<div class="bulle-hotel__titre">' + echapper(t("cn_reacteurs")) + '</div>' +
@@ -497,6 +513,8 @@
         '<div class="bulle-hotel__chaine">' + r.d + '</div>' : "") +
       (r.c ? '<div class="bulle-hotel__titre">' + echapper(t(r.e === "f" ? "cn_capacite_f" : r.e === "c" ? "cn_capacite_c" : "cn_capacite")) + '</div>' +
         '<div class="bulle-hotel__chaine">' + echapper(t("cn_mw").replace("{n}", r.c.toLocaleString(langue))) + '</div>' : "") +
+      (agrandie(r) && r.cc ? '<div class="bulle-hotel__titre">' + echapper(t("cn_capacite_cc")) + '</div>' +
+        '<div class="bulle-hotel__chaine est-chantier">' + echapper(t("cn_mw").replace("{n}", r.cc.toLocaleString(langue))) + '</div>' : "") +
       (r.note ? '<div class="bulle-hotel__note">' + echapper(t("cn_note_" + r.note)) + '</div>' : "") +
       (r.approx ? '<div class="bulle-hotel__note">' + echapper(t("cn_approx")) + '</div>' : "") +
       "</div>";
@@ -704,7 +722,10 @@
     });
 
     var n = { o: 0, f: 0, c: 0 };
-    visibles.forEach(function (r) { n[r.e]++; });
+    visibles.forEach(function (r) {
+      if (etatsVus[r.e]) n[r.e]++;
+      if (agrandie(r) && etatsVus.c) n.c++;
+    });
     panneau.soustitre.textContent = t("cn_compteur")
       .replace("{o}", n.o).replace("{f}", n.f).replace("{c}", n.c);
   }
@@ -715,8 +736,9 @@
     li.innerHTML = vignette(r.q[0][0], "ligne-hotel__logo" + CLASSES[r.e]) +
       '<span class="nom">' + echapper(nomDe(r)) +
         '<small>' + echapper(r.q.map(function (q) { return nomDuProprio(q[0]); }).join(", ")) + '</small></span>' +
-      '<span class="valeur' + CLASSES[r.e] + '">' +
-        echapper(r.e === "o" ? "" : r.e === "f" ? (r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t("cn_etat_f")) : t("cn_chantier_court")) + '</span>';
+      '<span class="valeur' + (agrandie(r) ? CLASSES.c : CLASSES[r.e]) + '">' +
+        echapper(agrandie(r) ? t("cn_plus_chantier").replace("{n}", r.r[3])
+          : r.e === "o" ? "" : r.e === "f" ? (r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t("cn_etat_f")) : t("cn_chantier_court")) + '</span>';
     li.addEventListener("click", function () { ouvrirCentrale(r.id, true); });
     return li;
   }
@@ -765,7 +787,9 @@
           x.q.forEach(function (q) { nombreDe[q[0]] = (nombreDe[q[0]] || 0) + 1; });
           /* Ce que la barre de recherche regarde : nom, pays, propriétaires. */
           var p = paysParIso[x.iso] || {};
-          x.cherche = sansAccents([].concat(x.n.fr || x.n, x.n.en || "", p.fr, p.en, TERRITOIRES.noms(x.terr), x.q.map(function (q) {
+          /* « Chornobyl » (choix d'Antonin) se trouve aussi sous ses anciens noms. */
+          x.cherche = sansAccents([].concat(x.n.fr || x.n, x.n.en || "", x.id === "chernobyl" ? "Tchernobyl Chernobyl" : "",
+            x.par ? nomDuProprio(x.par) : "", p.fr, p.en, TERRITOIRES.noms(x.terr), x.q.map(function (q) {
             var o = proprios[q[0]];
             return [o].concat((o.p || []).map(function (y) { return { n: y[1] }; }))
               .map(function (y) { return dansLaLangue(y.n); }).join(" ");
@@ -776,7 +800,7 @@
         panneau.retour.hidden = true;
         panneau.recherche.placeholder = t("cn_recherche");
         panneau.recherche.addEventListener("input", dessinerListe);
-        panneau.source.hidden = true;
+        panneau.source.innerHTML = t("cn_source");
 
         fabriquerCases();
         fabriquerOnglets();

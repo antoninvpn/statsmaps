@@ -257,7 +257,7 @@
   var NOMS_CORRIGES = {
     fr: {
       "Kyiv": "Kyiv",
-      "Odesa": "Odesa",
+      "Odesa": "Odesa", "Chernobyl": "Chornobyl", "Chornobyl": "Chornobyl",
       "Mumbai": "Mumbai",
       "Chennai": "Chennai",
       "Kolkata": "Kolkata",

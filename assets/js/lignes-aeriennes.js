@@ -140,7 +140,7 @@
     "Turkish Republic of Northern Cyprus", "Sahrawi Arab Democratic Republic"];
   var NOMS_CORRIGES = {
     fr: {
-      "Kyiv": "Kyiv", "Odesa": "Odesa", "Mumbai": "Mumbai", "Chennai": "Chennai",
+      "Kyiv": "Kyiv", "Odesa": "Odesa", "Chernobyl": "Chornobyl", "Chornobyl": "Chornobyl", "Mumbai": "Mumbai", "Chennai": "Chennai",
       "Kolkata": "Kolkata", "Kochi": "Kochi", "Cochin": "Kochi", "Busan": "Busan",
       "Guangzhou": "Guangzhou", "Belarus": "Bélarus", "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",

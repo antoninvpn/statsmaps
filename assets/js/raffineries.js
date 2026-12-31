@@ -122,7 +122,7 @@
   /* Les toponymes choisis par Antonin (voir metro.js). */
   var NOMS_CORRIGES = {
     fr: {
-      "Kyiv": "Kyiv", "Odesa": "Odesa", "Mumbai": "Mumbai", "Chennai": "Chennai",
+      "Kyiv": "Kyiv", "Odesa": "Odesa", "Chernobyl": "Chornobyl", "Chornobyl": "Chornobyl", "Mumbai": "Mumbai", "Chennai": "Chennai",
       "Kolkata": "Kolkata", "Kochi": "Kochi", "Cochin": "Kochi", "Busan": "Busan",
       "Guangzhou": "Guangzhou", "Belarus": "Bélarus", "Czechia": "Tchéquie",
       "Czech Republic": "Tchéquie",
@@ -765,7 +765,7 @@
         panneau.retour.hidden = true;
         panneau.recherche.placeholder = t("raff_recherche");
         panneau.recherche.addEventListener("input", dessinerListe);
-        panneau.source.hidden = true;
+        panneau.source.innerHTML = t("raff_source");
 
         fabriquerCases();
         fabriquerOnglets();

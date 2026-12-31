@@ -80,7 +80,7 @@ def main():
 
     centrales, vus = [], set()
     for l in lignes("centrales-nucleaires-liste.txt"):
-        i, iso, nom, qui, etat, annee, debut, lat, lon, approx, reacteurs, cap, note = l.split(";")
+        i, iso, nom, qui, etat, annee, debut, lat, lon, approx, reacteurs, cap, note, chantier, par = l.split(";")
         if i in vus or etat not in "ofc":
             raise SystemExit("ligne à revoir : " + l)
         if iso not in monde:
@@ -101,13 +101,19 @@ def main():
             r["d"] = int(debut)
         if note:
             r["note"] = note
+        if chantier:
+            r["cc"] = int(chantier)
+        if par:
+            if par not in proprios:
+                raise SystemExit("constructeur inconnu : " + l)
+            r["par"] = par
         if approx:
             r["approx"] = 1
         if cap:
             r["c"] = int(cap)
         centrales.append(r)
 
-    servis = {q[0] for r in centrales for q in r["q"]}
+    servis = {q[0] for r in centrales for q in r["q"]} | {r["par"] for r in centrales if "par" in r}
     proprios = {k: v for k, v in proprios.items() if k in servis}
     with open(os.path.join(DOSSIER, "centrales.json"), "w", encoding="utf-8") as f:
         json.dump({"maj": "2026-12-31", "proprietaires": proprios,
