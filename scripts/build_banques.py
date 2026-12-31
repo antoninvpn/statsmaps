@@ -36,6 +36,10 @@ SOURCES (relevé du 31/12/2026)
   Banco do Brasil : comptes du 30/06/2026 (2 865 417 084 actions sur
   5 730 834 040). Itaú : formulaire de référence, tableau du 19/05/2026.
   Bradesco : page « Ownership structure » de la banque, 30/09/2026.
+  Intesa Sanpaolo : page « Shareholder base » de la banque, 15/10/2026.
+  JPMorgan Chase, Goldman Sachs, Wells Fargo : documents d'assemblée 2026.
+  First Abu Dhabi Bank : page « Share profile » de la banque. QNB : fin 2024.
+  State Bank of India : Wikipédia (État), Tickertape (LIC), septembre 2026.
   Logos : Wikipédia et Wikimedia Commons ; sites officiels pour Optima et PrivatBank.
 
 À SURVEILLER : vente possible d'une part de PrivatBank (7 % aux citoyens, ou
@@ -79,6 +83,17 @@ PROPRIETAIRES = {
     "cidadededeus": {"n": "Cidade de Deus Participações", "d": "🇧🇷"},
     "fundacaobradesco": {"n": {"fr": "Fondation Bradesco", "en": "Bradesco Foundation"}, "d": "🇧🇷"},
     "ncf": {"n": "NCF Participações", "d": "🇧🇷"},
+    "sanpaolo": {"n": {"fr": "Fondation Compagnia di San Paolo", "en": "Compagnia di San Paolo Foundation"}, "d": "🇮🇹"},
+    "cariplo": {"n": {"fr": "Fondation Cariplo", "en": "Cariplo Foundation"}, "d": "🇮🇹"},
+    "fidelity": {"n": "Fidelity", "d": "🇺🇸"},
+    "mubadala": {"n": "Mubadala", "d": "🇦🇪",
+                 "p": [["🇦🇪", {"fr": "État d’Abou Dabi", "en": "Abu Dhabi state"}]]},
+    "nahyane": {"n": {"fr": "Famille régnante d’Abou Dabi", "en": "Abu Dhabi ruling family"}, "d": "🇦🇪"},
+    "qia": {"n": "Qatar Investment Authority", "d": "🇶🇦",
+            "p": [["🇶🇦", {"fr": "État du Qatar", "en": "State of Qatar"}]]},
+    "inde": {"n": {"fr": "État indien", "en": "Indian state"}, "d": "🇮🇳"},
+    "lic": {"n": "LIC", "d": "🇮🇳",
+            "p": [["🇮🇳", {"fr": "assureur de l’État indien", "en": "Indian state insurer"}]]},
     "erstestiftung": {"n": {"fr": "Fondation ERSTE", "en": "ERSTE Foundation"}, "d": "🇦🇹"},
     "russie": {"n": {"fr": "État russe", "en": "Russian state"}, "d": "🇷🇺"},
     "ttechnologies": {"n": "T-Technologies", "d": "🇷🇺",
@@ -260,6 +275,60 @@ BANQUES = [
      "note": {"fr": "Ces trois actionnaires, liés entre eux, ont ensemble 72 % des droits de vote : ils contrôlent la banque.",
               "en": "These three linked shareholders together hold 72% of the voting rights: they control the bank."},
      "url": "https://banco.bradesco/"},
+
+    {"id": "intesa", "n": "Intesa Sanpaolo", "o": "Intesa Sanpaolo S.p.A.",
+     "iso": "ITA", "v": {"fr": "Turin", "en": "Turin"}, "adresse": "Piazza San Carlo 156",
+     "lat": 45.0683, "lon": 7.68233, "etat": "p", "bourse": "Milan/Milan",
+     "qui": [["blackrock", 6.7], ["sanpaolo", 6.7], ["cariplo", 5.5]], "quand": "2026-10",
+     "note": {"fr": "La banque a aussi un siège secondaire à Milan.",
+              "en": "The bank also has a secondary office in Milan."},
+     "url": "https://group.intesasanpaolo.com/"},
+
+    {"id": "jpmorgan", "n": "JPMorgan Chase", "o": "JPMorgan Chase & Co.",
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"}, "adresse": "270 Park Avenue",
+     "lat": 40.75598, "lon": -73.97597, "etat": "p", "bourse": "New York/New York",
+     "qui": [["vanguard", 9.9], ["blackrock", 7.2, 1]], "quand": "2025-12",
+     "note": {"fr": "La tour du 270 Park Avenue, le nouveau siège, a ouvert en octobre 2025.",
+              "en": "The tower at 270 Park Avenue, the new headquarters, opened in October 2025."},
+     "url": "https://www.jpmorganchase.com/"},
+
+    {"id": "goldman", "n": "Goldman Sachs", "o": "The Goldman Sachs Group, Inc.",
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"}, "adresse": "200 West Street",
+     "lat": 40.71472, "lon": -74.01443, "etat": "p", "bourse": "New York/New York",
+     "qui": [["vanguard", 9.7], ["blackrock", 7.8], ["statestreet", 6.7]], "quand": "2026-03",
+     "url": "https://www.goldmansachs.com/"},
+
+    # Parts déclarées fin 2023 (Vanguard, BlackRock) et en septembre 2024 (Fidelity).
+    {"id": "wellsfargo", "n": "Wells Fargo", "o": "Wells Fargo & Company",
+     "iso": "USA", "v": {"fr": "San Francisco", "en": "San Francisco"}, "adresse": "333 Market Street",
+     "lat": 37.79194, "lon": -122.3974, "etat": "p", "bourse": "New York/New York",
+     "qui": [["vanguard", 10.4, 1], ["blackrock", 8.6, 1], ["fidelity", 6.4, 1]], "quand": "2024-09",
+     "note": {"fr": "Le siège était avant au 420 Montgomery Street, dans la même ville.",
+              "en": "The headquarters used to be at 420 Montgomery Street, in the same city."},
+     "url": "https://www.wellsfargo.com/"},
+
+    {"id": "fab", "n": "First Abu Dhabi Bank", "o": "First Abu Dhabi Bank P.J.S.C.",
+     "iso": "ARE", "v": {"fr": "Abou Dabi", "en": "Abu Dhabi"}, "adresse": "FAB Building, Khalifa Business Park",
+     "lat": 24.4287, "lon": 54.46503, "etat": "m", "bourse": "Abou Dabi/Abu Dhabi",
+     "qui": [["mubadala", 37.9], ["nahyane", 17.7]], "quand": "2025-12",
+     "note": {"fr": "Née en 2017 de la fusion de National Bank of Abu Dhabi et de First Gulf Bank.",
+              "en": "Created in 2017 by the merger of National Bank of Abu Dhabi and First Gulf Bank."},
+     "url": "https://www.bankfab.com/"},
+
+    # Exactement la moitié, donc « en partie » et non « à un État ».
+    {"id": "qnb", "n": "QNB", "o": "Qatar National Bank (Q.P.S.C.)",
+     "iso": "QAT", "v": {"fr": "Doha", "en": "Doha"}, "adresse": "Al Corniche Street 810",
+     "lat": 25.29023, "lon": 51.53865, "etat": "m", "bourse": "Doha/Doha",
+     "qui": [["qia", 50]], "quand": "2024-12",
+     "note": {"fr": "L’État a la moitié des actions, par son fonds d’investissement.",
+              "en": "The state owns half of the shares, through its investment fund."},
+     "url": "https://www.qnb.com/"},
+
+    {"id": "sbi", "n": "State Bank of India", "o": "State Bank of India (SBI)",
+     "iso": "IND", "v": {"fr": "Mumbai", "en": "Mumbai"}, "adresse": "State Bank Bhavan, Madame Cama Road",
+     "lat": 18.92619, "lon": 72.82544, "etat": "e", "bourse": "Mumbai/Mumbai",
+     "qui": [["inde", 55], ["lic", 8.2, 1]], "quand": "2026-09",
+     "url": "https://sbi.bank.in/"},
 ]
 
 
