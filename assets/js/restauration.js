@@ -447,6 +447,7 @@
         '<a href="https://www.naturalearthdata.com/">Natural Earth</a> · ' +
         '<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
         '<a href="https://www.alltheplaces.xyz/">All The Places</a> · ' +
+        '<a href="https://overturemaps.org/">Overture Maps</a> · ' +
         '<a href="https://www.geonames.org/">GeoNames</a>',
     }), "bottom-right");
 

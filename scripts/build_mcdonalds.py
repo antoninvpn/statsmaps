@@ -20,6 +20,10 @@ SOURCES
     adresses d'Afrique du Sud et du Maroc, dont les listes officielles n'ont
     pas de coordonnées. Résultat gardé dans restauration-mcdonalds-positions.json ;
     ces points sont marqués « position approximative » ;
+  - Inde (31/12/2026) : restauration-mcdonalds-inde.json, réuni une fois à partir
+    d'Overture Maps (base libre, relevé du 16/12/2026, qui reprend les pages
+    officielles des restaurants), de la liste de mcdindia.com (nord et est,
+    donnée par Antonin) et d'OpenStreetMap ;
   - Wikipédia : la liste des pays et le nombre attendu dans chacun, qui sert
     à choisir la meilleure source pays par pays et à contrôler le résultat ;
   - GeoNames (CC BY 4.0) : le nom de la ville quand l'adresse n'en donne pas ;
@@ -28,7 +32,7 @@ SOURCES
 Vérifié le 26/12/2026, tous les liens de l'article Wikipédia : beaucoup de
 sites refusent les lectures automatiques (erreur 403 : Arabie saoudite, Koweït,
 Norvège, Pakistan, Roumanie, Paraguay, La Réunion, Azerbaïdjan…) ou les
-interdisent pour leur recherche de restaurants (Chine, Inde). On ne contourne
+interdisent pour leur recherche de restaurants (Chine, mcdonaldsindia.com). On ne contourne
 pas : OpenStreetMap et All The Places seulement, ces pays restent incomplets.
 ATTENTION : mcdonaldsantilles.com (lien de Wikipédia) n'est plus à McDonald's,
 c'est un blog allemand. Ne pas l'utiliser.
@@ -176,6 +180,7 @@ NUMERO_AVANT = {"USA", "CAN", "GBR", "IRL", "FRA", "AUS", "NZL", "ZAF", "IND", "
 KIOSQUE = re.compile(r"\b(CK\d*|CKR\d*|CDP|KIOSK|KIOSKO|KIOSCO|QUIOSQUE|DESSERTS?|BALCAO|BALCÃO|FECHAD[AO]|"
                      r"CERRADO|MODULO|MÓDULO|POSTRES?|HELADOS?|COLD|ICE|ISLA)\b|_DESSERT", re.I)
 LATINS = {"BRA", "ARG", "CHL", "ECU", "URY", "VEN", "CRI", "PAN", "COL", "MEX", "PER", "PRI"}
+SANS_SIGNES = {"IND"}      # Thāne -> Thane
 ARABES = {"SAU", "EGY", "JOR", "KWT", "QAT", "BHR", "OMN", "ARE", "LBN"}
 JOURS = {"Mo": 0, "Tu": 1, "We": 2, "Th": 3, "Fr": 4, "Sa": 5, "Su": 6}
 
@@ -590,6 +595,39 @@ def complements():
                          r["url"], r["ville"]) for r in json.load(f)]
 
 
+VILLES_INDE = {"New Delhi": "Delhi", "Dwarka": "Delhi", "Sahibzada Ajit Singh Nagar": "Mohali", "Gurgaon": "Gurugram"}
+
+
+def inde(o):
+    """La liste réunie à la main ; OpenStreetMap donne la position exacte et les
+    horaires quand il a le même restaurant à moins de 250 m."""
+    with open(os.path.join(ICI, "restauration-mcdonalds-inde.json"), encoding="utf-8") as f:
+        liste = json.load(f)
+    exacts, flous = [], []
+    for r in liste:
+        x = officiel("IND", tuple(r["p"]), rue_courte(r["adresse"]), r["adresse"], r["tel"], None,
+                     "https://mcdindia.com/", VILLES_INDE.get(r["ville"], r["ville"]))
+        x["approche"] = bool(r.get("approche"))
+        (flous if x["approche"] else exacts).append(x)
+    maries, seuls, autres = marier([dict(x, approche=False) for x in exacts], o)
+    tout = maries + seuls + flous
+    g = Grille(tout)
+    return tout + [r for r in autres if not g.voisins(r["p"], 300)]
+
+
+def rue_courte(adresse):
+    """Dans une longue adresse indienne, le morceau utile : le centre
+    commercial, la station ou la rue, pas « Shop No. 12, Ground Floor »."""
+    morceaux = [propre(x) for x in re.split(r"[,.](?=\s|[A-Z])", adresse) if len(propre(x)) > 4]
+    for motif in (r"\b(mall|plaza|cinema|metro|airport|railway|station|complex|cent(er|re)|square|walk|building|tower|market)\b",
+                  r"\b(road|rd|marg|highway|nh|street|expressway|nagar|sector|village)\b"):
+        for x in morceaux:
+            if re.search(motif, x, re.I) and not re.match(r"(shop|unit|plot)\b[^a-z]*(no)?[^a-z]*$", x, re.I):
+                return x
+    utiles = [x for x in morceaux if not re.search(r"\b(floor|shop|unit|plot|gr flr)\b", x, re.I)]
+    return (utiles or morceaux or [adresse])[0]
+
+
 def ukraine():
     m = re.search(r'const geoJson = JSON\.parse\((".*?[^\\]")\);', lire("ukraine.html"), re.S)
     liste = []
@@ -741,7 +779,7 @@ class Villes:
             if r["iso"] in ("FRA", "REU", "GLP", "MTQ", "GUF"):
                 v = re.sub(r"(?<=[\s-])(Sur|Sous|De|Du|Des|La|Le|Les|En|Et|Aux?|Lès)(?=[\s-])",
                            lambda m: m.group(1).lower(), v)
-        if r["iso"] in ARABES:              # Ḩalwān -> Halwan
+        if r["iso"] in ARABES | SANS_SIGNES:              # Ḩalwān -> Halwan
             v = "".join(c for c in unicodedata.normalize("NFD", v) if not unicodedata.combining(c))
         if r["iso"] in PAYS_DEUX_LANGUES and v in DEUX_LANGUES:
             return DEUX_LANGUES[v]
@@ -787,6 +825,8 @@ def main():
         # Amérique latine : 60 m, le restaurant et ses comptoirs.
         liste_o = sans_doubles(o[iso], 25)
         source, liste = choisir(iso, sans_doubles(a[iso], 60 if iso in LATINS else 25), liste_o, attendu[iso])
+        if iso == "IND":
+            source, liste = "liste réunie", inde(liste_o)
         n = len(liste)
         print("%-4s %7d %7d  %s%s" % (iso, attendu[iso], n, source,
               "   <-- écart" if abs(n - attendu[iso]) > max(3, 0.12 * attendu[iso]) else ""))
