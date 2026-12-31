@@ -2346,6 +2346,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 /* Le trait noir (« En service ») se perdait sur le panneau sombre. */
 .cases-raffineries .cases-autoroutes__trait { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75); }
 [data-theme="light"] .cases-raffineries .cases-autoroutes__trait { box-shadow: none; }
+.ligne-hotel__logo.est-arret { box-shadow: 0 0 0 1.5px #7b8494; }
+.bulle-hotel__etat.est-arret { font-weight: 600; }
 .ligne-hotel__logo.est-fermee { box-shadow: 0 0 0 1.5px #D3202E; }
 .classement .ligne-hotel .valeur.est-fermee,
 .bulle-hotel__etat.est-fermee { color: #ff8a8f; font-weight: 600; }

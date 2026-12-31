@@ -2,10 +2,14 @@
 #   identifiant;pays;nom (français/anglais si différent);propriétaires;état;fermeture;mise en service;latitude;longitude;approx;réacteurs;mégawatts;note;constructeur
 # propriétaires : codes de centrales-nucleaires-proprietaires.txt, avec leur part en %, séparés par « + ».
 # état : o = en service (au moins un réacteur non fermé), f = fermée, c = en construction.
+#   Une centrale « o » dont aucun réacteur ne tourne, mais dont un au moins n'est pas
+#   fermé, passe toute seule dans « À l'arrêt » (Antonin, 31/12/2026).
+# fermeture : l'année où le dernier réacteur est officiellement fermé (sauf Fukushima
+#   Daiichi : 2011, l'année de l'accident, choix d'Antonin).
 # « ~ » : position approximative.
 # réacteurs : en service / à l'arrêt mais pas fermés / fermés / en construction.
 # mégawatts : puissance nette des réacteurs qui font l'état de la centrale.
-# note : arret, occupee, redemarrage, suspendu, jamais, paks6, inacheves (textes dans i18n.js, cn_note_…).
+# note : arret, occupee, redemarrage, suspendu, jamais, paks6, inacheves, fukushima (textes dans i18n.js, cn_note_…).
 # mise en service : l'année du premier branchement au réseau (pas la « mise en service
 #   commerciale », souvent un an plus tard).
 # constructeur : quand ce n'est pas le propriétaire (code d'un propriétaire).
@@ -178,7 +182,7 @@ enrico-fermi;ITA;Trino (Enrico Fermi);sogin;f;1990;1964;45.1841;8.2776;;0/0/1/0;
 garigliano;ITA;Garigliano;sogin;f;1982;1964;41.2585;13.8349;;0/0/1/0;150;;
 latina;ITA;Latina;sogin;f;1987;1963;41.4261;12.8069;;0/0/1/0;153;;
 fugen;JPN;Tsuruga (Fugen);jaea;f;2003;1978;35.7544;136.0164;;0/0/1/0;148;;
-fukushima-daiichi;JPN;Fukushima Daiichi;tepco;f;2013;1970;37.4231;141.0331;;0/0/6/0;4546;;
+fukushima-daiichi;JPN;Fukushima Daiichi;tepco;f;2011;1970;37.4231;141.0331;;0/0/6/0;4546;fukushima;
 fukushima-daini;JPN;Fukushima Daini;tepco;f;2019;1981;37.3164;141.0256;;0/0/4/0;4268;;
 genkai;JPN;Genkai;kyushu;o;;1975;33.5156;129.8372;;2/0/2/0;2254;;
 hamaoka;JPN;Hamaoka;chubu;o;;1974;34.6211;138.1454;;0/3/2/0;3473;arret;

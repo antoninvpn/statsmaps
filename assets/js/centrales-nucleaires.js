@@ -24,15 +24,16 @@
 
   /* --- 1. Réglages et petits outils ---------------------------------------- */
 
-  /* Les trois états, dans l'ordre des cases à cocher. Les couleurs sont celles
-     choisies par Antonin pour les raffineries. */
-  var ETATS = ["o", "f", "c"];
-  var COULEURS = { o: "#16191d", f: "#D3202E", c: "#E8833A" };
+  /* Les états, dans l'ordre des cases à cocher. Les couleurs sont celles
+     choisies par Antonin pour les raffineries ; en gris, « à l'arrêt » : aucun
+     réacteur ne tourne, mais la centrale n'est pas fermée. */
+  var ETATS = ["o", "s", "f", "c"];
+  var COULEURS = { o: "#16191d", s: "#7b8494", f: "#D3202E", c: "#E8833A" };
   /* À qui est la centrale (comme pour les raffineries) : à un État, en
      partie, privée, ou non connu. Calculé par build_centrales_nucleaires.py. */
   var PROPRIETES = ["e", "m", "p", "?"];
   var CLEFS_PROPRIETE = { e: "cn_etat_oui", m: "cn_etat_partie", p: "cn_etat_non", "?": "cn_etat_inconnu" };
-  var CLASSES = { o: "", f: " est-fermee", c: " est-chantier" };
+  var CLASSES = { o: "", s: " est-arret", f: " est-fermee", c: " est-chantier" };
   var TAILLE_LOGO = 72;        /* hauteur de la tuile, en pixels d'écran Retina */
   var ZOOM_CENTRALE = 13;
 
@@ -77,7 +78,7 @@
   var codes = [];              /* tous les propriétaires, dans l'ordre du filtre */
   var nombreDe = {};           /* "total" -> 12 centrales */
   var caches = {};             /* les propriétaires décochés */
-  var etatsVus = { o: true, f: true, c: true };
+  var etatsVus = { o: true, s: true, f: true, c: true };
   var proprietesVues = { e: true, m: true, p: true, "?": true };
   var bulle = null;
   var choisie = null;
@@ -108,7 +109,7 @@
   /* Une centrale se montre si son état est coché, et au moins un de ses
      propriétaires. */
   function montre(r) {
-    /* « Fermées » montre aussi les centrales en service dont un réacteur au
+    /* « Fermées » montre aussi les autres centrales dont un réacteur au
        moins est fermé (Antonin, 31/12/2026). */
     return (etatsVus[r.e] || (etatsVus.f && r.r[2] > 0)) && proprietesVues[r.g] && r.q.some(function (q) { return !caches[q[0]]; });
   }
@@ -342,7 +343,7 @@
   /* Les fermées dessous, les chantiers dessus ; à état égal, les plus grandes
      centrales par-dessus les petites. */
   function centralesGeoJSON() {
-    var rang = { f: 0, o: 10, c: 20 };
+    var rang = { f: 0, s: 5, o: 10, c: 20 };
     return {
       type: "FeatureCollection",
       features: donnees.centrales.filter(montre).map(function (r) {
@@ -455,7 +456,7 @@
   function etatDe(r) {
     if (r.e === "c") return t("cn_etat_c");
     if (r.e === "f") return r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t(r.note === "jamais" ? "cn_jamais" : "cn_etat_f");
-    return t(r.note === "arret" || r.note === "occupee" ? "cn_etat_arret" : "cn_etat_o");
+    return t(r.e === "s" ? "cn_etat_arret" : "cn_etat_o");
   }
 
   /* « 4 en service, 1 fermé » : les réacteurs de la centrale. */
@@ -714,24 +715,25 @@
         .forEach(function (r) { panneau.liste.appendChild(ligneCentrale(r)); });
     });
 
-    var n = { o: 0, f: 0, c: 0 };
+    var n = { o: 0, s: 0, f: 0, c: 0 };
     visibles.forEach(function (r) {
       n[r.e]++;
     });
     panneau.soustitre.textContent = t("cn_compteur")
-      .replace("{o}", n.o).replace("{f}", n.f).replace("{c}", n.c);
+      .replace("{o}", n.o).replace("{s}", n.s).replace("{f}", n.f).replace("{c}", n.c);
   }
 
   function ligneCentrale(r) {
-    /* En service, mais avec des réacteurs fermés : on le dit, en rouge. */
-    var enPartie = r.e === "o" && r.r[2] > 0;
+    /* Pas fermée, mais avec des réacteurs fermés : on le dit, en rouge (pour
+       une centrale à l'arrêt, seulement si la case « À l'arrêt » est décochée). */
+    var enPartie = r.r[2] > 0 && (r.e === "o" || (r.e === "s" && !etatsVus.s));
     var li = document.createElement("li");
     li.className = "classement__ville ligne-hotel" + (choisie === r.id ? " est-choisi" : "");
     li.innerHTML = vignette(r.q[0][0], "ligne-hotel__logo" + CLASSES[r.e]) +
       '<span class="nom">' + echapper(nomDe(r)) +
         '<small>' + echapper(r.q.map(function (q) { return nomDuProprio(q[0]); }).join(", ")) + '</small></span>' +
       '<span class="valeur' + CLASSES[enPartie ? "f" : r.e] + '">' +
-        echapper(enPartie ? t("cn_partie_fermee" + (r.r[2] > 1 ? "s" : "")).replace("{n}", r.r[2]) : r.e === "o" ? "" : r.e === "f" ? (r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t("cn_etat_f")) : t("cn_chantier_court")) + '</span>';
+        echapper(enPartie ? t("cn_partie_fermee" + (r.r[2] > 1 ? "s" : "")).replace("{n}", r.r[2]) : r.e === "o" ? "" : r.e === "s" ? t("cn_arret_court") : r.e === "f" ? (r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t("cn_etat_f")) : t("cn_chantier_court")) + '</span>';
     li.addEventListener("click", function () { ouvrirCentrale(r.id, true); });
     return li;
   }

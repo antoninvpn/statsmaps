@@ -95,6 +95,9 @@ def main():
         r = {"id": i, "n": deux_langues(nom), "iso": iso, "q": q, "e": etat, "g": build_raffineries.a_l_etat(q),
              "r": [int(x) for x in reacteurs.split("/")],
              "lat": round(float(lat), 4), "lon": round(float(lon), 4)}
+        # Aucun réacteur ne tourne, mais tous ne sont pas fermés : « À l'arrêt ».
+        if etat == "o" and not r["r"][0] and r["r"][1]:
+            r["e"] = "s"
         if annee:
             r["a"] = int(annee)
         if debut:
@@ -116,10 +119,10 @@ def main():
     with open(os.path.join(DOSSIER, "centrales.json"), "w", encoding="utf-8") as f:
         json.dump({"maj": "2026-12-31", "proprietaires": proprios,
                    "centrales": centrales}, f, ensure_ascii=False, separators=(",", ":"))
-    n = {e: sum(r["e"] == e for r in centrales) for e in "ofc"}
-    print("%d centrales : %d en service, %d fermées, %d en construction ; "
+    n = {e: sum(r["e"] == e for r in centrales) for e in "osfc"}
+    print("%d centrales : %d en service, %d à l'arrêt, %d fermées, %d en construction ; "
           "%d propriétaires, dont %d avec logo"
-          % (len(centrales), n["o"], n["f"], n["c"], len(proprios),
+          % (len(centrales), n["o"], n["s"], n["f"], n["c"], len(proprios),
              sum("l" in p for p in proprios.values())))
     print("À un État : %d, en partie : %d, privées : %d, non connu : %d"
           % tuple(sum(r["g"] == g for r in centrales) for g in "emp?"))
