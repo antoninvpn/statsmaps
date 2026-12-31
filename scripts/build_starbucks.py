@@ -68,7 +68,16 @@ SITES = {"KOR": "https://www.starbucks.co.kr/store/store_map.do", "CHN": "https:
          "BRA": "https://starbucks.com.br/lojas", "NZL": "https://www.starbucks.co.nz/store-locations",
          "URY": "https://www.starbucks.com.uy/stores"}
 # Positions fausses sur le site officiel, corrigées à la main (numéro du café -> lon, lat).
-CORRIGES = {"22033-217150": (1.8123018, 50.9351832)}  # Coquelles, donnée par Antonin (31/12/2026)
+CORRIGES = {
+    "22033-217150": (1.8123018, 50.9351832),  # Coquelles, donnée par Antonin (31/12/2026)
+    "17990-180284": (3.2178147, 51.1971112),  # gare de Bruges, d'après OpenStreetMap (31/12/2026)
+}
+# Et celles vérifiées le 31/12/2026 : même adresse (ou même numéro de café) dans
+# OpenStreetMap, à plus de 250 m, et place confirmée par une autre source
+# (commerces à la même adresse, adresses officielles des États-Unis et d'Argentine).
+# Chacune ne sert que si le site donne encore la même position fausse.
+with open(os.path.join(ICI, "restauration-starbucks-corrections.json"), encoding="utf-8") as _f:
+    VERIFIEES = {(c["pays"], c["adresse"]): c for c in json.load(_f)}
 TERRITOIRES = {"GLP", "MTQ", "GUF", "REU", "MCO", "JEY", "GGY", "IMN", "PRI", "GUM", "VIR", "MNP", "GIB", "HKG", "MAC"}
 JOURS = {"Mo": 0, "Tu": 1, "We": 2, "Th": 3, "Fr": 4, "Sa": 5, "Su": 6}
 
@@ -267,7 +276,7 @@ def main():
     dossier = os.path.join(m.SORTIE, "starbucks")
     shutil.rmtree(dossier, ignore_errors=True)
     os.makedirs(dossier)
-    noms, rang, points, total = [], {}, {}, 0
+    noms, rang, points, total, deplaces = [], {}, {}, 0, []
     print("%-4s %7s %7s %7s  %s" % ("pays", "relevé", "OSM", "carte", "source"))
     for iso in sorted(set(a) | set(o) | set(c)):
         source, liste = reunir(m.sans_doubles(a.get(iso, []), 15), c.get(iso, []), m.sans_doubles(o.get(iso, []), 15))
@@ -276,6 +285,10 @@ def main():
             for numero, p in CORRIGES.items():
                 if "/%s/" % numero in r["url"]:
                     r["p"] = p
+            v = VERIFIEES.get((iso, r["adresse"]))
+            if v and m.distance(r["p"], v["faux"]) < 50:
+                r["p"] = tuple(v["juste"])
+                deplaces.append(v["adresse"])
             r["v"] = villes.nom(r)
             if iso in ("FRA", "MCO"):                 # la même page, en français
                 r["url"] = r["url"].replace("starbucks.co.uk/", "starbucks.fr/")
@@ -295,6 +308,7 @@ def main():
         total += len(liste)
     m.ecrire(os.path.join(m.SORTIE, "starbucks.json"),
              {"paquet": PAQUET, "pays": m.PAYS_EN_PLUS, "villes": noms, "points": points})
+    print("%d positions corrigées sur %d vérifiées" % (len(deplaces), len(VERIFIEES)))
     print("%d Starbucks dans %d pays et territoires" % (total, len(points)))
 
 
