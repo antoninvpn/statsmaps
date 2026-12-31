@@ -80,7 +80,7 @@ def main():
 
     centrales, vus = [], set()
     for l in lignes("centrales-nucleaires-liste.txt"):
-        i, iso, nom, qui, etat, annee, debut, lat, lon, approx, reacteurs, cap, note, chantier, par = l.split(";")
+        i, iso, nom, qui, etat, annee, debut, lat, lon, approx, reacteurs, cap, note, par = l.split(";")
         if i in vus or etat not in "ofc":
             raise SystemExit("ligne à revoir : " + l)
         if iso not in monde:
@@ -101,8 +101,6 @@ def main():
             r["d"] = int(debut)
         if note:
             r["note"] = note
-        if chantier:
-            r["cc"] = int(chantier)
         if par:
             if par not in proprios:
                 raise SystemExit("constructeur inconnu : " + l)

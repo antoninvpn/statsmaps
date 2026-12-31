@@ -23,6 +23,7 @@ uzatom|UZ|Uzatom|S:UZ
 kozloduy|BG|Kozloduy NPP|BG Bulgarian Energy Holding;S:BG
 nuclearelectrica|RO|Nuclearelectrica|S:RO
 mvm|HU|MVM|S:HU
+etathu|HU|{État hongrois/Hungarian state}||E
 cez|CZ|ČEZ|S:CZ
 se|SK|Slovenské elektrárne|{CZ EPH (66 %), SK État slovaque (34 %)/CZ EPH (66%), SK Slovak state (34%)}|M
 gen|SI|GEN energija|S:SI
