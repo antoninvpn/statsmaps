@@ -4152,6 +4152,22 @@ MARQUES = [
      "lat": 34.428702, "lon": -119.862892,
      "url": {"fr": "https://www.ugg.com/eu/fr/fr/?locale=fr_FR", "en": "https://www.ugg.com/"}},
 
+    # Majorité aux frères Beahon ; Ineos environ 11 %. Vente à l'étude (Anta, Li-Ning…) depuis l'automne 2026 : à suivre.
+    {"id": "castore", "n": "Castore", "cat": "sport", "d": "🇬🇧",
+     "proprio": [["🇬🇧", {"fr": "Tom et Phil Beahon", "en": "Tom and Phil Beahon"}, {"fr": "majorité", "en": "majority"}]],
+     "iso": "GBR", "v": {"fr": "Manchester", "en": "Manchester"},
+     "adresse": "1 Central Street",
+     "lat": 53.478639, "lon": -2.246046,
+     "url": {"fr": "https://castore.com/en-fr", "en": "https://castore.com/"}},
+
+    # Licence Estée Lauder depuis 2022. Mentions légales : ELCO SAS, même immeuble que Kilian et Darphin.
+    {"id": "balmainbeauty", "n": "Balmain Beauty", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇺🇸", "The Estée Lauder Companies"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "48 rue Cambon",
+     "lat": 48.868962, "lon": 2.328356,
+     "url": {"fr": "https://www.balmainbeauty.eu/fr", "en": "https://www.balmainbeauty.com/"}},
+
 ]
 
 
