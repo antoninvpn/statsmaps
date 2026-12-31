@@ -108,7 +108,9 @@
   /* Une centrale se montre si son état est coché, et au moins un de ses
      propriétaires. */
   function montre(r) {
-    return etatsVus[r.e] && proprietesVues[r.g] && r.q.some(function (q) { return !caches[q[0]]; });
+    /* « Fermées » montre aussi les centrales en service dont un réacteur au
+       moins est fermé (Antonin, 31/12/2026). */
+    return (etatsVus[r.e] || (etatsVus.f && r.r[2] > 0)) && proprietesVues[r.g] && r.q.some(function (q) { return !caches[q[0]]; });
   }
 
   /* --- 2. Le fond de carte (mêmes règles que metro.js) --------------------- */
@@ -721,13 +723,15 @@
   }
 
   function ligneCentrale(r) {
+    /* En service, mais avec des réacteurs fermés : on le dit, en rouge. */
+    var enPartie = r.e === "o" && r.r[2] > 0;
     var li = document.createElement("li");
     li.className = "classement__ville ligne-hotel" + (choisie === r.id ? " est-choisi" : "");
     li.innerHTML = vignette(r.q[0][0], "ligne-hotel__logo" + CLASSES[r.e]) +
       '<span class="nom">' + echapper(nomDe(r)) +
         '<small>' + echapper(r.q.map(function (q) { return nomDuProprio(q[0]); }).join(", ")) + '</small></span>' +
-      '<span class="valeur' + CLASSES[r.e] + '">' +
-        echapper(r.e === "o" ? "" : r.e === "f" ? (r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t("cn_etat_f")) : t("cn_chantier_court")) + '</span>';
+      '<span class="valeur' + CLASSES[enPartie ? "f" : r.e] + '">' +
+        echapper(enPartie ? t("cn_partie_fermee" + (r.r[2] > 1 ? "s" : "")).replace("{n}", r.r[2]) : r.e === "o" ? "" : r.e === "f" ? (r.a ? t("cn_fermee_en").replace("{annee}", r.a) : t("cn_etat_f")) : t("cn_chantier_court")) + '</span>';
     li.addEventListener("click", function () { ouvrirCentrale(r.id, true); });
     return li;
   }

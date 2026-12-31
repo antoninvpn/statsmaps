@@ -25,7 +25,7 @@ sckcen;BEL;Mol (BR-3);sckcen;f;1987;1962;51.2185;5.0932;~;0/0/1/0;10;;
 tihange;BEL;Tihange;engie+etatbe+luminus;o;;1975;50.5346;5.2725;;1/0/2/0;1046;;
 rooppur;BGD;Rooppur;baec;c;;;24.0667;89.0472;;0/0/0/2;2160;;rosatom
 kozloduy;BGR;Kozlodouy/Kozloduy;kozloduy;o;;1974;43.7461;23.7706;;2/0/4/0;2006;;
-astravets;BLR;Astravets;belenergo;o;;2020;54.7611;26.0892;;2/0/0/0;2218;;
+astravets;BLR;Astravets;belenergo;o;;2020;54.7611;26.0892;;2/0/0/0;2218;;rosatom
 angra;BRA;Angra;eletronuclear;o;;1982;-23.0083;-44.4572;;2/0/0/0;1884;;
 angra-chantier;BRA;Angra 3;eletronuclear;c;;;-23.0091;-44.4698;;0/0/0/1;1245;;
 bruce;CAN;Bruce;opg;o;;1976;44.3253;-81.5994;;8/0/0/0;6611;;
