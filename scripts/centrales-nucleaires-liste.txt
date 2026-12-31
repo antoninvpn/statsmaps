@@ -5,7 +5,7 @@
 # « ~ » : position approximative.
 # réacteurs : en service / à l'arrêt mais pas fermés / fermés / en construction.
 # mégawatts : puissance nette des réacteurs qui font l'état de la centrale.
-# note : arret, occupee, redemarrage, suspendu, jamais (textes dans i18n.js, cn_note_…).
+# note : arret, occupee, redemarrage, suspendu, jamais, paks6 (textes dans i18n.js, cn_note_…).
 # mise en service : l'année du premier branchement au réseau (pas la « mise en service
 #   commerciale », souvent un an plus tard).
 # constructeur : quand ce n'est pas le propriétaire (code d'un propriétaire).
@@ -159,7 +159,7 @@ trawsfynydd;GBR;Trawsfynydd;nda;f;1991;1965;52.9249;-3.9484;;0/0/2/0;390;;
 winfrith;GBR;Winfrith;nda;f;1990;1967;50.682;-2.261;;0/0/1/0;92;;
 wylfa;GBR;Wylfa;nda;f;2015;1971;53.417;-4.483;;0/0/2/0;980;;
 paks;HUN;Paks;mvm;o;;1982;46.5725;18.8542;;4/0/0/0;1887;;
-paks-chantier;HUN;Paks 5;etathu;c;;;46.5798;18.8527;;0/0/0/1;1114;;rosatom
+paks-chantier;HUN;Paks II (Paks 5);etathu;c;;;46.5798;18.8527;;0/0/0/1;1114;paks6;rosatom
 gorakhpur;IND;Gorakhpur;npcil;c;;;29.4414;75.6322;;0/0/0/2;1260;;
 kaiga;IND;Kaiga;npcil;o;;1999;14.8653;74.4396;;4/0/0/0;808;;
 kaiga-chantier;IND;Kaiga 5 et 6/Kaiga 5 and 6;npcil;c;;;14.8616;74.4438;;0/0/0/2;1260;;
