@@ -5,7 +5,7 @@
 # « ~ » : position approximative.
 # réacteurs : en service / à l'arrêt mais pas fermés / fermés / en construction.
 # mégawatts : puissance nette des réacteurs qui font l'état de la centrale.
-# note : arret, occupee, redemarrage, suspendu, jamais, paks6 (textes dans i18n.js, cn_note_…).
+# note : arret, occupee, redemarrage, suspendu, jamais, paks6, inacheves (textes dans i18n.js, cn_note_…).
 # mise en service : l'année du premier branchement au réseau (pas la « mise en service
 #   commerciale », souvent un an plus tard).
 # constructeur : quand ce n'est pas le propriétaire (code d'un propriétaire).
@@ -213,7 +213,7 @@ dodewaard;NLD;Dodewaard;gkn;f;1997;1968;51.8994;5.6861;;0/0/1/0;55;;
 chashma;PAK;Chashma;paec;o;;2000;32.3903;71.4625;;4/0/0/0;1228;;
 chashma-chantier;PAK;Chashma 5;paec;c;;;32.3799;71.4663;;0/0/0/1;1100;;cnnc
 karachi;PAK;Karachi;paec;o;;1971;24.8486;66.7819;;2/0/1/0;2028;;
-cernavoda;ROU;Cernavodă;nuclearelectrica;o;;1996;44.3222;28.0572;;2/0/0/0;1300;;
+cernavoda;ROU;Cernavodă;nuclearelectrica;o;;1996;44.3209;28.0586;;2/0/0/0;1300;inacheves;
 akademik-lomonosov;RUS;Pevek (Akademik Lomonossov)/Pevek (Akademik Lomonosov);rosatom;o;;2019;69.7097;170.3061;;2/0/0/0;64;;
 balakovo;RUS;Balakovo;rosatom;o;;1985;52.0911;47.9553;;4/0/0/0;3800;;
 beloyarsk;RUS;Beloïarsk/Beloyarsk;rosatom;o;;1964;56.8417;61.3225;;2/0/2/0;1349;;
