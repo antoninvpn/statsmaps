@@ -28,11 +28,11 @@ Un restaurant :
   zenchef  sa page de réservation Zenchef, s'il y en a une
   url      sa page officielle      opentable sa page de réservation, s'il y en a une
 
-CAS PARTICULIER : McDONALD'S (39 000 restaurants) ET STARBUCKS (40 000)
+CAS PARTICULIER : McDONALD'S (39 000 restaurants), STARBUCKS (40 000) ET KFC (21 000)
   Trop nombreux pour ce fichier : ses points et ses fiches sont écrits par
   scripts/build_mcdonalds.py dans data/restauration/mcdonalds.json et
   data/restauration/mcdonalds/ (pour Starbucks : build_starbucks.py, starbucks.json
-  et starbucks/). Ici, sa ligne dans CHAINES a « points » (le
+  et starbucks/ ; pour KFC : build_kfc.py, kfc.json et kfc/). Ici, sa ligne dans CHAINES a « points » (le
   fichier que la carte doit lire) à la place de « fichier ».
 
 « couleur » : la chaîne a beaucoup de restaurants, elle est en points de cette
@@ -41,6 +41,7 @@ couleur vue de loin, et en logos de près.
 « logoPlein » : sur la carte, les logos sont peints en noir ; celui-ci n'a pas de
 vide entre ses lettres, on y découpe ses couleurs claires.
 
+SOURCES DE KFC : voir scripts/build_kfc.py (logo de 2026 : Wikimedia Commons).
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
 SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
 SOURCES DE SUPERMAC'S : voir scripts/build_supermacs.py (logo : Wikimedia Commons).
@@ -85,6 +86,13 @@ CHAINES = [
      "surnoms": ["McDo", "MacDo", "McDonalds", "MacDonald"],
      "proprio": [["🇺🇸", "McDonald’s Corporation"]],
      "points": "mcdonalds", "couleur": "#FFC20E", "sansReservation": True},
+    # Restaurants : scripts/build_kfc.py. Yum! Brands est cotée en bourse, sans
+    # actionnaire majoritaire ; en Chine, c'est Yum China, une autre entreprise.
+    # Violet : le rouge est déjà pris par In-N-Out et Supermac's.
+    {"id": "kfc", "n": "KFC", "d": "🇺🇸", "cuisine": "poulet",
+     "surnoms": ["Kentucky Fried Chicken", "PFK", "Poulet Frit Kentucky", "Kentucky"],
+     "proprio": [["🇺🇸", "Yum! Brands"]],
+     "points": "kfc", "couleur": "#7C4DFF", "sansReservation": True},
     # Cafés : scripts/build_starbucks.py. Cotée en bourse, sans actionnaire majoritaire.
     {"id": "starbucks", "n": "Starbucks", "d": "🇺🇸", "cuisine": "cafe",
      "surnoms": ["Starbuck", "Starbucks Coffee", "Starbucks Reserve"],

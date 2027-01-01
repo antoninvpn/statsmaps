@@ -8,9 +8,9 @@
    Un clic ouvre une bulle : adresse, chaîne et propriétaire, cuisine,
    horaires, téléphone, site officiel et réservation.
 
-   Les très grandes chaînes (McDonald's, Starbucks : 40 000 chacune) ont leur propre
+   Les très grandes chaînes (McDonald's et Starbucks : 40 000 chacune, KFC : 22 000) ont leur propre
    fichier de points, et leurs fiches arrivent au clic, par paquets : voir
-   scripts/build_mcdonalds.py et build_starbucks.py. De loin, elles sont en points de couleur ; le
+   scripts/build_mcdonalds.py, build_starbucks.py et build_kfc.py. De loin, elles sont en points de couleur ; le
    logo apparaît en s'approchant.
 
    Même présentation que les cartes des marques et des hôtels. Tout ce qui
