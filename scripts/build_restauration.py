@@ -38,9 +38,13 @@ CAS PARTICULIER : McDONALD'S (39 000 restaurants) ET STARBUCKS (40 000)
 « couleur » : la chaîne a beaucoup de restaurants, elle est en points de cette
 couleur vue de loin, et en logos de près.
 
+« logoPlein » : sur la carte, les logos sont peints en noir ; celui-ci n'a pas de
+vide entre ses lettres, on y découpe ses couleurs claires.
+
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
 SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
 SOURCES DE SUPERMAC'S : voir scripts/build_supermacs.py (logo : Wikimedia Commons).
+SOURCES DE TEXAS ROADHOUSE : voir scripts/build_texas_roadhouse.py (logo : Wikipédia).
 
 SOURCES DE THE IVY (relevé du 26/12/2026)
   Liste, adresses, téléphones et horaires : ivycollection.com, page par page.
@@ -105,6 +109,13 @@ CHAINES = [
      "proprio": [["🇮🇪", {"fr": "Pat et Una McDonagh", "en": "Pat and Una McDonagh"}]],
      "couleur": "#C4161C", "sansReservation": True,
      "fichier": "restauration-supermacs.json"},
+    # Restaurants : scripts/build_texas_roadhouse.py. Cotée en bourse. Pas de
+    # réservation en ligne, seulement une liste d'attente.
+    {"id": "texasroadhouse", "n": "Texas Roadhouse", "d": "🇺🇸", "cuisine": "grill",
+     "surnoms": ["Texas Road House", "Roadhouse", "TXRH"],
+     "proprio": [["🇺🇸", "Texas Roadhouse, Inc."]],
+     "couleur": "#8A5A2B", "sansReservation": True, "logoPlein": True,
+     "fichier": "restauration-texas-roadhouse.json"},
 ]
 
 

@@ -263,6 +263,16 @@
       calque.height = Math.ceil(h);
       var cc = calque.getContext("2d");
       cc.drawImage(image, 0, 0, l, h);
+      if (m.logoPlein) {
+        /* Un logo sans vide entre ses lettres (Texas Roadhouse) ferait une
+           tache noire : ses couleurs claires deviennent transparentes. */
+        var pixels = cc.getImageData(0, 0, calque.width, calque.height), d = pixels.data;
+        for (var i = 0; i < d.length; i += 4) {
+          var clarte = (0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2]) / 255;
+          d[i + 3] *= Math.max(0, Math.min(1, (0.72 - clarte) / 0.25));
+        }
+        cc.putImageData(pixels, 0, 0);
+      }
       cc.globalCompositeOperation = "source-in";
       cc.fillStyle = "#16191d";
       cc.fillRect(0, 0, l, h);
