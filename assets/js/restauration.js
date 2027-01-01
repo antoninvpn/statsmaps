@@ -514,10 +514,15 @@
 
   /* --- 4. La bulle d'un restaurant ----------------------------------------- */
 
+  /* Quick n'a pas le même propriétaire en France, en Belgique et au Maroc. */
+  function proprioDe(c, iso) {
+    return (c.proprioPays && c.proprioPays[iso]) || c.proprio;
+  }
+
   /* « 🇦🇪 DIAFA (majoritaire), 🇦🇪 International Holding Company » : du plus
      proche au plus lointain. Un nombre en troisième position est une part. */
-  function proprietaires(c) {
-    return c.proprio.map(function (p) {
+  function proprietaires(c, iso) {
+    return proprioDe(c, iso).map(function (p) {
       var part = !p[2] ? "" : p[2].toLocaleString(langue) + (langue === "fr" ? "\u00a0% " : "% ");
       return echapper(part) + drapeau(p[0]) + echapper(traduit(p[1]));
     }).join(", ");
@@ -558,7 +563,7 @@
           echapper(traduit(r.v) + ", " + nomDuPays(r.iso)) + '</div></div>' +
       '</div>' +
       ligneDeBulle("restos_chaine", drapeau(c.d) + echapper(c.n) +
-        ' <span class="bulle-hotel__groupe">(' + proprietaires(c) + ')</span>') +
+        ' <span class="bulle-hotel__groupe">(' + proprietaires(c, r.iso) + ')</span>') +
       ligneDeBulle("restos_cuisine", echapper(t("restos_cuisine_" + c.cuisine))) +
       (r.adresse ? ligneDeBulle("restos_adresse", '<span dir="auto">' + echapper(r.adresse) + '</span>') : "") +
       (r.tel ? ligneDeBulle("restos_tel", '<a href="tel:' + echapper(r.tel.replace(/\s/g, "")) + '">' +
@@ -860,7 +865,7 @@
 
   function ecrireMots(r) {
     var c = chaineDe(r), p = paysParIso[r.iso] || {};
-    return sansAccents([r.n, c.n, (c.surnoms || []).join(" "), c.proprio.map(function (x) { return traduit(x[1]); }).join(" "),
+    return sansAccents([r.n, c.n, (c.surnoms || []).join(" "), proprioDe(c, r.iso).map(function (x) { return traduit(x[1]); }).join(" "),
       t("restos_cuisine_" + c.cuisine), traduit(r.v), r.v.en, r.rue || r.adresse,
       nomDuPays(r.iso), p.en, TERRITOIRES.noms(r.terr)].join(" "));
   }

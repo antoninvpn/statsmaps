@@ -38,12 +38,15 @@ CAS PARTICULIER : McDONALD'S (39 000 restaurants), STARBUCKS (40 000) ET KFC (21
 « couleur » : la chaîne a beaucoup de restaurants, elle est en points de cette
 couleur vue de loin, et en logos de près.
 
+« proprioPays » : le propriétaire dans certains pays, s'il change d'un pays à l'autre.
+
 « logoPlein » : sur la carte, les logos sont peints en noir ; celui-ci n'a pas de
 vide entre ses lettres, on y découpe ses couleurs claires.
 
 SOURCES DE KFC : voir scripts/build_kfc.py (logo de 2026 : Wikimedia Commons).
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
 SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
+SOURCES DE QUICK : voir scripts/build_quick.py (logo : quick.be).
 SOURCES DE SUPERMAC'S : voir scripts/build_supermacs.py (logo : Wikimedia Commons).
 SOURCES D'EDDIE ROCKET'S : voir scripts/build_eddie_rockets.py (logo : site officiel).
 SOURCES DE TEXAS ROADHOUSE : voir scripts/build_texas_roadhouse.py (logo : Wikipédia).
@@ -111,6 +114,16 @@ CHAINES = [
      "proprio": [["🇫🇷", "Buffalo Grill Holdings"], ["🇬🇧", "TDR Capital"]],
      "couleur": "#8E1B3A",
      "fichier": "restauration-buffalo-grill.json"},
+    # Restaurants : scripts/build_quick.py. Chaîne née en Belgique, trois
+    # entreprises selon le pays : H.I.G. Capital depuis 2021 en France, QSRP en
+    # Belgique et au Luxembourg (fonds Kharis Capital), Ténor Restauration au Maroc.
+    {"id": "quick", "n": "Quick", "d": "🇧🇪", "cuisine": "burgers",
+     "surnoms": ["Quick Burger", "Quick Restaurant", "Giant"],
+     "proprio": [["🇺🇸", "H.I.G. Capital"]],
+     "proprioPays": {"BEL": [["🇧🇪", "QSRP"]], "LUX": [["🇧🇪", "QSRP"]],
+                     "MAR": [["🇲🇦", "Ténor Restauration"]]},
+     "couleur": "#C8102E", "sansReservation": True, "logoPlein": True,
+     "fichier": "restauration-quick.json"},
     # Restaurants : scripts/build_supermacs.py. Entreprise familiale (Supermac's
     # Ireland Ltd), toujours au couple fondateur.
     {"id": "supermacs", "n": "Supermac’s", "d": "🇮🇪", "cuisine": "burgers",
