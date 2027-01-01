@@ -44,6 +44,8 @@ couleur vue de loin, et en logos de près.
 vide entre ses lettres, on y découpe ses couleurs claires.
 
 SOURCES DE KFC : voir scripts/build_kfc.py (logo de 2026 : Wikimedia Commons).
+SOURCES DE BURGER KING ET HUNGRY JACK'S : voir scripts/build_burger_king.py (logos :
+  Wikimedia Commons, sans le fond crème, et Wikipédia).
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
 SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
 SOURCES DE QUICK : voir scripts/build_quick.py (logo : quick.be).
@@ -96,6 +98,22 @@ CHAINES = [
      "surnoms": ["Kentucky Fried Chicken", "PFK", "Poulet Frit Kentucky", "Kentucky"],
      "proprio": [["🇺🇸", "Yum! Brands"]],
      "points": "kfc", "couleur": "#F5002D", "sansReservation": True},
+    # Restaurants : scripts/build_burger_king.py. Restaurant Brands International
+    # est cotée en bourse (siège à Toronto), sans actionnaire majoritaire (3G Capital
+    # est le premier). En Chine, CPE détient environ 83 % depuis 2026 ; en Russie, Burger Rus.
+    {"id": "burgerking", "n": "Burger King", "d": "🇺🇸", "cuisine": "burgers",
+     "surnoms": ["BK", "BurgerKing", "Burgerking", "Whopper"],
+     "proprio": [["🇨🇦", "Restaurant Brands International"]],
+     "proprioPays": {"CHN": [["🇨🇳", {"fr": "CPE (83 %)", "en": "CPE (83%)"}],
+                             ["🇨🇦", {"fr": "Restaurant Brands International (17 %)",
+                                      "en": "Restaurant Brands International (17%)"}]],
+                     "RUS": [["🇷🇺", "Burger Rus"]]},
+     "points": "burgerking", "couleur": "#FF8732", "sansReservation": True},
+    # Le nom de Burger King en Australie. Competitive Foods Australia, à Jack Cowin.
+    {"id": "hungryjacks", "n": "Hungry Jack’s", "d": "🇦🇺", "cuisine": "burgers",
+     "surnoms": ["Hungry Jacks", "Burger King Australie", "Burger King Australia"],
+     "proprio": [["🇦🇺", "Competitive Foods Australia"]],
+     "points": "hungryjacks", "couleur": "#D8232A", "sansReservation": True, "logoPlein": True},
     # Cafés : scripts/build_starbucks.py. Cotée en bourse, sans actionnaire majoritaire.
     {"id": "starbucks", "n": "Starbucks", "d": "🇺🇸", "cuisine": "cafe",
      "surnoms": ["Starbuck", "Starbucks Coffee", "Starbucks Reserve"],
