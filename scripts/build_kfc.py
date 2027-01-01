@@ -80,14 +80,14 @@ ATTENDU = {
     "MDG": 3, "MWI": 3, "MUS": 22, "MAR": 39, "MOZ": 12, "NAM": 22, "NGA": 24, "REU": 5, "RWA": 1, "SEN": 3,
     "SDN": 8, "TZA": 9, "TUN": 11, "UGA": 23, "ZMB": 7, "ZWE": 10, "AZE": 31, "BHR": 24, "BGD": 47, "BRN": 17,
     "CHN": 12600, "KHM": 13, "IRQ": 20, "ISR": 19, "JOR": 27, "KAZ": 70, "KWT": 66, "KGZ": 20,
-    "LBN": 23, "MAC": 5, "MDV": 1, "MNG": 12, "MMR": 36, "NPL": 32, "OMN": 36, "PAK": 152, "PSX": 15, "QAT": 39,
+    "LBN": 23, "MAC": 5, "MDV": 1, "MNG": 12, "MMR": 36, "NPL": 32, "OMN": 36, "PAK": 152, "WBG": 15, "QAT": 39,
     "SAU": 220, "KOR": 190, "LKA": 62, "TWN": 153, "TJK": 9, "ARE": 151, "UZB": 27, "VNM": 136, "YEM": 1,
     "ATG": 3, "ARG": 45, "ABW": 4, "BHS": 13, "BRB": 12, "BOL": 3, "BRA": 60, "CYM": 3, "CHL": 97, "COL": 79,
     "CRI": 43, "CUW": 7, "DMA": 1, "DOM": 27, "ECU": 180, "SLV": 7, "GUF": 4, "GRD": 4, "GLP": 5, "GTM": 7,
     "GUY": 5, "HND": 15, "JAM": 42, "MTQ": 1, "NIC": 4, "PAN": 44, "PRY": 3, "PER": 140, "KNA": 1, "LCA": 4,
     "SXM": 4, "VCT": 2, "SUR": 6, "TTO": 60, "VIR": 5, "URY": 7, "VEN": 25, "ALB": 11, "ARM": 14, "BLR": 91,
     "BEL": 21, "BIH": 6, "BGR": 40, "CYP": 26, "DNK": 1, "EST": 10, "FIN": 8, "GEO": 20, "ISL": 8, "IRL": 35,
-    "KOS": 13, "LVA": 9, "LTU": 12, "LUX": 2, "MLT": 4, "MDA": 4, "MNE": 1, "MKD": 8, "NOR": 1, "PRT": 82,
+    "UVK": 13, "LVA": 9, "LTU": 12, "LUX": 2, "MLT": 4, "MDA": 4, "MNE": 1, "MKD": 8, "NOR": 1, "PRT": 82,
     "ROU": 112, "SVK": 17, "SVN": 5, "SWE": 25, "CHE": 17, "TUR": 36, "BMU": 1, "MEX": 393,
     "GUM": 8, "MNP": 1}
 # La page à ouvrir quand un restaurant n'a pas la sienne.

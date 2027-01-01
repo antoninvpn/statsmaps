@@ -85,7 +85,7 @@ ATTENDU = {
     "DJI": 2, "DOM": 35, "ECU": 29, "EGY": 44, "SLV": 49, "EST": 8, "ETH": 2, "FJI": 7, "FIN": 73, "FRA": 617,
     "PYF": 1, "GUF": 1, "GEO": 5, "DEU": 757, "GHA": 8, "GIB": 1, "GRC": 6, "GLP": 4, "GUM": 4, "GTM": 60,
     "GUY": 6, "HND": 45, "HKG": 1, "HUN": 63, "IND": 577, "IDN": 138, "IRQ": 16, "IRL": 50, "ISR": 18, "ITA": 315,
-    "CIV": 9, "JAM": 32, "JPN": 337, "KAZ": 58, "KEN": 5, "KOS": 16, "KWT": 97, "LVA": 6, "LBN": 18, "LTU": 6,
+    "CIV": 9, "JAM": 32, "JPN": 337, "KAZ": 58, "KEN": 5, "UVK": 16, "KWT": 97, "LVA": 6, "LBN": 18, "LTU": 6,
     "LUX": 13, "MKD": 9, "MYS": 201, "MDV": 2, "MLT": 8, "MTQ": 3, "MUS": 7, "MEX": 467, "MNG": 17, "MNE": 6,
     "MAR": 41, "NLD": 68, "NCL": 3, "NZL": 79, "NIC": 4, "NGA": 25, "NOR": 113, "OMN": 10, "PAN": 31, "PRY": 43,
     "PER": 37, "PHL": 132, "POL": 78, "PRT": 214, "PRI": 160, "QAT": 23, "REU": 17, "ROU": 47, "KNA": 1,

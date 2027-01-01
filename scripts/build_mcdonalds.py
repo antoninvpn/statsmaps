@@ -246,7 +246,8 @@ class Pays:
             if a == "FRA" and p["ISO_A3"] in ("GUF", "MTQ", "GLP", "REU", "MYT"):
                 a = p["ISO_A3"]
             # Droit international : Chypre et le Sahara… comme sur le reste du site.
-            a = {"CYN": "CYP", "CNM": "CYP", "ESB": "CYP", "WSB": "CYP", "USG": "CUB"}.get(a, a)
+            a = {"CYN": "CYP", "CNM": "CYP", "ESB": "CYP", "WSB": "CYP", "USG": "CUB",
+                 "PSX": "WBG", "KOS": "UVK"}.get(a, a)   # Palestine, Kosovo : les codes du site (data/pays.json)
             self.noms[p["NAME_EN"]] = a
             self.noms.setdefault(p["ADMIN"], a)
             if len(p.get("ISO_A2") or "") == 2 and p["ISO_A2"] != "-9":
