@@ -4168,6 +4168,38 @@ MARQUES = [
      "lat": 48.868962, "lon": 2.328356,
      "url": {"fr": "https://www.balmainbeauty.eu/fr", "en": "https://www.balmainbeauty.com/"}},
 
+    # Cofondée par Nikki DeRoest et Cerre Francis ; investisseurs minoritaires (Sonoma Brands…).
+    {"id": "cielecosmetics", "n": "Ciele Cosmetics", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "USA", "v": {"fr": "Vernon, près de Los Angeles", "en": "Vernon, near Los Angeles"},
+     "adresse": "4455 Fruitland Avenue",
+     "lat": 33.996238, "lon": -118.198473,
+     "url": {"fr": "https://cielecosmetics.com/", "en": "https://cielecosmetics.com/"}},
+
+    # Société Global Uprising PBC, non cotée ; investisseurs (Bain Capital…) sans majorité connue.
+    {"id": "cotopaxi", "n": "Cotopaxi", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "USA", "v": {"fr": "Salt Lake City", "en": "Salt Lake City"},
+     "adresse": "74 South Main Street",
+     "lat": 40.767477, "lon": -111.891412,
+     "url": {"fr": "https://www.cotopaxi.com/", "en": "https://www.cotopaxi.com/"}},
+
+    # GDA Luma majoritaire depuis la sortie de faillite (avril 2026). Adresse du site officiel.
+    {"id": "patmcgrathlabs", "n": "Pat McGrath Labs", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "GDA Luma", {"fr": "majorité", "en": "majority"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "126 Fifth Avenue",
+     "lat": 40.738503, "lon": -73.992209,
+     "url": {"fr": "https://www.patmcgrath.com/", "en": "https://www.patmcgrath.com/"}},
+
+    # Société Richard-Pontvert, 100 % à la famille Richard depuis 2004.
+    {"id": "paraboot", "n": "Paraboot", "cat": "premium", "d": "🇫🇷",
+     "proprio": [["🇫🇷", {"fr": "famille Richard", "en": "Richard family"}]],
+     "iso": "FRA", "v": {"fr": "Saint-Jean-de-Moirans, près de Grenoble", "en": "Saint-Jean-de-Moirans, near Grenoble"},
+     "adresse": "65 rue des Tuiliers",
+     "lat": 45.320996, "lon": 5.599576,
+     "url": {"fr": "https://www.paraboot.com/", "en": "https://www.paraboot.com/en/"}},
+
 ]
 
 
