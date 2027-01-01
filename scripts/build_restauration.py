@@ -40,6 +40,7 @@ couleur vue de loin, et en logos de près.
 
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
 SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
+SOURCES DE SUPERMAC'S : voir scripts/build_supermacs.py (logo : Wikimedia Commons).
 
 SOURCES DE THE IVY (relevé du 26/12/2026)
   Liste, adresses, téléphones et horaires : ivycollection.com, page par page.
@@ -97,6 +98,13 @@ CHAINES = [
      "proprio": [["🇫🇷", "Buffalo Grill Holdings"], ["🇬🇧", "TDR Capital"]],
      "couleur": "#8E1B3A",
      "fichier": "restauration-buffalo-grill.json"},
+    # Restaurants : scripts/build_supermacs.py. Entreprise familiale (Supermac's
+    # Ireland Ltd), toujours au couple fondateur.
+    {"id": "supermacs", "n": "Supermac’s", "d": "🇮🇪", "cuisine": "burgers",
+     "surnoms": ["Supermacs", "Super Mac", "SuperMac’s"],
+     "proprio": [["🇮🇪", {"fr": "Pat et Una McDonagh", "en": "Pat and Una McDonagh"}]],
+     "couleur": "#C4161C", "sansReservation": True,
+     "fichier": "restauration-supermacs.json"},
 ]
 
 
