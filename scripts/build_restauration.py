@@ -88,11 +88,11 @@ CHAINES = [
      "points": "mcdonalds", "couleur": "#FFC20E", "sansReservation": True},
     # Restaurants : scripts/build_kfc.py. Yum! Brands est cotée en bourse, sans
     # actionnaire majoritaire ; en Chine, c'est Yum China, une autre entreprise.
-    # Violet : le rouge est déjà pris par In-N-Out et Supermac's.
+    # Rouge : demandé par Antonin (01/01/2027), même si In-N-Out et Supermac's le sont aussi.
     {"id": "kfc", "n": "KFC", "d": "🇺🇸", "cuisine": "poulet",
      "surnoms": ["Kentucky Fried Chicken", "PFK", "Poulet Frit Kentucky", "Kentucky"],
      "proprio": [["🇺🇸", "Yum! Brands"]],
-     "points": "kfc", "couleur": "#7C4DFF", "sansReservation": True},
+     "points": "kfc", "couleur": "#F5002D", "sansReservation": True},
     # Cafés : scripts/build_starbucks.py. Cotée en bourse, sans actionnaire majoritaire.
     {"id": "starbucks", "n": "Starbucks", "d": "🇺🇸", "cuisine": "cafe",
      "surnoms": ["Starbuck", "Starbucks Coffee", "Starbucks Reserve"],
