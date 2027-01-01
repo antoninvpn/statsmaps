@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-31",
+"maj": "2027-01-01",
 "pays": {
 "AFG": {
 "couleur": "vert",
@@ -438,30 +438,6 @@
 "fr": "Premier ministre"
 }
 },
-"BIH": {
-"couleur": "bleu",
-"depuis": "2026-07-01",
-"en": "Louis Crishock",
-"fr": "Louis Crishock",
-"g": "h",
-"ne": "1971-02-08",
-"photo": {
-"auteur": "United States Department of State",
-"licence": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Consul_General_Louis_John_Crishock,_official_portrait_(cropped).jpg",
-"visage": [
-0.49,
-0.387,
-0.461,
-0.364
-]
-},
-"q": "Q129024018",
-"titre": {
-"en": "Acting High Representative",
-"fr": "Haut représentant par intérim"
-}
-},
 "BLR": {
 "couleur": "bleu",
 "depuis": "1994-07-20",
@@ -704,23 +680,17 @@
 },
 "CHE": {
 "couleur": "vert",
-"depuis": "2016-01-01",
-"en": "Guy Parmelin",
-"fr": "Guy Parmelin",
+"depuis": "2017-11-01",
+"en": "Ignazio Cassis",
+"fr": "Ignazio Cassis",
 "g": "h",
-"ne": "1959-11-09",
+"ne": "1961-04-13",
 "photo": {
 "auteur": "Schweizerische Bundeskanzlei",
 "licence": "Attribution",
-"page": "https://commons.wikimedia.org/wiki/File:Guy_Parmelin_(2026)_(cropped).jpg",
-"visage": [
-0.502,
-0.374,
-0.467,
-0.35
-]
+"page": "https://commons.wikimedia.org/wiki/File:Ignazio_Cassis_(2026)_(cropped).jpg"
 },
-"q": "Q121160",
+"q": "Q117254",
 "titre": {
 "en": "President",
 "fr": "Président"
