@@ -131,6 +131,16 @@ ISO_WIKI = {
 # Choix de villes d'Antonin, valables dans les deux langues.
 TOPONYMES = {"Kiev": "Kyiv", "Odessa": "Odesa", "Bombay": "Mumbai", "Madras": "Chennai",
              "Calcutta": "Kolkata", "Cochin": "Kochi", "Pusan": "Busan", "Canton": "Guangzhou"}
+# Seulement dans leur pays : Odessa (Texas), Canton (Ohio) ou Madras (Oregon) gardent leur nom.
+PAYS_TOPONYMES = {"Kyiv": "UKR", "Odesa": "UKR", "Mumbai": "IND", "Chennai": "IND", "Kolkata": "IND",
+                  "Kochi": "IND", "Busan": "KOR", "Guangzhou": "CHN"}
+
+
+def toponyme(ville, iso):
+    choisi = TOPONYMES.get(ville)
+    return choisi if choisi and PAYS_TOPONYMES[choisi] == iso else ville
+
+
 # Restaurants au bord d'une frontière, que Natural Earth (trop grossier) met du
 # mauvais côté. Antonin a signalé celui de Saint-Martin (26/12/2026) ; les 187
 # restaurants à moins de 2 km d'une frontière ont alors été contrôlés un par un
@@ -783,8 +793,8 @@ class Villes:
             v = "".join(c for c in unicodedata.normalize("NFD", v) if not unicodedata.combining(c))
         if r["iso"] in PAYS_DEUX_LANGUES and v in DEUX_LANGUES:
             return DEUX_LANGUES[v]
-        v = TOPONYMES.get(v, v)
-        fr = TOPONYMES.get(ville_fr(v, r["iso"]), ville_fr(v, r["iso"]))
+        v = toponyme(v, r["iso"])
+        fr = toponyme(ville_fr(v, r["iso"]), r["iso"])
         return (fr, v)
 
 

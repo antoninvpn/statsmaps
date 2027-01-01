@@ -10,6 +10,9 @@ Même principe que build_starbucks.py ; les outils viennent de build_mcdonalds.p
 SOURCES
   - All The Places (licence CC0), relevé du 26/12/2026 des sites officiels de KFC
     de 26 pays (ROBOTS) ; France, Nouvelle-Zélande, Indonésie : voir ANCIENS : adresse, téléphone, horaires, page ;
+  - Ukraine : restauration-kfc-ukraine.json, les 76 restaurants affichés le
+    01/01/2027 par https://order.kfc.ua/kfcukraine/store-locator (lien donné par
+    Antonin), relevés à la main dans le navigateur ;
   - OpenStreetMap (ODbL) : les autres pays, et de quoi compléter les fiches ;
   - Overture Maps (base libre, relevé du 16/12/2026), lu une fois pour les pays
     sans relevé officiel : restauration-kfc-overture.json. Un KFC d'Overture
@@ -85,7 +88,7 @@ ATTENDU = {
     "SXM": 4, "VCT": 2, "SUR": 6, "TTO": 60, "VIR": 5, "URY": 7, "VEN": 25, "ALB": 11, "ARM": 14, "BLR": 91,
     "BEL": 21, "BIH": 6, "BGR": 40, "CYP": 26, "DNK": 1, "EST": 10, "FIN": 8, "GEO": 20, "ISL": 8, "IRL": 35,
     "KOS": 13, "LVA": 9, "LTU": 12, "LUX": 2, "MLT": 4, "MDA": 4, "MNE": 1, "MKD": 8, "NOR": 1, "PRT": 82,
-    "ROU": 112, "SVK": 17, "SVN": 5, "SWE": 25, "CHE": 17, "TUR": 36, "UKR": 72, "BMU": 1, "MEX": 393,
+    "ROU": 112, "SVK": 17, "SVN": 5, "SWE": 25, "CHE": 17, "TUR": 36, "BMU": 1, "MEX": 393,
     "GUM": 8, "MNP": 1}
 # La page à ouvrir quand un restaurant n'a pas la sienne.
 SITES = {"CAN": "https://www.kfc.ca/", "HKG": "https://www.kfchk.com/", "ITA": "https://www.kfc.it/ristoranti",
@@ -211,6 +214,12 @@ def overture(pays):
     return par_pays
 
 
+def ukraine():
+    with open(os.path.join(ICI, "restauration-kfc-ukraine.json"), encoding="utf-8") as f:
+        return [m.officiel("UKR", tuple(r["p"]), r["n"], r["adresse"], r["tel"], r["h"], r["url"], r["ville"])
+                for r in json.load(f)]
+
+
 def reunir(iso, a, o, v):
     if a:
         maries, seuls, autres = m.marier(a, o)
@@ -234,6 +243,7 @@ def main():
     telecharger()
     pays = m.Pays()
     a, o, v = officiels(pays), osm(pays), overture(pays)
+    a["UKR"] = ukraine()
     villes = m.Villes(pays)
     dossier = os.path.join(m.SORTIE, "kfc")
     shutil.rmtree(dossier, ignore_errors=True)
