@@ -109,11 +109,11 @@ CHAINES = [
                                       "en": "Restaurant Brands International (17%)"}]],
                      "RUS": [["🇷🇺", "Burger Rus"]]},
      "points": "burgerking", "couleur": "#FF8732", "sansReservation": True},
-    # Le nom de Burger King en Australie. Competitive Foods Australia, à Jack Cowin.
+    # Le nom de Burger King en Australie, de la même couleur (demande d'Antonin, 01/01/2027). Competitive Foods Australia, à Jack Cowin.
     {"id": "hungryjacks", "n": "Hungry Jack’s", "d": "🇦🇺", "cuisine": "burgers",
      "surnoms": ["Hungry Jacks", "Burger King Australie", "Burger King Australia"],
      "proprio": [["🇦🇺", "Competitive Foods Australia"]],
-     "points": "hungryjacks", "couleur": "#D8232A", "sansReservation": True, "logoPlein": True},
+     "points": "hungryjacks", "couleur": "#FF8732", "sansReservation": True, "logoPlein": True},
     # Cafés : scripts/build_starbucks.py. Cotée en bourse, sans actionnaire majoritaire.
     {"id": "starbucks", "n": "Starbucks", "d": "🇺🇸", "cuisine": "cafe",
      "surnoms": ["Starbuck", "Starbucks Coffee", "Starbucks Reserve"],
