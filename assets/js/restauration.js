@@ -683,7 +683,7 @@
 
   /* Les chaînes sont rangées par pays, dans l'ordre voulu par Antonin (le même
      que sur la carte des marques, voir ORDRE_PAYS dans marques.js), puis par nom. */
-  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇬🇧", "🇮🇪", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇳🇱", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇵🇹", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇦🇺", "🇧🇷"];
+  var ORDRE_PAYS = ["🇨🇦", "🇺🇸", "🇮🇪", "🇬🇧", "🇮🇸", "🇳🇴", "🇸🇪", "🇫🇮", "🇩🇰", "🇩🇪", "🇳🇱", "🇧🇪", "🇨🇭", "🇫🇷", "🇪🇸", "🇵🇹", "🇮🇹", "🇲🇹", "🇺🇦", "🇮🇱", "🇦🇪", "🇮🇳", "🇨🇳", "🇰🇷", "🇯🇵", "🇹🇭", "🇸🇬", "🇦🇺", "🇧🇷"];
   function ordreDesChaines() {
     function rang(c) {
       var i = ORDRE_PAYS.indexOf(c.d.slice(0, 4));
