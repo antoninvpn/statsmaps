@@ -4200,6 +4200,38 @@ MARQUES = [
      "lat": 45.320996, "lon": 5.599576,
      "url": {"fr": "https://www.paraboot.com/", "en": "https://www.paraboot.com/en/"}},
 
+    # LVMH depuis 1999 ; vente à l'étude en 2026, aucun acheteur annoncé.
+    {"id": "makeupforever", "n": "Make Up For Ever", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "LVMH"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "5 rue La Boétie",
+     "lat": 48.874299, "lon": 2.318649,
+     "url": {"fr": "https://www.makeupforever.com/fr/fr/", "en": "https://www.makeupforever.com/us/en"}},
+
+    # Adresse d'annuaires (PitchBook…), non publiée par la marque.
+    {"id": "eltamd", "n": "EltaMD", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Colgate-Palmolive"]],
+     "iso": "USA", "v": {"fr": "Scottsdale, près de Phoenix", "en": "Scottsdale, near Phoenix"},
+     "adresse": "4110 North Scottsdale Road",
+     "lat": 33.495867, "lon": -111.926583,
+     "url": {"fr": "https://eltamd.com/", "en": "https://eltamd.com/"}},
+
+    # Project Reef LLC, fondée par Matt Roomet ; répartition du capital non publiée.
+    {"id": "projectreef", "n": "Project Reef", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "USA", "v": {"fr": "Kihei, sur l'île de Maui (Hawaï)", "en": "Kihei, on the island of Maui (Hawaii)"},
+     "adresse": "1215 South Kihei Road",
+     "lat": 20.751808, "lon": -156.456123,
+     "url": {"fr": "https://projectreef.com/", "en": "https://projectreef.com/"}},
+
+    # Rachetée à Manzanita Capital fin 2021. Adresse du site officiel.
+    {"id": "kevynaucoin", "n": "Kevyn Aucoin", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇨🇳", "Harmay"]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "330 Broadway",
+     "lat": 40.716464, "lon": -74.004246,
+     "url": {"fr": "https://kevynaucoinbeauty.com/", "en": "https://kevynaucoinbeauty.com/"}},
+
 ]
 
 
