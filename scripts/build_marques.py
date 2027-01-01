@@ -4232,6 +4232,46 @@ MARQUES = [
      "lat": 40.716464, "lon": -74.004246,
      "url": {"fr": "https://kevynaucoinbeauty.com/", "en": "https://kevynaucoinbeauty.com/"}},
 
+    # Famille Temple. Tissage et atelier à Donegal (ville).
+    {"id": "magee", "n": "Magee", "cat": "premium", "d": "🇮🇪",
+     "proprio": [["🇮🇪", {"fr": "famille Temple", "en": "Temple family"}]],
+     "iso": "IRL", "v": {"fr": "Donegal", "en": "Donegal"},
+     "adresse": "New Row",
+     "lat": 54.65525, "lon": -8.106994,
+     "url": {"fr": "https://www.magee1866.com/", "en": "https://www.magee1866.com/"}},
+
+    # Joe Queenan, directeur, majoritaire (une seule source, non officielle).
+    {"id": "foxford", "n": "Foxford", "cat": "premium", "d": "🇮🇪",
+     "proprio": [["🇮🇪", "Joe Queenan", {"fr": "majorité", "en": "majority"}]],
+     "iso": "IRL", "v": {"fr": "Foxford, dans le comté de Mayo", "en": "Foxford, County Mayo"},
+     "adresse": "Foxford Woollen Mills, Green Road",
+     "lat": 53.982542, "lon": -9.113996,
+     "url": {"fr": "https://www.foxford.com/", "en": "https://www.foxford.com/"}},
+
+    # Société Valusis L.L.C-FZ ; actionnaires non publiés.
+    {"id": "valusis", "n": "Valusis", "cat": "montres", "d": "🇦🇪",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "ARE", "v": {"fr": "Dubaï", "en": "Dubai"},
+     "adresse": "Meydan Grandstand, Meydan Road",
+     "lat": 25.157635, "lon": 55.303194,
+     "url": {"fr": "https://valusis.com/", "en": "https://valusis.com/"}},
+
+    # Maison indépendante et familiale, fondée par Jacob Arabo.
+    {"id": "jacobandco", "n": "Jacob & Co", "cat": "montres", "d": "🇺🇸",
+     "proprio": [["🇺🇸", {"fr": "famille Arabo", "en": "Arabo family"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "48 East 57th Street",
+     "lat": 40.761605, "lon": -73.971606,
+     "url": {"fr": "https://jacobandco.com/", "en": "https://jacobandco.com/"}},
+
+    # Adresse du salon de Kyiv, seule adresse publiée ; propriétaire non publié.
+    {"id": "rovero", "n": "Rovero", "cat": "premium", "d": "🇺🇦",
+     "proprio": [["", {"fr": "non communiqué", "en": "not disclosed"}]],
+     "iso": "UKR", "v": {"fr": "Kyiv", "en": "Kyiv"},
+     "adresse": "41b rue Boïtchouk",
+     "lat": 50.406113, "lon": 30.552842,
+     "url": {"fr": "https://rovero.store/en", "en": "https://rovero.store/en"}},
+
 ]
 
 
