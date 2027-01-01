@@ -983,6 +983,8 @@
       charger("data/restauration/restaurants.json").then(function (d) {
         chaines = d.chaines;
         restaurants = d.restaurants;
+        /* Porto Rico avec les États-Unis, etc. (les grandes chaînes : ajouterGrandeChaine). */
+        restaurants.forEach(function (r) { TERRITOIRES.ranger(r, "iso", r.lon, r.lat); });
         chaines.forEach(function (c) { chaineParId[c.id] = c; });
         return Promise.all(chaines.map(chargerLogo).concat(
           chaines.filter(function (c) { return c.points; }).map(function (c) {

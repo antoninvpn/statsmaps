@@ -44,6 +44,7 @@ vide entre ses lettres, on y découpe ses couleurs claires.
 SOURCES D'IN-N-OUT BURGER : voir scripts/build_innout.py.
 SOURCES DE BUFFALO GRILL : voir scripts/build_buffalo_grill.py.
 SOURCES DE SUPERMAC'S : voir scripts/build_supermacs.py (logo : Wikimedia Commons).
+SOURCES D'EDDIE ROCKET'S : voir scripts/build_eddie_rockets.py (logo : site officiel).
 SOURCES DE TEXAS ROADHOUSE : voir scripts/build_texas_roadhouse.py (logo : Wikipédia).
 
 SOURCES DE THE IVY (relevé du 26/12/2026)
@@ -109,6 +110,14 @@ CHAINES = [
      "proprio": [["🇮🇪", {"fr": "Pat et Una McDonagh", "en": "Pat and Una McDonagh"}]],
      "couleur": "#C4161C", "sansReservation": True,
      "fichier": "restauration-supermacs.json"},
+    # Restaurants : scripts/build_eddie_rockets.py. « Rocket's » en Allemagne et
+    # au Danemark. Niall Fortune : le fondateur (90 %, Irish Times, 2018 ; rien
+    # de plus récent trouvé, donc part non affichée).
+    {"id": "eddierockets", "n": "Eddie Rocket’s", "d": "🇮🇪", "cuisine": "burgers",
+     "surnoms": ["Eddie Rockets", "Rocket’s", "Rockets"],
+     "proprio": [["🇮🇪", "Rocket Restaurants Limited"], ["🇮🇪", "Niall Fortune"]],
+     "couleur": "#E0457B", "sansReservation": True, "logoPlein": True,
+     "fichier": "restauration-eddie-rockets.json"},
     # Restaurants : scripts/build_texas_roadhouse.py. Cotée en bourse. Pas de
     # réservation en ligne, seulement une liste d'attente.
     {"id": "texasroadhouse", "n": "Texas Roadhouse", "d": "🇺🇸", "cuisine": "grill",
