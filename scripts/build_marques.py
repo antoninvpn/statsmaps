@@ -4272,6 +4272,53 @@ MARQUES = [
      "lat": 50.406113, "lon": 30.552842,
      "url": {"fr": "https://rovero.store/en", "en": "https://rovero.store/en"}},
 
+    # Enowe majoritaire depuis octobre 2021.
+    {"id": "pequignet", "n": "Pequignet", "cat": "montres", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Enowe", {"fr": "majorité", "en": "majority"}]],
+     "iso": "FRA", "v": {"fr": "Morteau, près de Besançon", "en": "Morteau, near Besançon"},
+     "adresse": "1 rue du Bief",
+     "lat": 47.061079, "lon": 6.612698,
+     "url": {"fr": "https://pequignet.com/", "en": "https://pequignet.com/en"}},
+
+    # Siège historique et magasin principal ; le siège légal (Newenham House, Dublin 17) est celui d'Aramark.
+    {"id": "avoca", "n": "Avoca", "cat": "premium", "d": "🇮🇪",
+     "proprio": [["🇺🇸", "Aramark"]],
+     "iso": "IRL", "v": {"fr": "Kilmacanogue, près de Dublin", "en": "Kilmacanogue, near Dublin"},
+     "adresse": "Glencormick Road",
+     "lat": 53.173236, "lon": -6.142475,
+     "url": {"fr": "https://avoca.com/", "en": "https://avoca.com/"}},
+
+    # Florence Beauty, LLC ; Beach House Group minoritaire. Adresse du site officiel.
+    {"id": "florencebymills", "n": "Florence by Mills", "cat": "beaute", "d": "🇺🇸",
+     "proprio": [["🇬🇧", {"fr": "famille de Millie Bobby Brown", "en": "Millie Bobby Brown's family"}, {"fr": "majorité", "en": "majority"}]],
+     "iso": "USA", "v": {"fr": "El Segundo, près de Los Angeles", "en": "El Segundo, near Los Angeles"},
+     "adresse": "2210 East Maple Avenue",
+     "lat": 33.926776, "lon": -118.385285,
+     "url": {"fr": "https://www.florencebymills.com/", "en": "https://www.florencebymills.com/"}},
+
+    # Placée à la mairie du 20e exprès : l'adresse déclarée est peut-être un domicile.
+    {"id": "enchanteebykam", "n": "Enchantée by Kam", "cat": "beaute", "d": "🇫🇷",
+     "proprio": [["🇫🇷", "Kam Cosmetics"]],
+     "iso": "FRA", "v": {"fr": "Paris", "en": "Paris"},
+     "adresse": "20e arrondissement",
+     "lat": 48.865333, "lon": 2.399565,
+     "url": {"fr": "https://enchanteebykam.com/", "en": "https://enchanteebykam.com/en"}},
+
+    {"id": "filson", "n": "Filson", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Bedrock Manufacturing"]],
+     "iso": "USA", "v": {"fr": "Seattle", "en": "Seattle"},
+     "adresse": "1741 1st Avenue South",
+     "lat": 47.587016, "lon": -122.334458,
+     "url": {"fr": "https://www.filson.com/", "en": "https://www.filson.com/"}},
+
+    # Plus de 50 %, moins de 75 % (registre britannique).
+    {"id": "paulsmith", "n": "Paul Smith", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Paul Smith", {"fr": "majorité", "en": "majority"}]],
+     "iso": "GBR", "v": {"fr": "Nottingham", "en": "Nottingham"},
+     "adresse": "The Poplars, Lenton Lane",
+     "lat": 52.944204, "lon": -1.173414,
+     "url": {"fr": "https://www.paulsmith.com/uk", "en": "https://www.paulsmith.com/uk"}},
+
 ]
 
 
