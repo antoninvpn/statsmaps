@@ -2406,7 +2406,15 @@ body.page-3d .panneau { --panneau-flou: rgba(255, 255, 255, 0.84); }
 .vue--photo img { display: block; width: 100%; height: 84px; object-fit: cover; margin-bottom: 5px; }
 .vues { position: absolute; z-index: 8; bottom: 18px; inset-inline: 372px 14px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: none; }
 .vues .vue { pointer-events: auto; }
-.vues[hidden], .reglette[hidden] { display: none; }
+.vues[hidden], .reglette[hidden], .indice[hidden] { display: none; }
+.indice__doigt { display: none; }
+@media (pointer: coarse) { .indice__souris { display: none; } .indice__doigt { display: inline; } }
+/* Calais : le mode d'emploi de la visite à pied, jusqu'au premier pas */
+.indice {
+  position: absolute; z-index: 7; top: 66px; inset-inline: 372px 14px; margin: 0 auto; width: fit-content; max-width: 460px;
+  padding: 9px 16px; border-radius: 18px; text-align: center; font-size: 13.5px; line-height: 1.45; text-wrap: balance;
+  color: #ffffff; background: rgba(12, 22, 36, 0.72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); pointer-events: none;
+}
 #calque { position: absolute; z-index: 5; pointer-events: none; filter: contrast(1.02); }
 .reglette {
   position: absolute; z-index: 9; bottom: 14px; inset-inline: 372px 14px; margin: 0 auto; max-width: 560px;
@@ -2421,5 +2429,6 @@ body.page-3d .panneau { --panneau-flou: rgba(255, 255, 255, 0.84); }
   .vues { inset-inline: 0; bottom: max(14px, env(safe-area-inset-bottom)); flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 0 12px; pointer-events: auto; scrollbar-width: none; }
   .vues::-webkit-scrollbar { display: none; }
   .vue { flex-shrink: 0; }
+  .indice { inset-inline: 14px; }
   .reglette { inset-inline: 12px; bottom: max(12px, env(safe-area-inset-bottom)); }
 }

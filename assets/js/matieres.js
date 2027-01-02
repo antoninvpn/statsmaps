@@ -150,12 +150,52 @@
       teinte("cr1", "crepi", "#e9dfc6"); teinte("cr2", "crepi", "#e3c99b"); teinte("cr3", "crepi", "#f3ecdc"); teinte("cr4", "crepi", "#c9c0ae"); teinte("cr5", "crepi", "#b5a98f"); teinte("cr6", "crepi", "#dcc3a8");
       teinte("briqueJ", "brique", "#e8d2a6"); teinte("mitre", "crepi", "#a5573a"); m.cour = uni("#a79c86", { roughness: 1 });
       teinte("nef", "blonde", "#f3ecdc"); teinte("clocher", "blonde", "#e9cba0"); teinte("courgain", "blonde", "#d6cbb8"); teinte("rempart", "blonde", "#cfc6b0"); teinte("phareJ", "blonde", "#f7dfae"); teinte("quai", "taille", "#8f897c"); teinte("phareB", "crepi", "#f7f2e6"); teinte("ballast", "crepi", "#7d776c"); teinte("tuileR", "panneF", "#ff9a7c");
+      /* la pierre claire et fine de la Poste : des joints à peine visibles */
+      var pf = toile(), i; graine = 99; pf.fillStyle = "#ddd3bd"; pf.fillRect(0, 0, N, N); for (i = 0; i < 40; i++) { pf.fillStyle = hsl(40, entre(20, 30), entre(77, 83)); pf.fillRect((i % 5) * 103 + (Math.floor(i / 5) % 2) * 51 - 51, Math.floor(i / 5) * 64, 102, 63); } grain(pf, .07, 12000);
+      m.pierreP = new T.MeshStandardMaterial({ map: texture(pf, true, 4.5, aniso), roughness: .9, side: D }); m.pierreM = m.crepi.clone(); m.pierreM.color.set("#dccfb2"); m.pierreP.color.set("#dcd0b6"); m.joint = uni("#9a9079", { roughness: 1 });
       m.solV = uni("#8f8a72", { roughness: 1 }); m.eau = uni("#43564f", { roughness: .12, metalness: .25 }); m.lanterneF = uni("#b89a4a", { roughness: .4, metalness: .6 });
       m.panneF.color.set("#e0d4cc"); m.panne = m.panneF; m.ardoise = m.ardoiseF; m.pave = m.paveF;
       m.cadre = uni("#e9e4d6"); m.rail = uni("#55524c", { roughness: .35, metalness: .7 }); m.cuivre = uni("#6f9c83", { roughness: .7 }); m.voitureN = uni("#1b1c1f", { roughness: .25 });
       m.boisV = uni("#2c4636"); m.boisN = uni("#2b2622"); m.boisR = uni("#6b2a20"); m.boisB = uni("#2d4258"); m.voletV = uni("#5a7361"); m.voletG = uni("#8d9896"); m.porteV = m.noir;
       m.storeE = uni("#e6dcc2"); m.storeR = uni("#9c4433"); m.tramB = uni("#ece3c8", { roughness: .45 }); m.tramT = uni("#8b8778"); m.kiosque = uni("#dfe3dc"); m.kiosqueT = uni("#8d9591", { roughness: .6, metalness: .2 });
       m.vitrine = new T.MeshStandardMaterial({ color: "#4a4a44", roughness: .12, metalness: .35, side: D, emissive: "#ffbf6a", emissiveIntensity: 0 });
+      /* --- Ce que demandent les façades détaillées ------------------------- */
+      function ctx(l, ht) { var c = document.createElement("canvas"); c.width = l; c.height = ht; return c.getContext("2d"); }
+      /* une fenêtre à deux vantaux et quatre rangées de carreaux, avec rideaux */
+      function croisee(allumee, seulementLumiere) {
+        var g = ctx(256, 512), i, k; g.drawImage(vitre(allumee).canvas, 0, 0, 256, 512);
+        if (!allumee) { var d = g.createLinearGradient(0, 0, 256, 512); d.addColorStop(0, "rgba(190,210,225,.28)"); d.addColorStop(.45, "rgba(190,210,225,.04)"); d.addColorStop(1, "rgba(190,210,225,.14)"); g.fillStyle = d; g.fillRect(0, 0, 256, 512); }
+        var f = seulementLumiere ? "#000000" : "#e9e4d6", o = seulementLumiere ? "#000000" : "rgba(40,34,26,.45)";
+        function barre(x, y, l, t) { g.fillStyle = o; g.fillRect(x + 2, y + 3, l, t); g.fillStyle = f; g.fillRect(x, y, l, t); }
+        for (i = 1; i < 4; i++) barre(0, i * 128 - 3, 256, 7); barre(116, 0, 24, 512); barre(0, 0, 16, 512); barre(240, 0, 16, 512); barre(0, 0, 256, 15); barre(0, 486, 256, 26); if (!seulementLumiere) { g.fillStyle = "rgba(40,34,26,.5)"; g.fillRect(127, 0, 2, 512); }
+        return g;
+      }
+      var fj = texture(croisee(false), true, 0, aniso), fn = texture(croisee(true, true), true, 0, aniso);
+      m.fen = new T.MeshStandardMaterial({ map: fj, roughness: .35, metalness: .12, side: D }); m.fenA = new T.MeshStandardMaterial({ map: fj, roughness: .35, metalness: .12, side: D, emissiveMap: fn, emissive: "#ffffff", emissiveIntensity: 0 });
+      /* la persienne : un cadre et ses lames */
+      var gp = ctx(64, 256), i; gp.fillStyle = "#dadada"; gp.fillRect(0, 0, 64, 256); for (i = 0; i < 22; i++) { gp.fillStyle = "#6d6d6d"; gp.fillRect(8, 10 + i * 11, 48, 4); gp.fillStyle = "#f4f4f4"; gp.fillRect(8, 14 + i * 11, 48, 5); } gp.fillStyle = "#dadada"; gp.fillRect(0, 122, 64, 12); gp.fillStyle = "#555"; gp.fillRect(0, 0, 2, 256); gp.fillRect(62, 0, 2, 256);
+      var tp = texture(gp, true, 0, aniso); [["voletP", "#6f8a76"], ["voletP2", "#c9c7ba"], ["voletP3", "#7c8f9c"]].forEach(function (q) { m[q[0]] = new T.MeshStandardMaterial({ map: tp, color: q[1], roughness: .8, side: D }); });
+      /* le fer forgé, découpé à jour */
+      var gf = ctx(128, 256); gf.clearRect(0, 0, 128, 256); gf.strokeStyle = "#1d1d1c"; gf.lineWidth = 9; gf.beginPath(); [16, 48, 80, 112].forEach(function (x) { gf.moveTo(x, 0); gf.lineTo(x, 256); }); gf.stroke(); gf.lineWidth = 10; gf.beginPath(); [8, 60, 200, 248].forEach(function (y) { gf.moveTo(0, y); gf.lineTo(128, y); }); gf.stroke(); gf.lineWidth = 8; gf.beginPath(); gf.arc(32, 130, 22, 0, 7); gf.moveTo(118, 130); gf.arc(96, 130, 22, 0, 7); gf.stroke(); gf.beginPath(); gf.moveTo(0, 62); gf.lineTo(64, 198); gf.moveTo(64, 62); gf.lineTo(128, 198); gf.stroke();
+      m.ferro = new T.MeshStandardMaterial({ map: texture(gf, true, 0, aniso), alphaTest: .32, roughness: .6, metalness: .3, side: D });
+      /* la porte à panneaux */
+      var gd = ctx(128, 256); gd.fillStyle = "#39463c"; gd.fillRect(0, 0, 128, 256); [[14, 14, 44, 92], [70, 14, 44, 92], [14, 120, 44, 60], [70, 120, 44, 60], [14, 194, 44, 48], [70, 194, 44, 48]].forEach(function (q) { gd.fillStyle = "#1e2620"; gd.fillRect(q[0], q[1], q[2], q[3]); gd.fillStyle = "#465549"; gd.fillRect(q[0] + 4, q[1] + 5, q[2] - 7, q[3] - 8); }); gd.fillStyle = "#1a201b"; gd.fillRect(62, 0, 4, 256); gd.fillStyle = "#c9a24e"; gd.beginPath(); gd.arc(74, 112, 5, 0, 7); gd.fill();
+      m.porteB = new T.MeshStandardMaterial({ map: texture(gd, true, 0, aniso), roughness: .6, side: D });
+      /* la vitrine : étagères et marchandises derrière la glace */
+      function etalage(nuit) {
+        var g = ctx(1024, 512), k, x; graine = 4711; var d = g.createLinearGradient(0, 0, 0, 512); d.addColorStop(0, nuit ? "#ffd58a" : "#3a3a36"); d.addColorStop(1, nuit ? "#c98638" : "#22211e"); g.fillStyle = d; g.fillRect(0, 0, 1024, 512);
+        [190, 320, 440].forEach(function (y, r) { g.fillStyle = nuit ? "#7a4f22" : "#57493a"; g.fillRect(0, y, 1024, 9); for (x = 6; x < 1010;) { var l = entre(14, 44), ht = entre(24, r === 2 ? 88 : 96), t = entre(0, 360), c = h(); g.fillStyle = c < .5 ? hsl(entre(20, 48), entre(18, 46), nuit ? entre(48, 74) : entre(34, 66)) : hsl(t, entre(14, 34), nuit ? entre(40, 62) : entre(26, 50)); if (c < .25) { g.beginPath(); g.ellipse(x + l / 2, y - ht * .3, l / 2, ht * .3, 0, 0, 7); g.fill(); } else g.fillRect(x, y - ht, l, ht); x += l + entre(2, 12); } });
+        if (!nuit) { d = g.createLinearGradient(0, 0, 1024, 512); d.addColorStop(0, "rgba(200,215,225,.25)"); d.addColorStop(.3, "rgba(200,215,225,.03)"); d.addColorStop(.6, "rgba(200,215,225,.2)"); d.addColorStop(1, "rgba(200,215,225,.05)"); g.fillStyle = d; g.fillRect(0, 0, 1024, 512); }
+        g.fillStyle = nuit ? "#000" : "#2b2622"; g.fillRect(0, 84, 1024, 8); return g;
+      }
+      m.etalage = new T.MeshStandardMaterial({ map: texture(etalage(false), true, 0, aniso), roughness: .2, metalness: .2, side: D, emissiveMap: texture(etalage(true), true, 0, aniso), emissive: "#ffffff", emissiveIntensity: 0 }); m.vitrine = m.etalage;
+      /* trente-deux enseignes de métiers, réunies dans une seule image */
+      var gs = ctx(1024, 1536), FONDS = [["#26302a", "#e9dfbf"], ["#2b2622", "#efdca8"], ["#5a1f1b", "#f0e2bd"], ["#22303c", "#efe6cf"], ["#e9e0c8", "#3a2a20"], ["#1e3b2c", "#efe6cf"]];
+      ["CAFÉ", "ESTAMINET", "BOULANGERIE", "PÂTISSERIE", "ÉPICERIE", "VINS & SPIRITUEUX", "BOUCHERIE", "CHARCUTERIE", "MERCERIE", "BONNETERIE", "CHAUSSURES", "CHAPELLERIE", "COIFFEUR", "TABAC", "JOURNAUX – LIBRAIRIE", "PAPETERIE", "HORLOGERIE", "BIJOUTERIE", "QUINCAILLERIE", "COUTELLERIE", "DROGUERIE", "TISSUS", "CONFECTIONS", "DENTELLES", "TAILLEUR", "CONFISERIE", "FLEURS", "POISSONNERIE", "PRIMEURS", "CYCLES", "PHOTOGRAPHIE", "RESTAURANT"].forEach(function (t, k) { var q = FONDS[(k * 5 + Math.floor(k / 6)) % 6], x = (k % 2) * 512, y = Math.floor(k / 2) * 96; gs.fillStyle = q[0]; gs.fillRect(x, y, 512, 96); gs.fillStyle = q[1]; gs.font = (k % 3 ? "700 58px Georgia, serif" : "700 56px Arial, sans-serif"); gs.textAlign = "center"; gs.textBaseline = "middle"; gs.fillText(t, x + 256, y + 50, 470); });
+      m.panneaux = new T.MeshStandardMaterial({ map: texture(gs, true, 0, aniso), roughness: .8, side: D });
+      /* la toile rayée des stores */
+      function toileStore(nom, c1, c2) { var g = ctx(128, 64); g.fillStyle = c1; g.fillRect(0, 0, 128, 64); g.fillStyle = c2; [8, 40, 72, 104].forEach(function (x) { g.fillRect(x, 0, 14, 64); }); m[nom] = new T.MeshStandardMaterial({ map: texture(g, true, 0, aniso), roughness: 1, side: D }); }
+      toileStore("storeE", "#e6dcc2", "#d2c19a"); toileStore("storeR", "#e4d3b4", "#a8452f");
       /* le cadran de l'horloge */
       var g = toile(), i; g.fillStyle = "#efe7d2"; g.fillRect(0, 0, N, N); g.translate(256, 256); g.strokeStyle = g.fillStyle = "#1f1d1a"; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 232, 0, 7); g.stroke(); g.font = "600 62px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle";
       ["XII", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"].forEach(function (t, k) { g.save(); g.rotate(k * Math.PI / 6); g.fillText(t, 0, -186); g.restore(); });
@@ -164,7 +204,7 @@
       /* les affiches collées au pied du beffroi */
       g = toile(); g.fillStyle = "#8d8472"; g.fillRect(0, 0, N, N); for (i = 0; i < 40; i++) { g.fillStyle = hsl(entre(30, 50), entre(10, 40), entre(62, 84)); var x = h() * 430, y = h() * 400, w = entre(50, 120), t = entre(60, 150); g.fillRect(x, y, w, t); g.fillStyle = "rgba(40,30,25,.75)"; for (var k = 0; k < 5; k++) g.fillRect(x + 8, y + 10 + k * t / 6, w * entre(.4, .8), t / 16); }
       m.affiches = new T.MeshStandardMaterial({ map: texture(g, true, 1.6, aniso), roughness: 1, side: D });
-      var avant = m.nuit; m.nuit = function (oui) { avant(oui); m.vitrine.emissiveIntensity = oui ? .55 : 0; m.horloge.emissiveIntensity = oui ? .5 : 0; };
+      var avant = m.nuit; m.nuit = function (oui) { avant(oui); m.etalage.emissiveIntensity = oui ? .8 : 0; m.fenA.emissiveIntensity = oui ? 1.1 : 0; m.horloge.emissiveIntensity = oui ? .5 : 0; };
     };
     /* Une enseigne peinte : « ens:TEXTE|fond|lettres|largeur sur hauteur ». */
     m.pour = function (cle) {

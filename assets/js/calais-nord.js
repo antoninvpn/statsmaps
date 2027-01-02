@@ -15,7 +15,7 @@
    ========================================================================== */
 window.CalaisNord = function (O) {
   "use strict";
-  var F = window.Formes, T = window.THREE, PI = Math.PI, h = O.h, entre = O.entre, parmi = O.parmi, octogone = O.octogone, pans = O.pans;
+  var F = window.Formes, T = window.THREE, PI = Math.PI, h = O.h, entre = O.entre, parmi = O.parmi, octogone = O.octogone, pans = O.pans, FAC = O.FAC, P = O.P;
   function A(u, v) { var z = -1 - (v - 543) * .6923; return [-44 - (u - 575) * .6923 - Math.min(0, z) * .055, z]; }
   function AA(l) { var p = []; for (var i = 0; i < l.length; i += 2) p.push(A(l[i], l[i + 1])); return p; }
   function aire(p) { var s = 0; for (var i = 0; i < p.length; i++) { var q = p[(i + 1) % p.length]; s += p[i][0] * q[1] - q[0] * p[i][1]; } return s; }
@@ -50,6 +50,7 @@ window.CalaisNord = function (O) {
   var ESPLANADE = [30, 400, 135, 425, 98, 600, 138, 905, 215, 1085, 175, 1125, 92, 900, 20, 740, 20, 640];
   var PARC = [597, 795, 950, 715, 1015, 905, 1000, 925, 635, 910].reduce(function (l, v, i, t) { if (i % 2) l.push(O.P(t[i - 1], v)); return l; }, []);
   function paysage(b) {
+    SEC.terre = AA(TERRE); SEC.eau = [FOSSE, CARNOT, FLOT].map(AA); SEC.ponts = [[A(668, 1240), A(684, 1300), 15], [A(372, 1196), A(366, 1274), 10]];
     var trous = [FOSSE, CARNOT, FLOT].map(AA);
     plat(b, "solV", AA(TERRE), trous, -.12); b.disque("eau", -45, 25, 0, 1100, -2.7, 48);
     [AA(TERRE)].concat(trous).forEach(function (p, n) { var s = aire(p) > 0 ? 1 : -1; for (var i = 0; i < p.length; i++) { var q = p[(i + 1) % p.length]; if (n || (i > 7 && i < 34)) b.quad("quai", [p[i][0], -3, p[i][1]], [q[0], -3, q[1]], [q[0], -.1, q[1]], [p[i][0], -.1, p[i][1]]); } });
@@ -211,20 +212,6 @@ window.CalaisNord = function (O) {
     });
   }
 
-  /* La maison blanche à l'angle de la rue Royale et de la place Richelieu,
-     sous son toit en pavillon (carte postale CAP 29). */
-  function maisonDAngle(b, c, p, q) {
-    function vers(t, d) { var l = Math.hypot(t[0] - c[0], t[1] - c[1]); return [c[0] + (t[0] - c[0]) / l * d, c[1] + (t[1] - c[1]) / l * d]; }
-    var u = vers(p, 13.5), v = vers(q, 14.5), d = [u[0] + v[0] - c[0], u[1] + v[1] - c[1]], t = sens([c, u, d, v]), y = 10.8, m = t.reduce(function (s, r) { return [s[0] + r[0] / 4, s[1] + r[1] / 4]; }, [0, 0]), e = rentre(t, -.45);
-    cotes(b, t, function (w) {
-      var f = []; [4.2, 7.5].forEach(function (k) { [-.62, 0, .62].forEach(function (x) { f.push([F.rect(x * w - .62, x * w + .62, k, k + 2.2), { c: 2, r: 4, p: .2, bois: "cadre", appui: true, tour: .14 }]); }); }); b.facade("cr3", F.rect(-w, w, 0, y), f);
-      b.boite("blanc", -w, w, 3.45, 3.65, 0, .18, true); b.boite("blanc", -w - .2, w + .2, y - .35, y, 0, .42, true); b.boite("blanc", -w, w, 6.95, 7.1, 0, .1, true);
-      b.boite("boisN", -w + .6, w - 3.4, 2.7, 3.35, 0, .3, true); b.quad("vitrine", [-w + .9, .6, .1], [w - 3.7, .6, .1], [w - 3.7, 2.7, .1], [-w + .9, 2.7, .1], [[0, 0], [1, 0], [1, 1], [0, 1]]); b.boite("boisN", -w + .6, w - 3.4, 0, .6, 0, .16, true); for (var k = 0; k < 5; k++) { var x = -w + .6 + k * (2 * w - 4.2) / 4; b.boite("boisN", x - .1, x + .1, .6, 2.7, 0, .22, true); } b.mur("porte", F.rect(w - 2.4, w - 1.2, 0, 2.5), [], .04);
-      b.quad("ens:PRODUITS ALIMENTAIRES DE CHOIX|#26231f|#efe6cf|13", [-w + 1, 2.78, .32], [w - 3.8, 2.78, .32], [w - 3.8, 3.28, .32], [-w + 1, 3.28, .32], [[0, 0], [1, 0], [1, 1], [0, 1]]);
-    });
-    for (var i = 0; i < 4; i++) { var a = e[(i + 1) % 4], r = e[i]; b.tri("ardoise", [a[0], y, a[1]], [r[0], y, r[1]], [m[0], y + 5.4, m[1]]); }
-    b.place(m[0], 0, m[1], .3, function () { b.boite("brique", -1.6, 1.6, y + 3, y + 7.2, -.5, .5); for (var k = 0; k < 6; k++) b.cyl("mitre", -1.3 + k * .52, 0, .14, .11, y + 7.2, y + 8, 7); });
-  }
   /* La grande salle aux fenêtres en arc que montre le panorama de 1908, au
      nord de l'église. Nous n'avons pas trouvé à quoi elle servait. */
   var SALLE = [-287, 24];
@@ -234,18 +221,121 @@ window.CalaisNord = function (O) {
       b.quad("panne", [-l - .3, y - .1, d + .3], [l + .3, y - .1, d + .3], [l + .3, y + 5.5, 0], [-l - .3, y + 5.5, 0]); b.quad("panne", [l + .3, y - .1, -d - .3], [-l - .3, y - .1, -d - .3], [-l - .3, y + 5.5, 0], [l + .3, y + 5.5, 0]);
     });
   }
-  var coin = O.P(562, 695), VIDES = [[coin[0], coin[1], 13], [SALLE[0] - 9, SALLE[1] + 5, 8], [SALLE[0] + 9, SALLE[1] - 5, 8]];
+  var VIDES = [[SALLE[0] - 9, SALLE[1] + 5, 8], [SALLE[0] + 9, SALLE[1] - 5, 8]];
 
   /* ------------------------------------------------ L'hôtel des Postes */
+  /* Sa place et ses mesures sont calculées sur trois cartes postales à la fois
+     (LL 8, LL 37 et CAP 29), à trois pixels près en moyenne : le coin est au croisement des deux façades, sous la coupole. */
+  var COIN_POSTE = [-23.4, -311], SUD_P = [.825, -.565], NORD_P = [.13, .9915];
   function postes(b) {
-    var p = sens(AA([550, 1037, 589, 1028, 596, 1075, 557, 1084])), c = A(596, 1075), m = "pierreG", hc = 9.8;
-    cotes(b, p, function (w) {
-      var n = Math.max(3, Math.round(w * 2 / 3.6)), f = [], k, x; for (k = 0; k < n; k++) { x = -w + 2 + (k + .5) * (2 * w - 4) / n; f.push([F.arc(x - .95, x + .95, 1.5, 4.6, .95, 8), { c: 4, r: 4, p: .35, bois: "cadre", tableau: m, tour: .25, tourMat: "pierreG" }], [F.rect(x - .65, x + .65, 6, 8.6), { c: 2, r: 3, p: .3, bois: "cadre", tableau: m }]); }
-      b.facade(m, F.rect(-w, w, 0, hc), f); b.boite("pierreO", -w, w, 0, .9, 0, .18, true); [[5, 5.3, .3], [hc - .9, hc - .6, .25], [hc - .25, hc, .6]].forEach(function (q) { b.boite(m, -w - .2, w + .2, q[0], q[1], 0, q[2], true); }); for (k = 0; k <= n; k++) { x = -w + 2 + k * (2 * w - 4) / n; b.boite(m, x - .28, x + .28, 5.3, hc - .9, 0, .16, true); }
+    var C = COIN_POSTE, LS = 33.8, LE = 22.3, tg = 3.9, R = 6.4, RD = 4.5, m = "pierreM", y1 = 5.7, hc = 11.3, H = 12.1;
+    function pt(s, e) { return [C[0] + SUD_P[0] * s + NORD_P[0] * e, C[1] + SUD_P[1] * s + NORD_P[1] * e]; }
+    function bas(w, x0, x1) { /* le bossage : de grandes assises soulignées */ for (var k = 0; k < 9; k++) b.boite("joint", x0, x1, .95 + k * .5, .975 + k * .5, 0, .03, true); b.boite("pierreO", x0, x1, 0, .75, 0, .16, true); b.boite(m, x0, x1, .75, .9, 0, .22, true); }
+    function couronne(x0, x1) { b.boite(m, x0, x1, y1 - .2, y1 + .12, 0, .26, true); b.boite(m, x0, x1, y1 + .5, y1 + .6, 0, .12, true); b.boite(m, x0, x1, 9.9, 10.1, 0, .16, true); b.boite(m, x0, x1, 10.75, 11, 0, .34, true); b.boite(m, x0, x1, 11, hc, 0, .62, true); b.boite(m, x0, x1, hc, H, -.3, .1, true); b.boite(m, x0, x1, H - .14, H + .04, -.38, .2, true); for (var n = Math.round((x1 - x0) / .55), k = 0; k < n; k++) { var x = x0 + (k + .5) * (x1 - x0) / n; b.boite(m, x - .1, x + .1, 10.55, 10.75, 0, .3, true); } }
+    function grille(x, q, y0, yh) { for (var k = -3; k <= 3; k++) b.boite("fer", x + k * q / 3.4 - .018, x + k * q / 3.4 + .018, y0, yh - Math.abs(k) * .14, -.1, -.07, true); [y0 + .7, yh - 1.15].forEach(function (y) { b.boite("fer", x - q, x + q, y, y + .05, -.11, -.06, true); }); for (k = -2; k < 3; k++) b.relief("fer", F.octo(x + k * q / 2.6, y0 + .38, .13, .13), -.1, -.07); }
+    function travees(w, x0, x1, n, Q) {
+      var f = [], k, x, l = (x1 - x0) / n; for (k = 0; k < n; k++) { x = x0 + (k + .5) * l; f.push([F.arc(x - Q, x + Q, 1.75, 5.1, Q, 12), { c: 2, r: 4, p: .4, bois: "cadre", tableau: m, tour: Q > .9 ? .34 : .24, tourMat: m, saillie: .1 }], [F.rect(x - Q * .68, x + Q * .68, 6.95, 9.45), { c: 2, r: 3, p: .32, bois: "cadre", tableau: m, tour: .16, tourMat: m }]); }
+      b.facade("pierreP", F.rect(-w, w, 0, hc), f); bas(w, -w, w); couronne(-w, w);
+      for (k = 0; k < n; k++) { x = x0 + (k + .5) * l; grille(x, Q, 1.75, 5); b.boite(m, x - .2, x + .2, 4.95, 5.5, 0, .24, true); b.boite(m, x - Q - .17, x + Q + .17, 1.55, 1.75, 0, .28, true); b.balustrade([[x - .75, .1], [x + .75, .1]], 6.2, .7, m, .3); b.boite(m, x - Q * .9, x + Q * .9, 9.62, 9.78, 0, .2, true); }
+      for (k = 0; k <= n; k++) { x = x0 + k * l; (Q > .9 ? [-.26, .26] : [0]).forEach(function (d) { b.boite(m, x + d - .17, x + d + .17, 6.3, 9.7, 0, .17, true); b.boite(m, x + d - .22, x + d + .22, 9.7, 9.9, 0, .22, true); b.boite(m, x + d - .22, x + d + .22, 6.3, 6.45, 0, .22, true); }); b.boite(m, x - .42, x + .42, 3.9, 4.15, 0, .2, true); }
+    }
+    /* la façade sud : un pavillon, puis cinq grandes arcades */
+    var S1 = pt(LS, 0), S2 = pt(tg, 0);
+    b.pan(S1, S2, function (w) {
+      var a = -w + 9; travees(w, a + .35, w - .1, 5, 1);
+      b.place((-w + a) / 2, 0, .38, 0, function () {
+        var l = (a + w) / 2; b.facade("pierreP", F.rect(-l, l, 0, hc), [[F.arc(-1.05, 1.05, .15, 4.7, 1.05, 12), { verre: "noir", p: .35, tableau: m, tour: .34, tourMat: m }], [F.rect(-1.1, 1.1, 6.95, 9.45), { c: 4, r: 3, p: .32, bois: "cadre", tableau: m, tour: .18, tourMat: m }]].concat([-2.75, 2.75].map(function (x) { return [F.octo(x, 8.3, .46, .85), { verre: "noir", p: .45, tableau: m, tour: .2, tourMat: m }]; })));
+        b.quad("porteB", [-.95, .15, -.3], [.95, .15, -.3], [.95, 3.4, -.3], [-.95, 3.4, -.3], FAC.UV); bas(l, -l, -1.4); bas(l, 1.4, l); couronne(-l - .1, l + .1);
+        [-2.75, 2.75].forEach(function (x) { O.buste(b, x, 7.5, -.16); b.boite(m, x - .7, x + .7, 9.4, 9.55, 0, .2, true); b.relief(m, F.octo(x, 4.3, .55, .55), 0, .14); b.relief(m, F.octo(x, 4.3, .3, .3), 0, .24); });
+        [-l + .35, -l + .95, l - .95, l - .35].forEach(function (x) { b.boite(m, x - .2, x + .2, 6.3, 9.9, 0, .2, true); b.boite(m, x - .22, x + .22, .9, 5.4, 0, .14, true); }); b.boite(m, -1.2, 1.2, 6.1, 6.9, 0, .22, true);
+        /* l'attique et son fronton courbe */
+        b.boite(m, -l, l, H, H + 1.9, -1.1, .1); b.boite(m, -l - .12, l + .12, H + 1.75, H + 2, -1.2, .28); [-l + .6, -2, 2, l - .6].forEach(function (x) { b.boite(m, x - .32, x + .32, H, H + 2.1, 0, .3, true); b.boite(m, x - .42, x + .42, H + 2, H + 2.25, -.5, .42); }); b.relief(m, F.arc(-1.9, 1.9, H + 2, H + 3.5, 1.35, 12), -.6, .25); b.relief(m, F.arc(-2.1, 2.1, H + 2, H + 3.75, 1.5, 12), -.5, .12); b.mur("pierreO", F.rect(-1, 1, H + .4, H + 1.5), [], .12); [-l + .6, l - .6].forEach(function (x) { b.tour(m, x, H + 2.25, 0, [[.2, 0], [.3, .25], [.12, .6], [.2, .75], [.02, 1]], 8); });
+      });
     });
-    var r = rentre(p, 7.5), q = rentre(p, -.4); for (var i = 0; i < 4; i++) { var j = (i + 1) % 4; b.quad("ardoise", [q[j][0], hc, q[j][1]], [q[i][0], hc, q[i][1]], [r[i][0], hc + 3.4, r[i][1]], [r[j][0], hc + 3.4, r[j][1]]); } plat(b, "ardoise", r, [], hc + 3.4);
-    b.place(c[0] + 2.4, 0, c[1] + 2.4, 0, function () { b.cyl(m, 0, 0, 4.6, 4.6, 0, hc, 20); b.cyl("pierreG", 0, 0, 4.75, 4.75, 5, 5.3, 20); b.cyl("pierreG", 0, 0, 5.1, 5.1, hc - .25, hc + .1, 20); b.cyl(m, 0, 0, 4.5, 4.5, hc, hc + 1.3, 20); b.cyl("pierreG", 0, 0, 4.75, 4.75, hc + 1.3, hc + 1.5, 20); b.tour("zinc", 0, hc + 1.4, 0, [[4.6, 0], [4.45, 1.1], [3.9, 2.4], [2.9, 3.6], [1.5, 4.4], [.9, 4.6], [.8, 5.2], [.5, 5.4], [.35, 6], [.5, 6.3], [.05, 7]], 20); for (var k = -1; k < 2; k++) b.place(0, 0, 0, -PI * .75 + k * .62, function () { b.place(0, 0, 4.63, 0, function () { b.boite("pierreG", -.95, .95, 5.8, 8.9, -.3, .06, true); b.quad("vitre", [-.65, 6, .1], [.65, 6, .1], [.65, 8.6, .1], [-.65, 8.6, .1], [[0, 0], [1, 0], [1, 1], [0, 1]]); if (k) { b.boite("pierreG", -.7, .7, 1.6, 4, -.3, .06, true); b.quad("vitre", [-.5, 1.8, .1], [.5, 1.8, .1], [.5, 3.7, .1], [-.5, 3.7, .1], [[0, 0], [1, 0], [1, 1], [0, 1]]); } else { b.boite("pierreG", -1.5, 1.5, 0, 4.4, -.4, .35, true); b.mur("porteV", F.rect(-1, 1, .3, 3.7), [], .37); b.tri("pierreG", [-1.8, 4.5, .4], [1.8, 4.5, .4], [0, 5.6, .4]); } }); }); });
+    /* la façade est, le long de la rue */
+    var E1 = pt(0, tg), E2 = pt(0, LE); b.pan(E1, E2, function (w) { travees(w, -w + .05, w - .3, 7, .8); });
+    /* l'arrière, plus simple */
+    var N1 = pt(18, LE - .8), N2 = pt(LS, 17); [[E2, N1], [N1, N2], [N2, S1]].forEach(function (q) { b.pan(q[0], q[1], function (w) { FAC.mur(b, w, { y: H, rez: 5.7, e: 1, mur: "briqueJ", mou: m, plein: true }); }); });
+    /* les toits d'ardoise */
+    var f0 = [S1, S2, E1, E2, N1, N2], g = [pt(LS - 7, 7.5), pt(8, 7.5), pt(8, 7.5), pt(7.5, LE - 7), pt(12, LE - 8), pt(LS - 8, 9.5)]; for (var i = 0; i < 6; i++) { var j = (i + 1) % 6; b.quad("ardoise", [f0[i][0], H, f0[i][1]], [f0[j][0], H, f0[j][1]], [g[j][0], H + 4, g[j][1]], [g[i][0], H + 4, g[i][1]]); } plat(b, "ardoise", [g[0], g[1], g[3], g[4], g[5]], [], H + 4);
+    [[6, 17], [6, 23], [25, 9]].forEach(function (q) { var k = pt(q[0], q[1]); b.place(k[0], 0, k[1], 0, function () { b.boite(m, -.45, .45, H, H + 5.2, -.4, .4); b.boite(m, -.55, .55, H + 5.1, H + 5.4, -.5, .5); [-.2, .2].forEach(function (x) { b.cyl("mitre", x, 0, .13, .1, H + 5.4, H + 7.1, 7); }); }); });
+    /* le pavillon d'angle, sa porte et sa coupole de zinc */
+    var bi = [SUD_P[0] + NORD_P[0], SUD_P[1] + NORD_P[1]], bl = Math.hypot(bi[0], bi[1]), k0 = Math.hypot(R, tg), c = [C[0] + bi[0] / bl * k0, C[1] + bi[1] / bl * k0], kd = k0 - R + RD + .2, cd = [C[0] + bi[0] / bl * kd, C[1] + bi[1] / bl * kd], axe = Math.atan2(-bi[0], -bi[1]);
+    b.disque("zinc", c[0], c[1], 0, R - .2, H - .05, 24, axe - .6, axe + .6); b.place(cd[0], 0, cd[1], axe, function () {
+      b.cyl(m, 0, 0, RD - .15, RD - .15, H, H + .7, 28); b.cyl(m, 0, 0, RD + .05, RD + .05, H + .7, H + .9, 28); b.tour("zinc", 0, H + .8, 0, [[4.3, 0], [4.27, .8], [4.15, 1.9], [3.6, 2.9], [2.75, 3.75], [1.7, 4.3], [1.15, 4.5]], 32); b.tour("zinc", 0, H + 5.2, 0, [[1.5, 0], [1.5, .2], [1.1, .3], [1.05, .75], [1.25, .85], [.6, 1.15], [.35, 1.35], [.3, 1.9], [.62, 2.25], [.66, 2.6], [.3, 2.95], [.14, 3.1], [.05, 3.9]], 14);
+    });
+    b.place(c[0], 0, c[1], axe, function () {
+      var A = Math.atan(tg / R) + .01; b.cyl("pierreP", 0, 0, R, R, 0, hc, 20, -A, A); b.cyl("pierreO", 0, 0, R + .16, R + .16, 0, .75, 20, -A, A); for (var k = 0; k < 9; k++) b.cyl("joint", 0, 0, R + .03, R + .03, .95 + k * .5, .975 + k * .5, 16, -A, A);
+      [[y1 - .2, y1 + .12, .26], [y1 + .5, y1 + .6, .12], [9.9, 10.1, .16], [10.75, 11, .34], [11, hc, .62], [hc, H, .1], [H - .14, H + .04, .2]].forEach(function (q) { b.cyl(m, 0, 0, R + q[2], R + q[2], q[0], q[1], 20, -A, A); b.disque(m, 0, 0, R - .3, R + q[2], q[1], 20, -A, A); b.disque(m, 0, 0, R - .3, R + q[2], q[0], 20, -A, A); });
+      [-.4, 0, .4].forEach(function (t) { b.place(0, 0, 0, t, function () { b.place(0, 0, R - .1, 0, function () {
+        b.boite(m, -.95, .95, 6.75, 9.8, -.2, .2, true); FAC.plan(b, "fenA", -.68, .68, 6.95, 9.45, .22, FAC.UV); b.boite(m, -1.05, 1.05, 9.62, 9.78, 0, .36, true); b.balustrade([[-.75, .25], [.75, .25]], 6.2, .7, m, .3); [-1.1, 1.1].forEach(function (x) { b.boite(m, x - .14, x + .17, 6.3, 9.9, -.3, .24, true); });
+        if (t) { b.boite(m, -.66, .66, 1.6, 3.7, -.2, .16, true); FAC.plan(b, "fen", -.48, .48, 1.8, 3.5, .18, FAC.UV); for (var k = -3; k <= 3; k++) b.boite("fer", k * .14 - .015, k * .14 + .015, 1.8, 3.5, .2, .23, true); b.relief(m, F.octo(0, 4.65, .5, .5), -.2, .18); b.relief("pierreO", F.octo(0, 4.65, .3, .3), 0, .22); }
+        else {
+          for (k = 0; k < 4; k++) b.boite("dalle", -1.7 - k * .14, 1.7 + k * .14, 0, .6 - k * .15, 0, .9 + k * .34, true);
+          b.boite("noir", -1.1, 1.1, .6, 4.1, .1, .2, true); b.quad("porteB", [-1, .6, .22], [1, .6, .22], [1, 3.3, .22], [-1, 3.3, .22], FAC.UV); [-1.3, 1.3].forEach(function (x) { b.boite(m, x - .28, x + .28, .6, 1.3, 0, .9, true); b.cyl(m, x, .55, .24, .2, 1.3, 3.9, 12); b.boite(m, x - .28, x + .28, 3.9, 4.2, 0, .88, true); }); b.boite(m, -1.85, 1.85, 4.2, 4.75, 0, 1, true); b.boite(m, -2, 2, 4.75, 4.95, 0, 1.15, true);
+          /* le fronton brisé et l'écusson sculpté */
+          [-1, 1].forEach(function (s) { b.latte(m, [s * 2, 4.98], [s * .75, 5.75], .24, 0, 1.1); }); b.relief(m, F.octo(0, 5.45, .6, .72), 0, .8); b.relief(m, F.octo(0, 5.45, .36, .46), 0, .95); [-1, 1].forEach(function (s) { b.relief(m, F.octo(s * .78, 5.2, .28, .24), 0, .85); });
+        }
+      }); }); });
+    });
+    /* le terre-plein rond et son candélabre à six branches */
+    var q = [C[0] - 15, C[1] - 15]; b.disque("dalle", q[0], q[1], 0, 4.6, .16, 32); b.cyl("dalle", q[0], q[1], 4.6, 4.6, 0, .16, 32);
+    b.place(q[0], .16, q[1], 0, function () { b.cyl("fer", 0, 0, .34, .2, 0, 1, 10); b.cyl("fer", 0, 0, .12, .08, 1, 3.7, 8); for (var k = 0; k < 6; k++) b.place(0, 0, 0, k * PI / 3, function () { b.boite("fer", -.03, .03, 3.35, 3.42, 0, .75); b.place(0, 0, .75, 0, function () { b.cyl("fer", 0, 0, .05, .05, 3.3, 3.6, 6); b.cyl("lanterne", 0, 0, .1, .2, 3.6, 4.05, 6); b.cyl("fer", 0, 0, .23, .03, 4.05, 4.3, 6); }); }); b.cyl("lanterne", 0, 0, .12, .22, 4, 4.5, 6); b.cyl("fer", 0, 0, .26, .03, 4.5, 4.85, 6); });
+    /* l'horloge publique au toit en bulbe, encore là vers 1930 */
+    b.place(C[0] - 4.6, 0, C[1] + 16, axe, function () { b.cyl("pierreO", 0, 0, 1.15, 1.05, 0, .5, 8); for (var k = 0; k < 4; k++) b.place(0, 0, 0, k * PI / 2, function () { b.place(0, 0, .8, 0, function () { b.boite("voletG", -.8, .8, .5, 4.1, -.2, 0, true); b.quad("affiches", [-.6, .8, .02], [.6, .8, .02], [.6, 2.6, .02], [-.6, 2.6, .02]); b.boite("blanc", -.62, .62, 2.85, 4, 0, .04, true); b.quad("horloge", [-.52, 2.9, .05], [.52, 2.9, .05], [.52, 3.94, .05], [-.52, 3.94, .05], FAC.UV); }); }); b.cyl("zinc", 0, 0, 1.45, 1.3, 4.1, 4.35, 8); b.tour("zinc", 0, 4.3, 0, [[1.25, 0], [1.35, .4], [1.15, 1], [.6, 1.6], [.2, 2.1], [.05, 2.9]], 12); });
   }
+
+  /* ------------------------------- L'entrée de la rue Royale et ses voisins
+     Relevée sur les cartes CAP 29 et LL 37, prises des étages du Grand Hôtel. */
+  var K = P(582.2, 746.7), PH = P(549, 698), ME = P(562, 695), MA = P(575, 722), GH = [-50, -356], GW = A(500, 1090), GS = A(625, 1180), GO = A(450, 1185);
+  var TA = .17, ANGLES = [
+    { c: PH, p: P(515, 600), q: P(460, 722), l1: 10.5, l2: 10, y: 11.6, hr: 3.6, chem: [[.95, .5, 2.6, .36, 1.3], [.1, .92, 2.2]], toit: "panne", suite: [{ w: 6.6, y: 9, rez: 3.3, e: 2, n: 2, mur: "cr3", mou: "blanc", toit: "panne", hr: 3.6, lucarnes: [0], chem: [-1], bout: { m: "boisN", t: "RICHELIEU|#2b2622|#efe6cf", store: "storeE" }, ens: [["MERCERIE|#26231f|#f3ecd9", -3, 3, 5.8, 6.25]] }],
+      a: { y: 11.6, rez: 3.5, e: 3, n: 4, mur: "brique", mou: "pierreG", chaines: true, lucarnes: [-2, 2], bout: { m: "boisN", nu: true } },
+      b: { y: 11.6, rez: 3.5, e: 3, n: 3, mur: "brique", mou: "pierreG", chaines: true, lucarnes: [-1.6, 2.6], bout: { m: "boisN", t: "PHARMACIE|#26231f|#f3ecd9" }, ens: [["PHARMACIE|#3a2a22|#f3ecd9", 1, 4.6, 5.95, 6.4]] },
+      fn: function (b, w, f) { if (f !== "b") return; /* l'oriel blanc du premier étage */ var x = -w * .3; [[3.9, 6.5]].forEach(function (r) { b.boite("cadre", x - 1.7, x + 1.7, r[0], r[1], 0, .75, true); [-1.05, 0, 1.05].forEach(function (u) { [[4.4, 6.1]].forEach(function (v) { FAC.plan(b, "fen", x + u - .45, x + u + .45, v[0], v[1], .78, FAC.UV); }); }); b.boite("zinc", x - 1.85, x + 1.85, r[1], r[1] + .15, 0, .9, true); b.boite("cadre", x - 1.3, x + 1.3, 3.6, 3.9, 0, .5, true); }); } },
+    { c: ME, p: P(557, 635), q: P(705, 655), l1: 10.5, l2: 10.8, y: 10.9, hr: 3.8, chem: [[.95, .5, 2.8, .4, 1.6]], toit: "panne",
+      a: { y: 10.9, rez: 4, e: 2, n: 4, mur: "cr3", mou: "blanc", chaines: true, hautes: true, bout: { m: "boisN", store: "storeE" }, ens: [["ARTICLES DE PARIS|#2b2622|#efe6cf", -5, 5, 6.98, 7.34]] },
+      b: { y: 10.9, rez: 4, e: 2, n: 3, mur: "cr3", mou: "blanc", chaines: true, hautes: true, lucarnes: [0], bout: { m: "boisN", t: "FLEURS NATURELLES|#2b2622|#efe6cf", store: "storeE" }, ens: [["COURONNES   PLANTES|#2b2622|#efe6cf", -5, 5, 6.98, 7.34]] } },
+    { c: MA, p: K, q: P(880, 640), l1: 9.5, l2: 10.5, y: 13.2, hr: 3.1, brise: true, chem: [[.97, .5, 2.4, .4, 2.6], [.3, .95, 2]],
+      a: { y: 13.2, rez: 4, e: 3, n: 5, mur: "brique", mou: "pierreG", pilastres: true, chapeau: true, cle: true, denticules: true, corniche: .5, lucarnes: [-3, 0, 3], balcons: [[0, 2, 2]], bout: { m: "boisV", store: "storeE" } },
+      b: { y: 13.2, rez: 4, e: 3, n: 5, mur: "brique", mou: "pierreG", pilastres: true, chapeau: true, cle: true, denticules: true, corniche: .5, lucarnes: [-3, 0, 3], bout: { m: "boisV" } } },
+    { c: K, p: MA, q: P(893, 686), l1: 8.7, l2: 10.8, y: 11.4, hr: 4.6, toit: "ardoise", chem: [[.5, .5, 1.6, 1.3, .45]], dos: { y: 11.4, rez: 3.8, e: 2, n: 3, mur: "cr3", mou: "blanc", plein: true },
+      a: { y: 11.4, rez: 3.9, e: 2, n: 3, mur: "cr3", mou: "blanc", volets: "voletP2", hautes: true, bout: { m: "boisN", nu: true } },
+      b: { y: 11.4, rez: 3.9, e: 2, n: 3, mur: "cr3", mou: "blanc", hautes: true, q: .62, tour: .2, lucarnes: [0], bout: { m: "boisN", b: 2.1, t: "PRODUITS ALIMENTAIRES DE CHOIX|#26231f|#efe6cf" } },
+      fn: function (b, w, f) { if (f === "b") { FAC.plan(b, "blanc", w - 2.7, w - 1, 1.3, 3.2, .03); FAC.plan(b, "fen", w - 2.5, w - 1.2, 1.4, 3.1, .05, FAC.UV); b.boite("pierreO", 2.2, w, 0, .9, 0, .05, true); } else FAC.balcon(b, w - 4.6, w - .2, 4.15, "blanc"); },
+      suite: [{ w: 13.5, fn: lajus }].concat([0, 1, 2, 3, 4, 5, 6].map(function (k) { return { w: 9.6, y: 11.4, rez: 3.9, e: 2, n: 3, mur: k % 2 ? "pierreG" : "brique", mou: "pierreG", cle: true, chapeau: k % 2 === 0, pilastres: k % 2 === 1, denticules: true, chaines: k % 2 === 0, corniche: .5, brise: true, hr: 3, d: 10.5, lucarnes: [-2.7, 0, 2.7], chem: [1, -1], gros: 1.3, balcons: [[0, 1, 1]], porte: 0, hautes: true }; })) },
+    { c: GH, p: GW, q: GS, l1: 33, l2: 23, y: 16, hr: 4.3, brise: true, chem: [[.1, .5, 2.6, 1.2, .5], [.34, .5, 2.6, 1.2, .5], [.9, .5, 2.6, 1.2, .5], [.66, .85, 2.6, 1.2, .5]], dos: { y: 16, rez: 4.3, e: 3, n: 8, mur: "brique", mou: "pierreG", plein: true },
+      a: { y: 16, rez: 4.5, e: 3, n: 11, mur: "brique", mou: "pierreG", chaines: true, cle: true, chapeau: true, denticules: true, corniche: .6, hautes: true, lucarnes: [-13.5, -10, -6.5, -3, 3, 6.5, 10, 13.5], balcons: [[0, 0, 10], [1, 4, 6]], bout: { m: "boisN", t: "GRAND HÔTEL – CAFÉ – RESTAURANT|#26231f|#efdca8", store: "storeR", sortie: 2 }, ens: [["GRAND HÔTEL|#efe6cf|#2b2622", -4.5, 4.5, 14.9, 15.75]] },
+      b: { y: 16, rez: 4.5, e: 3, n: 8, mur: "brique", mou: "pierreG", chaines: true, cle: true, chapeau: true, denticules: true, corniche: .6, hautes: true, lucarnes: [-8.5, -5, 5, 8.5], balcons: [[0, 0, 7]], bout: { m: "boisN", t: "GRAND HÔTEL|#26231f|#efdca8" }, ens: [["GRAND HÔTEL|#efe6cf|#2b2622", -4.5, 4.5, 14.9, 15.75]] } },
+    { c: GS, p: GH, q: GO, l1: 10.5, l2: 10.5, y: 11.2, hr: 4.2, toit: "panne", chem: [[.9, .6, 2.4, 1.1, .45]],
+      a: { y: 11.2, rez: 3.7, e: 2, n: 3, mur: "brique", mou: "pierreG", cle: true, lucarnes: [0], balcons: [[0, 1, 1]], bout: { m: "cadre", nu: true } },
+      b: { y: 11.2, rez: 3.7, e: 2, n: 3, mur: "brique", mou: "pierreG", cle: true, appuiFer: true, lucarnes: [-2, 2], bout: { m: "cadre", t: "CAFÉ – HÔTEL – RESTAURANT|#e9e4d6|#2b2622" } } }
+  ];
+  function entree(b) {
+    ANGLES.forEach(function (o) { var r = FAC.angle(b, o.c, o.p, o.q, o); if (o.c !== GH) return;
+      /* le lanternon du Grand Hôtel, et l'épi de sa lucarne d'angle */
+      b.place(r.m[0], 0, r.m[1], .2, function () { var y = o.y + o.hr + .9; b.boite("zinc", -2.1, 2.1, y, y + .9, -2.1, 2.1); b.cyl("zinc", 0, 0, 1.25, 1.1, y + .9, y + 1.5, 8); for (var k = 0; k < 8; k++) b.cyl("cadre", .95 * Math.sin(k * PI / 4), .95 * Math.cos(k * PI / 4), .11, .11, y + 1.5, y + 3.7, 6); b.cyl("zinc", 0, 0, 1.3, 1.25, y + 3.7, y + 3.95, 8); b.tour("zinc", 0, y + 3.95, 0, [[1.15, 0], [1.05, .6], [.7, 1.15], [.3, 1.45], [.3, 1.8], [.12, 2], [.16, 2.3], [.02, 3.2]], 10); });
+      b.place(o.c[0] + (r.d[0] - o.c[0]) * .06, 0, o.c[1] + (r.d[1] - o.c[1]) * .06, 0, function () { b.tour("zinc", 0, o.y, 0, [[.9, 0], [.85, 1.6], [.35, 3], [.22, 3.6], [.3, 3.9], [.1, 4.3], [.02, 5.6]], 8); });
+    });
+    /* le terre-plein de gazon devant la Poste */
+    var t = sens([[-8, -336], [17, -333], [12, -352], [-3, -352]]); O.trottoir(b, rentre(t, -1.6), .1); plat(b, "gazon", t, [], .13);
+  }
+  /* le mur et la porte cochère du vétérinaire Lajus, sous la réclame Cadum */
+  function lajus(b, w) {
+    b.facade("cr3", F.rect(-w, w, 0, 4.3), [[F.arc(-3.6, -.8, 0, 3.4, .35, 8), { verre: "noir", p: .25, tableau: "cr3", tour: .15 }]]); b.quad("porteB", [-3.55, 0, -.2], [-.85, 0, -.2], [-.85, 3.2, -.2], [-3.55, 3.2, -.2], [[0, 0], [2, 0], [2, 1], [0, 1]]); b.boite("blanc", -w, w, 4.2, 4.4, -.2, .15); b.boite("pierreO", -w, -3.75, 0, .9, 0, .05, true); b.boite("pierreO", -.65, w, 0, .9, 0, .05, true);
+    b.boite("noir", -w + .2, w - .3, 4.5, 6.7, -.15, .05); FAC.enseigne(b, "SAVON CADUM|#1f1d1b|#f3ecd9", -w + .5, w - .6, 5.2, 6.55, .07); FAC.enseigne(b, "la toilette et le bain|#1f1d1b|#f3ecd9", -w + 2.4, w - 2.4, 4.6, 5.15, .07);
+    b.place(0, 0, -7, 0, function () { b.boite("brique", -w + .3, w - .3, 0, 5, -5, 0); b.quad("panne", [-w, 4.9, .3], [w, 4.9, .3], [w, 8, -2.5], [-w, 8, -2.5]); b.quad("panne", [w, 4.9, -5.3], [-w, 4.9, -5.3], [-w, 8, -2.5], [w, 8, -2.5]); });
+  }
+  /* de combien de mètres un côté d'îlot est déjà occupé à ce coin-là, et par quelles maisons il continue */
+  function coinPris(a, c) { var r = { l: 0, suite: [] }; ANGLES.forEach(function (o) { if (Math.hypot(o.c[0] - a[0], o.c[1] - a[1]) > 1) return; [["p", "l1"], ["q", "l2"]].forEach(function (k) { var t = o[k[0]], d = Math.hypot(t[0] - o.c[0], t[1] - o.c[1]), e = Math.hypot(c[0] - a[0], c[1] - a[1]); if (((t[0] - o.c[0]) * (c[0] - a[0]) + (t[1] - o.c[1]) * (c[1] - a[1])) / d / e > .97) { r.l = o[k[1]]; if (k[0] === "q" && o.suite) r.suite = o.suite; } }); }); return r; }
+  /* le côté de la place qui regarde l'est : le café Gustave et ses voisins */
+  var OUEST = { m: [(P(545, 735)[0] + P(546.6, 770)[0]) / 2, (P(545, 735)[1] + P(546.6, 770)[1]) / 2], liste: [
+    { w: 6.6, y: 7, rez: 3.4, e: 1, n: 2, mur: "cr1", mou: "blanc", toit: "panne", hr: 3, bout: { m: "boisR", t: "CAFÉ GUSTAVE|#efe6cf|#2b2622", store: "storeE" }, chem: [1], lucarnes: [] },
+    { w: 5.6, y: 10.6, rez: 3.6, e: 2, n: 2, mur: "brique", mou: "pierreG", cle: true, toit: "panne", lucarnes: [0], bout: { m: "boisN", store: "storeR" }, chem: [1, -1] },
+    { w: 7, y: 11.6, rez: 3.5, e: 3, n: 4, mur: "brique", mou: "brique", tour: .1, toit: "panne", volets: 0, chem: [1, -1], gros: 1.3, bout: { m: "boisV" } },
+    { w: 5.8, y: 11.4, rez: 3.5, e: 3, n: 3, mur: "briqueJ", mou: "pierreG", toit: "panne", chem: [1], bout: { m: "boisB" } }] };
+  function aSec(x, z) { return dedans(x, z, SEC.terre) && !SEC.eau.some(function (p) { return dedans(x, z, p); }) || SEC.ponts.some(function (q) { var dx = q[1][0] - q[0][0], dz = q[1][1] - q[0][1], l = dx * dx + dz * dz, t = ((x - q[0][0]) * dx + (z - q[0][1]) * dz) / l; return t > -.05 && t < 1.05 && Math.abs((x - q[0][0]) * dz - (z - q[0][1]) * dx) / Math.sqrt(l) < q[2] / 2 - .8; }); }
+  var SEC = {};
 
   /* ---------------- La citadelle : le seul morceau de muraille encore debout */
   var REMPART = [1055, 398, 1043, 592, 1000, 612, 1004, 900, 1098, 885, 1185, 1110, 1095, 1050, 820, 1085, 772, 1140, 590, 760, 462, 722, 470, 600, 645, 640, 940, 520, 935, 455];
@@ -298,7 +388,7 @@ window.CalaisNord = function (O) {
   ].map(function (l) { return l.map(function (v, i) { return i % 2 ? v / 1.6 + 50 : v / 1.6 + 850; }); });
   var SUD = [
     [655, 1100, 790, 1108, 795, 1192, 675, 1192], [815, 1112, 945, 1115, 920, 1188, 815, 1192], [1053, 950, 1150, 881, 1150, 1020, 1075, 1045], [1085, 1068, 1145, 1058, 1135, 1138, 1115, 1148], [1168, 870, 1290, 890, 1300, 918, 1250, 950, 1163, 980], [1200, 1038, 1310, 932, 1345, 965, 1242, 1072], [1155, 1050, 1188, 1050, 1228, 1085, 1180, 1138, 1155, 1128],
-    [235, 1022, 372, 1012, 374, 1150, 330, 1135, 262, 1075], [395, 1022, 495, 1018, 478, 1095, 440, 1135, 396, 1148], [475, 1120, 582, 1100, 602, 1180, 450, 1185], [255, 832, 322, 818, 340, 938, 275, 952], [930, 815, 1022, 790, 1035, 832, 945, 858], [1042, 785, 1078, 776, 1088, 818, 1052, 828], [925, 765, 1038, 737, 1048, 772, 938, 802], [1046, 668, 1084, 655, 1098, 742, 1054, 758]];
+    [235, 1022, 372, 1012, 374, 1150, 330, 1135, 262, 1075], [395, 1022, 495, 1018, 478, 1095, 440, 1135, 396, 1148], [475, 1120, 500, 1090, 0, 0, 625, 1180, 450, 1185], [255, 832, 322, 818, 340, 938, 275, 952], [930, 815, 1022, 790, 1035, 832, 945, 858], [1042, 785, 1078, 776, 1088, 818, 1052, 828], [925, 765, 1038, 737, 1048, 772, 938, 802], [1046, 668, 1084, 655, 1098, 742, 1054, 758]];
   var NORD = [[925, 232, 958, 226, 985, 275, 950, 286], [985, 225, 1040, 212, 1056, 246, 1008, 260], [1070, 200, 1200, 178, 1204, 200, 1088, 230], [1050, 72, 1128, 100, 1120, 140, 1086, 150], [1142, 97, 1205, 120, 1222, 150, 1195, 178, 1108, 192, 1100, 168, 1130, 150]];
   var COURGAIN = []; (function () { for (var i = 0; i < 6; i++) { var x = 672 + i * 27, y = 62 + i * 1.5; COURGAIN.push([x, y, x + 15, y - 2, x + 21, 178 - i * 4, x + 6, 181 - i * 4]); } for (i = 0; i < 5; i++) { x = 690 + i * 34; COURGAIN.push([x, -32 + i * 4, x + 20, -36 + i * 4, x + 27, 34 + i * 4, x + 7, 40 + i * 4]); } })();
   var HANGARS = [[1090, 42, 1150, 24, 1290, 78, 1262, 108], [1310, 118, 1345, 100, 1415, 205, 1380, 225], [1385, 250, 1428, 238, 1455, 345, 1412, 352], [1418, 372, 1462, 365, 1485, 470, 1440, 478], [1445, 498, 1492, 490, 1508, 600, 1460, 606], [1448, 640, 1512, 655, 1500, 760, 1430, 755], [1395, 790, 1495, 785, 1440, 890, 1385, 905]];
@@ -308,8 +398,8 @@ window.CalaisNord = function (O) {
     A: A, dedans: dedans, rentre: rentre, ilots: { est: EST, sud: SUD, nord: NORD, courgain: COURGAIN },
     taches: function (b, ilot, graine) {
       return [function () { graine(31); paysage(b); }, function () { notreDame(b); }, function () { phare(b); egliseDuCourgain(b); postes(b); }, function () { graine(41); citadelle(b); }, function () { parc(b); MURS_OUEST.forEach(function (l) { var p = AA(l), c = p.reduce(function (s, q) { return [s[0] + q[0] / 4, s[1] + q[1] / 4]; }, [0, 0]); b.place(c[0], 0, c[1], .08, function () { long2(b, 7, Math.hypot(p[1][0] - p[2][0], p[1][1] - p[2][1]) / 2, 8, "brique", "panne"); }); }); }, function () { HANGARS.forEach(function (l) { hangar(b, l); }); },
-        function () { graine(51); EST.forEach(function (l) { ilot(b, l, A); }); }, function () { graine(61); SUD.concat(NORD).forEach(function (l) { ilot(b, l, A); }); }, function () { graine(71); COURGAIN.forEach(function (l) { ilot(b, l, A, null, true); }); }];
+        function () { graine(51); EST.forEach(function (l) { ilot(b, l, A); }); }, function () { graine(61); SUD.concat(NORD).forEach(function (l) { ilot(b, l, function (u, v) { return u ? A(u, v) : GH; }); }); }, function () { graine(71); COURGAIN.forEach(function (l) { ilot(b, l, A, null, true); }); }];
     },
-    plat: plat, guise: hotelDeGuise, maisonDAngle: maisonDAngle, salle: salle, vides: VIDES
+    plat: plat, guise: hotelDeGuise, entree: entree, coinPris: coinPris, ouest: OUEST, sec: aSec, salle: salle, vides: VIDES
   };
 };
