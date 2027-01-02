@@ -1993,6 +1993,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .ligne-hotel__logo--faena { height: 22px; padding: 5px 2px; }
 .ligne-hotel__logo--warner { height: 22px; padding: 4px 2px; }
 .ligne-hotel__logo--voco { height: 22px; padding: 6px 3px; }
+.ligne-hotel__logo--mercure { height: 22px; padding: 7px 2px; }
+.ligne-hotel__logo--grandmercure { height: 22px; padding: 5px 2px; }
 .ligne-hotel__logo--signiel { height: 22px; padding: 6px 2px; }
 .ligne-hotel__logo--grandlotte { height: 22px; padding: 4px 2px; }
 .ligne-hotel__logo--lottehotel { height: 22px; padding: 4px 2px; }
@@ -2093,6 +2095,8 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-hotel__logo--faena { height: 36px; padding: 9px 3px; }
 .bulle-hotel__logo--warner { height: 36px; padding: 7px 3px; }
 .bulle-hotel__logo--voco { height: 36px; padding: 11px 5px; }
+.bulle-hotel__logo--mercure { height: 36px; padding: 12px 3px; }
+.bulle-hotel__logo--grandmercure { height: 36px; padding: 10px 3px; }
 .bulle-hotel__logo--signiel { height: 36px; padding: 10px 3px; }
 .bulle-hotel__logo--grandlotte { height: 36px; padding: 6px 3px; }
 .bulle-hotel__logo--lottehotel { height: 36px; padding: 6px 3px; }

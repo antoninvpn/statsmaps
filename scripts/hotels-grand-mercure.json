@@ -1,0 +1,822 @@
+{
+ "source": "all.accor.com (plan du site des fiches hôtels, 02/01/2027) : 92 hôtels ; marque lue dans chaque fiche, position, e-mail et ville aussi (communes françaises : geo.api.gouv.fr d'après la position). Chine continentale : positions Accor converties de GCJ-02 en WGS84 (vérifié avec OpenStreetMap). « Opening 2027 / opening soon » dans le nom = en construction ; ouvertures annoncées pour novembre-décembre 2026 gardées comme ouvertes. Pas d'années (beaucoup d'hôtels ont changé de marque). E-mails nominatifs d'employés retirés.",
+ "hotels": [
+  {
+   "n": "Grand Mercure Business Bay",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.18242,
+   "lon": 55.27489,
+   "url": "https://all.accor.com/hotel/C3Q8/index.en.shtml",
+   "mail": "HC3Q8@accor.com"
+  },
+  {
+   "n": "Grand Mercure Dubai City",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.250933,
+   "lon": 55.343706,
+   "url": "https://all.accor.com/hotel/A103/index.en.shtml",
+   "mail": "ha103-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Majlis Residences",
+   "ville": "Abu Dhabi",
+   "pays": "ARE",
+   "lat": 24.494556,
+   "lon": 54.376223,
+   "url": "https://all.accor.com/hotel/9704/index.en.shtml",
+   "mail": "H9704-RM@accor.com"
+  },
+  {
+   "n": "Emu Walk Apartments",
+   "ville": "Yulara",
+   "pays": "AUS",
+   "lat": -25.239936,
+   "lon": 130.983521,
+   "url": "https://all.accor.com/hotel/8588/index.en.shtml",
+   "mail": "travel@voyages.com.au"
+  },
+  {
+   "n": "Grand Mercure Allegra Hervey Bay",
+   "ville": "Hervey Bay",
+   "pays": "AUS",
+   "lat": -25.2826,
+   "lon": 152.88084,
+   "url": "https://all.accor.com/hotel/6697/index.en.shtml",
+   "mail": "holiday@allegra-herveybay.com.au"
+  },
+  {
+   "n": "Grand Mercure Apartments Magnetic Island",
+   "ville": "Magnetic Island",
+   "pays": "AUS",
+   "lat": -19.158526,
+   "lon": 146.85648,
+   "url": "https://all.accor.com/hotel/8458/index.en.shtml",
+   "mail": "stay@grandmercuremagneticisland.com.au"
+  },
+  {
+   "n": "Grand Mercure Basildene Manor Accor Vacation Club Apartments",
+   "ville": "Margaret River",
+   "pays": "AUS",
+   "lat": -33.956285,
+   "lon": 115.053472,
+   "url": "https://all.accor.com/hotel/7523/index.en.shtml",
+   "mail": "stay@basildene.com.au"
+  },
+  {
+   "n": "Grand Mercure Belém do Pará",
+   "ville": "Belem",
+   "pays": "BRA",
+   "lat": -1.45241,
+   "lon": -48.48935,
+   "url": "https://all.accor.com/hotel/A7P1/index.en.shtml",
+   "mail": "reservas.grandmercurebelem@accor.com"
+  },
+  {
+   "n": "Grand Mercure Brasilia Eixo Monumental",
+   "ville": "Brasília",
+   "pays": "BRA",
+   "lat": -15.788328,
+   "lon": -47.890239,
+   "url": "https://all.accor.com/hotel/3632/index.en.shtml",
+   "mail": "h3632-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Curitiba Rayon",
+   "ville": "Curitiba",
+   "pays": "BRA",
+   "lat": -25.43435,
+   "lon": -49.27648,
+   "url": "https://all.accor.com/hotel/B8P5/index.en.shtml",
+   "mail": "hB8P5-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Rio de Janeiro Copacabana",
+   "ville": "Rio de Janeiro",
+   "pays": "BRA",
+   "lat": -22.98127,
+   "lon": -43.19026,
+   "url": "https://all.accor.com/hotel/B292/index.en.shtml",
+   "mail": "hb292-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure SP Itaim Bibi",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.58477,
+   "lon": -46.67274,
+   "url": "https://all.accor.com/hotel/B288/index.en.shtml",
+   "mail": "hb288-re1@accor.com"
+  },
+  {
+   "n": "Grand Mercure Sao Paulo Vila Olímpia",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.59563,
+   "lon": -46.6845,
+   "url": "https://all.accor.com/hotel/8942/index.en.shtml",
+   "mail": "reservas.grandmercurespvilaolimpia@accor.com"
+  },
+  {
+   "n": "Grand Mercure São Paulo Ibirapuera",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.59263,
+   "lon": -46.6493,
+   "url": "https://all.accor.com/hotel/0578/index.en.shtml",
+   "mail": "reservas.gmi@accor.com"
+  },
+  {
+   "n": "Grand Mercure São Paulo Pinheiros",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.56776,
+   "lon": -46.68526,
+   "url": "https://all.accor.com/hotel/C6U2/index.en.shtml",
+   "mail": "HC6U2-RE@accor.com"
+  },
+  {
+   "n": "Grand Mercure Beijing Central",
+   "ville": "Beijing",
+   "pays": "CHN",
+   "lat": 39.902117,
+   "lon": 116.368776,
+   "url": "https://all.accor.com/hotel/6684/index.en.shtml",
+   "mail": "reservations@grandmercurebeijing.com"
+  },
+  {
+   "n": "Grand Mercure Changzhou Luoxi",
+   "ville": "Changzhou",
+   "pays": "CHN",
+   "lat": 31.899065,
+   "lon": 119.814952,
+   "url": "https://all.accor.com/hotel/B8V7/index.en.shtml",
+   "mail": "rsvn@grandmercureczlx.com"
+  },
+  {
+   "n": "Grand Mercure Chengdu East",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.317879,
+   "lon": 104.315976,
+   "url": "https://all.accor.com/hotel/C0B6/index.en.shtml",
+   "mail": "reservation@grandmercurechengdueast.com"
+  },
+  {
+   "n": "Grand Mercure Dongguan Humen",
+   "ville": "Dongguan",
+   "pays": "CHN",
+   "lat": 22.821336,
+   "lon": 113.674748,
+   "url": "https://all.accor.com/hotel/8629/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Guangzhou Baiyun International Airport",
+   "ville": "Guangzhou",
+   "pays": "CHN",
+   "lat": 23.429322,
+   "lon": 113.306768,
+   "url": "https://all.accor.com/hotel/C3V3/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Guangzhou Baiyunli",
+   "ville": "Guangzhou",
+   "pays": "CHN",
+   "lat": 23.202641,
+   "lon": 113.274657,
+   "url": "https://all.accor.com/hotel/C558/index.en.shtml",
+   "mail": "reservation@grandmercure-gz-baiyunli.com"
+  },
+  {
+   "n": "Grand Mercure Hangzhou Qingshan Lake",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.25826,
+   "lon": 119.748925,
+   "url": "https://all.accor.com/hotel/C2Y5/index.en.shtml",
+   "mail": "RSC@GrandMercureHZQSH.com"
+  },
+  {
+   "n": "Grand Mercure Hangzhou Zijingang",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.312828,
+   "lon": 120.107664,
+   "url": "https://all.accor.com/hotel/B7M6/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Harbin Downtown",
+   "ville": "Harbin",
+   "pays": "CHN",
+   "lat": 45.713973,
+   "lon": 126.558979,
+   "url": "https://all.accor.com/hotel/C1I9/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Huangshan Shexian",
+   "ville": "Huangshan",
+   "pays": "CHN",
+   "lat": 29.865017,
+   "lon": 118.398598,
+   "url": "https://all.accor.com/hotel/C659/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Huizhou Huiyang",
+   "ville": "Huizhou",
+   "pays": "CHN",
+   "lat": 22.833126,
+   "lon": 114.46263,
+   "url": "https://all.accor.com/hotel/C019/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Jinan Sunshine",
+   "ville": "Jinan",
+   "pays": "CHN",
+   "lat": 36.644268,
+   "lon": 116.976361,
+   "url": "https://all.accor.com/hotel/8120/index.en.shtml",
+   "mail": "hotel@grandmercure-jinan.com"
+  },
+  {
+   "n": "Grand Mercure Kunming South",
+   "ville": "Kunming",
+   "pays": "CHN",
+   "lat": 24.970916,
+   "lon": 102.763986,
+   "url": "https://all.accor.com/hotel/C2Z8/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Lushan Jade",
+   "ville": "Lushan",
+   "pays": "CHN",
+   "lat": 29.466111,
+   "lon": 116.020657,
+   "url": "https://all.accor.com/hotel/C392/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Pingyao",
+   "ville": "Pingyao",
+   "pays": "CHN",
+   "lat": 37.185738,
+   "lon": 112.149652,
+   "url": "https://all.accor.com/hotel/C3V6/index.en.shtml",
+   "mail": "Reservation@accor-pingyao.com"
+  },
+  {
+   "n": "Grand Mercure Rizhao Haiqu",
+   "ville": "Rizhao",
+   "pays": "CHN",
+   "lat": 35.408075,
+   "lon": 119.522013,
+   "url": "https://all.accor.com/hotel/C617/index.en.shtml",
+   "mail": "Reservation@grandmercure-rizhao.com"
+  },
+  {
+   "n": "Grand Mercure Sanya Yalong Bay",
+   "ville": "Sanya",
+   "pays": "CHN",
+   "lat": 18.231996,
+   "lon": 109.644065,
+   "url": "https://all.accor.com/hotel/C306/index.en.shtml",
+   "mail": "reservation@huayuhotels.com"
+  },
+  {
+   "n": "Grand Mercure Shanghai Century Park",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.228555,
+   "lon": 121.556233,
+   "url": "https://all.accor.com/hotel/C4L4/index.en.shtml",
+   "mail": "rsv1@grandmercure-shanghai-centurypark.com"
+  },
+  {
+   "n": "Grand Mercure Shanghai Hongqiao",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.207809,
+   "lon": 121.39224,
+   "url": "https://all.accor.com/hotel/6694/index.en.shtml",
+   "mail": "reservation@grandmercure-hongqiao-shanghai.com"
+  },
+  {
+   "n": "Grand Mercure Shanghai Lingang",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 30.87917,
+   "lon": 121.735556,
+   "url": "https://all.accor.com/hotel/B6C1/index.en.shtml",
+   "mail": "hotel@grandmercure-shanghai-lingang.com"
+  },
+  {
+   "n": "Grand Mercure Shenyang Convention and Exhibition Center",
+   "ville": "Shenyang",
+   "pays": "CHN",
+   "lat": 41.689306,
+   "lon": 123.392395,
+   "url": "https://all.accor.com/hotel/C1Y8/index.en.shtml",
+   "mail": "king.bai@accor.com"
+  },
+  {
+   "n": "Grand Mercure Shenzhen Guangming",
+   "ville": "Shenzhen",
+   "pays": "CHN",
+   "lat": 22.750583,
+   "lon": 113.926467,
+   "url": "https://all.accor.com/hotel/B9F6/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Shenzhen Nanshan",
+   "ville": "Shenzhen",
+   "pays": "CHN",
+   "lat": 22.524156,
+   "lon": 113.91385,
+   "url": "https://all.accor.com/hotel/B6Q8/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Shiyan Dajia",
+   "ville": "Shiyan",
+   "pays": "CHN",
+   "lat": 32.679374,
+   "lon": 110.759362,
+   "url": "https://all.accor.com/hotel/B311/index.en.shtml",
+   "mail": "sang.kwok@accor.com"
+  },
+  {
+   "n": "Grand Mercure Taizhou Tiantai",
+   "ville": "Taizhou",
+   "pays": "CHN",
+   "lat": 29.145089,
+   "lon": 120.990808,
+   "url": "https://all.accor.com/hotel/C0C2/index.en.shtml",
+   "mail": "reservation@grandmercuretiantai.com"
+  },
+  {
+   "n": "Grand Mercure Wuhan Hanyang",
+   "ville": "Wuhan",
+   "pays": "CHN",
+   "lat": 30.517956,
+   "lon": 114.214558,
+   "url": "https://all.accor.com/hotel/C2L0/index.en.shtml"
+  },
+  {
+   "n": "Grand Mercure Wuhan Qiaokou",
+   "ville": "Wuhan",
+   "pays": "CHN",
+   "lat": 30.578965,
+   "lon": 114.246442,
+   "url": "https://all.accor.com/hotel/B320/index.en.shtml",
+   "mail": "rsvn@grandmercure-wuhan-qiaokou.com"
+  },
+  {
+   "n": "Grand Mercure Wuxi Huishan",
+   "ville": "Wuxi",
+   "pays": "CHN",
+   "lat": 31.62927,
+   "lon": 120.210497,
+   "url": "https://all.accor.com/hotel/C201/index.en.shtml",
+   "mail": "hotelreservation@grandmercurewuxi.com"
+  },
+  {
+   "n": "Grand Mercure Xiamen Downtown",
+   "ville": "Xiamen",
+   "pays": "CHN",
+   "lat": 24.487744,
+   "lon": 118.119513,
+   "url": "https://all.accor.com/hotel/B2E4/index.en.shtml",
+   "mail": "rc@grandmercure-xiamen-downtown.com"
+  },
+  {
+   "n": "Grand Mercure Xian Renmin Square",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.267832,
+   "lon": 108.953378,
+   "url": "https://all.accor.com/hotel/5974/index.en.shtml",
+   "mail": "grandmercure@renminsquare.com"
+  },
+  {
+   "n": "Grand Mercure Yichang Waitan",
+   "ville": "Yichang",
+   "pays": "CHN",
+   "lat": 30.664223,
+   "lon": 111.324666,
+   "url": "https://all.accor.com/hotel/B8X4/index.en.shtml",
+   "mail": "rsvn@grandmercureyichang.com"
+  },
+  {
+   "n": "Grand Mercure Bali Seminyak",
+   "ville": "Badung",
+   "pays": "IDN",
+   "lat": -8.69666,
+   "lon": 115.16325,
+   "url": "https://all.accor.com/hotel/9823/index.en.shtml",
+   "mail": "h9823@accor.com"
+  },
+  {
+   "n": "Grand Mercure Bandung Setiabudi",
+   "ville": "Bandung",
+   "pays": "IDN",
+   "lat": -6.85478,
+   "lon": 107.595374,
+   "url": "https://all.accor.com/hotel/8814/index.en.shtml",
+   "mail": "reservation@grandmercure-bandung-setiabudi.com"
+  },
+  {
+   "n": "Grand Mercure Batam Centre",
+   "ville": "Batam",
+   "pays": "IDN",
+   "lat": 1.13419,
+   "lon": 104.04442,
+   "url": "https://all.accor.com/hotel/B549/index.en.shtml",
+   "mail": "HB549@accor.com"
+  },
+  {
+   "n": "Grand Mercure Jakarta Harmoni",
+   "ville": "Jakarta",
+   "pays": "IDN",
+   "lat": -6.160168,
+   "lon": 106.81966,
+   "url": "https://all.accor.com/hotel/8535/index.en.shtml",
+   "mail": "h8535-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Jakarta Kemayoran",
+   "ville": "Jakarta",
+   "pays": "IDN",
+   "lat": -6.1536,
+   "lon": 106.849698,
+   "url": "https://all.accor.com/hotel/9896/index.en.shtml",
+   "mail": "Encep.JOHANA@accor.com"
+  },
+  {
+   "n": "Grand Mercure Lampung",
+   "ville": "Bandar Lampung",
+   "pays": "IDN",
+   "lat": -5.41718,
+   "lon": 105.25815,
+   "url": "https://all.accor.com/hotel/9778/index.en.shtml",
+   "mail": "contact@grandmercurelampung.com"
+  },
+  {
+   "n": "Grand Mercure Maha Cipta Medan Angkasa",
+   "ville": "Medan",
+   "pays": "IDN",
+   "lat": 3.59802,
+   "lon": 98.68201,
+   "url": "https://all.accor.com/hotel/9054/index.en.shtml",
+   "mail": "hotel@grandmercure-medan-angkasa.com"
+  },
+  {
+   "n": "Grand Mercure Malang Mirama",
+   "ville": "Malang",
+   "pays": "IDN",
+   "lat": -7.942229,
+   "lon": 112.64853,
+   "url": "https://all.accor.com/hotel/9824/index.en.shtml",
+   "mail": "H9824@ACCOR.com"
+  },
+  {
+   "n": "Grand Mercure Solo Baru",
+   "ville": "Solo",
+   "pays": "IDN",
+   "lat": -7.597278,
+   "lon": 110.815348,
+   "url": "https://all.accor.com/hotel/C0I4/index.en.shtml",
+   "mail": "HC0I4@accor.com"
+  },
+  {
+   "n": "Grand Mercure Yogyakarta Adi Sucipto",
+   "ville": "Yogyakarta",
+   "pays": "IDN",
+   "lat": -7.783458,
+   "lon": 110.392004,
+   "url": "https://all.accor.com/hotel/9608/index.en.shtml",
+   "mail": "H9608-RE1@accor.com"
+  },
+  {
+   "n": "Grand Mercure Agra",
+   "ville": "Agra",
+   "pays": "IND",
+   "lat": 27.15748,
+   "lon": 78.05081,
+   "url": "https://all.accor.com/hotel/C0W7/index.en.shtml",
+   "mail": "HC0W7-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Ahmedabad GIFT City",
+   "ville": "Gandhinagar",
+   "pays": "IND",
+   "lat": 23.163228,
+   "lon": 72.685681,
+   "url": "https://all.accor.com/hotel/A741/index.en.shtml",
+   "mail": "ha741-fo@accor.com"
+  },
+  {
+   "n": "Grand Mercure Bangalore",
+   "ville": "Bengaluru",
+   "pays": "IND",
+   "lat": 12.928873,
+   "lon": 77.627443,
+   "url": "https://all.accor.com/hotel/7155/index.en.shtml",
+   "mail": "h7155-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Bengaluru at Gopalan Mall",
+   "ville": "Bengaluru",
+   "pays": "IND",
+   "lat": 12.992607,
+   "lon": 77.660589,
+   "url": "https://all.accor.com/hotel/8908/index.en.shtml",
+   "mail": "h8908-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Goa Candolim",
+   "ville": "Candolim",
+   "pays": "IND",
+   "lat": 15.52143,
+   "lon": 73.80076,
+   "url": "https://all.accor.com/hotel/C2A7/index.en.shtml",
+   "mail": "HC2A7@accor.com"
+  },
+  {
+   "n": "Grand Mercure Mysore",
+   "ville": "Mysuru",
+   "pays": "IND",
+   "lat": 12.330195,
+   "lon": 76.64506,
+   "url": "https://all.accor.com/hotel/9306/index.en.shtml",
+   "mail": "h9306-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Nagpur",
+   "ville": "Nagpur",
+   "pays": "IND",
+   "lat": 21.213225,
+   "lon": 79.153969,
+   "url": "https://all.accor.com/hotel/C8J6/index.en.shtml",
+   "mail": "Reservations.GMNE@accor.com"
+  },
+  {
+   "n": "Grand Mercure Vadodara Surya Palace",
+   "ville": "Vadodara",
+   "pays": "IND",
+   "lat": 22.307159,
+   "lon": 73.181219,
+   "url": "https://all.accor.com/hotel/9278/index.en.shtml",
+   "mail": "h9278-re1@accor.com"
+  },
+  {
+   "n": "Grand Mercure Petra",
+   "ville": "Petra",
+   "pays": "JOR",
+   "lat": 30.288458,
+   "lon": 35.456622,
+   "url": "https://all.accor.com/hotel/B4P7/index.en.shtml",
+   "mail": "HB4P7-GR@accor.com"
+  },
+  {
+   "n": "Grand Mercure Awaji Island Resort & Spa",
+   "ville": "Minamiawaji",
+   "pays": "JPN",
+   "lat": 34.24778,
+   "lon": 134.69887,
+   "url": "https://all.accor.com/hotel/C1R3/index.en.shtml",
+   "mail": "HC1R3@accor.com"
+  },
+  {
+   "n": "Grand Mercure Beppu Bay Resort & Spa",
+   "ville": "Hiji",
+   "pays": "JPN",
+   "lat": 33.35619,
+   "lon": 131.49838,
+   "url": "https://all.accor.com/hotel/C1N6/index.en.shtml",
+   "mail": "HC1N6@accor.com"
+  },
+  {
+   "n": "Grand Mercure Ise-shima Resort & Spa",
+   "ville": "Shima",
+   "pays": "JPN",
+   "lat": 34.37343,
+   "lon": 136.85129,
+   "url": "https://all.accor.com/hotel/C1Q3/index.en.shtml",
+   "mail": "HC1Q3@accor.com"
+  },
+  {
+   "n": "Grand Mercure Lake Biwa Resort & Spa",
+   "ville": "Nagahama",
+   "pays": "JPN",
+   "lat": 35.37476,
+   "lon": 136.26142,
+   "url": "https://all.accor.com/hotel/C1Q7/index.en.shtml",
+   "mail": "HC1Q7@accor.com"
+  },
+  {
+   "n": "Grand Mercure Lake Hamana Resort & Spa",
+   "ville": "Hamamatsu",
+   "pays": "JPN",
+   "lat": 34.70883,
+   "lon": 137.61514,
+   "url": "https://all.accor.com/hotel/C1P4/index.en.shtml",
+   "mail": "HC1P4@accor.com"
+  },
+  {
+   "n": "Grand Mercure Minamiboso Resort & Spa",
+   "ville": "Minamiboso",
+   "pays": "JPN",
+   "lat": 35.0379,
+   "lon": 139.81665,
+   "url": "https://all.accor.com/hotel/C1P2/index.en.shtml",
+   "mail": "HC1P2@accor.com"
+  },
+  {
+   "n": "Grand Mercure Nara Kashihara",
+   "ville": "Kashihara",
+   "pays": "JPN",
+   "lat": 34.4844,
+   "lon": 135.795,
+   "url": "https://all.accor.com/hotel/C1P9/index.en.shtml",
+   "mail": "HC1P9@accor.com"
+  },
+  {
+   "n": "Grand Mercure Nasu Highlands Resort & Spa",
+   "ville": "Nasu",
+   "pays": "JPN",
+   "lat": 37.04037,
+   "lon": 140.04107,
+   "url": "https://all.accor.com/hotel/C1I6/index.en.shtml",
+   "mail": "HC1I6@accor.com"
+  },
+  {
+   "n": "Grand Mercure Okinawa Cape Zanpa Resort",
+   "ville": "Yomitan",
+   "pays": "JPN",
+   "lat": 26.43536,
+   "lon": 127.7183,
+   "url": "https://all.accor.com/hotel/C1Q6/index.en.shtml",
+   "mail": "HC1Q6@accor.com"
+  },
+  {
+   "n": "Grand Mercure Sapporo Odori Park",
+   "ville": "Sapporo",
+   "pays": "JPN",
+   "lat": 43.06086,
+   "lon": 141.3401,
+   "url": "https://all.accor.com/hotel/C1P3/index.en.shtml",
+   "mail": "HC1P3@accor.com"
+  },
+  {
+   "n": "Grand Mercure Wakayama Minabe Resort & Spa",
+   "ville": "Minabe",
+   "pays": "JPN",
+   "lat": 33.76844,
+   "lon": 135.30169,
+   "url": "https://all.accor.com/hotel/C1Q5/index.en.shtml",
+   "mail": "HC1Q5@accor.com"
+  },
+  {
+   "n": "Grand Mercure Yatsugatake Resort & Spa",
+   "ville": "Hokuto",
+   "pays": "JPN",
+   "lat": 35.88843,
+   "lon": 138.40781,
+   "url": "https://all.accor.com/hotel/C1R1/index.en.shtml",
+   "mail": "HC1R1@accor.com"
+  },
+  {
+   "n": "Grand Mercure Ambassador Changwon",
+   "ville": "Changwon",
+   "pays": "KOR",
+   "lat": 35.239347,
+   "lon": 128.655109,
+   "url": "https://all.accor.com/hotel/7163/index.en.shtml",
+   "mail": "H7163-RE@accor.com"
+  },
+  {
+   "n": "Grand Mercure Ambassador Hotel and Residences Seoul Yongsan",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.531881,
+   "lon": 126.962027,
+   "url": "https://all.accor.com/hotel/9470/index.en.shtml",
+   "mail": "grandmercure@seouldragoncity.com"
+  },
+  {
+   "n": "Grand Mercure Imperial Palace Seoul",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.514437,
+   "lon": 127.035827,
+   "url": "https://all.accor.com/hotel/C3E4/index.en.shtml",
+   "mail": "hc3e4-re@accor.com"
+  },
+  {
+   "n": "Grand Mercure Kuala Lumpur Bukit Bintang",
+   "ville": "Kuala Lumpur",
+   "pays": "MYS",
+   "lat": 3.14444,
+   "lon": 101.70562,
+   "url": "https://all.accor.com/hotel/C3M1/index.en.shtml",
+   "mail": "HC3M1-RE@accor.com"
+  },
+  {
+   "n": "Grand Mercure Shah Alam SA Sentral",
+   "ville": "Shah Alam",
+   "pays": "MYS",
+   "lat": 3.0732,
+   "lon": 101.5183,
+   "url": "https://all.accor.com/hotel/C5I9/index.en.shtml",
+   "mail": "hc5I9@accor.com"
+  },
+  {
+   "n": "Grand Mercure Puka Park Resort",
+   "ville": "Pauanui",
+   "pays": "NZL",
+   "lat": -37.030728,
+   "lon": 175.867531,
+   "url": "https://all.accor.com/hotel/3687/index.en.shtml",
+   "mail": "reservations@pukapark.co.nz"
+  },
+  {
+   "n": "Grand Mercure Singapore Roxy",
+   "ville": "Singapore",
+   "pays": "SGP",
+   "lat": 1.303559,
+   "lon": 103.904625,
+   "url": "https://all.accor.com/hotel/3610/index.en.shtml",
+   "mail": "H3610-FO16@accor.com"
+  },
+  {
+   "n": "Grand Mercure Bangkok Asoke Residence",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.741667,
+   "lon": 100.560834,
+   "url": "https://all.accor.com/hotel/6162/index.en.shtml",
+   "mail": "reservations@grandmercureasoke.com"
+  },
+  {
+   "n": "Grand Mercure Bangkok Atrium",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.7475,
+   "lon": 100.57027,
+   "url": "https://all.accor.com/hotel/C0Y8/index.en.shtml",
+   "mail": "HC0Y8@accor.com"
+  },
+  {
+   "n": "Grand Mercure Khao Lak Bangsak",
+   "ville": "Phang Nga",
+   "pays": "THA",
+   "lat": 8.801849,
+   "lon": 98.263283,
+   "url": "https://all.accor.com/hotel/B130/index.en.shtml",
+   "mail": "hb130@accor.com"
+  },
+  {
+   "n": "Grand Mercure Krabi Ao Nang",
+   "ville": "Krabi",
+   "pays": "THA",
+   "lat": 8.034958,
+   "lon": 98.829215,
+   "url": "https://all.accor.com/hotel/B6F7/index.en.shtml",
+   "mail": "HB6F7-RE1@accor.com"
+  },
+  {
+   "n": "Grand Mercure Phuket Patong",
+   "ville": "Phuket",
+   "pays": "THA",
+   "lat": 7.888059,
+   "lon": 98.29618,
+   "url": "https://all.accor.com/hotel/8109/index.en.shtml",
+   "mail": "h8109-RE@accor.com"
+  },
+  {
+   "n": "Grand Mercure Dalat",
+   "ville": "Da Lat",
+   "pays": "VNM",
+   "lat": 11.945187,
+   "lon": 108.459494,
+   "url": "https://all.accor.com/hotel/B8H0/index.en.shtml",
+   "mail": "HB8H0@accor.com"
+  },
+  {
+   "n": "Grand Mercure Danang",
+   "ville": "Da Nang",
+   "pays": "VNM",
+   "lat": 16.048371,
+   "lon": 108.227005,
+   "url": "https://all.accor.com/hotel/7821/index.en.shtml",
+   "mail": "h7821@accor.com"
+  },
+  {
+   "n": "Grand Mercure Hanoi",
+   "ville": "Hanoi",
+   "pays": "VNM",
+   "lat": 21.027828,
+   "lon": 105.833532,
+   "url": "https://all.accor.com/hotel/6936/index.en.shtml",
+   "mail": "H6936@accor.com"
+  }
+ ]
+}
