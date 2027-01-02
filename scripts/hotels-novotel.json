@@ -1,0 +1,5671 @@
+{
+ "source": "all.accor.com (plan du site des fiches hôtels, 02/01/2027) : 635 hôtels, dont 30 Novotel Suites et 10 Novotel Living ; marque, position, e-mail et ville lus dans chaque fiche (communes françaises : geo.api.gouv.fr d'après la position). Écarté : 3223, fiche de test d'Accor. Chine continentale : positions Accor converties de GCJ-02 en WGS84 (vérifié avec OpenStreetMap). « Opening 2027 / opening soon » dans le nom = en construction. Pas d'années (beaucoup d'hôtels ont changé de marque). E-mails nominatifs d'employés retirés.",
+ "hotels": [
+  {
+   "n": "Novotel Andorra",
+   "ville": "Andorra La Vella",
+   "pays": "AND",
+   "lat": 42.507637,
+   "lon": 1.527409,
+   "url": "https://all.accor.com/hotel/1113/index.en.shtml",
+   "mail": "novotelandorra@prestigi.ad"
+  },
+  {
+   "n": "Novotel Abu Dhabi Al Bustan",
+   "ville": "Abu Dhabi",
+   "pays": "ARE",
+   "lat": 24.42938,
+   "lon": 54.42929,
+   "url": "https://all.accor.com/hotel/6533/index.en.shtml",
+   "mail": "H6533@accor.com"
+  },
+  {
+   "n": "Novotel Abu Dhabi Gate",
+   "ville": "Abu Dhabi",
+   "pays": "ARE",
+   "lat": 24.39591,
+   "lon": 54.51804,
+   "url": "https://all.accor.com/hotel/6948/index.en.shtml",
+   "mail": "H6948-re1@accor.com"
+  },
+  {
+   "n": "Novotel Bur Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.233,
+   "lon": 55.3208,
+   "url": "https://all.accor.com/hotel/A3S9/index.en.shtml",
+   "mail": "HA3S9@accor.com"
+  },
+  {
+   "n": "Novotel Deira Creekside Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.253595,
+   "lon": 55.332931,
+   "url": "https://all.accor.com/hotel/6482/index.en.shtml",
+   "mail": "h6482@accor.com"
+  },
+  {
+   "n": "Novotel Dubai Al Barsha",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.112416,
+   "lon": 55.188687,
+   "url": "https://all.accor.com/hotel/6535/index.en.shtml",
+   "mail": "H6535@accor.com"
+  },
+  {
+   "n": "Novotel Dubai Gold District",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.27706,
+   "lon": 55.30036,
+   "url": "https://all.accor.com/hotel/C474/index.en.shtml",
+   "mail": "HC474@accor.com"
+  },
+  {
+   "n": "Novotel Sharjah Expo Centre",
+   "ville": "Sharjah",
+   "pays": "ARE",
+   "lat": 25.311756,
+   "lon": 55.373524,
+   "url": "https://all.accor.com/hotel/9788/index.en.shtml",
+   "mail": "H9788@accor.com"
+  },
+  {
+   "n": "Novotel Suites Mall Avenue Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.116528,
+   "lon": 55.196111,
+   "url": "https://all.accor.com/hotel/6670/index.en.shtml",
+   "mail": "H6670@accor.com"
+  },
+  {
+   "n": "Novotel World Trade Centre Dubai",
+   "ville": "Dubai",
+   "pays": "ARE",
+   "lat": 25.221171,
+   "lon": 55.288519,
+   "url": "https://all.accor.com/hotel/5261/index.en.shtml",
+   "mail": "h5261@accor.com"
+  },
+  {
+   "n": "Novotel Buenos Aires",
+   "ville": "Buenos Aires",
+   "pays": "ARG",
+   "lat": -34.604847,
+   "lon": -58.385635,
+   "url": "https://all.accor.com/hotel/6503/index.en.shtml",
+   "mail": "h6503-re@accor.com"
+  },
+  {
+   "n": "Adelaide Rockford",
+   "ville": "Adelaide",
+   "pays": "AUS",
+   "lat": -34.923305,
+   "lon": 138.593414,
+   "url": "https://all.accor.com/hotel/6764/index.en.shtml",
+   "mail": "adelaide@rockfordhotels.com.au"
+  },
+  {
+   "n": "Desert Gardens - A member of Novotel Hotels",
+   "ville": "Yulara",
+   "pays": "AUS",
+   "lat": -25.243842,
+   "lon": 130.984819,
+   "url": "https://all.accor.com/hotel/8589/index.en.shtml",
+   "mail": "travel@voyages.com.au"
+  },
+  {
+   "n": "Novotel Alice Springs",
+   "ville": "Alice Springs",
+   "pays": "AUS",
+   "lat": -23.718238,
+   "lon": 133.878299,
+   "url": "https://all.accor.com/hotel/C7B5/index.en.shtml",
+   "mail": "reservations@novotelalicesprings.com.au"
+  },
+  {
+   "n": "Novotel Barossa Valley Resort",
+   "ville": "Rowland Flat",
+   "pays": "AUS",
+   "lat": -34.565242,
+   "lon": 138.924308,
+   "url": "https://all.accor.com/hotel/3026/index.en.shtml",
+   "mail": "h3026-fo2@accor.com"
+  },
+  {
+   "n": "Novotel Brisbane Airport",
+   "ville": "Brisbane",
+   "pays": "AUS",
+   "lat": -27.414713,
+   "lon": 153.082886,
+   "url": "https://all.accor.com/hotel/7330/index.en.shtml",
+   "mail": "reservations@novotelbrisbaneairport.com.au"
+  },
+  {
+   "n": "Novotel Brisbane City Centre",
+   "ville": "Brisbane",
+   "pays": "AUS",
+   "lat": -27.472188,
+   "lon": 153.02766,
+   "url": "https://all.accor.com/hotel/C6S9/index.en.shtml",
+   "mail": "HC6S9@accor.com"
+  },
+  {
+   "n": "Novotel Brisbane South Bank",
+   "ville": "Brisbane",
+   "pays": "AUS",
+   "lat": -27.47748,
+   "lon": 153.01734,
+   "url": "https://all.accor.com/hotel/A0X0/index.en.shtml",
+   "mail": "ha0X0@accor.com"
+  },
+  {
+   "n": "Novotel Cairns Oasis Resort",
+   "ville": "Cairns",
+   "pays": "AUS",
+   "lat": -16.918613,
+   "lon": 145.772766,
+   "url": "https://all.accor.com/hotel/0534/index.en.shtml",
+   "mail": "h0534@accor.com"
+  },
+  {
+   "n": "Novotel Canberra",
+   "ville": "Canberra",
+   "pays": "AUS",
+   "lat": -35.27799,
+   "lon": 149.128986,
+   "url": "https://all.accor.com/hotel/2796/index.en.shtml",
+   "mail": "H2796@accor.com"
+  },
+  {
+   "n": "Novotel Darwin Airport",
+   "ville": "Darwin",
+   "pays": "AUS",
+   "lat": -12.407074,
+   "lon": 130.880038,
+   "url": "https://all.accor.com/hotel/A207/index.en.shtml",
+   "mail": "ha207@accor.com"
+  },
+  {
+   "n": "Novotel Darwin CBD",
+   "ville": "Darwin",
+   "pays": "AUS",
+   "lat": -12.4627,
+   "lon": 130.83792,
+   "url": "https://all.accor.com/hotel/1748/index.en.shtml",
+   "mail": "reservations@novoteldarwincbd.au"
+  },
+  {
+   "n": "Novotel Devonport",
+   "ville": "Devonport",
+   "pays": "AUS",
+   "lat": -41.17829,
+   "lon": 146.361481,
+   "url": "https://all.accor.com/hotel/C045/index.en.shtml",
+   "mail": "HC045@accor.com"
+  },
+  {
+   "n": "Novotel Geelong",
+   "ville": "Geelong",
+   "pays": "AUS",
+   "lat": -38.144708,
+   "lon": 144.363452,
+   "url": "https://all.accor.com/hotel/9814/index.en.shtml",
+   "mail": "reservations@novotelgeelong.com.au"
+  },
+  {
+   "n": "Novotel Melbourne Airport",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.67533,
+   "lon": 144.85047,
+   "url": "https://all.accor.com/hotel/B327/index.en.shtml",
+   "mail": "hb327@accor.com"
+  },
+  {
+   "n": "Novotel Melbourne Central",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.81192,
+   "lon": 144.96009,
+   "url": "https://all.accor.com/hotel/A0B1/index.en.shtml",
+   "mail": "HA0B1@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Melbourne Glen Waverley",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.881154,
+   "lon": 145.164624,
+   "url": "https://all.accor.com/hotel/2068/index.en.shtml",
+   "mail": "H2068@accor.com"
+  },
+  {
+   "n": "Novotel Melbourne Preston",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.746361,
+   "lon": 145.008234,
+   "url": "https://all.accor.com/hotel/B3K5/index.en.shtml",
+   "mail": "HB3K5@accor.com"
+  },
+  {
+   "n": "Novotel Melbourne South Wharf",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.825365,
+   "lon": 144.950306,
+   "url": "https://all.accor.com/hotel/B064/index.en.shtml",
+   "mail": "hB064@accor.com"
+  },
+  {
+   "n": "Novotel Melbourne on Collins",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.815963,
+   "lon": 144.964961,
+   "url": "https://all.accor.com/hotel/1587/index.en.shtml",
+   "mail": "h1587@accor.com"
+  },
+  {
+   "n": "Novotel Newcastle Beach",
+   "ville": "Newcastle",
+   "pays": "AUS",
+   "lat": -32.929235,
+   "lon": 151.784905,
+   "url": "https://all.accor.com/hotel/8771/index.en.shtml",
+   "mail": "reception@novotelnewcastle.com.au"
+  },
+  {
+   "n": "Novotel Perth Langley",
+   "ville": "Perth",
+   "pays": "AUS",
+   "lat": -31.958731,
+   "lon": 115.867767,
+   "url": "https://all.accor.com/hotel/1764/index.en.shtml",
+   "mail": "h1764@accor.com"
+  },
+  {
+   "n": "Novotel Perth Murray Street",
+   "ville": "Perth",
+   "pays": "AUS",
+   "lat": -31.95098,
+   "lon": 115.85477,
+   "url": "https://all.accor.com/hotel/B6H3/index.en.shtml",
+   "mail": "hb6h3@accor.com"
+  },
+  {
+   "n": "Novotel St Kilda",
+   "ville": "Melbourne",
+   "pays": "AUS",
+   "lat": -37.86164,
+   "lon": 144.97494,
+   "url": "https://all.accor.com/hotel/C5W0/index.en.shtml",
+   "mail": "reservations@novotelstkilda.com.au"
+  },
+  {
+   "n": "Novotel Sunshine Coast Resort",
+   "ville": "Twin Waters",
+   "pays": "AUS",
+   "lat": -26.631233,
+   "lon": 153.097443,
+   "url": "https://all.accor.com/hotel/1644/index.en.shtml",
+   "mail": "H1644@accor.com"
+  },
+  {
+   "n": "Novotel Surfers Paradise",
+   "ville": "Surfers Paradise",
+   "pays": "AUS",
+   "lat": -28.002913,
+   "lon": 153.42869,
+   "url": "https://all.accor.com/hotel/A7P0/index.en.shtml",
+   "mail": "HA7P0@accor.com"
+  },
+  {
+   "n": "Novotel Sydney Cabramatta",
+   "ville": "Sydney",
+   "pays": "AUS",
+   "lat": -33.8899,
+   "lon": 150.93988,
+   "url": "https://all.accor.com/hotel/A2E6/index.en.shtml",
+   "mail": "info@novotelcabramatta.com.au"
+  },
+  {
+   "n": "Novotel Sydney City Centre",
+   "ville": "Sydney",
+   "pays": "AUS",
+   "lat": -33.864819,
+   "lon": 151.205307,
+   "url": "https://all.accor.com/hotel/B984/index.en.shtml",
+   "mail": "HB984@accor.com"
+  },
+  {
+   "n": "Novotel Sydney Darling Square",
+   "ville": "Sydney",
+   "pays": "AUS",
+   "lat": -33.87747,
+   "lon": 151.202709,
+   "url": "https://all.accor.com/hotel/3021/index.en.shtml",
+   "mail": "H3021@accor.com"
+  },
+  {
+   "n": "Novotel Sydney International Airport",
+   "ville": "Sydney",
+   "pays": "AUS",
+   "lat": -33.934074,
+   "lon": 151.156647,
+   "url": "https://all.accor.com/hotel/5603/index.en.shtml",
+   "mail": "H5603@accor.com"
+  },
+  {
+   "n": "Novotel Sydney Olympic Park",
+   "ville": "Sydney",
+   "pays": "AUS",
+   "lat": -33.848556,
+   "lon": 151.067505,
+   "url": "https://all.accor.com/hotel/2732/index.en.shtml",
+   "mail": "H2732@accor.com"
+  },
+  {
+   "n": "Novotel Sydney Parramatta",
+   "ville": "Parramatta",
+   "pays": "AUS",
+   "lat": -33.810197,
+   "lon": 151.00496,
+   "url": "https://all.accor.com/hotel/8787/index.en.shtml",
+   "mail": "H8787@NMSP.com.au"
+  },
+  {
+   "n": "Novotel Sydney West HQ",
+   "ville": "Rooty Hill",
+   "pays": "AUS",
+   "lat": -33.766521,
+   "lon": 150.832336,
+   "url": "https://all.accor.com/hotel/7839/index.en.shtml",
+   "mail": "reservations@novotelwesthq.com.au"
+  },
+  {
+   "n": "Novotel Sydney on Darling Harbour",
+   "ville": "Sydney",
+   "pays": "AUS",
+   "lat": -33.872715,
+   "lon": 151.197555,
+   "url": "https://all.accor.com/hotel/1181/index.en.shtml",
+   "mail": "H1181-RE@accor.com"
+  },
+  {
+   "n": "Novotel Vines Resort Swan Valley",
+   "ville": "The Vines",
+   "pays": "AUS",
+   "lat": -31.766073,
+   "lon": 116.00593,
+   "url": "https://all.accor.com/hotel/1980/index.en.shtml",
+   "mail": "reservations@vines.com.au"
+  },
+  {
+   "n": "Novotel Wollongong Northbeach",
+   "ville": "Wollongong",
+   "pays": "AUS",
+   "lat": -34.414486,
+   "lon": 150.900293,
+   "url": "https://all.accor.com/hotel/1654/index.en.shtml",
+   "mail": "hotel@novotelnorthbeach.com.au"
+  },
+  {
+   "n": "Novotel Suites Wien City Donau",
+   "ville": "Vienna",
+   "pays": "AUT",
+   "lat": 48.224321,
+   "lon": 16.398868,
+   "url": "https://all.accor.com/hotel/3720/index.en.shtml",
+   "mail": "h3720@accor.com"
+  },
+  {
+   "n": "Novotel Wien City",
+   "ville": "Vienna",
+   "pays": "AUT",
+   "lat": 48.213099,
+   "lon": 16.382962,
+   "url": "https://all.accor.com/hotel/6154/index.en.shtml",
+   "mail": "H6154@accor.com"
+  },
+  {
+   "n": "Novotel Wien Hauptbahnhof",
+   "ville": "Vienna",
+   "pays": "AUT",
+   "lat": 48.18572,
+   "lon": 16.37914,
+   "url": "https://all.accor.com/hotel/8565/index.en.shtml",
+   "mail": "h8565@accor.com"
+  },
+  {
+   "n": "Novotel Antwerpen",
+   "ville": "Antwerp",
+   "pays": "BEL",
+   "lat": 51.267251,
+   "lon": 4.400705,
+   "url": "https://all.accor.com/hotel/0465/index.en.shtml",
+   "mail": "H0465@accor.com"
+  },
+  {
+   "n": "Novotel Brugge Centrum",
+   "ville": "Bruges",
+   "pays": "BEL",
+   "lat": 51.201848,
+   "lon": 3.227073,
+   "url": "https://all.accor.com/hotel/1033/index.en.shtml",
+   "mail": "Hotel@novotel-brugge.com"
+  },
+  {
+   "n": "Novotel Brussels Airport",
+   "ville": "Diegem",
+   "pays": "BEL",
+   "lat": 50.8931,
+   "lon": 4.4616,
+   "url": "https://all.accor.com/hotel/0467/index.en.shtml",
+   "mail": "H0467@accor.com"
+  },
+  {
+   "n": "Novotel Brussels Centre Midi Station",
+   "ville": "Brussels",
+   "pays": "BEL",
+   "lat": 50.836951,
+   "lon": 4.339883,
+   "url": "https://all.accor.com/hotel/9336/index.en.shtml",
+   "mail": "H9336@accor.com"
+  },
+  {
+   "n": "Novotel Brussels City Centre",
+   "ville": "Brussels",
+   "pays": "BEL",
+   "lat": 50.850937,
+   "lon": 4.350372,
+   "url": "https://all.accor.com/hotel/2122/index.en.shtml",
+   "mail": "H2122@accor.com"
+  },
+  {
+   "n": "Novotel Brussels off Grand Place",
+   "ville": "Brussels",
+   "pays": "BEL",
+   "lat": 50.846302,
+   "lon": 4.354746,
+   "url": "https://all.accor.com/hotel/1030/index.en.shtml",
+   "mail": "H1030@accor.com"
+  },
+  {
+   "n": "Novotel Charleroi Centre",
+   "ville": "Charleroi",
+   "pays": "BEL",
+   "lat": 50.408153,
+   "lon": 4.441233,
+   "url": "https://all.accor.com/hotel/B134/index.en.shtml",
+   "mail": "HB134@accor.com"
+  },
+  {
+   "n": "Novotel Gent Centrum",
+   "ville": "Ghent",
+   "pays": "BEL",
+   "lat": 51.054213,
+   "lon": 3.723646,
+   "url": "https://all.accor.com/hotel/0840/index.en.shtml",
+   "mail": "H0840@accor.com"
+  },
+  {
+   "n": "Novotel Ieper Centrum Flanders Fields",
+   "ville": "Ypres",
+   "pays": "BEL",
+   "lat": 50.850464,
+   "lon": 2.889164,
+   "url": "https://all.accor.com/hotel/3172/index.en.shtml",
+   "mail": "H3172@accor.com"
+  },
+  {
+   "n": "Novotel Leuven Centrum",
+   "ville": "Leuven",
+   "pays": "BEL",
+   "lat": 50.88629,
+   "lon": 4.710015,
+   "url": "https://all.accor.com/hotel/3153/index.en.shtml",
+   "mail": "h3153@accor.com"
+  },
+  {
+   "n": "Novotel Mechelen Centrum",
+   "ville": "Mechelen",
+   "pays": "BEL",
+   "lat": 51.025841,
+   "lon": 4.476343,
+   "url": "https://all.accor.com/hotel/3154/index.en.shtml",
+   "mail": "H3154@accor.com"
+  },
+  {
+   "n": "Novotel Wavre Brussels East",
+   "ville": "Wavre",
+   "pays": "BEL",
+   "lat": 50.707559,
+   "lon": 4.597822,
+   "url": "https://all.accor.com/hotel/B2N6/index.en.shtml",
+   "mail": "HB2N6@accor.com"
+  },
+  {
+   "n": "Novotel Cotonou Orisha",
+   "ville": "Cotonou",
+   "pays": "BEN",
+   "lat": 6.348814,
+   "lon": 2.401088,
+   "url": "https://all.accor.com/hotel/1826/index.en.shtml",
+   "mail": "h1826-re@accor.com"
+  },
+  {
+   "n": "Novotel Sofia",
+   "ville": "Sofia",
+   "pays": "BGR",
+   "lat": 42.659078,
+   "lon": 23.382982,
+   "url": "https://all.accor.com/hotel/8468/index.en.shtml",
+   "mail": "H8468-re@accor.com"
+  },
+  {
+   "n": "Novotel Bahrain Al Dana Resort",
+   "ville": "Manama",
+   "pays": "BHR",
+   "lat": 26.244694,
+   "lon": 50.601694,
+   "url": "https://all.accor.com/hotel/3600/index.en.shtml",
+   "mail": "H3600@accor.com"
+  },
+  {
+   "n": "Novotel Santa Cruz de la Sierra",
+   "ville": "Santa Cruz de la Sierra",
+   "pays": "BOL",
+   "lat": -17.785669,
+   "lon": -63.213094,
+   "url": "https://all.accor.com/hotel/A1J5/index.en.shtml"
+  },
+  {
+   "n": "Novotel BH Savassi",
+   "ville": "Belo Horizonte",
+   "pays": "BRA",
+   "lat": -19.93984,
+   "lon": -43.93906,
+   "url": "https://all.accor.com/hotel/8754/index.en.shtml",
+   "mail": "H8754-re@accor.com"
+  },
+  {
+   "n": "Novotel Campo Grande",
+   "ville": "Campo Grande",
+   "pays": "BRA",
+   "lat": -20.44653,
+   "lon": -54.56814,
+   "url": "https://all.accor.com/hotel/2043/index.en.shtml",
+   "mail": "h2043-re@accor.com"
+  },
+  {
+   "n": "Novotel Criciuma",
+   "ville": "Criciúma",
+   "pays": "BRA",
+   "lat": -28.68667,
+   "lon": -49.33453,
+   "url": "https://all.accor.com/hotel/A8F7/index.en.shtml",
+   "mail": "ha8f7-re@accor.com"
+  },
+  {
+   "n": "Novotel Curitiba Batel",
+   "ville": "Curitiba",
+   "pays": "BRA",
+   "lat": -25.43771,
+   "lon": -49.27714,
+   "url": "https://all.accor.com/hotel/9088/index.en.shtml",
+   "mail": "h9088-re@accor.com"
+  },
+  {
+   "n": "Novotel Florianópolis",
+   "ville": "Florianópolis",
+   "pays": "BRA",
+   "lat": -27.58621,
+   "lon": -48.55044,
+   "url": "https://all.accor.com/hotel/5947/index.en.shtml",
+   "mail": "h5947-re@accor.com"
+  },
+  {
+   "n": "Novotel Itajaí",
+   "ville": "Itajaí",
+   "pays": "BRA",
+   "lat": -26.90643,
+   "lon": -48.65568,
+   "url": "https://all.accor.com/hotel/9916/index.en.shtml",
+   "mail": "h9916-re@accor.com"
+  },
+  {
+   "n": "Novotel Itu Terras de São José Golf & Resort",
+   "ville": "Itu",
+   "pays": "BRA",
+   "lat": -23.29957,
+   "lon": -47.29868,
+   "url": "https://all.accor.com/hotel/9399/index.en.shtml",
+   "mail": "reservasnovotelitu@accor.com"
+  },
+  {
+   "n": "Novotel Lencois Paulista",
+   "ville": "Lençóis Paulista",
+   "pays": "BRA",
+   "lat": -22.60127,
+   "lon": -48.80901,
+   "url": "https://all.accor.com/hotel/B6V7/index.en.shtml",
+   "mail": "hb6v7-re@accor.com"
+  },
+  {
+   "n": "Novotel Manaus",
+   "ville": "Manaus",
+   "pays": "BRA",
+   "lat": -3.129079,
+   "lon": -59.98279,
+   "url": "https://all.accor.com/hotel/0470/index.en.shtml",
+   "mail": "novotelmanaus@accor.com"
+  },
+  {
+   "n": "Novotel Porto Alegre Airport",
+   "ville": "Porto Alegre",
+   "pays": "BRA",
+   "lat": -29.98727,
+   "lon": -51.17975,
+   "url": "https://all.accor.com/hotel/6665/index.en.shtml",
+   "mail": "h6665-re@accor.com"
+  },
+  {
+   "n": "Novotel Porto Alegre Tres Figueiras",
+   "ville": "Porto Alegre",
+   "pays": "BRA",
+   "lat": -30.03222,
+   "lon": -51.17809,
+   "url": "https://all.accor.com/hotel/3258/index.en.shtml",
+   "mail": "h3258-re@accor.com.br"
+  },
+  {
+   "n": "Novotel RJ Praia de Botafogo",
+   "ville": "Rio de Janeiro",
+   "pays": "BRA",
+   "lat": -22.94534,
+   "lon": -43.18301,
+   "url": "https://all.accor.com/hotel/9631/index.en.shtml",
+   "mail": "h9631-re@accor.com"
+  },
+  {
+   "n": "Novotel RJ Santos Dumont",
+   "ville": "Rio de Janeiro",
+   "pays": "BRA",
+   "lat": -22.90859,
+   "lon": -43.16931,
+   "url": "https://all.accor.com/hotel/6522/index.en.shtml",
+   "mail": "h6522-re@accor.com"
+  },
+  {
+   "n": "Novotel Recife Marina",
+   "ville": "Recife",
+   "pays": "BRA",
+   "lat": -8.06937,
+   "lon": -34.87538,
+   "url": "https://all.accor.com/hotel/B8N0/index.en.shtml",
+   "mail": "hb8n0-re@accor.com"
+  },
+  {
+   "n": "Novotel Rio de Janeiro Leme",
+   "ville": "Rio de Janeiro",
+   "pays": "BRA",
+   "lat": -22.96197,
+   "lon": -43.16854,
+   "url": "https://all.accor.com/hotel/B205/index.en.shtml",
+   "mail": "hb205-re@accor.com"
+  },
+  {
+   "n": "Novotel Rio de Janeiro Parque Olimpico",
+   "ville": "Rio de Janeiro",
+   "pays": "BRA",
+   "lat": -22.97377,
+   "lon": -43.37189,
+   "url": "https://all.accor.com/hotel/8177/index.en.shtml",
+   "mail": "ReservasNovotelRJParqueOlimpico@accor.com.br"
+  },
+  {
+   "n": "Novotel Rj Porto Atlantico",
+   "ville": "Rio de Janeiro",
+   "pays": "BRA",
+   "lat": -22.89701,
+   "lon": -43.20219,
+   "url": "https://all.accor.com/hotel/9438/index.en.shtml",
+   "mail": "h9438-re@accor.com"
+  },
+  {
+   "n": "Novotel Salvador Rio Vermelho",
+   "ville": "Salvador",
+   "pays": "BRA",
+   "lat": -13.01497,
+   "lon": -38.48765,
+   "url": "https://all.accor.com/hotel/B275/index.en.shtml",
+   "mail": "HB275-RE1@accor.com"
+  },
+  {
+   "n": "Novotel Santos Gonzaga",
+   "ville": "Santos",
+   "pays": "BRA",
+   "lat": -23.96527,
+   "lon": -46.33228,
+   "url": "https://all.accor.com/hotel/8649/index.en.shtml",
+   "mail": "h8649-re@accor.com"
+  },
+  {
+   "n": "Novotel Sao Jose dos Campos",
+   "ville": "São José dos Campos",
+   "pays": "BRA",
+   "lat": -23.20547,
+   "lon": -45.88346,
+   "url": "https://all.accor.com/hotel/0472/index.en.shtml",
+   "mail": "reservas.novotelsjc@accor.com"
+  },
+  {
+   "n": "Novotel Sao Paulo Center Norte",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.51193,
+   "lon": -46.62076,
+   "url": "https://all.accor.com/hotel/2992/index.en.shtml",
+   "mail": "reservas.novotelcenternorte@accor.com"
+  },
+  {
+   "n": "Novotel Sorocaba",
+   "ville": "Sorocaba",
+   "pays": "BRA",
+   "lat": -23.53579,
+   "lon": -47.4663,
+   "url": "https://all.accor.com/hotel/9456/index.en.shtml",
+   "mail": "h9456-re@accor.com"
+  },
+  {
+   "n": "Novotel São Paulo Berrini",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.62733,
+   "lon": -46.69881,
+   "url": "https://all.accor.com/hotel/9037/index.en.shtml",
+   "mail": "reservasnovotelsaopauloberrini@accor.com"
+  },
+  {
+   "n": "Novotel São Paulo Jardins",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.57242,
+   "lon": -46.65932,
+   "url": "https://all.accor.com/hotel/B8P3/index.en.shtml",
+   "mail": "hb8p3-re@accor.com"
+  },
+  {
+   "n": "Novotel São Paulo Morumbi",
+   "ville": "São Paulo",
+   "pays": "BRA",
+   "lat": -23.61261,
+   "lon": -46.70391,
+   "url": "https://all.accor.com/hotel/0473/index.en.shtml",
+   "mail": "reservasnovotelspmorumbi@accor.com"
+  },
+  {
+   "n": "Novotel Uberlândia",
+   "ville": "Uberlândia",
+   "pays": "BRA",
+   "lat": -18.955342,
+   "lon": -48.274923,
+   "url": "https://all.accor.com/hotel/C1T2/index.en.shtml",
+   "mail": "HC1T2-RE@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Montreal Airport",
+   "ville": "Montreal",
+   "pays": "CAN",
+   "lat": 45.482498,
+   "lon": -73.760841,
+   "url": "https://all.accor.com/hotel/6011/index.en.shtml",
+   "mail": "novotel.montrealaeroport@accor.com"
+  },
+  {
+   "n": "Novotel Montreal Centre",
+   "ville": "Montreal",
+   "pays": "CAN",
+   "lat": 45.496681,
+   "lon": -73.572604,
+   "url": "https://all.accor.com/hotel/1151/index.en.shtml",
+   "mail": "H1151@accor.com"
+  },
+  {
+   "n": "Novotel Toronto Centre",
+   "ville": "Toronto",
+   "pays": "CAN",
+   "lat": 43.646757,
+   "lon": -79.374359,
+   "url": "https://all.accor.com/hotel/0931/index.en.shtml",
+   "mail": "novotel.torontocentre@accor.com"
+  },
+  {
+   "n": "Novotel Toronto North York",
+   "ville": "Toronto",
+   "pays": "CAN",
+   "lat": 43.769185,
+   "lon": -79.413065,
+   "url": "https://all.accor.com/hotel/0910/index.en.shtml",
+   "mail": "H0910@accor.com"
+  },
+  {
+   "n": "Novotel Toronto Vaughan",
+   "ville": "Vaughan",
+   "pays": "CAN",
+   "lat": 43.822082,
+   "lon": -79.539375,
+   "url": "https://all.accor.com/hotel/7157/index.en.shtml",
+   "mail": "novotel.torontovaughan@accor.com"
+  },
+  {
+   "n": "Novotel Basel City",
+   "ville": "Basel",
+   "pays": "CHE",
+   "lat": 47.545049,
+   "lon": 7.599613,
+   "url": "https://all.accor.com/hotel/8215/index.en.shtml",
+   "mail": "h8215@accor.com"
+  },
+  {
+   "n": "Novotel Bern Expo",
+   "ville": "Bern",
+   "pays": "CHE",
+   "lat": 46.958749,
+   "lon": 7.463938,
+   "url": "https://all.accor.com/hotel/5009/index.en.shtml",
+   "mail": "H5009@accor.com"
+  },
+  {
+   "n": "Novotel Genève Centre",
+   "ville": "Geneva",
+   "pays": "CHE",
+   "lat": 46.211635,
+   "lon": 6.147291,
+   "url": "https://all.accor.com/hotel/3133/index.en.shtml",
+   "mail": "H3133@accor.com"
+  },
+  {
+   "n": "Novotel Lausanne Bussigny",
+   "ville": "Lausanne",
+   "pays": "CHE",
+   "lat": 46.555786,
+   "lon": 6.561086,
+   "url": "https://all.accor.com/hotel/0530/index.en.shtml",
+   "mail": "H0530@accor.com"
+  },
+  {
+   "n": "Novotel Lugano Paradiso",
+   "ville": "Paradiso",
+   "pays": "CHE",
+   "lat": 45.991389,
+   "lon": 8.945278,
+   "url": "https://all.accor.com/hotel/6775/index.en.shtml",
+   "mail": "H6775@accor.com"
+  },
+  {
+   "n": "Novotel Suites Genève Aéroport",
+   "ville": "Geneva",
+   "pays": "CHE",
+   "lat": 46.221112,
+   "lon": 6.112778,
+   "url": "https://all.accor.com/hotel/5654/index.en.shtml",
+   "mail": "h5654@accor.com"
+  },
+  {
+   "n": "Novotel Zurich Airport Messe",
+   "ville": "Opfikon",
+   "pays": "CHE",
+   "lat": 47.425942,
+   "lon": 8.559362,
+   "url": "https://all.accor.com/hotel/0884/index.en.shtml",
+   "mail": "h0884@accor.com"
+  },
+  {
+   "n": "Novotel Zurich City-West",
+   "ville": "Zurich",
+   "pays": "CHE",
+   "lat": 47.38923,
+   "lon": 8.51656,
+   "url": "https://all.accor.com/hotel/2731/index.en.shtml",
+   "mail": "H2731@accor.com"
+  },
+  {
+   "n": "Novotel Arica",
+   "ville": "Arica",
+   "pays": "CHL",
+   "lat": -18.460938,
+   "lon": -70.303537,
+   "url": "https://all.accor.com/hotel/B5W1/index.en.shtml",
+   "mail": "HB5W1-RE@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Puerto Montt",
+   "ville": "Puerto Montt",
+   "pays": "CHL",
+   "lat": -41.47322,
+   "lon": -72.9359,
+   "url": "https://all.accor.com/hotel/C0I8/index.en.shtml",
+   "mail": "novotelpuertomontt@accor.com"
+  },
+  {
+   "n": "Novotel Santiago Las Condes",
+   "ville": "Santiago",
+   "pays": "CHL",
+   "lat": -33.406674,
+   "lon": -70.576273,
+   "url": "https://all.accor.com/hotel/B469/index.en.shtml",
+   "mail": "ReservasNLC@accor.com"
+  },
+  {
+   "n": "Novotel Santiago Providencia",
+   "ville": "Santiago",
+   "pays": "CHL",
+   "lat": -33.421231,
+   "lon": -70.60316,
+   "url": "https://all.accor.com/hotel/A092/index.en.shtml"
+  },
+  {
+   "n": "Novotel Santiago Vitacura",
+   "ville": "Santiago",
+   "pays": "CHL",
+   "lat": -33.399555,
+   "lon": -70.587833,
+   "url": "https://all.accor.com/hotel/5233/index.en.shtml",
+   "mail": "h5233-re@accor.com"
+  },
+  {
+   "n": "Novotel Century Hong Kong",
+   "ville": "Hong Kong",
+   "pays": "CHN",
+   "lat": 22.278836,
+   "lon": 114.176504,
+   "url": "https://all.accor.com/hotel/3562/index.en.shtml",
+   "mail": "h3562@accor.com"
+  },
+  {
+   "n": "Novotel Changchun North",
+   "ville": "Changchun",
+   "pays": "CHN",
+   "lat": 44.162652,
+   "lon": 125.396306,
+   "url": "https://all.accor.com/hotel/B3W3/index.en.shtml",
+   "e": "chantier"
+  },
+  {
+   "n": "Novotel Changsha International Exhibition Center",
+   "ville": "Changsha",
+   "pays": "CHN",
+   "lat": 28.152404,
+   "lon": 113.078154,
+   "url": "https://all.accor.com/hotel/A150/index.en.shtml",
+   "mail": "HA150-RE@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Changshu Yushan",
+   "ville": "Changshu",
+   "pays": "CHN",
+   "lat": 31.680564,
+   "lon": 120.729443,
+   "url": "https://all.accor.com/hotel/C3V1/index.en.shtml",
+   "mail": "Novotelchangshu@hworld.com"
+  },
+  {
+   "n": "Novotel Changzhou Hi-Tech District",
+   "ville": "Changzhou",
+   "pays": "CHN",
+   "lat": 31.832525,
+   "lon": 119.966575,
+   "url": "https://all.accor.com/hotel/C3A6/index.en.shtml",
+   "mail": "novotel.changzhou@cznovotel.cn"
+  },
+  {
+   "n": "Novotel ChengDu Chunxi Road",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.652368,
+   "lon": 104.069052,
+   "url": "https://all.accor.com/hotel/C5B5/index.en.shtml",
+   "mail": "NovotelChengduChunxiRoad@hworld.com"
+  },
+  {
+   "n": "Novotel Chengdu Lige",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.438884,
+   "lon": 104.082407,
+   "url": "https://all.accor.com/hotel/C2J6/index.en.shtml"
+  },
+  {
+   "n": "Novotel Chengdu Longma Lake",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.499092,
+   "lon": 104.46609,
+   "url": "https://all.accor.com/hotel/C295/index.en.shtml",
+   "e": "chantier"
+  },
+  {
+   "n": "Novotel Dalian Zhongshan Square",
+   "ville": "Dalian",
+   "pays": "CHN",
+   "lat": 38.925266,
+   "lon": 121.646613,
+   "url": "https://all.accor.com/hotel/C444/index.en.shtml"
+  },
+  {
+   "n": "Novotel Daqing Haofang",
+   "ville": "Daqing",
+   "pays": "CHN",
+   "lat": 46.554784,
+   "lon": 125.141604,
+   "url": "https://all.accor.com/hotel/8900/index.en.shtml",
+   "mail": "h8900-re@accor.com"
+  },
+  {
+   "n": "Novotel Deqing Moganshan",
+   "ville": "Huzhou",
+   "pays": "CHN",
+   "lat": 30.52181,
+   "lon": 119.969544,
+   "url": "https://all.accor.com/hotel/B1Y1/index.en.shtml",
+   "mail": "rsvn@novotel-deqing.com"
+  },
+  {
+   "n": "Novotel Dongguan Songshan Lake",
+   "ville": "Dongguan",
+   "pays": "CHN",
+   "lat": 22.888298,
+   "lon": 113.897692,
+   "url": "https://all.accor.com/hotel/B887/index.en.shtml"
+  },
+  {
+   "n": "Novotel Guangzhou Baiyun Airport",
+   "ville": "Guangzhou",
+   "pays": "CHN",
+   "lat": 23.391401,
+   "lon": 113.298435,
+   "url": "https://all.accor.com/hotel/B321/index.en.shtml",
+   "mail": "info@pullmanguangzhou.com"
+  },
+  {
+   "n": "Novotel Guiyang Downtown",
+   "ville": "Guiyang",
+   "pays": "CHN",
+   "lat": 26.580034,
+   "lon": 106.708763,
+   "url": "https://all.accor.com/hotel/8032/index.en.shtml"
+  },
+  {
+   "n": "Novotel Guiyang Panjiang",
+   "ville": "Guiyang",
+   "pays": "CHN",
+   "lat": 26.649721,
+   "lon": 106.597141,
+   "url": "https://all.accor.com/hotel/B1R1/index.en.shtml"
+  },
+  {
+   "n": "Novotel Haikou West Coast",
+   "ville": "Haikou",
+   "pays": "CHN",
+   "lat": 20.052781,
+   "lon": 110.197969,
+   "url": "https://all.accor.com/hotel/C4S6/index.en.shtml",
+   "mail": "novotelHK@hworld.com"
+  },
+  {
+   "n": "Novotel Haikou Xinbudao",
+   "ville": "Haikou",
+   "pays": "CHN",
+   "lat": 20.073781,
+   "lon": 110.353582,
+   "url": "https://all.accor.com/hotel/A8G6/index.en.shtml",
+   "mail": "ha8g6@accor.com"
+  },
+  {
+   "n": "Novotel HanDan Congtai",
+   "ville": "Handan",
+   "pays": "CHN",
+   "lat": 36.607835,
+   "lon": 114.51354,
+   "url": "https://all.accor.com/hotel/C4X6/index.en.shtml"
+  },
+  {
+   "n": "Novotel Hangzhou Binjiang",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.10798,
+   "lon": 120.108715,
+   "url": "https://all.accor.com/hotel/C5B4/index.en.shtml",
+   "mail": "NovotelHangzhouBinjiang@hworld.com"
+  },
+  {
+   "n": "Novotel Hangzhou East Railway Station",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.286722,
+   "lon": 120.222441,
+   "url": "https://all.accor.com/hotel/C1W8/index.en.shtml"
+  },
+  {
+   "n": "Novotel Hangzhou Xintiandi",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.319382,
+   "lon": 120.170467,
+   "url": "https://all.accor.com/hotel/C4F2/index.en.shtml"
+  },
+  {
+   "n": "Novotel Hangzhou Yuhang",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.266011,
+   "lon": 119.938289,
+   "url": "https://all.accor.com/hotel/C3V4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Hangzhou Yunhe Central Park",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.325149,
+   "lon": 120.118663,
+   "url": "https://all.accor.com/hotel/C5P2/index.en.shtml"
+  },
+  {
+   "n": "Novotel Harbin Zhongyang Street",
+   "ville": "Harbin",
+   "pays": "CHN",
+   "lat": 45.766961,
+   "lon": 126.621014,
+   "url": "https://all.accor.com/hotel/C568/index.en.shtml",
+   "mail": "NovotelHarbin@hworld.com"
+  },
+  {
+   "n": "Novotel Hefei Sunac",
+   "ville": "Hefei",
+   "pays": "CHN",
+   "lat": 31.703442,
+   "lon": 117.301979,
+   "url": "https://all.accor.com/hotel/9872/index.en.shtml",
+   "mail": "h9871-re@accor.com"
+  },
+  {
+   "n": "Novotel Hong Kong Citygate",
+   "ville": "Hong Kong",
+   "pays": "CHN",
+   "lat": 22.291456,
+   "lon": 113.943207,
+   "url": "https://all.accor.com/hotel/6239/index.en.shtml",
+   "mail": "H6239@accor.com"
+  },
+  {
+   "n": "Novotel Huashan",
+   "ville": "Huayin",
+   "pays": "CHN",
+   "lat": 34.568742,
+   "lon": 110.092575,
+   "url": "https://all.accor.com/hotel/B5X2/index.en.shtml",
+   "mail": "hb5x2@accor.com"
+  },
+  {
+   "n": "Novotel Huzhou Intl Clay Tennis Center",
+   "ville": "Huzhou",
+   "pays": "CHN",
+   "lat": 30.849648,
+   "lon": 120.199489,
+   "url": "https://all.accor.com/hotel/C6V9/index.en.shtml",
+   "mail": "huzhou_Novotel@hworld.com"
+  },
+  {
+   "n": "Novotel Huzhou South Taihu Lake",
+   "ville": "Huzhou",
+   "pays": "CHN",
+   "lat": 30.930776,
+   "lon": 120.130482,
+   "url": "https://all.accor.com/hotel/B9V0/index.en.shtml",
+   "mail": "res@novotelhuzhou.com"
+  },
+  {
+   "n": "Novotel Jiaxing Port Area",
+   "ville": "Jiaxing",
+   "pays": "CHN",
+   "lat": 30.627912,
+   "lon": 121.042531,
+   "url": "https://all.accor.com/hotel/C2E4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Jinan Airport",
+   "ville": "Jinan",
+   "pays": "CHN",
+   "lat": 36.840046,
+   "lon": 117.212018,
+   "url": "https://all.accor.com/hotel/C420/index.en.shtml",
+   "mail": "fo2@jnairport.cn"
+  },
+  {
+   "n": "Novotel Jinan North Down Town",
+   "ville": "Jinan",
+   "pays": "CHN",
+   "lat": 36.69783,
+   "lon": 116.974312,
+   "url": "https://all.accor.com/hotel/C017/index.en.shtml",
+   "mail": "novoteljinniu@hworld.com"
+  },
+  {
+   "n": "Novotel Jiuzhaigou",
+   "ville": "Jiuzhaigou",
+   "pays": "CHN",
+   "lat": 33.250236,
+   "lon": 104.241796,
+   "url": "https://all.accor.com/hotel/C4W4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Kunming City Center",
+   "ville": "Kunming",
+   "pays": "CHN",
+   "lat": 25.014149,
+   "lon": 102.683793,
+   "url": "https://all.accor.com/hotel/B9A6/index.en.shtml"
+  },
+  {
+   "n": "Novotel Kunming Yunjin",
+   "ville": "Kunming",
+   "pays": "CHN",
+   "lat": 24.996244,
+   "lon": 102.738761,
+   "url": "https://all.accor.com/hotel/C0M4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Kunshan East",
+   "ville": "Kunshan",
+   "pays": "CHN",
+   "lat": 31.37557,
+   "lon": 121.041842,
+   "url": "https://all.accor.com/hotel/B8E3/index.en.shtml",
+   "mail": "reservation@novotel-kunshan-east.com"
+  },
+  {
+   "n": "Novotel Kunshan Yangcheng Lake",
+   "ville": "Kunshan",
+   "pays": "CHN",
+   "lat": 31.405389,
+   "lon": 120.895107,
+   "url": "https://all.accor.com/hotel/B966/index.en.shtml"
+  },
+  {
+   "n": "Novotel Lianyungang Haizhou",
+   "ville": "Lianyungang",
+   "pays": "CHN",
+   "lat": 34.574598,
+   "lon": 119.181825,
+   "url": "https://all.accor.com/hotel/C271/index.en.shtml"
+  },
+  {
+   "n": "Novotel Linfen Mount Yun",
+   "ville": "Linfen",
+   "pays": "CHN",
+   "lat": 35.743944,
+   "lon": 111.030241,
+   "url": "https://all.accor.com/hotel/C070/index.en.shtml"
+  },
+  {
+   "n": "Novotel Living Chengdu Tianfu",
+   "ville": "Chengdu",
+   "pays": "CHN",
+   "lat": 30.326482,
+   "lon": 104.4471,
+   "url": "https://all.accor.com/hotel/C0B5/index.en.shtml",
+   "mail": "novotelliving.cd@accor.com"
+  },
+  {
+   "n": "Novotel Living Hangzhou Gongshu Wanda Plaza",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 30.334683,
+   "lon": 120.130035,
+   "url": "https://all.accor.com/hotel/C5V1/index.en.shtml",
+   "mail": "hznftgy@hworld.com"
+  },
+  {
+   "n": "Novotel Living Shanghai Jingan",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.252903,
+   "lon": 121.465525,
+   "url": "https://all.accor.com/hotel/C3E7/index.en.shtml",
+   "mail": "JASMNOVOTEL@HWORLD.COM"
+  },
+  {
+   "n": "Novotel Living Shanghai Xuhui Riverside",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.162729,
+   "lon": 121.441572,
+   "url": "https://all.accor.com/hotel/C4T0/index.en.shtml",
+   "mail": "xhbjsmnovotel@hworld.com"
+  },
+  {
+   "n": "Novotel Living Yunnan Dianchi Times",
+   "ville": "Kunming",
+   "pays": "CHN",
+   "lat": 25.014604,
+   "lon": 102.683583,
+   "url": "https://all.accor.com/hotel/C221/index.en.shtml"
+  },
+  {
+   "n": "Novotel Luoyang Hongden",
+   "ville": "Luoyang",
+   "pays": "CHN",
+   "lat": 34.631332,
+   "lon": 112.554065,
+   "url": "https://all.accor.com/hotel/C3T5/index.en.shtml",
+   "mail": "NovotelLuoyangHonden@hworld.com"
+  },
+  {
+   "n": "Novotel Nanchang Sunac",
+   "ville": "Nanchang",
+   "pays": "CHN",
+   "lat": 28.592856,
+   "lon": 115.789641,
+   "url": "https://all.accor.com/hotel/9772/index.en.shtml",
+   "mail": "H9776-re2@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Nanjing Airport",
+   "ville": "Nanjing",
+   "pays": "CHN",
+   "lat": 31.784294,
+   "lon": 118.849647,
+   "url": "https://all.accor.com/hotel/C0A1/index.en.shtml",
+   "mail": "HC0A1@accor.com"
+  },
+  {
+   "n": "Novotel Nanjing Central Suning",
+   "ville": "Nanjing",
+   "pays": "CHN",
+   "lat": 32.039398,
+   "lon": 118.780981,
+   "url": "https://all.accor.com/hotel/7870/index.en.shtml",
+   "mail": "novotel@novotel-nanjing-central.com"
+  },
+  {
+   "n": "Novotel Nanjing East Suning",
+   "ville": "Nanjing",
+   "pays": "CHN",
+   "lat": 32.087395,
+   "lon": 118.886223,
+   "url": "https://all.accor.com/hotel/7548/index.en.shtml",
+   "mail": "info@novotelnanjingeast.com"
+  },
+  {
+   "n": "Novotel Nanjing South Railway Station",
+   "ville": "Nanjing",
+   "pays": "CHN",
+   "lat": 31.996087,
+   "lon": 118.80096,
+   "url": "https://all.accor.com/hotel/C3M4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Nantong Center",
+   "ville": "Nantong",
+   "pays": "CHN",
+   "lat": 32.014869,
+   "lon": 120.877488,
+   "url": "https://all.accor.com/hotel/C1K4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Nantong Development Zone",
+   "ville": "Nantong",
+   "pays": "CHN",
+   "lat": 31.914018,
+   "lon": 120.963445,
+   "url": "https://all.accor.com/hotel/C1K3/index.en.shtml"
+  },
+  {
+   "n": "Novotel Ningbo East",
+   "ville": "Ningbo",
+   "pays": "CHN",
+   "lat": 29.863229,
+   "lon": 121.612607,
+   "url": "https://all.accor.com/hotel/8310/index.en.shtml",
+   "mail": "H8310-RE1@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Qiandao Lake",
+   "ville": "Hangzhou",
+   "pays": "CHN",
+   "lat": 29.607852,
+   "lon": 119.02623,
+   "url": "https://all.accor.com/hotel/B3C2/index.en.shtml"
+  },
+  {
+   "n": "Novotel Qingdao New Hope",
+   "ville": "Qingdao",
+   "pays": "CHN",
+   "lat": 36.170599,
+   "lon": 120.485339,
+   "url": "https://all.accor.com/hotel/B0Y3/index.en.shtml",
+   "mail": "reservation@novotel-newhope-qingdao.com"
+  },
+  {
+   "n": "Novotel Rizhao Suning",
+   "ville": "Rizhao",
+   "pays": "CHN",
+   "lat": 35.424568,
+   "lon": 119.453458,
+   "url": "https://all.accor.com/hotel/9531/index.en.shtml",
+   "mail": "H9531@accor.com"
+  },
+  {
+   "n": "Novotel Sanya Bay Yatai",
+   "ville": "Sanya",
+   "pays": "CHN",
+   "lat": 18.296602,
+   "lon": 109.394669,
+   "url": "https://all.accor.com/hotel/C3G1/index.en.shtml"
+  },
+  {
+   "n": "Novotel Sanya Phoenix International Airport",
+   "ville": "Sanya",
+   "pays": "CHN",
+   "lat": 18.303365,
+   "lon": 109.427026,
+   "url": "https://all.accor.com/hotel/C0G2/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Atlantis",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.242448,
+   "lon": 121.520119,
+   "url": "https://all.accor.com/hotel/3019/index.en.shtml",
+   "mail": "h3019@accor.com"
+  },
+  {
+   "n": "Novotel Shanghai Baoshan Jiusi",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.315276,
+   "lon": 121.351477,
+   "url": "https://all.accor.com/hotel/C3V2/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Chuansha",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.178102,
+   "lon": 121.698253,
+   "url": "https://all.accor.com/hotel/B0Y6/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Clover",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.132783,
+   "lon": 121.617771,
+   "url": "https://all.accor.com/hotel/A3P3/index.en.shtml",
+   "mail": "reservations@novotel-shanghai-clover.com"
+  },
+  {
+   "n": "Novotel Shanghai Hongqiao",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.225107,
+   "lon": 121.350658,
+   "url": "https://all.accor.com/hotel/9229/index.en.shtml",
+   "mail": "info@novotel-shanghai-hongqiao.com"
+  },
+  {
+   "n": "Novotel Shanghai Hongqiao Exhibition",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.203103,
+   "lon": 121.270884,
+   "url": "https://all.accor.com/hotel/C7Y8/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Hongqiao Gubei",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.188016,
+   "lon": 121.399352,
+   "url": "https://all.accor.com/hotel/C4T9/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Hongqiao International Airport",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.163527,
+   "lon": 121.334708,
+   "url": "https://all.accor.com/hotel/C3I3/index.en.shtml",
+   "mail": "rsvn@novotel-shanghai-hqia.com"
+  },
+  {
+   "n": "Novotel Shanghai Hongqiao Railway Station",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.204495,
+   "lon": 121.311185,
+   "url": "https://all.accor.com/hotel/C4V8/index.en.shtml",
+   "mail": "hcznovotel@hworld.com"
+  },
+  {
+   "n": "Novotel Shanghai JingAn",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.253169,
+   "lon": 121.465128,
+   "url": "https://all.accor.com/hotel/C222/index.en.shtml",
+   "mail": "jasmnovotel@hworld.com"
+  },
+  {
+   "n": "Novotel Shanghai Lingang",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 30.886846,
+   "lon": 121.934186,
+   "url": "https://all.accor.com/hotel/B923/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Qingpu Excellence",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.1718,
+   "lon": 121.097391,
+   "url": "https://all.accor.com/hotel/B7H8/index.en.shtml",
+   "mail": "Hb7h8-re@accor.com"
+  },
+  {
+   "n": "Novotel Shanghai Wanyuan",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.150983,
+   "lon": 121.396511,
+   "url": "https://all.accor.com/hotel/B886/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shanghai Xuhui Riverside",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.162729,
+   "lon": 121.441572,
+   "url": "https://all.accor.com/hotel/C4L7/index.en.shtml",
+   "mail": "xhbjsmnovotel@hworld.com"
+  },
+  {
+   "n": "Novotel Shanghai Xujiahui",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.190811,
+   "lon": 121.438831,
+   "url": "https://all.accor.com/hotel/C5U8/index.en.shtml",
+   "mail": "SHXJHNFTJD@hworld.com"
+  },
+  {
+   "n": "Novotel Shanxi Yuncheng",
+   "ville": "Yuncheng",
+   "pays": "CHN",
+   "lat": 35.068888,
+   "lon": 111.005258,
+   "url": "https://all.accor.com/hotel/B6U8/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shaoxing Keqiao",
+   "ville": "Shaoxing",
+   "pays": "CHN",
+   "lat": 30.089163,
+   "lon": 120.500587,
+   "url": "https://all.accor.com/hotel/C4V6/index.en.shtml",
+   "mail": "sxkqnftjd@hworld.com"
+  },
+  {
+   "n": "Novotel Shenzhen Bantian",
+   "ville": "Shenzhen",
+   "pays": "CHN",
+   "lat": 22.665588,
+   "lon": 114.055824,
+   "url": "https://all.accor.com/hotel/C857/index.en.shtml"
+  },
+  {
+   "n": "Novotel Shenzhen Watergate",
+   "ville": "Shenzhen",
+   "pays": "CHN",
+   "lat": 22.542821,
+   "lon": 114.09803,
+   "url": "https://all.accor.com/hotel/3601/index.en.shtml",
+   "mail": "rsvn@novotel-watergate.com"
+  },
+  {
+   "n": "Novotel Suites Shanghai Hongqiao",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.174553,
+   "lon": 121.295329,
+   "url": "https://all.accor.com/hotel/B3D0/index.en.shtml",
+   "mail": "re2@novotelsuites-shanghai-hq.com"
+  },
+  {
+   "n": "Novotel Suning Shanghai International Tourism Zone North Tower",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.098717,
+   "lon": 121.705448,
+   "url": "https://all.accor.com/hotel/C0S8/index.en.shtml"
+  },
+  {
+   "n": "Novotel Suning Shanghai International Tourism Zone South Tower",
+   "ville": "Shanghai",
+   "pays": "CHN",
+   "lat": 31.098717,
+   "lon": 121.705448,
+   "url": "https://all.accor.com/hotel/C0S7/index.en.shtml"
+  },
+  {
+   "n": "Novotel Suzhou Huanxiu Lake",
+   "ville": "Suzhou",
+   "pays": "CHN",
+   "lat": 31.413869,
+   "lon": 120.671719,
+   "url": "https://all.accor.com/hotel/C0M3/index.en.shtml",
+   "mail": "szhxhnftjd@hworld.com"
+  },
+  {
+   "n": "Novotel Suzhou Mudu",
+   "ville": "Suzhou",
+   "pays": "CHN",
+   "lat": 31.299256,
+   "lon": 120.553859,
+   "url": "https://all.accor.com/hotel/C7P9/index.en.shtml",
+   "mail": "sales1@boniluo.cn",
+   "e": "chantier"
+  },
+  {
+   "n": "Novotel Suzhou SIP",
+   "ville": "Suzhou",
+   "pays": "CHN",
+   "lat": 31.32523,
+   "lon": 120.700287,
+   "url": "https://all.accor.com/hotel/9442/index.en.shtml",
+   "mail": "H9442-RE1@accor.com"
+  },
+  {
+   "n": "Novotel Suzhou Tai Lake Santeh",
+   "ville": "Suzhou",
+   "pays": "CHN",
+   "lat": 31.202963,
+   "lon": 120.490393,
+   "url": "https://all.accor.com/hotel/B0Y8/index.en.shtml"
+  },
+  {
+   "n": "Novotel Tianjin Drum Tower",
+   "ville": "Tianjin",
+   "pays": "CHN",
+   "lat": 39.140467,
+   "lon": 117.179479,
+   "url": "https://all.accor.com/hotel/B6R4/index.en.shtml"
+  },
+  {
+   "n": "Novotel Tianjin Meijiang",
+   "ville": "Tianjin",
+   "pays": "CHN",
+   "lat": 39.032069,
+   "lon": 117.280856,
+   "url": "https://all.accor.com/hotel/B697/index.en.shtml"
+  },
+  {
+   "n": "Novotel Wuhan Optics Valley",
+   "ville": "Wuhan",
+   "pays": "CHN",
+   "lat": 30.501097,
+   "lon": 114.415856,
+   "url": "https://all.accor.com/hotel/C5B2/index.en.shtml"
+  },
+  {
+   "n": "Novotel Wuxi",
+   "ville": "Wuxi",
+   "pays": "CHN",
+   "lat": 31.563222,
+   "lon": 120.340701,
+   "url": "https://all.accor.com/hotel/C311/index.en.shtml",
+   "mail": "Novotel_Wuxi@hworld.com"
+  },
+  {
+   "n": "Novotel Wuxi Sanyang Plaza",
+   "ville": "Wuxi",
+   "pays": "CHN",
+   "lat": 31.585608,
+   "lon": 120.295004,
+   "url": "https://all.accor.com/hotel/C5F2/index.en.shtml",
+   "mail": "NOVOTELSYGC@hworld.com"
+  },
+  {
+   "n": "Novotel Xi'an Aden",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.33071,
+   "lon": 108.991076,
+   "url": "https://all.accor.com/hotel/B8U6/index.en.shtml",
+   "mail": "reservations@novotelxaa.com"
+  },
+  {
+   "n": "Novotel Xi'an Daming Palace",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.320634,
+   "lon": 108.943527,
+   "url": "https://all.accor.com/hotel/C3D1/index.en.shtml"
+  },
+  {
+   "n": "Novotel Xi'an Xinxing",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.261732,
+   "lon": 108.988984,
+   "url": "https://all.accor.com/hotel/C2I8/index.en.shtml"
+  },
+  {
+   "n": "Novotel Xiamen Downtown",
+   "ville": "Xiamen",
+   "pays": "CHN",
+   "lat": 24.490699,
+   "lon": 118.09856,
+   "url": "https://all.accor.com/hotel/C1B0/index.en.shtml",
+   "mail": "dutymanager@novotelxm.com"
+  },
+  {
+   "n": "Novotel Xiamen International Convention Center",
+   "ville": "Xiamen",
+   "pays": "CHN",
+   "lat": 24.488779,
+   "lon": 118.188567,
+   "url": "https://all.accor.com/hotel/C4K1/index.en.shtml"
+  },
+  {
+   "n": "Novotel Xian The Bell Tower",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.26206,
+   "lon": 108.945494,
+   "url": "https://all.accor.com/hotel/B6K7/index.en.shtml"
+  },
+  {
+   "n": "Novotel Xian Xixian",
+   "ville": "Xi'an",
+   "pays": "CHN",
+   "lat": 34.341849,
+   "lon": 108.783727,
+   "url": "https://all.accor.com/hotel/B1L0/index.en.shtml"
+  },
+  {
+   "n": "Novotel Xuzhou Tongshan",
+   "ville": "Xuzhou",
+   "pays": "CHN",
+   "lat": 34.192479,
+   "lon": 117.183669,
+   "url": "https://all.accor.com/hotel/C6G4/index.en.shtml",
+   "mail": "NOVOTELXZTS@hworld.com"
+  },
+  {
+   "n": "Novotel Yancheng Exhibition Center",
+   "ville": "Yancheng",
+   "pays": "CHN",
+   "lat": 33.383572,
+   "lon": 120.215655,
+   "url": "https://all.accor.com/hotel/B840/index.en.shtml",
+   "mail": "hb840@accor.com"
+  },
+  {
+   "n": "Novotel Yangquan High-Tech Zone",
+   "ville": "Yangquan",
+   "pays": "CHN",
+   "lat": 37.50973,
+   "lon": 113.332817,
+   "url": "https://all.accor.com/hotel/C297/index.en.shtml"
+  },
+  {
+   "n": "Novotel Yangzhou City Center",
+   "ville": "Yangzhou",
+   "pays": "CHN",
+   "lat": 32.394225,
+   "lon": 119.406301,
+   "url": "https://all.accor.com/hotel/B6U1/index.en.shtml"
+  },
+  {
+   "n": "Novotel Yantai Banshan",
+   "ville": "Yantai",
+   "pays": "CHN",
+   "lat": 37.557599,
+   "lon": 121.13203,
+   "url": "https://all.accor.com/hotel/C207/index.en.shtml"
+  },
+  {
+   "n": "Novotel Yinchuan Huirong",
+   "ville": "Yinchuan",
+   "pays": "CHN",
+   "lat": 38.444905,
+   "lon": 106.209704,
+   "url": "https://all.accor.com/hotel/C3D0/index.en.shtml"
+  },
+  {
+   "n": "Novotel Yinchuan Lanxigu",
+   "ville": "Yinchuan",
+   "pays": "CHN",
+   "lat": 38.504525,
+   "lon": 106.319472,
+   "url": "https://all.accor.com/hotel/C272/index.en.shtml"
+  },
+  {
+   "n": "Novotel Zhengzhou Airport",
+   "ville": "Zhengzhou",
+   "pays": "CHN",
+   "lat": 34.595224,
+   "lon": 113.830295,
+   "url": "https://all.accor.com/hotel/A0L0/index.en.shtml",
+   "mail": "HA0L0@accor.com"
+  },
+  {
+   "n": "Novotel Zhengzhou Convention Centre",
+   "ville": "Zhengzhou",
+   "pays": "CHN",
+   "lat": 34.779447,
+   "lon": 113.723788,
+   "url": "https://all.accor.com/hotel/8258/index.en.shtml"
+  },
+  {
+   "n": "Novotel Zhoushan Luting",
+   "ville": "Zhoushan",
+   "pays": "CHN",
+   "lat": 30.013657,
+   "lon": 122.102753,
+   "url": "https://all.accor.com/hotel/C3Y7/index.en.shtml"
+  },
+  {
+   "n": "Novotel Zibo New Hongcheng",
+   "ville": "Zibo",
+   "pays": "CHN",
+   "lat": 36.852177,
+   "lon": 117.978803,
+   "url": "https://all.accor.com/hotel/C0J1/index.en.shtml",
+   "mail": "novotelzibo@hworld.com"
+  },
+  {
+   "n": "Novotel Abidjan Marcory",
+   "ville": "Abidjan",
+   "pays": "CIV",
+   "lat": 5.299264,
+   "lon": -3.985784,
+   "url": "https://all.accor.com/hotel/B1I4/index.en.shtml",
+   "mail": "hb1i4@accor.com"
+  },
+  {
+   "n": "Novotel Abidjan Plateau",
+   "ville": "Abidjan",
+   "pays": "CIV",
+   "lat": 5.316425,
+   "lon": -4.016372,
+   "url": "https://all.accor.com/hotel/0481/index.en.shtml",
+   "mail": "abidjan.reservation@accor.com"
+  },
+  {
+   "n": "Novotel Kinshasa La Gombe",
+   "ville": "Kinshasa",
+   "pays": "COD",
+   "lat": -4.30384,
+   "lon": 15.30503,
+   "url": "https://all.accor.com/hotel/B713/index.en.shtml",
+   "mail": "HB713@accor.com"
+  },
+  {
+   "n": "Novotel Kolwezi",
+   "ville": "Kolwezi",
+   "pays": "COD",
+   "lat": -10.76511,
+   "lon": 25.52663,
+   "url": "https://all.accor.com/hotel/B716/index.en.shtml",
+   "mail": "HB716@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Lubumbashi",
+   "ville": "Lubumbashi",
+   "pays": "COD",
+   "lat": -11.65595,
+   "lon": 27.45978,
+   "url": "https://all.accor.com/hotel/B714/index.en.shtml",
+   "mail": "HB714@accor.com"
+  },
+  {
+   "n": "Novotel Bogotá Parque 93",
+   "ville": "Bogotá",
+   "pays": "COL",
+   "lat": 4.67516,
+   "lon": -74.051745,
+   "url": "https://all.accor.com/hotel/B468/index.en.shtml",
+   "mail": "hb468-re@accor.com"
+  },
+  {
+   "n": "Novotel Medellín El Tesoro",
+   "ville": "Medellín",
+   "pays": "COL",
+   "lat": 6.196159,
+   "lon": -75.558192,
+   "url": "https://all.accor.com/hotel/B465/index.en.shtml",
+   "mail": "reservas.medellin@accor.com"
+  },
+  {
+   "n": "Novotel Praha Wenceslas Square",
+   "ville": "Prague",
+   "pays": "CZE",
+   "lat": 50.074942,
+   "lon": 14.428032,
+   "url": "https://all.accor.com/hotel/3194/index.en.shtml",
+   "mail": "H3194@accor.com"
+  },
+  {
+   "n": "Novotel Aachen City",
+   "ville": "Aachen",
+   "pays": "DEU",
+   "lat": 50.777675,
+   "lon": 6.09233,
+   "url": "https://all.accor.com/hotel/3557/index.en.shtml",
+   "mail": "h3557@accor.com"
+  },
+  {
+   "n": "Novotel Berlin Mitte",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.512978,
+   "lon": 13.405055,
+   "url": "https://all.accor.com/hotel/3278/index.en.shtml",
+   "mail": "H3278@accor.com"
+  },
+  {
+   "n": "Novotel Cologne City",
+   "ville": "Cologne",
+   "pays": "DEU",
+   "lat": 50.926762,
+   "lon": 6.963615,
+   "url": "https://all.accor.com/hotel/3127/index.en.shtml",
+   "mail": "H3127@accor.com"
+  },
+  {
+   "n": "Novotel Duesseldorf City West (Seestern)",
+   "ville": "Dusseldorf",
+   "pays": "DEU",
+   "lat": 51.241248,
+   "lon": 6.735687,
+   "url": "https://all.accor.com/hotel/3279/index.en.shtml",
+   "mail": "H3279@accor.com"
+  },
+  {
+   "n": "Novotel Dusseldorf Airport",
+   "ville": "Dusseldorf",
+   "pays": "DEU",
+   "lat": 51.283918,
+   "lon": 6.784652,
+   "url": "https://all.accor.com/hotel/B218/index.en.shtml",
+   "mail": "HB218@accor.com"
+  },
+  {
+   "n": "Novotel Erlangen",
+   "ville": "Erlangen",
+   "pays": "DEU",
+   "lat": 49.592866,
+   "lon": 11.013377,
+   "url": "https://all.accor.com/hotel/5376/index.en.shtml",
+   "mail": "h5376@accor.com"
+  },
+  {
+   "n": "Novotel Frankfurt City",
+   "ville": "Frankfurt",
+   "pays": "DEU",
+   "lat": 50.115482,
+   "lon": 8.642122,
+   "url": "https://all.accor.com/hotel/1049/index.en.shtml",
+   "mail": "H1049@accor.com"
+  },
+  {
+   "n": "Novotel Hamburg Central Station",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.5499,
+   "lon": 10.0056,
+   "url": "https://all.accor.com/hotel/B4C5/index.en.shtml",
+   "mail": "HB4C5@accor.com"
+  },
+  {
+   "n": "Novotel Hamburg City Alster",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.558731,
+   "lon": 10.024762,
+   "url": "https://all.accor.com/hotel/3737/index.en.shtml",
+   "mail": "h3737@accor.com"
+  },
+  {
+   "n": "Novotel Hamburg HafenCity",
+   "ville": "Hamburg",
+   "pays": "DEU",
+   "lat": 53.540939,
+   "lon": 9.996901,
+   "url": "https://all.accor.com/hotel/B129/index.en.shtml",
+   "mail": "HB129@accor.com",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "Novotel Hannover",
+   "ville": "Hanover",
+   "pays": "DEU",
+   "lat": 52.390268,
+   "lon": 9.753371,
+   "url": "https://all.accor.com/hotel/5390/index.en.shtml",
+   "mail": "h5390@accor.com"
+  },
+  {
+   "n": "Novotel Karlsruhe City",
+   "ville": "Karlsruhe",
+   "pays": "DEU",
+   "lat": 49.003601,
+   "lon": 8.401146,
+   "url": "https://all.accor.com/hotel/5400/index.en.shtml",
+   "mail": "h5400@accor.com"
+  },
+  {
+   "n": "Novotel Muenchen City Arnulfpark",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.145601,
+   "lon": 11.539065,
+   "url": "https://all.accor.com/hotel/8866/index.en.shtml",
+   "mail": "H8866@accor.com"
+  },
+  {
+   "n": "Novotel Munich Airport",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.354752,
+   "lon": 11.758225,
+   "url": "https://all.accor.com/hotel/6711/index.en.shtml",
+   "mail": "H6711@accor.com"
+  },
+  {
+   "n": "Novotel Munich City",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.129516,
+   "lon": 11.58865,
+   "url": "https://all.accor.com/hotel/3280/index.en.shtml",
+   "mail": "h3280@accor.com"
+  },
+  {
+   "n": "Novotel Munich Messe",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.133064,
+   "lon": 11.69264,
+   "url": "https://all.accor.com/hotel/5563/index.en.shtml",
+   "mail": "h5563@accor.com"
+  },
+  {
+   "n": "Novotel Münster City",
+   "ville": "Münster",
+   "pays": "DEU",
+   "lat": 51.954876,
+   "lon": 7.632117,
+   "url": "https://all.accor.com/hotel/A219/index.en.shtml",
+   "mail": "HA219@accor.com"
+  },
+  {
+   "n": "Novotel Nuernberg Centre Ville",
+   "ville": "Nuremberg",
+   "pays": "DEU",
+   "lat": 49.44695,
+   "lon": 11.085784,
+   "url": "https://all.accor.com/hotel/8274/index.en.shtml",
+   "mail": "H8274@accor.com"
+  },
+  {
+   "n": "Novotel Nuernberg Messezentrum",
+   "ville": "Nuremberg",
+   "pays": "DEU",
+   "lat": 49.411813,
+   "lon": 11.112276,
+   "url": "https://all.accor.com/hotel/0498/index.en.shtml",
+   "mail": "H0498-FO2@accor.com"
+  },
+  {
+   "n": "Novotel Regensburg Zentrum",
+   "ville": "Regensburg",
+   "pays": "DEU",
+   "lat": 49.013293,
+   "lon": 12.109813,
+   "url": "https://all.accor.com/hotel/A228/index.en.shtml",
+   "mail": "HA228@accor.com"
+  },
+  {
+   "n": "Novotel Suites Berlin City Potsdamer Platz",
+   "ville": "Berlin",
+   "pays": "DEU",
+   "lat": 52.504619,
+   "lon": 13.383228,
+   "url": "https://all.accor.com/hotel/3745/index.en.shtml",
+   "mail": "H3745@accor.com"
+  },
+  {
+   "n": "Novotel Suites Hannover City",
+   "ville": "Hanover",
+   "pays": "DEU",
+   "lat": 52.378896,
+   "lon": 9.741087,
+   "url": "https://all.accor.com/hotel/3755/index.en.shtml",
+   "mail": "h3755@accor.com"
+  },
+  {
+   "n": "Novotel Suites Muenchen Parkstadt Schwabing",
+   "ville": "Munich",
+   "pays": "DEU",
+   "lat": 48.179975,
+   "lon": 11.593131,
+   "url": "https://all.accor.com/hotel/5229/index.en.shtml",
+   "mail": "h5229@accor.com"
+  },
+  {
+   "n": "Novotel Constantine",
+   "ville": "Constantine",
+   "pays": "DZA",
+   "lat": 36.365219,
+   "lon": 6.606903,
+   "url": "https://all.accor.com/hotel/6492/index.en.shtml",
+   "mail": "h6492@accor.com"
+  },
+  {
+   "n": "Novotel Cairo 6th of October",
+   "ville": "Giza",
+   "pays": "EGY",
+   "lat": 29.996789,
+   "lon": 30.968871,
+   "url": "https://all.accor.com/hotel/3359/index.en.shtml",
+   "mail": "H3359@accor.com"
+  },
+  {
+   "n": "Novotel Cairo Airport",
+   "ville": "Cairo",
+   "pays": "EGY",
+   "lat": 30.120944,
+   "lon": 31.403,
+   "url": "https://all.accor.com/hotel/0502/index.en.shtml",
+   "mail": "H0502@accor.com"
+  },
+  {
+   "n": "Novotel Cairo El Borg",
+   "ville": "Cairo",
+   "pays": "EGY",
+   "lat": 30.04441,
+   "lon": 31.22604,
+   "url": "https://all.accor.com/hotel/6600/index.en.shtml",
+   "mail": "h6600@accor.com"
+  },
+  {
+   "n": "Novotel Marsa Alam Beach Resort",
+   "ville": "Marsa Alam",
+   "pays": "EGY",
+   "lat": 25.955,
+   "lon": 34.379167,
+   "url": "https://all.accor.com/hotel/8541/index.en.shtml",
+   "mail": "h8541@accor.com"
+  },
+  {
+   "n": "Novotel Sharm El Sheikh",
+   "ville": "Sharm El Sheikh",
+   "pays": "EGY",
+   "lat": 27.914611,
+   "lon": 34.331555,
+   "url": "https://all.accor.com/hotel/1715/index.en.shtml",
+   "mail": "H1715@accor.com"
+  },
+  {
+   "n": "Novotel Barcelona City",
+   "ville": "Barcelona",
+   "pays": "ESP",
+   "lat": 41.404259,
+   "lon": 2.191266,
+   "url": "https://all.accor.com/hotel/5560/index.en.shtml",
+   "mail": "h5560@accor.com"
+  },
+  {
+   "n": "Novotel Barcelona Cornella",
+   "ville": "Cornellà de Llobregat",
+   "pays": "ESP",
+   "lat": 41.351787,
+   "lon": 2.09047,
+   "url": "https://all.accor.com/hotel/3667/index.en.shtml",
+   "mail": "H3667@accor.com"
+  },
+  {
+   "n": "Novotel Madrid Center",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.421618,
+   "lon": -3.672168,
+   "url": "https://all.accor.com/hotel/9298/index.en.shtml",
+   "mail": "info@novotelmadridcenter.com"
+  },
+  {
+   "n": "Novotel Madrid City Las Ventas",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.441433,
+   "lon": -3.657524,
+   "url": "https://all.accor.com/hotel/0843/index.en.shtml",
+   "mail": "H0843@accor.com"
+  },
+  {
+   "n": "Novotel Madrid Feria and Airport",
+   "ville": "Madrid",
+   "pays": "ESP",
+   "lat": 40.462482,
+   "lon": -3.61447,
+   "url": "https://all.accor.com/hotel/1636/index.en.shtml",
+   "mail": "H1636@accor.com"
+  },
+  {
+   "n": "Novotel Sevilla",
+   "ville": "Seville",
+   "pays": "ESP",
+   "lat": 37.382727,
+   "lon": -5.972032,
+   "url": "https://all.accor.com/hotel/3210/index.en.shtml",
+   "mail": "h3210@accor.com"
+  },
+  {
+   "n": "Novotel Suites Malaga Centro",
+   "ville": "Málaga",
+   "pays": "ESP",
+   "lat": 36.718666,
+   "lon": -4.427143,
+   "url": "https://all.accor.com/hotel/6759/index.en.shtml",
+   "mail": "h6759@accor.com"
+  },
+  {
+   "n": "Novotel Valencia Lavant",
+   "ville": "Valencia",
+   "pays": "ESP",
+   "lat": 39.479814,
+   "lon": -0.391118,
+   "url": "https://all.accor.com/hotel/C0F6/index.en.shtml",
+   "mail": "hC0F6@accor.com"
+  },
+  {
+   "n": "Novotel Tallinn",
+   "ville": "Tallinn",
+   "pays": "EST",
+   "lat": 59.442592,
+   "lon": 24.753876,
+   "url": "https://all.accor.com/hotel/B8D0/index.en.shtml",
+   "mail": "novotel.tallinn@accor.com"
+  },
+  {
+   "n": "Novotel Nadi",
+   "ville": "Nadi",
+   "pays": "FJI",
+   "lat": -17.766271,
+   "lon": 177.461987,
+   "url": "https://all.accor.com/hotel/6287/index.en.shtml",
+   "mail": "reservations@novotelnadi.com.fj"
+  },
+  {
+   "n": "Novotel Suva Lami Bay",
+   "ville": "Suva",
+   "pays": "FJI",
+   "lat": -18.10785,
+   "lon": 178.396334,
+   "url": "https://all.accor.com/hotel/6990/index.en.shtml",
+   "mail": "reservations@novotelsuva.com.fj"
+  },
+  {
+   "n": "Novotel Aix-en-Provence Pont-de-l'Arc Fenouillères",
+   "ville": "Aix-en-Provence",
+   "pays": "FRA",
+   "lat": 43.51167,
+   "lon": 5.456976,
+   "url": "https://all.accor.com/hotel/0394/index.en.shtml",
+   "mail": "h0394-fo@accor.com"
+  },
+  {
+   "n": "Novotel Amboise",
+   "ville": "Amboise",
+   "pays": "FRA",
+   "lat": 47.397624,
+   "lon": 0.990145,
+   "url": "https://all.accor.com/hotel/0395/index.en.shtml",
+   "mail": "H0395@accor.com"
+  },
+  {
+   "n": "Novotel Amiens Pôle Jules Verne",
+   "ville": "Boves",
+   "pays": "FRA",
+   "lat": 49.864378,
+   "lon": 2.370642,
+   "url": "https://all.accor.com/hotel/0396/index.en.shtml",
+   "mail": "H0396@accor.com"
+  },
+  {
+   "n": "Novotel Angers Centre Gare",
+   "ville": "Angers",
+   "pays": "FRA",
+   "lat": 47.46469,
+   "lon": -0.5599,
+   "url": "https://all.accor.com/hotel/B5Q6/index.en.shtml",
+   "mail": "hb5q6@accor.com"
+  },
+  {
+   "n": "Novotel Angers Lac de Maine",
+   "ville": "Angers",
+   "pays": "FRA",
+   "lat": 47.468616,
+   "lon": -0.593973,
+   "url": "https://all.accor.com/hotel/1212/index.en.shtml",
+   "mail": "H1212@accor.com"
+  },
+  {
+   "n": "Novotel Annecy Centre",
+   "ville": "Annecy",
+   "pays": "FRA",
+   "lat": 45.903099,
+   "lon": 6.12251,
+   "url": "https://all.accor.com/hotel/1357/index.en.shtml",
+   "mail": "H1357@accor.com"
+  },
+  {
+   "n": "Novotel Annemasse Centre Geneva Port",
+   "ville": "Annemasse",
+   "pays": "FRA",
+   "lat": 46.19897,
+   "lon": 6.23704,
+   "url": "https://all.accor.com/hotel/B442/index.en.shtml",
+   "mail": "HB442@accor.com"
+  },
+  {
+   "n": "Novotel Antibes Sophia Antipolis",
+   "ville": "Valbonne",
+   "pays": "FRA",
+   "lat": 43.614231,
+   "lon": 7.058559,
+   "url": "https://all.accor.com/hotel/0398/index.en.shtml",
+   "mail": "h0398@accor.com"
+  },
+  {
+   "n": "Novotel Atria Nîmes Centre",
+   "ville": "Nîmes",
+   "pays": "FRA",
+   "lat": 43.835026,
+   "lon": 4.363436,
+   "url": "https://all.accor.com/hotel/0985/index.en.shtml",
+   "mail": "H0985@accor.com"
+  },
+  {
+   "n": "Novotel Avignon Centre",
+   "ville": "Avignon",
+   "pays": "FRA",
+   "lat": 43.942698,
+   "lon": 4.802439,
+   "url": "https://all.accor.com/hotel/7571/index.en.shtml",
+   "mail": "h7571@accor.com"
+  },
+  {
+   "n": "Novotel Avignon Nord",
+   "ville": "Sorgues",
+   "pays": "FRA",
+   "lat": 43.985018,
+   "lon": 4.888744,
+   "url": "https://all.accor.com/hotel/0550/index.en.shtml",
+   "mail": "H0550@accor.com"
+  },
+  {
+   "n": "Novotel Bayeux",
+   "ville": "Bayeux",
+   "pays": "FRA",
+   "lat": 49.281975,
+   "lon": -0.71842,
+   "url": "https://all.accor.com/hotel/0964/index.en.shtml",
+   "mail": "H0964@accor.com"
+  },
+  {
+   "n": "Novotel Beaune",
+   "ville": "Beaune",
+   "pays": "FRA",
+   "lat": 47.008087,
+   "lon": 4.849314,
+   "url": "https://all.accor.com/hotel/1177/index.en.shtml",
+   "mail": "H1177@accor.com"
+  },
+  {
+   "n": "Novotel Belfort Centre Atria",
+   "ville": "Belfort",
+   "pays": "FRA",
+   "lat": 47.642087,
+   "lon": 6.862314,
+   "url": "https://all.accor.com/hotel/1742/index.en.shtml",
+   "mail": "H1742@accor.com"
+  },
+  {
+   "n": "Novotel Blois Centre Val De Loire hotel",
+   "ville": "Blois",
+   "pays": "FRA",
+   "lat": 47.591677,
+   "lon": 1.33617,
+   "url": "https://all.accor.com/hotel/B2W9/index.en.shtml",
+   "mail": "HB2W9@accor.com"
+  },
+  {
+   "n": "Novotel Bordeaux Centre Gare Saint Jean",
+   "ville": "Bordeaux",
+   "pays": "FRA",
+   "lat": 44.829845,
+   "lon": -0.559565,
+   "url": "https://all.accor.com/hotel/7385/index.en.shtml",
+   "mail": "H7385@accor.com"
+  },
+  {
+   "n": "Novotel Bordeaux Centre-Ville",
+   "ville": "Bordeaux",
+   "pays": "FRA",
+   "lat": 44.835668,
+   "lon": -0.584483,
+   "url": "https://all.accor.com/hotel/1023/index.en.shtml",
+   "mail": "H1023@accor.com"
+  },
+  {
+   "n": "Novotel Bordeaux Lac",
+   "ville": "Bordeaux",
+   "pays": "FRA",
+   "lat": 44.890755,
+   "lon": -0.565941,
+   "url": "https://all.accor.com/hotel/0403/index.en.shtml",
+   "mail": "H0403@accor.com"
+  },
+  {
+   "n": "Novotel Bordeaux Merignac",
+   "ville": "Mérignac",
+   "pays": "FRA",
+   "lat": 44.835682,
+   "lon": -0.683078,
+   "url": "https://all.accor.com/hotel/0402/index.en.shtml",
+   "mail": "H0402@accor.com"
+  },
+  {
+   "n": "Novotel Bourges",
+   "ville": "Le Subdray",
+   "pays": "FRA",
+   "lat": 47.044898,
+   "lon": 2.330582,
+   "url": "https://all.accor.com/hotel/1302/index.en.shtml",
+   "mail": "h1302@accor.com"
+  },
+  {
+   "n": "Novotel Caen Côte de Nacre",
+   "ville": "Caen",
+   "pays": "FRA",
+   "lat": 49.200576,
+   "lon": -0.360265,
+   "url": "https://all.accor.com/hotel/0405/index.en.shtml",
+   "mail": "H0405@accor.com"
+  },
+  {
+   "n": "Novotel Chartres",
+   "ville": "Chartres",
+   "pays": "FRA",
+   "lat": 48.452821,
+   "lon": 1.530401,
+   "url": "https://all.accor.com/hotel/0413/index.en.shtml",
+   "mail": "H0413@accor.com"
+  },
+  {
+   "n": "Novotel Château de Versailles",
+   "ville": "Le Chesnay-Rocquencourt",
+   "pays": "FRA",
+   "lat": 48.815545,
+   "lon": 2.128515,
+   "url": "https://all.accor.com/hotel/1022/index.en.shtml",
+   "mail": "H1022@accor.com"
+  },
+  {
+   "n": "Novotel Clermont Ferrand",
+   "ville": "Clermont-Ferrand",
+   "pays": "FRA",
+   "lat": 45.786567,
+   "lon": 3.14186,
+   "url": "https://all.accor.com/hotel/1175/index.en.shtml",
+   "mail": "H1175@accor.com"
+  },
+  {
+   "n": "Novotel Deauville Beach",
+   "ville": "Deauville",
+   "pays": "FRA",
+   "lat": 49.3624,
+   "lon": 0.074211,
+   "url": "https://all.accor.com/hotel/B4Q8/index.en.shtml",
+   "mail": "HB4Q8@accor.com"
+  },
+  {
+   "n": "Novotel Dijon Sud",
+   "ville": "Marsannay-la-Côte",
+   "pays": "FRA",
+   "lat": 47.279338,
+   "lon": 5.007395,
+   "url": "https://all.accor.com/hotel/0418/index.en.shtml",
+   "mail": "H0418@accor.com"
+  },
+  {
+   "n": "Novotel Domaine de Maffliers-Demeures de Campagne",
+   "ville": "Maffliers",
+   "pays": "FRA",
+   "lat": 49.073465,
+   "lon": 2.308163,
+   "url": "https://all.accor.com/hotel/0383/index.en.shtml",
+   "mail": "H0383@accor.com"
+  },
+  {
+   "n": "Novotel Fontainebleau Ury",
+   "ville": "Ury",
+   "pays": "FRA",
+   "lat": 48.349362,
+   "lon": 2.607622,
+   "url": "https://all.accor.com/hotel/0384/index.en.shtml",
+   "mail": "H0384@accor.com"
+  },
+  {
+   "n": "Novotel Grenoble Centre",
+   "ville": "Grenoble",
+   "pays": "FRA",
+   "lat": 45.191043,
+   "lon": 5.712392,
+   "url": "https://all.accor.com/hotel/1624/index.en.shtml",
+   "mail": "H1624@accor.com"
+  },
+  {
+   "n": "Novotel Grenoble Nord Voreppe",
+   "ville": "Voreppe",
+   "pays": "FRA",
+   "lat": 45.272741,
+   "lon": 5.628952,
+   "url": "https://all.accor.com/hotel/0423/index.en.shtml",
+   "mail": "H0423@accor.com"
+  },
+  {
+   "n": "Novotel La Grande Motte Golf",
+   "ville": "La Grande-Motte",
+   "pays": "FRA",
+   "lat": 43.57118,
+   "lon": 4.102915,
+   "url": "https://all.accor.com/hotel/2190/index.en.shtml",
+   "mail": "H2190@accor.com"
+  },
+  {
+   "n": "Novotel La Rochelle Centre",
+   "ville": "La Rochelle",
+   "pays": "FRA",
+   "lat": 46.161466,
+   "lon": -1.158366,
+   "url": "https://all.accor.com/hotel/0965/index.en.shtml",
+   "mail": "H0965@accor.com"
+  },
+  {
+   "n": "Novotel Le Havre Centre Gare",
+   "ville": "Le Havre",
+   "pays": "FRA",
+   "lat": 49.491521,
+   "lon": 0.125565,
+   "url": "https://all.accor.com/hotel/5650/index.en.shtml",
+   "mail": "H5650@accor.com"
+  },
+  {
+   "n": "Novotel Le Mans",
+   "ville": "Le Mans",
+   "pays": "FRA",
+   "lat": 47.990715,
+   "lon": 0.231485,
+   "url": "https://all.accor.com/hotel/0440/index.en.shtml",
+   "mail": "H0440@accor.com"
+  },
+  {
+   "n": "Novotel Lens Noyelles",
+   "ville": "Noyelles-Godault",
+   "pays": "FRA",
+   "lat": 50.413266,
+   "lon": 2.981278,
+   "url": "https://all.accor.com/hotel/0426/index.en.shtml",
+   "mail": "h0426@accor.com"
+  },
+  {
+   "n": "Novotel Lille Aéroport",
+   "ville": "Faches-Thumesnil",
+   "pays": "FRA",
+   "lat": 50.583764,
+   "lon": 3.088417,
+   "url": "https://all.accor.com/hotel/0427/index.en.shtml",
+   "mail": "H0427@accor.com"
+  },
+  {
+   "n": "Novotel Lille Centre Gares",
+   "ville": "Lille",
+   "pays": "FRA",
+   "lat": 50.634167,
+   "lon": 3.07411,
+   "url": "https://all.accor.com/hotel/3165/index.en.shtml",
+   "mail": "H3165@accor.com"
+  },
+  {
+   "n": "Novotel Lille Centre Grand-Place",
+   "ville": "Lille",
+   "pays": "FRA",
+   "lat": 50.637001,
+   "lon": 3.058622,
+   "url": "https://all.accor.com/hotel/0918/index.en.shtml",
+   "mail": "H0918@accor.com"
+  },
+  {
+   "n": "Novotel Limoges Le Lac",
+   "ville": "Limoges",
+   "pays": "FRA",
+   "lat": 45.867428,
+   "lon": 1.270965,
+   "url": "https://all.accor.com/hotel/0431/index.en.shtml",
+   "mail": "H0431@accor.com"
+  },
+  {
+   "n": "Novotel Lyon Bron Meeting & Events",
+   "ville": "Bron",
+   "pays": "FRA",
+   "lat": 45.72512,
+   "lon": 4.929742,
+   "url": "https://all.accor.com/hotel/0436/index.en.shtml",
+   "mail": "h0436@accor.com"
+  },
+  {
+   "n": "Novotel Lyon Centre Confluence Bord de Saone",
+   "ville": "Lyon",
+   "pays": "FRA",
+   "lat": 45.74102,
+   "lon": 4.815203,
+   "url": "https://all.accor.com/hotel/7325/index.en.shtml",
+   "mail": "h7325@accor.com"
+  },
+  {
+   "n": "Novotel Lyon Gerland",
+   "ville": "Lyon",
+   "pays": "FRA",
+   "lat": 45.733052,
+   "lon": 4.823805,
+   "url": "https://all.accor.com/hotel/0736/index.en.shtml",
+   "mail": "H0736@accor.com"
+  },
+  {
+   "n": "Novotel Marne la Vallée Noisy le Grand",
+   "ville": "Noisy-le-Grand",
+   "pays": "FRA",
+   "lat": 48.838469,
+   "lon": 2.542438,
+   "url": "https://all.accor.com/hotel/1536/index.en.shtml",
+   "mail": "H1536@accor.com"
+  },
+  {
+   "n": "Novotel Marne-la-Vallée Collégien",
+   "ville": "Collégien",
+   "pays": "FRA",
+   "lat": 48.83067,
+   "lon": 2.678132,
+   "url": "https://all.accor.com/hotel/0385/index.en.shtml",
+   "mail": "h0385@accor.com"
+  },
+  {
+   "n": "Novotel Marseille Centre Gare",
+   "ville": "Marseille",
+   "pays": "FRA",
+   "lat": 43.302814,
+   "lon": 5.379416,
+   "url": "https://all.accor.com/hotel/C461/index.en.shtml",
+   "mail": "HC461@accor.com"
+  },
+  {
+   "n": "Novotel Marseille Centre Prado",
+   "ville": "Marseille",
+   "pays": "FRA",
+   "lat": 43.280726,
+   "lon": 5.387006,
+   "url": "https://all.accor.com/hotel/9013/index.en.shtml",
+   "mail": "h9013@accor.com"
+  },
+  {
+   "n": "Novotel Marseille Est Porte d'Aubagne",
+   "ville": "Marseille",
+   "pays": "FRA",
+   "lat": 43.287101,
+   "lon": 5.510384,
+   "url": "https://all.accor.com/hotel/0444/index.en.shtml",
+   "mail": "H0444@accor.com"
+  },
+  {
+   "n": "Novotel Marseille Vieux-Port",
+   "ville": "Marseille",
+   "pays": "FRA",
+   "lat": 43.292263,
+   "lon": 5.360432,
+   "url": "https://all.accor.com/hotel/0911/index.en.shtml",
+   "mail": "H0911@accor.com"
+  },
+  {
+   "n": "Novotel Massy Palaiseau",
+   "ville": "Palaiseau",
+   "pays": "FRA",
+   "lat": 48.719146,
+   "lon": 2.263697,
+   "url": "https://all.accor.com/hotel/0386/index.en.shtml",
+   "mail": "H0386@accor.com"
+  },
+  {
+   "n": "Novotel Megève Mont-Blanc Hotel****",
+   "ville": "Megève",
+   "pays": "FRA",
+   "lat": 45.859165,
+   "lon": 6.619055,
+   "url": "https://all.accor.com/hotel/B5I0/index.en.shtml",
+   "mail": "HB5I0@accor.com"
+  },
+  {
+   "n": "Novotel Metz Amnéville",
+   "ville": "Hauconcourt",
+   "pays": "FRA",
+   "lat": 49.217668,
+   "lon": 6.171532,
+   "url": "https://all.accor.com/hotel/0446/index.en.shtml",
+   "mail": "H0446@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Metz Centre",
+   "ville": "Metz",
+   "pays": "FRA",
+   "lat": 49.117872,
+   "lon": 6.179327,
+   "url": "https://all.accor.com/hotel/0589/index.en.shtml",
+   "mail": "H0589@accor.com"
+  },
+  {
+   "n": "Novotel Montpellier",
+   "ville": "Montpellier",
+   "pays": "FRA",
+   "lat": 43.589971,
+   "lon": 3.8924,
+   "url": "https://all.accor.com/hotel/0450/index.en.shtml",
+   "mail": "H0450@accor.com"
+  },
+  {
+   "n": "Novotel Mulhouse Bâle Fribourg",
+   "ville": "Sausheim",
+   "pays": "FRA",
+   "lat": 47.780174,
+   "lon": 7.387598,
+   "url": "https://all.accor.com/hotel/0452/index.en.shtml",
+   "mail": "H0452@accor.com"
+  },
+  {
+   "n": "Novotel Mâcon Nord - Porte de Bourgogne",
+   "ville": "Mâcon",
+   "pays": "FRA",
+   "lat": 46.36623,
+   "lon": 4.842243,
+   "url": "https://all.accor.com/hotel/0438/index.en.shtml",
+   "mail": "h0438@accor.com"
+  },
+  {
+   "n": "Novotel Nancy",
+   "ville": "Laxou",
+   "pays": "FRA",
+   "lat": 48.695409,
+   "lon": 6.124416,
+   "url": "https://all.accor.com/hotel/0407/index.en.shtml",
+   "mail": "H0407@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Nantes Carquefou",
+   "ville": "Carquefou",
+   "pays": "FRA",
+   "lat": 47.283785,
+   "lon": -1.455375,
+   "url": "https://all.accor.com/hotel/0410/index.en.shtml",
+   "mail": "H0410@accor.com"
+  },
+  {
+   "n": "Novotel Nantes Centre Bord de Loire",
+   "ville": "Nantes",
+   "pays": "FRA",
+   "lat": 47.207001,
+   "lon": -1.548459,
+   "url": "https://all.accor.com/hotel/7296/index.en.shtml",
+   "mail": "H7296@accor.com"
+  },
+  {
+   "n": "Novotel Nantes Centre Gare",
+   "ville": "Nantes",
+   "pays": "FRA",
+   "lat": 47.213896,
+   "lon": -1.542919,
+   "url": "https://all.accor.com/hotel/1571/index.en.shtml",
+   "mail": "H1571@accor.com"
+  },
+  {
+   "n": "Novotel Narbonne Sud",
+   "ville": "Narbonne",
+   "pays": "FRA",
+   "lat": 43.168675,
+   "lon": 2.986479,
+   "url": "https://all.accor.com/hotel/0412/index.en.shtml",
+   "mail": "H0412@accor.com"
+  },
+  {
+   "n": "Novotel Nice Airport Cap 3000",
+   "ville": "Saint-Laurent-du-Var",
+   "pays": "FRA",
+   "lat": 43.658729,
+   "lon": 7.194983,
+   "url": "https://all.accor.com/hotel/0414/index.en.shtml",
+   "mail": "h0414@accor.com"
+  },
+  {
+   "n": "Novotel Nice Arénas Airport",
+   "ville": "Nice",
+   "pays": "FRA",
+   "lat": 43.666994,
+   "lon": 7.213948,
+   "url": "https://all.accor.com/hotel/0478/index.en.shtml",
+   "mail": "H0478@accor.com"
+  },
+  {
+   "n": "Novotel Nice Centre Vieux Nice",
+   "ville": "Nice",
+   "pays": "FRA",
+   "lat": 43.707912,
+   "lon": 7.28171,
+   "url": "https://all.accor.com/hotel/1103/index.en.shtml",
+   "mail": "H1103@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Orléans Centre Gare",
+   "ville": "Orléans",
+   "pays": "FRA",
+   "lat": 47.90602,
+   "lon": 1.90619,
+   "url": "https://all.accor.com/hotel/B6T9/index.en.shtml",
+   "mail": "hb6t9@accor.com"
+  },
+  {
+   "n": "Novotel Orléans Chemins Sologne-Demeures Campagne",
+   "ville": "Orléans",
+   "pays": "FRA",
+   "lat": 47.814475,
+   "lon": 1.928791,
+   "url": "https://all.accor.com/hotel/0419/index.en.shtml",
+   "mail": "H0419@accor.com"
+  },
+  {
+   "n": "Novotel Orléans St Jean de Braye",
+   "ville": "Saint-Jean-de-Braye",
+   "pays": "FRA",
+   "lat": 47.922455,
+   "lon": 1.988765,
+   "url": "https://all.accor.com/hotel/1075/index.en.shtml",
+   "mail": "H1075@accor.com"
+  },
+  {
+   "n": "Novotel Paris 13 Porte d'Italie",
+   "ville": "Le Kremlin-Bicêtre",
+   "pays": "FRA",
+   "lat": 48.816057,
+   "lon": 2.364374,
+   "url": "https://all.accor.com/hotel/5586/index.en.shtml",
+   "mail": "H5586@accor.com"
+  },
+  {
+   "n": "Novotel Paris 14 Porte d'Orléans",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.819773,
+   "lon": 2.325805,
+   "url": "https://all.accor.com/hotel/1834/index.en.shtml",
+   "mail": "H1834@accor.com"
+  },
+  {
+   "n": "Novotel Paris 17",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.891774,
+   "lon": 2.301846,
+   "url": "https://all.accor.com/hotel/4987/index.en.shtml",
+   "mail": "H4987@accor.com"
+  },
+  {
+   "n": "Novotel Paris 20 Belleville",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.869519,
+   "lon": 2.380138,
+   "url": "https://all.accor.com/hotel/B4F3/index.en.shtml",
+   "mail": "hb4f3@accor.com"
+  },
+  {
+   "n": "Novotel Paris Centre Bercy",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.838944,
+   "lon": 2.380797,
+   "url": "https://all.accor.com/hotel/0935/index.en.shtml",
+   "mail": "h0935@accor.com"
+  },
+  {
+   "n": "Novotel Paris Centre Gare Montparnasse",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.838455,
+   "lon": 2.315204,
+   "url": "https://all.accor.com/hotel/5060/index.en.shtml",
+   "mail": "H5060@accor.com"
+  },
+  {
+   "n": "Novotel Paris Centre Tour Eiffel",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.849778,
+   "lon": 2.282836,
+   "url": "https://all.accor.com/hotel/3546/index.en.shtml",
+   "mail": "H3546@accor.com"
+  },
+  {
+   "n": "Novotel Paris Charenton-le-Pont",
+   "ville": "Charenton-le-Pont",
+   "pays": "FRA",
+   "lat": 48.826296,
+   "lon": 2.405574,
+   "url": "https://all.accor.com/hotel/1549/index.en.shtml",
+   "mail": "H1549@accor.com"
+  },
+  {
+   "n": "Novotel Paris Charles-de-Gaulle Airport",
+   "ville": "Tremblay-en-France",
+   "pays": "FRA",
+   "lat": 49.008766,
+   "lon": 2.561514,
+   "url": "https://all.accor.com/hotel/1014/index.en.shtml",
+   "mail": "H1014@accor.com"
+  },
+  {
+   "n": "Novotel Paris Coeur d'Orly Airport",
+   "ville": "Paray-Vieille-Poste",
+   "pays": "FRA",
+   "lat": 48.732005,
+   "lon": 2.369843,
+   "url": "https://all.accor.com/hotel/7327/index.en.shtml",
+   "mail": "H7327@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Paris Créteil Le Lac",
+   "ville": "Créteil",
+   "pays": "FRA",
+   "lat": 48.780783,
+   "lon": 2.446389,
+   "url": "https://all.accor.com/hotel/0382/index.en.shtml",
+   "mail": "H0382@accor.com"
+  },
+  {
+   "n": "Novotel Paris Est Centre De Conference",
+   "ville": "Bagnolet",
+   "pays": "FRA",
+   "lat": 48.863202,
+   "lon": 2.414708,
+   "url": "https://all.accor.com/hotel/0380/index.en.shtml",
+   "mail": "H0380@accor.com"
+  },
+  {
+   "n": "Novotel Paris Gare de Lyon",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.84538,
+   "lon": 2.375301,
+   "url": "https://all.accor.com/hotel/1735/index.en.shtml",
+   "mail": "h1735@accor.com"
+  },
+  {
+   "n": "Novotel Paris La Defense Nanterre",
+   "ville": "Nanterre",
+   "pays": "FRA",
+   "lat": 48.896354,
+   "lon": 2.219383,
+   "url": "https://all.accor.com/hotel/B6T8/index.en.shtml",
+   "mail": "HB6T8@accor.com"
+  },
+  {
+   "n": "Novotel Paris La Défense Esplanade",
+   "ville": "Courbevoie",
+   "pays": "FRA",
+   "lat": 48.88805,
+   "lon": 2.253039,
+   "url": "https://all.accor.com/hotel/0747/index.en.shtml",
+   "mail": "H0747@accor.com"
+  },
+  {
+   "n": "Novotel Paris Les Halles",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.86053,
+   "lon": 2.346531,
+   "url": "https://all.accor.com/hotel/0785/index.en.shtml",
+   "mail": "H0785@accor.com"
+  },
+  {
+   "n": "Novotel Paris Nord Expo Aulnay",
+   "ville": "Aulnay-sous-Bois",
+   "pays": "FRA",
+   "lat": 48.95322,
+   "lon": 2.485077,
+   "url": "https://all.accor.com/hotel/0387/index.en.shtml",
+   "mail": "H0387@accor.com"
+  },
+  {
+   "n": "Novotel Paris Orly Rungis",
+   "ville": "Rungis",
+   "pays": "FRA",
+   "lat": 48.755012,
+   "lon": 2.350182,
+   "url": "https://all.accor.com/hotel/1628/index.en.shtml",
+   "mail": "H1628@accor.com"
+  },
+  {
+   "n": "Novotel Paris Pont de Sevres",
+   "ville": "Sèvres",
+   "pays": "FRA",
+   "lat": 48.826951,
+   "lon": 2.221632,
+   "url": "https://all.accor.com/hotel/1979/index.en.shtml",
+   "mail": "H1979@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Paris Porte de Versailles",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.830077,
+   "lon": 2.292245,
+   "url": "https://all.accor.com/hotel/A7L6/index.en.shtml",
+   "mail": "HA7L6@accor.com"
+  },
+  {
+   "n": "Novotel Paris Roissy CDG Convention",
+   "ville": "Roissy-en-France",
+   "pays": "FRA",
+   "lat": 48.998928,
+   "lon": 2.517808,
+   "url": "https://all.accor.com/hotel/5418/index.en.shtml",
+   "mail": "H5418@accor.com"
+  },
+  {
+   "n": "Novotel Paris Rueil Malmaison",
+   "ville": "Rueil-Malmaison",
+   "pays": "FRA",
+   "lat": 48.888335,
+   "lon": 2.168289,
+   "url": "https://all.accor.com/hotel/1609/index.en.shtml",
+   "mail": "H1609@accor.com"
+  },
+  {
+   "n": "Novotel Paris Saclay",
+   "ville": "Saclay",
+   "pays": "FRA",
+   "lat": 48.732941,
+   "lon": 2.169285,
+   "url": "https://all.accor.com/hotel/0392/index.en.shtml",
+   "mail": "H0392@accor.com"
+  },
+  {
+   "n": "Novotel Paris Stade Basilique",
+   "ville": "Saint-Denis",
+   "pays": "FRA",
+   "lat": 48.930016,
+   "lon": 2.357085,
+   "url": "https://all.accor.com/hotel/9720/index.en.shtml",
+   "mail": "H9720@accor.com"
+  },
+  {
+   "n": "Novotel Paris Suresnes Longchamp",
+   "ville": "Suresnes",
+   "pays": "FRA",
+   "lat": 48.870318,
+   "lon": 2.229935,
+   "url": "https://all.accor.com/hotel/1143/index.en.shtml",
+   "mail": "H1143@accor.com"
+  },
+  {
+   "n": "Novotel Paris Val de Fontenay",
+   "ville": "Fontenay-sous-Bois",
+   "pays": "FRA",
+   "lat": 48.853428,
+   "lon": 2.487381,
+   "url": "https://all.accor.com/hotel/B6S6/index.en.shtml",
+   "mail": "HB6S6-FO@accor.com"
+  },
+  {
+   "n": "Novotel Paris Vaugirard Montparnasse",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.83997,
+   "lon": 2.30303,
+   "url": "https://all.accor.com/hotel/1978/index.en.shtml",
+   "mail": "H1978@accor.com"
+  },
+  {
+   "n": "Novotel Pau Pyrénées",
+   "ville": "Lescar",
+   "pays": "FRA",
+   "lat": 43.318028,
+   "lon": -0.431836,
+   "url": "https://all.accor.com/hotel/0421/index.en.shtml",
+   "mail": "H0421@accor.com"
+  },
+  {
+   "n": "Novotel Perpignan Rivesaltes",
+   "ville": "Rivesaltes",
+   "pays": "FRA",
+   "lat": 42.783465,
+   "lon": 2.904049,
+   "url": "https://all.accor.com/hotel/0424/index.en.shtml",
+   "mail": "H0424@accor.com"
+  },
+  {
+   "n": "Novotel Poissy Orgeval",
+   "ville": "Orgeval",
+   "pays": "FRA",
+   "lat": 48.924561,
+   "lon": 1.996545,
+   "url": "https://all.accor.com/hotel/0390/index.en.shtml",
+   "mail": "H0390@accor.com"
+  },
+  {
+   "n": "Novotel Poitiers Site du Futuroscope",
+   "ville": "Chasseneuil-du-Poitou",
+   "pays": "FRA",
+   "lat": 46.669136,
+   "lon": 0.361278,
+   "url": "https://all.accor.com/hotel/1596/index.en.shtml",
+   "mail": "H1596@accor.com"
+  },
+  {
+   "n": "Novotel Reims Tinqueux",
+   "ville": "Tinqueux",
+   "pays": "FRA",
+   "lat": 49.252785,
+   "lon": 3.977426,
+   "url": "https://all.accor.com/hotel/0428/index.en.shtml",
+   "mail": "H0428@accor.com"
+  },
+  {
+   "n": "Novotel Rennes Alma",
+   "ville": "Rennes",
+   "pays": "FRA",
+   "lat": 48.082036,
+   "lon": -1.682625,
+   "url": "https://all.accor.com/hotel/0430/index.en.shtml",
+   "mail": "h0430@accor.com"
+  },
+  {
+   "n": "Novotel Resort & Spa Biarritz Anglet",
+   "ville": "Anglet",
+   "pays": "FRA",
+   "lat": 43.477126,
+   "lon": -1.525803,
+   "url": "https://all.accor.com/hotel/0994/index.en.shtml",
+   "mail": "H0994@accor.com"
+  },
+  {
+   "n": "Novotel Roissy Saint-Witz",
+   "ville": "Saint-Witz",
+   "pays": "FRA",
+   "lat": 49.087884,
+   "lon": 2.548601,
+   "url": "https://all.accor.com/hotel/0459/index.en.shtml",
+   "mail": "h0459@accor.com"
+  },
+  {
+   "n": "Novotel Rouen Centre Cathédrale",
+   "ville": "Rouen",
+   "pays": "FRA",
+   "lat": 49.438851,
+   "lon": 1.089955,
+   "url": "https://all.accor.com/hotel/B919/index.en.shtml",
+   "mail": "hb919@accor.com"
+  },
+  {
+   "n": "Novotel Rouen Sud Zénith Parc Expo",
+   "ville": "Saint-Étienne-du-Rouvray",
+   "pays": "FRA",
+   "lat": 49.389931,
+   "lon": 1.059331,
+   "url": "https://all.accor.com/hotel/0432/index.en.shtml",
+   "mail": "H0432@accor.com"
+  },
+  {
+   "n": "Novotel Saint Brieuc Central Station",
+   "ville": "Saint-Brieuc",
+   "pays": "FRA",
+   "lat": 48.508309,
+   "lon": -2.762395,
+   "url": "https://all.accor.com/hotel/B0L8/index.en.shtml",
+   "mail": "hb0l8@accor.com"
+  },
+  {
+   "n": "Novotel Saint-Avold",
+   "ville": "Saint-Avold",
+   "pays": "FRA",
+   "lat": 49.127972,
+   "lon": 6.711644,
+   "url": "https://all.accor.com/hotel/0433/index.en.shtml",
+   "mail": "H0433@accor.com"
+  },
+  {
+   "n": "Novotel Saint-Quentin in Yvelines",
+   "ville": "Magny-les-Hameaux",
+   "pays": "FRA",
+   "lat": 48.754464,
+   "lon": 2.074849,
+   "url": "https://all.accor.com/hotel/1139/index.en.shtml",
+   "mail": "H1139@accor.com"
+  },
+  {
+   "n": "Novotel Saint-Étienne Centre Gare",
+   "ville": "Saint-Étienne",
+   "pays": "FRA",
+   "lat": 45.442398,
+   "lon": 4.400851,
+   "url": "https://all.accor.com/hotel/B2Q4/index.en.shtml",
+   "mail": "HB2Q4@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Senart Golf de Greenparc",
+   "ville": "Saint-Pierre-du-Perray",
+   "pays": "FRA",
+   "lat": 48.623695,
+   "lon": 2.521079,
+   "url": "https://all.accor.com/hotel/1783/index.en.shtml",
+   "mail": "H1783@accor.com"
+  },
+  {
+   "n": "Novotel Spa Rennes Centre Gare",
+   "ville": "Rennes",
+   "pays": "FRA",
+   "lat": 48.105781,
+   "lon": -1.672943,
+   "url": "https://all.accor.com/hotel/7383/index.en.shtml",
+   "mail": "H7383@accor.com"
+  },
+  {
+   "n": "Novotel Strasbourg Centre Halles",
+   "ville": "Strasbourg",
+   "pays": "FRA",
+   "lat": 48.586125,
+   "lon": 7.74299,
+   "url": "https://all.accor.com/hotel/0439/index.en.shtml",
+   "mail": "H0439@accor.com"
+  },
+  {
+   "n": "Novotel Suites Cannes Centre",
+   "ville": "Cannes",
+   "pays": "FRA",
+   "lat": 43.558052,
+   "lon": 7.016895,
+   "url": "https://all.accor.com/hotel/3460/index.en.shtml",
+   "mail": "h3460@accor.com"
+  },
+  {
+   "n": "Novotel Suites Clermont Ferrand Polydome",
+   "ville": "Clermont-Ferrand",
+   "pays": "FRA",
+   "lat": 45.785396,
+   "lon": 3.10208,
+   "url": "https://all.accor.com/hotel/6306/index.en.shtml",
+   "mail": "H6306@accor.com"
+  },
+  {
+   "n": "Novotel Suites Colmar Centre",
+   "ville": "Colmar",
+   "pays": "FRA",
+   "lat": 48.071587,
+   "lon": 7.359924,
+   "url": "https://all.accor.com/hotel/A9P3/index.en.shtml",
+   "mail": "HA9P3@accor.com"
+  },
+  {
+   "n": "Novotel Suites Gare Lille Europe",
+   "ville": "Lille",
+   "pays": "FRA",
+   "lat": 50.638861,
+   "lon": 3.076622,
+   "url": "https://all.accor.com/hotel/5240/index.en.shtml",
+   "mail": "H5240@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Suites Marseille Centre Euromed",
+   "ville": "Marseille",
+   "pays": "FRA",
+   "lat": 43.308559,
+   "lon": 5.367637,
+   "url": "https://all.accor.com/hotel/6189/index.en.shtml",
+   "mail": "h6189@accor.com"
+  },
+  {
+   "n": "Novotel Suites Montpellier",
+   "ville": "Montpellier",
+   "pays": "FRA",
+   "lat": 43.609733,
+   "lon": 3.895011,
+   "url": "https://all.accor.com/hotel/6017/index.en.shtml",
+   "mail": "H6017@accor.com"
+  },
+  {
+   "n": "Novotel Suites Nancy Centre",
+   "ville": "Nancy",
+   "pays": "FRA",
+   "lat": 48.692806,
+   "lon": 6.195156,
+   "url": "https://all.accor.com/hotel/5946/index.en.shtml",
+   "mail": "H5946@accor.com"
+  },
+  {
+   "n": "Novotel Suites Nice Airport",
+   "ville": "Nice",
+   "pays": "FRA",
+   "lat": 43.669652,
+   "lon": 7.216111,
+   "url": "https://all.accor.com/hotel/6513/index.en.shtml",
+   "mail": "h6513@accor.com"
+  },
+  {
+   "n": "Novotel Suites Paris CDG Airport Villepinte",
+   "ville": "Roissy-en-France",
+   "pays": "FRA",
+   "lat": 48.989437,
+   "lon": 2.512914,
+   "url": "https://all.accor.com/hotel/3324/index.en.shtml",
+   "mail": "H3324@accor.com"
+  },
+  {
+   "n": "Novotel Suites Paris Expo Porte de Versailles",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.827609,
+   "lon": 2.305421,
+   "url": "https://all.accor.com/hotel/9400/index.en.shtml",
+   "mail": "H9400@accor.com"
+  },
+  {
+   "n": "Novotel Suites Paris Issy les Moulineaux",
+   "ville": "Issy-les-Moulineaux",
+   "pays": "FRA",
+   "lat": 48.829056,
+   "lon": 2.263317,
+   "url": "https://all.accor.com/hotel/7115/index.en.shtml",
+   "mail": "H7115@accor.com"
+  },
+  {
+   "n": "Novotel Suites Paris Montreuil Vincennes",
+   "ville": "Paris",
+   "pays": "FRA",
+   "lat": 48.855823,
+   "lon": 2.414956,
+   "url": "https://all.accor.com/hotel/3239/index.en.shtml",
+   "mail": "H3239@accor.com"
+  },
+  {
+   "n": "Novotel Suites Paris Stade de France",
+   "ville": "Saint-Denis",
+   "pays": "FRA",
+   "lat": 48.923618,
+   "lon": 2.362594,
+   "url": "https://all.accor.com/hotel/3325/index.en.shtml",
+   "mail": "H3325@accor.com"
+  },
+  {
+   "n": "Novotel Suites Perpignan Centre",
+   "ville": "Perpignan",
+   "pays": "FRA",
+   "lat": 42.701538,
+   "lon": 2.890059,
+   "url": "https://all.accor.com/hotel/6514/index.en.shtml",
+   "mail": "H6514@accor.com"
+  },
+  {
+   "n": "Novotel Suites Reims Centre",
+   "ville": "Reims",
+   "pays": "FRA",
+   "lat": 49.261425,
+   "lon": 4.02486,
+   "url": "https://all.accor.com/hotel/7237/index.en.shtml",
+   "mail": "H7237@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Suites Rouen Normandie",
+   "ville": "Rouen",
+   "pays": "FRA",
+   "lat": 49.443171,
+   "lon": 1.075523,
+   "url": "https://all.accor.com/hotel/6342/index.en.shtml",
+   "mail": "h6342@accor.com"
+  },
+  {
+   "n": "Novotel Thalassa Le Touquet",
+   "ville": "Le Touquet-Paris-Plage",
+   "pays": "FRA",
+   "lat": 50.51445,
+   "lon": 1.57859,
+   "url": "https://all.accor.com/hotel/0449/index.en.shtml",
+   "mail": "h0449@accor.com"
+  },
+  {
+   "n": "Novotel Toulouse Centre Compans Caffarelli",
+   "ville": "Toulouse",
+   "pays": "FRA",
+   "lat": 43.611186,
+   "lon": 1.431439,
+   "url": "https://all.accor.com/hotel/0906/index.en.shtml",
+   "mail": "H0906@accor.com"
+  },
+  {
+   "n": "Novotel Toulouse Centre Wilson",
+   "ville": "Toulouse",
+   "pays": "FRA",
+   "lat": 43.605235,
+   "lon": 1.447107,
+   "url": "https://all.accor.com/hotel/8505/index.en.shtml",
+   "mail": "H8505@accor.com"
+  },
+  {
+   "n": "Novotel Toulouse Purpan Airport",
+   "ville": "Toulouse",
+   "pays": "FRA",
+   "lat": 43.605646,
+   "lon": 1.39897,
+   "url": "https://all.accor.com/hotel/0445/index.en.shtml",
+   "mail": "H0445@accor.com"
+  },
+  {
+   "n": "Novotel Tours Centre Gare",
+   "ville": "Tours",
+   "pays": "FRA",
+   "lat": 47.388738,
+   "lon": 0.69574,
+   "url": "https://all.accor.com/hotel/A312/index.en.shtml",
+   "mail": "HA312@accor.com"
+  },
+  {
+   "n": "Novotel Valence Sud",
+   "ville": "Valence",
+   "pays": "FRA",
+   "lat": 44.918417,
+   "lon": 4.877552,
+   "url": "https://all.accor.com/hotel/0455/index.en.shtml",
+   "mail": "h0455@accor.com"
+  },
+  {
+   "n": "Novotel Valenciennes",
+   "ville": "Rouvignies",
+   "pays": "FRA",
+   "lat": 50.337038,
+   "lon": 3.454964,
+   "url": "https://all.accor.com/hotel/0456/index.en.shtml",
+   "mail": "h0456@accor.com"
+  },
+  {
+   "n": "Novotel Évry-Courcouronnes",
+   "ville": "Évry-Courcouronnes",
+   "pays": "FRA",
+   "lat": 48.616784,
+   "lon": 2.425259,
+   "url": "https://all.accor.com/hotel/0389/index.en.shtml",
+   "mail": "h0389@accor.com"
+  },
+  {
+   "n": "Novotel Birmingham Airport",
+   "ville": "Birmingham",
+   "pays": "GBR",
+   "lat": 52.452778,
+   "lon": -1.731804,
+   "url": "https://all.accor.com/hotel/1158/index.en.shtml",
+   "mail": "h1158@accor.com"
+  },
+  {
+   "n": "Novotel Birmingham Centre",
+   "ville": "Birmingham",
+   "pays": "GBR",
+   "lat": 52.476406,
+   "lon": -1.912898,
+   "url": "https://all.accor.com/hotel/1077/index.en.shtml",
+   "mail": "h1077@accor.com"
+  },
+  {
+   "n": "Novotel Bristol Centre",
+   "ville": "Bristol",
+   "pays": "GBR",
+   "lat": 51.450786,
+   "lon": -2.586452,
+   "url": "https://all.accor.com/hotel/5622/index.en.shtml",
+   "mail": "H5622@accor.com"
+  },
+  {
+   "n": "Novotel Cambridge North",
+   "ville": "Cambridge",
+   "pays": "GBR",
+   "lat": 52.2246,
+   "lon": 0.1571,
+   "url": "https://all.accor.com/hotel/B2Z3/index.en.shtml",
+   "mail": "HB2Z3@accor.com"
+  },
+  {
+   "n": "Novotel Cardiff Centre",
+   "ville": "Cardiff",
+   "pays": "GBR",
+   "lat": 51.47643,
+   "lon": -3.167866,
+   "url": "https://all.accor.com/hotel/5982/index.en.shtml",
+   "mail": "H5982@accor.com"
+  },
+  {
+   "n": "Novotel Coventry M6 J3",
+   "ville": "Coventry",
+   "pays": "GBR",
+   "lat": 52.458137,
+   "lon": -1.48902,
+   "url": "https://all.accor.com/hotel/0506/index.en.shtml",
+   "mail": "H0506@accor.com"
+  },
+  {
+   "n": "Novotel Edinburgh Centre",
+   "ville": "Edinburgh",
+   "pays": "GBR",
+   "lat": 55.944912,
+   "lon": -3.199603,
+   "url": "https://all.accor.com/hotel/3271/index.en.shtml",
+   "mail": "H3271@accor.com"
+  },
+  {
+   "n": "Novotel Edinburgh Park",
+   "ville": "Edinburgh",
+   "pays": "GBR",
+   "lat": 55.92657,
+   "lon": -3.310871,
+   "url": "https://all.accor.com/hotel/6515/index.en.shtml",
+   "mail": "h6515@accor.com"
+  },
+  {
+   "n": "Novotel Glasgow Centre",
+   "ville": "Glasgow",
+   "pays": "GBR",
+   "lat": 55.864361,
+   "lon": -4.265344,
+   "url": "https://all.accor.com/hotel/3136/index.en.shtml",
+   "mail": "H3136@accor.com"
+  },
+  {
+   "n": "Novotel Ipswich Centre",
+   "ville": "Ipswich",
+   "pays": "GBR",
+   "lat": 52.05321,
+   "lon": 1.152622,
+   "url": "https://all.accor.com/hotel/0995/index.en.shtml",
+   "mail": "sl@novoips.co.uk"
+  },
+  {
+   "n": "Novotel Leeds Centre",
+   "ville": "Leeds",
+   "pays": "GBR",
+   "lat": 53.795645,
+   "lon": -1.551394,
+   "url": "https://all.accor.com/hotel/3270/index.en.shtml",
+   "mail": "h3270@accor.com"
+  },
+  {
+   "n": "Novotel Leicester",
+   "ville": "Leicester",
+   "pays": "GBR",
+   "lat": 52.636879,
+   "lon": -1.139759,
+   "url": "https://all.accor.com/hotel/A9P4/index.en.shtml",
+   "mail": "HA9P4@accor.com"
+  },
+  {
+   "n": "Novotel Liverpool Centre",
+   "ville": "Liverpool",
+   "pays": "GBR",
+   "lat": 53.403169,
+   "lon": -2.984534,
+   "url": "https://all.accor.com/hotel/6495/index.en.shtml",
+   "mail": "h6495@accor.com"
+  },
+  {
+   "n": "Novotel Liverpool Paddington Village",
+   "ville": "Liverpool",
+   "pays": "GBR",
+   "lat": 53.407111,
+   "lon": -2.959996,
+   "url": "https://all.accor.com/hotel/B737/index.en.shtml",
+   "mail": "hb737@accor.com"
+  },
+  {
+   "n": "Novotel London Blackfriars",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.505157,
+   "lon": -0.104709,
+   "url": "https://all.accor.com/hotel/7942/index.en.shtml",
+   "mail": "H7942@accor.com"
+  },
+  {
+   "n": "Novotel London Brentford",
+   "ville": "Brentford",
+   "pays": "GBR",
+   "lat": 51.491003,
+   "lon": -0.302124,
+   "url": "https://all.accor.com/hotel/6995/index.en.shtml",
+   "mail": "h6995-fo1@accor.com"
+  },
+  {
+   "n": "Novotel London Bridge",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.50572,
+   "lon": -0.095408,
+   "url": "https://all.accor.com/hotel/3269/index.en.shtml",
+   "mail": "H3269@accor.com"
+  },
+  {
+   "n": "Novotel London Canary Wharf",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.501331,
+   "lon": -0.023293,
+   "url": "https://all.accor.com/hotel/9057/index.en.shtml",
+   "mail": "h9057@accor.com"
+  },
+  {
+   "n": "Novotel London Excel",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.507934,
+   "lon": 0.023242,
+   "url": "https://all.accor.com/hotel/3656/index.en.shtml",
+   "mail": "H3656@accor.com"
+  },
+  {
+   "n": "Novotel London Heathrow Airport T1 T2 and T3",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.4814,
+   "lon": -0.4448,
+   "url": "https://all.accor.com/hotel/A1C1/index.en.shtml",
+   "mail": "HA1C1@accor.com"
+  },
+  {
+   "n": "Novotel London Paddington",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.519047,
+   "lon": -0.182547,
+   "url": "https://all.accor.com/hotel/6455/index.en.shtml",
+   "mail": "H6455@accor.com"
+  },
+  {
+   "n": "Novotel London Stansted Airport",
+   "ville": "Stansted",
+   "pays": "GBR",
+   "lat": 51.876566,
+   "lon": 0.211697,
+   "url": "https://all.accor.com/hotel/B0N4/index.en.shtml",
+   "mail": "hb0n4@accor.com"
+  },
+  {
+   "n": "Novotel London Tower Bridge",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.510794,
+   "lon": -0.077606,
+   "url": "https://all.accor.com/hotel/3107/index.en.shtml",
+   "mail": "H3107@accor.com"
+  },
+  {
+   "n": "Novotel London Waterloo",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.494861,
+   "lon": -0.118287,
+   "url": "https://all.accor.com/hotel/1785/index.en.shtml",
+   "mail": "H1785@accor.com"
+  },
+  {
+   "n": "Novotel London Wembley",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.56129,
+   "lon": -0.279293,
+   "url": "https://all.accor.com/hotel/9389/index.en.shtml",
+   "mail": "H9389@accor.com"
+  },
+  {
+   "n": "Novotel London West",
+   "ville": "London",
+   "pays": "GBR",
+   "lat": 51.492115,
+   "lon": -0.219759,
+   "url": "https://all.accor.com/hotel/0737/index.en.shtml",
+   "mail": "H0737@accor.com"
+  },
+  {
+   "n": "Novotel Manchester West",
+   "ville": "Manchester",
+   "pays": "GBR",
+   "lat": 53.50145,
+   "lon": -2.384557,
+   "url": "https://all.accor.com/hotel/0907/index.en.shtml",
+   "mail": "H0907@accor.com"
+  },
+  {
+   "n": "Novotel Milton Keynes",
+   "ville": "Milton Keynes",
+   "pays": "GBR",
+   "lat": 52.053043,
+   "lon": -0.770344,
+   "url": "https://all.accor.com/hotel/3272/index.en.shtml",
+   "mail": "H3272@accor.com"
+  },
+  {
+   "n": "Novotel Newcastle Airport",
+   "ville": "Newcastle Upon Tyne",
+   "pays": "GBR",
+   "lat": 55.007732,
+   "lon": -1.667603,
+   "url": "https://all.accor.com/hotel/1118/index.en.shtml",
+   "mail": "H1118@accor.com"
+  },
+  {
+   "n": "Novotel Nottingham Derby",
+   "ville": "Nottingham",
+   "pays": "GBR",
+   "lat": 52.910782,
+   "lon": -1.298882,
+   "url": "https://all.accor.com/hotel/0507/index.en.shtml",
+   "mail": "H0507@accor.com"
+  },
+  {
+   "n": "Novotel Reading Centre",
+   "ville": "Reading",
+   "pays": "GBR",
+   "lat": 51.456745,
+   "lon": -0.972343,
+   "url": "https://all.accor.com/hotel/5432/index.en.shtml",
+   "mail": "H5432@accor.com"
+  },
+  {
+   "n": "Novotel Sheffield Centre",
+   "ville": "Sheffield",
+   "pays": "GBR",
+   "lat": 53.379081,
+   "lon": -1.46742,
+   "url": "https://all.accor.com/hotel/1348/index.en.shtml",
+   "mail": "H1348@accor.com"
+  },
+  {
+   "n": "Novotel Southampton",
+   "ville": "Southampton",
+   "pays": "GBR",
+   "lat": 50.904846,
+   "lon": -1.414687,
+   "url": "https://all.accor.com/hotel/1073/index.en.shtml",
+   "mail": "H1073@accor.com"
+  },
+  {
+   "n": "Novotel Wolverhampton",
+   "ville": "Wolverhampton",
+   "pays": "GBR",
+   "lat": 52.585175,
+   "lon": -2.120105,
+   "url": "https://all.accor.com/hotel/1188/index.en.shtml",
+   "mail": "H1188@accor.com"
+  },
+  {
+   "n": "Novotel York Centre",
+   "ville": "York",
+   "pays": "GBR",
+   "lat": 53.952728,
+   "lon": -1.077586,
+   "url": "https://all.accor.com/hotel/0949/index.en.shtml",
+   "mail": "H0949@accor.com"
+  },
+  {
+   "n": "Novotel Tbilisi Center",
+   "ville": "Tbilisi",
+   "pays": "GEO",
+   "lat": 41.693973,
+   "lon": 44.816474,
+   "url": "https://all.accor.com/hotel/B0I6/index.en.shtml",
+   "mail": "HB0I6@accor.com"
+  },
+  {
+   "n": "Novotel Athenes",
+   "ville": "Athens",
+   "pays": "GRC",
+   "lat": 37.989586,
+   "lon": 23.724928,
+   "url": "https://all.accor.com/hotel/0866/index.en.shtml",
+   "mail": "H0866@accor.com"
+  },
+  {
+   "n": "Novotel Zagreb",
+   "ville": "Zagreb",
+   "pays": "HRV",
+   "lat": 45.804611,
+   "lon": 16.085048,
+   "url": "https://all.accor.com/hotel/B4G1/index.en.shtml",
+   "mail": "novotelzagreb@accor.com"
+  },
+  {
+   "n": "Novotel Budapest City & Budapest Congress Center",
+   "ville": "Budapest",
+   "pays": "HUN",
+   "lat": 47.488441,
+   "lon": 19.023734,
+   "url": "https://all.accor.com/hotel/0511/index.en.shtml",
+   "mail": "H0511@accor.com"
+  },
+  {
+   "n": "Novotel Budapest Danube",
+   "ville": "Budapest",
+   "pays": "HUN",
+   "lat": 47.508529,
+   "lon": 19.039137,
+   "url": "https://all.accor.com/hotel/6151/index.en.shtml",
+   "mail": "H6151@accor.com"
+  },
+  {
+   "n": "Novotel Szeged",
+   "ville": "Szeged",
+   "pays": "HUN",
+   "lat": 46.257459,
+   "lon": 20.159732,
+   "url": "https://all.accor.com/hotel/2996/index.en.shtml",
+   "mail": "h2996@accor.com"
+  },
+  {
+   "n": "Novotel Bali Benoa",
+   "ville": "Nusa Dua",
+   "pays": "IDN",
+   "lat": -8.764232,
+   "lon": 115.222399,
+   "url": "https://all.accor.com/hotel/1922/index.en.shtml",
+   "mail": "info@novotelbalibenoa.com"
+  },
+  {
+   "n": "Novotel Bali Ngurah Rai Airport",
+   "ville": "Kuta",
+   "pays": "IDN",
+   "lat": -8.74646,
+   "lon": 115.166832,
+   "url": "https://all.accor.com/hotel/9105/index.en.shtml",
+   "mail": "re1@novotelbalingurahraiairport.com"
+  },
+  {
+   "n": "Novotel Bali Nusa Dua - Hotel & Residences",
+   "ville": "Nusa Dua",
+   "pays": "IDN",
+   "lat": -8.808674,
+   "lon": 115.225371,
+   "url": "https://all.accor.com/hotel/6328/index.en.shtml",
+   "mail": "H6328-RE1@accor.com"
+  },
+  {
+   "n": "Novotel Bali Ubud Resort",
+   "ville": "Ubud",
+   "pays": "IDN",
+   "lat": -8.4045,
+   "lon": 115.25161,
+   "url": "https://all.accor.com/hotel/A222/index.en.shtml",
+   "mail": "HA222@accor.com"
+  },
+  {
+   "n": "Novotel Balikpapan",
+   "ville": "Balikpapan",
+   "pays": "IDN",
+   "lat": -1.275971,
+   "lon": 116.834801,
+   "url": "https://all.accor.com/hotel/6445/index.en.shtml",
+   "mail": "reservation@novotelbalikpapan.com"
+  },
+  {
+   "n": "Novotel Bandung",
+   "ville": "Bandung",
+   "pays": "IDN",
+   "lat": -6.90491,
+   "lon": 107.604,
+   "url": "https://all.accor.com/hotel/6181/index.en.shtml",
+   "mail": "reservation@novotelbandung.com"
+  },
+  {
+   "n": "Novotel Bangka - Hotel & Convention Centre",
+   "ville": "Pangkal Pinang",
+   "pays": "IDN",
+   "lat": -2.156899,
+   "lon": 106.130981,
+   "url": "https://all.accor.com/hotel/7297/index.en.shtml",
+   "mail": "welcome@novotelbangka.com"
+  },
+  {
+   "n": "Novotel Banjarmasin Airport",
+   "ville": "Banjarmasin",
+   "pays": "IDN",
+   "lat": -3.445568,
+   "lon": 114.764988,
+   "url": "https://all.accor.com/hotel/8489/index.en.shtml",
+   "mail": "reservations@novotel-banjarmasin-airport.com"
+  },
+  {
+   "n": "Novotel Bogor Golf Resort & Convention Center",
+   "ville": "Bogor",
+   "pays": "IDN",
+   "lat": -6.604141,
+   "lon": 106.836877,
+   "url": "https://all.accor.com/hotel/0533/index.en.shtml",
+   "mail": "reservation@novotel-bogor.com"
+  },
+  {
+   "n": "Novotel Jakarta Cikini",
+   "ville": "Jakarta",
+   "pays": "IDN",
+   "lat": -6.195732,
+   "lon": 106.839973,
+   "url": "https://all.accor.com/hotel/9799/index.en.shtml",
+   "mail": "H9799@accor.com"
+  },
+  {
+   "n": "Novotel Jakarta Gajah Mada",
+   "ville": "Jakarta",
+   "pays": "IDN",
+   "lat": -6.147345,
+   "lon": 106.815573,
+   "url": "https://all.accor.com/hotel/7447/index.en.shtml",
+   "mail": "H7447@accor.com"
+  },
+  {
+   "n": "Novotel Jakarta Mangga Dua Square",
+   "ville": "Jakarta",
+   "pays": "IDN",
+   "lat": -6.138245,
+   "lon": 106.831673,
+   "url": "https://all.accor.com/hotel/5704/index.en.shtml",
+   "mail": "H5704@accor.com"
+  },
+  {
+   "n": "Novotel Jakarta Pulomas",
+   "ville": "Jakarta",
+   "pays": "IDN",
+   "lat": -6.18615,
+   "lon": 106.87654,
+   "url": "https://all.accor.com/hotel/C252/index.en.shtml",
+   "mail": "HC252@accor.com"
+  },
+  {
+   "n": "Novotel Karawang",
+   "ville": "Karawang",
+   "pays": "IDN",
+   "lat": -6.33776,
+   "lon": 107.272111,
+   "url": "https://all.accor.com/hotel/B3Z6/index.en.shtml",
+   "mail": "HB3Z6@accor.com"
+  },
+  {
+   "n": "Novotel Lampung",
+   "ville": "Bandar Lampung",
+   "pays": "IDN",
+   "lat": -5.441279,
+   "lon": 105.288881,
+   "url": "https://all.accor.com/hotel/6647/index.en.shtml",
+   "mail": "info@novotellampung.com"
+  },
+  {
+   "n": "Novotel Lombok Resort & Villas",
+   "ville": "Lombok",
+   "pays": "IDN",
+   "lat": -8.903325,
+   "lon": 116.297585,
+   "url": "https://all.accor.com/hotel/0571/index.en.shtml",
+   "mail": "reservation@novotellombok.com"
+  },
+  {
+   "n": "Novotel Makassar Grand Shayla",
+   "ville": "Makassar",
+   "pays": "IDN",
+   "lat": -5.139171,
+   "lon": 119.41429,
+   "url": "https://all.accor.com/hotel/8584/index.en.shtml",
+   "mail": "H8584@accor.com"
+  },
+  {
+   "n": "Novotel Palembang - Hotel & Residence",
+   "ville": "Palembang",
+   "pays": "IDN",
+   "lat": -2.94993,
+   "lon": 104.767621,
+   "url": "https://all.accor.com/hotel/3716/index.en.shtml",
+   "mail": "info@novotelpalembang.com"
+  },
+  {
+   "n": "Novotel Pekanbaru",
+   "ville": "Pekanbaru",
+   "pays": "IDN",
+   "lat": 0.535251,
+   "lon": 101.428553,
+   "url": "https://all.accor.com/hotel/9482/index.en.shtml",
+   "mail": "reservation@novotel-pekanbaru.com"
+  },
+  {
+   "n": "Novotel Pontianak Convention Centre",
+   "ville": "Pontianak",
+   "pays": "IDN",
+   "lat": -0.04276,
+   "lon": 109.34837,
+   "url": "https://all.accor.com/hotel/B836/index.en.shtml",
+   "mail": "HB836@accor.com"
+  },
+  {
+   "n": "Novotel Samator Surabaya Timur",
+   "ville": "Surabaya",
+   "pays": "IDN",
+   "lat": -7.310807,
+   "lon": 112.77313,
+   "url": "https://all.accor.com/hotel/8967/index.en.shtml",
+   "mail": "H8967-RE@accor.com"
+  },
+  {
+   "n": "Novotel Semarang",
+   "ville": "Semarang",
+   "pays": "IDN",
+   "lat": -6.978722,
+   "lon": 110.414528,
+   "url": "https://all.accor.com/hotel/5506/index.en.shtml",
+   "mail": "info@novotelsemarang.com"
+  },
+  {
+   "n": "Novotel Solo",
+   "ville": "Solo",
+   "pays": "IDN",
+   "lat": -7.567917,
+   "lon": 110.817139,
+   "url": "https://all.accor.com/hotel/0545/index.en.shtml",
+   "mail": "reservation@novotelsolo.com"
+  },
+  {
+   "n": "Novotel Suites Yogyakarta Malioboro",
+   "ville": "Yogyakarta",
+   "pays": "IDN",
+   "lat": -7.792807,
+   "lon": 110.366704,
+   "url": "https://all.accor.com/hotel/A088/index.en.shtml",
+   "mail": "reservation@novotelsuites-yogyakarta-malioboro.com"
+  },
+  {
+   "n": "Novotel Tangerang",
+   "ville": "Tangerang",
+   "pays": "IDN",
+   "lat": -6.194012,
+   "lon": 106.633935,
+   "url": "https://all.accor.com/hotel/7234/index.en.shtml",
+   "mail": "reservation@novoteltangerang.com"
+  },
+  {
+   "n": "Novotel Tangerang BSD City",
+   "ville": "Tangerang",
+   "pays": "IDN",
+   "lat": -6.30065,
+   "lon": 106.64496,
+   "url": "https://all.accor.com/hotel/C250/index.en.shtml",
+   "mail": "HC250@accor.com"
+  },
+  {
+   "n": "Novotel Yogyakarta International Airport Kulon Progo",
+   "ville": "Yogyakarta",
+   "pays": "IDN",
+   "lat": -7.88664,
+   "lon": 110.07273,
+   "url": "https://all.accor.com/hotel/B5Q9/index.en.shtml",
+   "mail": "HB5Q9@accor.com"
+  },
+  {
+   "n": "Novotel Ahmedabad",
+   "ville": "Ahmedabad",
+   "pays": "IND",
+   "lat": 23.024197,
+   "lon": 72.507089,
+   "url": "https://all.accor.com/hotel/8173/index.en.shtml",
+   "mail": "H8173-RE@accor.com"
+  },
+  {
+   "n": "Novotel Bengaluru Outer Ring Road",
+   "ville": "Bengaluru",
+   "pays": "IND",
+   "lat": 12.929939,
+   "lon": 77.683302,
+   "url": "https://all.accor.com/hotel/6453/index.en.shtml",
+   "mail": "h6453-re@accor.com"
+  },
+  {
+   "n": "Novotel Bhilwara Resort & Spa",
+   "ville": "Bhilwara",
+   "pays": "IND",
+   "lat": 25.31604,
+   "lon": 74.598936,
+   "url": "https://all.accor.com/hotel/C7W5/index.en.shtml"
+  },
+  {
+   "n": "Novotel Bhopal",
+   "ville": "Bhopal",
+   "pays": "IND",
+   "lat": 23.17612,
+   "lon": 77.4403,
+   "url": "https://all.accor.com/hotel/C0B9/index.en.shtml",
+   "mail": "HC0B9-RE@accor.com"
+  },
+  {
+   "n": "Novotel Bhubaneswar Janpath",
+   "ville": "Bhubaneswar",
+   "pays": "IND",
+   "lat": 20.28537,
+   "lon": 85.84399,
+   "url": "https://all.accor.com/hotel/B6H1/index.en.shtml",
+   "mail": "hb6h1-re@accor.com"
+  },
+  {
+   "n": "Novotel Chandigarh Tribune Chowk",
+   "ville": "Chandigarh",
+   "pays": "IND",
+   "lat": 30.703116,
+   "lon": 76.791484,
+   "url": "https://all.accor.com/hotel/B7I3/index.en.shtml",
+   "mail": "hb7i3-re@accor.com"
+  },
+  {
+   "n": "Novotel Chennai Chamiers Road",
+   "ville": "Chennai",
+   "pays": "IND",
+   "lat": 13.029779,
+   "lon": 80.243564,
+   "url": "https://all.accor.com/hotel/9636/index.en.shtml",
+   "mail": "H9636-RE@accor.com"
+  },
+  {
+   "n": "Novotel Chennai OMR",
+   "ville": "Chennai",
+   "pays": "IND",
+   "lat": 12.905224,
+   "lon": 80.229228,
+   "url": "https://all.accor.com/hotel/6714/index.en.shtml",
+   "mail": "h6714-re@accor.com"
+  },
+  {
+   "n": "Novotel Chennai Sipcot",
+   "ville": "Chennai",
+   "pays": "IND",
+   "lat": 12.831173,
+   "lon": 80.23051,
+   "url": "https://all.accor.com/hotel/7089/index.en.shtml",
+   "mail": "h7089-re@accor.com"
+  },
+  {
+   "n": "Novotel Goa Candolim",
+   "ville": "Goa",
+   "pays": "IND",
+   "lat": 15.526628,
+   "lon": 73.765854,
+   "url": "https://all.accor.com/hotel/8855/index.en.shtml",
+   "mail": "h8855-RE@accor.com"
+  },
+  {
+   "n": "Novotel Goa Dona Sylvia Resort",
+   "ville": "Goa",
+   "pays": "IND",
+   "lat": 15.17451,
+   "lon": 73.94498,
+   "url": "https://all.accor.com/hotel/A6P4/index.en.shtml",
+   "mail": "HA6P4-re@accor.com"
+  },
+  {
+   "n": "Novotel Goa Panjim",
+   "ville": "Panaji",
+   "pays": "IND",
+   "lat": 15.494767,
+   "lon": 73.833847,
+   "url": "https://all.accor.com/hotel/9634/index.en.shtml",
+   "mail": "h9634-re@accor.com"
+  },
+  {
+   "n": "Novotel Goa Resort & Spa",
+   "ville": "Goa",
+   "pays": "IND",
+   "lat": 15.520575,
+   "lon": 73.769631,
+   "url": "https://all.accor.com/hotel/8861/index.en.shtml",
+   "mail": "h8861-re@accor.com"
+  },
+  {
+   "n": "Novotel Guwahati GS Road",
+   "ville": "Guwahati",
+   "pays": "IND",
+   "lat": 26.138921,
+   "lon": 91.798386,
+   "url": "https://all.accor.com/hotel/9581/index.en.shtml",
+   "mail": "h9581-re@accor.com"
+  },
+  {
+   "n": "Novotel Hyderabad Airport",
+   "ville": "Hyderabad",
+   "pays": "IND",
+   "lat": 17.242199,
+   "lon": 78.454657,
+   "url": "https://all.accor.com/hotel/6687/index.en.shtml",
+   "mail": "H6687-RE1@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Hyderabad Convention Centre",
+   "ville": "Hyderabad",
+   "pays": "IND",
+   "lat": 17.47269,
+   "lon": 78.37258,
+   "url": "https://all.accor.com/hotel/6182/index.en.shtml",
+   "mail": "H6182-RE@accor.com"
+  },
+  {
+   "n": "Novotel Imagicaa Khopoli",
+   "ville": "Khopoli",
+   "pays": "IND",
+   "lat": 18.767,
+   "lon": 73.280667,
+   "url": "https://all.accor.com/hotel/9832/index.en.shtml",
+   "mail": "h9832-re@accor.com"
+  },
+  {
+   "n": "Novotel Jaipur Convention Centre",
+   "ville": "Jaipur",
+   "pays": "IND",
+   "lat": 26.78132,
+   "lon": 75.82746,
+   "url": "https://all.accor.com/hotel/9884/index.en.shtml",
+   "mail": "h9884-re@accor.com"
+  },
+  {
+   "n": "Novotel Jodhpur ITI Circle",
+   "ville": "Jodhpur",
+   "pays": "IND",
+   "lat": 26.261429,
+   "lon": 73.000853,
+   "url": "https://all.accor.com/hotel/B9J2/index.en.shtml",
+   "mail": "hb9j2-re@accor.com"
+  },
+  {
+   "n": "Novotel Kochi Infopark",
+   "ville": "Kochi",
+   "pays": "IND",
+   "lat": 10.01525,
+   "lon": 76.362833,
+   "url": "https://all.accor.com/hotel/B283/index.en.shtml",
+   "mail": "hb283-re@accor.com"
+  },
+  {
+   "n": "Novotel Kolkata - Hotel & Residences",
+   "ville": "Kolkata",
+   "pays": "IND",
+   "lat": 22.579605,
+   "lon": 88.461421,
+   "url": "https://all.accor.com/hotel/6937/index.en.shtml",
+   "mail": "H6937-re@accor.com"
+  },
+  {
+   "n": "Novotel Lucknow Gomti Nagar",
+   "ville": "Lucknow",
+   "pays": "IND",
+   "lat": 26.851704,
+   "lon": 81.023912,
+   "url": "https://all.accor.com/hotel/A8M7/index.en.shtml",
+   "mail": "ha8m7-re@accor.com"
+  },
+  {
+   "n": "Novotel Mumbai International Airport",
+   "ville": "Mumbai",
+   "pays": "IND",
+   "lat": 19.110109,
+   "lon": 72.875298,
+   "url": "https://all.accor.com/hotel/B4C0/index.en.shtml",
+   "mail": "HB4C0-RE@ACCOR.com"
+  },
+  {
+   "n": "Novotel Mumbai Juhu Beach",
+   "ville": "Mumbai",
+   "pays": "IND",
+   "lat": 19.108683,
+   "lon": 72.824364,
+   "url": "https://all.accor.com/hotel/6926/index.en.shtml",
+   "mail": "h6926-re@accor.com"
+  },
+  {
+   "n": "Novotel New Delhi Aerocity",
+   "ville": "New Delhi",
+   "pays": "IND",
+   "lat": 28.553492,
+   "lon": 77.12324,
+   "url": "https://all.accor.com/hotel/7560/index.en.shtml",
+   "mail": "h7559-re@accor.com"
+  },
+  {
+   "n": "Novotel New Delhi City Centre",
+   "ville": "New Delhi",
+   "pays": "IND",
+   "lat": 28.646579,
+   "lon": 77.206757,
+   "url": "https://all.accor.com/hotel/6972/index.en.shtml",
+   "mail": "H6972-RE@accor.com"
+  },
+  {
+   "n": "Novotel Pune Nagar Road",
+   "ville": "Pune",
+   "pays": "IND",
+   "lat": 18.558987,
+   "lon": 73.910925,
+   "url": "https://all.accor.com/hotel/6833/index.en.shtml",
+   "mail": "h6833-re@accor.com"
+  },
+  {
+   "n": "Novotel Vijayawada Varun",
+   "ville": "Vijayawada",
+   "pays": "IND",
+   "lat": 16.509325,
+   "lon": 80.665584,
+   "url": "https://all.accor.com/hotel/A0L1/index.en.shtml",
+   "mail": "ha0l1-re@accor.com"
+  },
+  {
+   "n": "Novotel Visakhapatnam Varun Beach",
+   "ville": "Visakhapatnam",
+   "pays": "IND",
+   "lat": 17.710819,
+   "lon": 83.316842,
+   "url": "https://all.accor.com/hotel/7535/index.en.shtml",
+   "mail": "h7535-re@accor.com"
+  },
+  {
+   "n": "Novotel Brescia 2",
+   "ville": "Brescia",
+   "pays": "ITA",
+   "lat": 45.526488,
+   "lon": 10.219675,
+   "url": "https://all.accor.com/hotel/A0Z4/index.en.shtml",
+   "mail": "hA0Z4@accor.com"
+  },
+  {
+   "n": "Novotel Caserta Sud",
+   "ville": "Capodrise",
+   "pays": "ITA",
+   "lat": 41.041667,
+   "lon": 14.324167,
+   "url": "https://all.accor.com/hotel/8954/index.en.shtml",
+   "mail": "H8954@accor.com"
+  },
+  {
+   "n": "Novotel Florence North Airport",
+   "ville": "Florence",
+   "pays": "ITA",
+   "lat": 43.809814,
+   "lon": 11.177756,
+   "url": "https://all.accor.com/hotel/1798/index.en.shtml",
+   "mail": "H1798-RE@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Genova City",
+   "ville": "Genoa",
+   "pays": "ITA",
+   "lat": 44.410576,
+   "lon": 8.901636,
+   "url": "https://all.accor.com/hotel/1709/index.en.shtml",
+   "mail": "H1709@accor.com"
+  },
+  {
+   "n": "Novotel Milano Linate Aeroporto",
+   "ville": "Milan",
+   "pays": "ITA",
+   "lat": 45.447655,
+   "lon": 9.256846,
+   "url": "https://all.accor.com/hotel/1137/index.en.shtml",
+   "mail": "H1137@accor.com"
+  },
+  {
+   "n": "Novotel Milano Malpensa Airport",
+   "ville": "Cardano al Campo",
+   "pays": "ITA",
+   "lat": 45.642433,
+   "lon": 8.759561,
+   "url": "https://all.accor.com/hotel/3458/index.en.shtml",
+   "mail": "H3458@accor.com"
+  },
+  {
+   "n": "Novotel Parma Centro",
+   "ville": "Parma",
+   "pays": "ITA",
+   "lat": 44.809152,
+   "lon": 10.330159,
+   "url": "https://all.accor.com/hotel/A0X5/index.en.shtml",
+   "mail": "ha0x5-re@accor.com"
+  },
+  {
+   "n": "Novotel Roma Est",
+   "ville": "Rome",
+   "pays": "ITA",
+   "lat": 41.914259,
+   "lon": 12.623468,
+   "url": "https://all.accor.com/hotel/3303/index.en.shtml",
+   "mail": "H3303-RE@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Roma Eur",
+   "ville": "Rome",
+   "pays": "ITA",
+   "lat": 41.821823,
+   "lon": 12.458743,
+   "url": "https://all.accor.com/hotel/9299/index.en.shtml",
+   "mail": "H9299@accor.com"
+  },
+  {
+   "n": "Novotel Salerno Est Arechi",
+   "ville": "Salerno",
+   "pays": "ITA",
+   "lat": 40.648514,
+   "lon": 14.815176,
+   "url": "https://all.accor.com/hotel/6351/index.en.shtml",
+   "mail": "H6351-re@accor.com"
+  },
+  {
+   "n": "Novotel Torino Corso Giulio Cesare",
+   "ville": "Turin",
+   "pays": "ITA",
+   "lat": 45.107651,
+   "lon": 7.706286,
+   "url": "https://all.accor.com/hotel/3306/index.en.shtml",
+   "mail": "H3306@accor.com"
+  },
+  {
+   "n": "Novotel Venezia Mestre Castellana",
+   "ville": "Venice",
+   "pays": "ITA",
+   "lat": 45.503769,
+   "lon": 12.234653,
+   "url": "https://all.accor.com/hotel/3307/index.en.shtml",
+   "mail": "H3307@accor.com"
+  },
+  {
+   "n": "Novotel Nara",
+   "ville": "Nara",
+   "pays": "JPN",
+   "lat": 34.68419,
+   "lon": 135.80651,
+   "url": "https://all.accor.com/hotel/C166/index.en.shtml",
+   "mail": "HC166@accor.com"
+  },
+  {
+   "n": "Novotel Almaty City Center",
+   "ville": "Almaty",
+   "pays": "KAZ",
+   "lat": 43.242166,
+   "lon": 76.958027,
+   "url": "https://all.accor.com/hotel/8582/index.en.shtml",
+   "mail": "H8582@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Living Almaty Jetisu",
+   "ville": "Almaty",
+   "pays": "KAZ",
+   "lat": 43.263162,
+   "lon": 76.939754,
+   "url": "https://all.accor.com/hotel/B5J5/index.en.shtml",
+   "mail": "HB5J5-Fo1@accor.com"
+  },
+  {
+   "n": "Novotel Nairobi Westlands",
+   "ville": "Nairobi",
+   "pays": "KEN",
+   "lat": -1.25727,
+   "lon": 36.80062,
+   "url": "https://all.accor.com/hotel/9332/index.en.shtml",
+   "mail": "novotelnairobi.reservations@accor.com"
+  },
+  {
+   "n": "Novotel Bishkek City Center",
+   "ville": "Bishkek",
+   "pays": "KGZ",
+   "lat": 42.869428,
+   "lon": 74.587217,
+   "url": "https://all.accor.com/hotel/A145/index.en.shtml",
+   "mail": "HA145@accor.com"
+  },
+  {
+   "n": "Novotel Phnom Penh BKK 1",
+   "ville": "Phnom Penh",
+   "pays": "KHM",
+   "lat": 11.55348,
+   "lon": 104.92628,
+   "url": "https://all.accor.com/hotel/B2E8/index.en.shtml",
+   "mail": "HB2E8-RE@accor.com"
+  },
+  {
+   "n": "Novotel Sihanoukville Holiday Resort",
+   "ville": "Sihanoukville",
+   "pays": "KHM",
+   "lat": 10.61086,
+   "lon": 103.50322,
+   "url": "https://all.accor.com/hotel/A611/index.en.shtml",
+   "mail": "HA611@accor.com"
+  },
+  {
+   "n": "Novotel Ambassador Seoul Dongdaemun Hotels & Residences",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.566388,
+   "lon": 127.004313,
+   "url": "https://all.accor.com/hotel/A5U6/index.en.shtml",
+   "mail": "HA5U6@accor.com"
+  },
+  {
+   "n": "Novotel Ambassador Seoul Gangnam",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.505258,
+   "lon": 127.028829,
+   "url": "https://all.accor.com/hotel/1633/index.en.shtml",
+   "mail": "h1633-re1@accor.com"
+  },
+  {
+   "n": "Novotel Ambassador Seoul Yongsan - Seoul Dragon City",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.53177,
+   "lon": 126.9631,
+   "url": "https://all.accor.com/hotel/9472/index.en.shtml",
+   "mail": "novotel@seouldragoncity.com"
+  },
+  {
+   "n": "Novotel Ambassador Suwon",
+   "ville": "Suwon",
+   "pays": "KOR",
+   "lat": 37.268556,
+   "lon": 126.999248,
+   "url": "https://all.accor.com/hotel/8748/index.en.shtml",
+   "mail": "H8748-RE1@accor.com"
+  },
+  {
+   "n": "Novotel Suites Ambassador Seoul Yongsan",
+   "ville": "Seoul",
+   "pays": "KOR",
+   "lat": 37.53177,
+   "lon": 126.9631,
+   "url": "https://all.accor.com/hotel/9473/index.en.shtml",
+   "mail": "novotelsuites@seouldragoncity.com"
+  },
+  {
+   "n": "Novotel Vilnius Centre",
+   "ville": "Vilnius",
+   "pays": "LTU",
+   "lat": 54.686745,
+   "lon": 25.280625,
+   "url": "https://all.accor.com/hotel/5209/index.en.shtml",
+   "mail": "H5209@accor.com"
+  },
+  {
+   "n": "Novotel Luxembourg Centre",
+   "ville": "Luxembourg",
+   "pays": "LUX",
+   "lat": 49.604778,
+   "lon": 6.137419,
+   "url": "https://all.accor.com/hotel/5556/index.en.shtml",
+   "mail": "H5556@accor.com"
+  },
+  {
+   "n": "Novotel Luxembourg Kirchberg",
+   "ville": "Luxembourg",
+   "pays": "LUX",
+   "lat": 49.62106,
+   "lon": 6.145156,
+   "url": "https://all.accor.com/hotel/1930/index.en.shtml",
+   "mail": "H1930@accor.com"
+  },
+  {
+   "n": "Novotel Suites Luxembourg",
+   "ville": "Luxembourg",
+   "pays": "LUX",
+   "lat": 49.620333,
+   "lon": 6.145167,
+   "url": "https://all.accor.com/hotel/7206/index.en.shtml",
+   "mail": "H7206@accor.com"
+  },
+  {
+   "n": "Novotel Casablanca City Center",
+   "ville": "Casablanca",
+   "pays": "MAR",
+   "lat": 33.598417,
+   "lon": -7.613917,
+   "url": "https://all.accor.com/hotel/6572/index.en.shtml",
+   "mail": "H6572@accor.com"
+  },
+  {
+   "n": "Novotel Marrakech Hivernage",
+   "ville": "Marrakech",
+   "pays": "MAR",
+   "lat": 31.622722,
+   "lon": -8.002278,
+   "url": "https://all.accor.com/hotel/6218/index.en.shtml",
+   "mail": "h6218@accor.com"
+  },
+  {
+   "n": "Novotel Mohammedia",
+   "ville": "Mohammédia",
+   "pays": "MAR",
+   "lat": 33.707116,
+   "lon": -7.39571,
+   "url": "https://all.accor.com/hotel/9746/index.en.shtml",
+   "mail": "H9746@accor.com"
+  },
+  {
+   "n": "Novotel Monte Carlo",
+   "ville": "Monaco",
+   "pays": "MCO",
+   "lat": 43.739239,
+   "lon": 7.421961,
+   "url": "https://all.accor.com/hotel/5275/index.en.shtml",
+   "mail": "h5275-fo@accor.com"
+  },
+  {
+   "n": "Novotel Convention & Spa Antananarivo",
+   "ville": "Antananarivo",
+   "pays": "MDG",
+   "lat": -18.87262,
+   "lon": 47.522595,
+   "url": "https://all.accor.com/hotel/B0Z1/index.en.shtml",
+   "mail": "HB0Z1-RE@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Mexico City Centro Histórico",
+   "ville": "Mexico City",
+   "pays": "MEX",
+   "lat": 19.424682,
+   "lon": -99.134285,
+   "url": "https://all.accor.com/hotel/B904/index.en.shtml",
+   "mail": "hb904-re@accor.com"
+  },
+  {
+   "n": "Novotel Mexico City Santa Fe",
+   "ville": "Mexico City",
+   "pays": "MEX",
+   "lat": 19.366697,
+   "lon": -99.259129,
+   "url": "https://all.accor.com/hotel/3550/index.en.shtml",
+   "mail": "h3550@accor.com"
+  },
+  {
+   "n": "Novotel Mexico City Toreo",
+   "ville": "Naucalpan",
+   "pays": "MEX",
+   "lat": 19.466183,
+   "lon": -99.226523,
+   "url": "https://all.accor.com/hotel/B5Q7/index.en.shtml",
+   "mail": "HB5Q7-RE@accor.com"
+  },
+  {
+   "n": "Novotel Mexico City World Trade Center",
+   "ville": "Mexico City",
+   "pays": "MEX",
+   "lat": 19.393349,
+   "lon": -99.172364,
+   "url": "https://all.accor.com/hotel/B552/index.en.shtml"
+  },
+  {
+   "n": "Novotel Monterrey Valle",
+   "ville": "Monterrey",
+   "pays": "MEX",
+   "lat": 25.647823,
+   "lon": -100.328565,
+   "url": "https://all.accor.com/hotel/3551/index.en.shtml",
+   "mail": "H3551-re@accor.com"
+  },
+  {
+   "n": "Novotel Malta Sliema",
+   "ville": "Gżira",
+   "pays": "MLT",
+   "lat": 35.906667,
+   "lon": 14.495139,
+   "url": "https://all.accor.com/hotel/B7K8/index.en.shtml",
+   "mail": "Novotel.malta.res@accor.com"
+  },
+  {
+   "n": "Novotel Inle Lake Myat Min",
+   "ville": "Nyaung Shwe",
+   "pays": "MMR",
+   "lat": 20.568768,
+   "lon": 96.944277,
+   "url": "https://all.accor.com/hotel/9395/index.en.shtml",
+   "mail": "info@novotelinle.com"
+  },
+  {
+   "n": "Novotel Yangon Max",
+   "ville": "Yangon",
+   "pays": "MMR",
+   "lat": 16.82012,
+   "lon": 96.131957,
+   "url": "https://all.accor.com/hotel/9045/index.en.shtml",
+   "mail": "H9045-RE@accor.com"
+  },
+  {
+   "n": "Novotel Ulaanbaatar",
+   "ville": "Ulaanbaatar",
+   "pays": "MNG",
+   "lat": 47.926544,
+   "lon": 106.917061,
+   "url": "https://all.accor.com/hotel/B1D8/index.en.shtml",
+   "mail": "hb1d8-re@accor.com"
+  },
+  {
+   "n": "Novotel Johor Bahru City Centre",
+   "ville": "Johor Bahru",
+   "pays": "MYS",
+   "lat": 1.48659,
+   "lon": 103.76123,
+   "url": "https://all.accor.com/hotel/B585/index.en.shtml",
+   "mail": "HB585@accor.com"
+  },
+  {
+   "n": "Novotel Kuala Lumpur City Centre",
+   "ville": "Kuala Lumpur",
+   "pays": "MYS",
+   "lat": 3.151229,
+   "lon": 101.71252,
+   "url": "https://all.accor.com/hotel/6324/index.en.shtml",
+   "mail": "H6324@accor.com"
+  },
+  {
+   "n": "Novotel Taiping Perak",
+   "ville": "Taiping",
+   "pays": "MYS",
+   "lat": 4.85017,
+   "lon": 100.7429,
+   "url": "https://all.accor.com/hotel/9233/index.en.shtml",
+   "mail": "h9233@accor.com"
+  },
+  {
+   "n": "Novotel Port Harcourt",
+   "ville": "Port Harcourt",
+   "pays": "NGA",
+   "lat": 4.834717,
+   "lon": 7.017083,
+   "url": "https://all.accor.com/hotel/5465/index.en.shtml",
+   "mail": "h5465-fo@accor.com"
+  },
+  {
+   "n": "Novotel Amsterdam City",
+   "ville": "Amsterdam",
+   "pays": "NLD",
+   "lat": 52.333579,
+   "lon": 4.888825,
+   "url": "https://all.accor.com/hotel/0515/index.en.shtml",
+   "mail": "H0515@accor.com"
+  },
+  {
+   "n": "Novotel Amsterdam Schiphol Airport",
+   "ville": "Hoofddorp",
+   "pays": "NLD",
+   "lat": 52.291615,
+   "lon": 4.701503,
+   "url": "https://all.accor.com/hotel/7060/index.en.shtml",
+   "mail": "H7060@accor.com"
+  },
+  {
+   "n": "Novotel Den Haag City Centre",
+   "ville": "The Hague",
+   "pays": "NLD",
+   "lat": 52.078383,
+   "lon": 4.312146,
+   "url": "https://all.accor.com/hotel/1180/index.en.shtml",
+   "mail": "H1180@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Den Haag World Forum",
+   "ville": "The Hague",
+   "pays": "NLD",
+   "lat": 52.093235,
+   "lon": 4.284136,
+   "url": "https://all.accor.com/hotel/5389/index.en.shtml",
+   "mail": "H5389@accor.com"
+  },
+  {
+   "n": "Novotel Maastricht",
+   "ville": "Maastricht",
+   "pays": "NLD",
+   "lat": 50.84499,
+   "lon": 5.718246,
+   "url": "https://all.accor.com/hotel/0991/index.en.shtml",
+   "mail": "frontoffice@novotelmaastricht.com"
+  },
+  {
+   "n": "Novotel Rotterdam Brainpark",
+   "ville": "Rotterdam",
+   "pays": "NLD",
+   "lat": 51.915489,
+   "lon": 4.52958,
+   "url": "https://all.accor.com/hotel/1134/index.en.shtml",
+   "mail": "H1134@accor.com"
+  },
+  {
+   "n": "Novotel Rotterdam-Schiedam",
+   "ville": "Schiedam",
+   "pays": "NLD",
+   "lat": 51.924583,
+   "lon": 4.375184,
+   "url": "https://all.accor.com/hotel/0517/index.en.shtml",
+   "mail": "frontoffice@novotelrotterdam.nl"
+  },
+  {
+   "n": "Novotel Auckland Airport",
+   "ville": "Auckland",
+   "pays": "NZL",
+   "lat": -37.003947,
+   "lon": 174.783543,
+   "url": "https://all.accor.com/hotel/7485/index.en.shtml",
+   "mail": "h7485-re1@accor.com"
+  },
+  {
+   "n": "Novotel Auckland Ellerslie",
+   "ville": "Auckland",
+   "pays": "NZL",
+   "lat": -36.888758,
+   "lon": 174.798748,
+   "url": "https://all.accor.com/hotel/3060/index.en.shtml",
+   "mail": "h3060-fo2@accor.com"
+  },
+  {
+   "n": "Novotel Christchurch Airport",
+   "ville": "Christchurch",
+   "pays": "NZL",
+   "lat": -43.486398,
+   "lon": 172.53687,
+   "url": "https://all.accor.com/hotel/A542/index.en.shtml",
+   "mail": "HA542@accor.com"
+  },
+  {
+   "n": "Novotel Christchurch Cathedral Square",
+   "ville": "Christchurch",
+   "pays": "NZL",
+   "lat": -43.530636,
+   "lon": 172.637298,
+   "url": "https://all.accor.com/hotel/6592/index.en.shtml",
+   "mail": "reservations@novotelchristchurch.co.nz"
+  },
+  {
+   "n": "Novotel Hamilton Tainui",
+   "ville": "Hamilton",
+   "pays": "NZL",
+   "lat": -37.785992,
+   "lon": 175.282622,
+   "url": "https://all.accor.com/hotel/2159/index.en.shtml",
+   "mail": "H2159-re2@accor.com"
+  },
+  {
+   "n": "Novotel New Plymouth Taranaki",
+   "ville": "New Plymouth",
+   "pays": "NZL",
+   "lat": -39.056161,
+   "lon": 174.087325,
+   "url": "https://all.accor.com/hotel/9521/index.en.shtml",
+   "mail": "reservations@novotelnewplymouth.com"
+  },
+  {
+   "n": "Novotel Queenstown Lakeside",
+   "ville": "Queenstown",
+   "pays": "NZL",
+   "lat": -45.033729,
+   "lon": 168.661759,
+   "url": "https://all.accor.com/hotel/5308/index.en.shtml",
+   "mail": "h5308-re2@accor.com"
+  },
+  {
+   "n": "Novotel Rotorua Lakeside",
+   "ville": "Rotorua",
+   "pays": "NZL",
+   "lat": -38.132935,
+   "lon": 176.25143,
+   "url": "https://all.accor.com/hotel/1874/index.en.shtml",
+   "mail": "reservations@novotelrotorua.co.nz"
+  },
+  {
+   "n": "Novotel Wellington",
+   "ville": "Wellington",
+   "pays": "NZL",
+   "lat": -41.28376,
+   "lon": 174.774502,
+   "url": "https://all.accor.com/hotel/3276/index.en.shtml",
+   "mail": "h3049-re2@accor.com"
+  },
+  {
+   "n": "Novotel Muscat Airport",
+   "ville": "Muscat",
+   "pays": "OMN",
+   "lat": 23.585223,
+   "lon": 58.300481,
+   "url": "https://all.accor.com/hotel/B7A7/index.en.shtml",
+   "mail": "HB7A7-re1@accor.com"
+  },
+  {
+   "n": "Novotel Panama City",
+   "ville": "Panama City",
+   "pays": "PAN",
+   "lat": 8.990967,
+   "lon": -79.523968,
+   "url": "https://all.accor.com/hotel/9252/index.en.shtml",
+   "mail": "h9252-re@accor.com"
+  },
+  {
+   "n": "Novotel Cusco",
+   "ville": "Cusco",
+   "pays": "PER",
+   "lat": -13.517373,
+   "lon": -71.975743,
+   "url": "https://all.accor.com/hotel/3254/index.en.shtml"
+  },
+  {
+   "n": "Novotel Lima San Isidro",
+   "ville": "Lima",
+   "pays": "PER",
+   "lat": -12.095841,
+   "lon": -77.036903,
+   "url": "https://all.accor.com/hotel/6339/index.en.shtml",
+   "mail": "h6339-re@accor.com"
+  },
+  {
+   "n": "Novotel Manila Araneta City",
+   "ville": "Manila",
+   "pays": "PHL",
+   "lat": 14.619989,
+   "lon": 121.054251,
+   "url": "https://all.accor.com/hotel/7090/index.en.shtml",
+   "mail": "H7090@accor.com"
+  },
+  {
+   "n": "Novotel Suites Manila At Acqua",
+   "ville": "Mandaluyong",
+   "pays": "PHL",
+   "lat": 14.567888,
+   "lon": 121.035555,
+   "url": "https://all.accor.com/hotel/9607/index.en.shtml",
+   "mail": "H9607@accor.com"
+  },
+  {
+   "n": "Novotel Gdansk Centrum",
+   "ville": "Gdansk",
+   "pays": "POL",
+   "lat": 54.34568,
+   "lon": 18.658852,
+   "url": "https://all.accor.com/hotel/0523/index.en.shtml",
+   "mail": "H0523@accor.com"
+  },
+  {
+   "n": "Novotel Gdansk Marina",
+   "ville": "Gdansk",
+   "pays": "POL",
+   "lat": 54.427961,
+   "lon": 18.590126,
+   "url": "https://all.accor.com/hotel/3375/index.en.shtml",
+   "mail": "h3375@accor.com"
+  },
+  {
+   "n": "Novotel Katowice Centrum",
+   "ville": "Katowice",
+   "pays": "POL",
+   "lat": 50.260833,
+   "lon": 19.033611,
+   "url": "https://all.accor.com/hotel/3377/index.en.shtml",
+   "mail": "H3377@accor.com"
+  },
+  {
+   "n": "Novotel Krakow Centrum",
+   "ville": "Krakow",
+   "pays": "POL",
+   "lat": 50.054624,
+   "lon": 19.925911,
+   "url": "https://all.accor.com/hotel/3372/index.en.shtml",
+   "mail": "h3372@accor.com"
+  },
+  {
+   "n": "Novotel Krakow City West",
+   "ville": "Krakow",
+   "pays": "POL",
+   "lat": 50.070207,
+   "lon": 19.89738,
+   "url": "https://all.accor.com/hotel/3407/index.en.shtml",
+   "mail": "h3407@accor.com"
+  },
+  {
+   "n": "Novotel Lodz Centrum",
+   "ville": "Łódź",
+   "pays": "POL",
+   "lat": 51.759264,
+   "lon": 19.462527,
+   "url": "https://all.accor.com/hotel/7830/index.en.shtml",
+   "mail": "h7830@accor.com"
+  },
+  {
+   "n": "Novotel Poznan Centrum",
+   "ville": "Poznań",
+   "pays": "POL",
+   "lat": 52.401458,
+   "lon": 16.924302,
+   "url": "https://all.accor.com/hotel/3376/index.en.shtml",
+   "mail": "H3376@accor.com"
+  },
+  {
+   "n": "Novotel Poznan Malta",
+   "ville": "Poznań",
+   "pays": "POL",
+   "lat": 52.407924,
+   "lon": 16.97392,
+   "url": "https://all.accor.com/hotel/0525/index.en.shtml",
+   "mail": "h0525@accor.com"
+  },
+  {
+   "n": "Novotel Szczecin Centrum",
+   "ville": "Szczecin",
+   "pays": "POL",
+   "lat": 53.423209,
+   "lon": 14.550752,
+   "url": "https://all.accor.com/hotel/3367/index.en.shtml",
+   "mail": "H3367@accor.com"
+  },
+  {
+   "n": "Novotel Warsaw Center",
+   "ville": "Warsaw",
+   "pays": "POL",
+   "lat": 52.229367,
+   "lon": 21.013171,
+   "url": "https://all.accor.com/hotel/3383/index.en.shtml",
+   "mail": "H3383@accor.com"
+  },
+  {
+   "n": "Novotel Warszawa Airport",
+   "ville": "Warsaw",
+   "pays": "POL",
+   "lat": 52.191367,
+   "lon": 20.981558,
+   "url": "https://all.accor.com/hotel/0527/index.en.shtml",
+   "mail": "h0527-RE@accor.com"
+  },
+  {
+   "n": "Novotel Wroclaw Centrum",
+   "ville": "Wrocław",
+   "pays": "POL",
+   "lat": 51.09849,
+   "lon": 17.024485,
+   "url": "https://all.accor.com/hotel/A073/index.en.shtml",
+   "mail": "HA073@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Wroclaw City",
+   "ville": "Wrocław",
+   "pays": "POL",
+   "lat": 51.068275,
+   "lon": 17.008756,
+   "url": "https://all.accor.com/hotel/0528/index.en.shtml",
+   "mail": "h0528@accor.com"
+  },
+  {
+   "n": "Novotel Lisboa",
+   "ville": "Lisbon",
+   "pays": "PRT",
+   "lat": 38.736981,
+   "lon": -9.163274,
+   "url": "https://all.accor.com/hotel/0784/index.en.shtml",
+   "mail": "H0784@accor.com"
+  },
+  {
+   "n": "Novotel Porto Gaia",
+   "ville": "Vila Nova de Gaia",
+   "pays": "PRT",
+   "lat": 41.144019,
+   "lon": -8.640998,
+   "url": "https://all.accor.com/hotel/1050/index.en.shtml",
+   "mail": "h1050@accor.com"
+  },
+  {
+   "n": "Novotel Setubal",
+   "ville": "Setúbal",
+   "pays": "PRT",
+   "lat": 38.535232,
+   "lon": -8.873167,
+   "url": "https://all.accor.com/hotel/1557/index.en.shtml",
+   "mail": "H1557@accor.com"
+  },
+  {
+   "n": "Novotel Bucharest City Centre",
+   "ville": "Bucharest",
+   "pays": "ROU",
+   "lat": 44.436997,
+   "lon": 26.097497,
+   "url": "https://all.accor.com/hotel/5558/index.en.shtml",
+   "mail": "H5558@accor.com"
+  },
+  {
+   "n": "Novotel Dammam Business Park",
+   "ville": "Dammam",
+   "pays": "SAU",
+   "lat": 26.407222,
+   "lon": 50.138055,
+   "url": "https://all.accor.com/hotel/6985/index.en.shtml",
+   "mail": "H6985@accor.com"
+  },
+  {
+   "n": "Novotel Dhahran Hotel & Residences",
+   "ville": "Dhahran",
+   "pays": "SAU",
+   "lat": 26.317094,
+   "lon": 50.142767,
+   "url": "https://all.accor.com/hotel/B6G6/index.en.shtml",
+   "mail": "HB6G6-RE@accor.com"
+  },
+  {
+   "n": "Novotel Jazan",
+   "ville": "Jazan",
+   "pays": "SAU",
+   "lat": 16.881032,
+   "lon": 42.541455,
+   "url": "https://all.accor.com/hotel/8808/index.en.shtml",
+   "mail": "h8808@accor.com"
+  },
+  {
+   "n": "Novotel Jeddah Tahlia Street",
+   "ville": "Jeddah",
+   "pays": "SAU",
+   "lat": 21.55513,
+   "lon": 39.172452,
+   "url": "https://all.accor.com/hotel/8906/index.en.shtml",
+   "mail": "H8906@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Madinah",
+   "ville": "Medina",
+   "pays": "SAU",
+   "lat": 24.47091,
+   "lon": 39.60348,
+   "url": "https://all.accor.com/hotel/B9H5/index.en.shtml",
+   "mail": "HB9H5-RE@accor.com"
+  },
+  {
+   "n": "Novotel Makkah Thakher City",
+   "ville": "Mecca",
+   "pays": "SAU",
+   "lat": 21.44525,
+   "lon": 39.834389,
+   "url": "https://all.accor.com/hotel/B3H1/index.en.shtml",
+   "mail": "hb3h1@accor.com"
+  },
+  {
+   "n": "Novotel Residences Makkah",
+   "ville": "Mecca",
+   "pays": "SAU",
+   "lat": 21.445889,
+   "lon": 39.834912,
+   "url": "https://all.accor.com/hotel/B5H4/index.en.shtml",
+   "mail": "hb3h1@accor.com"
+  },
+  {
+   "n": "Novotel Riyadh Al Anoud",
+   "ville": "Riyadh",
+   "pays": "SAU",
+   "lat": 24.707773,
+   "lon": 46.674685,
+   "url": "https://all.accor.com/hotel/6532/index.en.shtml",
+   "mail": "h6532-re@accor.com"
+  },
+  {
+   "n": "Novotel Riyadh Sahafa",
+   "ville": "Riyadh",
+   "pays": "SAU",
+   "lat": 24.80694,
+   "lon": 46.6272,
+   "url": "https://all.accor.com/hotel/9698/index.en.shtml",
+   "mail": "H9698@accor.com"
+  },
+  {
+   "n": "Novotel Suites Riyadh Olaya",
+   "ville": "Riyadh",
+   "pays": "SAU",
+   "lat": 24.684311,
+   "lon": 46.690333,
+   "url": "https://all.accor.com/hotel/9048/index.en.shtml"
+  },
+  {
+   "n": "Novotel Yanbu",
+   "ville": "Yanbu",
+   "pays": "SAU",
+   "lat": 24.079204,
+   "lon": 38.029633,
+   "url": "https://all.accor.com/hotel/9422/index.en.shtml",
+   "mail": "h9422-gm@accor.com"
+  },
+  {
+   "n": "Novotel Dakar",
+   "ville": "Dakar",
+   "pays": "SEN",
+   "lat": 14.668828,
+   "lon": -17.426773,
+   "url": "https://all.accor.com/hotel/0529/index.en.shtml",
+   "mail": "dakar.reservation@accor.com"
+  },
+  {
+   "n": "Novotel Living Singapore Orchard",
+   "ville": "Singapore",
+   "pays": "SGP",
+   "lat": 1.30777,
+   "lon": 103.831858,
+   "url": "https://all.accor.com/hotel/B9G6/index.en.shtml",
+   "mail": "HB9G6@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Singapore On Stevens",
+   "ville": "Singapore",
+   "pays": "SGP",
+   "lat": 1.313439,
+   "lon": 103.828417,
+   "url": "https://all.accor.com/hotel/9543/index.en.shtml",
+   "mail": "H9543@accor.com"
+  },
+  {
+   "n": "Novotel Singapore Robertson Quay",
+   "ville": "Singapore",
+   "pays": "SGP",
+   "lat": 1.291812,
+   "lon": 103.842252,
+   "url": "https://all.accor.com/hotel/C7F0/index.en.shtml",
+   "mail": "HC7F0-RE@accor.com"
+  },
+  {
+   "n": "Novotel Bangkok Bangna",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.673125,
+   "lon": 100.646713,
+   "url": "https://all.accor.com/hotel/1738/index.en.shtml",
+   "mail": "reservations@novotelbangkokbangna.com"
+  },
+  {
+   "n": "Novotel Bangkok Future Park Rangsit",
+   "ville": "Pathum Thani",
+   "pays": "THA",
+   "lat": 13.995283,
+   "lon": 100.61591,
+   "url": "https://all.accor.com/hotel/B346/index.en.shtml",
+   "mail": "HB346@accor.com"
+  },
+  {
+   "n": "Novotel Bangkok Impact",
+   "ville": "Nonthaburi",
+   "pays": "THA",
+   "lat": 13.915281,
+   "lon": 100.548527,
+   "url": "https://all.accor.com/hotel/8059/index.en.shtml",
+   "mail": "H8059-RE@accor.com"
+  },
+  {
+   "n": "Novotel Bangkok Platinum Pratunam",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.749701,
+   "lon": 100.54007,
+   "url": "https://all.accor.com/hotel/7272/index.en.shtml",
+   "mail": "h7272-RE@accor.com"
+  },
+  {
+   "n": "Novotel Bangkok Sukhumvit 20",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.731522,
+   "lon": 100.564021,
+   "url": "https://all.accor.com/hotel/9343/index.en.shtml",
+   "mail": "H9343-RE@accor.com"
+  },
+  {
+   "n": "Novotel Bangkok Sukhumvit 4",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.739315,
+   "lon": 100.553097,
+   "url": "https://all.accor.com/hotel/A246/index.en.shtml",
+   "mail": "novotel.Erawan@accor.com"
+  },
+  {
+   "n": "Novotel Bangkok on Siam Square",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.744721,
+   "lon": 100.534816,
+   "url": "https://all.accor.com/hotel/1031/index.en.shtml",
+   "mail": "h1031-re@accor.com"
+  },
+  {
+   "n": "Novotel Chiangmai Nimman Journeyhub",
+   "ville": "Chiang Mai",
+   "pays": "THA",
+   "lat": 18.804685,
+   "lon": 98.96416,
+   "url": "https://all.accor.com/hotel/B4F8/index.en.shtml",
+   "mail": "HB4F8@accor.com"
+  },
+  {
+   "n": "Novotel Koh Si Chang",
+   "ville": "Sri Racha",
+   "pays": "THA",
+   "lat": 13.1752,
+   "lon": 100.80699,
+   "url": "https://all.accor.com/hotel/C2F8/index.en.shtml",
+   "mail": "H9775-RE@accor.com"
+  },
+  {
+   "n": "Novotel Living Bangkok Sukhumvit Legacy",
+   "ville": "Bangkok",
+   "pays": "THA",
+   "lat": 13.73519,
+   "lon": 100.56542,
+   "url": "https://all.accor.com/hotel/B776/index.en.shtml",
+   "mail": "HB776@accor.com"
+  },
+  {
+   "n": "Novotel Marina Sriracha",
+   "ville": "Sri Racha",
+   "pays": "THA",
+   "lat": 13.163632,
+   "lon": 100.919799,
+   "url": "https://all.accor.com/hotel/9775/index.en.shtml",
+   "mail": "h9775-RE@accor.com"
+  },
+  {
+   "n": "Novotel Phuket City Phokeethra",
+   "ville": "Phuket",
+   "pays": "THA",
+   "lat": 7.879267,
+   "lon": 98.394881,
+   "url": "https://all.accor.com/hotel/9932/index.en.shtml",
+   "mail": "H9932@accor.com"
+  },
+  {
+   "n": "Novotel Phuket Kamala Beach",
+   "ville": "Phuket",
+   "pays": "THA",
+   "lat": 7.96337,
+   "lon": 98.28372,
+   "url": "https://all.accor.com/hotel/7235/index.en.shtml",
+   "mail": "H7235-RE1@accor.com"
+  },
+  {
+   "n": "Novotel Phuket Kata Avista Resort & Spa",
+   "ville": "Phuket",
+   "pays": "THA",
+   "lat": 7.826002,
+   "lon": 98.294613,
+   "url": "https://all.accor.com/hotel/A206/index.en.shtml",
+   "mail": "HA206-RE@accor.com"
+  },
+  {
+   "n": "Novotel Phuket Resort",
+   "ville": "Phuket",
+   "pays": "THA",
+   "lat": 7.907879,
+   "lon": 98.297639,
+   "url": "https://all.accor.com/hotel/1965/index.en.shtml",
+   "mail": "h1965@accor.com"
+  },
+  {
+   "n": "Novotel Phuket Vintage Park Resort",
+   "ville": "Phuket",
+   "pays": "THA",
+   "lat": 7.898676,
+   "lon": 98.300442,
+   "url": "https://all.accor.com/hotel/8099/index.en.shtml",
+   "mail": "H8099@accor.com"
+  },
+  {
+   "n": "Novotel Rayong Rim Pae Resort",
+   "ville": "Rayong",
+   "pays": "THA",
+   "lat": 12.631469,
+   "lon": 101.542163,
+   "url": "https://all.accor.com/hotel/1130/index.en.shtml",
+   "mail": "reservations@novotelrayong.com"
+  },
+  {
+   "n": "Novotel Rayong Star Convention Centre",
+   "ville": "Rayong",
+   "pays": "THA",
+   "lat": 12.68642,
+   "lon": 101.27022,
+   "url": "https://all.accor.com/hotel/B631/index.en.shtml",
+   "mail": "HB631@accor.com"
+  },
+  {
+   "n": "Novotel Tunis",
+   "ville": "Tunis",
+   "pays": "TUN",
+   "lat": 36.811634,
+   "lon": 10.184235,
+   "url": "https://all.accor.com/hotel/6145/index.en.shtml",
+   "mail": "H6145@accor.com"
+  },
+  {
+   "n": "Novotel Tunis Lac",
+   "ville": "Tunis",
+   "pays": "TUN",
+   "lat": 36.845235,
+   "lon": 10.280852,
+   "url": "https://all.accor.com/hotel/A9E9/index.en.shtml",
+   "mail": "HA9E9@accor.com"
+  },
+  {
+   "n": "Novotel Diyarbakir",
+   "ville": "Diyarbakır",
+   "pays": "TUR",
+   "lat": 37.95686,
+   "lon": 40.185559,
+   "url": "https://all.accor.com/hotel/9494/index.en.shtml",
+   "mail": "H9494-FO@accor.com"
+  },
+  {
+   "n": "Novotel Gaziantep",
+   "ville": "Gaziantep",
+   "pays": "TUR",
+   "lat": 37.070896,
+   "lon": 37.380949,
+   "url": "https://all.accor.com/hotel/6914/index.en.shtml",
+   "mail": "h6914-fo@accor.com"
+  },
+  {
+   "n": "Novotel Istanbul Bomonti",
+   "ville": "Istanbul",
+   "pays": "TUR",
+   "lat": 41.05883,
+   "lon": 28.97718,
+   "url": "https://all.accor.com/hotel/B884/index.en.shtml",
+   "mail": "HB884@ACCOR.COM"
+  },
+  {
+   "n": "Novotel Istanbul Bosphorus",
+   "ville": "Istanbul",
+   "pays": "TUR",
+   "lat": 41.024666,
+   "lon": 28.979981,
+   "url": "https://all.accor.com/hotel/8654/index.en.shtml",
+   "mail": "H8654@accor.com"
+  },
+  {
+   "n": "Novotel Istanbul Zeytinburnu",
+   "ville": "Istanbul",
+   "pays": "TUR",
+   "lat": 40.982323,
+   "lon": 28.907493,
+   "url": "https://all.accor.com/hotel/5997/index.en.shtml",
+   "mail": "H5997@accor.com"
+  },
+  {
+   "n": "Novotel Kayseri",
+   "ville": "Kayseri",
+   "pays": "TUR",
+   "lat": 38.735816,
+   "lon": 35.498283,
+   "url": "https://all.accor.com/hotel/6904/index.en.shtml",
+   "mail": "H6904@accor.com"
+  },
+  {
+   "n": "Novotel Konya",
+   "ville": "Konya",
+   "pays": "TUR",
+   "lat": 37.885747,
+   "lon": 32.460829,
+   "url": "https://all.accor.com/hotel/9329/index.en.shtml",
+   "mail": "h9329@accor.com"
+  },
+  {
+   "n": "Novotel Trabzon",
+   "ville": "Trabzon",
+   "pays": "TUR",
+   "lat": 40.97047,
+   "lon": 39.837021,
+   "url": "https://all.accor.com/hotel/6710/index.en.shtml",
+   "mail": "H6710@accor.com"
+  },
+  {
+   "n": "Novotel Living Kyiv",
+   "ville": "Kyiv",
+   "pays": "UKR",
+   "lat": 50.455354,
+   "lon": 30.494583,
+   "url": "https://all.accor.com/hotel/B8Y6/index.en.shtml",
+   "mail": "HB8Y6@accor.com"
+  },
+  {
+   "n": "Novotel Lviv Old Town",
+   "ville": "Lviv",
+   "pays": "UKR",
+   "lat": 49.839924,
+   "lon": 24.03051,
+   "url": "https://all.accor.com/hotel/B5K5/index.en.shtml",
+   "mail": "hb5k5@accor.com",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "Novotel Miami Brickell",
+   "ville": "Miami",
+   "pays": "USA",
+   "lat": 25.75996,
+   "lon": -80.19911,
+   "url": "https://all.accor.com/hotel/B4Z0/index.en.shtml",
+   "mail": "US.NovotelMiamiReservations@accor.com"
+  },
+  {
+   "n": "Novotel Cam Ranh Resort",
+   "ville": "Cam Ranh",
+   "pays": "VNM",
+   "lat": 12.040989,
+   "lon": 109.209392,
+   "url": "https://all.accor.com/hotel/C5X3/index.en.shtml",
+   "mail": "HC5X3@accor.com",
+   "e": "chantier",
+   "a": 2027
+  },
+  {
+   "n": "Novotel Danang Premier Han River",
+   "ville": "Da Nang",
+   "pays": "VNM",
+   "lat": 16.077222,
+   "lon": 108.223333,
+   "url": "https://all.accor.com/hotel/8287/index.en.shtml",
+   "mail": "H8287@accor.com"
+  },
+  {
+   "n": "Novotel Ha Long Bay",
+   "ville": "Ha Long",
+   "pays": "VNM",
+   "lat": 20.951973,
+   "lon": 107.041898,
+   "url": "https://all.accor.com/hotel/6185/index.en.shtml",
+   "mail": "info@novotelhalong.com.vn"
+  },
+  {
+   "n": "Novotel Hanoi Thai Ha",
+   "ville": "Hanoi",
+   "pays": "VNM",
+   "lat": 21.009454,
+   "lon": 105.824302,
+   "url": "https://all.accor.com/hotel/9692/index.en.shtml",
+   "mail": "Resa.THAIHA@accor.com"
+  },
+  {
+   "n": "Novotel Living Saigon South",
+   "ville": "Ho Chi Minh City",
+   "pays": "VNM",
+   "lat": 10.73049,
+   "lon": 106.72361,
+   "url": "https://all.accor.com/hotel/C1W1/index.en.shtml",
+   "mail": "HC1W1@accor.com"
+  },
+  {
+   "n": "Novotel Nha Trang",
+   "ville": "Nha Trang",
+   "pays": "VNM",
+   "lat": 12.237973,
+   "lon": 109.196581,
+   "url": "https://all.accor.com/hotel/6033/index.en.shtml",
+   "mail": "H6033-RE@accor.com"
+  },
+  {
+   "n": "Novotel Phu Quoc Resort",
+   "ville": "Phu Quoc",
+   "pays": "VNM",
+   "lat": 10.12892,
+   "lon": 103.982711,
+   "url": "https://all.accor.com/hotel/9770/index.en.shtml",
+   "mail": "H9770@accor.com"
+  },
+  {
+   "n": "Novotel Saigon Centre",
+   "ville": "Ho Chi Minh City",
+   "pays": "VNM",
+   "lat": 10.784359,
+   "lon": 106.695886,
+   "url": "https://all.accor.com/hotel/7965/index.en.shtml",
+   "mail": "H7965@accor.com"
+  },
+  {
+   "n": "Novotel Suites Hanoi",
+   "ville": "Hanoi",
+   "pays": "VNM",
+   "lat": 21.030577,
+   "lon": 105.785484,
+   "url": "https://all.accor.com/hotel/9813/index.en.shtml",
+   "mail": "Resa.NSH@accor.com"
+  }
+ ]
+}
