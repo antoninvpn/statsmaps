@@ -1,5 +1,5 @@
 {
-"maj": "2027-01-01",
+"maj": "2027-01-02",
 "regions": {
 "AU-ACT": {
 "depuis": "2014-12-11",
@@ -2269,18 +2269,18 @@
 }
 },
 "US-MI": {
-"depuis": "2019-01-01",
-"en": "Gretchen Whitmer",
-"fr": "Gretchen Whitmer",
+"depuis": "2027-01-01",
+"en": "Jocelyn Benson",
+"fr": "Jocelyn Benson",
 "g": "f",
-"ne": "1971-08-23",
+"ne": "1977-10-22",
 "parti": "dem",
 "photo": {
-"auteur": "LBJLibraryNow",
+"auteur": "Joshua Qualls (Massachusetts Governor's Press Office)",
 "licence": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:2025_Gretchen_Whitmer_(cropped).jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Jocelyn_Benson_53663388489_o_(1).jpg"
 },
-"q": "Q5607720",
+"q": "Q13562375",
 "titre": {
 "en": "Governor",
 "fr": "Gouverneure"
@@ -2467,18 +2467,18 @@
 }
 },
 "US-NM": {
-"depuis": "2019-01-01",
-"en": "Michelle Lujan Grisham",
-"fr": "Michelle Lujan Grisham",
+"depuis": "2027-01-01",
+"en": "Deb Haaland",
+"fr": "Deb Haaland",
 "g": "f",
-"ne": "1959-10-24",
+"ne": "1960-12-02",
 "parti": "dem",
 "photo": {
-"auteur": "United States Congress",
+"auteur": "Franmarie Metzler",
 "licence": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Michelle_Lujan_Grisham_official_photo.jpg"
+"page": "https://commons.wikimedia.org/wiki/File:Deb_Haaland,_official_portrait,_116th_Congress_(cropped).jpg"
 },
-"q": "Q3917203",
+"q": "Q54860790",
 "titre": {
 "en": "Governor",
 "fr": "Gouverneure"
