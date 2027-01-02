@@ -28,7 +28,11 @@
 
   var scene = new T.Scene(), camera = new T.PerspectiveCamera(38, 1, 1, 1500);
   var mat = window.Matieres(Math.min(8, rendu.capabilities.getMaxAnisotropy()));
-  scene.fog = new T.Fog("#cdd8de", 150, 620);
+  if (modele.ville) mat.ville();
+  /* ce qu'un plan peut régler : le centre de la scène, l'étendue des ombres,
+     la brume, et jusqu'où le visiteur peut se promener */
+  var centre = modele.centre || [0, -14], ombre = modele.ombre || 98, bornes = modele.bornes || [-90, 90, -100, 80], brume = modele.brume || [150, 620], pivot = modele.centre || [0, -25];
+  scene.fog = new T.Fog("#cdd8de", brume[0], brume[1]);
 
   /* ------------------------------------------------------------- Le ciel */
   var ciel = new T.Mesh(new T.SphereGeometry(900, 32, 20), new T.ShaderMaterial({
@@ -51,8 +55,8 @@
   }));
   ciel.frustumCulled = false; scene.add(ciel);
   var astre = new T.DirectionalLight("#fff", 3), voute = new T.HemisphereLight("#fff", "#888", 1); scene.add(astre, astre.target, voute);
-  astre.castShadow = true; var S = astre.shadow; S.mapSize.set(petit ? 2048 : 4096, petit ? 2048 : 4096); S.camera.left = -98; S.camera.right = 98; S.camera.top = 98; S.camera.bottom = -98; S.camera.near = 20; S.camera.far = 420; S.bias = -.0004; S.normalBias = .12;
-  astre.target.position.set(0, 0, -14);
+  astre.castShadow = true; var S = astre.shadow; S.mapSize.set(petit ? 2048 : 4096, petit ? 2048 : 4096); S.camera.left = -ombre; S.camera.right = ombre; S.camera.top = ombre; S.camera.bottom = -ombre; S.camera.near = 20; S.camera.far = 420; S.bias = -.0004; S.normalBias = .12;
+  astre.target.position.set(centre[0], 0, centre[1]);
   /* les lanternes du porche et les réverbères, la nuit seulement */
   var lampes = (modele.lampes || []).map(function (l) { var p = new T.PointLight("#ffb765", 0, l[4] || 34, 1.6); p.position.set(l[0], l[1], l[2]); p.userData.force = l[3]; scene.add(p); return p; });
   var pmrem = new T.PMREMGenerator(rendu), reflets = {};
@@ -73,6 +77,7 @@
 
   /* --------------------------------------------------- Le sol et la forêt */
   function terrain() {
+    if (modele.ville) { /* un sol uni jusqu'à l'horizon */ var d = new window.Batisseur(); d.disque("sol", centre[0], centre[1], 0, 880, -.3, 48); scene.add(new T.Mesh(geometrie(d.lots.sol), new T.MeshStandardMaterial({ color: "#8b8473", roughness: 1, side: T.DoubleSide }))); return; }
     var n = 150, t = 520, g = new T.BufferGeometry(), p = [], u = [], c = [], ix = [], i, j;
     for (i = 0; i <= n; i++) for (j = 0; j <= n; j++) {
       var x = (j / n - .5) * t, z = (i / n - .5) * t, f = modele.libre(x, z), k = .5 + .5 * Math.sin(x * .21 + Math.sin(z * .17) * 2) * Math.cos(z * .19);
@@ -102,6 +107,7 @@
     g.setAttribute("position", new T.BufferAttribute(l.p.slice(0, n * 3), 3)); g.setAttribute("normal", new T.BufferAttribute(l.nn.slice(0, n * 3), 3)); g.setAttribute("uv", new T.BufferAttribute(l.u.slice(0, n * 2), 2)); return g;
   }
   function foret() {
+    if (modele.ville) return;
     var h = hasard(4242), places = [[], [], [], []], essais = 0, tous = [], max = petit ? 900 : 1700;
     while (tous.length < max && essais++ < 30000) {
       var r = Math.sqrt(h()) * 235, a = h() * 6.283, x = r * Math.sin(a), z = r * Math.cos(a) - 10; if (!modele.libre(x, z)) continue;
@@ -122,6 +128,34 @@
   /* -------------------------------------------------- Caméra et dessin */
   var controle = new T.OrbitControls(camera, rendu.domElement);
   controle.enableDamping = true; controle.dampingFactor = .07; controle.minDistance = 4; controle.maxDistance = 270; controle.maxPolarAngle = 1.62; controle.zoomToCursor = true; controle.panSpeed = .8;
+  /* En ville, on ne traverse pas les maisons : une grille retient, mètre par
+     mètre, la hauteur de ce qui est construit. Depuis la rue, glisser fait
+     tourner la tête sur place au lieu de tourner autour d'un point lointain. */
+  var grille = null, G0 = 420, GN = 840, sur = null, doigts = 0;
+  function relever(lots) {
+    grille = new Float32Array(GN * GN);
+    Object.keys(lots).forEach(function (nom) {
+      if (/^(fer|lanterne|tramB|tramT|kiosque|kiosqueT|pave|cour|rail|dalle|voiture.*|pneu)$/.test(nom)) return;
+      var l = lots[nom], p = l.p;
+      for (var i = 0; i < l.n * 3; i += 9) {
+        if (Math.max(p[i + 1], p[i + 4], p[i + 7]) < 4) continue;
+        var c = Math.max(Math.hypot(p[i + 3] - p[i], p[i + 5] - p[i + 2]), Math.hypot(p[i + 6] - p[i], p[i + 8] - p[i + 2]), Math.hypot(p[i + 6] - p[i + 3], p[i + 8] - p[i + 5])), n = Math.ceil(c / .7) + 1;
+        for (var a = 0; a <= n; a++) for (var e = 0; e <= n - a; e++) { var q = a / n, t = e / n, o = 1 - q - t, x = Math.floor(o * p[i] + q * p[i + 3] + t * p[i + 6] + G0), z = Math.floor(o * p[i + 2] + q * p[i + 5] + t * p[i + 8] + G0), y = o * p[i + 1] + q * p[i + 4] + t * p[i + 7]; if (x >= 0 && z >= 0 && x < GN && z < GN && y > grille[z * GN + x]) grille[z * GN + x] = y; }
+      }
+    });
+  }
+  function bloque(p) { for (var i = -1; i <= 1; i++) for (var j = -1; j <= 1; j++) { var x = Math.floor(p.x + G0) + i, z = Math.floor(p.z + G0) + j; if (x >= 0 && z >= 0 && x < GN && z < GN && grille[z * GN + x] + .8 > p.y) return true; } return false; }
+  function viser(d) { /* rapproche le point regardé, sans changer la direction */
+    if (!modele.ville || vol || photo || camera.position.y > 12) return;
+    var w = camera.getWorldDirection(new T.Vector3()), t; do { t = camera.position.clone().addScaledVector(w, d); d *= .7; } while (d > .6 && (t.x < bornes[0] || t.x > bornes[1] || t.z < bornes[2] || t.z > bornes[3] || t.y < -4 || t.y > 36));
+    controle.target.copy(t);
+  }
+  if (modele.ville) {
+    controle.maxPolarAngle = 2.5; controle.minDistance = .8;
+    rendu.domElement.addEventListener("pointerdown", function (e) { doigts++; viser(doigts > 1 || e.button ? 25 : 1.4); }, true);
+    ["pointerup", "pointercancel"].forEach(function (n) { window.addEventListener(n, function () { doigts = Math.max(0, doigts - 1); }); });
+    rendu.domElement.addEventListener("wheel", function () { viser(25); }, { capture: true, passive: true });
+  }
   var demande = false, vol = null, photo = null, L = 1, H = 1, pret = false;
   function dessiner() { if (!demande && pret) { demande = true; requestAnimationFrame(image); } }
   function image(t) {
@@ -131,11 +165,16 @@
       /* on tourne autour du bâtiment plutôt que de le traverser */
       controle.target.lerpVectors(vol.c0, vol.c1, e);
       var s = { r: vol.a.r + (vol.b.r - vol.a.r) * e, a: vol.a.a + vol.da * e, y: vol.a.y + (vol.b.y - vol.a.y) * e + vol.saut * Math.sin(Math.PI * e) };
-      camera.position.set(s.r * Math.sin(s.a), s.y, s.r * Math.cos(s.a) - 25); camera.fov = vol.f0 + (vol.f1 - vol.f0) * e; cadrer(e); camera.lookAt(controle.target); rouler(e);
+      camera.position.set(s.r * Math.sin(s.a) + pivot[0], s.y, s.r * Math.cos(s.a) + pivot[1]); camera.fov = vol.f0 + (vol.f1 - vol.f0) * e; cadrer(e); camera.lookAt(controle.target); rouler(e);
       if (k >= 1) { vol = null; controle.enabled = !photo; }
       dessiner();
     } else if (controle.enabled && controle.update()) dessiner();
-    if (!vol && !photo) { var bas = modele.sol(camera.position.x, camera.position.z) + 1.2; if (camera.position.y < bas) { camera.position.y = bas; } var d = controle.target; d.set(Math.max(-90, Math.min(90, d.x)), Math.max(-4, Math.min(36, d.y)), Math.max(-100, Math.min(80, d.z))); }
+    if (!vol && !photo) { var bas = modele.sol(camera.position.x, camera.position.z) + 1.2; if (camera.position.y < bas) { camera.position.y = bas; } var d = controle.target; d.set(Math.max(bornes[0], Math.min(bornes[1], d.x)), Math.max(-4, Math.min(36, d.y)), Math.max(bornes[2], Math.min(bornes[3], d.z)));
+      if (grille) { if (!bloque(camera.position)) sur = { p: camera.position.clone(), c: d.clone() }; else if (sur) { /* on s'arrête juste devant le mur */
+        var p1 = camera.position.clone(), c1 = d.clone(), part2 = 1; do { part2 -= .125; camera.position.lerpVectors(sur.p, p1, part2); } while (part2 > 0 && bloque(camera.position));
+        d.lerpVectors(sur.c, c1, part2); camera.lookAt(d); sur = { p: camera.position.clone(), c: d.clone() };
+      } }
+    }
     ciel.position.copy(camera.position); camera.updateMatrixWorld(); rendu.render(scene, camera);
   }
   controle.addEventListener("change", dessiner);
@@ -146,6 +185,8 @@
   var decale = [0, 0];
   function cadrer(part) {
     camera.aspect = L / H; var but;
+    /* photo prise d'une fenêtre : on n'affiche pas la maison du photographe */
+    camera.near = photo && photo.photo.coupe && part === 1 ? photo.photo.coupe : 1;
     if (photo) {
       var r = rectPhoto(), v = photo.photo, c = 2 * Math.atan(Math.tan(v.fov * Math.PI / 360) * H / r.h) * 180 / Math.PI;
       if (vol) vol.f1 = c; else camera.fov = c;
@@ -164,15 +205,15 @@
   }
   new ResizeObserver(taille).observe(zone);
 
-  function cyl(p) { return { r: Math.hypot(p.x, p.z + 25), a: Math.atan2(p.x, p.z + 25), y: p.y }; }
+  function cyl(p) { var x = p.x - pivot[0], z = p.z - pivot[1]; return { r: Math.hypot(x, z), a: Math.atan2(x, z), y: p.y }; }
   function aller(v, tout) {
     var p1 = new T.Vector3(...v.pos), c1 = new T.Vector3(...v.cible), f1 = v.fov || 38;
     photo = v.photo ? v : null; placerPhoto();
     if (!photo && L / H < 1.2) { var k = Math.min(2.7, 1.2 / (L / H)); if (!v.pres) { p1.sub(c1).multiplyScalar(k).add(c1); } else f1 = Math.min(70, f1 * k * .85); }
-    controle.enabled = false; marquer(v);
+    controle.enabled = false; marquer(v); sur = null;
     if (tout || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { camera.position.copy(p1); controle.target.copy(c1); camera.fov = f1; vol = null; cadrer(1); camera.updateProjectionMatrix(); camera.lookAt(c1); rouler(1); controle.enabled = !photo; dessiner(); return; }
     var a = cyl(camera.position), b = cyl(p1), da = b.a - a.a; while (da > Math.PI) da -= 2 * Math.PI; while (da < -Math.PI) da += 2 * Math.PI;
-    vol = { a: a, b: b, da: da, d0: decale.slice(), c0: controle.target.clone(), c1: c1, f0: camera.fov, f1: f1, duree: 1400 + 900 * Math.min(2, Math.abs(da)), saut: Math.min(26, Math.abs(da) * 14) };
+    vol = { a: a, b: b, da: da, d0: decale.slice(), c0: controle.target.clone(), c1: c1, f0: camera.fov, f1: f1, duree: 1400 + 900 * Math.min(2, Math.abs(da)), saut: modele.ville ? Math.min(30, 30 * Math.hypot(p1.x - camera.position.x, p1.z - camera.position.z) / 40) : Math.min(26, Math.abs(da) * 14) };
     dessiner();
   }
 
@@ -189,7 +230,7 @@
     calque.hidden = reglette.hidden = !photo; calque.style.display = photo ? "block" : "none"; $("vues").hidden = !!photo; if (!photo) return;
     var r = rectPhoto(); calque.style.cssText = "display:" + (photo ? "block" : "none") + ";left:" + r.x + "px;top:" + r.y + "px;width:" + r.l + "px;height:" + r.h + "px;opacity:" + curseur.value / 100;
     var s = base + photo.photo.src; if (calque.getAttribute("src") !== s) { calque.src = s; calque.alt = photo.nom[langue]; }
-    var l = $("credit-photo"); l.href = photo.photo.page; l.textContent = (photo.photo.auteur ? photo.photo.auteur + ", La Construction moderne — " : "") + "Wikimedia Commons, CC BY-SA 4.0";
+    var l = $("credit-photo"); l.href = photo.photo.page; l.textContent = photo.photo.credit || (photo.photo.auteur ? photo.photo.auteur + ", La Construction moderne — " : "") + "Wikimedia Commons, CC BY-SA 4.0";
   }
   curseur.addEventListener("input", function () { calque.style.opacity = curseur.value / 100; });
   $("fermer-photo").addEventListener("click", function () { aller(modele.vues[0]); });
@@ -203,13 +244,13 @@
   /* ------------------------------------- Le chantier, étape après étape */
   var b = modele.construire(), etapes = b.taches.concat([function () {
     Object.keys(b.lots).forEach(function (nom) {
-      if (!mat[nom]) { console.error("matière inconnue : " + nom); return; }
+      if (!mat[nom] && !mat.pour(nom)) { console.error("matière inconnue : " + nom); return; }
       var m = new T.Mesh(geometrie(b.lots[nom]), mat[nom]); m.castShadow = !/^(gravier|allee|gazon|devise)$/.test(nom); m.receiveShadow = true; scene.add(m);
     });
-  }, terrain, foret]), fait = 0;
+  }, terrain, foret, function () { if (modele.ville) relever(b.lots); }]), fait = 0;
   (function suite() {
     if (fait < etapes.length) { etapes[fait++](); attente.textContent = Math.round(100 * fait / etapes.length) + " %"; setTimeout(suite, 0); return; }
     pret = true; taille(); aller(modele.vues[0], true); eclairer(); attente.hidden = true;
   })();
-  window.Reconstitution = { scene: scene, camera: camera, rendu: rendu, aller: aller, controle: controle, batisseur: b };
+  window.Reconstitution = { scene: scene, camera: camera, rendu: rendu, aller: aller, controle: controle, batisseur: b, bloque: function () { return !!grille && bloque(camera.position); } };
 })();

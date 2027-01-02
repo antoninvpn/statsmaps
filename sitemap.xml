@@ -505,4 +505,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/royal-picardy/"/>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://statsmaps.com/calais-avant-guerre/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/calais-avant-guerre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/pre-war-calais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/calais-avant-guerre/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/pre-war-calais/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/calais-avant-guerre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/pre-war-calais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/calais-avant-guerre/"/>
+    <priority>0.8</priority>
+  </url>
 </urlset>

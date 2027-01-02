@@ -106,6 +106,66 @@
     m.drapeauFR = uni("#ffffff", { map: texture(drapeau(false), true, 0, aniso) }); m.drapeauUK = uni("#ffffff", { map: texture(drapeau(true), true, 0, aniso) });
     m.solForet = new T.MeshStandardMaterial({ map: m.terre.map, bumpMap: m.terre.bumpMap, bumpScale: .8, vertexColors: true, roughness: 1 });
     m.nuit = function (oui) { m.vitreA.emissiveIntensity = oui ? 1.15 : 0; m.vitreG.emissiveIntensity = oui ? .95 : 0; m.verriere.emissiveIntensity = oui ? .5 : 0; m.lanterne.emissiveIntensity = oui ? 3 : 0; };
+    /* Les matières d'une ville entière (calais-modele.js). Elles ne sont
+       dessinées que si on les demande, pour ne pas ralentir les autres pages. */
+    m.ville = function () {
+      var dv = {
+        crepi: function (c, r) { c.fillStyle = gris(226); c.fillRect(0, 0, N, N); r.fillStyle = gris(128); r.fillRect(0, 0, N, N); grain(c, .06, 14000); grain(r, .3, 16000); for (var i = 0; i < 26; i++) { var x = h() * N, g = c.createLinearGradient(0, 0, 0, N); g.addColorStop(0, "rgba(70,60,45,.04)"); g.addColorStop(1, "rgba(70,60,45,0)"); c.fillStyle = g; c.fillRect(x, 0, entre(3, 22), N); } },
+        taille: function (c, r) { // pierre de taille blanche, noircie par le temps
+          c.fillStyle = hsl(40, 12, 50); c.fillRect(0, 0, N, N); r.fillStyle = gris(70); r.fillRect(0, 0, N, N);
+          for (var i = 0; i < 8; i++) for (var j = -1; j < 5; j++) { var x = j * 128 + (i % 2) * 64, t = entre(64, 76), q = entre(8, 18), g = entre(175, 205); [0].forEach(function () { c.fillStyle = hsl(40, q, t); c.fillRect(x + 1, i * 64 + 1, 126, 62); r.fillStyle = gris(g); r.fillRect(x + 2, i * 64 + 2, 124, 60); }); }
+          grain(c, .13, 12000); grain(r, .2, 9000);
+        },
+        petitMoellon: function (c, r) { // petits moellons gris-blond, assises serrées
+          c.fillStyle = hsl(38, 16, 42); c.fillRect(0, 0, N, N); r.fillStyle = gris(60); r.fillRect(0, 0, N, N);
+          assises(c, r, function () { return entre(19, 24); }, function () { return entre(26, 62); }, function () { return [hsl(entre(34, 44), entre(7, 16), entre(44, 62)), gris(entre(150, 215))]; });
+          grain(c, .16, 9000); grain(r, .2, 7000);
+        },
+        vieux: function (c, r) { // la tour du Guet : briques et pierres mêlées
+          c.fillStyle = hsl(36, 14, 44); c.fillRect(0, 0, N, N); r.fillStyle = gris(70); r.fillRect(0, 0, N, N); var b = N / 20;
+          for (var i = 0; i < 20; i++) for (var j = -1; j < 8; j++) { var x = j * N / 7 + (i % 2) * N / 14, t = h(); c.fillStyle = t < .25 ? hsl(entre(18, 28), entre(12, 22), entre(36, 46)) : hsl(entre(34, 44), entre(6, 14), entre(44, 60)); c.fillRect(x + 1.5, i * b + 1.5, N / 7 - 3, b - 3); r.fillStyle = gris(entre(140, 215)); r.fillRect(x + 2, i * b + 2, N / 7 - 4, b - 4); }
+          grain(c, .2, 13000); grain(r, .3, 9000);
+        },
+        panneF: function (c, r) { // les pannes flamandes, grandes tuiles ondulées
+          c.fillStyle = hsl(12, 34, 20); c.fillRect(0, 0, N, N); var n = 10, e = 12;
+          for (var i = 0; i < n; i++) for (var j = 0; j < e; j++) {
+            var x = j * N / e, y = i * N / n, l = entre(33, 41), t = entre(9, 17), k = entre(28, 40), g = c.createLinearGradient(x, 0, x + N / e, 0), q = r.createLinearGradient(x, 0, x + N / e, 0);
+            g.addColorStop(0, hsl(t, k, l * .62)); g.addColorStop(.3, hsl(t, k, l * 1.12)); g.addColorStop(.7, hsl(t, k, l)); g.addColorStop(1, hsl(t, k, l * .6)); q.addColorStop(0, gris(40)); q.addColorStop(.35, gris(235)); q.addColorStop(1, gris(50));
+            c.fillStyle = g; c.fillRect(x, y, N / e, N / n - 3); r.fillStyle = q; r.fillRect(x, y, N / e, N / n - 3);
+          }
+          grain(c, .16, 9000);
+        },
+        ardoiseF: function (c, r) { c.fillStyle = hsl(215, 8, 20); c.fillRect(0, 0, N, N); r.fillStyle = gris(50); r.fillRect(0, 0, N, N); for (var i = 0; i < 16; i++) for (var j = -1; j < 16; j++) { c.fillStyle = hsl(entre(205, 225), entre(5, 11), entre(30, 41)); c.fillRect(j * 32 + (i % 2) * 16 + 1, i * 32 + 1, 30, 30); r.fillStyle = gris(entre(140, 190)); r.fillRect(j * 32 + (i % 2) * 16 + 1, i * 32 + 1, 30, 30); } grain(c, .1, 6000); },
+        paveF: function (c, r) { c.fillStyle = hsl(36, 9, 34); c.fillRect(0, 0, N, N); r.fillStyle = gris(40); r.fillRect(0, 0, N, N); for (var i = 0; i < 16; i++) for (var j = -1; j < 12; j++) { var x = j * N / 12 + (i % 2) * N / 24, l = entre(46, 58); c.fillStyle = hsl(entre(30, 44), entre(5, 11), l); c.fillRect(x + 2, i * 32 + 2, N / 12 - 4, 28); r.fillStyle = gris(entre(170, 230)); r.fillRect(x + 3, i * 32 + 3, N / 12 - 6, 26); } grain(c, .14, 9000); }
+      };
+      var rg = { crepi: [4, .5, .95], taille: [3.2, .9, .9], petitMoellon: [3.4, 1.4, .95], vieux: [1.9, 1.4, .95], panneF: [2.5, 2.4, .85], ardoiseF: [3.2, 1, .7], paveF: [2.6, 1.3, .9] };
+      Object.keys(dv).forEach(function (nom) { var c = toile(), r = toile(), q = rg[nom]; graine = 7 + nom.length * 131; dv[nom](c, r); m[nom] = new T.MeshStandardMaterial({ map: texture(c, true, q[0], aniso), bumpMap: texture(r, false, q[0], aniso), bumpScale: q[1], roughness: q[2], side: D }); });
+      function teinte(nom, de, couleur) { m[nom] = m[de].clone(); m[nom].color.set(couleur); }
+      teinte("pierreG", "taille", "#f1e8d4"); teinte("pierreO", "taille", "#8d8676"); teinte("moellon", "petitMoellon", "#e6dcc8"); teinte("guet", "vieux", "#fff3de");
+      teinte("cr1", "crepi", "#e9dfc6"); teinte("cr2", "crepi", "#e3c99b"); teinte("cr3", "crepi", "#f3ecdc"); teinte("cr4", "crepi", "#c9c0ae"); teinte("cr5", "crepi", "#b5a98f"); teinte("cr6", "crepi", "#dcc3a8");
+      teinte("briqueJ", "brique", "#e8d2a6"); teinte("mitre", "crepi", "#a5573a"); teinte("cour", "allee", "#a39a8c");
+      m.panneF.color.set("#e0d4cc"); m.panne = m.panneF; m.ardoise = m.ardoiseF; m.pave = m.paveF;
+      m.cadre = uni("#e9e4d6"); m.rail = uni("#55524c", { roughness: .35, metalness: .7 }); m.cuivre = uni("#6f9c83", { roughness: .7 }); m.voitureN = uni("#1b1c1f", { roughness: .25 });
+      m.boisV = uni("#2c4636"); m.boisN = uni("#2b2622"); m.boisR = uni("#6b2a20"); m.boisB = uni("#2d4258"); m.voletV = uni("#5a7361"); m.voletG = uni("#8d9896"); m.porteV = m.noir;
+      m.storeE = uni("#e6dcc2"); m.storeR = uni("#9c4433"); m.tramB = uni("#ece3c8", { roughness: .45 }); m.tramT = uni("#8b8778"); m.kiosque = uni("#dfe3dc"); m.kiosqueT = uni("#8d9591", { roughness: .6, metalness: .2 });
+      m.vitrine = new T.MeshStandardMaterial({ color: "#4a4a44", roughness: .12, metalness: .35, side: D, emissive: "#ffbf6a", emissiveIntensity: 0 });
+      /* le cadran de l'horloge */
+      var g = toile(), i; g.fillStyle = "#efe7d2"; g.fillRect(0, 0, N, N); g.translate(256, 256); g.strokeStyle = g.fillStyle = "#1f1d1a"; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 232, 0, 7); g.stroke(); g.font = "600 62px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle";
+      ["XII", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"].forEach(function (t, k) { g.save(); g.rotate(k * Math.PI / 6); g.fillText(t, 0, -186); g.restore(); });
+      [[-2.05, 120, 17], [1.1, 178, 11]].forEach(function (q) { g.save(); g.rotate(q[0]); g.fillRect(-q[2] / 2, -q[1], q[2], q[1] + 26); g.restore(); });
+      m.horloge = new T.MeshStandardMaterial({ map: texture(g, true, 0, aniso), roughness: .6, side: D, emissive: "#ffdf9c", emissiveIntensity: 0 });
+      /* les affiches collées au pied du beffroi */
+      g = toile(); g.fillStyle = "#8d8472"; g.fillRect(0, 0, N, N); for (i = 0; i < 40; i++) { g.fillStyle = hsl(entre(30, 50), entre(10, 40), entre(62, 84)); var x = h() * 430, y = h() * 400, w = entre(50, 120), t = entre(60, 150); g.fillRect(x, y, w, t); g.fillStyle = "rgba(40,30,25,.75)"; for (var k = 0; k < 5; k++) g.fillRect(x + 8, y + 10 + k * t / 6, w * entre(.4, .8), t / 16); }
+      m.affiches = new T.MeshStandardMaterial({ map: texture(g, true, 1.6, aniso), roughness: 1, side: D });
+      var avant = m.nuit; m.nuit = function (oui) { avant(oui); m.vitrine.emissiveIntensity = oui ? .55 : 0; m.horloge.emissiveIntensity = oui ? .5 : 0; };
+    };
+    /* Une enseigne peinte : « ens:TEXTE|fond|lettres|largeur sur hauteur ». */
+    m.pour = function (cle) {
+      if (cle.indexOf("ens:")) return null;
+      var q = cle.slice(4).split("|"), r = Math.min(20, parseFloat(q[3]) || 6), c = document.createElement("canvas"); c.height = 96; c.width = Math.round(96 * r); var g = c.getContext("2d");
+      g.fillStyle = q[1]; g.fillRect(0, 0, c.width, 96); g.fillStyle = q[2]; g.font = "700 64px Arial, sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; if ("letterSpacing" in g) g.letterSpacing = "3px"; g.fillText(q[0], c.width / 2, 51, c.width - 24);
+      return (m[cle] = new T.MeshStandardMaterial({ map: texture(g, true, 0, aniso), roughness: .8, side: D }));
+    };
     return m;
   };
 })();

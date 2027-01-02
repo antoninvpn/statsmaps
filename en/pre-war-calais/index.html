@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pre-war Calais, the Place d’Armes around 1939 | StatsMaps</title>
+  <meta name="description" content="The Place d’Armes in Calais around 1939, with the old town hall, its belfry and the Tour du Guet, rebuilt in 3D from period photographs. Move around it by day or night, and compare with the real photos.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://statsmaps.com/en/pre-war-calais/">
+  <link rel="alternate" hreflang="fr" href="https://statsmaps.com/calais-avant-guerre/">
+  <link rel="alternate" hreflang="en" href="https://statsmaps.com/en/pre-war-calais/">
+  <link rel="alternate" hreflang="x-default" href="https://statsmaps.com/calais-avant-guerre/">
+  <link rel="icon" href="../../favicon.svg?v=c70b2926" type="image/svg+xml">
+  <meta property="og:title" content="Pre-war Calais, the Place d’Armes around 1939 | StatsMaps">
+  <meta property="og:description" content="The Place d’Armes in Calais around 1939, with the old town hall, its belfry and the Tour du Guet, rebuilt in 3D from period photographs. Move around it by day or night, and compare with the real photos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://statsmaps.com/en/pre-war-calais/">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=392dbcda">
+  <script src="../../assets/js/theme.js?v=0fdcf4b5"></script>
+</head>
+<body class="page-carte page-3d" data-langue="en" data-base="../../">
+
+  <header class="haut">
+    <a class="bouton-icone haut__retour" href="../lost-heritage/" aria-label="Back" title="Back">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <div class="haut__droite">
+      <details class="langues haut__langues">
+        <summary aria-label="Language"><span lang="en">English</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <ul class="langues__liste">
+          <li><a href="/calais-avant-guerre/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/en/pre-war-calais/" hreflang="en" lang="en" aria-current="true">English</a></li>
+        </ul>
+      </details>
+      <button class="bouton-icone" id="bouton-theme" type="button"
+              aria-label="Switch theme"
+              data-vers-clair="Switch to light theme"
+              data-vers-sombre="Switch to dark theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M16.8 12.9A7.4 7.4 0 1 1 7.1 3.2a6 6 0 0 0 9.7 9.7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+    </div>
+  </header>
+
+  <div class="zone-carte">
+    <div id="scene"></div>
+    <img id="calque" alt="" hidden>
+
+    <button class="bouton-icone bouton-panneau" id="bouton-panneau" type="button" aria-expanded="false" aria-controls="panneau"></button>
+
+    <aside class="panneau" id="panneau">
+      <div class="panneau__entete">
+        <h1 class="panneau__titre">Pre-war Calais, the Place d’Armes around 1939:</h1>
+      </div>
+      <div class="recit">
+        <dl>
+          <dt>Place</dt><dd>Place d’Armes, Calais-Nord, France</dd>
+          <dt>Period</dt><dd>around 1939</dd>
+          <dt>Lost</dt><dd>the old town hall, its belfry and the houses</dd>
+          <dt>Still standing</dt><dd>the Tour du Guet, 39 metres</dd>
+        </dl>
+        <p>This was the heart of old Calais: the former town hall, by then a museum, the belfry beside the Rue Royale, and the Tour du Guet, a watchtower used as a lighthouse until 1848.</p>
+        <p>The war destroyed almost everything. The Tour du Guet survived, and the square was rebuilt around it.</p>
+        <h2>Compare with period photos</h2>
+        <div class="photos" id="photos"></div>
+        <h2>What is certain, and what isn’t</h2>
+        <p>The town hall, the belfry, the Tour du Guet and the houses to their left follow photographs taken between 1883 and 1929. Their dimensions are calculated from those photos, so they are approximate. The north and east sides of the square, the backs of the buildings and the surrounding streets are invented in the style of the time, on a street layout taken from an old map. Colours and some of the shop signs are imagined.</p>
+      </div>
+      <div class="panneau__pied">Sources: <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">Calais-Saint-Pierre map (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipedia</a>.</div>
+    </aside>
+
+    <div class="vues" id="vues" role="group" aria-label="Viewpoints"></div>
+    <div class="reglette" id="reglette" hidden>
+      <div class="reglette__ligne">
+        <span>3D</span>
+        <input id="fondu" type="range" min="0" max="100" value="50" aria-label="Fade between 3D and photo">
+        <span>Photo</span>
+        <button class="vue" id="fermer-photo" type="button">Close</button>
+      </div>
+      <a id="credit-photo" target="_blank" rel="noopener"></a>
+    </div>
+
+    <div class="chargement" id="chargement" role="status">0 %</div>
+  </div>
+
+  <script src="../../assets/js/barre.js?v=31e8f19f"></script>
+  <script src="../../assets/js/three.js?v=b0af4b95"></script>
+  <script src="../../assets/js/batisseur.js?v=0fca6c0e"></script>
+  <script src="../../assets/js/matieres.js?v=0e53754e"></script>
+  <script src="../../assets/js/calais-modele.js?v=ee9e2c69"></script>
+  <script src="../../assets/js/reconstitution.js?v=6164889c"></script>
+</body>
+</html>

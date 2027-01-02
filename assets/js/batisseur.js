@@ -311,6 +311,17 @@
     this.tri("tuile", [x + l, y, z], [x + l, y + h, z], [x + l, y + h + s * d, z - d]); this.tri("tuile", [x - l, y, z], [x - l, y + h, z], [x - l, y + h + s * d, z - d]);
   };
 
+  /* --- Une automobile des années 1920-1930 ------------------------------ */
+  B.voiture = function (x, y, z, a, c) {
+    var b = this, PI = Math.PI;
+    b.place(x, y, z, a, function () {
+      [-.78, .78].forEach(function (s) { [-1.45, 1.35].forEach(function (p) { b.place(s, .38, p, PI / 2, function () { b.relief("pneu", F.octo(0, 0, .4, .4), -.09, .09); b.relief("blanc", F.octo(0, 0, .2, .2), -.1, .1); }); b.boite("pneu", s - .2, s + .2, .78, .84, p - .55, p + .55); }); b.boite("pneu", s - .16, s + .16, .42, .48, -1, 1); });
+      b.boite(c, -.62, .62, .5, 1.05, -2, .55); b.boite(c, -.45, .45, .5, 1.12, .55, 2); b.boite("fer", -.4, .4, .52, 1.15, 2, 2.05);
+      b.boite("noir", -.63, .63, 1.05, 1.62, -1.8, .45); b.boite("pneu", -.68, .68, 1.62, 1.76, -1.95, .65); [-1.85, -.7, .45].forEach(function (p) { b.boite(c, -.65, .65, 1.05, 1.64, p - .06, p + .06); });
+      [-.45, .45].forEach(function (s) { b.cyl("fer", s, 2, .14, .14, .9, 1.14, 8); });
+    });
+  };
+
   window.Batisseur = Batisseur;
   window.Formes = F;
 })();

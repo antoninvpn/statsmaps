@@ -112,15 +112,16 @@ CARTES = [
     # Patrimoine disparu : une page-sommaire, puis un bâtiment par page.
     ("patrimoine-disparu",      "🏚️", None,               None,      True),
     ("royal-picardy",           "🏨", None,               None,      True),
+    ("calais-avant-guerre",     "🏘️", None,               None,      True),
 ]
 
 # Les bâtiments disparus reconstruits en 3D (ouverts le 02/01/2027, Antonin).
 # La page « Patrimoine disparu » les montre en vignettes, dans cet ordre.
 # Pour en ajouter un : une ligne dans CARTES, son identifiant ici, son plan
 # dans RECONSTITUTIONS, et ses textes (avec « recit ») dans les deux langues.
-SOUS_RUBRIQUES = {"patrimoine-disparu": ["royal-picardy"]}
+SOUS_RUBRIQUES = {"patrimoine-disparu": ["royal-picardy", "calais-avant-guerre"]}
 PARENT_DE = {c: p for p, cartes in SOUS_RUBRIQUES.items() for c in cartes}
-RECONSTITUTIONS = {"royal-picardy": "royal-picardy-modele.js"}
+RECONSTITUTIONS = {"royal-picardy": "royal-picardy-modele.js", "calais-avant-guerre": "calais-modele.js"}
 
 # Une carte peut n'exister QUE DANS CERTAINES LANGUES, le temps d'être
 # traduite. C'est le cas d'une carte qui vient d'ouvrir : elle sort d'abord en
@@ -413,7 +414,23 @@ LANGUES.append({
             "nom": "Patrimoine disparu",
             "nav": "Patrimoine disparu", "nav_court": "Disparu",
             "texte": "Des bâtiments démolis, reconstruits en 3D d’après les photos d’époque.",
-            "description": "Des bâtiments disparus, reconstruits en 3D d’après les photos d’époque : le Royal Picardy, au Touquet-Paris-Plage.",
+            "description": "Des bâtiments disparus, reconstruits en 3D d’après les photos d’époque : le Royal Picardy, au Touquet-Paris-Plage, et la place d’Armes de Calais avant la guerre.",
+        },
+        "calais-avant-guerre": {
+            "slug": "calais-avant-guerre",
+            "nom": "Calais avant-guerre",
+            "nav": "Calais avant-guerre", "nav_court": "Calais",
+            "h1": "Calais avant-guerre, la place d’Armes vers 1939",
+            "titre": "Calais avant-guerre, la place d’Armes vers 1939 | StatsMaps",
+            "texte": "La place d’Armes de Calais, avec son ancien hôtel de ville et son beffroi, reconstruite en 3D.",
+            "description": "La place d’Armes de Calais vers 1939, avec l’ancien hôtel de ville, son beffroi et la tour du Guet, reconstruite en 3D d’après les photos d’époque. Tourne autour, de jour ou de nuit, et compare avec les vraies photos.",
+            "faits": [("Lieu", "place d’Armes, Calais-Nord"), ("Époque", "vers 1939"), ("Disparu", "l’ancien hôtel de ville, son beffroi et les maisons"), ("Toujours debout", "la tour du Guet, 39 mètres")],
+            "recit": ["C’était le cœur du vieux Calais : l’ancien hôtel de ville, devenu musée, le beffroi au bord de la rue Royale, et la tour du Guet, qui servit de phare jusqu’en 1848.",
+                      "La guerre a presque tout détruit. La tour du Guet est restée, et la place a été reconstruite autour d’elle."],
+            "photos": "Comparer avec les photos d’époque",
+            "fiable_titre": "Ce qui est sûr, ce qui ne l’est pas",
+            "fiable": "L’hôtel de ville, le beffroi, la tour du Guet et les maisons à leur gauche suivent des photos de 1883 à 1929. Leurs mesures sont calculées à partir de ces photos, elles sont donc approchées. Les façades nord et est de la place, l’arrière des bâtiments et les rues alentour sont inventés dans le style de l’époque, sur un tracé de rues tiré d’un plan ancien. Les couleurs et une partie des enseignes sont imaginées.",
+            "sources": 'Sources : <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">plan Calais-Saint-Pierre (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipédia</a>.',
         },
         "royal-picardy": {
             "slug": "royal-picardy",
@@ -737,7 +754,23 @@ LANGUES.append({
             "nom": "Lost heritage",
             "nav": "Lost heritage", "nav_court": "Lost",
             "texte": "Demolished buildings, rebuilt in 3D from period photographs.",
-            "description": "Lost buildings, rebuilt in 3D from period photographs: the Royal Picardy hotel in Le Touquet-Paris-Plage, France.",
+            "description": "Lost buildings, rebuilt in 3D from period photographs: the Royal Picardy hotel in Le Touquet-Paris-Plage and the pre-war Place d’Armes in Calais, France.",
+        },
+        "calais-avant-guerre": {
+            "slug": "pre-war-calais",
+            "nom": "Pre-war Calais",
+            "nav": "Pre-war Calais", "nav_court": "Calais",
+            "h1": "Pre-war Calais, the Place d’Armes around 1939",
+            "titre": "Pre-war Calais, the Place d’Armes around 1939 | StatsMaps",
+            "texte": "The Place d’Armes in Calais, with its old town hall and belfry, rebuilt in 3D.",
+            "description": "The Place d’Armes in Calais around 1939, with the old town hall, its belfry and the Tour du Guet, rebuilt in 3D from period photographs. Move around it by day or night, and compare with the real photos.",
+            "faits": [("Place", "Place d’Armes, Calais-Nord, France"), ("Period", "around 1939"), ("Lost", "the old town hall, its belfry and the houses"), ("Still standing", "the Tour du Guet, 39 metres")],
+            "recit": ["This was the heart of old Calais: the former town hall, by then a museum, the belfry beside the Rue Royale, and the Tour du Guet, a watchtower used as a lighthouse until 1848.",
+                      "The war destroyed almost everything. The Tour du Guet survived, and the square was rebuilt around it."],
+            "photos": "Compare with period photos",
+            "fiable_titre": "What is certain, and what isn’t",
+            "fiable": "The town hall, the belfry, the Tour du Guet and the houses to their left follow photographs taken between 1883 and 1929. Their dimensions are calculated from those photos, so they are approximate. The north and east sides of the square, the backs of the buildings and the surrounding streets are invented in the style of the time, on a street layout taken from an old map. Colours and some of the shop signs are imagined.",
+            "sources": 'Sources: <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">Calais-Saint-Pierre map (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipedia</a>.',
         },
         "royal-picardy": {
             "slug": "royal-picardy",
@@ -1284,6 +1317,7 @@ MOTS_RECHERCHE = {
         "pib-ppa": "PPA produit intérieur brut richesse coût de la vie FMI",
         "pib-par-habitant": "produit intérieur brut richesse niveau de vie nominal FMI",
         "patrimoine-disparu": "monuments bâtiments détruits démolis reconstitution 3D histoire ancien",
+        "calais-avant-guerre": "Calais-Nord place d’Armes ancien hôtel de ville beffroi tour du Guet rue Royale musée guerre 1939 1940 3D reconstitution détruit patrimoine disparu",
         "royal-picardy": "hôtel palace Touquet Paris-Plage Pas-de-Calais Debrouwer Drobecq 3D reconstitution détruit démoli patrimoine disparu",
         "pib-par-habitant-ppa": "PPA produit intérieur brut richesse niveau de vie coût FMI",
         "croissance": "récession économie FMI",
@@ -1309,6 +1343,7 @@ MOTS_RECHERCHE = {
     },
     "en": {
         "patrimoine-disparu": "lost heritage monuments buildings destroyed demolished 3D reconstruction history",
+        "calais-avant-guerre": "Calais old town hall belfry Place d’Armes watchtower Tour du Guet Rue Royale war 1939 1940 3D reconstruction destroyed lost heritage",
         "royal-picardy": "grand hotel palace Le Touquet Paris-Plage France Debrouwer Drobecq 3D reconstruction destroyed demolished lost heritage",
         "pib-nominal": "gross domestic product wealth economy nominal dollars IMF",
         "pib-ppa": "PPP gross domestic product wealth cost of living IMF",
@@ -1389,7 +1424,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques", "patrimoine-disparu", "royal-picardy"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques", "patrimoine-disparu", "royal-picardy", "calais-avant-guerre"}
 
 
 def chiffres_presents(id_carte):
