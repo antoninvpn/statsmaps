@@ -9,6 +9,10 @@
    fond de carte et les styles. Tout ce qui concerne une marque est dans le
    fichier de données : pour en ajouter une, rien à changer ici.
 
+   La carte des artisanats (02/01/2027) se sert du même moteur : seuls changent
+   son fichier (data/artisanats/, écrit par scripts/build_artisanats.py) et ses
+   textes (« artisanats_… » dans i18n.js, à la place de « marques_… »).
+
    Déroulé du fichier :
      1. Réglages et petits outils
      2. Le fond de carte
@@ -36,7 +40,11 @@
   var tousLesTextes = window.StatsMapsTextes || {};
   var textes = tousLesTextes[langue] || tousLesTextes.fr || {};
 
+  /* « marques » ou « artisanats » : quelle carte cette page montre-t-elle ? */
+  var CARTE = corps.getAttribute("data-indicateur") === "artisanats" ? "artisanats" : "marques";
+
   function t(clef) {
+    clef = clef.replace(/^marques_/, CARTE + "_");
     return textes[clef] !== undefined ? textes[clef] : clef;
   }
 
@@ -95,7 +103,7 @@
   }
 
   function fichierDuLogo(m) {
-    return base + "data/marques/logos/" + m.id + ".svg";
+    return base + "data/" + CARTE + "/logos/" + m.id + ".svg";
   }
 
   /* --- 2. Le fond de carte (le même que hotels.js) ------------------------- */
@@ -709,7 +717,7 @@
     chargement.textContent = t("chargement");
 
     Promise.all([
-      charger("data/marques/marques.json").then(function (d) {
+      charger("data/" + CARTE + "/" + CARTE + ".json").then(function (d) {
         marques = d.marques;
         marques.forEach(function (m) { marqueParId[m.id] = m; });
         return Promise.all(marques.map(chargerLogo));
@@ -735,7 +743,7 @@
         chargement.hidden = true;
       })
       .catch(function (e) {
-        console.error("[StatsMaps] marques :", e);
+        console.error("[StatsMaps] " + CARTE + " :", e);
         chargement.textContent = t("erreur");
       });
   }

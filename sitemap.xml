@@ -366,6 +366,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://statsmaps.com/artisanats/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/artisanats/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/crafts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/artisanats/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://statsmaps.com/en/crafts/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/artisanats/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/crafts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://statsmaps.com/artisanats/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://statsmaps.com/grands-magasins/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://statsmaps.com/grands-magasins/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://statsmaps.com/en/department-stores/"/>

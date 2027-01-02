@@ -102,6 +102,7 @@ CARTES = [
     ("restauration",            "🍽️", None,               None,      True),
     ("lignes-aeriennes",        "✈️", None,               None,      True),
     ("marques",                 "🛍️", None,               None,      True),
+    ("artisanats",              "🏺", None,               None,      True),
     ("grands-magasins",         "🏬", None,               None,      True),
     ("entreprises",             "🏢", None,               None,      True),
     ("banques",                 "🏦", None,               None,      True),
@@ -125,10 +126,10 @@ LANGUES_DE = {
 }
 
 # Les cartes dont le fond est une photo satellite (assets/js/fond-satellite.js).
-CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
+CARTES_SATELLITE = {"entreprises", "metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
 
 # Les cartes sans légende : celle des métros se lit sans (16/12/2026).
-SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
+SANS_LEGENDE = {"metro", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
 # La carte des autoroutes n'a plus de légende à droite : ses quatre couleurs
 # sont dans les cases à cocher du panneau de gauche (Antonin, 22/12/2026).
 
@@ -144,6 +145,7 @@ MOTEURS = {
     "restauration": "restauration.js",
     "lignes-aeriennes": "lignes-aeriennes.js",
     "marques": "marques.js",
+    "artisanats": "marques.js",  # le même moteur
     "grands-magasins": "grands-magasins.js",
     "entreprises": "bourse.js",
     "banques": "banques.js",
@@ -163,6 +165,7 @@ PRECHARGES = {
     "restauration": "data/restauration/restaurants.json",
     "lignes-aeriennes": "data/lignes-aeriennes/lignes.json",
     "marques": "data/marques/marques.json",
+    "artisanats": "data/artisanats/artisanats.json",
     "grands-magasins": "data/grands-magasins/grands-magasins.json",
     "entreprises": "data/bourse/entreprises.json",
     "banques": "data/banques/banques.json",
@@ -197,7 +200,8 @@ CATEGORIES = [
     ("voyage", "🧳", ["hotels", "restauration", "lignes-aeriennes"]),
     # Shopping : ouverte le 23/12/2026 avec la carte des marques (Antonin).
     # Grands magasins, centres commerciaux et outlets : ajoutée le 27/12/2026 (Antonin).
-    ("shopping", "🛍️", ["marques", "grands-magasins"]),
+    # Artisanats : ajoutée le 02/01/2027 (Antonin), verre et cristal d'abord.
+    ("shopping", "🛍️", ["marques", "artisanats", "grands-magasins"]),
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     # Armée : ouverte le 22/12/2026 avec les avions de combat (Antonin).
     ("armee", "🛡️", ["avions-de-combat"]),
@@ -354,9 +358,9 @@ LANGUES.append({
         "shopping": {
             "slug": "shopping",
             "nom": "Shopping",
-            "texte": "Les grandes marques, les grands magasins et les centres commerciaux.",
+            "texte": "Les grandes marques, les artisanats, les grands magasins et les centres commerciaux.",
             "h1": "Le shopping, en cartes.",
-            "intro": "Les grandes marques du monde, avec leur siège et leur propriétaire ; et les grands magasins, centres commerciaux et outlets, ouverts et fermés.",
+            "intro": "Les grandes marques du monde, avec leur siège et leur propriétaire ; les artisanats, avec leur manufacture ; et les grands magasins, centres commerciaux et outlets, ouverts et fermés.",
         },
         "industrie": {
             "slug": "industrie",
@@ -515,6 +519,15 @@ LANGUES.append({
             "titre": "Carte des grands magasins, centres commerciaux et outlets du monde | StatsMaps",
             "description": "La carte des grands magasins, centres commerciaux et outlets : KaDeWe à Berlin, Harrods, Selfridges, Liberty et Fortnum & Mason à Londres, Le Bon Marché, La Samaritaine, Printemps, Galeries Lafayette et Le BHV Marais à Paris, Saks Fifth Avenue et Macy’s à New York. Dates d’ouverture et de fermeture, propriétaire et site officiel.",
         },
+        "artisanats": {
+            "slug": "artisanats",
+            "nom": "Artisanats",
+            "nav": "Artisanats", "nav_court": "Artisanats",
+            "texte": "Les maisons d’artisanat, leur manufacture et leurs propriétaires.",
+            "h1": "Carte des artisanats du monde",
+            "titre": "Carte des artisanats du monde — où ils sont fabriqués, et à qui ils appartiennent | StatsMaps",
+            "description": "La carte des maisons d’artisanat du monde : Waterford, Cristal d’Arques et Duralex. Pour chacune, sa manufacture, son propriétaire et son site officiel.",
+        },
         "marques": {
             "slug": "marques",
             "nom": "Marques",
@@ -638,9 +651,9 @@ LANGUES.append({
         "shopping": {
             "slug": "shopping",
             "nom": "Shopping",
-            "texte": "The great brands, department stores and shopping centres.",
+            "texte": "The great brands, crafts, department stores and shopping centres.",
             "h1": "Shopping, mapped.",
-            "intro": "The world’s great brands, with their headquarters and owners; and department stores, shopping centres and outlets, open and closed.",
+            "intro": "The world’s great brands, with their headquarters and owners; crafts and where they are made; and department stores, shopping centres and outlets, open and closed.",
         },
         "industrie": {
             "slug": "industry",
@@ -793,6 +806,15 @@ LANGUES.append({
             "h1": "Map of department stores, shopping centres and outlets",
             "titre": "Map of the world’s department stores, shopping centres and outlets | StatsMaps",
             "description": "A map of department stores, shopping centres and outlets: KaDeWe in Berlin, Harrods, Selfridges, Liberty and Fortnum & Mason in London, Le Bon Marché, La Samaritaine, Printemps, Galeries Lafayette and Le BHV Marais in Paris, Saks Fifth Avenue and Macy’s in New York. Opening and closing dates, owner and official website.",
+        },
+        "artisanats": {
+            "slug": "crafts",
+            "nom": "Crafts",
+            "nav": "Crafts", "nav_court": "Crafts",
+            "texte": "The great craft makers, where they work and who owns them.",
+            "h1": "Map of the world’s crafts",
+            "titre": "Map of the world’s crafts — where they are made and who owns them | StatsMaps",
+            "description": "A map of the world’s craft makers: Waterford, Cristal d’Arques and Duralex. For each one, where it is made, its owner and its official website.",
         },
         "marques": {
             "slug": "brands",
@@ -1125,6 +1147,7 @@ MOTS_RECHERCHE = {
         "restauration": "mcdonald's mcdonalds mcdo macdo burger king bk whopper hungry jack's jacks kfc poulet frit kentucky starbucks café coffee quick giant buffalo grill steak grillades in-n-out in n out burger supermac's supermacs eddie rocket's rockets irlande texas roadhouse fast-food restaurants manger dîner déjeuner cuisine brasserie table réserver chaînes horaires",
         "lignes-aeriennes": "avion vols aéroport compagnies destinations Paris CDG Roissy Orly Beauvais Nice voyage",
         "grands-magasins": "shopping boutiques mall galerie marchande outlet village de marques magasins d'usine Kaufhaus des Westens KaDeWe Fortnum Mason Harrods Selfridges Liberty Bon Marché Samaritaine Printemps Haussmann Galeries Lafayette BHV Marais Bazar de l'Hôtel de Ville Saks Fifth Avenue Macy's Macys Paris Londres Berlin New York",
+        "artisanats": "artisan artisanat métiers d'art savoir-faire manufacture cristal cristallerie verre verrerie vaisselle verres Arc Luminarc Irlande propriétaire",
         "marques": "magasins boutiques vêtements mode luxe beauté cosmétiques chaussures montres bijoux siège propriétaire",
         "banques": "banque argent finance crédit compte sièges actionnaires propriétaire État Commonwealth Bank of Australia CommBank CBA Westpac Macquarie ANZ National Australia Bank NAB Nordea DNB Danske Bank CaixaBank La Caixa BBVA Banco Bilbao Vizcaya Argentaria Banco Santander Optima bank PrivatBank ПриватБанк Erste Bank Erste Group Sberbank Сбербанк VTB ВТБ T-Bank Tinkoff Т-Банк Alfa-Bank Альфа-Банк UBS Credit Suisse Raiffeisen Banco do Brasil Itaú Unibanco Itau Bradesco Intesa Sanpaolo JPMorgan Chase JP Morgan Goldman Sachs Wells Fargo First Abu Dhabi Bank FAB Qatar National Bank QNB State Bank of India SBI BlackRock State Street",
         "entreprises": "bourse actions sociétés sièges capitalisation",
@@ -1150,6 +1173,7 @@ MOTS_RECHERCHE = {
         "restauration": "mcdonald's mcdonalds burger king bk whopper hungry jack's jacks kfc kentucky fried chicken starbucks coffee cafe quick giant buffalo grill steakhouse in-n-out in n out burger supermac's supermacs eddie rocket's rockets ireland texas roadhouse fast food eat dining dinner lunch food brasserie table book chains opening hours",
         "lignes-aeriennes": "planes flights airports airlines destinations Paris CDG Roissy Orly Beauvais Nice travel",
         "grands-magasins": "shopping mall stores outlet village factory outlet Kaufhaus des Westens KaDeWe Fortnum Mason Harrods Selfridges Liberty Bon Marché Samaritaine Printemps Haussmann Galeries Lafayette BHV Marais Saks Fifth Avenue Macy's Macys Paris London Berlin New York",
+        "artisanats": "craft craftsmanship artisan handmade workshop crystal glass glassware glassworks tableware Arc Luminarc Ireland owner",
         "marques": "shops stores clothing fashion luxury beauty cosmetics shoes watches jewellery headquarters owner",
         "banques": "bank money finance credit account headquarters shareholders owner state Commonwealth Bank of Australia CommBank CBA Westpac Macquarie ANZ National Australia Bank NAB Nordea DNB Danske Bank CaixaBank La Caixa BBVA Banco Bilbao Vizcaya Argentaria Banco Santander Optima bank PrivatBank ПриватБанк Erste Bank Erste Group Sberbank Сбербанк VTB ВТБ T-Bank Tinkoff Т-Банк Alfa-Bank Альфа-Банк UBS Credit Suisse Raiffeisen Banco do Brasil Itaú Unibanco Itau Bradesco Intesa Sanpaolo JPMorgan Chase JP Morgan Goldman Sachs Wells Fargo First Abu Dhabi Bank FAB Qatar National Bank QNB State Bank of India SBI BlackRock State Street",
         "entreprises": "stock exchange market shares corporations headquarters capitalisation",
@@ -1211,7 +1235,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
 
 
 def chiffres_presents(id_carte):

@@ -372,6 +372,19 @@ window.StatsMapsTextes = {
     marques_cat_joaillerie: "Joaillerie",
     marques_cat_montres: "Montres",
 
+    /* --- La carte des artisanats (même moteur : assets/js/marques.js) ------ */
+    artisanats_titre: "Maisons",
+    artisanats_recherche: "Rechercher une maison, une ville, un pays…",
+    artisanats_rien_trouve: "Aucune maison trouvée.",
+    artisanats_categories: "Catégories",
+    artisanats_categorie: "Catégorie :",
+    artisanats_siege: "Manufacture :",
+    artisanats_proprietaire: "Propriétaire :",
+    artisanats_site_officiel: "Site officiel",
+    artisanats_compteur: "{n} maisons",
+    artisanats_compteur_un: "{n} maison",
+    artisanats_cat_verre: "Verre et cristal",
+
     /* --- La carte des restaurants (assets/js/restauration.js) -------------- */
     restos_titre: "Restaurants",
     restos_recherche: "Rechercher un restaurant, une ville, un pays…",
@@ -865,6 +878,19 @@ window.StatsMapsTextes = {
     marques_cat_beaute: "Beauty",
     marques_cat_joaillerie: "Jewellery",
     marques_cat_montres: "Watches",
+
+    /* --- Crafts map (same engine as the brands map) ------------------------ */
+    artisanats_titre: "Makers",
+    artisanats_recherche: "Search for a maker, city or country…",
+    artisanats_rien_trouve: "No maker found.",
+    artisanats_categories: "Categories",
+    artisanats_categorie: "Category:",
+    artisanats_siege: "Made in:",
+    artisanats_proprietaire: "Owner:",
+    artisanats_site_officiel: "Official website",
+    artisanats_compteur: "{n} makers",
+    artisanats_compteur_un: "{n} maker",
+    artisanats_cat_verre: "Glass and crystal",
 
     /* --- Restaurant map ---------------------------------------------------- */
     restos_titre: "Restaurants",
