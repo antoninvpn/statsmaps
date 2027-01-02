@@ -109,7 +109,18 @@ CARTES = [
     ("dirigeants",              "🗳️", None,               None,      True),
     ("dirigeants-regions",      "🏛️", None,               None,      True),
     ("avions-de-combat",        "🛩️", None,               None,      True),
+    # Patrimoine disparu : une page-sommaire, puis un bâtiment par page.
+    ("patrimoine-disparu",      "🏚️", None,               None,      True),
+    ("royal-picardy",           "🏨", None,               None,      True),
 ]
+
+# Les bâtiments disparus reconstruits en 3D (ouverts le 02/01/2027, Antonin).
+# La page « Patrimoine disparu » les montre en vignettes, dans cet ordre.
+# Pour en ajouter un : une ligne dans CARTES, son identifiant ici, son plan
+# dans RECONSTITUTIONS, et ses textes (avec « recit ») dans les deux langues.
+SOUS_RUBRIQUES = {"patrimoine-disparu": ["royal-picardy"]}
+PARENT_DE = {c: p for p, cartes in SOUS_RUBRIQUES.items() for c in cartes}
+RECONSTITUTIONS = {"royal-picardy": "royal-picardy-modele.js"}
 
 # Une carte peut n'exister QUE DANS CERTAINES LANGUES, le temps d'être
 # traduite. C'est le cas d'une carte qui vient d'ouvrir : elle sort d'abord en
@@ -205,6 +216,8 @@ CATEGORIES = [
     ("politique", "🗳️", ["dirigeants", "dirigeants-regions"]),
     # Armée : ouverte le 22/12/2026 avec les avions de combat (Antonin).
     ("armee", "🛡️", ["avions-de-combat"]),
+    # Patrimoine : ouverte le 02/01/2027 avec le Royal Picardy (Antonin).
+    ("patrimoine", "🏛️", ["patrimoine-disparu"]),
 ]
 
 # Le menu du haut ne montre JAMAIS tout le site à la fois : il montre le niveau
@@ -248,6 +261,8 @@ CATEGORIE_DE = {}
 for _identifiant, _, _cartes in CATEGORIES:
     for _carte in _cartes:
         CATEGORIE_DE[_carte] = _identifiant
+        for _batiment in SOUS_RUBRIQUES.get(_carte, []):
+            CATEGORIE_DE[_batiment] = _identifiant
 for _identifiant, _, _famille, _, _principale in CARTES:
     if not _principale and _famille:
         _principales = [i for i, _, f, _, p in CARTES if f == _famille and p]
@@ -383,8 +398,39 @@ LANGUES.append({
             "h1": "Les armées du monde, en cartes.",
             "intro": "Le nombre d’avions de combat de chaque pays : chasseurs, avions multirôles et d’attaque en service.",
         },
+        "patrimoine": {
+            "slug": "patrimoine",
+            "nom": "Patrimoine",
+            "texte": "Les bâtiments disparus, reconstruits en 3D.",
+            "h1": "Le patrimoine, reconstruit.",
+            "intro": "Des bâtiments disparus, reconstruits en 3D d’après les photos et les documents d’époque.",
+            "description": "Des bâtiments disparus, reconstruits en 3D d’après les photos d’époque : tourne autour, de jour comme de nuit, et compare avec les vraies photos.",
+        },
     },
     "cartes": {
+        "patrimoine-disparu": {
+            "slug": "patrimoine-disparu",
+            "nom": "Patrimoine disparu",
+            "nav": "Patrimoine disparu", "nav_court": "Disparu",
+            "texte": "Des bâtiments démolis, reconstruits en 3D d’après les photos d’époque.",
+            "description": "Des bâtiments disparus, reconstruits en 3D d’après les photos d’époque : le Royal Picardy, au Touquet-Paris-Plage.",
+        },
+        "royal-picardy": {
+            "slug": "royal-picardy",
+            "nom": "Royal Picardy, Le Touquet",
+            "nav": "Royal Picardy", "nav_court": "Royal Picardy",
+            "h1": "Le Royal Picardy, Le Touquet (1929-1968)",
+            "titre": "Le Royal Picardy, Le Touquet (1929-1968) | StatsMaps",
+            "texte": "Le palace géant du Touquet-Paris-Plage, démoli à la fin des années 1960, reconstruit en 3D.",
+            "description": "Le Royal Picardy, palace du Touquet-Paris-Plage ouvert en 1929 et démoli à la fin des années 1960, reconstruit en 3D d’après les photos d’époque. Tourne autour, de jour ou de nuit, et compare avec les vraies photos.",
+            "faits": [("Ouverture", "12 août 1929"), ("Architectes", "Louis Debrouwer et Pierre Drobecq"), ("Taille", "500 chambres, 50 appartements, 9 étages"), ("Fermeture", "1951"), ("Démolition", "fin des années 1960"), ("À sa place", "le lycée hôtelier")],
+            "recit": ["Construit en neuf mois par 1 200 ouvriers, il se présentait comme le plus grand et le plus luxueux hôtel du monde : 120 salons et boudoirs, une piscine chauffée de 25 mètres, un hammam, un garage pour 100 voitures et un parc de 6 hectares.",
+                      "La crise de 1929 le met en faillite dès 1931. Très abîmé pendant la guerre, il ferme en 1951 et reste à l’abandon jusqu’à sa démolition."],
+            "photos": "Comparer avec les photos d’époque",
+            "fiable_titre": "Ce qui est sûr, ce qui ne l’est pas",
+            "fiable": "Aucun plan coté n’a été retrouvé. La taille vient de la vue aérienne IGN de 1950-1965, et les façades des photos de 1929-1930. L’arrière, peu photographié, est en partie déduit, et les couleurs sont estimées : les photos sont en noir et blanc, ou coloriées à la main.",
+            "sources": 'Sources : <a href="https://fr.wikipedia.org/wiki/Royal_Picardy">Wikipédia</a>, <a href="https://commons.wikimedia.org/wiki/Category:Royal_Picardy">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k69626971">La Construction moderne (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>. Parties peu visibles vérifiées avec la <a href="http://www.notre-touquet-paris-plage.fr/Picardy.html">reconstitution de Patrice Crépin</a> (2020).',
+        },
         "pib-nominal": {
             "slug": "pib-nominal",
             "nom": "PIB",
@@ -676,8 +722,39 @@ LANGUES.append({
             "h1": "The world's armed forces, in maps.",
             "intro": "How many combat aircraft each country has: fighters, multirole and attack aircraft in service.",
         },
+        "patrimoine": {
+            "slug": "heritage",
+            "nom": "Heritage",
+            "texte": "Lost buildings, rebuilt in 3D.",
+            "h1": "Heritage, rebuilt.",
+            "intro": "Lost buildings, rebuilt in 3D from period photographs and documents.",
+            "description": "Lost buildings, rebuilt in 3D from period photographs: walk around them by day or night, and compare with the real photos.",
+        },
     },
     "cartes": {
+        "patrimoine-disparu": {
+            "slug": "lost-heritage",
+            "nom": "Lost heritage",
+            "nav": "Lost heritage", "nav_court": "Lost",
+            "texte": "Demolished buildings, rebuilt in 3D from period photographs.",
+            "description": "Lost buildings, rebuilt in 3D from period photographs: the Royal Picardy hotel in Le Touquet-Paris-Plage, France.",
+        },
+        "royal-picardy": {
+            "slug": "royal-picardy",
+            "nom": "Royal Picardy, Le Touquet",
+            "nav": "Royal Picardy", "nav_court": "Royal Picardy",
+            "h1": "The Royal Picardy, Le Touquet (1929-1968)",
+            "titre": "The Royal Picardy, Le Touquet (1929-1968) | StatsMaps",
+            "texte": "The giant grand hotel of Le Touquet-Paris-Plage, demolished in the late 1960s, rebuilt in 3D.",
+            "description": "The Royal Picardy, a grand hotel in Le Touquet-Paris-Plage opened in 1929 and demolished in the late 1960s, rebuilt in 3D from period photographs. Move around it by day or night, and compare with the real photos.",
+            "faits": [("Opened", "12 August 1929"), ("Architects", "Louis Debrouwer and Pierre Drobecq"), ("Size", "500 rooms, 50 suites, 9 floors"), ("Closed", "1951"), ("Demolished", "late 1960s"), ("There today", "a hotel management school")],
+            "recit": ["Built in nine months by 1,200 workers, it billed itself as the largest and most luxurious hotel in the world: 120 lounges and boudoirs, a heated 25-metre pool, a hammam, a garage for 100 cars and a 6-hectare park.",
+                      "The 1929 crash bankrupted it by 1931. Badly damaged during the war, it closed in 1951 and stood abandoned until it was demolished."],
+            "photos": "Compare with period photos",
+            "fiable_titre": "What is certain, and what isn’t",
+            "fiable": "No dimensioned plan has been found. The size comes from IGN’s 1950-1965 aerial survey, and the façades from photographs taken in 1929-1930. The rear, rarely photographed, is partly inferred, and the colours are estimated: the photos are black and white, or hand-tinted.",
+            "sources": 'Sources: <a href="https://fr.wikipedia.org/wiki/Royal_Picardy">Wikipedia</a>, <a href="https://commons.wikimedia.org/wiki/Category:Royal_Picardy">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k69626971">La Construction moderne (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>. Less visible parts checked against <a href="http://www.notre-touquet-paris-plage.fr/Picardy.html">Patrice Crépin’s reconstruction</a> (2020).',
+        },
         "pib-nominal": {
             "slug": "gdp",
             "nom": "GDP",
@@ -1085,6 +1162,79 @@ MODELE_METRO = """<!DOCTYPE html>
 </html>
 """
 
+# Un bâtiment disparu, reconstruit en 3D (assets/js/reconstitution.js).
+MODELE_3D = """<!DOCTYPE html>
+<html lang="{hreflang}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{titre}</title>
+  <meta name="description" content="{description}">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="{url}">
+{alternates}
+  <link rel="icon" href="{base}favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="{titre}">
+  <meta property="og:description" content="{description}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{url}">
+  <link rel="stylesheet" href="{base}assets/css/style.css">
+  <script src="{base}assets/js/theme.js"></script>
+</head>
+<body class="page-carte page-3d" data-langue="{code}" data-base="{base}">
+
+{entete}
+  <div class="zone-carte">
+    <div id="scene"></div>
+    <img id="calque" alt="" hidden>
+
+    <button class="bouton-icone bouton-panneau" id="bouton-panneau" type="button" aria-expanded="false" aria-controls="panneau"></button>
+
+    <aside class="panneau" id="panneau">
+      <div class="panneau__entete">
+        <h1 class="panneau__titre">{h1}</h1>
+      </div>
+      <div class="recit">
+        <dl>
+{faits}
+        </dl>
+{recit}
+        <h2>{photos}</h2>
+        <div class="photos" id="photos"></div>
+        <h2>{fiable_titre}</h2>
+        <p>{fiable}</p>
+      </div>
+      <div class="panneau__pied">{sources}</div>
+    </aside>
+
+    <div class="vues" id="vues" role="group" aria-label="{vues_label}"></div>
+    <div class="reglette" id="reglette" hidden>
+      <div class="reglette__ligne">
+        <span>3D</span>
+        <input id="fondu" type="range" min="0" max="100" value="50" aria-label="{fondu_label}">
+        <span>{photo_mot}</span>
+        <button class="vue" id="fermer-photo" type="button">{fermer}</button>
+      </div>
+      <a id="credit-photo" target="_blank" rel="noopener"></a>
+    </div>
+
+    <div class="chargement" id="chargement" role="status">0 %</div>
+  </div>
+
+  <script src="{base}assets/js/barre.js"></script>
+  <script src="{base}assets/js/three.js"></script>
+  <script src="{base}assets/js/batisseur.js"></script>
+  <script src="{base}assets/js/matieres.js"></script>
+  <script src="{base}assets/js/{modele}"></script>
+  <script src="{base}assets/js/reconstitution.js"></script>
+</body>
+</html>
+"""
+TEXTES_3D = {
+    "fr": {"vues_label": "Points de vue", "fondu_label": "Passer de la 3D à la photo", "photo_mot": "Photo", "fermer": "Fermer"},
+    "en": {"vues_label": "Viewpoints", "fondu_label": "Fade between 3D and photo", "photo_mot": "Photo", "fermer": "Close"},
+}
+
 # L'accueil et les pages de catégorie partagent le même modèle : une phrase
 # d'introduction, puis une grille de vignettes. Seul ce qu'il y a DANS les
 # vignettes change — des catégories sur l'accueil, des cartes ailleurs.
@@ -1133,6 +1283,8 @@ MOTS_RECHERCHE = {
         "pib-nominal": "produit intérieur brut richesse économie nominal dollars FMI",
         "pib-ppa": "PPA produit intérieur brut richesse coût de la vie FMI",
         "pib-par-habitant": "produit intérieur brut richesse niveau de vie nominal FMI",
+        "patrimoine-disparu": "monuments bâtiments détruits démolis reconstitution 3D histoire ancien",
+        "royal-picardy": "hôtel palace Touquet Paris-Plage Pas-de-Calais Debrouwer Drobecq 3D reconstitution détruit démoli patrimoine disparu",
         "pib-par-habitant-ppa": "PPA produit intérieur brut richesse niveau de vie coût FMI",
         "croissance": "récession économie FMI",
         "inflation": "hausse des prix coût de la vie FMI",
@@ -1156,6 +1308,8 @@ MOTS_RECHERCHE = {
         "avions-de-combat": "armée chasseurs Rafale F-35 F-16 militaire aviation défense guerre",
     },
     "en": {
+        "patrimoine-disparu": "lost heritage monuments buildings destroyed demolished 3D reconstruction history",
+        "royal-picardy": "grand hotel palace Le Touquet Paris-Plage France Debrouwer Drobecq 3D reconstruction destroyed demolished lost heritage",
         "pib-nominal": "gross domestic product wealth economy nominal dollars IMF",
         "pib-ppa": "PPP gross domestic product wealth cost of living IMF",
         "pib-par-habitant": "gross domestic product wealth standard of living nominal IMF",
@@ -1235,7 +1389,7 @@ PAGES = ([ACCUEIL]
 
 
 # Les cartes qui ont leurs propres données, hors du FMI.
-CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques"}
+CARTES_HORS_FMI = {"metro", "entreprises", "hotels", "restauration", "lignes-aeriennes", "autoroutes", "marques", "artisanats", "raffineries", "centrales-nucleaires", "grands-magasins", "banques", "patrimoine-disparu", "royal-picardy"}
 
 
 def chiffres_presents(id_carte):
@@ -1342,7 +1496,8 @@ def entete(langue, page=ACCUEIL):
     haut = "" if page == ACCUEIL else "../"
 
     if genre == "carte":
-        parent = haut + langue["categories"][CATEGORIE_DE[clef]]["slug"] + "/"
+        parent = haut + (langue["cartes"][PARENT_DE[clef]] if clef in PARENT_DE
+                         else langue["categories"][CATEGORIE_DE[clef]])["slug"] + "/"
     elif genre == "categorie":
         parent = haut or "./"
     else:
@@ -1434,7 +1589,61 @@ def vignette(lien, pastille, titre, texte, liste="", bientot=""):
     return '      <a class="vignette" href="%s">\n%s      </a>' % (lien, corps)
 
 
+def page_sous_rubrique(langue, id_carte):
+    """« Patrimoine disparu » : la même page qu'une rubrique, un cran plus bas."""
+    carte, page = langue["cartes"][id_carte], ("carte", id_carte)
+    vignettes = [vignette("../" + langue["cartes"][c]["slug"] + "/", PASTILLES[c],
+                          langue["cartes"][c]["nom"], langue["cartes"][c]["texte"])
+                 for c in SOUS_RUBRIQUES[id_carte]]
+    return MODELE_VIGNETTES.format(
+        hreflang=langue["hreflang"],
+        rtl="",
+        titre=echapper(langue["modele_titre_categorie"].format(nom=carte["nom"])),
+        description=echapper(carte["description"]),
+        url=SITE + adresse(langue, page),
+        alternates=alternates(page),
+        base=remonter(profondeur(langue, page)),
+        entete=entete(langue, page),
+        tete='    <h1 class="accueil__titre">%s</h1>\n' % (
+            echapper(carte["nom"])
+            + ("\u00a0:" if langue["hreflang"].startswith("fr") else ":")),
+        recherche="",
+        script_recherche="",
+        vignettes="\n".join(vignettes),
+        pied="",
+    )
+
+
+def page_reconstitution(langue, id_carte):
+    """Un bâtiment en 3D : son histoire à gauche, le bâtiment partout ailleurs."""
+    carte, page = langue["cartes"][id_carte], ("carte", id_carte)
+    return MODELE_3D.format(
+        hreflang=langue["hreflang"],
+        code=langue["code"],
+        titre=echapper(carte["titre"]),
+        description=echapper(carte["description"]),
+        url=SITE + adresse(langue, page),
+        alternates=alternates(page),
+        base=remonter(profondeur(langue, page)),
+        entete=entete(langue, page),
+        h1=echapper(carte["h1"] + langue["deux_points_fin"]),
+        faits="\n".join("          <dt>%s</dt><dd>%s</dd>" % (echapper(a), echapper(b))
+                        for a, b in carte["faits"]),
+        recit="\n".join("        <p>%s</p>" % echapper(p) for p in carte["recit"]),
+        photos=echapper(carte["photos"]),
+        fiable_titre=echapper(carte["fiable_titre"]),
+        fiable=echapper(carte["fiable"]),
+        sources=carte["sources"],  # contient des liens, écrits par nous
+        modele=RECONSTITUTIONS[id_carte],
+        **TEXTES_3D[langue["code"]]
+    )
+
+
 def page_carte(langue, id_carte):
+    if id_carte in SOUS_RUBRIQUES:
+        return page_sous_rubrique(langue, id_carte)
+    if id_carte in RECONSTITUTIONS:
+        return page_reconstitution(langue, id_carte)
     carte = langue["cartes"][id_carte]
     base = remonter(profondeur(langue, ("carte", id_carte)))
     # Les cartes des pays ont toutes le même titre type (« …, par pays ») ;
@@ -1617,7 +1826,8 @@ def page_categorie(langue, id_categorie):
         hreflang=langue["hreflang"],
         rtl=' dir="rtl"' if langue["sens"] == "rtl" else "",
         titre=echapper(titre),
-        description=echapper(langue["modele_description"].format(texte=categorie["texte"])),
+        description=echapper(categorie.get("description")
+                             or langue["modele_description"].format(texte=categorie["texte"])),
         url=SITE + adresse(langue, ("categorie", id_categorie)),
         alternates=alternates(("categorie", id_categorie)),
         base=remonter(profondeur(langue, ("categorie", id_categorie))),

@@ -2363,3 +2363,63 @@ body.page-carte .maplibregl-ctrl-top-right { top: 48px; }
 .bulle-raffinerie .bulle-hotel__logo { height: 38px; padding: 4px; }
 body[data-indicateur="raffineries"] .ligne-hotel__logo, body[data-indicateur="grands-magasins"] .ligne-hotel__logo, body[data-indicateur="banques"] .ligne-hotel__logo, body[data-indicateur="centrales-nucleaires"] .ligne-hotel__logo, .choix-raffineries .ligne-hotel__logo { height: 24px; padding: 2px 3px; }
 .ligne-hotel__logo.est-sans-logo { display: inline-flex; align-items: center; justify-content: center; }
+
+/* --- Les reconstitutions en 3D (Patrimoine disparu, 02/01/2027) -----------
+
+   Le bâtiment occupe tout l'écran, comme une carte. Le panneau de gauche
+   raconte son histoire ; en bas, les points de vue ; et une photo d'époque
+   peut se poser sur la 3D, avec un curseur pour passer de l'une à l'autre. */
+#scene { position: absolute; inset: 0; touch-action: none; }
+#scene canvas { display: block; outline: none; cursor: grab; }
+#scene canvas:active { cursor: grabbing; }
+body.page-3d .zone-carte { background: #a9c1d3; }
+[data-theme="dark"] body.page-3d .zone-carte { background: #10182a; }
+body.page-3d .zone-carte::before, body.page-3d .zone-carte::after { display: none; }
+body.page-3d .panneau { --panneau-flou: rgba(255, 255, 255, 0.84); }
+[data-theme="dark"] body.page-3d .panneau { --panneau-flou: rgba(8, 18, 34, 0.74); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.page-3d .zone-carte { background: #10182a; }
+  :root:not([data-theme="light"]) body.page-3d .panneau { --panneau-flou: rgba(8, 18, 34, 0.74); }
+}
+.recit { padding: 12px 15px 14px; overflow-y: auto; font-size: 13.5px; line-height: 1.55; color: var(--texte-doux); }
+.recit p { margin: 0 0 10px; }
+.recit h2 { font-size: 13px; margin: 14px 0 6px; color: var(--texte); letter-spacing: 0; }
+.recit dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 12px; }
+.recit dt { color: var(--texte-tres-doux); }
+.recit dd { margin: 0; color: var(--texte); }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.vue {
+  font: inherit; font-size: 13px; cursor: pointer; white-space: nowrap;
+  color: #ffffff; background: rgba(12, 22, 36, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.34); border-radius: 999px; padding: 7px 14px;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.vue:hover { background: rgba(12, 22, 36, 0.78); }
+.vue[aria-pressed="true"] { background: #ffffff; color: #0b1220; border-color: #ffffff; }
+.vue--photo {
+  display: block; padding: 0 0 6px; border-radius: 8px; overflow: hidden; text-align: center; font-size: 12px;
+  color: var(--texte); background: var(--panneau); border-color: var(--bordure-forte);
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.vue--photo:hover { background: var(--panneau); border-color: var(--accent); }
+.vue--photo[aria-pressed="true"] { color: var(--texte); background: var(--panneau); border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.vue--photo img { display: block; width: 100%; height: 84px; object-fit: cover; margin-bottom: 5px; }
+.vues { position: absolute; z-index: 8; bottom: 18px; inset-inline: 372px 14px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: none; }
+.vues .vue { pointer-events: auto; }
+.vues[hidden], .reglette[hidden] { display: none; }
+#calque { position: absolute; z-index: 5; pointer-events: none; filter: contrast(1.02); }
+.reglette {
+  position: absolute; z-index: 9; bottom: 14px; inset-inline: 372px 14px; margin: 0 auto; max-width: 560px;
+  padding: 10px 14px; border-radius: var(--rayon); color: #ffffff; background: rgba(12, 22, 36, 0.72);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 12.5px;
+}
+.reglette__ligne { display: flex; align-items: center; gap: 12px; }
+.reglette input { flex: 1; min-width: 0; accent-color: #ffffff; height: 24px; }
+.reglette .vue { padding: 4px 12px; }
+.reglette a { display: block; margin-top: 4px; font-size: 11px; color: rgba(255, 255, 255, 0.78); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 860px) {
+  .vues { inset-inline: 0; bottom: max(14px, env(safe-area-inset-bottom)); flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 0 12px; pointer-events: auto; scrollbar-width: none; }
+  .vues::-webkit-scrollbar { display: none; }
+  .vue { flex-shrink: 0; }
+  .reglette { inset-inline: 12px; bottom: max(12px, env(safe-area-inset-bottom)); }
+}
