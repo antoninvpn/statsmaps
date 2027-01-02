@@ -4343,6 +4343,29 @@ MARQUES = [
      "lat": 35.67733, "lon": 139.769608,
      "url": {"fr": "https://www.milbon.com/en/", "en": "https://www.milbon.com/en/"}},
 
+    # Siège selon la politique de confidentialité du site. Rachetée à VF Corporation en 2021.
+    {"id": "eaglecreek", "n": "Eagle Creek", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Travis Campbell"]],
+     "iso": "USA", "v": {"fr": "Steamboat Springs, Colorado", "en": "Steamboat Springs, Colorado"},
+     "adresse": "2620 South Copper Frontage",
+     "lat": 40.50986, "lon": -106.856266,
+     "url": {"fr": "https://eaglecreek.com/", "en": "https://eaglecreek.com/"}},
+
+    {"id": "rab", "n": "Rab", "cat": "pleinair", "d": "🇬🇧",
+     "proprio": [["🇬🇧", "Equip Outdoor Technologies"]],
+     "iso": "GBR", "v": {"fr": "Alfreton, près de Nottingham", "en": "Alfreton, near Nottingham"},
+     "adresse": "Wimsey Way, Somercotes",
+     "lat": 53.084916, "lon": -1.378356,
+     "url": {"fr": "https://rab.equipment/eu-fr/", "en": "https://rab.equipment/uk/"}},
+
+    # Siège de Seattle fermé en 2026 (faillite des boutiques) ; point à l'adresse d'O5 Group, qui exploite la marque (site, gros, création).
+    {"id": "eddiebauer", "n": "Eddie Bauer", "cat": "pleinair", "d": "🇺🇸",
+     "proprio": [["🇺🇸", "Authentic Brands Group"], ["🇺🇸", {"fr": "O5 Group (exploitant)", "en": "O5 Group (operator)"}]],
+     "iso": "USA", "v": {"fr": "New York", "en": "New York"},
+     "adresse": "31 West 34th Street",
+     "lat": 40.749683, "lon": -73.986668,
+     "url": {"fr": "https://www.eddiebauer.com/", "en": "https://www.eddiebauer.com/"}},
+
 ]
 
 
