@@ -4319,6 +4319,30 @@ MARQUES = [
      "lat": 52.944204, "lon": -1.173414,
      "url": {"fr": "https://www.paulsmith.com/uk", "en": "https://www.paulsmith.com/uk"}},
 
+    # Plus de siège propre depuis la faillite de 2024 : point au bureau britannique de l'exploitant, United Legwear & Apparel (The Loom).
+    {"id": "tedbaker", "n": "Ted Baker", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇺🇸", "Authentic Brands Group"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "The Loom, 14 Gowers Walk",
+     "lat": 51.512653, "lon": -0.067428,
+     "url": {"fr": "https://www.tedbaker.com/fr-fr", "en": "https://www.tedbaker.com/en-gb"}},
+
+    # Hit Union, ancien licencié japonais, propriétaire depuis 1995.
+    {"id": "fredperry", "n": "Fred Perry", "cat": "premium", "d": "🇬🇧",
+     "proprio": [["🇯🇵", "Hit Union"]],
+     "iso": "GBR", "v": {"fr": "Londres", "en": "London"},
+     "adresse": "37 Mount Pleasant",
+     "lat": 51.523789, "lon": -0.111717,
+     "url": {"fr": "https://www.fredperry.com/eu-fr/", "en": "https://www.fredperry.com/"}},
+
+    # Cotée à Tokyo, sans actionnaire majoritaire (le premier a moins de 10 %).
+    {"id": "milbon", "n": "Milbon", "cat": "beaute", "d": "🇯🇵",
+     "proprio": [["🇯🇵", "Milbon Co., Ltd."]],
+     "iso": "JPN", "v": {"fr": "Tokyo", "en": "Tokyo"},
+     "adresse": "Kyobashi Edogrand, 2-2-1 Kyobashi",
+     "lat": 35.67733, "lon": 139.769608,
+     "url": {"fr": "https://www.milbon.com/en/", "en": "https://www.milbon.com/en/"}},
+
 ]
 
 
