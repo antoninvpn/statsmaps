@@ -192,6 +192,10 @@ KIOSQUE = re.compile(r"\b(CK\d*|CKR\d*|CDP|KIOSK|KIOSKO|KIOSCO|QUIOSQUE|DESSERTS
 LATINS = {"BRA", "ARG", "CHL", "ECU", "URY", "VEN", "CRI", "PAN", "COL", "MEX", "PER", "PRI"}
 SANS_SIGNES = {"IND"}      # Thāne -> Thane
 ARABES = {"SAU", "EGY", "JOR", "KWT", "QAT", "BHR", "OMN", "ARE", "LBN"}
+# Fermés depuis les relevés (pays, longitude, latitude) : enlevés de toutes les sources, à 150 m près.
+FERMES = [
+    ("FRA", 4.40008, 45.44315),      # Saint-Étienne, gare de Châteaucreux : fermé le 31/12/2026 (Antonin, presse)
+]
 JOURS = {"Mo": 0, "Tu": 1, "We": 2, "Th": 3, "Fr": 4, "Sa": 5, "Su": 6}
 
 
@@ -823,6 +827,9 @@ def main():
     a["NIC"] = amerique_centrale("NIC", "site-NIC2.html", "+505", "https://www.mcdonalds.com.ni/restaurantes")
     for r in complements():
         a[r["iso"]].append(r)
+    for iso, lon, lat in FERMES:
+        for source in (o, a):
+            source[iso] = [r for r in source[iso] if distance(r["p"], (lon, lat)) > 150]
     print("Laissés de côté (pas dans la liste) :", dict(ecartes))
 
     villes = Villes(pays)
