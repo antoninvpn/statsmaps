@@ -1,5 +1,5 @@
 /* ==========================================================================
-   calais-modele.js — Calais avant-guerre, vers 1939
+   calais-modele.js — Calais-Nord au printemps 1940
 
    Première étape (02/01/2027) : la place d'Armes, avec l'ancien hôtel de ville
    devenu musée, son beffroi, la tour du Guet et les maisons autour.
@@ -7,6 +7,8 @@
    D'où viennent les mesures : la tour du Guet, toujours debout, donne
    l'échelle ; quatre photos (1883, vers 1895, vers 1910 et 1929) donnent le
    reste par le calcul. Les rues viennent d'un plan du XIXe siècle.
+
+   Le reste de Calais-Nord est dans calais-nord.js.
 
    On regarde l'hôtel de ville depuis la place : x va vers la droite (l'ouest),
    y vers le haut, z vers la place (le nord). Le point zéro est le coin du
@@ -333,19 +335,31 @@
     [447, 386, 505, 384, 515, 600, 540, 700, 460, 722, 418, 540, 413, 490], [521, 412, 552, 412, 580, 610, 552, 618], [567, 412, 612, 408, 705, 655, 562, 695, 557, 635, 592, 625], [630, 406, 668, 404, 752, 642, 718, 652], [683, 403, 722, 401, 806, 632, 764, 642], [738, 400, 818, 398, 910, 605, 822, 628],
     [694, 236, 750, 220, 825, 375, 800, 380, 758, 382, 698, 384], [757, 218, 820, 202, 905, 360, 900, 402, 835, 380], [832, 195, 875, 180, 972, 385, 970, 440, 918, 405, 915, 350], [885, 175, 950, 160, 1010, 340, 965, 350],
     [575, 722, 880, 640, 897, 690, 880, 705, 590, 780], [385, 780, 545, 735, 548, 790, 390, 832], [272, 795, 355, 778, 365, 830, 285, 855]];
-  function ilot(b, l) {
-    var p = [], i, aire = 0; for (i = 0; i < l.length; i += 2) p.push(P(l[i], l[i + 1]));
+  /* conv : la règle qui change les points en mètres ; porche : le côté où
+     s'ouvre l'hôtel de Guise ; petit : les maisons basses des pêcheurs */
+  function ilot(b, l, conv, porche, petit) {
+    var p = [], i, aire = 0; for (i = 0; i < l.length; i += 2) p.push((conv || P)(l[i], l[i + 1]));
     for (i = 0; i < p.length; i++) { var q = p[(i + 1) % p.length]; aire += p[i][0] * q[1] - q[0] * p[i][1]; } if (aire < 0) p.reverse();
-    b.poly("cour", p.map(function (q) { return [q[0], .35, q[1]]; }));
-    for (i = 0; i < p.length; i++) { var a = p[(i + 1) % p.length], c = p[i], L = Math.hypot(a[0] - c[0], a[1] - c[1]), n = Math.round(L / 7); if (L < 9) continue; for (var k = 0; k < n; k++) (function (s, t) { b.pan([a[0] + (c[0] - a[0]) * s, a[1] + (c[1] - a[1]) * s], [a[0] + (c[0] - a[0]) * t, a[1] + (c[1] - a[1]) * t], function (w) { loin(b, w, 2 * w); }); })(k / n, (k + 1) / n); }
+    NORD.plat(b, "cour", p, [], .35); if (!petit) remises(b, p);
+    for (i = 0; i < p.length; i++) { var a = p[(i + 1) % p.length], c = p[i], L = Math.hypot(a[0] - c[0], a[1] - c[1]), n = Math.round(L / 7); if (porche && Math.hypot((a[0] + c[0]) / 2 - porche[0], (a[1] + c[1]) / 2 - porche[1]) < 3) { NORD.guise(b, a, c); continue; } if (L < (petit ? 6 : 9)) continue; for (var k = 0; k < n; k++) (function (s, t) { var u = (s + t) / 2, X = a[0] + (c[0] - a[0]) * u, Z = a[1] + (c[1] - a[1]) * u; if (NORD.vides.some(function (q) { return Math.hypot(q[0] - X, q[1] - Z) < q[2]; })) return; b.pan([a[0] + (c[0] - a[0]) * s, a[1] + (c[1] - a[1]) * s], [a[0] + (c[0] - a[0]) * t, a[1] + (c[1] - a[1]) * t], function (w) { loin(b, w, 2 * w, petit); }); })(k / n, (k + 1) / n); }
+  }
+  /* Le fond des cours : ateliers, remises et petits murs, posés au hasard. */
+  function remises(b, p) {
+    var r = NORD.rentre(p, 11), x0 = Infinity, x1 = -x0, z0 = x0, z1 = -x0; r.forEach(function (q) { x0 = Math.min(x0, q[0]); x1 = Math.max(x1, q[0]); z0 = Math.min(z0, q[1]); z1 = Math.max(z1, q[1]); });
+    for (var x = x0; x < x1; x += 10.5) for (var z = z0; z < z1; z += 10.5) {
+      var u = x + h() * 4, v = z + h() * 4, t = h(); if (t < .14 || !NORD.dedans(u, v, r) || !NORD.dedans(u + 1, v + 1, p)) continue;
+      if (t < .36) { b.quad("gazon", [u - 4, .39, v + 3.4], [u + 4, .39, v + 3.4], [u + 4, .39, v - 3.4], [u - 4, .39, v - 3.4]); if (t < .23 && b.arbres.length < 420) b.arbres.push([u, v, entre(5, 8)]); continue; }
+      (function (l, d, y, a, m, toit) { b.place(u, 0, v, a, function () { b.boite(m, -l, l, .3, y, -d, d); b.quad(toit, [-l - .2, y, d + .2], [l + .2, y, d + .2], [l + .2, y + d * .7, 0], [-l - .2, y + d * .7, 0]); b.quad(toit, [l + .2, y, -d - .2], [-l - .2, y, -d - .2], [-l - .2, y + d * .7, 0], [l + .2, y + d * .7, 0]); [-l, l].forEach(function (s) { b.tri(m, [s, y, d], [s, y, -d], [s, y + d * .65, 0]); }); }); })(entre(1.8, 4.2), entre(1.6, 2.6), entre(2.4, 4.6), entre(-.35, .1) + (t > .7 ? PI / 2 : 0), parmi(["brique", "cr4", "cr5"]), t < .8 ? "panne" : "ardoise");
+    }
   }
   /* Une maison vue de loin : peu de détails, pour rester léger. */
-  function loin(b, l, w) {
-    var y = entre(7.6, 10.8), d = entre(7.5, 9), hr = entre(2.8, 4.2), m = h() < .4 ? parmi(["brique", "briqueJ"]) : parmi(["cr1", "cr2", "cr3", "cr4", "cr5", "cr6"]), t = h() < .72 ? "panne" : "ardoise", e = y > 9.6 ? 3 : 2, n = Math.max(2, Math.round(w / 2.5)), pas = (y - 3.3) / e, i, k;
+  function loin(b, l, w, petit) {
+    var y = petit ? entre(5.6, 6.8) : entre(7.6, 10.8), d = petit ? 4.9 : entre(7.5, 9), hr = petit ? 2.4 : entre(2.8, 4.2), m = h() < .4 ? parmi(["brique", "briqueJ"]) : parmi(["cr1", "cr2", "cr3", "cr4", "cr5", "cr6"]), t = h() < .72 ? "panne" : "ardoise", e = petit ? 1 : y > 9.6 ? 3 : 2, n = Math.max(2, Math.round(w / 2.5)), pas = (y - 3.3) / e, i, k;
     b.quad(m, [-l, 0, 0], [l, 0, 0], [l, y, 0], [-l, y, 0]); b.quad("brique", [l, 0, -d], [-l, 0, -d], [-l, y, -d], [l, y, -d]); b.quad("brique", [l, 0, 0], [l, 0, -d], [l, y, -d], [l, y, 0]); b.quad("brique", [-l, 0, -d], [-l, 0, 0], [-l, y, 0], [-l, y, -d]);
     b.quad(t, [-l, y, .3], [l, y, .3], [l, y + hr, -d / 2], [-l, y + hr, -d / 2]); b.quad(t, [l, y, -d - .2], [-l, y, -d - .2], [-l, y + hr, -d / 2], [l, y + hr, -d / 2]); b.tri("brique", [l, y, 0], [l, y, -d], [l, y + hr, -d / 2]); b.tri("brique", [-l, y, -d], [-l, y, 0], [-l, y + hr, -d / 2]);
     b.boite("blanc", -l, l, y - .2, y, 0, .24, true); b.boite("brique", l - .7, l, y, y + hr + 1.3, -d / 2 - .7, -d / 2 + .7, true);
     for (k = 0; k < e; k++) for (i = 0; i < n; i++) { var x = -l + (i + .5) * w / n, y0 = 3.3 + k * pas + .5, y1 = y0 + pas * .6; [[0, .03, "blanc", .62, .1], [0, .05, h() < .45 ? "vitreA" : "vitre", .5, 0]].forEach(function (q) { b.quad(q[2], [x - q[3], y0 - q[4], q[1]], [x + q[3], y0 - q[4], q[1]], [x + q[3], y1 + q[4], q[1]], [x - q[3], y1 + q[4], q[1]], [[0, 0], [1, 0], [1, 1], [0, 1]]); }); }
+    if (petit) { [[-.6, .05, 0, 2.1, "boisN", .45], [.7, .05, 1, 2.2, "vitre", .45], [.7, .03, .9, 2.3, "blanc", .56]].forEach(function (q) { b.quad(q[4], [q[0] - q[5], q[2], q[1]], [q[0] + q[5], q[2], q[1]], [q[0] + q[5], q[3], q[1]], [q[0] - q[5], q[3], q[1]], [[0, 0], [1, 0], [1, 1], [0, 1]]); }); return; }
     b.quad(h() < .6 ? parmi(["boisV", "boisN", "boisR", "boisB"]) : "cour", [-l + .4, 0, .05], [l - .4, 0, .05], [l - .4, 3, .05], [-l + .4, 3, .05]); b.quad("vitrine", [-l + .8, .6, .08], [l - 1.9, .6, .08], [l - 1.9, 2.5, .08], [-l + .8, 2.5, .08], [[0, 0], [1, 0], [1, 1], [0, 1]]);
   }
 
@@ -353,12 +367,13 @@
   function trottoir(b, pts, y) { var haut = pts.map(function (p) { return [p[0], y || .14, p[1]]; }); b.poly("dalle", haut); for (var i = 0; i < pts.length; i++) { var p = pts[i], q = pts[(i + 1) % pts.length]; b.quad("dalle", [p[0], 0, p[1]], [q[0], 0, q[1]], [q[0], y || .14, q[1]], [p[0], y || .14, p[1]]); } }
   function laPlace(b) {
     var x, i;
-    for (x = -420; x < 340; x += 40) for (i = -330; i < 220; i += 50) b.quad("pave", [x, 0, i + 50], [x + 40, 0, i + 50], [x + 40, 0, i], [x, 0, i]);
     trottoir(b, [[-31, 11.5], [2.2, 11.5], [2.2, -12.5], [-31, -12.5]]); trottoir(b, [[6, 4], [9.9, 4], [17.1, 58], [13.3, 58]]); trottoir(b, [[-112, 18.4], [-32.6, 17.4], [-32.6, 13], [-112, 13]]);
     trottoir(b, [[-32.6, 17.4], [-30.6, 15.5], [-27.9, -1], [-33, 0], [-35, 14]]); trottoir(b, [[9, 75.5], [-52, 88.5], [-52.7, 85.6], [8.3, 72.6]]); trottoir(b, [[-62, 87], [-112, 98.5], [-112.8, 95.5], [-62.8, 84]]); trottoir(b, [[-116, 90], [-113, 90], [-116, 24], [-119, 24]]);
     /* les voies du tramway : vers la rue Royale */
     [[4.2, -14], [3, 2], [3.5, 20], [5, 42], [6, 62], [6.6, 80]].reduce(function (p, q) { [-.72, .72, 2.1, 3.54].forEach(function (d) { b.quad("rail", [p[0] - d - .05, .012, p[1]], [q[0] - d - .05, .012, q[1]], [q[0] - d + .05, .012, q[1]], [p[0] - d + .05, .012, p[1]]); }); return q; });
-    tram(b, 2.2, 14, .03); tram(b, 6, 71, .05);
+    [[4.2, -14], [0, -80], [-5, -159], [-15.6, -206], [-20.6, -232], [-33, -290], [-58, -390], [-84, -484]].reduce(function (p, q) { [-.72, .72, 2.1, 3.54].forEach(function (d) { b.quad("rail", [p[0] - d - .05, .03, p[1]], [q[0] - d - .05, .03, q[1]], [q[0] - d + .05, .03, q[1]], [p[0] - d + .05, .03, p[1]]); }); return q; });
+    tram(b, 2.2, 14, .03); tram(b, 6, 71, .05); tram(b, -23.2, -231, .2); tram(b, -15.8, -206, .22);
+    [[-36, -262], [-9, -246], [-52, -268], [-32, -232], [-20, -300]].forEach(function (p) { lampadaire(b, p[0], p[1]); });
     /* les deux monuments à buste, devant l'hôtel de ville */
     [-24.6, -6.3].forEach(function (u) { b.place(u, .14, 9, 0, function () { b.boite("blanc", -1.3, 1.3, 0, .25, -1.3, 1.3); b.boite("blanc", -.95, .95, .25, .6, -.95, .95); b.boite("blanc", -.55, .55, .6, 3, -.5, .5); b.boite("blanc", -.65, .65, 3, 3.2, -.6, .6); buste(b, 0, 3.2, 0); }); });
     kiosque(b, -61.5, 54);
@@ -384,30 +399,42 @@
   function lampadaire(b, x, z) { b.place(x, .1, z, 0, function () { b.cyl("fer", 0, 0, .2, .09, 0, .8, 8); b.cyl("fer", 0, 0, .07, .05, .8, 3.3, 8); b.boite("fer", -.3, .3, 3, 3.05, -.03, .03); b.cyl("lanterne", 0, 0, .15, .26, 3.35, 3.85, 6); b.cyl("fer", 0, 0, .3, .05, 3.85, 4.15, 6); }); }
   function candelabre(b, x, z) { b.place(x, 0, z, 0, function () { b.cyl("fer", 0, 0, .32, .16, 0, 1.3, 8); b.cyl("fer", 0, 0, .13, .08, 1.3, 8.6, 8); b.boite("fer", -.9, .9, 7.3, 7.38, -.04, .04); [-.9, .9].forEach(function (u) { b.cyl("lanterne", u, 0, .18, .28, 6.5, 6.9, 10); b.cyl("fer", u, 0, .36, .08, 6.9, 7.3, 10); }); }); }
 
+  /* Le reste de Calais-Nord emprunte les mêmes outils. */
+  var NORD = window.CalaisNord({ h: h, entre: entre, parmi: parmi, P: P, octogone: octogone, pans: pans, lucarne: lucarne, buste: buste, trottoir: trottoir });
+
   /* ------------------------------------------------------------ Le tout */
   window.BATIMENT = {
     ville: true, sol: function () { return 0; }, libre: function () { return false; },
     /* ce qui change par rapport à un bâtiment isolé dans sa forêt */
-    centre: [-45, 25], ombre: 125, bornes: [-130, 60, -60, 110], brume: [230, 900],
+    centre: [-45, 25], ombre: 125, bornes: [-640, 800, -480, 330], brume: [400, 1050], loin: 620,
     soleil: [.72, .62, .5],
-    lampes: [[-12, 5, 14, 70, 34], [5, 5, 16, 60, 30], [-34, 5, 21, 60, 32], [-64, 5, 24, 60, 34], [-92, 5, 24, 60, 34], [-31, 7, 41, 90, 44], [-106, 7, 42, 90, 44], [7, 5, 40, 60, 32]],
+    lampes: [[-12, 5, 14, 70, 34], [5, 5, 16, 60, 30], [-34, 5, 21, 60, 32], [-64, 5, 24, 60, 34], [-92, 5, 24, 60, 34], [-31, 7, 41, 90, 44], [-106, 7, 42, 90, 44], [7, 5, 40, 60, 32],
+      /* les autres quartiers : seules les huit lampes les plus proches s'allument */
+      [-262, 6, -128, 80, 46], [-262, 6, -52, 80, 46], [-330, 6, -125, 80, 46], [-340, 6, -45, 80, 46], [-240, 6, -90, 80, 46], [-318, 7, 232, 90, 50], [-352, 7, 226, 90, 50], [-262, 7, 262, 90, 50], [-215, 6, 232, 70, 44], [-170, 6, 232, 70, 44], [-125, 6, 236, 70, 44], [-41, 5, -140, 50, 30], [-42, 5, -165, 50, 30], [-18, 5, -232, 70, 40], [-32, 5, -232, 60, 36], [-36, 5, -262, 70, 40], [-52, 5, -268, 60, 36], [-72, 6, -345, 80, 46], [-84, 6, -385, 80, 46], [-7, 5, -60, 60, 36], [-3, 5, -110, 60, 36], [-10, 5, -170, 60, 36], [392, 6, -139, 80, 46], [366, 5, -130, 60, 40]],
     vues: [
-      { nom: { fr: "Vue d’ensemble", en: "Overview" }, pos: [4, 33, 84], cible: [-32, 8, 2], fov: 52 },
+      { nom: { fr: "Vue du ciel", en: "From the sky" }, pos: [96, 150, 232], cible: [-130, 0, -40], fov: 50 },
+      { nom: { fr: "Place d’Armes", en: "Place d’Armes" }, pos: [4, 33, 84], cible: [-32, 8, 2], fov: 52 },
       { nom: { fr: "Hôtel de ville", en: "Town hall" }, pos: [-16, 6, 62], cible: [-16, 13.5, 0], fov: 48, pres: true },
       { nom: { fr: "Beffroi", en: "Belfry" }, pos: [26, 30, 34], cible: [-4, 23, -4], fov: 46, pres: true },
       { nom: { fr: "Tour du Guet", en: "Watchtower" }, pos: [-76, 27, 52], cible: [-45, 19, 2], fov: 46, pres: true },
       { nom: { fr: "Rue Royale", en: "Rue Royale" }, pos: [6.5, 2.4, 44], cible: [-1, 9.5, 0], fov: 56, pres: true },
-      { nom: { fr: "Depuis le kiosque", en: "From the bandstand" }, pos: [-82, 2.2, 68], cible: [-36, 10, 8], fov: 52, pres: true },
-      { nom: { fr: "Les toits", en: "Rooftops" }, pos: [78, 56, 78], cible: [-30, 5, 2], fov: 44 },
+      { nom: { fr: "Notre-Dame", en: "Notre-Dame" }, pos: [-236, 27, -168], cible: [-290, 18, -86], fov: 56, pres: true },
+      { nom: { fr: "Phare", en: "Lighthouse" }, pos: [-322, 28, 172], cible: [-337, 25, 262], fov: 60, pres: true },
+      { nom: { fr: "Courgain", en: "Courgain" }, pos: [-205, 34, 205], cible: [-165, 0, 300], fov: 58, pres: true },
+      { nom: { fr: "Hôtel de Guise", en: "Hôtel de Guise" }, pos: [-42.5, 2, -150], cible: [-42, 5.5, -175], fov: 60, pres: true },
+      { nom: { fr: "Place Richelieu", en: "Place Richelieu" }, pos: [-70, 8, -372], cible: [-45, 7, -345], fov: 60, pres: true },
+      { nom: { fr: "Citadelle", en: "Citadel" }, pos: [352, 15, -98], cible: [425, 5, -152], fov: 58, pres: true },
       /*PHOTOS*/
       {"nom": {"fr": "Place d’Armes, vers 1895", "en": "Place d’Armes, c. 1895"}, "pos": [12.67, 8.08, 59.77], "cible": [-8.33, 12.74, 3.75], "photo": {"src": "data/patrimoine/calais/place-1895.jpg", "petite": "data/patrimoine/calais/place-1895-petite.jpg", "l": 1165, "h": 864, "fov": 46.074, "roulis": 0.01894, "dx": 0.00129, "dy": 0.02997, "page": "https://commons.wikimedia.org/wiki/File:La_Place_d%27Armes%2C_Calais%2C_France-LCCN2001697610.jpg", "credit": "Photochrom Print Collection, Library of Congress — Wikimedia Commons"}},
       {"nom": {"fr": "Place d’Armes, 1929", "en": "Place d’Armes, 1929"}, "pos": [-100.71, 2.03, 87.36], "cible": [-56.97, 3.61, 46.32], "photo": {"src": "data/patrimoine/calais/place-1929.jpg", "petite": "data/patrimoine/calais/place-1929-petite.jpg", "l": 1226, "h": 772, "fov": 31.834, "roulis": -0.00236, "dx": 0.00245, "dy": 0.19226, "page": "https://commons.wikimedia.org/wiki/File:Calais%2C_la_Place_d%27Armes_et_le_beffroi_-_btv1b53218901p.jpg", "credit": "Agence Rol, BnF / Gallica — Wikimedia Commons"}},
       {"nom": {"fr": "Le musée, vers 1910", "en": "The museum, c. 1910"}, "pos": [8.01, 4.87, 56.63], "cible": [-17.66, 11.03, 2.75], "photo": {"src": "data/patrimoine/calais/musee-1910.jpg", "petite": "data/patrimoine/calais/musee-1910-petite.jpg", "l": 1270, "h": 741, "fov": 42.084, "roulis": -0.01235, "dx": 0.00079, "dy": 0.04417, "page": "https://commons.wikimedia.org/wiki/File:LL_73_-_CALAIS_-_Le_Mus%C3%A9e_et_la_Rue_Royale.JPG", "credit": "Carte postale LL — Wikimedia Commons"}},
-      {"nom": {"fr": "Beffroi, vers 1883", "en": "Belfry, c. 1883"}, "pos": [58.16, 2.47, 7.63], "cible": [-0.04, 1.31, -6.92], "photo": {"src": "data/patrimoine/calais/beffroi-1883.jpg", "petite": "data/patrimoine/calais/beffroi-1883-petite.jpg", "l": 1126, "h": 1482, "fov": 48.536, "roulis": 0.00154, "dx": 0.00799, "dy": 0.25818, "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Rue_des_Barricades_en_de_klokkentoren_van_het_stadhuis_van_Calais_Calais%2C_Le_Beffroi_%26_la_Rue_des_Barricades_%28titel_op_object%29%2C_RP-F-2001-7-1219B-35.jpg", "credit": "Neurdein, Rijksmuseum — Wikimedia Commons"}}
+      {"nom": {"fr": "Beffroi, vers 1883", "en": "Belfry, c. 1883"}, "pos": [58.16, 2.47, 7.63], "cible": [-0.04, 1.31, -6.92], "photo": {"src": "data/patrimoine/calais/beffroi-1883.jpg", "petite": "data/patrimoine/calais/beffroi-1883-petite.jpg", "l": 1126, "h": 1482, "fov": 48.536, "roulis": 0.00154, "dx": 0.00799, "dy": 0.25818, "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Rue_des_Barricades_en_de_klokkentoren_van_het_stadhuis_van_Calais_Calais%2C_Le_Beffroi_%26_la_Rue_des_Barricades_%28titel_op_object%29%2C_RP-F-2001-7-1219B-35.jpg", "credit": "Neurdein, Rijksmuseum — Wikimedia Commons"}},
+      {"nom": {"fr": "Rue Royale, avant 1940", "en": "Rue Royale, pre-1940"}, "pos": [-28.37, 13.66, -280.3], "cible": [-29.47, 13.66, -220.31], "photo": {"src": "data/patrimoine/calais/rue-royale-1930.jpg", "petite": "data/patrimoine/calais/rue-royale-1930-petite.jpg", "l": 1280, "h": 808, "fov": 26.419, "roulis": 0.03149, "dx": 0.0, "dy": -0.23547, "page": "https://commons.wikimedia.org/wiki/File:CAP_29_-_CALAIS_-_Perspective_de_la_Rue_Royale_-_Le_Beffroi.JPG", "credit": "Carte postale CAP — Wikimedia Commons"}},
+      {"nom": {"fr": "Vue du clocher, 1908", "en": "From the church tower, 1908"}, "pos": [-296.7, 35.08, -79.02], "cible": [-283.23, 35.08, -20.55], "photo": {"src": "data/patrimoine/calais/panorama-1908.jpg", "petite": "data/patrimoine/calais/panorama-1908-petite.jpg", "l": 1190, "h": 766, "fov": 35.3, "roulis": 0.00033, "dx": 0.0, "dy": -0.24891, "page": "https://commons.wikimedia.org/wiki/File:Panorama_vers_les_jet%C3%A9es.jpg", "credit": "Carte postale, 1908 — Wikimedia Commons"}}
     ],
     construire: function () {
       var b = new window.Batisseur();
-      b.taches = [function () { hotelDeVille(b); }, function () { beffroi(b); }, function () { tourDuGuet(b); }, function () { graine = 77; maisonsDeLaPlace(b); }, function () { laPlace(b); }, function () { graine = 5; ILOTS.slice(0, 16).forEach(function (l) { ilot(b, l); }); }, function () { ILOTS.slice(16).forEach(function (l) { ilot(b, l); }); }];
+      b.arbres = []; b.taches = [function () { hotelDeVille(b); }, function () { beffroi(b); }, function () { tourDuGuet(b); }, function () { graine = 77; maisonsDeLaPlace(b); }, function () { laPlace(b); }, function () { graine = 5; ILOTS.slice(0, 16).forEach(function (l) { ilot(b, l); }); }, function () { var g = [P(592, 625), P(557, 635)]; ILOTS.slice(16).forEach(function (l) { ilot(b, l, null, [(g[0][0] + g[1][0]) / 2, (g[0][1] + g[1][1]) / 2]); }); }].concat(NORD.taches(b, ilot, function (n) { graine = n; }), [function () { graine = 91; NORD.maisonDAngle(b, P(562, 695), P(557, 635), P(705, 655)); NORD.salle(b); }]);
       return b;
     }
   };

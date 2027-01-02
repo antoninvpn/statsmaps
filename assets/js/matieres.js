@@ -126,6 +126,11 @@
           for (var i = 0; i < 20; i++) for (var j = -1; j < 8; j++) { var x = j * N / 7 + (i % 2) * N / 14, t = h(); c.fillStyle = t < .25 ? hsl(entre(18, 28), entre(12, 22), entre(36, 46)) : hsl(entre(34, 44), entre(6, 14), entre(44, 60)); c.fillRect(x + 1.5, i * b + 1.5, N / 7 - 3, b - 3); r.fillStyle = gris(entre(140, 215)); r.fillRect(x + 2, i * b + 2, N / 7 - 4, b - 4); }
           grain(c, .2, 13000); grain(r, .3, 9000);
         },
+        blonde: function (c, r) { // la brique de sable jaune du pays
+          c.fillStyle = hsl(38, 18, 52); c.fillRect(0, 0, N, N); r.fillStyle = gris(70); r.fillRect(0, 0, N, N); var b = N / 24;
+          for (var i = 0; i < 24; i++) for (var j = -1; j < 9; j++) { var x = j * N / 8 + (i % 2) * N / 16, t = h(); c.fillStyle = t < .12 ? hsl(entre(20, 28), entre(24, 36), entre(42, 54)) : hsl(entre(33, 42), entre(26, 42), entre(52, 70)); c.fillRect(x + 1.5, i * b + 1.5, N / 8 - 3, b - 3); r.fillStyle = gris(entre(150, 215)); r.fillRect(x + 2, i * b + 2, N / 8 - 4, b - 4); }
+          grain(c, .16, 12000); grain(r, .25, 9000);
+        },
         panneF: function (c, r) { // les pannes flamandes, grandes tuiles ondulées
           c.fillStyle = hsl(12, 34, 20); c.fillRect(0, 0, N, N); var n = 10, e = 12;
           for (var i = 0; i < n; i++) for (var j = 0; j < e; j++) {
@@ -138,12 +143,14 @@
         ardoiseF: function (c, r) { c.fillStyle = hsl(215, 8, 20); c.fillRect(0, 0, N, N); r.fillStyle = gris(50); r.fillRect(0, 0, N, N); for (var i = 0; i < 16; i++) for (var j = -1; j < 16; j++) { c.fillStyle = hsl(entre(205, 225), entre(5, 11), entre(30, 41)); c.fillRect(j * 32 + (i % 2) * 16 + 1, i * 32 + 1, 30, 30); r.fillStyle = gris(entre(140, 190)); r.fillRect(j * 32 + (i % 2) * 16 + 1, i * 32 + 1, 30, 30); } grain(c, .1, 6000); },
         paveF: function (c, r) { c.fillStyle = hsl(36, 9, 34); c.fillRect(0, 0, N, N); r.fillStyle = gris(40); r.fillRect(0, 0, N, N); for (var i = 0; i < 16; i++) for (var j = -1; j < 12; j++) { var x = j * N / 12 + (i % 2) * N / 24, l = entre(46, 58); c.fillStyle = hsl(entre(30, 44), entre(5, 11), l); c.fillRect(x + 2, i * 32 + 2, N / 12 - 4, 28); r.fillStyle = gris(entre(170, 230)); r.fillRect(x + 3, i * 32 + 3, N / 12 - 6, 26); } grain(c, .14, 9000); }
       };
-      var rg = { crepi: [4, .5, .95], taille: [3.2, .9, .9], petitMoellon: [3.4, 1.4, .95], vieux: [1.9, 1.4, .95], panneF: [2.5, 2.4, .85], ardoiseF: [3.2, 1, .7], paveF: [2.6, 1.3, .9] };
+      var rg = { crepi: [4, .5, .95], taille: [3.2, .9, .9], petitMoellon: [3.4, 1.4, .95], vieux: [1.9, 1.4, .95], blonde: [1.9, 1.1, .93], panneF: [2.5, 2.4, .85], ardoiseF: [3.2, 1, .7], paveF: [2.6, 1.3, .9] };
       Object.keys(dv).forEach(function (nom) { var c = toile(), r = toile(), q = rg[nom]; graine = 7 + nom.length * 131; dv[nom](c, r); m[nom] = new T.MeshStandardMaterial({ map: texture(c, true, q[0], aniso), bumpMap: texture(r, false, q[0], aniso), bumpScale: q[1], roughness: q[2], side: D }); });
       function teinte(nom, de, couleur) { m[nom] = m[de].clone(); m[nom].color.set(couleur); }
       teinte("pierreG", "taille", "#f1e8d4"); teinte("pierreO", "taille", "#8d8676"); teinte("moellon", "petitMoellon", "#e6dcc8"); teinte("guet", "vieux", "#fff3de");
       teinte("cr1", "crepi", "#e9dfc6"); teinte("cr2", "crepi", "#e3c99b"); teinte("cr3", "crepi", "#f3ecdc"); teinte("cr4", "crepi", "#c9c0ae"); teinte("cr5", "crepi", "#b5a98f"); teinte("cr6", "crepi", "#dcc3a8");
-      teinte("briqueJ", "brique", "#e8d2a6"); teinte("mitre", "crepi", "#a5573a"); teinte("cour", "allee", "#a39a8c");
+      teinte("briqueJ", "brique", "#e8d2a6"); teinte("mitre", "crepi", "#a5573a"); m.cour = uni("#a79c86", { roughness: 1 });
+      teinte("nef", "blonde", "#f3ecdc"); teinte("clocher", "blonde", "#e9cba0"); teinte("courgain", "blonde", "#d6cbb8"); teinte("rempart", "blonde", "#cfc6b0"); teinte("phareJ", "blonde", "#f7dfae"); teinte("quai", "taille", "#8f897c"); teinte("phareB", "crepi", "#f7f2e6"); teinte("ballast", "crepi", "#7d776c"); teinte("tuileR", "panneF", "#ff9a7c");
+      m.solV = uni("#8f8a72", { roughness: 1 }); m.eau = uni("#43564f", { roughness: .12, metalness: .25 }); m.lanterneF = uni("#b89a4a", { roughness: .4, metalness: .6 });
       m.panneF.color.set("#e0d4cc"); m.panne = m.panneF; m.ardoise = m.ardoiseF; m.pave = m.paveF;
       m.cadre = uni("#e9e4d6"); m.rail = uni("#55524c", { roughness: .35, metalness: .7 }); m.cuivre = uni("#6f9c83", { roughness: .7 }); m.voitureN = uni("#1b1c1f", { roughness: .25 });
       m.boisV = uni("#2c4636"); m.boisN = uni("#2b2622"); m.boisR = uni("#6b2a20"); m.boisB = uni("#2d4258"); m.voletV = uni("#5a7361"); m.voletG = uni("#8d9896"); m.porteV = m.noir;

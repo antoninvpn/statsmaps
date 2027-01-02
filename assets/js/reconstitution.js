@@ -58,26 +58,41 @@
   astre.castShadow = true; var S = astre.shadow; S.mapSize.set(petit ? 2048 : 4096, petit ? 2048 : 4096); S.camera.left = -ombre; S.camera.right = ombre; S.camera.top = ombre; S.camera.bottom = -ombre; S.camera.near = 20; S.camera.far = 420; S.bias = -.0004; S.normalBias = .12;
   astre.target.position.set(centre[0], 0, centre[1]);
   /* les lanternes du porche et les réverbères, la nuit seulement */
-  var lampes = (modele.lampes || []).map(function (l) { var p = new T.PointLight("#ffb765", 0, l[4] || 34, 1.6); p.position.set(l[0], l[1], l[2]); p.userData.force = l[3]; scene.add(p); return p; });
+  var lampes = (modele.lampes || []).slice(0, 8).map(function (l) { var p = new T.PointLight("#ffb765", 0, l[4] || 34, 1.6); p.position.set(l[0], l[1], l[2]); p.userData.force = l[3]; scene.add(p); return p; });
   var pmrem = new T.PMREMGenerator(rendu), reflets = {};
+
+  /* Une ville a beaucoup de lampes ; on n'en allume que huit, les plus proches. */
+  function poserLampes(c) {
+    if ((modele.lampes || []).length <= 8) return;
+    modele.lampes.slice().sort(function (a, b) { return Math.hypot(a[0] - c.x, a[2] - c.z) - Math.hypot(b[0] - c.x, b[2] - c.z); }).slice(0, 8).forEach(function (l, i) { var p = lampes[i]; p.position.set(l[0], l[1], l[2]); p.distance = l[4] || 34; p.userData.force = l[3]; if (nuitActive()) p.intensity = l[3]; });
+  }
+  /* Les ombres ne couvrent qu'un carré autour de ce qu'on regarde : en ville,
+     ce carré se déplace avec le regard, et s'agrandit quand on prend du recul. */
+  var dirAstre = new T.Vector3(0, 1, 0), ombreActuelle = 0;
+  function poserOmbre(force) {
+    var t = astre.target.position, o = ombre, x = t.x, z = t.z;
+    if (modele.ville && typeof controle !== "undefined" && controle) { var c = controle.target, d = camera.position.distanceTo(c); o = d > 330 ? 520 : d > 170 ? 300 : ombre; x = Math.max(bornes[0], Math.min(bornes[1], c.x)); z = Math.max(bornes[2], Math.min(bornes[3], c.z)); }
+    if (!force && o === ombreActuelle && Math.hypot(x - t.x, z - t.z) < o * .4) return;
+    ombreActuelle = o; t.set(x, 0, z); if (modele.ville) poserLampes(t); astre.position.copy(dirAstre).multiplyScalar(o + 110).add(t); S.camera.left = S.camera.bottom = -o; S.camera.right = S.camera.top = o; S.camera.far = o * 2 + 220; S.normalBias = (modele.ville ? .2 : .12) * Math.max(1, o / 125); S.camera.updateProjectionMatrix(); rendu.shadowMap.needsUpdate = true;
+  }
 
   function nuitActive() { return window.StatsMapsTheme.actuel() === "dark"; }
   function eclairer() {
     var n = nuitActive(), pos = n ? new T.Vector3(-.5, .62, .6) : new T.Vector3(...modele.soleil);
     pos.normalize(); ciel.material.uniforms.nuit.value = n ? 1 : 0; ciel.material.uniforms.soleil.value.copy(pos);
-    astre.position.copy(pos).multiplyScalar(210).add(astre.target.position); astre.color.set(n ? "#9db6e8" : "#ffe9c6"); astre.intensity = n ? .55 : 3.9;
+    dirAstre.copy(pos); astre.color.set(n ? "#9db6e8" : "#ffe9c6"); astre.intensity = n ? .55 : 3.9;
     voute.color.set(n ? "#33476e" : "#cfe2f5"); voute.groundColor.set(n ? "#1a1712" : "#8d8066"); voute.intensity = n ? .55 : .5;
     scene.fog.color.set(n ? "#0e1521" : "#c3d1d8"); rendu.toneMappingExposure = n ? 1.25 : .82; mat.nuit(n);
     lampes.forEach(function (l) { l.intensity = n ? l.userData.force : 0; });
     var cle = n ? "n" : "j";
     if (!reflets[cle]) { var petiteScene = new T.Scene(); petiteScene.add(ciel); reflets[cle] = pmrem.fromScene(petiteScene, 0, 1, 1000).texture; scene.add(ciel); }
-    scene.environment = reflets[cle]; scene.environmentIntensity = n ? .5 : .42;
+    poserOmbre(true); scene.environment = reflets[cle]; scene.environmentIntensity = n ? .5 : .42;
     rendu.shadowMap.needsUpdate = true; dessiner();
   }
 
   /* --------------------------------------------------- Le sol et la forêt */
   function terrain() {
-    if (modele.ville) { /* un sol uni jusqu'à l'horizon */ var d = new window.Batisseur(); d.disque("sol", centre[0], centre[1], 0, 880, -.3, 48); scene.add(new T.Mesh(geometrie(d.lots.sol), new T.MeshStandardMaterial({ color: "#8b8473", roughness: 1, side: T.DoubleSide }))); return; }
+    if (modele.ville) { /* la ville apporte son propre sol et son eau */ return; }
     var n = 150, t = 520, g = new T.BufferGeometry(), p = [], u = [], c = [], ix = [], i, j;
     for (i = 0; i <= n; i++) for (j = 0; j <= n; j++) {
       var x = (j / n - .5) * t, z = (i / n - .5) * t, f = modele.libre(x, z), k = .5 + .5 * Math.sin(x * .21 + Math.sin(z * .17) * 2) * Math.cos(z * .19);
@@ -107,8 +122,9 @@
     g.setAttribute("position", new T.BufferAttribute(l.p.slice(0, n * 3), 3)); g.setAttribute("normal", new T.BufferAttribute(l.nn.slice(0, n * 3), 3)); g.setAttribute("uv", new T.BufferAttribute(l.u.slice(0, n * 2), 2)); return g;
   }
   function foret() {
-    if (modele.ville) return;
-    var h = hasard(4242), places = [[], [], [], []], essais = 0, tous = [], max = petit ? 900 : 1700;
+    var h = hasard(4242), places = [[], [], [], []], essais = 0, tous = [], max = modele.ville ? 0 : petit ? 900 : 1700;
+    /* en ville, chaque arbre a sa place, choisie par le modèle */
+    if (modele.ville) (b.arbres || []).forEach(function (q) { places[h() < .5 ? 2 : 3].push([q[0], q[1], q[2], h() * 6.283]); });
     while (tous.length < max && essais++ < 30000) {
       var r = Math.sqrt(h()) * 235, a = h() * 6.283, x = r * Math.sin(a), z = r * Math.cos(a) - 10; if (!modele.libre(x, z)) continue;
       var min = r < 120 ? 3.6 : 4.6, ok = true; for (var i = Math.max(0, tous.length - 900); i < tous.length && ok; i++) if (Math.hypot(tous[i][0] - x, tous[i][1] - z) < min) ok = false; if (!ok) continue;
@@ -116,6 +132,7 @@
     }
     var m = new T.Matrix4(), q = new T.Quaternion(), haut = new T.Vector3(0, 1, 0), teinte = new T.Color();
     places.forEach(function (liste, k) {
+      if (!liste.length) return;
       var lots = arbre(k < 2, hasard(91 + k * 7));
       Object.keys(lots).forEach(function (nom) {
         var im = new T.InstancedMesh(geometrie(lots[nom]), mat[nom], liste.length);
@@ -127,24 +144,24 @@
 
   /* -------------------------------------------------- Caméra et dessin */
   var controle = new T.OrbitControls(camera, rendu.domElement);
-  controle.enableDamping = true; controle.dampingFactor = .07; controle.minDistance = 4; controle.maxDistance = 270; controle.maxPolarAngle = 1.62; controle.zoomToCursor = true; controle.panSpeed = .8;
+  controle.enableDamping = true; controle.dampingFactor = .07; controle.minDistance = 4; controle.maxDistance = modele.loin || 270; controle.maxPolarAngle = 1.62; controle.zoomToCursor = true; controle.panSpeed = .8;
   /* En ville, on ne traverse pas les maisons : une grille retient, mètre par
      mètre, la hauteur de ce qui est construit. Depuis la rue, glisser fait
      tourner la tête sur place au lieu de tourner autour d'un point lointain. */
-  var grille = null, G0 = 420, GN = 840, sur = null, doigts = 0;
+  var grille = null, GX0 = 40 - bornes[0], GZ0 = 40 - bornes[2], GN = Math.ceil(80 + Math.max(bornes[1] - bornes[0], bornes[3] - bornes[2])), sur = null, doigts = 0;
   function relever(lots) {
     grille = new Float32Array(GN * GN);
     Object.keys(lots).forEach(function (nom) {
-      if (/^(fer|lanterne|tramB|tramT|kiosque|kiosqueT|pave|cour|rail|dalle|voiture.*|pneu)$/.test(nom)) return;
+      if (/^(fer|lanterne|tramB|tramT|kiosque|kiosqueT|pave|cour|rail|dalle|voiture.*|pneu|eau|solV|gazon|ballast)$/.test(nom)) return;
       var l = lots[nom], p = l.p;
       for (var i = 0; i < l.n * 3; i += 9) {
         if (Math.max(p[i + 1], p[i + 4], p[i + 7]) < 4) continue;
         var c = Math.max(Math.hypot(p[i + 3] - p[i], p[i + 5] - p[i + 2]), Math.hypot(p[i + 6] - p[i], p[i + 8] - p[i + 2]), Math.hypot(p[i + 6] - p[i + 3], p[i + 8] - p[i + 5])), n = Math.ceil(c / .7) + 1;
-        for (var a = 0; a <= n; a++) for (var e = 0; e <= n - a; e++) { var q = a / n, t = e / n, o = 1 - q - t, x = Math.floor(o * p[i] + q * p[i + 3] + t * p[i + 6] + G0), z = Math.floor(o * p[i + 2] + q * p[i + 5] + t * p[i + 8] + G0), y = o * p[i + 1] + q * p[i + 4] + t * p[i + 7]; if (x >= 0 && z >= 0 && x < GN && z < GN && y > grille[z * GN + x]) grille[z * GN + x] = y; }
+        for (var a = 0; a <= n; a++) for (var e = 0; e <= n - a; e++) { var q = a / n, t = e / n, o = 1 - q - t, x = Math.floor(o * p[i] + q * p[i + 3] + t * p[i + 6] + GX0), z = Math.floor(o * p[i + 2] + q * p[i + 5] + t * p[i + 8] + GZ0), y = o * p[i + 1] + q * p[i + 4] + t * p[i + 7]; if (x >= 0 && z >= 0 && x < GN && z < GN && y > grille[z * GN + x]) grille[z * GN + x] = y; }
       }
     });
   }
-  function bloque(p) { for (var i = -1; i <= 1; i++) for (var j = -1; j <= 1; j++) { var x = Math.floor(p.x + G0) + i, z = Math.floor(p.z + G0) + j; if (x >= 0 && z >= 0 && x < GN && z < GN && grille[z * GN + x] + .8 > p.y) return true; } return false; }
+  function bloque(p) { for (var i = -1; i <= 1; i++) for (var j = -1; j <= 1; j++) { var x = Math.floor(p.x + GX0) + i, z = Math.floor(p.z + GZ0) + j; if (x >= 0 && z >= 0 && x < GN && z < GN && grille[z * GN + x] + .8 > p.y) return true; } return false; }
   function viser(d) { /* rapproche le point regardé, sans changer la direction */
     if (!modele.ville || vol || photo || camera.position.y > 12) return;
     var w = camera.getWorldDirection(new T.Vector3()), t; do { t = camera.position.clone().addScaledVector(w, d); d *= .7; } while (d > .6 && (t.x < bornes[0] || t.x > bornes[1] || t.z < bornes[2] || t.z > bornes[3] || t.y < -4 || t.y > 36));
@@ -175,7 +192,7 @@
         d.lerpVectors(sur.c, c1, part2); camera.lookAt(d); sur = { p: camera.position.clone(), c: d.clone() };
       } }
     }
-    ciel.position.copy(camera.position); camera.updateMatrixWorld(); rendu.render(scene, camera);
+    if (modele.ville && !vol) poserOmbre(false); ciel.position.copy(camera.position); camera.updateMatrixWorld(); rendu.render(scene, camera);
   }
   controle.addEventListener("change", dessiner);
   controle.addEventListener("start", function () { marquer(null); dessiner(); });
@@ -210,10 +227,10 @@
     var p1 = new T.Vector3(...v.pos), c1 = new T.Vector3(...v.cible), f1 = v.fov || 38;
     photo = v.photo ? v : null; placerPhoto();
     if (!photo && L / H < 1.2) { var k = Math.min(2.7, 1.2 / (L / H)); if (!v.pres) { p1.sub(c1).multiplyScalar(k).add(c1); } else f1 = Math.min(70, f1 * k * .85); }
-    controle.enabled = false; marquer(v); sur = null;
+    controle.enabled = false; marquer(v); sur = grille && !bloque(p1) ? { p: p1.clone(), c: c1.clone() } : null;
     if (tout || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { camera.position.copy(p1); controle.target.copy(c1); camera.fov = f1; vol = null; cadrer(1); camera.updateProjectionMatrix(); camera.lookAt(c1); rouler(1); controle.enabled = !photo; dessiner(); return; }
     var a = cyl(camera.position), b = cyl(p1), da = b.a - a.a; while (da > Math.PI) da -= 2 * Math.PI; while (da < -Math.PI) da += 2 * Math.PI;
-    vol = { a: a, b: b, da: da, d0: decale.slice(), c0: controle.target.clone(), c1: c1, f0: camera.fov, f1: f1, duree: 1400 + 900 * Math.min(2, Math.abs(da)), saut: modele.ville ? Math.min(30, 30 * Math.hypot(p1.x - camera.position.x, p1.z - camera.position.z) / 40) : Math.min(26, Math.abs(da) * 14) };
+    vol = { a: a, b: b, da: da, d0: decale.slice(), c0: controle.target.clone(), c1: c1, f0: camera.fov, f1: f1, duree: 1400 + 900 * Math.min(2, Math.abs(da)), saut: modele.ville ? (function (e) { return Math.max(Math.min(30, .75 * e), Math.min(90, .25 * e)); })(Math.hypot(p1.x - camera.position.x, p1.z - camera.position.z)) : Math.min(26, Math.abs(da) * 14) };
     dessiner();
   }
 

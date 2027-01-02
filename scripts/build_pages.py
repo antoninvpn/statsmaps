@@ -121,7 +121,7 @@ CARTES = [
 # dans RECONSTITUTIONS, et ses textes (avec « recit ») dans les deux langues.
 SOUS_RUBRIQUES = {"patrimoine-disparu": ["royal-picardy", "calais-avant-guerre"]}
 PARENT_DE = {c: p for p, cartes in SOUS_RUBRIQUES.items() for c in cartes}
-RECONSTITUTIONS = {"royal-picardy": "royal-picardy-modele.js", "calais-avant-guerre": "calais-modele.js"}
+RECONSTITUTIONS = {"royal-picardy": "royal-picardy-modele.js", "calais-avant-guerre": "calais-nord.js calais-modele.js"}
 
 # Une carte peut n'exister QUE DANS CERTAINES LANGUES, le temps d'être
 # traduite. C'est le cas d'une carte qui vient d'ouvrir : elle sort d'abord en
@@ -414,23 +414,23 @@ LANGUES.append({
             "nom": "Patrimoine disparu",
             "nav": "Patrimoine disparu", "nav_court": "Disparu",
             "texte": "Des bâtiments démolis, reconstruits en 3D d’après les photos d’époque.",
-            "description": "Des bâtiments disparus, reconstruits en 3D d’après les photos d’époque : le Royal Picardy, au Touquet-Paris-Plage, et la place d’Armes de Calais avant la guerre.",
+            "description": "Des bâtiments disparus, reconstruits en 3D d’après les photos d’époque : le Royal Picardy, au Touquet-Paris-Plage et le vieux Calais au printemps 1940.",
         },
         "calais-avant-guerre": {
             "slug": "calais-avant-guerre",
             "nom": "Calais avant-guerre",
             "nav": "Calais avant-guerre", "nav_court": "Calais",
-            "h1": "Calais avant-guerre, la place d’Armes vers 1939",
-            "titre": "Calais avant-guerre, la place d’Armes vers 1939 | StatsMaps",
-            "texte": "La place d’Armes de Calais, avec son ancien hôtel de ville et son beffroi, reconstruite en 3D.",
-            "description": "La place d’Armes de Calais vers 1939, avec l’ancien hôtel de ville, son beffroi et la tour du Guet, reconstruite en 3D d’après les photos d’époque. Tourne autour, de jour ou de nuit, et compare avec les vraies photos.",
-            "faits": [("Lieu", "place d’Armes, Calais-Nord"), ("Époque", "vers 1939"), ("Disparu", "l’ancien hôtel de ville, son beffroi et les maisons"), ("Toujours debout", "la tour du Guet, 39 mètres")],
-            "recit": ["C’était le cœur du vieux Calais : l’ancien hôtel de ville, devenu musée, le beffroi au bord de la rue Royale, et la tour du Guet, qui servit de phare jusqu’en 1848.",
-                      "La guerre a presque tout détruit. La tour du Guet est restée, et la place a été reconstruite autour d’elle."],
+            "h1": "Calais-Nord, printemps 1940",
+            "titre": "Calais-Nord, printemps 1940 | StatsMaps",
+            "texte": "Le vieux Calais juste avant l’attaque de mai 1940, reconstruit en 3D.",
+            "description": "Calais-Nord au printemps 1940, juste avant l’attaque allemande, reconstruit en 3D d’après les photos d’époque : place d’Armes, ancien hôtel de ville, Notre-Dame, phare, Courgain et citadelle. Promène-toi de jour ou de nuit, et compare avec les vraies photos.",
+            "faits": [("Lieu", "Calais-Nord, le vieux Calais"), ("Époque", "printemps 1940"), ("Disparu", "l’ancien hôtel de ville, son beffroi et presque toutes les maisons"), ("Toujours debout", "la tour du Guet, le phare, l’église Notre-Dame (réparée) et les remparts de la citadelle")],
+            "recit": ["Voici le vieux Calais juste avant l’attaque allemande : la place d’Armes et son ancien hôtel de ville, l’église Notre-Dame, le phare, le quartier de pêcheurs du Courgain et la citadelle. Le siège dura du 22 au 26 mai 1940.",
+                      "La muraille de la vieille ville n’existait déjà plus : elle avait été démolie peu à peu au 19e siècle, et sa partie nord rasée en 1895. À l’ouest, la citadelle gardait ses remparts et ses fossés. Une autre enceinte, plus récente et mal entretenue, entourait tout Calais avec Saint-Pierre, hors de cette maquette."],
             "photos": "Comparer avec les photos d’époque",
             "fiable_titre": "Ce qui est sûr, ce qui ne l’est pas",
-            "fiable": "L’hôtel de ville, le beffroi, la tour du Guet et les maisons à leur gauche suivent des photos de 1883 à 1929. Leurs mesures sont calculées à partir de ces photos, elles sont donc approchées. Les façades nord et est de la place, l’arrière des bâtiments et les rues alentour sont inventés dans le style de l’époque, sur un tracé de rues tiré d’un plan ancien. Les couleurs et une partie des enseignes sont imaginées.",
-            "sources": 'Sources : <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">plan Calais-Saint-Pierre (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipédia</a>.',
+            "fiable": "Les monuments de la place d’Armes, l’emplacement des rues, l’église Notre-Dame, le phare et la porte de la citadelle suivent des photos, un plan ancien et une vue aérienne des années 1950. Les mesures sont calculées sur ces images, elles sont donc approchées. Notre-Dame s’appuie aussi sur des photos de l’église réparée après la guerre. Sont déduits ou inventés : la plupart des façades, les cours, les bâtiments dans la citadelle, les hangars, la place exacte de l’hôtel de Guise et de l’hôtel des Postes, et une partie des couleurs, dont celle du phare. La nuit, les lumières sont là pour le plaisir des yeux : en temps de guerre, les villes devaient les masquer. Nous ne savons pas si des morceaux de l’ancienne muraille nord restaient visibles en 1940.",
+            "sources": 'Sources : <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">plan Calais-Saint-Pierre (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://books.openedition.org/pur/195264">Presses universitaires de Rennes (remparts)</a>, <a href="https://www.calaisxxl.com/wp-content/uploads/2025/02/Guide_VAH_Calais-Focus-Devoir-de-Memoire-39-45.pdf">Ville de Calais (1939-1945)</a>, <a href="https://sites-vauban.org/sites/default/files/sites-vauban/Calais.pdf">Réseau Vauban (citadelle)</a>, <a href="https://monumentum.fr/monument-historique/pa00108246/calais-eglise-notre-dame">Monumentum (Notre-Dame)</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipédia</a>.',
         },
         "royal-picardy": {
             "slug": "royal-picardy",
@@ -754,23 +754,23 @@ LANGUES.append({
             "nom": "Lost heritage",
             "nav": "Lost heritage", "nav_court": "Lost",
             "texte": "Demolished buildings, rebuilt in 3D from period photographs.",
-            "description": "Lost buildings, rebuilt in 3D from period photographs: the Royal Picardy hotel in Le Touquet-Paris-Plage and the pre-war Place d’Armes in Calais, France.",
+            "description": "Lost buildings, rebuilt in 3D from period photographs: the Royal Picardy hotel in Le Touquet-Paris-Plage and old Calais, France, in spring 1940.",
         },
         "calais-avant-guerre": {
             "slug": "pre-war-calais",
             "nom": "Pre-war Calais",
             "nav": "Pre-war Calais", "nav_court": "Calais",
-            "h1": "Pre-war Calais, the Place d’Armes around 1939",
-            "titre": "Pre-war Calais, the Place d’Armes around 1939 | StatsMaps",
-            "texte": "The Place d’Armes in Calais, with its old town hall and belfry, rebuilt in 3D.",
-            "description": "The Place d’Armes in Calais around 1939, with the old town hall, its belfry and the Tour du Guet, rebuilt in 3D from period photographs. Move around it by day or night, and compare with the real photos.",
-            "faits": [("Place", "Place d’Armes, Calais-Nord, France"), ("Period", "around 1939"), ("Lost", "the old town hall, its belfry and the houses"), ("Still standing", "the Tour du Guet, 39 metres")],
-            "recit": ["This was the heart of old Calais: the former town hall, by then a museum, the belfry beside the Rue Royale, and the Tour du Guet, a watchtower used as a lighthouse until 1848.",
-                      "The war destroyed almost everything. The Tour du Guet survived, and the square was rebuilt around it."],
+            "h1": "Calais-Nord, spring 1940",
+            "titre": "Calais-Nord, spring 1940 | StatsMaps",
+            "texte": "Old Calais just before the attack of May 1940, rebuilt in 3D.",
+            "description": "Calais-Nord in spring 1940, just before the German attack, rebuilt in 3D from period photographs: Place d’Armes, old town hall, Notre-Dame, lighthouse, Courgain and citadel. Explore it by day or night, and compare with the real photos.",
+            "faits": [("Place", "Calais-Nord, the old town of Calais, France"), ("Period", "spring 1940"), ("Lost", "the old town hall, its belfry and almost all the houses"), ("Still standing", "the Tour du Guet, the lighthouse, Notre-Dame church (repaired) and the citadel ramparts")],
+            "recit": ["This is old Calais just before the German attack: the Place d’Armes and its former town hall, Notre-Dame church, the lighthouse, the Courgain fishermen’s quarter and the citadel. The siege lasted from 22 to 26 May 1940.",
+                      "The old town wall was already gone: it had been taken down bit by bit during the 19th century, and its northern side was razed in 1895. To the west, the citadel kept its ramparts and moat. A newer, poorly maintained line of defences surrounded the whole of Calais, including Saint-Pierre, beyond the edge of this model."],
             "photos": "Compare with period photos",
             "fiable_titre": "What is certain, and what isn’t",
-            "fiable": "The town hall, the belfry, the Tour du Guet and the houses to their left follow photographs taken between 1883 and 1929. Their dimensions are calculated from those photos, so they are approximate. The north and east sides of the square, the backs of the buildings and the surrounding streets are invented in the style of the time, on a street layout taken from an old map. Colours and some of the shop signs are imagined.",
-            "sources": 'Sources: <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">Calais-Saint-Pierre map (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipedia</a>.',
+            "fiable": "The monuments on the Place d’Armes, the street layout, Notre-Dame, the lighthouse and the citadel gate follow photographs, an old map and a 1950s aerial view. Dimensions are calculated from those images, so they are approximate. Notre-Dame also relies on photos of the church as repaired after the war. Inferred or invented: most house fronts, the courtyards, the buildings inside the citadel, the sheds, the exact position of the Hôtel de Guise and the post office, and some colours, including the lighthouse’s. The lights at night are there for effect: in wartime, towns had to black them out. We do not know whether any pieces of the old northern wall were still visible in 1940.",
+            "sources": 'Sources: <a href="https://gallica.bnf.fr/ark:/12148/btv1b53218901p">Agence Rol, 1929 (Gallica)</a>, <a href="https://commons.wikimedia.org/wiki/Category:History_of_Calais">Wikimedia Commons</a>, <a href="https://gallica.bnf.fr/ark:/12148/btv1b53029698h">Calais-Saint-Pierre map (Gallica)</a>, <a href="https://remonterletemps.ign.fr/">IGN</a>, <a href="https://books.openedition.org/pur/195264">Presses universitaires de Rennes (ramparts)</a>, <a href="https://www.calaisxxl.com/wp-content/uploads/2025/02/Guide_VAH_Calais-Focus-Devoir-de-Memoire-39-45.pdf">City of Calais (1939-1945)</a>, <a href="https://sites-vauban.org/sites/default/files/sites-vauban/Calais.pdf">Vauban network (citadel)</a>, <a href="https://monumentum.fr/monument-historique/pa00108246/calais-eglise-notre-dame">Monumentum (Notre-Dame)</a>, <a href="https://fr.wikipedia.org/wiki/Tour_du_Guet">Wikipedia</a>.',
         },
         "royal-picardy": {
             "slug": "royal-picardy",
@@ -1258,7 +1258,7 @@ MODELE_3D = """<!DOCTYPE html>
   <script src="{base}assets/js/three.js"></script>
   <script src="{base}assets/js/batisseur.js"></script>
   <script src="{base}assets/js/matieres.js"></script>
-  <script src="{base}assets/js/{modele}"></script>
+{modele}
   <script src="{base}assets/js/reconstitution.js"></script>
 </body>
 </html>
@@ -1317,7 +1317,7 @@ MOTS_RECHERCHE = {
         "pib-ppa": "PPA produit intérieur brut richesse coût de la vie FMI",
         "pib-par-habitant": "produit intérieur brut richesse niveau de vie nominal FMI",
         "patrimoine-disparu": "monuments bâtiments détruits démolis reconstitution 3D histoire ancien",
-        "calais-avant-guerre": "Calais-Nord place d’Armes ancien hôtel de ville beffroi tour du Guet rue Royale musée guerre 1939 1940 3D reconstitution détruit patrimoine disparu",
+        "calais-avant-guerre": "Calais-Nord place d’Armes ancien hôtel de ville beffroi tour du Guet rue Royale musée église Notre-Dame phare Courgain citadelle muraille remparts Hôtel de Guise parc Richelieu siège mai 1940 guerre 1939 1940 3D reconstitution détruit patrimoine disparu",
         "royal-picardy": "hôtel palace Touquet Paris-Plage Pas-de-Calais Debrouwer Drobecq 3D reconstitution détruit démoli patrimoine disparu",
         "pib-par-habitant-ppa": "PPA produit intérieur brut richesse niveau de vie coût FMI",
         "croissance": "récession économie FMI",
@@ -1343,7 +1343,7 @@ MOTS_RECHERCHE = {
     },
     "en": {
         "patrimoine-disparu": "lost heritage monuments buildings destroyed demolished 3D reconstruction history",
-        "calais-avant-guerre": "Calais old town hall belfry Place d’Armes watchtower Tour du Guet Rue Royale war 1939 1940 3D reconstruction destroyed lost heritage",
+        "calais-avant-guerre": "Calais old town hall belfry Place d’Armes watchtower Tour du Guet Rue Royale Notre-Dame church lighthouse Courgain citadel city wall ramparts Hôtel de Guise siege May 1940 war 1939 1940 3D reconstruction destroyed lost heritage",
         "royal-picardy": "grand hotel palace Le Touquet Paris-Plage France Debrouwer Drobecq 3D reconstruction destroyed demolished lost heritage",
         "pib-nominal": "gross domestic product wealth economy nominal dollars IMF",
         "pib-ppa": "PPP gross domestic product wealth cost of living IMF",
@@ -1669,7 +1669,7 @@ def page_reconstitution(langue, id_carte):
         fiable_titre=echapper(carte["fiable_titre"]),
         fiable=echapper(carte["fiable"]),
         sources=carte["sources"],  # contient des liens, écrits par nous
-        modele=RECONSTITUTIONS[id_carte],
+        modele="\n".join(f'  <script src="{remonter(profondeur(langue, page))}assets/js/{f}"></script>' for f in RECONSTITUTIONS[id_carte].split()),
         **TEXTES_3D[langue["code"]]
     )
 
